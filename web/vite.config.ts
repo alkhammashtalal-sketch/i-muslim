@@ -9,6 +9,7 @@ import { css74, UA74 } from './android-css74.ts'
 import { flagPacks } from './flag-packs.ts'
 import { checkApiBase, NATIVE_API_DEFAULT, NATIVE_DROPPED_ICONS, nativeCsp, nativeEntryHtml, serverOnly, withCspMeta } from './native-build.ts'
 import { applyReleaseFlags, flagsMark, trialOf } from './release-flags.ts'
+import { appCopyOf } from './src/native/app-copy.ts'
 import { onDemandOnAndroid } from './src/native/android/uthmani-paths.ts'
 // The web app's manifest; capacitor.config.ts takes the app's name under the icon from its short_name.
 import manifest from './pwa-manifest.json' with { type: 'json' }
@@ -218,6 +219,17 @@ export default defineConfig(({ mode }) => {
       // mipmap), so these two leave the app's copy of public/. icon-512 stays (the lock screen's artwork,
       // src/quran/media-session.ts), and icon-192 and apple-touch-icon stay (index.html).
       for (const f of NATIVE_DROPPED_ICONS) fs.rmSync(path.resolve(outDir, 'icons', f), { force: true })
+      // The reviewed translations of al-Muyassar hold their words twice in the published files; the apps carry them once,
+      // and put the running text back as they read it (src/native/app-copy.ts): about 10.6 MB less, nothing lost.
+      const explain = path.resolve(outDir, 'explain')
+      for (const l of fs.existsSync(explain) ? fs.readdirSync(explain) : []) {
+        for (const f of fs.readdirSync(path.join(explain, l))) {
+          const file = path.join(explain, l, f)
+          const whole = fs.readFileSync(file, 'utf8')
+          const copy = appCopyOf(`explain/${l}/${f}`, whole)
+          if (copy !== whole) fs.writeFileSync(file, copy)
+        }
+      }
       // The Android app's riwayat on request (add-on 0072-add160 §ب12; src/native/android/uthmani-paths.ts): the texts,
       // fonts and comparison files of the riwayat other than Hafs leave the Android app's copy (about 15 MB) and come
       // from the server when first opened. The iPhone app's build keeps them all, as before.
