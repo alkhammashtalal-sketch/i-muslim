@@ -218,7 +218,8 @@ export function AskCard({
     const whole = empty && !short
     const grow = short ? Math.max(1, parseFloat(cs.fontSize) / 19) : whole ? Math.max(1, parseFloat(getComputedStyle(document.documentElement).fontSize) / 16) : 1
     const box = Math.min(h, (empty ? 260 : 140) * grow)
-    el.style.height = `${box}px`
+    // (and the field's own edge, where a look draws one: «الخليل», 1 px above and under)
+    el.style.height = `${box + el.offsetHeight - el.clientHeight}px`
     el.style.maxHeight = whole ? 'none' : ''
     // Its ink in the box's middle, by moving the text within the same height (add-on 0072-add286 §3: on one line, and on
     // two or three as well, where build 40 left the lines low): the first line's letters make the top, the last line's
