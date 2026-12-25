@@ -5,11 +5,12 @@
 // the language-barrier audit. Two fixed lines: the Arabic original is always shown; the ayah's and the hadith's text are
 // never machine-translated. «أبلغ عن خطأ» opens the existing report on «ترجمة». Reached from «المصادر والشكر».
 // The rows come from about-translations-model.ts (the data's facts); the words from ABOUT_TR.
-import { useEffect, useState, type ReactNode } from 'react'
+import { lazy, useEffect, useState, type ReactNode } from 'react'
 import { langEntry } from '../../../../shared/langs'
 import { useI18n } from '../../i18n'
 import { fmt, numFmt } from '../../quran/format'
 import { Screen } from '../daily/Screen'
+import { InStyle } from '../in-style'
 import { uiName } from '../lang/served'
 import { loadSummary, type TranslationsSummary } from './about-translations-data'
 import { aboutModel, groupLabel, type Row as RowData } from './about-translations-model'
@@ -19,6 +20,10 @@ import { ReportErrorSheet } from './ReportError'
 import { SOURCES_UI } from './strings'
 import './sources.css'
 import './about-translations.css'
+
+// The page in «حبر» (theme/about/TranslationsInk.tsx), in a build with VITE_THEME_INK=on only; in any other it is null
+// (v2/in-style.tsx).
+const TranslationsInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../theme/about/TranslationsInk')) : null
 
 /** One line: what it is, who translated it, its source and version (a link), and how many. */
 function Row({ kind, id, name, by, link, note, count }: RowData) {
@@ -74,7 +79,7 @@ export function AboutTranslations() {
   // the reading language by its own name when it is the interface's, else by its name in the interface language
   const name = content === lang ? (langEntry(content)?.native ?? uiName(content, lang)) : uiName(content, lang)
 
-  return (
+  const page = (
     <Screen title={s.title}>
       {content !== 'ar' && <p className="sr-intro">{fmt(s.intro, { lang: name })}</p>}
 
@@ -154,4 +159,5 @@ export function AboutTranslations() {
       <ReportErrorSheet open={report} onClose={() => setReport(false)} kind="translation" />
     </Screen>
   )
+  return TranslationsInk ? <InStyle ink={<TranslationsInk title={s.title}>{page.props.children}</TranslationsInk>} ornate={page} /> : page
 }

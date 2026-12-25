@@ -262,3 +262,14 @@ export const InkTabs = ({ label, tabs, testId }: { label: string; tabs: readonly
     ))}
   </nav>
 )
+
+/** The search box round a field that a page draws and keeps by itself (the Quran's search, «هو الله»): the kit's pill and its glass. */
+export const InkSearchBox = ({ role, children }: { role?: 'search'; children: ReactNode }) => (
+  <div className="ik-search" role={role}>
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" aria-hidden="true" focusable="false">
+      <circle cx="11" cy="11" r="6" />
+      <path d="M20 20l-4.5-4.5" />
+    </svg>
+    {children}
+  </div>
+)

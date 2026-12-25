@@ -1,14 +1,12 @@
 /* «المصادر والشكر» in «حبر» (rest-ink.md; the look of ink-about.png): the page's own elements (v2/sources/sources.css) dressed
  * under `.sri`, read with this page alone. */
-.sri .ik-headpiece-in {
-  padding: 62px 44px 0;
-}
 .sri .sr-intro {
   margin: 0;
+  padding: 62px 16px 0;
   font-family: var(--font-display);
   font-size: 1.375rem;
   line-height: 1.6;
-  text-wrap: balance;
+  text-wrap: pretty;
 }
 [dir='ltr'] .sri .sr-intro {
   font-family: var(--font-ui);

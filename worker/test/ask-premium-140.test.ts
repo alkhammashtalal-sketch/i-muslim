@@ -84,8 +84,9 @@ beforeEach(() => store.clear())
 describe('off: «اسأل» as it was (ramadan-148)', () => {
   it('every branch reads VITE_POLISH_ASK === "on" where it is written; the premium modules only lazily, from three files', () => {
     const hits = execFileSync('git', ['grep', '-lE', "(from |import\\()'[./]+(v2/)?polish/ask/", '--', 'web/src'], { cwd: ROOT, encoding: 'utf8' }).trim().split('\n')
-    // (and the same page in «حبر», a chunk that AskPremium.tsx alone asks for, behind VITE_THEME_INK)
-    expect(hits.filter((f) => !f.startsWith('web/src/v2/polish/ask/')).sort()).toEqual(['web/src/App.tsx', 'web/src/components/Sheets.tsx', 'web/src/quran/Quran.tsx', 'web/src/theme/ask/AskInk.tsx'])
+    // (and the same page in «حبر», a chunk that AskPremium.tsx alone asks for, behind VITE_THEME_INK; and «محفوظاتي»'s, whose
+    // answers it draws from the same store, a chunk that Quran.tsx alone asks for, behind both switches)
+    expect(hits.filter((f) => !f.startsWith('web/src/v2/polish/ask/')).sort()).toEqual(['web/src/App.tsx', 'web/src/components/Sheets.tsx', 'web/src/quran/Quran.tsx', 'web/src/theme/ask/AskInk.tsx', 'web/src/theme/reader/SavedInk.tsx'])
     for (const f of ['web/src/App.tsx', 'web/src/components/Sheets.tsx', 'web/src/quran/Quran.tsx']) {
       const src = read(f)
       expect(src, f).not.toMatch(/^import [^\n]*polish\/ask/m)

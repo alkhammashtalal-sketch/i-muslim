@@ -1,0 +1,71 @@
+/* «خطتي» of the memorised pages in «حبر»: the page's own elements (quran/mushaf/mushaf.css) dressed under `.hzi`, read with this
+ * page alone. */
+.hzi p {
+  margin: 0;
+  text-align: center;
+  text-wrap: balance;
+  font-size: 0.9375rem;
+  line-height: 1.75;
+}
+.hzi p.small {
+  margin-top: 14px;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.hzi .section-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 28px 0 8px;
+  font-size: 0.90625rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--gold-dark);
+}
+.hzi .hp-list {
+  gap: 0;
+  margin: 0 0 8px;
+  padding: 0;
+  border-top: 1px solid var(--hair);
+}
+.hzi .hp-row {
+  gap: 12px;
+  min-height: 62px;
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+}
+.hzi .hp-open {
+  align-content: center;
+  min-height: 61px;
+  padding: 8px 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.hzi .hp-open > b {
+  font-weight: 500;
+  line-height: 1.5;
+}
+.hzi .hp-open > .small {
+  font-size: 0.8125rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+:root[data-style='ink'] .hzi .hp-row > .btn {
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--muted);
+  font-size: 0.8125rem;
+  font-weight: 400;
+  text-decoration: underline;
+  text-decoration-color: var(--edge);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+}

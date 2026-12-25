@@ -1,29 +1,30 @@
 /* «عن التطبيق» in «حبر» (rest/ink/ink-about.png and its code, models_rest.py): the page's own elements (components/about.css,
  * trust/promise.css) dressed under `.abi`, read with this page alone. */
-.abi .ik-headpiece-in {
-  padding: 58px 46px 0;
+.abi-top {
+  padding: 58px 16px 0;
 }
 .abi-top > h1 {
   margin: 0;
   font-family: var(--font-display);
-  font-size: min(2.25rem, 10.6vw);
+  font-size: min(1.875rem, 8.8vw);
   font-weight: 600;
   line-height: 1.25;
-  text-wrap: balance;
+  text-wrap: pretty;
   color: var(--text);
 }
 [dir='ltr'] .abi-top > h1 {
   font-family: var(--font-ui);
-  font-size: min(1.625rem, 7.8vw);
+  font-size: min(1.375rem, 6.6vw);
   line-height: 1.35;
 }
-/* as wide as the page: under the headpiece's two tips */
+/* as wide as the vines leave it at each line's height (kit.css .ik-vine); beside them only `pretty` keeps a last line from
+ * being one word */
 .abi-top > .about-lead {
-  margin: 10px -24px 0;
+  margin: 10px 0 0;
   font-family: var(--font-display);
   font-size: 1.375rem;
   line-height: 1.6;
-  text-wrap: balance;
+  text-wrap: pretty;
 }
 [dir='ltr'] .abi-top > .about-lead {
   font-family: var(--font-ui);

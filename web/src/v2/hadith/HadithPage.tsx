@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
+import { lazy, useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 import { incompleteHadith } from '../../../../shared/incomplete-hadiths'
 import { Sheet } from '../../components/Sheet'
 import { IconChevronBack } from '../../components/Icons'
@@ -36,6 +36,11 @@ import { MakeCardsButton } from '../cards/MakeCardsButton'
 import { hadithDeck } from '../cards/decks'
 import type { Deck } from '../cards/model'
 import { ArtFrame, UNBOXED } from '../ornament/ArtKit'
+import { InStyle, useDigits } from '../in-style'
+
+// The page in «حبر» (theme/hadith/, the approved board all-pages-1224/screens/hadith.png), in a build with VITE_THEME_INK=on
+// only; in any other it is null, and what it stands for below folds to the page as it is (v2/in-style.tsx).
+const HadithInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../theme/hadith/HadithInk')) : null
 
 // A row's direction from the served languages' data, so Persian, Pashto, Uyghur and Kurdish read right to left too
 // (reply 0033-add2 §2: their HadeethEnc rows).
@@ -121,6 +126,7 @@ export function HadithPage({ id }: { id: string }) {
   const { lang, content, t } = useI18n()
   const s = HADITH[lang]
   const num = numFmt(lang)
+  const digits = import.meta.env.VITE_THEME_INK === 'on' ? useDigits() : null
   // the source has this text incomplete (shared/incomplete-hadiths.json): not shared, and its explanation always whole
   const incomplete = incompleteHadith(id)
   const m2 = useMethod2(content)
@@ -236,8 +242,8 @@ export function HadithPage({ id }: { id: string }) {
 
   // With no connection, one calm line in place of the connection error, and no button (it is read again by itself).
   const away = state === 'error' && isOffline()
-  if (state !== 'ok' || !pair)
-    return (
+  if (state !== 'ok' || !pair) {
+    const page = (
       <div className="hd-page">
         {header}
         <p className="hd-status" role={state === 'loading' || away ? 'status' : 'alert'} data-testid={away ? 'offline-line' : undefined}>
@@ -250,6 +256,19 @@ export function HadithPage({ id }: { id: string }) {
         )}
       </div>
     )
+    return HadithInk ? (
+      <InStyle
+        ink={
+          <HadithInk id={id} title={s.title} onBack={back} share={null}>
+            {page.props.children}
+          </HadithInk>
+        }
+        ornate={page}
+      />
+    ) : (
+      page
+    )
+  }
 
   const { ar, tr } = pair
   // The grade and the takhrij beside the Arabic in the reader's language: HadeethEnc's row's own (as before), else the
@@ -267,7 +286,7 @@ export function HadithPage({ id }: { id: string }) {
   const exLang = ex === tr ? trLang : 'ar'
   const long = (ex.explanation?.length ?? 0) > LONG
   const version = ar.version?.replace(/^v/, '')
-  const sourceDetail = version ? fmt(s.sourceVersion, { v: version }) : undefined
+  const sourceDetail = version ? fmt(s.sourceVersion, { v: digits ? digits(version) : version }) : undefined
   const sourceLabel = (name: string) => fmt(s.aboutSource, { name })
   const refs = splitReferences(ar.reference)
   // «تأكد من فهمك»: shown when the row in the quiz's language has benefits and kept questions; until they are known
@@ -314,7 +333,7 @@ export function HadithPage({ id }: { id: string }) {
     </div>
   )
 
-  return (
+  const page = (
     <div className={`hd-page${weak ? ' is-weak' : ''}`}>
       {header}
       {copied && (
@@ -335,7 +354,7 @@ export function HadithPage({ id }: { id: string }) {
             </>
           )}
           {/* a weak one keeps its own warning frame, never the illuminated one (CLAUDE.md §3 rule 10) */}
-          {import.meta.env.VITE_ART_KIT === 'on' && !weak ? <ArtFrame>{matn}</ArtFrame> : matn}
+          {HadithInk ? <InStyle ink={matn} ornate={import.meta.env.VITE_ART_KIT === 'on' && !weak ? <ArtFrame>{matn}</ArtFrame> : matn} /> : import.meta.env.VITE_ART_KIT === 'on' && !weak ? <ArtFrame>{matn}</ArtFrame> : matn}
           {/* add-on 0072-add178 §2: no HadeethEnc translation in the language: the hadith from IslamHouse's Riyad al-Salihin */}
           {content !== 'ar' && !showTr && <RiyadMeaning file={riyadRow(riyad, ar.id) || !bulugh ? riyad : bulugh} id={ar.id} />}
           {showTr && tr && (
@@ -367,14 +386,14 @@ export function HadithPage({ id }: { id: string }) {
             <Row k={refs.shown.length + refs.rest.length > 1 ? s.references : s.reference} lang="ar">
               {refs.shown.map((l, k) => (
                 <span key={k} className="hd-ref">
-                  {l}
+                  {digits ? digits(l) : l}
                 </span>
               ))}
               {refs.rest.length > 0 && (
                 <span id="hd-refs-rest" className="hd-refs-rest" hidden={!allRefs}>
                   {refs.rest.map((l, k) => (
                     <span key={k} className="hd-ref">
-                      {l}
+                      {digits ? digits(l) : l}
                     </span>
                   ))}
                 </span>
@@ -531,7 +550,7 @@ export function HadithPage({ id }: { id: string }) {
       <Sheet open={sheet} onClose={() => setSheet(false)} title={s.sourceSheetTitle}>
         <div className="hd-sheet">
           <p className="hd-sheet-name">{s.sourceName}</p>
-          {version && <Row k={s.rowVersion}>{version}</Row>}
+          {version && <Row k={s.rowVersion}>{digits ? digits(version) : version}</Row>}
           <Row k={s.rowVia}>{s.rowVia_value}</Row>
           <Row k={s.rowShow}>{s.rowShow_value}</Row>
           <a className="hd-open" href={(showTr && tr ? tr : ar).url} target="_blank" rel="noopener noreferrer">
@@ -542,5 +561,17 @@ export function HadithPage({ id }: { id: string }) {
         </div>
       </Sheet>
     </div>
+  )
+  return HadithInk ? (
+    <InStyle
+      ink={
+        <HadithInk id={id} title={s.title} onBack={back} share={incomplete ? null : { label: s.share, go: () => void share(ar) }}>
+          {page.props.children}
+        </HadithInk>
+      }
+      ornate={page}
+    />
+  ) : (
+    page
   )
 }

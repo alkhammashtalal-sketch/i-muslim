@@ -44,7 +44,7 @@ export default function AboutInk({ title, children }: { title: string; children:
         </InkIconButton>
       }
     >
-      <InkHeadpiece>
+      <InkHeadpiece clear>
         <div className="abi-top">{all.slice(0, 3)}</div>
       </InkHeadpiece>
       <InkDivider />

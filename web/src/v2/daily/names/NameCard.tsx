@@ -26,7 +26,7 @@
 //   not drawn, while the button is not in the build or has nothing to say.
 import { BookLink } from '../../../library/BookLink'
 import { bookIdOfShamela, bookIdOfTitle } from '../../../library/library-path'
-import { Fragment, useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type MouseEvent, type ReactNode } from 'react'
+import { Fragment, lazy, useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type MouseEvent, type ReactNode } from 'react'
 import type { PassageResponse, TafsirText } from '../../../../../shared/api'
 import { Mkp } from '../../../components/Ornaments'
 import { placeStars, starPath, STAR_GOLD, STAR_HEART, STAR_HEART_RATIO, STAR_LETTER, type SkyClear, type SkyStar } from './sky-stars'
@@ -74,7 +74,12 @@ import { NameMore } from './NameMore'
 import { CardsSheet } from '../../cards/LazyCardsSheet'
 import { MakeCardsButton } from '../../cards/MakeCardsButton'
 import { nameDeck } from '../../cards/decks'
+import { InStyle } from '../../in-style'
 import './name-card.css'
+
+// On a page of «حبر» (never on the home, which keeps its look) an ayah stands in the Complex's Hafs text and font, as on every
+// one of them (theme/newmuslim/HafsAyah.tsx); in a build without VITE_THEME_INK it is null.
+const HafsAyah = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../../theme/newmuslim/HafsAyah').then((m) => ({ default: m.HafsAyah }))) : null
 
 /** The shamsa: the widgets' picture (660 × 660), its light disc 150 px of radius at its centre. */
 export const SHAMSA_SRC = '/art/medallion.png'
@@ -316,11 +321,26 @@ function AyahQuote({ part, label }: { part: Extract<Loaded, { kind: 'ayah' }>; l
   return (
     <div className="nd-part nc-item" data-part="ayah" data-id={p.id}>
       {label && <p className="nd-label nc-label">{label}</p>}
-      <p className="nd-ayah" lang="ar" dir="rtl">
-        <AyahEnd text={p.text}>
-          <Mkp n={arabicDigits(a.aya)} size={26} />
-        </AyahEnd>
-      </p>
+      {HafsAyah ? (
+        <InStyle
+          locked
+          part
+          ink={<HafsAyah sura={a.sura} aya={a.aya} text={p.text} />}
+          ornate={
+            <p className="nd-ayah" lang="ar" dir="rtl">
+              <AyahEnd text={p.text}>
+                <Mkp n={arabicDigits(a.aya)} size={26} />
+              </AyahEnd>
+            </p>
+          }
+        />
+      ) : (
+        <p className="nd-ayah" lang="ar" dir="rtl">
+          <AyahEnd text={p.text}>
+            <Mkp n={arabicDigits(a.aya)} size={26} />
+          </AyahEnd>
+        </p>
+      )}
       <p className="nd-ref">
         <Parts parts={refParts} />
       </p>
