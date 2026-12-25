@@ -6,7 +6,7 @@
 //   const TimesInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../theme/times/TimesInk')) : null
 //   return TimesInk ? <InStyle ink={<TimesInk v={v} />} ornate={ornate} /> : ornate
 // (the switch written out in that line, so a build without it folds to `ornate` alone and has neither chunk nor this file).
-import { createContext, Suspense, useSyncExternalStore, type ReactNode } from 'react'
+import { createContext, lazy, Suspense, useState, useSyncExternalStore, type ReactNode } from 'react'
 import type { fitShelves } from '../library/premium/Shelves'
 import type { QuranIndexView } from '../quran/QuranIndex'
 import type { FastingDraw, IftarDraw, KhatmaDraw } from './daily/ramadan/parts/RamadanParts'
@@ -61,5 +61,24 @@ export type InkDrawings = {
 }
 export const InkDraw = /* @__PURE__ */ createContext<Partial<InkDrawings>>({})
 
-/** For what the shared parts ask of the style (ink-parts.tsx). */
-export { isInk, isInkNight, isInkPage, subscribe }
+// What «حبر» draws in a sheet (theme/reader/SheetFrames.tsx), read when one opens in that style and not before.
+const SheetFrames = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../theme/reader/SheetFrames')) : null
+/** A sheet's body (components/Sheet.tsx), its elements the same in both looks: in «حبر» its framed words are centred by their ink and an
+ *  ayah in it has the manuscript's frame; in «مزخرف», and on the home, the element alone. */
+export function InSheet({ children }: { children: ReactNode }) {
+  const ink = useSyncExternalStore(subscribe, isInkPage, isInkPage)
+  const [body, setBody] = useState<HTMLElement | null>(null)
+  return (
+    <div className="sheet-body" ref={ink ? setBody : undefined}>
+      {children}
+      {SheetFrames && ink && body && (
+        <Suspense fallback={null}>
+          <SheetFrames body={body} />
+        </Suspense>
+      )}
+    </div>
+  )
+}
+
+/** For what the reading asks of the style (ink-parts.tsx). */
+export { isInk, isInkNight, subscribe }

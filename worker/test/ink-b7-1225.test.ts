@@ -115,12 +115,16 @@ describe('1. the Quran’s reading', () => {
         }
   })
   it('a sheet’s framed words are centred by their ink, and the ayah of a panel has the manuscript’s frame, in «حبر» alone; without the switch it is the element it was', () => {
-    expect(read('web/src/components/Sheet.tsx')).toContain("{import.meta.env.VITE_THEME_INK === 'on' ? <SheetBody>{children}</SheetBody> : <div className=\"sheet-body\">{children}</div>}")
-    const parts = read('web/src/v2/ink-parts.tsx')
-    expect(parts).toContain('<div className="sheet-body" ref={ink ? ref : undefined}>')
-    expect(parts).toContain('{SheetFrames && ink && body && (')
-    expect(parts).toContain('const ink = useSyncExternalStore(subscribe, isInkPage, isInkPage)')
-    expect(read('web/src/theme/reader/SheetFrames.tsx')).toContain('<InkFramed root={body} of=".rd-ayah-box" full />')
+    expect(read('web/src/components/Sheet.tsx')).toContain("{import.meta.env.VITE_THEME_INK === 'on' ? <InSheet>{children}</InSheet> : <div className=\"sheet-body\">{children}</div>}")
+    const own = read('web/src/v2/in-style.tsx')
+    expect(own).toContain('<div className="sheet-body" ref={ink ? setBody : undefined}>')
+    expect(own).toContain('{SheetFrames && ink && body && (')
+    expect(own).toContain('const ink = useSyncExternalStore(subscribe, isInkPage, isInkPage)')
+    const frames = read('web/src/theme/reader/SheetFrames.tsx')
+    expect(frames).toContain('<InkFramed root={body} of=".rd-ayah-box" full />')
+    expect(frames).toContain('useEffect(() => watchNudge(body, SHEET_FRAMES), [body])')
+    // Sheet.tsx is read before the first screen: what it asks of «حبر» is in in-style.tsx, there already, and brings nothing with it
+    expect([...own.matchAll(/^import (?!type)[^\n]* from '([^']+)'/gm)].map((m) => m[1])).toEqual(['react'])
   })
   it('the reciter has the thin ring of «القرّاء», not the ornate one; without the switch the line folds to the one it was', () => {
     expect(read('web/src/v2/reading/NowPlaying.tsx')).toContain("{import.meta.env.VITE_ART_KIT === 'on' && !(import.meta.env.VITE_THEME_INK === 'on' && ink) ? (")
