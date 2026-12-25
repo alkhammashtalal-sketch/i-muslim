@@ -15,13 +15,16 @@ function room(grid: HTMLElement): number {
   for (const el of grid.querySelectorAll<HTMLElement>('.sc-label')) {
     const tile = el.parentElement!
     const cs = getComputedStyle(tile)
-    const wide = tile.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight)
+    // to the fraction of a pixel, as the browser lays them out: in whole ones a word a hair wider than its column passed
+    // for one that fits («вақтлари», «സമയങ്ങൾ» among all the tools on a phone of 390)
+    const wide = tile.getBoundingClientRect().width - (tile.offsetWidth - tile.clientWidth) - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight)
     if (!(wide > 0)) continue
     el.style.width = 'min-content'
     el.style.maxWidth = 'none'
     el.style.overflowWrap = 'normal'
-    // (whole pixels: one less of room, so a word half a pixel wider is not taken for one that fits)
-    if (el.offsetWidth > wide) least = Math.min(least, (wide - 1) / el.offsetWidth)
+    const word = el.getBoundingClientRect().width
+    // (a pixel less of room: a smaller size's letters are not smaller by exactly as much)
+    if (word > wide) least = Math.min(least, (wide - 1) / word)
     el.style.width = el.style.maxWidth = el.style.overflowWrap = ''
   }
   return least

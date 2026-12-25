@@ -165,12 +165,18 @@ for (const look of ['mihrab', 'sky', 'khalil'] as const)
           const labels = [...document.querySelectorAll<HTMLElement>('.sc-shortcuts.is-ringed .sc-label')].filter((el) => el.offsetWidth)
           for (const el of labels) {
             const n = el.firstChild as Text
-            // (a hyphen, a soft one and a zero-width space are where a word may be divided)
+            // (a hyphen, a soft one and a zero-width space are where a word may be divided; the hyphen Chrome draws there
+            // counts as the next letter's, on the line before it: of a letter's boxes the last is its own)
             for (const w of n.data.matchAll(/[^\s\u00AD\u200B-]+/g)) {
-              const r = document.createRange()
-              r.setStart(n, w.index)
-              r.setEnd(n, w.index + w[0].length)
-              if (new Set([...r.getClientRects()].filter((x) => x.width > 0).map((x) => Math.round(x.top))).size > 1) cut.push(w[0])
+              const lines = new Set<number>()
+              for (let i = w.index; i < w.index + w[0].length; i++) {
+                const r = document.createRange()
+                r.setStart(n, i)
+                r.setEnd(n, i + 1)
+                const own = [...r.getClientRects()].filter((x) => x.width > 0).pop()
+                if (own) lines.add(Math.round(own.top))
+              }
+              if (lines.size > 1) cut.push(w[0])
             }
           }
           const grid = document.querySelector('.sc-shortcuts.is-ringed .sc-grid')!
