@@ -11,7 +11,7 @@
 //    Android's two bars go with it (android/bars.ts). Nothing in the browser.
 //    Who speaks, and that no layer over the whole screen is left out: worker/test/clock-1225.test.ts. That it reads, on the
 //    pixels: web/e2e/clock-1225.spec.ts.
-import { useEffect, useState, type RefObject } from 'react'
+import { useEffect, useRef, useState, type RefObject } from 'react'
 import { platform } from './platform'
 import { CLOCK_LINE, safeTop } from './safe-top'
 
@@ -76,9 +76,23 @@ export function clockOver(ground: Ground, rank: Rank = OVER.page, ends: Ends = {
   }
 }
 
-/** The same for a component, while it is drawn; null says nothing. */
+/** The same for a component, while it is drawn; null says nothing. What it says may change under a layer that came after it
+ *  (the hour's light turning under a card opened from the adhkar): the word changes in its own place, never over theirs. */
 export function useClockOver(ground: Ground | null, rank: Rank = OVER.page, foot?: Ground): void {
-  useEffect(() => (ground ? clockOver(ground, rank, { foot }).drop : undefined), [ground, rank, foot])
+  const word = useRef<ReturnType<typeof clockOver> | null>(null)
+  const says = ground !== null
+  useEffect(() => {
+    if (!says) return
+    const w = (word.current = clockOver(ground!, rank, { foot }))
+    return () => {
+      word.current = null
+      w.drop()
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [says, rank])
+  useEffect(() => {
+    if (ground) word.current?.to(ground, { foot })
+  }, [ground, foot])
 }
 
 /** The same as an element that draws nothing, where a hook would speak for both of a page's two drawings (v2/in-style.tsx). */

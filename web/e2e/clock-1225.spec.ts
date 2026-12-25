@@ -241,6 +241,12 @@ for (const style of STYLES)
         await p.clock.runFor(1500)
         await p.waitForTimeout(500)
         await state(p, `after ${as}`, bad)
+        // (and moved down, where the page under the clock is the home's own: a layer that is kept once closed must have gone silent)
+        const at = await moved(p, 800)
+        if (at > 60) {
+          await p.waitForTimeout(400)
+          await state(p, `after ${as} at ${at}`, bad)
+        }
         await p.close()
       }
       expect(bad).toEqual([])
