@@ -3,9 +3,11 @@
 // in Chrome at the widths of the iPhone 13 mini and of a phone with Display Zoom (Playwright, not the simulator):
 //   words  at 200 % (src/text-size.ts --phone-scale) no word is broken inside itself where it would fit on the screen:
 //          the painted header's title big and small, the library's tiles, the reciter's name, the cards; the library's
-//          search hint whole in its field; nothing cut at the screen's edge or its card's; the cartouche's words in its
-//          clear window; the header's tag beside the back button; the small title between the bar and the soft foot;
-//          ar, en, de; every page once whole in the shots (<page>-all);
+//          search hint whole in its field, and every other field's; nothing cut at the screen's edge or its card's, nor
+//          across its height; no word past the edge of its own badge, button or chip; the cartouche's words in its clear
+//          window; the header's tag beside the back button; the small title between the bar and the soft foot; a word left
+//          to its language's hyphens only where it is at its least size; ar, en, de; every page once whole in the shots
+//          (<page>-all);
 //   rows   at the usual text a prayer's time stays beside its name, in every language;
 //   foot   the fade under the floating bar is the page's own ground, by day and by night, at rest and scrolled;
 //   head   «القرّاء» and «التنزيلات»: the painted header alone, to the screen's edges and its top, with its back button;
@@ -76,35 +78,58 @@ async function shot(page: Page, name: string) {
   await page.screenshot({ path: path.join(SHOTS, `${name}-playwright.png`), animations: 'disabled' })
 }
 
-/** The words drawn in two lines though each would fit on one line of this screen (its width less 24 a side). Not where the
- *  language's own hyphens break them (hyphens: auto), nor in a script that has no spaces. */
+/** The words drawn in two lines though each would fit on one line of this screen (its width less 24 a side), a word taken
+ *  with the marks that stand against it. Not where the language's own hyphens break them (hyphens: auto): there only when
+ *  they were left so before their least size (whole-words.ts: the text's own at the phone's usual size, 13 at least). In a
+ *  script that has no spaces: Chinese and Japanese break between any two letters by right; Thai, Lao, Khmer and Burmese
+ *  between two words, so each word of theirs is looked at. */
 const broken = (page: Page) =>
   page.evaluate(() => {
     const out: string[] = []
     const most = innerWidth - 48
+    const scale = parseFloat(getComputedStyle(document.documentElement).fontSize) / 16
+    const wordsOf = (text: string) =>
+      [...text.matchAll(/[(«„“"]*[\p{L}\p{M}\p{N}\u0640'’ʼ]+[),.;:!?،؛؟…»”"]*/gu)].flatMap((m) => {
+        if (/[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(m[0])) return []
+        if (!/[\p{Script=Thai}\p{Script=Lao}\p{Script=Khmer}\p{Script=Myanmar}]/u.test(m[0])) return [{ at: m.index, word: m[0] }]
+        return [...new Intl.Segmenter(document.documentElement.lang || undefined, { granularity: 'word' }).segment(m[0])].map((p) => ({ at: m.index + p.index, word: p.segment }))
+      })
     const range = document.createRange()
     const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT)
     for (let n = walk.nextNode(); n; n = walk.nextNode()) {
       const el = n.parentElement
-      if (!el || !n.nodeValue?.trim() || el.closest('svg, script, style, noscript, select, option, .sr-only, [aria-hidden="true"]')) continue
-      if (!el.checkVisibility({ opacityProperty: true, visibilityProperty: true } as never) || getComputedStyle(el).hyphens === 'auto') continue
-      for (const m of n.nodeValue.matchAll(/[\p{L}\p{M}\p{N}\u0640'’ʼ]+/gu)) {
-        range.setStart(n, m.index)
-        range.setEnd(n, m.index + m[0].length)
+      if (!el || !n.nodeValue?.trim() || el.closest('svg, script, style, noscript, select, option, textarea, .sr-only')) continue
+      if (!el.checkVisibility({ opacityProperty: true, visibilityProperty: true } as never)) continue
+      const st = getComputedStyle(el)
+      const size = parseFloat(st.fontSize)
+      const left = el.style.hyphens === 'auto'
+      if (st.hyphens === 'auto' && !left) continue
+      if (left) {
+        const by = el.closest<HTMLElement>('[style*="font-size"]')
+        const fitted = by?.style.fontSize ?? ''
+        by?.style.removeProperty('font-size')
+        const own = parseFloat(getComputedStyle(el).fontSize)
+        if (by) by.style.fontSize = fitted
+        if (size <= Math.min(own, Math.max(13, own / scale)) + 0.3) continue
+      }
+      for (const { at, word } of wordsOf(n.nodeValue)) {
+        range.setStart(n, at)
+        range.setEnd(n, at + word.length)
         const rects = [...range.getClientRects()].filter((r) => r.width > 0.5)
         if (rects.length < 2) continue
         const mid = rects.map((r) => r.top + r.height / 2)
         // one line in pieces (a mark in another font) is no break
         if (Math.max(...mid) - Math.min(...mid) < 0.6 * Math.min(...rects.map((r) => r.height))) continue
         const whole = rects.reduce((a, r) => a + r.width, 0)
-        if (whole <= most) out.push(`${el.tagName.toLowerCase()}.${String(el.className).split(' ')[0]} «${m[0]}» ${Math.round(whole)} px`)
+        if (whole <= most) out.push(`${el.tagName.toLowerCase()}.${String(el.className).split(' ')[0]} «${word}» ${Math.round(whole)} px at ${size}${left ? ' (left to hyphens too soon)' : ''}`)
       }
     }
     return [...new Set(out)]
   })
 
 /** The words cut across: past the screen's edge, or past a box that hides what leaves it (overflow), by more than a pixel.
- *  Not in a row that scrolls across, nor where the design ends a line with «…». */
+ *  Not in a row that scrolls across, nor where the design ends a line with «…». And a line cut through its letters by the
+ *  top or the foot of such a box (a line wholly past it is one the design leaves out). */
 const cut = (page: Page) =>
   page.evaluate(() => {
     const out: string[] = []
@@ -112,9 +137,10 @@ const cut = (page: Page) =>
     const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT)
     for (let n = walk.nextNode(); n; n = walk.nextNode()) {
       const el = n.parentElement
-      if (!el || !n.nodeValue?.trim() || el.closest('svg, script, style, noscript, select, option, textarea, .sr-only, [aria-hidden="true"]')) continue
+      if (!el || !n.nodeValue?.trim() || el.closest('svg, script, style, noscript, select, option, textarea, .sr-only')) continue
       if (!el.checkVisibility({ opacityProperty: true, visibilityProperty: true } as never)) continue
       range.selectNodeContents(n)
+      const half = 0.36 * parseFloat(getComputedStyle(el).fontSize)
       const rects = [...range.getClientRects()].filter((r) => r.width > 0.5)
       if (!rects.length) continue
       const l = Math.min(...rects.map((r) => r.left))
@@ -130,8 +156,57 @@ const cut = (page: Page) =>
           a = Math.max(a, box.left)
           b = Math.min(b, box.right)
         }
+        if (/hidden|clip/.test(st.overflowY)) {
+          const box = up.getBoundingClientRect()
+          for (const r of rects) {
+            const mid = r.top + r.height / 2
+            const [t, f] = [mid - half, mid + half]
+            if ((t < box.top - 1 && f > box.top + 1) || (f > box.bottom + 1 && t < box.bottom - 1))
+              out.push(`${el.tagName.toLowerCase()}.${String(el.className).split(' ')[0]} «${n.nodeValue.trim().slice(0, 40)}» ${Math.round(t)}–${Math.round(f)} high in ${Math.round(box.top)}–${Math.round(box.bottom)} of .${String(up.className).split(' ')[0]}`)
+          }
+        }
       }
       if (!free && (l < a - 1 || r > b + 1)) out.push(`${el.tagName.toLowerCase()}.${String(el.className).split(' ')[0]} «${n.nodeValue.trim().slice(0, 40)}» ${Math.round(l)}–${Math.round(r)} in ${Math.round(a)}–${Math.round(b)}`)
+    }
+    return [...new Set(out)]
+  })
+
+/** The words past the edge of their own small ground (a badge, a button, a chip: the nearest box round them with a colour,
+ *  a picture or a line of its own, no taller than 160 px), by their letters and by more than a pixel. */
+const spill = (page: Page) =>
+  page.evaluate(() => {
+    const out: string[] = []
+    const g = document.createElement('canvas').getContext('2d')!
+    const range = document.createRange()
+    const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT)
+    for (let n = walk.nextNode(); n; n = walk.nextNode()) {
+      const el = n.parentElement
+      if (!el || !n.nodeValue?.trim() || el.closest('svg, script, style, noscript, select, option, textarea, .sr-only, .pe-cart')) continue
+      if (!el.checkVisibility({ opacityProperty: true, visibilityProperty: true } as never)) continue
+      let own: Element | null = null
+      for (let up: Element | null = el, i = 0; up && i < 4; up = up.parentElement, i++) {
+        const st = getComputedStyle(up)
+        if (/hidden|clip|auto|scroll/.test(st.overflowX + st.overflowY)) break
+        if (st.display !== 'inline' && (st.backgroundImage !== 'none' || !/, 0\)$|transparent/.test(st.backgroundColor) || st.boxShadow !== 'none' || parseFloat(st.borderTopWidth) > 0)) {
+          own = up
+          break
+        }
+      }
+      const box = own?.getBoundingClientRect()
+      if (!box || box.height > 160) continue
+      const st = getComputedStyle(el)
+      g.font = `${st.fontWeight} ${st.fontSize} ${st.fontFamily}`
+      for (const m of n.nodeValue.matchAll(/\S+/g)) {
+        range.setStart(n, m.index)
+        range.setEnd(n, m.index + m[0].length)
+        const t = g.measureText(m[0])
+        for (const r of range.getClientRects()) {
+          if (r.width <= 0.5) continue
+          const base = r.top + (r.height * t.fontBoundingBoxAscent) / (t.fontBoundingBoxAscent + t.fontBoundingBoxDescent)
+          const past = Math.max(box.left - r.left, r.right - box.right, box.top - (base - t.actualBoundingBoxAscent), base + t.actualBoundingBoxDescent - box.bottom)
+          if (past > 1) out.push(`${el.tagName.toLowerCase()}.${String(el.className).split(' ')[0]} «${m[0]}» ${Math.round(past * 10) / 10} px past .${String(own!.className).split(' ')[0]}`)
+        }
+      }
     }
     return [...new Set(out)]
   })
@@ -197,9 +272,9 @@ async function whole(page: Page, name: string, w: number, h: number) {
   await page.waitForTimeout(200)
 }
 
-/** The hint of the library's search as it is drawn, against the room its field has for it. */
-const hint = (page: Page) =>
-  page.locator('.reader-search input').evaluate((el) => {
+/** The hint of a field as it is drawn, against the room its field has for it. */
+const hint = (page: Page, of = '.reader-search input') =>
+  page.locator(of).first().evaluate((el) => {
     const f = el as HTMLInputElement
     const ph = getComputedStyle(f, '::placeholder')
     const st = getComputedStyle(f)
@@ -242,6 +317,7 @@ for (const lang of ['ar', 'en', 'de'])
       const look = async (at: string) => {
         for (const x of await broken(page)) bad.push(`${at} broken: ${x}`)
         for (const x of await cut(page)) bad.push(`${at} cut: ${x}`)
+        for (const x of await spill(page)) bad.push(`${at} past its ground: ${x}`)
         const f = await frames(page)
         for (const c of f.carts) if (c.above < -2 || c.under < -2) bad.push(`${at} cartouche: ${JSON.stringify(c)}`)
         for (const t of f.tags) if (t.left < 0 || t.right > w || t.over) bad.push(`${at} tag: ${JSON.stringify(t)}`)
@@ -260,6 +336,11 @@ for (const lang of ['ar', 'en', 'de'])
           expect(s.size).toBeGreaterThanOrEqual(11)
           expect(s.size).toBeLessThanOrEqual(s.own)
         }
+        for (const of of ['.rd-search input[placeholder]', '.ak-composer textarea[placeholder]'])
+          if (await page.locator(of).count()) {
+            const s = await hint(page, of)
+            if (s.w > s.room + 0.5 || s.size < 11) bad.push(`${url} hint: ${JSON.stringify(s)}`)
+          }
         // the header small: its title again
         const pe = page.locator('.pe:has(.ph)').first()
         if (await pe.count()) {
@@ -328,9 +409,12 @@ for (const at of ['day', 'night'] as const)
         const on = await rows(page, clip)
         const tag = await page.addStyleTag({ content: '.polish-fade { visibility: hidden !important }' })
         const off = await rows(page, clip)
+        await shot(page, `foot-${at}-${url.replace(/\//g, '')}-${y}-bare`)
         await tag.evaluate((x) => (x as Element).remove())
-        const most = Math.max(...on.map((r, i) => apart(r, off[i])))
-        expect(most, `${url} at ${y}: the fade against the page`).toBeLessThanOrEqual(6)
+        const far = on.map((r, i) => apart(r, off[i]))
+        const most = Math.max(...far)
+        const at0 = far.indexOf(most)
+        expect.soft(most, `${url} at ${y}: the fade against the page, most at row ${at0} of ${far.length} (${[on[at0], off[at0]].map((r) => r.map((v) => v.toFixed(1)).join(' ')).join(' against ')}); rows over 4: ${far.flatMap((v, i) => (v > 4 ? [i] : [])).join(' ')}`).toBeLessThanOrEqual(6)
       }
     }
   })

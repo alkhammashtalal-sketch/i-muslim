@@ -481,11 +481,12 @@
   background: linear-gradient(90deg, #7a5418, #f3dc95 45%, #a07a2c);
   box-shadow: 1px 0 2px rgba(40, 25, 5, 0.35);
 }
-/* the plank: wood grain and a gold line */
+/* the plank: wood grain and a gold line; as tall as the plates' line at the phone's larger text (24 at the usual one) */
 .lbp-plank {
   position: relative;
   z-index: 1;
   height: 24px;
+  height: max(24px, calc(1.21875rem + 4.5px));
   background:
     repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.03) 0 3px, rgba(0, 0, 0, 0.04) 3px 7px),
     linear-gradient(180deg, #f3dc95 0, #c9a24a 1.5px, #8a5a2b 2.5px, #6b4220 40%, #4a2c13 100%);

@@ -16,6 +16,7 @@ import { IconChevronBack } from '../../../components/Icons'
 import { TimeLayer } from '../../daily/names/time-layers-lazy'
 import type { Light } from '../../home/wcard/wcard-model'
 import { reduced } from '../../motion/tokens'
+import { canvas, textInk, union, type Box } from '../../ink-centre'
 import { longestWord } from '../../longest-word'
 import { BAR, bigHeight, FOOT, SMALL, titleCentre } from './header-geometry'
 import moon from './art/moon.png'
@@ -77,7 +78,9 @@ export function PaintedHeader({ title, titleLang, pill, icon, lead, onBack, back
     // (--ph-f0 big, --ph-f1 small, each against the title's own size at that end; painted-header.css):
     //   big, no higher over the painted crescent's line than the bar's foot and the air of its own first line;
     //   small, between the bar and the header's soft foot (its last 14 px): on one line, no larger than 28 px; where one
-    //   line would ask for letters under 16.5 px, on two of 17.75 px at most, the row a little higher (--ph-ts).
+    //   line would ask for letters under 16.5 px, on two of 17.75 px at most, the row a little higher (--ph-ts). At a
+    //   larger text its drawn letters are looked at too: Amiri's tails (ي, ت) hang below the middle of their line, so where
+    //   they would lie on the soft foot, or its heads on the bar, the letters stand in the middle of the room (--ph-ti).
     const fitTitle = (over: number, safe: number) => {
       const title = el.querySelector<HTMLElement>('.ph-title')
       if (!title) return
@@ -108,7 +111,20 @@ export function PaintedHeader({ title, titleLang, pill, icon, lead, onBack, back
       title.style.whiteSpace = ''
       const one = px >= Math.min(most, 16.5)
       if (!one) within(1, Math.min(most, 17.75), 2 * 1.5 * 17.75 + 1)
+      // measured on one line it fits to half a pixel: a quarter less until it stands on one
+      else while (title.offsetHeight > 2.2 * px && px > 13) px = draw(1, px - 0.25)
       el.style.setProperty('--ph-ts', `${safe + BAR + (one ? (SMALL - BAR) / 2 - Math.max(0, px - 24) / 2 : (SMALL - BAR - FOOT) / 2)}px`)
+      el.style.removeProperty('--ph-ti')
+      const g = rem > 16.3 ? canvas() : null
+      if (!g) return
+      const top = el.getBoundingClientRect().top + safe + BAR
+      const foot = top + SMALL - BAR - FOOT
+      let ink: Box | null = null
+      for (const n of title.childNodes) {
+        const b = n.nodeType === Node.TEXT_NODE ? textInk(n as Text, g) : null
+        if (b) ink = union(ink, b)
+      }
+      if (ink && (ink.top < top + 2 || ink.bottom > foot - 2)) el.style.setProperty('--ph-ti', `${Math.round((top + foot - ink.top - ink.bottom) * 5) / 10}px`)
     }
     const onScroll = () => {
       if (!raf) raf = requestAnimationFrame(shrink)

@@ -578,7 +578,8 @@
   background: radial-gradient(circle at 50% 35%, #2d5196, #1a3361);
 }
 .nmp-ask p {
-  flex: 1 1 0;
+  /* at least a short line of words beside the button; else the button goes under them */
+  flex: 1 1 6rem;
   min-width: auto;
   max-width: calc(100% - 48px);
   overflow-wrap: break-word;
