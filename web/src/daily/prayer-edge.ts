@@ -18,10 +18,10 @@
 // not, the time is an estimate, on which there is more than one opinion: it stays as it was, to the bit, until the reviewer's
 // word (docs/SHARIA_REVIEW_QUEUE.md).
 //
-// In the south, past 48° (Ushuaia, Punta Arenas), the angle decides on every night the sun reaches it, however long its twilight,
-// and the part of the night only on the nights it does not (the coordinator's decision, 25 December 2026, 17:55: where the night has
-// its sign, the prayer is at its sign). The library takes the part wherever it leaves the shorter twilight: in the north that is how
-// it has always been, and it waits for the reviewer (the same page, question 1).
+// Past 48°, on either side of the equator, the angle decides on every night the sun reaches it, however long its twilight, and the
+// part of the night only on the nights it does not: where the night has its sign, the prayer is at its sign. The library takes the
+// part wherever it leaves the shorter twilight. In the south by the coordinator's decision (25 December 2026, 17:55); in the north by
+// the reviewer's answer to the first question of the same page: THIS BRANCH IS NOT MERGED BEFORE IT.
 import { HighLatitudeRule, PrayerTimes, type CalculationParameters, type Coordinates } from 'adhan'
 import { sunAt, sunHeight } from './sun'
 
@@ -48,14 +48,14 @@ type Key = (typeof ORDER)[number]
 
 /** The place where an angle the sun reaches decides, whatever the rule's part of the night. The Moonsighting Committee's times are its
  *  season's own minutes, on either side of the equator. */
-const byAngle = (lat: number, p: CalculationParameters) => lat < 0 && p.method !== 'MoonsightingCommittee'
+const byAngle = (p: CalculationParameters) => p.method !== 'MoonsightingCommittee'
 /** The one of the two that stands: the angle's own moment (null: the sun does not reach it), or the rule's part of the night. */
 const chosen = (k: 'fajr' | 'isha', own: number | null, part: number, angle: boolean) =>
   own === null ? part : angle ? own : k === 'fajr' ? Math.max(own, part) : Math.min(own, part)
 /** The library's times. Where the angle decides it is asked by the middle of the night, which no angle that is reached passes: a night
  *  that has its sign is the library's own, to the bit. */
 function ask(c: Coordinates, date: Date, p: CalculationParameters): PrayerTimes {
-  if (!byAngle(c.latitude, p)) return new PrayerTimes(c, date, p)
+  if (!byAngle(p)) return new PrayerTimes(c, date, p)
   const pt = new PrayerTimes(c, date, withOf(p, { highLatitudeRule: HighLatitudeRule.MiddleOfTheNight }))
   pt.calculationParameters = p
   return pt
@@ -120,7 +120,7 @@ function held(pt: PrayerTimes, at: At): PrayerTimes {
     if (own !== null && right(k, own)) continue
     // the high-latitude rule's own time, asked of the library with an angle the sun never reaches
     rule ??= new PrayerTimes(pt.coordinates, pt.date, withOf(p, { fajrAngle: 89, ishaAngle: 89 }))
-    const want = chosen(k, own, raw(rule, k), byAngle(at.lat, p))
+    const want = chosen(k, own, raw(rule, k), byAngle(p))
     if (right(k, want)) continue
     put(k, want)
     // Tehran's Maghrib is by an angle too, only where Isha comes after it
@@ -166,14 +166,14 @@ function bySun(pt: PrayerTimes, at: At, { rise, set }: { rise: number | null; se
   if (rise !== null) {
     const own = season ? null : reached(p.fajrAngle, noon - DAY / 2)
     const safe = rise - part(dawn, p.nightPortions().fajr, lib.rise - lib.fajr)
-    const fajr = chosen('fajr', own, safe, byAngle(at.lat, p))
+    const fajr = chosen('fajr', own, safe, byAngle(p))
     if (rises) put('sunrise', rise)
     if (rises || off(lib.fajr, fajr)) put('fajr', fajr)
   }
   if (set !== null) {
     const own = season ? null : reached(p.ishaAngle, noon + DAY / 2)
     const safe = set + part(night, p.nightPortions().isha, lib.isha - lib.set)
-    const isha = p.ishaInterval > 0 ? set + p.ishaInterval * MIN : chosen('isha', own, safe, byAngle(at.lat, p))
+    const isha = p.ishaInterval > 0 ? set + p.ishaInterval * MIN : chosen('isha', own, safe, byAngle(p))
     // Tehran's Maghrib is by an angle, where the sun reaches it before Isha
     const dusk = p.maghribAngle ? reached(p.maghribAngle, noon + DAY / 2) : null
     if (sets) put('maghrib', dusk !== null && dusk < isha ? dusk : set)

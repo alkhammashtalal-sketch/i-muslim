@@ -175,18 +175,14 @@ describe('the rules a method has of its own, on the first days of the sun', () =
   it('Tehran’s Maghrib is the sun four and a half degrees down', () => {
     expect(height(TOWN.Tromso, times('Tromso', '2027-01-15', 'Tehran').maghrib.getTime())).toBeCloseTo(-4.5, 1)
   })
-  it('the Isha of a sunset the library has right is looked at too: on the last day of the sun, a seventh of the night before it', () => {
-    // (the library's was thirteen minutes after that, and ten)
+  it('the Isha of a sunset the library has right is looked at too: on the last day of the sun, at its angle', () => {
     for (const [lat, lng, day] of [[78.2232, 15.6267, '2032-10-25'], [68.7986, 16.5415, '2027-12-02']] as const) {
-      const six = (k: number) => dayObject({ lat, lng }, ymd(dayOf(Date.parse(`${day}T00:00:00Z`) + k * DAY)), { method: 'MuslimWorldLeague', ramadan: false }).pt
-      const [eve, last] = [six(-1), six(0)]
-      const night = last.sunrise.getTime() - eve.maghrib.getTime()
-      expect(Math.abs(last.isha.getTime() - last.maghrib.getTime() - night / 7) / MIN, `${day} ${last.isha.toISOString()}`).toBeLessThanOrEqual(2)
+      const last = dayObject({ lat, lng }, ymd(day), { method: 'MuslimWorldLeague', ramadan: false }).pt
+      expect(height({ lat, lng }, last.isha.getTime()), `${day} ${last.isha.toISOString()}`).toBeCloseTo(-17, 1)
     }
   })
   it('an angle the sun reaches before the night’s part is over decides: Rothera, 29 June 2027, fifteen degrees', () => {
-    // by the middle of the night, given by hand; and in the app, where in the south the angle decides on every night the sun reaches it
-    // (at the same latitude north a seventh of the night is over before any method's angle)
+    // by the middle of the night, given by hand; and in the app, where past 48° the angle decides on every night the sun reaches it
     const at = { lat: -67.5678, lng: -68.1238 }
     const p = methodParams('NorthAmerica', 'shafi', at)
     p.highLatitudeRule = HighLatitudeRule.MiddleOfTheNight
@@ -196,28 +192,28 @@ describe('the rules a method has of its own, on the first days of the sun', () =
     for (const k of ['fajr', 'isha'] as const) expect(app[k].getTime(), k).toBe(t[k].getTime())
     const north = { lat: 67.5678, lng: -68.1238 }
     const winter = dayObject(north, ymd('2027-12-29'), { method: 'NorthAmerica', ramadan: false }).pt
-    const night = DAY - (winter.maghrib.getTime() - winter.sunrise.getTime())
-    for (const part of [winter.sunrise.getTime() - winter.fajr.getTime(), winter.isha.getTime() - winter.maghrib.getTime()]) expect(Math.abs(part - night / 7) / MIN).toBeLessThanOrEqual(3)
+    for (const k of ['fajr', 'isha'] as const) expect(height(north, winter[k].getTime()), k).toBeCloseTo(-15, 1)
   })
 })
 
 describe('the days without a sunset or without a sunrise: as they were', () => {
-  // the six of the app on 25 December 2026, before this change, in Greenwich's hours
+  // the six of the app on 25 December 2026, in Greenwich's hours; a winter day's Fajr and Isha at the angle of the day its times are
+  // taken from (a day without a sunrise has its dawn and its twilight)
   const WAS: [Town, string, Method, string][] = [
     ['Bodo', '2027-06-01', 'MuslimWorldLeague', '05-31T23:26 05-31T23:31 06-01T11:01 06-01T15:55 06-01T22:41 06-01T22:46'],
     ['Bodo', '2027-06-21', 'MuslimWorldLeague', '06-20T22:40 06-20T23:05 06-21T11:09 06-21T16:02 06-21T20:38 06-21T21:03'],
     ['Bodo', '2027-07-05', 'MuslimWorldLeague', '07-04T22:40 07-04T23:05 07-05T11:09 07-05T16:02 07-05T20:38 07-05T21:03'],
     ['Bodo', '2027-07-12', 'MuslimWorldLeague', '07-11T22:40 07-11T23:05 07-12T11:09 07-12T16:02 07-12T20:38 07-12T21:03'],
-    ['Tromso', '2027-01-05', 'MuslimWorldLeague', '01-05T07:03 01-05T10:16 01-05T10:55 01-05T11:00 01-05T11:33 01-05T14:46'],
-    ['Tromso', '2027-01-14', 'MuslimWorldLeague', '01-14T07:03 01-14T10:16 01-14T10:55 01-14T11:00 01-14T11:33 01-14T14:46'],
+    ['Tromso', '2027-01-05', 'MuslimWorldLeague', '01-05T05:13 01-05T10:16 01-05T10:55 01-05T11:00 01-05T11:33 01-05T16:24'],
+    ['Tromso', '2027-01-14', 'MuslimWorldLeague', '01-14T05:13 01-14T10:16 01-14T10:55 01-14T11:00 01-14T11:33 01-14T16:24'],
     ['Tromso', '2027-06-20', 'UmmAlQura', '06-19T23:15 06-19T23:21 06-20T10:41 06-20T15:29 06-20T22:15 06-20T23:45'],
-    ['Tromso', '2027-11-28', 'MuslimWorldLeague', '11-28T06:36 11-28T09:53 11-28T10:32 11-28T10:37 11-28T11:09 11-28T14:26'],
+    ['Tromso', '2027-11-28', 'MuslimWorldLeague', '11-28T04:49 11-28T09:53 11-28T10:32 11-28T10:37 11-28T11:09 11-28T16:01'],
     ['Tromso', '2027-12-21', 'MoonsightingCommittee', '12-21T08:02 12-21T09:53 12-21T10:36 12-21T10:37 12-21T11:12 12-21T12:56'],
-    ['Longyearbyen', '2027-02-08', 'MuslimWorldLeague', '02-08T07:10 02-08T10:17 02-08T11:13 02-08T11:20 02-08T12:08 02-08T15:15'],
-    ['Longyearbyen', '2027-02-15', 'MuslimWorldLeague', '02-15T07:10 02-15T10:17 02-15T11:13 02-15T11:20 02-15T12:08 02-15T15:15'],
-    ['Longyearbyen', '2027-02-15', 'UmmAlQura', '02-15T07:10 02-15T10:17 02-15T11:12 02-15T11:20 02-15T12:08 02-15T14:08'],
+    ['Longyearbyen', '2027-02-08', 'MuslimWorldLeague', '02-08T03:14 02-08T10:17 02-08T11:13 02-08T11:20 02-08T12:08 02-08T18:53'],
+    ['Longyearbyen', '2027-02-15', 'MuslimWorldLeague', '02-15T03:14 02-15T10:17 02-15T11:13 02-15T11:20 02-15T12:08 02-15T18:53'],
+    ['Longyearbyen', '2027-02-15', 'UmmAlQura', '02-15T03:02 02-15T10:17 02-15T11:12 02-15T11:20 02-15T12:08 02-15T14:08'],
     ['Longyearbyen', '2027-06-01', 'Turkey', '05-31T23:58 06-01T00:06 06-01T11:02 06-01T15:02 06-01T22:08 06-01T22:16'],
-    ['Longyearbyen', '2027-12-01', 'MuslimWorldLeague', '12-01T06:21 12-01T09:31 12-01T10:43 12-01T10:45 12-01T11:50 12-01T15:00'],
+    ['Longyearbyen', '2027-12-01', 'MuslimWorldLeague', '12-01T02:34 12-01T09:31 12-01T10:43 12-01T10:45 12-01T11:50 12-01T18:23'],
     ['Utqiagvik', '2027-07-20', 'NorthAmerica', '07-20T10:59 07-20T11:31 07-20T22:34 07-21T03:14 07-21T07:38 07-21T08:10'],
   ]
   it.each(WAS)('%s, %s, %s', (town, day, method, six) => {
