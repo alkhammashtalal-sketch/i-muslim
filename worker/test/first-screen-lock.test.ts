@@ -31,7 +31,7 @@ const LOCK = JSON.parse(fs.readFileSync(path.join(WEB, 'e2e/first-screen-lock.js
   'welcome-cloud-140'?: { approval: string; ruling: string; approvedBy: string; note: string; relay: string[]; date: string; words: { date: string; words: string }[]; reason: string; from: string; files: Record<string, string>; previous: Record<string, string>; launch: { file: string; sha256: string; previous: string; made: string }; rendered: string; kept: string }
   'welcome-label-140'?: { approval: string; approvedBy: string; relay: string[]; date: string; reason: string; from: string; files: Record<string, string>; previous: Record<string, string>; rendered: string; kept: string }
   'welcome-flower-140'?: { approval: string; approvedBy: string; note: string; relay: string[]; date: string; words: { date: string; words: string }[]; reason: string; from: string; files: Record<string, string>; launch: { prepared: Record<'@3x' | '@2x', string>; made: string; shipped: string }; rendered: string; kept: string }
-  'welcome-island-140'?: { approval: string; approvedBy: string; note: string; relay: string[]; date: string; words: { date: string; words: string }[]; reason: string; from: string; files: Record<string, string>; diff: Record<string, { changed: number; total: number; where?: string } | string>; launch: { file: string; sha256: string; file2x: string; sha256_2x: string; edge: string; previous: string; made: string; shipped: string; isle: string; jump: string }; rendered: string; kept: string }
+  'welcome-island-140'?: { approval: string; approvedBy: string; note: string; relay: string[]; date: string; words: { date: string; words: string }[]; reason: string; from: string; files: Record<string, string>; label: { approval: string; approvedBy: string; date: string; size: number; words: string }; diff: Record<string, { changed: number; total: number; where?: string } | string>; launch: { file: string; sha256: string; file2x: string; sha256_2x: string; edge: string; previous: string; made: string; shipped: string; isle: string; jump: string }; rendered: string; kept: string }
 }
 /** The references a later approval line took again: their hashes are that line's, not home-1.3's. */
 const LATER = new Set([...Object.keys(LOCK['merge32-1.3.1']?.files ?? {}), ...Object.keys(LOCK.add254?.files ?? {})])
@@ -396,6 +396,10 @@ describe('the first screens are locked to their approved references', () => {
     expect(a.launch.previous).toBe(LOCK['welcome-cloud-140']!.launch.sha256)
     expect(a.launch.shipped).toMatch(/^Yes/)
     expect(a.launch.jump).toMatch(/is 0,0 on the 17 Pro Max/)
+    // «سورة الرعد» at the size it has in the model he chose, and in the code
+    expect([a.label.size, a.label.approvedBy]).toEqual([27, 'w1-coordinator'])
+    expect(a.label.words).toMatch(/نموذج الخيار \(أ\) الذي اختاره طلال/)
+    expect(fs.readFileSync(path.join(WEB, 'src/v2/welcome/cloud.ts'), 'utf8')).toMatch(/LABEL_SIZE = 27 \/ 3\b/)
     // nothing else changed: the language picker, «يومك» and the garden's welcome as the lines before left them
     expect(LOCK.files['language-16promax-mobile-darwin.png']).toBe('01729acc7568427f39c475f57b261083102f02e08cead77e3f8bd60bfa9abf7d')
     expect(LOCK.files['language-se-mobile-darwin.png']).toBe('a3e980ebd995d220f88a2405fd0d63d95cdd82eb7049f1e5c5e5bafc18eb8c87')

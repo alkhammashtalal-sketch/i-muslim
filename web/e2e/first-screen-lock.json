@@ -519,6 +519,13 @@
       "jump": "Simulator, a clean install in Arabic, screenshots as fast as simctl takes them (after-island/jump/): the last launch frame against the welcome settled, the best shift of the cloud, the ring and the trees found by search over ±6 px is 0,0 on the 17 Pro Max (iOS 26.3) and the SE (iOS 18.1): no jump. What differs is what the launch image leaves out (the sky and frame, the language, the label, «ابدأ») and the ayah's text, which desktop WebKit draws heavier than the phone (as in B7's and B8's images); on the SE the painting's resampling too (mean 4 of 255)."
     },
     "rendered": "build:native (flower, the default) of welcome-island-140 after the merge of ramadan-148 (25f8d2349), vite preview --mode native, CSP in force: npx playwright test e2e/v2-0072-first-screen-lock.spec.ts --project mobile --workers=1 (Chrome), 15 passed, 21 Dec 2026; then --update-snapshots=all to count the pixels, every reference put back.",
-    "kept": "The language picker and every «يومك» reference (today-*, today-cards-*, today-mihrab-*) keep their hashes and pass unchanged; the garden's welcome references (welcome-16promax, welcome-se) stay as welcome-label-140 left them."
+    "kept": "The language picker and every «يومك» reference (today-*, today-cards-*, today-mihrab-*) keep their hashes and pass unchanged; the garden's welcome references (welcome-16promax, welcome-se) stay as welcome-label-140 left them.",
+    "label": {
+      "approval": "المنسّق 25 ديس، جوابًا عن welcome-island.md البند 2",
+      "approvedBy": "w1-coordinator",
+      "date": "2026-12-25",
+      "size": 27,
+      "words": "«سورة الرعد» بحجم 27 من نقاط اللوحة هو الحجم الذي في نموذج الخيار (أ) الذي اختاره طلال («هذا»، 15 ديس 10:48): لا بكسل واحد مختلف بينه وبين الفرع (review-welcome-island-140.md البند 8). فهو معتمد باختياره."
+    }
   }
 }
