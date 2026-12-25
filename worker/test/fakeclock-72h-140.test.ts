@@ -2013,8 +2013,30 @@ function invariants(w: World, r: Result): Result['invariants'] {
     inv['8 iOS 18: no floor prayer out for a suhoor, no suhoor out for a goal'] = {
       checked: c8,
       fails: i8,
-      note: lastB ? `last plan: ${lastB.base.length} candidates → ${lastB.out.base.length} settings + ${lastB.out.goals.length} goals; floor-day prayers among the candidates ${lastB.base.filter((a: O) => (FIVE as readonly string[]).includes(a.kind) && a.at <= lastB.now + 7 * 24 * HOUR).length} of ${5 * 7} (bells.ts planAlerts keeps the 64 nearest of everything before the budget: with the iqama, the pre-alert and the adhkar on, the 7 floor days cannot all be candidates)` : undefined,
+      note: lastB ? `last plan: ${lastB.base.length} candidates → ${lastB.out.base.length} settings + ${lastB.out.goals.length} goals; floor-day prayers among the candidates ${lastB.base.filter((a: O) => (FIVE as readonly string[]).includes(a.kind) && a.at <= lastB.now + 7 * 24 * HOUR).length} of ${5 * 7}` : undefined,
     }
+    // Note N3 of run 1, now a check (prayers-first-1225): with everything on, every prayer of the seven days ahead is in
+    // the plan handed to the phone, whatever the iqama, the pre-alert, the adhkar, the reminders and the goals ask for.
+    const i8b: string[] = []
+    let c8b = 0
+    for (const b of recs) {
+      const place = w.placeIn(b.now)
+      if (!place || !b.base.length || w.page.push.loadPushPrefs().bells.length < 5) continue
+      c8b++
+      const inPlan = b.out.base.filter((a: O) => (FIVE as readonly string[]).includes(a.kind)).map((a: O) => a.at as number)
+      const pp = w.page.store.loadPrayerPrefs(place)
+      const out: string[] = []
+      for (let k = 0; k <= 7; k++) {
+        const [y, m, d] = ymdOf(b.now + k * 24 * HOUR).split('-').map(Number)
+        const t = w.page.prayer.dayTimes(place, { y, m, d }, { method: pp.method, asr: pp.asr, adjust: pp.adjust }) as unknown as Record<string, Date>
+        for (const p of FIVE) {
+          const x = t[p].getTime()
+          if (x > b.now + 5000 && x <= b.now + 7 * 24 * HOUR && !inPlan.some((y2: number) => Math.abs(y2 - x) < MIN)) out.push(`${p} ${stamp(x)}`)
+        }
+      }
+      if (out.length) i8b.push(`${stamp(b.now)}: ${out.length} prayer(s) of the seven days not in the plan (${out.slice(0, 4).join(', ')})`)
+    }
+    inv['8b iOS 18, everything on: every prayer of the seven days in the plan'] = { checked: c8b, fails: i8b }
   }
   // the defaults' 7 days (6–10): iOS's 64 always hold 7 whole days of the five prayers, with the default set
   if (w.ios && w.sc.live) {

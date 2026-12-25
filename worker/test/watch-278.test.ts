@@ -85,12 +85,26 @@ const ALL_ON = {
   asr: 'shafi' as const,
 }
 type ToNotification = typeof toNotification
+/** The nearest 64 of everything, as planAlerts chose them when the base was taken (since prayers-first-1225 the prayers
+ *  of seven days come first): each kind planned by itself, together in time order. So the check below stays the base's
+ *  own, byte for byte, about what a notification says and not about which are chosen. */
+function nearest64(input: Parameters<typeof planAlerts>[0]) {
+  const none = { ...input, bells: [], ward: false, adhkar: undefined, pre: undefined, iqama: undefined }
+  const parts = [
+    ...input.bells.map((k) => ({ ...none, bells: [k] })),
+    { ...none, ward: input.ward },
+    { ...none, adhkar: input.adhkar },
+    { ...none, pre: input.pre },
+    { ...none, iqama: input.iqama },
+  ]
+  return parts.flatMap((p) => planAlerts(p)).sort((a, b) => a.at - b.at || a.id - b.id).slice(0, 64)
+}
 /** Every notification of a full plan, as the plugin is handed them: the base of the byte-for-byte check. */
 function notificationFixture(to: ToNotification) {
   const out: Record<string, unknown[]> = {}
   for (const os of ['android', 'ios'] as const)
     for (const lang of ['ar', 'en', 'ur']) {
-      const plan = planAlerts({ ...ALL_ON, place: RIYADH, lang, now: new Date('2026-12-10T00:30:00Z') })
+      const plan = nearest64({ ...ALL_ON, place: RIYADH, lang, now: new Date('2026-12-10T00:30:00Z') })
       const sound = { choice: 'calm' as const, ready: {} }
       const ts = { on: true, setting: 'enabled' as const }
       out[`${os}-${lang}`] = plan.map((a) => to(a, os === 'android', os, sound, ts, lang, RIYADH.timeZone))

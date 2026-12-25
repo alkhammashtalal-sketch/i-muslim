@@ -312,6 +312,9 @@ describe('on: every row of SettingsSheet is in the premium page', () => {
     expect(css.filter((l) => l.includes('{'))).toEqual(['+.al-select {', '+.al-report textarea {'])
     // WorldSettings.tsx differs by one class alone: its list drawn as the app's own, not the browser's (visible-1224)
     expect(execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/anylang/WorldSettings.tsx'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[+-](?![+-])/.test(l)).map((l) => l.slice(1).replace(' al-select', ''))).toEqual(Array(2).fill('        <select className="v2-set-value" value={content} onChange={(e) => onSupport(e.target.value)} data-testid="anylang-support">'))
+    // DraftMtNote.tsx: its style line alone, 12.8 px to 13.1 in the language picker (gate-rest-1225)
+    const note = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/anylang/DraftMtNote.tsx'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[+-](?![+-])\s*(?!\/\/)\S/.test(l))
+    expect(note.map((l) => l.slice(0, 19))).toEqual(['-  const style = Tag', '+  const style = { f'].map((l) => l.slice(0, 19)))
     // HadithBox.tsx differs by the rule of the incomplete hadiths alone (24 December 2026, incomplete-hadiths-140.test.ts):
     // one line replaced (the explanation open from the start for such a hadith), the rest its own component and import
     const box = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/v2/answer/HadithBox.tsx'], { cwd: ROOT, encoding: 'utf8' }).split('\n')
