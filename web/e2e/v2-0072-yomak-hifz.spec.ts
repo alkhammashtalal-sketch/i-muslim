@@ -106,6 +106,9 @@ const PLAN = {
 }
 const CARD = (due: string) => ({ due, stability: 3, difficulty: 5, elapsed_days: 1, scheduled_days: 1, learning_steps: 0, reps: 2, lapses: 0, state: 2, last_review: '2026-11-10T05:00:00.000Z' })
 const CARDS = { 'imuslim.hifz.j29.v1': { v: 1, cards: { '562': CARD('2026-11-11T03:00:00.000Z'), '563': CARD('2026-11-11T04:00:00.000Z') } } }
+/** The Fatihah's page memorised: its seven ayat are among the repository's samples, so the self-test finds them everywhere
+ *  (Al-Mulk's are in data/processed alone, outside git). */
+const FATIHAH = { 'imuslim.hifz.j01.v1': { v: 1, cards: { '1': CARD('2026-11-11T03:00:00.000Z') } } }
 
 for (const [lang, width] of COMBOS)
   test.describe(`${lang} at ${width}`, () => {
@@ -254,12 +257,25 @@ for (const [lang, width] of COMBOS)
     })
 
     test('T: the self-test: an ayah from a memorised page, the next shown on a tap, rated by the reader; nothing counted', async ({ page }) => {
-      await setup(page, { seed: { 'muslim.wird.v1': PLAN, ...CARDS } })
+      await setup(page, { seed: { 'muslim.wird.v1': PLAN, ...FATIHAH } })
+      // The ayah is picked at random; not the page's last here, whose next opens page 2, which the samples do not have.
+      await page.addInitScript(() => {
+        const random = Math.random
+        Math.random = () => random() * 0.85
+      })
+      const asked: string[] = []
+      page.on('request', (r) => {
+        const m = new URL(r.url()).pathname.match(/^\/api\/passage\/(quran:1:\d)$/)
+        if (m) asked.push(m[1])
+      })
       await go(page, lang, width, '/today/selftest')
       await expect(page.getByTestId('self-test')).toBeVisible({ timeout: 15000 })
       await expect(page.locator('.wd-ayah').first()).toBeVisible()
       await page.getByTestId('show-next').click()
       await expect(page.locator('.wd-ayah')).toHaveCount(2)
+      // the second is the ayah after the first, each in its row's own words
+      expect(asked).toEqual([asked[0], `quran:1:${Number(asked[0].split(':')[2]) + 1}`])
+      expect(await page.locator('.wd-ayah').allTextContents()).toEqual(asked.map((id) => QURAN.get(id)!.text))
       await shot(page, 'T', lang, width)
       await page.getByTestId('needs-review').click()
       await expect(page.locator('[role="status"]')).toBeVisible()

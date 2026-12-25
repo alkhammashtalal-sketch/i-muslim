@@ -9,9 +9,10 @@
 // switch is on in neither set, so no spec is ever left out of both (worker/test/release-flags-1224.test.ts). When a
 // switch goes on for the store, its specs join the store's run by themselves.
 // data: the run's specs that skip themselves whole for want of files outside git (data/processed above all; GitHub never
-// has them): green there says nothing about them, so the gate names them and the Mac runs them. data-part: the specs where
-// only some of the tests, or one line of a test, are left to the Mac: for want of those files, of the native build (its
-// copy of the texts, its CSP), or of the Mac's own font engine (the ink is measured there: Linux draws it 1.5–2 px off).
+// has them) or of WebKit, the iPhone's engine (the gate installs Chrome alone): green there says nothing about them, so
+// the gate names them and the Mac runs them. data-part: the specs where only some of the tests, or one line of a test,
+// are left to the Mac: for want of those files, of WebKit, of the native build (its copy of the texts, its CSP), or of
+// the Mac's own font engine (the ink is measured there: Linux draws it 1.5–2 px off).
 // shard: Playwright's arguments for job i of n (shardOf).
 // GATE_ONLY=«e2e/a.spec.ts e2e/b.spec.ts»: the lists hold these alone; a name that is no spec
 // here, or one of the other run's, is refused, so a run of named specs is never green for having run nothing.
@@ -44,14 +45,16 @@ export function setsOf(file) {
 }
 
 /** True where the whole file is skipped for want of files that are not in git: data/processed, the page fonts and layers
- *  built from data/raw, or the native build. A test.skip at the top of the file on what it looked for. */
+ *  built from data/raw, the native build, or Playwright's WebKit. A test.skip at the top of the file on what it looked
+ *  for. */
 export const needsData = (file) => /^test\.skip\(\s*(?:!HAVE\w*|!HAS_\w+|!HERE\b|!have|!here|!fontsHere|!fs\.existsSync\()/m.test(fs.readFileSync(path.join(WEB, 'e2e', file), 'utf8'))
 
-/** True where some of a file's tests, not the whole of it, skip themselves for that reason: the skip stands in the test.
- *  And where the skip, or the line, is the ink's, measured with the Mac's font engine alone (process.platform). */
+/** True where some of a file's tests, not the whole of it, skip themselves for that reason: the skip stands in the test
+ *  (`!baseURL ||` is WEBKIT_BASE_URL's, the https server WebKit is shown). And where the skip, or the line, is the ink's,
+ *  measured with the Mac's font engine alone (process.platform). */
 export const needsDataPart = (file) =>
   !needsData(file) &&
-  /^[ \t]+(?:test\.skip\(\s*(?:!HAVE\w*|!HAS_\w+|!HERE\b|!have|!here|!fontsHere|!IP_HERE|!\(await isNativeBuild\(|!\/http-equiv=|!fs\.existsSync\((?!webkit\b)|process\.platform === 'linux')|if \(process\.platform !== 'linux'\) expect\()/m.test(
+  /^[ \t]+(?:test\.skip\(\s*(?:!HAVE\w*|!HAS_\w+|!HERE\b|!have|!here|!fontsHere|!IP_HERE|!\(await isNativeBuild\(|!\/http-equiv=|!fs\.existsSync\(|!baseURL \|\||process\.platform === 'linux')|if \(process\.platform !== 'linux'\) expect\()/m.test(
     fs.readFileSync(path.join(WEB, 'e2e', file), 'utf8'),
   )
 

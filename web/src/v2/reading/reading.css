@@ -1121,6 +1121,6 @@ dialog.sheet .text-link {
   margin: 12px 0 4px;
 }
 .rd-qf p[dir='rtl'] {
-  font-family: 'Amiri', var(--font-ar, serif);
+  font-family: var(--font-text);
   text-align: right;
 }

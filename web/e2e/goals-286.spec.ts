@@ -56,14 +56,24 @@ async function asIosApp(page: Page, lang: string, goals: unknown[] = []) {
           requestPermissions: () => ({ display: 'granted' }),
           getPending: () => ({ notifications: [] }),
           cancel: () => ({}),
-          schedule: (o) => {
-            // what reaches the system, for the test to read
-            const n = (o as { notifications: { id: number; title: string; body: string; extra?: { kind?: string } }[] }).notifications
-            const w = window as unknown as { __scheduled?: unknown[] }
-            w.__scheduled = [...(w.__scheduled ?? []), ...n.map((x) => ({ title: x.title, body: x.body, kind: x.extra?.kind }))]
-            return { notifications: n.map((x) => ({ id: x.id })) }
+          schedule: () => {
+            throw new Error('the iPhone hands its plan to AlertPlan, never to the plugin')
           },
           checkExactNotificationSetting: () => ({ exact_alarm: 'granted' }),
+        },
+        // The iPhone's plan (alert-plan-ios.ts, AlertPlan.swift; b76322bcd, Talal 7 Dec): the whole set in one apply, in
+        // place of the one before. Refused as AlertPlan.swift's `wanted` refuses: no whole, non-negative id or no numeric
+        // extra.at. What reaches the system is kept for the test to read.
+        AlertPlan: {
+          apply: (o) => {
+            const ns = (o as { notifications: { id?: unknown; title: string; body: string; extra?: { at?: unknown; kind?: string } }[] }).notifications
+            const ok = ns.filter((n) => Number.isInteger(n.id) && (n.id as number) >= 0 && Number.isFinite(n.extra?.at))
+            if (ok.length !== ns.length) throw new Error(`AlertPlan would refuse ${ns.length - ok.length}`)
+            ;(window as unknown as { __scheduled?: unknown[] }).__scheduled = ns.map((x) => ({ title: x.title, body: x.body, kind: x.extra?.kind }))
+            return { added: ok.length, removed: 0, kept: 0, dropped: 0, migrated: 0, silenced: 0, refused: 0 }
+          },
+          log: () => ({ text: '', count: 0 }),
+          late: () => ({ count: 0, maxSec: 0 }),
         },
         WidgetBridge: { read: () => ({ json: null }), write: () => ({}) },
       }
@@ -227,11 +237,15 @@ for (const lang of ['ar', 'en', 'ur', 'fr'] as const) {
     const remind = row.getByTestId('goal-remind')
     await expect(remind).toContainText('·')
     const d = await measure(page, `${lang} list`, [['remind', remind, 'both']])
-    // the alerts handed to the system: the name the person wrote above, the details as the body
-    await page.waitForFunction(() => ((window as unknown as { __scheduled?: { kind?: string }[] }).__scheduled ?? []).some((x) => x.kind === 'goal'), null, { timeout: 5000 })
-    const sent = await page.evaluate(() => ((window as unknown as { __scheduled: { title: string; body: string; kind?: string }[] }).__scheduled).filter((x) => x.kind === 'goal'))
-    expect(sent.length).toBeGreaterThan(0)
-    for (const x of sent) expect(x).toMatchObject({ title: w.alert, body: w.note })
+    // the alerts handed to the system in the plan's last set: the name the person wrote above, the details as the body
+    await expect
+      .poll(() =>
+        page.evaluate(() => {
+          const sent = ((window as unknown as { __scheduled?: { title: string; body: string; kind?: string }[] }).__scheduled ?? []).filter((x) => x.kind === 'goal')
+          return [...new Set(sent.map((x) => `${x.title} | ${x.body}`))]
+        }),
+      )
+      .toEqual([`${w.alert} | ${w.note}`])
     const all = [...a.bad, ...b.bad, ...c.bad, ...d.bad]
     expect(a.n + b.n + c.n + d.n).toBeGreaterThan(8)
     expect(all, `${lang}: off the middle by their ink`).toEqual([])
