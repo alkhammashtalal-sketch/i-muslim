@@ -12,6 +12,10 @@
 //   i18n/<code>.json    «app»: the app's own words for what the site shows (adhan-strings.ts, muezzins.ts, the card
 //                       design names of strings.ts styleName, «مظهر يومك», «صمّم صفحتك», the qudsi card's title), and
 //                       the site's new texts of add277 (site/src/strings-277.json), merged in.
+//   film/<code>.vtt     the film's subtitles in the 32 languages (site/src/film-captions.json), and its texts merged into
+//                       i18n/ (site/src/strings-film.json). The film itself says where the app is found, so there are two
+//                       cuts of it, and the Play Store's switch picks one: «today» (App Store and the web, the Play Store
+//                       soon) while playStoreUrl is null, «play» (all three) once it is set.
 //   app.js              its inline Arabic and English copy, from i18n/ar.json and i18n/en.json.
 //   index.html, <code>/index.html   the home page in each of the 32 languages from site/src/home.html: its title,
 //                       description, preview (og:*, img/og/<code>.jpg), hreflang, the fonts it needs first, the
@@ -78,18 +82,28 @@ export async function build() {
   const F = await appFacts()
   const cfg = json('site/src/site-config.json')
   const S = json('site/src/strings-277.json')
+  const SF = json('site/src/strings-film.json')
+  const CAP = json('site/src/film-captions.json')
   const files = {}
   // audio: the clips, byte for byte
   const clip = (p) => '/audio/' + path.basename(p)
   for (const m of F.muezzins)
     for (const k of ['opening', 'fajr']) for (const p of m[k].paths) files['audio/' + path.basename(p)] = fs.readFileSync(path.join(ROOT, 'web/public', p))
   const has = (f) => fs.existsSync(path.join(PUBLIC, f))
+  const cut = cfg.playStoreUrl ? 'play' : 'today'
+  for (const q of ['720', '1080'])
+    if (!has(`film/muslim-${cut}-${q}.mp4`)) throw new Error(`site/public/film/muslim-${cut}-${q}.mp4 is missing: with the Play Store ${cfg.playStoreUrl ? 'open the site shows the cut that names it' : 'closed the site shows the cut that says «soon»'}. Both cuts of the film are kept in relay/assets/film/ on Talal's Mac; put the two files in site/public/film/ and remove the other cut's.`)
   const facts = {
     langs: F.langs,
     books: F.books,
     designs: F.designs,
     muezzins: F.muezzins.map((m) => ({ key: m.key, mosque: m.mosque, opening: m.opening.paths.map(clip), fajr: m.fajr.paths.map(clip) })),
     play: cfg.playStoreUrl || null,
+    film: {
+      dur: 95.8,
+      lo: { u: `/film/muslim-${cut}-720.mp4`, t: 'video/mp4; codecs="avc1.64001f,mp4a.40.2"' },
+      hi: { u: `/film/muslim-${cut}-1080.mp4`, t: 'video/mp4; codecs="avc1.640032,mp4a.40.2"' },
+    },
     cards2x: F.designs.every((d) => [1, 2, 3].every((n) => has(`img/cards/${d}-${n}@2x.webp`))),
     thumbs: F.designs.every((d) => [1, 2, 3].every((n) => has(`img/cards/t/${d}-${n}.webp`))),
   }
@@ -104,8 +118,20 @@ export async function build() {
     let d = json(f)
     d = merge(d, { app: F.words[code] ?? F.words.en })
     if (S[code]) d = merge(d, S[code])
+    if (SF[code]) d = merge(d, SF[code])
     T[code] = d
     files[f.replace('site/public/', '')] = JSON.stringify(d)
+  }
+  // film/<code>.vtt: the subtitles, on the times of the film's voice; the hadith in its published words with its source
+  const at = (x) => `${String(Math.floor(x / 60)).padStart(2, '0')}:${(x % 60).toFixed(3).padStart(6, '0')}`
+  for (const code of F.langs) {
+    const cues = CAP.cues[code].split('|')
+    const name = String(T[code].title).split(' · ')[0]
+    if (cues.length !== CAP.times.length) throw new Error(`film-captions.json: ${code} has ${cues.length} lines, not ${CAP.times.length}`)
+    const [words, src] = CAP.hadith[code]
+    files[`film/${code}.vtt`] =
+      'WEBVTT\n\n' +
+      cues.map((c, i) => `${at(CAP.times[i][0])} --> ${at(CAP.times[i][1])}\n${c === '@' ? `${words}\n${src}${code === 'ar' ? '' : ' · HadeethEnc.com'}` : c.replaceAll('{n}', name)}\n`).join('\n')
   }
   // app.js: the inline copy
   const js = read('site/public/app.js')
