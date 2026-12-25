@@ -218,11 +218,9 @@ test('every link inside the site leads to a page; the App Store and the Play Sto
       const href = (await a.getAttribute('href'))!
       if (!href.startsWith(origin)) expect(await a.getAttribute('rel'), href).toContain('noreferrer')
     }
-    // Add-on 0072-add61 §3 and add-on 0072-add81 §2.2: on the two home pages the App Store button shows, with
-    // «افتح على الويب», and the Play Store shows disabled, with no link, «قيد الاختبار», until Android is published. The
-    // other pages carry no store button.
+    // Add-on 0072-add61 §3 and the update of 20 Dec: on the two home pages the App Store, the Play Store and «افتحه على
+    // الويب» are links. The other pages carry no store button.
     if (HOME(p.path)) {
-      // the tour page's own: App Store a link, «افتحه على الويب», the Play Store a disabled pill «قيد الاختبار»
       await expect(page.locator('a.store[href="https://apps.apple.com/app/id6822315551"]')).toBeVisible()
       await expect(page.locator('a.store[data-web]')).toBeVisible()
       // the Play Store beside it, a link (20 Dec): no «قيد الاختبار» mark, no disabled pill
@@ -246,7 +244,7 @@ test('/get and /app, the links of every QR code: a page for every device, and as
       'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0 Safari/537.36': null,
     }
     for (const [userAgent, store] of Object.entries(stores)) {
-      const ctx = await browser.newContext({ userAgent, baseURL })
+      const ctx = await browser.newContext({ userAgent, baseURL, locale: 'ar-SA' })
       const page = await ctx.newPage()
       const left: string[] = []
       await page.route(/^https:\/\/(play\.google\.com|apps\.apple\.com)\//, (r) => { left.push(r.request().url()); return r.fulfill({ status: 200, contentType: 'text/html', body: '<title>store</title>' }) })
@@ -259,6 +257,13 @@ test('/get and /app, the links of every QR code: a page for every device, and as
       }
       await ctx.close()
     }
+    // the same computer in Turkish: the home, which opens in its language with both stores on it, as /get did before 20 Dec
+    const ctx = await browser.newContext({ userAgent: Object.keys(stores)[2], baseURL, locale: 'tr-TR' })
+    const page = await ctx.newPage()
+    await page.goto(path)
+    await expect(page.locator('html')).toHaveAttribute('lang', 'tr')
+    await expect(page.locator('a.store[href^="https://play.google.com/"]')).toBeVisible()
+    await ctx.close()
   }
 })
 

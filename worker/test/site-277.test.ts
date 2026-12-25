@@ -10,7 +10,9 @@ import { STYLES } from '../../web/src/v2/cards/model'
 import { MUEZZINS } from '../../web/src/native/adhan-prefs'
 import { SUHOOR_TEXT } from '../../web/src/native/suhoor-strings'
 // @ts-expect-error a plain ES module without types
-import { build, SITE } from '../../site/scripts/site-build.mjs'
+import { askLine, build, SITE } from '../../site/scripts/site-build.mjs'
+// @ts-expect-error a plain ES module without types
+import { languagesPages } from '../../site/scripts/languages-page.mjs'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const PUBLIC = path.join(ROOT, 'site/public')
@@ -22,6 +24,13 @@ describe('site-build (add-on 0072-add277 §1.6, ج11, ج12)', async () => {
   it('every file it writes is on disk as it writes it (run `node site/scripts/site-build.mjs` after a change)', () => {
     const stale = Object.entries(files).filter(([f, b]) => !fs.existsSync(path.join(PUBLIC, f)) || sha(fs.readFileSync(path.join(PUBLIC, f))) !== sha(Buffer.isBuffer(b) ? b : Buffer.from(b)))
     expect(stale.map(([f]) => f)).toEqual([])
+  })
+
+  it('the languages page lists the app’s own languages (run `node site/scripts/languages-page.mjs` after shared/world-langs.json changes)', () => {
+    const pages = languagesPages() as Record<string, string>
+    for (const [f, html] of Object.entries(pages)) expect(fs.readFileSync(path.join(PUBLIC, f), 'utf8') === html, f).toBe(true)
+    const listed = (JSON.parse(fs.readFileSync(path.join(ROOT, 'shared/world-langs.json'), 'utf8')) as { langs: { code: string; listed?: boolean }[] }).langs.filter((l) => l.listed && l.code !== 'ar')
+    expect(pages['en/languages.html'].match(/<span class="lg-code">/g)).toHaveLength(listed.length)
   })
 
   it('the numbers are the app’s: 32 languages, the library’s books, 23 designs in the picker’s order, the approved muezzins', () => {
@@ -68,6 +77,16 @@ describe('site-build (add-on 0072-add277 §1.6, ج11, ج12)', async () => {
     }
     // the adhan's words stay Arabic in every language, never translated
     for (const l of codes) expect(JSON.stringify(S[l].steps.muezzins), l).toContain('الصلاة خير من النوم')
+  })
+
+  it('a name the site’s Arabic or English puts in quotes is one the app shows (the default look has been «الافتراضي» since 16 December)', () => {
+    const src = path.join(ROOT, 'web/src')
+    const app = fs.readdirSync(src, { recursive: true, encoding: 'utf8' }).filter((f) => /strings[\w-]*\.ts$|^i18n\/(ar|en)\.ts$/.test(f))
+      .map((f) => fs.readFileSync(path.join(src, f), 'utf8').replace(/\/\*[\s\S]*?\*\/|(^|\s)\/\/ .*$/gm, '')).join('\n')
+    const site = JSON.parse(fs.readFileSync(path.join(ROOT, 'site/src/strings-277.json'), 'utf8'))
+    const quoted = ['ar', 'en'].flatMap((l) => [...JSON.stringify(site[l]).matchAll(/«([^»{}]+)»|“([^”{}]+)”/g)].map((m) => (m[1] ?? m[2]).replace(/[\u2066-\u2069]/g, '')))
+    expect(quoted).toContain('منبّه السحور')
+    expect(quoted.filter((q) => !app.includes(q))).toEqual([])
   })
 
   it('«رمضان» in the tour (1.4.0): its words in every language, the alarm named as the app names it, the Arabic as decided', () => {
@@ -121,6 +140,26 @@ describe('site-build (add-on 0072-add277 §1.6, ج11, ج12)', async () => {
     expect(here('kk', ['en'])).toContain('ramadan') // a language the app has not: English screens, as its other steps
     expect(here('kk', ['ar'])).not.toContain('ramadan')
     expect(app).toMatch(/function renderStatic\(\) \{\n\s+stepsHere\(\);/)
+  })
+
+  it('the privacy policy speaks of the new «اسأل» only where the stores’ build has it (web/release-flags.json)', () => {
+    const on = JSON.parse(fs.readFileSync(path.join(ROOT, 'web/release-flags.json'), 'utf8')).store.VITE_POLISH_ASK === 'on'
+    const shown = (html: string) => html.replace(/<!--[\s\S]*?-->/g, '')
+    const items = (html: string) => (html.match(/<li>/g) ?? []).length
+    const ASK = { ar: '«اسأل»', en: '«Ask»', ur: '«پوچھیں»', id: '«Tanya»', ms: '«Tanya»', tr: '«Sor»', fr: '« Demander »', es: '«Preguntar»', bn: '«জিজ্ঞাসা»', hi: '«पूछें»' }
+    for (const [l, name] of Object.entries(ASK)) {
+      const html = fs.readFileSync(path.join(PUBLIC, l === 'ar' ? 'privacy.html' : `${l}/privacy.html`), 'utf8')
+      // the marked line is that one and no other: its heading names the screen
+      expect(html.match(/<!-- with VITE_POLISH_ASK (?:-->)?<li><strong>([^<]*)<\/strong>/)?.[1], l).toContain(name)
+      const [there, waiting] = [askLine(html, true), askLine(html, false)]
+      expect(html, l).toBe(on ? there : waiting)
+      expect(items(shown(there)) - items(shown(waiting)), l).toBe(1)
+      expect(askLine(waiting, true), l).toBe(there)
+    }
+    const ar = fs.readFileSync(path.join(PUBLIC, 'privacy.html'), 'utf8')
+    expect(shown(askLine(ar, false))).not.toContain('وإجاباتك المحفوظة في «اسأل»')
+    expect(shown(askLine(ar, true))).toContain('وإجاباتك المحفوظة في «اسأل»')
+    expect(() => askLine('<ul></ul>', false)).toThrow()
   })
 
   it('each language’s page: its own address, preview and texts; the 32 in the sitemap', () => {

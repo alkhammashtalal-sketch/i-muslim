@@ -247,7 +247,8 @@ html[lang=en] .folio h3{font-size:32px;line-height:1.2}
 .wayhd svg{width:30px;height:30px;flex:none}
 .wayhd b{display:block;font:700 20px/1.2 var(--sans)}
 .wayhd small{display:block;font-size:13px;line-height:1.35;color:var(--ink2);margin-top:3px}
-.way .qr{width:140px;height:140px;padding:8px;background:#f6f4ef;border-radius:8px;box-shadow:inset 0 0 0 1px rgba(147,116,58,.45)}
+.wayhd small:first-child{margin:0 0 3px}
+.way .qr{width:140px;height:auto;aspect-ratio:1;padding:8px;background:#f6f4ef;border-radius:8px;box-shadow:inset 0 0 0 1px rgba(147,116,58,.45)}
 .way em{font-style:normal;font-size:13px;color:var(--ink2)}
 .webad{margin-top:20px;max-width:518px;padding:20px 22px;border:1px solid rgba(201,166,96,.55);border-radius:16px;background:rgba(14,27,54,.38)}
 .webad h3{margin:0 0 14px;font:700 23px/1.4 var(--serif);color:var(--gold-hi)}
@@ -261,7 +262,7 @@ html[lang=en] .folio h3{font-size:32px;line-height:1.2}
 .playrow b{font:700 17px/1.2 var(--sans)}
 .playrow .tag{font-size:12.5px;color:var(--gold-hi);padding:2px 8px;border-radius:999px;background:rgba(201,166,96,.14)}
 @media (max-width:880px){.getgrid{grid-template-columns:1fr;gap:44px;text-align:center}.painting{width:min(300px,78%);margin:0 auto}.ways{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:520px;margin:0 auto}.webad{margin-inline:auto}.webad ul{justify-content:center}.get p{margin-inline:auto}}
-@media (max-width:440px){.way{padding:14px 10px 12px;gap:10px}.wayhd{flex-direction:column;text-align:center;gap:6px}.wayhd b{font-size:16px}.way .qr{width:116px;height:116px}.webad{padding:18px 16px}}
+@media (max-width:440px){.way{padding:14px 10px 12px;gap:10px}.wayhd{flex-direction:column;text-align:center;gap:6px}.wayhd b{font-size:16px}.way .qr{width:116px}.webad{padding:18px 16px}}
 
 .ainote{margin:6px auto 0;width:fit-content;max-width:calc(100% - 48px);padding:6px 16px;border-radius:999px;border:1px solid rgba(201,166,96,.5);font-size:13.5px;color:var(--gold-hi);background:rgba(14,27,54,.45);text-align:center}
 footer{padding:44px 0 56px}
@@ -379,9 +380,11 @@ html[dir=rtl] .clip{padding:0 6px 0 14px}
 .vw-b:disabled{opacity:.35;cursor:default}
 .vw-x{position:absolute;top:14px;inset-inline-end:14px;background:rgba(14,27,54,.6)}
 
-/* the Play Store's way, the third, when its switch is on */
+/* the Play Store's way: three side by side where each has room for its code and its longest word (Tamil and Somali need a
+   card of 200px); narrower, the two stores side by side as they were, and the web under them */
 .ways.three{grid-template-columns:repeat(3,minmax(0,220px))}
-@media (max-width:880px){.ways.three{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:1080px){.ways.three{grid-template-columns:repeat(2,minmax(0,250px))}.ways.three .way:last-child{grid-column:1/-1}.ways.three .way:last-child .wayhd{align-self:center}}
+@media (max-width:880px){.ways.three{grid-template-columns:repeat(2,minmax(0,1fr))}}
 /* a frame's own text, given a box by app.js inkFix so it can sit on its ink's middle (CLAUDE.md §8) */
 .ink-t{display:inline-block}
 /* on wide screens the shamsa's outer rays on the words' side fade out before the words, so no gold ray passes behind

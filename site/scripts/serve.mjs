@@ -1,8 +1,8 @@
 // A local server for site/public that behaves like Workers Static Assets with site/wrangler.jsonc, for the tests and
 // a quick look, with no Cloudflare and no wrangler:
 //   node site/scripts/serve.mjs [port]          (default 8852; 127.0.0.1 only)
-// The rules of public/_redirects come first, as Cloudflare applies them before the files (add-on 0072-add209 §3: /get
-// and /en/ are 302s to the home page). html_handling "auto-trailing-slash": / serves index.html, /privacy serves
+// The rules of public/_redirects come first, as Cloudflare applies them before the files (none since 20 Dec: /get and
+// /app are pages). html_handling "auto-trailing-slash": / serves index.html, /privacy serves
 // privacy.html, /privacy.html and /privacy/ redirect to /privacy. not_found_handling "404-page": the nearest 404.html,
 // status 404. The rules of public/_headers are applied (path patterns with *). No Worker code runs: the site is static
 // files only since add209 (site/src/get.js is kept, unused).

@@ -177,8 +177,7 @@ describe('the pages', () => {
       for (const ref of refs) {
         const local = ref.startsWith(SITE_ORIGIN) ? ref.slice(SITE_ORIGIN.length) || '/' : ref.startsWith('/') ? ref : null
         if (local) {
-          // A query (/get?lang=ar, the download page's language link) does not change the file; /get and /en/ are
-          // _redirects rules to the home page.
+          // A query does not change the file (the static server's resolve, site/scripts/serve.mjs).
           const r = land(local.split('?')[0])
           expect(r.file, `${file}: ${ref}`).toBeTruthy()
         } else if (ref.startsWith('mailto:')) {
@@ -726,7 +725,7 @@ describe('the link preview and the app link (add-on 0072-add285, Talal 4 Dec 23:
   const pages: [string, string, string][] = [
     ['index.html', '/', 'ar_SA'], ['privacy.html', '/privacy', 'ar_SA'], ['support.html', '/support', 'ar_SA'],
     ['en/privacy.html', '/en/privacy', 'en_US'], ['en/support.html', '/en/support', 'en_US'], ['app.html', '/app', 'ar_SA'],
-    ['en/index.html', '/en/', 'en_US'],
+    ['en/index.html', '/en/', 'en_US'], ['get.html', '/get', 'ar_SA'], ['en/get.html', '/en/get', 'en_US'],
   ]
   it.each(pages)('%s: the full og and twitter tags, one image of 1200×630, its own og:url', (f, url, locale) => {
     const h = read(f)

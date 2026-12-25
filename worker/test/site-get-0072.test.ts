@@ -1,8 +1,8 @@
-// Add-on 0072-add81 §2: the site's stable link /get, the Play Store button «قيد الاختبار» (site/src/stores.js), and the
-// QR code of /get (scripts/qr/make-site-qr.mjs → design/qr/muslim-qr-site.png and .svg).
-// Since add-on 0072-add209 §3 the site has no Worker code: /get is the rule «/get / 302» in site/public/_redirects
-// (worker/test/site.test.ts), and site/src/get.js is kept in the repository, unused. The tests of its module below test
-// the module alone; nothing deployed runs it.
+// Add-on 0072-add81 §2: the site's stable link /get, the Play Store button (site/src/stores.js), and the QR code of /get
+// (scripts/qr/make-site-qr.mjs → design/qr/muslim-qr-site.png and .svg).
+// Since add-on 0072-add209 §3 the site has no Worker code: /get is a page (site/public/get.html) whose assets/route.js
+// sends a phone to its own store (20 Dec), and site/src/get.js is kept in the repository, unused. The tests of its module
+// below test the module alone; nothing deployed runs it.
 import fs from 'node:fs'
 import path from 'node:path'
 import { createRequire } from 'node:module'
@@ -238,10 +238,10 @@ describe('the Play Store on the site (20 Dec)', () => {
     for (const ua of ['Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X) AppleWebKit/537.36 Chrome/141.0 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)', 'facebookexternalhit/1.1', 'Twitterbot/1.0', 'Slackbot-LinkExpanding 1.0', 'Mozilla/5.0 (iPhone) AppleWebKit (compatible; Applebot/0.1)']) expect(route.storeFor(ua), ua).toBeNull()
   })
 
-  it('assets/route.js in a browser: location.replace to the store for a phone, nothing for a computer', () => {
-    const run = (userAgent: string, maxTouchPoints = 0) => {
+  it('assets/route.js in a browser: location.replace to the store for a phone; a computer to the home in its own language, or nothing where it reads Arabic', () => {
+    const run = (userAgent: string, maxTouchPoints = 0, language = 'ar-SA', pathname = '/get') => {
       const calls: string[] = []
-      const win = { location: { replace: (u: string) => calls.push(u) }, navigator: { userAgent, maxTouchPoints } }
+      const win = { location: { pathname, replace: (u: string) => calls.push(u) }, navigator: { userAgent, maxTouchPoints, language } }
       new Function('window', 'module', read('assets/route.js').replace(/typeof window !== 'undefined' \? window : null/, 'window'))(win, undefined)
       return calls
     }
@@ -251,6 +251,11 @@ describe('the Play Store on the site (20 Dec)', () => {
     expect(run(UA.mac)).toEqual([])
     expect(run(UA.windows)).toEqual([])
     expect(run('Mozilla/5.0 (Linux; Android 6.0.1) Mobile Safari/537.36 (compatible; Googlebot/2.1)')).toEqual([])
+    // /get and /app are in Arabic and English alone: any other language goes to the home, which opens in it, as /get did before
+    for (const path of ['/get', '/app']) for (const lang of ['tr', 'id-ID', 'en-US']) expect(run(UA.windows, 0, lang, path), `${path} ${lang}`).toEqual(['/'])
+    expect(run(UA.windows, 0, 'tr', '/en/get')).toEqual([])
+    expect(run(UA.android, 5, 'tr')).toEqual([PLAY_LINK])
+    expect(run('Mozilla/5.0 (Linux; Android 6.0.1) Mobile Safari/537.36 (compatible; Googlebot/2.1)', 0, 'en-US')).toEqual([])
   })
 
   it('/get and /app load only that script, the file the CSP allows (script-src self, no inline), and it does nothing else', () => {
@@ -258,12 +263,19 @@ describe('the Play Store on the site (20 Dec)', () => {
     expect(read('assets/route.js')).not.toMatch(/\beval\(|new Function|document\.write|innerHTML|XMLHttpRequest|fetch\(/)
   })
 
-  it('no «قيد الاختبار» / testing mark and no «أندرويد» / Android / Google Play wording in what a reader sees, on any page of the site', () => {
-    const files = ['get.html', 'en/get.html', 'app.html', ...pages(), ...fs.readdirSync(path.join(PUBLIC, 'i18n')).filter((f) => f.endsWith('.json')).map((f) => `i18n/${f}`), ...fs.readdirSync(path.join(PUBLIC, 'i18n/ai')).map((f) => `i18n/ai/${f}`)]
-    expect(files.length).toBeGreaterThan(70)
+  it('no «قيد الاختبار» / testing mark and no «أندرويد» / Android / Google Play wording in what a reader sees, on any page of the site, in any script', () => {
+    // the system's name as the scripts of the site's 38 languages write it (the store's old names in those scripts:
+    // play-store-0072-add179.test.ts, over every file of the site)
+    const SYSTEM = /Android|أندرويد|اندرويد|[اآ]ندروید|اینڈر(?:ائ|وئ|وی)|ان(?:ډر|در)ا[يیې]ډ|انډرو[يیې]ډ|ئ(?:ە|ا)ندرۆ|андроид|অ্যান্ড্র|এন্ড্র|(?:एं|ऐं|एन्|ऐन्)ड्र|ஆ[ணன]்ட்ர|ആ(?:ൻ|ന്‍)ഡ്ര|แอนดรอย|安卓|アンドロイド|አንድሮ/i
+    for (const w of ['Android', 'أندرويد', 'اندروید', 'اینڈرائیڈ', 'اینڈروئیڈ', 'انډرویډ', 'اندرایډ', 'ئەندرۆید', 'Андроид', 'অ্যান্ড্রয়েড', 'एंड्रॉइड', 'ऐन्ड्रॉयड', 'ஆண்ட்ராய்டு', 'ആൻഡ്രോയ്ഡ്', 'แอนดรอยด์', '安卓', 'アンドロイド', 'አንድሮይድ']) expect(w).toMatch(SYSTEM)
+    expect('خواندید').not.toMatch(SYSTEM) // Persian «you read», not the system's name
+    const html = (dir = ''): string[] => fs.readdirSync(path.join(PUBLIC, dir), { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? html(`${dir}${e.name}/`) : e.name.endsWith('.html') ? [`${dir}${e.name}`] : []))
+    const files = [...html(), 'facts.js', ...fs.readdirSync(path.join(PUBLIC, 'i18n')).filter((f) => f.endsWith('.json')).map((f) => `i18n/${f}`), ...fs.readdirSync(path.join(PUBLIC, 'i18n/ai')).map((f) => `i18n/ai/${f}`)]
+    expect(files).toEqual(expect.arrayContaining([...pages(), 'get.html', 'en/get.html', 'app.html', 'support.html', 'en/support.html', 'privacy.html', 'bn/privacy.html', 'languages.html', 'en/languages.html', '404.html', 'en/404.html']))
     for (const f of files) {
       const t = read(f).replace(/<!--[\s\S]*?-->/g, '')
-      expect(t, f).not.toMatch(/play_state|قيد الاختبار|in testing|أندرويد|اندرويد|Android|Google Play/i)
+      expect(t, f).not.toMatch(/play_state|قيد الاختبار|in testing|Google Play/i)
+      expect(t, f).not.toMatch(SYSTEM)
     }
   })
 

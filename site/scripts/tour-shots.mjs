@@ -127,7 +127,9 @@ const out = (lang, name, buf, h, top, more = {}) => {
   META[`${lang}-${name}`] = { h, top, ...more }
 }
 /** Waits until every look preview (.bd-thumb) on screen is drawn and every <img> on screen decoded, then returns the
- *  boxes of `sel` on screen in CSS px of the picture ([x, y, w, h], y from the picture's top). Throws if not in time. */
+ *  boxes of `sel` on screen in CSS px of the picture ([x, y, w, h], y from the picture's top). Throws if not in time.
+ *  Since 1.4.0 a ready look's preview is its ground, a picture (.bd-thumb-img), with its words over it; only a design of
+ *  the reader's own is still drawn live (.bd-thumb-in): builder/Thumbs.tsx. */
 async function shown(page, sel, timeout) {
   await page.waitForFunction(
     () => {
@@ -135,7 +137,8 @@ async function shown(page, sel, timeout) {
       const on = (e) => { const r = e.getBoundingClientRect(); return r.width > 0 && r.bottom > 0 && r.top < vh }
       const thumbs = [...document.querySelectorAll('.bd-thumb')].filter(on)
       const imgs = [...document.querySelectorAll('img')].filter(on)
-      return thumbs.every((t) => t.dataset.thumb === 'ready' && t.querySelector('.bd-thumb-in')?.childElementCount) && imgs.every((i) => i.complete && i.naturalWidth > 0)
+      const drawn = (t) => t.dataset.thumb === 'ready' && (t.querySelector('.bd-thumb-in')?.childElementCount > 0 || (t.querySelector('img.bd-thumb-img') && t.querySelector('.bd-thumb-words')?.childElementCount > 0))
+      return thumbs.every(drawn) && imgs.every((i) => i.complete && i.naturalWidth > 0)
     },
     null,
     { timeout, polling: 200 },
@@ -359,6 +362,7 @@ async function extraScreens(lang) {
       await shot(name, open, wait)
     } catch (e) {
       console.log(`${lang} ${name}: ${String(e).split('\n')[0]}`)
+      process.exitCode = 1
     }
   await ctx.close()
 }
@@ -424,6 +428,7 @@ try {
       console.log(`${lang}: ${Object.keys(BOX[lang] ?? {}).join(' ')} (${Math.round((Date.now() - t0) / 1000)} s)`)
     } catch (e) {
       console.log(`${lang}: FAILED ${String(e).split('\n')[0]}`)
+      process.exitCode = 1 // its other pictures are the last run's: not a set to publish
     }
     writeApp()
   }

@@ -19,6 +19,7 @@
 //                       structured data (SoftwareApplication, no rating and no count), and its texts already written.
 //   sitemap.xml         the 32 pages.
 //   img/qr-play.svg     the Play Store's QR code, from the link in site/src/site-config.json.
+//   privacy.html, <code>/privacy.html   written by hand, but for the line about the new «اسأل» (askLine below).
 import fs from 'node:fs'
 import path from 'node:path'
 import crypto from 'node:crypto'
@@ -194,7 +195,18 @@ export async function build() {
     const { qrSvg } = await import(pathToFileURL(path.join(ROOT, 'scripts/qr/make-site-qr.mjs')).href)
     files['img/qr-play.svg'] = await qrSvg(cfg.playStoreUrl)
   }
+  const ask = json('web/release-flags.json').store.VITE_POLISH_ASK === 'on'
+  for (const f of ['privacy.html', ...F.langs.map((c) => `${c}/privacy.html`)])
+    if (fs.existsSync(path.join(PUBLIC, f))) files[f] = askLine(fs.readFileSync(path.join(PUBLIC, f), 'utf8'), ask)
   return { files, facts, F, T }
+}
+/** The policy says what the app does, exactly. Its line about the new «اسأل» (the recent questions and the kept answers on
+ *  the device, and the buttons that clear them) is shown when the stores' build has that screen (VITE_POLISH_ASK in
+ *  web/release-flags.json, «store»); until then it waits in the page as a comment. */
+export function askLine(html, on) {
+  const re = /<!-- with VITE_POLISH_ASK (?:-->)?(<li>.*<\/li>)(?: -->)?/
+  if (!re.test(html)) throw new Error('the privacy page has lost its line about «اسأل»')
+  return html.replace(re, (_, li) => (on ? `<!-- with VITE_POLISH_ASK -->${li}` : `<!-- with VITE_POLISH_ASK ${li} -->`))
 }
 
 const sha = (b) => crypto.createHash('sha256').update(b).digest('hex')

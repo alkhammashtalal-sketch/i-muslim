@@ -276,6 +276,35 @@ test('the Play Store is open (20 Dec): a link, a third way with its QR code, no 
   }
 })
 
+test('the three ways to get the app, narrow to wide: each code’s frame is square and no word leaves its card', async ({ page }) => {
+  test.setTimeout(180_000)
+  const bad: string[] = []
+  // the languages with the longest words in the cards (French, Tamil, Somali) beside the three always looked at
+  for (const width of [320, 360, 390, 480, 900, 1081])
+    for (const l of ['ar', 'en', 'ur', 'fr', 'ta', 'so']) {
+      await page.setViewportSize({ width, height: 900 })
+      await page.goto(open(l))
+      await expect(page.locator('#ways .way')).toHaveCount(3)
+      const r = await page.evaluate(async () => {
+        await document.fonts.ready
+        const out: string[] = []
+        for (const w of document.querySelectorAll<HTMLElement>('#ways .way')) {
+          const card = w.getBoundingClientRect()
+          const q = w.querySelector('.qr')!.getBoundingClientRect()
+          if (Math.abs(q.width - q.height) > 1) out.push(`code ${q.width.toFixed(0)}×${q.height.toFixed(0)}`)
+          for (const e of w.querySelectorAll<HTMLElement>('b, small, em')) {
+            const text = document.createRange()
+            text.selectNodeContents(e)
+            for (const b of text.getClientRects()) if (b.left < card.left + 4 || b.right > card.right - 4) out.push(`«${e.innerText.trim()}» leaves its card`)
+          }
+        }
+        return out
+      })
+      bad.push(...r.map((x) => `${width} ${l}: ${x}`))
+    }
+  expect(bad).toEqual([])
+})
+
 test('no phone number anywhere, no invented count or rating', async ({ request }) => {
   for (const l of FACTS.langs) {
     const html = await (await request.get(pageOf(l))).text()
