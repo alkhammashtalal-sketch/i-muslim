@@ -93,13 +93,29 @@ function seed(settings = {}) {
   adb('push', f, `/data/data/${ID}/shared_prefs/CapacitorStorage.xml`)
   sh(`chown -R ${uid}:${uid} /data/data/${ID}/shared_prefs && restorecon -R /data/data/${ID}/shared_prefs`)
 }
-async function start(link) {
+async function start(link, { welcome = false } = {}) {
   sh(link ? `am start -W -a android.intent.action.VIEW -d '${link}' -n ${ID}/.MainActivity` : `am start -W -n ${ID}/.MainActivity`)
   await attach()
   await until('the app drawn', `document.querySelector('.shell') && document.readyState === 'complete'`, 60_000)
   await sleep(2500)
+  if (!welcome) await enter()
+}
+/** The welcome stands over the app at every launch by its icon (CLAUDE.md §8), and the back button there leaves the app, as
+ *  back.ts says. The app is entered as a person enters it, by «ابدأ»: the round of 25 Dec 2026 went on under the welcome and
+ *  took its back for the pages' (eight steps, on Android 14 and 16 alike). */
+async function enter() {
+  if (!(await js(`[...document.querySelectorAll('[data-testid=welcome]')].some((e) => e.getClientRects().length)`))) return
+  await until('«ابدأ»', `document.querySelector('[data-testid=welcome-start]')`)
+  await sleep(1000)
+  await tap('[data-testid=welcome-start]')
+  await until('the welcome gone', `!document.querySelector('[data-testid=welcome]')`)
+  await sleep(2000)
 }
 const back = async () => (sh('input keyevent 4'), await sleep(1500))
+
+/** The web view's own warning that the layers of what it shows pass its drawing memory («some content may not draw»): seen on
+ *  25 Dec 2026 with the settings over the home page, a band of them blank on Android 16 half a minute later. */
+const shortOf = () => Number(quiet(() => sh(`logcat -d -s chromium:E | grep -c 'tile memory limits exceeded'`), '0')) || 0
 
 let bad = 0
 /** One step: the back button, then what is expected. `want.front` false: in the background, its process alive. */
@@ -133,6 +149,9 @@ async function backButton() {
   const premium = process.env.RELEASE_FLAGS === 'premium'
   seed()
   await scene('the home page', async () => {
+    await start(undefined, { welcome: true })
+    shot('welcome')
+    await step('the welcome: to the background, kept alive', { front: false })
     await start()
     shot('home')
     await step('home: to the background, kept alive', { front: false })
@@ -201,8 +220,11 @@ async function backButton() {
     seed()
     await start()
     await tap('[data-testid=mihrab-settings]')
-    await until('the builder’s entry', `document.querySelector('[data-testid=build-start]')`)
-    await tap('[data-testid=build-start]')
+    // the entry of the settings as they are, or of the premium ones
+    await until('the builder’s entry', `document.querySelector('[data-testid=build-start], [data-testid=sp-build]')`)
+    await sleep(1500)
+    shot('settings')
+    await tap('[data-testid=build-start], [data-testid=sp-build]')
     await until('the builder', `document.querySelector('[data-testid=builder]')`)
     await sleep(1500)
     shot('builder')
@@ -222,7 +244,9 @@ async function backButton() {
   await scene('the system’s back gesture', async () => {
     seed()
     sh('cmd overlay enable-exclusive --category com.android.internal.systemui.navbar.gestural')
-    await sleep(4000)
+    for (let i = 0; i < 20 && sh('settings get secure navigation_mode') !== '2'; i++) await sleep(1000)
+    await sleep(6000)
+    say(`   the system's navigation: ${sh('settings get secure navigation_mode')} (2: gestures)`)
     await start()
     await go('/quran')
     await sleep(1000)
@@ -317,6 +341,7 @@ async function walk(lang) {
     try {
       if (!pid() || !front()) (await start('imuslim://quran'), await cdp('Runtime.enable'))
       thrown.length = 0
+      const lack = shortOf()
       const [route, hash] = to.split('#')
       await go('/quran')
       await sleep(300)
@@ -338,6 +363,8 @@ async function walk(lang) {
       await picture(`walk-${lang}-${key}`)
       if ((await js(DOWN(800))) > 60) (await sleep(700), await picture(`walk-${lang}-${key}-down`))
       if (['home', 'quran', 'times', 'ask'].includes(key)) shot(`walk-${lang}-${key}-phone`)
+      const undrawn = shortOf() - lack
+      if (undrawn > 0) say(`   ${lang} ${key}: the web view short of drawing memory, ${undrawn} times`)
       const past = [...s.long, ...s.wide]
       why = s.letters < 20 ? `nothing to read on it (${s.letters} letters)` : s.at !== to ? `it is at ${s.at}` : thrown.length ? `threw ${thrown.length}: ${thrown[0]}` : past.length ? `past the phone's side: ${past.slice(0, 3).join(', ')}` : ''
       if (touch) (await back(), await sleep(300))
