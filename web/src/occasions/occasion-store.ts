@@ -16,7 +16,8 @@ import { dayTimes, ymdIn, type LatLng, type PrayerOptions, type Ymd } from '../d
 import { addDays } from '../native/add-days'
 import { quietWindows } from '../native/update-rules'
 import { GLOBAL_OFFSET_TTL_MS, lastServerHijri, loadHijriOffset, loadPrayerPrefs, loadServerHijri, prayerOptions, whenServerHijri, type ServerHijri } from '../v2/daily/store'
-import { activeKeys, isEid, mayApply, occasionsAt, switchAtOf, type DayTimes, type OccasionKey, type SwitchAt, type Trigger } from './engine'
+import { eidsOf } from './eid-rule'
+import { activeKeys, isEid, mayApply, occasionsAt, switchAtOf, type DayTimes, type OccasionKey, type OccasionState, type SwitchAt, type Trigger } from './engine'
 
 const zone = () => savedPlace()?.timeZone ?? Intl.DateTimeFormat().resolvedOptions().timeZone
 
@@ -58,22 +59,30 @@ function bells(now: Date): number[] {
 /** The total Hijri offset (the person's and the server's) a server file gives. */
 const offsetOf = (server: ServerHijri) => totalOffset(loadHijriOffset(), server.offset)
 
-/** The occasions the date wants now, with a server file. */
-export function wantedOccasions(server: ServerHijri, now = new Date()): OccasionKey[] {
-  return activeKeys(occasionsAt({ now, timeZone: zone(), offset: offsetOf(server), config: server.occasions, times: placeTimes(), ...(import.meta.env.VITE_OCC_LANTERNS === 'on' ? { phoneZone: deviceZone() ?? undefined } : {}) }))
+/** Every occasion's state now, with a server file. The months it names are said to who its announcements are for (eid-rule.ts
+ *  `kingdom`): elsewhere the month may end another evening. */
+function statesAt(server: ServerHijri, now: Date): OccasionState[] {
+  const known = eidsOf(server, [zone(), deviceZone()])
+  const named = known.kingdom === undefined ? undefined : known.named
+  return occasionsAt({ now, timeZone: zone(), offset: offsetOf(server), config: server.occasions, times: placeTimes(), named, ...(import.meta.env.VITE_OCC_LANTERNS === 'on' ? { phoneZone: deviceZone() ?? undefined } : {}) })
 }
+/** The occasions the date wants now, with a server file. */
+export const wantedOccasions = (server: ServerHijri, now = new Date()): OccasionKey[] => activeKeys(statesAt(server, now))
 
 let shown: readonly OccasionKey[] | null = null
 /** The offset `shown` was decided with, applied with it and only with it (occasions-148 review): the Ramadan card and
  *  page count their days by this, never by another read (hijri-offset.ts once started at 0), so a true Ramadan day the
  *  engine shows is never «off» on the card. */
 let shownOffset = 0
+/** Ramadan is shown on the night nobody has said is still its own (engine.ts `waits`): applied with the keys, as the offset is. */
+let shownWaits = false
 const subs = new Set<() => void>()
 const same = (a: readonly OccasionKey[] | null, b: readonly OccasionKey[] | null) => !!a && !!b && a.length === b.length && a.every((k, i) => k === b[i])
-function show(next: readonly OccasionKey[], offset: number) {
-  if (same(shown, next) && offset === shownOffset) return
+function show(next: readonly OccasionKey[], offset: number, waits: boolean) {
+  if (same(shown, next) && offset === shownOffset && waits === shownWaits) return
   if (!same(shown, next)) shown = next
   shownOffset = offset
+  shownWaits = waits
   if (import.meta.env.VITE_OCC_LANTERNS === 'on') armEidEnd()
   for (const f of subs) f()
 }
@@ -88,6 +97,7 @@ function leaveEid(server: ServerHijri, now = clock()) {
   show(
     shown.filter((k) => !isEid(k) || wanted.includes(k)),
     shownOffset,
+    shownWaits,
   )
 }
 /** While an Eid is shown, one timer to its Maghrib (the home may lie open past it), and the server's file read again a
@@ -110,10 +120,11 @@ function armEidEnd() {
 const eidAgain = () => leaveEid(lastServerHijri())
 // every good read of the server's file, whoever asked for it
 if (import.meta.env.VITE_OCC_LANTERNS === 'on') whenServerHijri((s) => leaveEid(s))
-function first(now: Date) {
-  const server = lastServerHijri()
-  show(wantedOccasions(server, now), offsetOf(server))
+function showNow(server: ServerHijri, now: Date) {
+  const s = statesAt(server, now)
+  show(activeKeys(s), offsetOf(server), s.some((x) => x.active && x.waits))
 }
+const first = (now: Date) => showNow(lastServerHijri(), now)
 
 /** Look again: the date and the server now, shown if `trigger` allows (engine.ts mayApply), else kept for later. */
 export async function refreshOccasions(trigger: Trigger, atRest: boolean, now = () => new Date()): Promise<readonly OccasionKey[]> {
@@ -127,7 +138,7 @@ export async function refreshOccasions(trigger: Trigger, atRest: boolean, now = 
   // A launch's server answer comes after the first screen: from then on it is a return (never over a reading).
   const t: Trigger = trigger === 'launch' ? 'resume' : trigger
   // engine.ts latch, with the offset applied together with the keys
-  if (mayApply(t, { now: at.getTime(), atRest, quiet: quietWindows(bells(at)) })) show(wantedOccasions(server, at), offsetOf(server))
+  if (mayApply(t, { now: at.getTime(), atRest, quiet: quietWindows(bells(at)) })) showNow(server, at)
   return shown!
 }
 
@@ -153,7 +164,10 @@ const subscribe = (f: () => void) => {
 export function useOccasions(): readonly OccasionKey[] {
   return useSyncExternalStore(subscribe, () => shownOccasions(), () => shownOccasions())
 }
-export const useOccasion = (key: OccasionKey): boolean => useOccasions().includes(key)
+/** Ramadan as it is shown, for what names its day (the card, the page «رمضان»): not on the night nobody has said is still its own,
+ *  where the look alone stays up. */
+export const shownRamadanDays = () => shownOccasions().includes('ramadan') && !shownWaits
+export const useRamadanDays = (): boolean => useSyncExternalStore(subscribe, shownRamadanDays, shownRamadanDays)
 export function useOccasionOffset(): number {
   return useSyncExternalStore(subscribe, () => occasionOffset(), () => occasionOffset())
 }
@@ -162,5 +176,6 @@ export function useOccasionOffset(): number {
 export const resetOccasions = () => {
   shown = null
   shownOffset = 0
+  shownWaits = false
   if (import.meta.env.VITE_OCC_LANTERNS === 'on') armEidEnd()
 }

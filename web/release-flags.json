@@ -22,7 +22,7 @@
     "VITE_QIBLA_DIAL": "off",
     "VITE_FAST_TOMORROW_CARD": "off",
     "VITE_NEW_MUSLIM_QUESTIONS": "off",
-    "VITE_OCC_LANTERNS": "off",
+    "VITE_OCC_LANTERNS": "on",
     "VITE_THEME_INK": "off"
   },
   "premium": {

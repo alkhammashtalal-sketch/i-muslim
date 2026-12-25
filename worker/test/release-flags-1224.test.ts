@@ -14,6 +14,13 @@ const ROOT = path.resolve(import.meta.dirname, '../..')
 const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
 const store = FLAGS.store as Record<string, string>
 const premium = FLAGS.premium as Record<string, string>
+/** A shell that says no more than this, once the build has read the list: the store's own environment (vite.config.ts applies the list
+ *  before it marks a build), whichever switches the store has on. */
+const shell = (says: Record<string, string> = {}) => {
+  const env: Record<string, string | undefined> = { ...says }
+  applyReleaseFlags(env)
+  return env
+}
 
 describe('web/release-flags.json', () => {
   it('names every switch the code reads, each once, and no other', () => {
@@ -109,6 +116,8 @@ describe('the gate’s two runs (web/scripts/gate-specs.mjs)', () => {
     expect(lists.premium).toContain('e2e/adhkar-focus-140.spec.ts')
     expect(lists.store).toContain('e2e/ink-webkit-140.spec.ts')
     expect(lists.premium).not.toContain('e2e/ink-webkit-140.spec.ts')
+    // the occasions' look over the pages of each build
+    for (const l of [lists.store, lists.premium]) expect(l).toContain('e2e/occasions-art-1224.spec.ts')
     // any other that says «the default build only» in a skip is in both runs
     for (const f of all) if (/test\.skip\([A-Z_0-9]+, '[^']*default build/.test(read(`web/${f}`))) expect(lists.store, f).toContain(f)
   })
@@ -178,11 +187,11 @@ describe('every build reads it', () => {
     expect(read('web/package.json')).not.toMatch(own)
   })
   it('test answers, another server, a switch or a hook make a native build a trial; the store’s own is marked «store»', () => {
-    expect(trialOf({}, NATIVE_API_DEFAULT)).toBe('')
+    expect(trialOf(shell(), NATIVE_API_DEFAULT)).toBe('')
     expect(flagsMark('')).toBe('<meta name="muslim-flags" content="store" />')
-    expect(trialOf({ VITE_ASK_MODE: 'mock' }, NATIVE_API_DEFAULT)).toBe('VITE_ASK_MODE=mock')
-    expect(trialOf({}, 'http://localhost:8787')).toBe('VITE_API_BASE=http://localhost:8787')
-    expect(trialOf({ VITE_POLISH_ASK: 'on', VITE_SKY_TEST: '1' }, 'https://i-muslim-v11.example')).toBe('VITE_POLISH_ASK=on VITE_SKY_TEST=1 VITE_API_BASE=https://i-muslim-v11.example')
+    expect(trialOf(shell({ VITE_ASK_MODE: 'mock' }), NATIVE_API_DEFAULT)).toBe('VITE_ASK_MODE=mock')
+    expect(trialOf(shell(), 'http://localhost:8787')).toBe('VITE_API_BASE=http://localhost:8787')
+    expect(trialOf(shell({ VITE_POLISH_ASK: 'on', VITE_SKY_TEST: '1' }), 'https://i-muslim-v11.example')).toBe('VITE_POLISH_ASK=on VITE_SKY_TEST=1 VITE_API_BASE=https://i-muslim-v11.example')
     // whatever a switch holds, the mark stays one attribute and never reads «store»
     expect(flagsMark('VITE_SKY_TEST="store" />')).toBe('<meta name="muslim-flags" content="trial: VITE_SKY_TEST=store /" />')
     expect(read('web/vite.config.ts')).toContain('flagsMark(trialOf({ ...env, ...process.env }, apiBase))')
@@ -211,8 +220,8 @@ describe('every build reads it', () => {
     const run = (env: Record<string, string>) => spawnSync('bash', ['scripts/deploy.sh', '--env', 'v11', '--rev', 'no-such-commit'], { cwd: ROOT, encoding: 'utf8', env: { PATH: process.env.PATH!, HOME: process.env.HOME!, ...env } })
     for (const env of [{ VITE_ASK_MODE: 'mock' }, { RELEASE_FLAGS: 'premium' }, { NODE_ENV: 'development' }]) expect(run(env).stderr).toMatch(/this shell sets/)
     expect(run({ NODE_ENV: 'production' }).stderr).not.toMatch(/this shell sets/)
-    expect(trialOf({ NODE_ENV: 'development' })).toBe('NODE_ENV=development')
-    expect(trialOf({ NODE_ENV: 'production' })).toBe('')
+    expect(trialOf(shell({ NODE_ENV: 'development' }))).toBe('NODE_ENV=development')
+    expect(trialOf(shell({ NODE_ENV: 'production' }))).toBe('')
     expect(run({}).stderr).not.toMatch(/this shell sets/) // it goes on, and stops at the commit that is not there
   })
 })

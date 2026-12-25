@@ -90,8 +90,14 @@
 }
 :root[data-home-look='mihrab'] .day-date,
 :root[data-home-look='mihrab'] .dd-under,
-:root[data-home-look='mihrab'] .dc-occasion {
+:root[data-home-look='mihrab'] .dc-occasion,
+/* and in the days this home writes the count's line in its hero, not twice (home/occasions.ts byCalendar) */
+:root[data-home-look='mihrab'] .dc-occ-note[data-near] {
   display: none;
+}
+/* the rest of the days it stands by itself, its count being in the hero: clear of the belt over it, which hid the top of its letters */
+:root[data-home-look='mihrab'] .dc-occ-note {
+  margin-top: 24px;
 }
 
 /* ---- the hero */
@@ -588,6 +594,9 @@
 }
 .mh-band-h {
   position: relative;
+  /* the band is drawn 2 px under its box's top (TitleBand.tsx, the picture's own -2): the title's box on the cartouche as it
+     is seen, so what is centred in it (ink-frames-rules8.ts) is centred there */
+  top: 2px;
   margin: 0 auto;
   width: calc(var(--cw, 150px) - 60px);
   height: 100%;

@@ -12,7 +12,7 @@ import { expect, test, type Page } from '@playwright/test'
 
 test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh' })
 const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city', country: 'SA' }
-const WHEN = { dark: '2027-01-25T21:00:00+03:00', dusk: '2027-01-25T17:15:00+03:00', night: '2027-02-15T21:01:00+03:00', day: '2027-02-15T10:00:00+03:00', fitr: '2027-03-09T10:00:00+03:00', adha: '2027-05-16T10:00:00+03:00', normal: '2027-01-25T10:00:00+03:00' }
+const WHEN = { dark: '2027-01-25T21:00:00+03:00', dusk: '2027-01-25T17:15:00+03:00', night: '2027-02-15T21:01:00+03:00', day: '2027-02-15T10:00:00+03:00', fitr: '2027-03-09T10:00:00+03:00', adha: '2027-05-16T10:00:00+03:00', normal: '2027-01-25T10:00:00+03:00', doubt: '2027-03-08T18:50:00+03:00' }
 const PHONES = [
   [320, 640, 0],
   [375, 667, 20],
@@ -88,6 +88,15 @@ const titleOff = async (page: Page) => {
   if (await page.locator('.mh-next .mh-band-h.is-wrap').count()) return 0
   const { title, frame } = await lines(page)
   return Math.max(Math.abs(title[0] + title[1] - frame[0] - frame[1]) / 2, title[0] < frame[0] || title[1] > frame[1] ? 99 : 0)
+}
+/** The title set in the middle within some seconds: the page centres it once its size is set and its fonts are in (ink-nudge.ts, at most
+ *  once in 120 ms by the page's own clock, so on a page opened with `runs`; a clock held still leaves it at its first measure). */
+const titleSet = async (page: Page) => {
+  for (let i = 0; i < 30; i++) {
+    if ((await titleOff(page)) <= 1) return true
+    await page.waitForTimeout(150)
+  }
+  return false
 }
 /** The least room between any ornament drawn, its sway at its widest, and any text's letters or button in its scene. */
 const room = (page: Page, scene: string) =>
@@ -283,6 +292,34 @@ test('an Eid is the server’s word: with no file, no date, another day’s date
   expect(await page.evaluate(() => (window as unknown as { same?: boolean }).same)).toBe(true)
 })
 
+test('the evening of the 29th of Ramadan: the lanterns stay until the word, and nothing names the day after', async ({ page }) => {
+  test.setTimeout(120_000)
+  test.skip(!(await built(page)), 'a build without VITE_OCC_LANTERNS')
+  const sets = () => page.locator('[data-testid=occ-hangings]').evaluateAll((els) => els.map((e) => (e as HTMLElement).dataset.set))
+  await phone(page, PHONES[2])
+  for (const [at, occasions] of [['nothing said', {}], ['the Eid tomorrow', EIDS]] as const) {
+    const said = at !== 'nothing said'
+    await page.evaluate(() => localStorage.removeItem('muslim.hijri.server.v1'))
+    await open(page, 'doubt', '/?lang=ar', { occasions })
+    await page.waitForSelector('[data-testid=mihrab-next]')
+    await page.waitForTimeout(900)
+    expect(await sets(), at).toEqual(said ? [] : ['ramadan'])
+    // the next prayer's own card, as on any day: no count to a Fajr nobody may be fasting from, and no greeting
+    await expect(page.locator('[data-testid=occ-big]'), at).toHaveCount(0)
+    const line = (await page.locator('[data-testid=mihrab-occasion]').allTextContents()).join(' ')
+    if (said) expect(line, at).toContain('عيد الفطر غدًا')
+    // and no count to any other occasion either: that the announcement decides stands in the line's place
+    else expect(line, at).toBe('')
+    await expect(page.locator('[data-testid=mihrab-eid-note]'), at).toHaveCount(said ? 0 : 1)
+    if (process.env.SHOTS) await page.screenshot({ path: `${process.env.SHOTS}/doubt-home-${said ? 'said' : 'waits'}.png` })
+    if (!(await page.goto('/today/ramadan?lang=ar').then(() => page.locator('.rmh-arch').waitFor({ timeout: 8_000 }).then(() => true, () => false)))) continue // the premium page, or «حبر»'s own
+    await expect(page.locator('[data-testid=ramadan-head]'), at).toHaveAttribute('data-phase', said ? 'before' : 'off')
+    await expect(page.locator('.rmh-big'), at).toHaveText(said ? /يبقى على رمضان/ : 'رمضان ١٤٤٨')
+    expect(await sets(), at).toEqual(said ? [] : ['ramadan'])
+    if (process.env.SHOTS) await page.screenshot({ path: `${process.env.SHOTS}/doubt-page-${said ? 'said' : 'waits'}.png` })
+  }
+})
+
 test('390 by 844: the lines under the belt clear of each other, the title in its cartouche’s middle, the next prayer’s line over the bar', async ({ page: first, context }) => {
   test.setTimeout(420_000)
   test.skip(!(await built(first)), 'a build without VITE_OCC_LANTERNS')
@@ -365,7 +402,7 @@ for (const [when, what] of [['night', 'the count under its name over the app’s
     await phone(page, [375, 667, 20])
     const low: string[] = []
     for (const lang of ALL) {
-      await open(page, when, `/?lang=${lang}`)
+      await open(page, when, `/?lang=${lang}`, { runs: when === 'normal' })
       await page.waitForSelector(when === 'normal' ? '[data-testid=mihrab-occasion]' : '[data-testid=occ-big]')
       await page.evaluate(() => document.fonts.ready)
       await page.waitForTimeout(500)
@@ -377,7 +414,7 @@ for (const [when, what] of [['night', 'the count under its name over the app’s
       // the count's or the greeting's letters, or the band under the line, over the bar; the prayers' names over the belt
       const last = when === 'normal' ? y.band : (await lines(page)).big[1]
       if (last > y.bar + 0.5) low.push(`${lang} ${Math.round(last - y.bar)}`)
-      if (when === 'normal' && (await titleOff(page)) > 1) low.push(`${lang}: the title off its cartouche’s middle`)
+      if (when === 'normal' && !(await titleSet(page))) low.push(`${lang}: the title off its cartouche’s middle`)
       expect(y.label, `${lang} ${JSON.stringify(y)}`).toBeLessThanOrEqual(y.belt)
       expect(y.wide, lang).toBe(false)
     }
@@ -390,7 +427,7 @@ test('a day with the next occasion’s line, 390 by 844: it stands in the hint�
   const out: string[] = []
   for (const lang of ALL)
     for (const when of ['normal', 'dark'] as const) {
-      await open(page, when, `/?lang=${lang}`)
+      await open(page, when, `/?lang=${lang}`, { runs: true })
       await page.waitForSelector('[data-testid=mihrab-occasion]')
       await page.evaluate(() => document.fonts.ready)
       await page.waitForTimeout(400)
@@ -416,7 +453,7 @@ test('a day with the next occasion’s line, 390 by 844: it stands in the hint�
       expect(Math.abs(y.pill[0] - y.medal - 8), at).toBeLessThanOrEqual(1)
       expect(Math.abs(y.band - y.pill[1] - 8), at).toBeLessThanOrEqual(0.6)
       if (y.next > y.bar - 7.2) out.push(`${lang} ${when} ${Math.round(y.next - y.bar + 8)}`)
-      if ((await titleOff(page)) > 1) out.push(`${lang} ${when}: the title off its cartouche’s middle`)
+      if (!(await titleSet(page))) out.push(`${lang} ${when}: the title off its cartouche’s middle`)
     }
   expect(out).toEqual([])
 })
@@ -583,6 +620,25 @@ test('the motion: transform and opacity only, over within twenty seconds', async
   for (const x of a) {
     expect(x.end).toBeLessThanOrEqual(20_100)
     for (const p of x.props) expect(['offset', 'computedOffset', 'easing', 'composite', 'transform', 'opacity']).toContain(p)
+  }
+})
+
+test('an Eid’s page, a hadith with no translation of the Encyclopedia’s: our explanation of it, marked, or that there is none yet', async ({ page }) => {
+  await phone(page, PHONES[2])
+  await page.route(/\/api\/adhkar\/hadith\/(\d+)/, (r) => r.fulfill({ json: { id: r.request().url().match(/hadith\/(\d+)/)![1], title: 'عنوان للقياس', text: 'نص للقياس وحده.', grade: 'صحيح', attribution: 'سطر للقياس', tier: '1', version: 'v1' } }))
+  for (const lang of ['de', 'ur', 'ja', 'ar']) {
+    await open(page, 'adha', `/today/reminder/eidAdha?lang=${lang}`)
+    const one = page.locator('[data-testid=occasion-hadith-65519]')
+    const has = lang !== 'ja' && lang !== 'ar'
+    await expect(one.locator('.tool-text p'), lang).toHaveText('نص للقياس وحده.')
+    await expect(one.locator('[data-testid=sharh-m2-sharh]'), lang).toHaveCount(has ? 1 : 0)
+    if (has) {
+      await expect(one.locator('.hd-m2-badges .m2-mark').first(), lang).toBeVisible()
+      expect((await one.locator('.hd-m2-text').innerText()).length, lang).toBeGreaterThan(80)
+    }
+    await expect(one.locator('[data-testid=occasion-untranslated]'), lang).toHaveCount(lang === 'ja' ? 1 : 0)
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), lang).toBe(true)
+    if (process.env.SHOTS) await page.screenshot({ path: `${process.env.SHOTS}/eid-page-${lang}.png` })
   }
 })
 

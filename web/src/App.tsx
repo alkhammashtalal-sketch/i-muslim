@@ -514,8 +514,11 @@ export default function App() {
   // never under a reading or a prayer: a new state shows at the launch, at a screen change, or on the way back to the
   // foreground when the home page is at rest (as «يتوفر إصدار جديد» takes it below), outside the prayers' quiet windows.
   const atRest = !welcome && view === 'chat' && route.view === 'chat' && turns.length === 0 && !draft && !homeVoice && sheet === null && !building && aboutSource === null
+  // The welcome page is no reading and no prayer, and what an occasion hangs there comes in softly over a page that does not
+  // move (WelcomeOccasion.tsx): the server's answer shows there too, so an Eid announced since the phone was last opened is
+  // on the first page of its morning, and the home behind it is in the same look before it is seen.
   const atRestRef = useRef(atRest)
-  atRestRef.current = atRest
+  atRestRef.current = atRest || welcomeUp
   const screenKey = `${view}|${location.pathname}|${sheet ?? ''}|${welcome ? 'w' : ''}`
   const firstScreen = useRef(true)
   useEffect(() => {

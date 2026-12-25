@@ -3,6 +3,8 @@
 // `badgeMT`, in each of the 32 languages) and «اجتازت مراجعة مستقلة» (`reviewedTag`), with HadeethEnc named as the
 // source of the Arabic and linked. The Arabic stays above it, always. Paragraphs from `breaks`; the benefits a numbered
 // list. The hadith's own words kept in Arabic are set in Naskh, right to left, inside the line (lang="ar" dir="rtl").
+// `named`: where it stands right under the hadith's own words, with no heading and no Arabic explanation above it, it says
+// that it is the explanation («الشرح» in the reader's language), so «ترجمة آلية» is not read as said of the hadith.
 import { useId } from 'react'
 import { useI18n } from '../../i18n'
 import { fmt, numFmt } from '../../quran/format'
@@ -27,16 +29,22 @@ function Pieces({ pieces }: { pieces: SharhPiece[] }) {
   )
 }
 
-export function SharhM2({ file, row, field, withSource }: { file: SharhFile; row: SharhRow; field: 'sharh' | 'benefits'; withSource: boolean }) {
+export function SharhM2({ file, row, field, withSource, named = false }: { file: SharhFile; row: SharhRow; field: 'sharh' | 'benefits'; withSource: boolean; named?: boolean }) {
   const { t, lang } = useI18n()
   const s = HADITH[lang]
   const num = numFmt(lang)
   const labelId = useId()
+  const nameId = useId()
   const dir = contentDir(file.lang)
   const paras = sharhParagraphs(row)
   const version = file.source.version?.replace(/^v/, '')
   return (
-    <div className={`hd-m2 hd-m2-${field}`} role="group" aria-labelledby={labelId} data-testid={`sharh-m2-${field}`}>
+    <div className={`hd-m2 hd-m2-${field}`} role="group" aria-labelledby={named ? `${nameId} ${labelId}` : labelId} data-testid={`sharh-m2-${field}`}>
+      {named && (
+        <p className="hd-part-sub" id={nameId}>
+          {s.explanation}
+        </p>
+      )}
       <p className="hd-m2-badges" id={labelId}>
         <M2Mark />
         <span className="m2-mark">{t.reviewedTag}</span>

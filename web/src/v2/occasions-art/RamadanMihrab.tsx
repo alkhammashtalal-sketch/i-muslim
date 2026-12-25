@@ -9,9 +9,10 @@
 //     manuscript's double rule, the suhoor's alarm and the fasting's adhkar as rows, «ختمة رمضان»;
 //   - the month's times, each day with its name and Friday marked, with the switch between suhoor and iftar and all the
 //     times; the fatwa on the end of suhoor.
-import { useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from 'react'
+import { useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from 'react'
 import { IconChevronBack } from '../../components/Icons'
 import { langMeta, useI18n } from '../../i18n'
+import { clockOver, OVER } from '../../native/status-bar'
 import { useDaySky } from '../daily/day-clock'
 import { clockText, fill, gregorianText, num, timeOf, unparted } from '../daily/format'
 import { daysText } from '../daily/ramadan/days-text'
@@ -23,6 +24,7 @@ import { useNarrow } from '../daily/ramadan/narrow'
 import { SendTimetable } from '../daily/ramadan/SendTimetable'
 import { RAMADAN } from '../daily/ramadan/strings-ramadan'
 import { goBack } from '../daily/Screen'
+import { softTop } from '../daily/soft-top'
 import { TODAY } from '../daily/strings-today'
 import { courtLine } from '../daily/court-line'
 import { useFit } from '../home/mihrab/fit'
@@ -151,7 +153,8 @@ function Mihrab({ v }: { v: RamadanView }) {
         : state.phase === 'off'
           ? ['', fill(R.yearTitle, { y: num(state.ramadan.year, lang) })]
           : [fill(R.yearTitle, { y: num(state.ramadan.year, lang) }), fill(R.untilRamadan, { d: daysText(state.daysLeft ?? 0, lang) })]
-  const lamps = state.phase === 'ramadan' && art?.set === 'ramadan'
+  // ('off' too: the night that waits for the announcement keeps its lanterns; turned off by the server, there is no `art`)
+  const lamps = (state.phase === 'ramadan' || state.phase === 'off') && art?.set === 'ramadan'
   return (
     <div ref={box} className="rmh-arch" style={{ '--k': k, height: `${(h * k).toFixed(1)}px` } as CSSProperties} data-testid="ramadan-mihrab">
       <svg className="rmh-svg" viewBox={`0 0 ${W} ${h}`} aria-hidden="true" focusable="false">
@@ -212,12 +215,28 @@ function Mihrab({ v }: { v: RamadanView }) {
   )
 }
 
+/** The ground's first and last colours (ramadan-mihrab.css .rmh-ground), for an Android web view that stops at the phone's bars. */
+const ENDS = { day: { top: '#efe1c6', bottom: '#f4efe3' }, night: { top: '#1a2d57', bottom: '#0d1a33' } }
+/** The page and its ground. The ground stands behind the page's scroller, not in it, as the daily frame's light does (Screen.tsx):
+ *  what passes under the phone's clock melts into it at the status area's foot (soft-top.ts), and the app's offline line keeps its
+ *  place above the page. */
 export default function RamadanMihrab({ v }: { v: RamadanView }) {
+  const light = lightOf(useDaySky().state) === 'night' ? 'night' : 'day'
+  // the phone's clock, signal and battery over the ground, light on the night's lapis and dark on the day's paper, while the page stands
+  useEffect(() => clockOver(light === 'night' ? 'night' : 'paper', OVER.page, ENDS[light]).drop, [light])
+  return (
+    <>
+      <div className="rmh-ground" data-light={light} aria-hidden="true" data-testid="ramadan-ground" />
+      <MihrabPage v={v} light={light} />
+    </>
+  )
+}
+
+function MihrabPage({ v, light }: { v: RamadanView; light: 'day' | 'night' }) {
   const { lang } = useI18n()
   const R = RAMADAN[lang]
   const s = TODAY[lang]
   const P = OCC_ART[lang]
-  const night = lightOf(useDaySky().state) === 'night'
   const [all, setAll] = useState(false)
   const state = v.state
   const [table, narrow] = useNarrow(!all && !!v.rows, lang)
@@ -226,7 +245,7 @@ export default function RamadanMihrab({ v }: { v: RamadanView }) {
   const cols = useMemo(() => (all ? (['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'] as const) : (['fajr', 'maghrib', 'isha'] as const)), [all])
   const sub = { fajr: R.fajrSub, maghrib: s.iftar } as Record<string, string>
   return (
-    <div className="dt-screen rmh" data-light={night ? 'night' : 'day'} data-testid="ramadan-page">
+    <div ref={softTop} className="dt-screen rmh" data-light={light} data-testid="ramadan-page">
       <header className="dt-head">
         <button type="button" className="v2-icon-btn" onClick={goBack} aria-label={s.back}>
           <IconChevronBack />
@@ -280,11 +299,13 @@ export default function RamadanMihrab({ v }: { v: RamadanView }) {
                     {v.methodLine}
                   </p>
                   <div className="rmh-seg" role="group" aria-label={R.tableTitle}>
-                    {([false, true] as const).map((x) => (
-                      <button key={String(x)} type="button" aria-pressed={all === x} onClick={() => setAll(x)} data-testid={x ? 'ramadan-view-all' : 'ramadan-view-suhoor'}>
-                        {x ? P.allTimes : P.suhoorIftar}
-                      </button>
-                    ))}
+                    <div>
+                      {([false, true] as const).map((x) => (
+                        <button key={String(x)} type="button" aria-pressed={all === x} onClick={() => setAll(x)} data-testid={x ? 'ramadan-view-all' : 'ramadan-view-suhoor'}>
+                          {x ? P.allTimes : P.suhoorIftar}
+                        </button>
+                      ))}
+                    </div>
                   </div>
                   <div ref={table} className="rm-scroll" tabIndex={0} role="region" aria-labelledby="rm-table-h">
                     <table className="rm-table" data-testid="ramadan-table" data-view={all ? 'all' : 'suhoor'}>

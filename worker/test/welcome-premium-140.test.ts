@@ -25,11 +25,14 @@ describe('the premium painting', () => {
     const bits = b.readUInt32LE(21)
     expect([(bits & 0x3fff) + 1, ((bits >> 14) & 0x3fff) + 1]).toEqual([1320, 2857])
   })
-  it('the design: premium by default, B5 kept whole and chosen by VITE_WELCOME_DESIGN=b5', () => {
-    expect(WELCOME_DESIGN).toBe('premium')
+  it('the design: premium kept whole (VITE_WELCOME_DESIGN=premium), B5 kept whole and chosen by VITE_WELCOME_DESIGN=b5', () => {
+    // the flower arch the default since Talal's word of 15 December 10:45 and 10:48 (relay/w1/topics/welcome-island.md)
+    expect(WELCOME_DESIGN).toBe('flower')
     expect(DESIGNS.b5).toEqual({ src: '/art/welcome-B5.webp', disc: { x: 0.4992, y: 0.3592 }, name: 50 })
     expect(fs.existsSync(path.join(ROOT, 'web/public/art/welcome-B5.webp'))).toBe(true)
-    expect(read('web/src/v2/welcome/design.ts')).toContain("import.meta.env.VITE_WELCOME_DESIGN === 'b5' ? 'b5' : 'premium'")
+    // B8: the flower arch beside them, the default by the one line DEFAULT_DESIGN; premium chosen by its name
+    expect(read('web/src/v2/welcome/design.ts')).toContain("import.meta.env.VITE_WELCOME_DESIGN === 'b5' ? 'b5' : ASKED === 'flower' || ASKED === 'premium' ? ASKED : DEFAULT_DESIGN")
+    expect(read('web/src/v2/welcome/design.ts')).toContain("export const DEFAULT_DESIGN: WelcomeDesign = 'flower'")
     // «مسلم» on the premium disc, 0.86 of B5's
     expect(DESIGNS.premium.name).toBe(43)
     expect(DESIGNS.premium.disc.x * 1320).toBeCloseTo(660.5, 3)
@@ -128,7 +131,7 @@ describe('the cloud, as the reference draws it (ov_P.html)', () => {
     expect(creamCentre(base).y).toBeCloseTo((base.top + FOOT_BOTTOM) / 2, 6)
     expect(creamCentre(base).x).toBeCloseTo((base.left + base.right) / 2, 6)
     const src = read('web/src/v2/welcome/AyahCloud.tsx')
-    expect(src).toContain('<CloudSvg c={SHAPE} cu={cu} />')
+    expect(src).toContain('<CloudSvg c={SHAPE} cu={cu} look={look} />')
     expect(src).not.toMatch(/translateY|cloudGrowth|wl-ayah-wrap/)
   })
   // The app's CSP (style-src 'self') refuses a style="" attribute set by script, so the block measured in place is put

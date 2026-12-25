@@ -125,7 +125,8 @@ async function phone(where: Place = 'riyadh', user = 0) {
     /** The Ramadan page's state, and the count at its head. */
     page: () => {
       const { server, offset, eids } = knows()
-      const shown = occ.wantedOccasions(server, new Date()).includes('ramadan')
+      occ.resetOccasions()
+      const shown = occ.shownRamadanDays()
       const s = ram.ramadanShownState(new Date(), place.timeZone, offset, shown, occ.timesAt(place, opts()), 'maghrib', eids)!
       return { state: s, said: [s.phase, s.ramadan.year, s.phase === 'ramadan' ? s.dayN : null, ram.cardShown(s)] }
     },

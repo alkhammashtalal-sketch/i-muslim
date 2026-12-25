@@ -17,7 +17,11 @@ export const WELCOME_SKY = '#182C57'
 export const SKY_TOP = '#9FC0E8'
 export const PAPER = '#F6F4EF'
 
-const AndroidBars = registerPlugin<{ setBehind(o: { top: string; bottom: string }): Promise<void> }>('AndroidBars')
+type Box = { x: number; y: number; w: number; h: number }
+const AndroidBars = registerPlugin<{
+  setBehind(o: { top: string; bottom: string }): Promise<void>
+  cutout(): Promise<{ rects: Box[]; width: number; height: number }>
+}>('AndroidBars')
 
 /** The bars for what is at the screen's top and at its foot: each its own colour where the page gives it (the home's lapis),
  *  else the night's or the paper's; nothing outside the Android app. */
@@ -30,4 +34,13 @@ export async function androidBars({ ground, foot = ground, top, bottom }: Ends &
   const icons = (g: Ground, bar: SystemBarType) => SystemBars.setStyle({ style: g === 'night' ? SystemBarsStyle.Dark : SystemBarsStyle.Light, bar }).catch(() => undefined)
   await Promise.all([icons(ground, SystemBarType.StatusBar), icons(foot, SystemBarType.NavigationBar)])
   await AndroidBars.setBehind({ top: top ?? (ground === 'night' ? WELCOME_SKY : SKY_TOP), bottom: bottom ?? (foot === 'night' ? WELCOME_SKY : PAPER) }).catch(() => undefined)
+}
+
+/** The display's cutouts (B8, relay/w1/topics/welcome-flower-arch.md item 3): the system's DisplayCutout bounding rects in
+ *  the web view's CSS px (AndroidBarsPlugin.java cutout()), and the web view's size; none outside the Android app, on
+ *  Android before 9, or when the call fails. The welcome page hangs its lantern's chain from a punch hole in the middle. */
+export async function androidCutouts(): Promise<{ rects: Box[]; width: number; height: number }> {
+  const none = { rects: [], width: 0, height: 0 }
+  if (!isAndroid()) return none
+  return AndroidBars.cutout().catch(() => none)
 }

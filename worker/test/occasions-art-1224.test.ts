@@ -121,7 +121,8 @@ describe('no ornament nearer than 8 points to a text (the rule 4 of islamic-art-
       expect(b.toString('ascii', 12, 16)).toBe('VP8X')
       expect([b.readUIntLE(24, 3) + 1, b.readUIntLE(27, 3) + 1]).toEqual([a.w, a.h])
     }
-    expect(fs.readdirSync(path.join(DIR, 'art')).sort()).toEqual(['adha1.webp', 'adha2.webp', 'fitr1.webp', 'fitr2.webp', 'lamp2.webp', 'lamp3.webp'])
+    // and the welcome page's: the painting's own crescent and sun lit, the stars in its colours (occasions-word-1225.test.ts)
+    expect(fs.readdirSync(path.join(DIR, 'art')).sort()).toEqual(['adha1.webp', 'adha2.webp', 'fitr1.webp', 'fitr2.webp', 'lamp2.webp', 'lamp3.webp', 'wl-adha.webp', 'wl-fitr.webp', 'wl-moon.webp', 'wl-sun.webp'])
   })
 })
 
@@ -378,7 +379,8 @@ describe('the air under the belt, by the lines’ ink (occ-air.ts)', () => {
 
   it('never under 8 (the council, 24 December: 3, 4.5 and 3.5 were found), never more than 10, whatever the room', async () => {
     const { AIR, airOf } = await import('../../web/src/v2/occasions-art/occ-air')
-    expect([AIR.least, AIR.most]).toEqual([8, 10])
+    // the eight points, and the half that a browser with whole-point measures leaves out
+    expect([AIR.least, AIR.most]).toEqual([8.5, 10])
     expect(airOf(400, lines)).toBe(AIR.most)
     for (const room of [115 + 4 * AIR.least + AIR.end, 115, 90, -40]) expect(airOf(room, lines)).toBe(AIR.least)
   })
@@ -574,10 +576,11 @@ describe('the build’s switch', () => {
     expect(home).toContain("const Hangings = import.meta.env.VITE_OCC_LANTERNS === 'on' ? lazy(")
     expect(read('web/src/v2/daily/ramadan/RamadanPage.tsx')).toContain("const RamadanMihrab = import.meta.env.VITE_OCC_LANTERNS === 'on' ? lazy(")
     expect(read('web/src/v2/occasions-art/look-entry.tsx')).toContain("const Lazy = import.meta.env.VITE_OCC_LANTERNS === 'on' ? lazy(")
+    expect(read('web/src/v2/welcome/Welcome.tsx')).toContain("const WelcomeOccasion = import.meta.env.VITE_OCC_LANTERNS === 'on' && CLOUDED ? lazy(")
     // the pictures and the style sheets are read by the lazy files alone
     for (const f of fs.readdirSync(DIR).filter((x) => /\.tsx?$/.test(x))) {
       const s = fs.readFileSync(path.join(DIR, f), 'utf8')
-      if (/from '\.\/art\/|import '.*\.css'/.test(s)) expect(['Hangings.tsx', 'OccasionHead.tsx', 'RamadanMihrab.tsx']).toContain(f)
+      if (/from '\.\/art\/|import '.*\.css'/.test(s)) expect(['Hangings.tsx', 'OccasionHead.tsx', 'RamadanMihrab.tsx', 'WelcomeOccasion.tsx']).toContain(f)
     }
   })
 

@@ -33,11 +33,11 @@ export const ART: Record<ArtKey, { w: number; h: number; outline: readonly (read
   lamp2: { w: 180, h: 662, outline: [[0, 0.09, 0.13], [0.08, 0.37, 0.09], [0.36, 0.42, 0.4], [0.41, 0.95, 0.5], [0.94, 1, 0.14]] },
   lamp3: { w: 180, h: 548, outline: [[0, 0.09, 0.13], [0.08, 0.6, 0.05], [0.58, 1, 0.5]] },
   // the two Eids' stars as the council asked for them (24 December): no flower on the chain and no drop, which made them a
-  // tree's baubles; the middle gold, and the Adha's in lapis
-  fitr1: { w: 240, h: 481, outline: [[0, 0.08, 0.09], [0.07, 0.53, 0.04], [0.51, 0.57, 0.12], [0.56, 0.97, 0.5], [0.96, 1, 0.12]] },
-  fitr2: { w: 180, h: 448, outline: [[0, 0.08, 0.11], [0.07, 0.58, 0.05], [0.56, 0.65, 0.11], [0.63, 0.97, 0.5], [0.96, 1, 0.14]] },
-  adha1: { w: 240, h: 477, outline: [[0, 0.08, 0.09], [0.07, 0.53, 0.04], [0.51, 0.61, 0.31], [0.6, 0.93, 0.5], [0.92, 1, 0.31]] },
-  adha2: { w: 180, h: 447, outline: [[0, 0.08, 0.11], [0.07, 0.61, 0.05], [0.59, 0.69, 0.31], [0.67, 0.93, 0.5], [0.92, 1, 0.38]] },
+  // tree's baubles; the middle gold, and the Adha's in lapis; each whole to its lowest point (design/occasions-art/finish-tips.mjs)
+  fitr1: { w: 240, h: 485, outline: [[0, 0.08, 0.09], [0.07, 0.53, 0.04], [0.51, 0.57, 0.12], [0.56, 0.97, 0.5], [0.96, 1, 0.12]] },
+  fitr2: { w: 180, h: 451, outline: [[0, 0.08, 0.11], [0.07, 0.58, 0.05], [0.56, 0.65, 0.11], [0.63, 0.97, 0.5], [0.96, 1, 0.14]] },
+  adha1: { w: 240, h: 481, outline: [[0, 0.08, 0.09], [0.07, 0.53, 0.04], [0.51, 0.61, 0.31], [0.6, 0.93, 0.5], [0.92, 1, 0.31]] },
+  adha2: { w: 180, h: 452, outline: [[0, 0.08, 0.11], [0.07, 0.61, 0.05], [0.59, 0.69, 0.31], [0.67, 0.93, 0.5], [0.92, 1, 0.38]] },
 }
 
 export type Rect = { x0: number; y0: number; x1: number; y1: number }
@@ -136,11 +136,20 @@ export function homePairs(set: ArtSet, edge: (x: number) => number): Pairs {
   return { inner: of(SETS[set].inner, HOME_AT.inner), outer: of(SETS[set].outer, HOME_AT.outer) }
 }
 
+/** The day the moon is drawn for while Ramadan is shown: the day of the month. On its first night the civil day is still Sha'ban's
+ *  last (the look comes at the eve's Maghrib): the new moon's first, never the old one's end. On a thirtieth that the calendar
+ *  alone counts as Shawwal's first, the thirtieth. */
+export const moonDayOf = (h: { day: number; month: number } | null | undefined): number | undefined => (!h ? undefined : h.month < 9 ? 1 : h.month > 9 ? 30 : h.day)
+
+/** The least of the disc drawn lit. By the numbers the crescent of the month's first night is a tenth of a point at its widest and
+ *  the second's one point, on a disc of 41: the disc stood dark and empty. With this it is two points, a thin crescent. */
+export const LEAST_LIT = 0.05
+
 /** The moon as it is on a Hijri day (the first quarter about the 7th, full about the 15th): its lit part as a path. The
  *  right side is lit while it waxes, the left while it wanes, as it is seen from the north. */
 export function moonPath(day: number, cx: number, cy: number, r: number): string {
   const p = (day - 0.5) / 29.53
-  const lit = (1 - Math.cos(2 * Math.PI * p)) / 2
+  const lit = Math.max(LEAST_LIT, moonLit(day))
   const wane = p > 0.5
   const w = (r * Math.abs(1 - 2 * lit)).toFixed(2)
   const f = (n: number) => n.toFixed(2)

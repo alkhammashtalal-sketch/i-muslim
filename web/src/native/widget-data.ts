@@ -33,7 +33,7 @@ import { placeNameIn } from '../v2/daily/place'
 import { totalOffset } from '../daily/hijri'
 import { lastServerHijri, loadHijriOffset, loadPrayerPrefs, loadServerHijri, prayerOptions } from '../v2/daily/store'
 import { knownEids } from '../occasions/eid-store'
-import { civilOf, dayWord, NO_EIDS, type Eids } from '../occasions/eid-rule'
+import { civilOf, dayWord, mayBeFirst, NO_EIDS, type Eids } from '../occasions/eid-rule'
 import { TODAY } from '../v2/daily/strings-today'
 import { getAdhkar, getToolHadith } from '../v2/daily/api'
 import { ADHKAR_SPLIT, countKey, loadCounts, MORNING_EVENING, partItems, type AdhkarPart as ListPart } from '../v2/daily/adhkar/adhkar-model'
@@ -248,7 +248,8 @@ export async function buildWidgetData(now = new Date(), opts: { previous?: Widge
     const windows: WidgetWindow[] = []
     if (place) {
       const d = timesAt(ymd)
-      windows.push(...windowsOfDay(start, end, timesAt(prevYmd(ymd)), d, timesAt(nextYmd(ymd)), lang, tz))
+      const eid = dayWord(ymd, hijriOffset, eids)
+      windows.push(...windowsOfDay(start, end, timesAt(prevYmd(ymd)), d, timesAt(nextYmd(ymd)), lang, tz, eid?.announced && eid.eid ? HOME[lang].occ.names[eid.eid] : null))
       const friday = isFridayYmd(ymd)
       const put = (key: string, name: string, at: Date, prayer: boolean) => {
         const text = timeOf(at, lang, tz)
@@ -379,15 +380,17 @@ export async function buildWidgetData(now = new Date(), opts: { previous?: Widge
 
 /** The day card's occasion line for a day (DayCard.tsx): the occasion that begins that day, else the next one, and
  *  how far it is, in the interface language. None where the Hijri calendar cannot be read. */
-/** The day's windows of the prayer state (add-on 0072-add271 §1), cut at its midnights, each with its short line. */
-export function windowsOfDay(start: number, end: number, yesterday: DayTimes, today: DayTimes, tomorrow: DayTimes, lang: Lang, tz: string): WidgetWindow[] {
+/** The day's windows of the prayer state (add-on 0072-add271 §1), cut at its midnights, each with its short line. `eid`: the name of
+ *  the Eid the server announced for this day, which stands from sunrise to Dhuhr, when its own prayer is prayed, in the place of
+ *  «لا صلاة مفروضة الآن», as the homes leave that line out (occasions-art/look.ts useEidMorning). */
+export function windowsOfDay(start: number, end: number, yesterday: DayTimes, today: DayTimes, tomorrow: DayTimes, lang: Lang, tz: string, eid: string | null = null): WidgetWindow[] {
   return prayerWindows(yesterday, today, tomorrow)
     .filter((w) => w.to.getTime() > start && w.from.getTime() < end)
     .map((w) => ({
       from: Math.max(start, w.from.getTime()),
       to: Math.min(end, w.to.getTime()),
       ...(w.current && { current: w.current }),
-      line: nowShortText(w, lang, tz),
+      line: (w.period === 'after_sunrise' && eid) || nowShortText(w, lang, tz),
       barFrom: w.bar.from.getTime(),
       barTo: w.bar.to.getTime(),
       wait: w.bar.kind === 'wait',
@@ -422,6 +425,8 @@ export function occasionOf(lang: Lang, noon: Date, offset: number, eids: Eids = 
     // Arafah by the calendar alone, the server's word of the month not come when the file was written: a widget has no room for
     // the line that the announcement decides, so it is not named, today, tomorrow or in some days (occasions/eid-rule.ts `unsure`)
     if (occ?.occasion.key === 'arafah' && dayWord(addDays(civilOf(noon), occ.days), offset, eids)?.unsure) return {}
+    // nor Ramadan on a first of it nobody has spoken of (`mayBeFirst`): a widget's day begins at midnight, and the day at its Fajr
+    if (occ?.occasion.key === 'ramadan' && occ.days === 0 && mayBeFirst(civilOf(noon), offset, eids)) return {}
     const s = (HOME[lang] ?? HOME.en).occ
     return occ ? { occasion: joinOf(s.names[occ.occasion.key], occasionWhen(occ.days, s, lang)) } : {}
   } catch {
