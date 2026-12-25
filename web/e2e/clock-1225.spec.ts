@@ -200,7 +200,8 @@ const COVERS: Record<string, { from: string; look?: string; up: (p: Page) => Pro
     from: '/',
     up: async (p) => {
       await openSettings(p)
-      await p.locator('[data-testid=build-start]').click()
+      // the settings that ship, and the new ones, each with its own way to it
+      await p.locator('[data-testid=build-start]:visible, [data-testid=sp-build]:visible').first().click()
     },
     shown: '[data-testid=builder]',
     away: (p) => p.locator('.bd-back').click(),

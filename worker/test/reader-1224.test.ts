@@ -68,6 +68,7 @@ const { loadPrefs, savePrefs } = await import('../../web/src/quran/prefs')
 const { setMushaf } = await import('../../web/src/quran/uthmani')
 const { setTajweedColors } = await import('../../web/src/quran/tajweed')
 const { SURA_AYAT, pageOf, juzOf } = await import('../../web/src/v2/reading/meta')
+const { AyahEnd } = await import('../../web/src/quran/AyahEnd')
 const Before = (await import('../../web/.reader1224/Before')).SuraView
 const After = (await import('../../web/.reader1224/After')).SuraView
 
@@ -187,6 +188,17 @@ describe('the ayat are the same', () => {
     }
   })
   it.skipIf(!full).each(COLOURED)('%s, coloured by the tajweed, the full text: the same markup as before, letter for letter', (...c) => coloured(c, fullSura(c[1], c[5]), mushafs!.hafs.suras[c[1] - 1]))
+})
+
+describe('an ayah and its marker (AyahEnd.tsx)', () => {
+  const read = (html: string) => html.replace(/<[^>]+>/g, '')
+  const draw = (text: string, hidden: boolean) => renderToStaticMarkup(h(AyahEnd, { text, hidden, children: null }))
+  it.each([true, false])('the text as stored, letter for letter and space for space (its words hidden from VoiceOver: %s)', (hidden) => {
+    for (const t of ['كَلِمَةٌ أُخْرَى ۖ وَآخِرُ', 'كَلِمَةٌ  بَعْدَهَا مَسَافَتَانِ', 'وَاحِدَةٌ', ' أَوَّلُهَا', '۞ رُبْعٌ ثُمَّ كَلِمَاتٌ']) expect(read(draw(t, hidden))).toBe(`${t}\u00A0`)
+  })
+  it('the space before the last word is a node of its own: at the end of the words before it, WebKit left it tight and began the line inside the margin', () => {
+    expect(draw('كَلِمَةٌ أُخْرَى وَآخِرُ', true)).toBe('<span aria-hidden="true">كَلِمَةٌ أُخْرَى</span> <span class="ayah-end"><span aria-hidden="true">وَآخِرُ</span>\u00A0</span>')
+  })
 })
 
 describe('the ayah at the top of the screen', () => {
