@@ -520,7 +520,7 @@ async function bars() {
  *  pixels apart. The pictures of this round tell whose it is: a plain page of numbered lines in the same web view (the web
  *  view's, or the phone's); the home, and the home without one kind of style at a time (ours); and beside each the page's own
  *  picture over the debugging port (`-own`: the window's alone where that one is right). To be looked at. */
-async function typing() {
+async function typing(homes = 0) {
   const pic = async (name) => {
     shot(`typing-${name}`)
     const own = await cdp('Page.captureScreenshot', { format: 'png' }).catch((e) => say(`   ${name}: no picture of its own (${e.message})`))
@@ -542,6 +542,20 @@ async function typing() {
     if (window.visualViewport) for (const k of ['resize', 'scroll']) visualViewport.addEventListener(k, () => say('viewport ' + k + ' ' + Math.round(visualViewport.height) + ' from ' + Math.round(visualViewport.offsetTop)))
     for (const k of ['focusin', 'focusout']) addEventListener(k, (e) => say(k + ' ' + e.target.tagName))
   })()`
+  // the same frame by frame (`field`): every frame that differs from the one before it, by the page's own clock. The scroll and the
+  // page's height, the window's, the visual viewport's from its top, the hero's and the column's heights, the field's place
+  const FRAMES = `(() => {
+    const L = (window.__frames = []), t0 = performance.now(); let was = ''
+    const h = (q) => { const e = document.querySelector(q); return e ? Math.round(e.getBoundingClientRect().height) : -1 }
+    const step = () => {
+      const sc = document.querySelector('main'), e = ${BOX}, v = window.visualViewport, r = e ? e.getBoundingClientRect() : { top: -1, height: -1 }
+      const now = 'at ' + (sc ? Math.round(sc.scrollTop) + ' of ' + sc.scrollHeight : '-') + ', window ' + innerHeight + ', seen ' + Math.round(v.height) + ' from ' + Math.round(v.offsetTop) + ', hero ' + h('.mh-hero') + ', column ' + h('.column') + ', field ' + Math.round(r.top) + '+' + Math.round(r.height) + (document.activeElement === e ? ' held' : '')
+      if (now !== was && L.length < 260) L.push(Math.round(performance.now() - t0) + ' ' + now)
+      was = now
+      requestAnimationFrame(step)
+    }
+    step()
+  })()`
   const PLACE = `(() => { const e = ${BOX}, sc = document.querySelector('main'), r = e.getBoundingClientRect(); return JSON.stringify({ top: Math.round(r.top), foot: Math.round(r.bottom), window: innerHeight, at: sc ? Math.round(sc.scrollTop) : -1, focus: document.activeElement === e }) })()`
   const STYLE = (css) => `(() => { const s = document.createElement('style'); s.textContent = ${JSON.stringify(css)}; document.head.appendChild(s) })()`
   const PLAIN = `(() => {
@@ -552,7 +566,7 @@ async function typing() {
     for (let n = 1; n <= 80; n++) html += n === 24 ? '<textarea style="display:block;box-sizing:border-box;width:100%;height:80px;font-size:18px"></textarea>' : line(n)
     document.body.innerHTML = html
   })()`
-  const ROUNDS = [
+  const ROUNDS = homes ? Array.from({ length: homes }, (_, i) => [`home-${i + 1}`, '']) : [
     ['plain', PLAIN],
     ['home', ''],
     ['home-no-mask', STYLE('*,*::before,*::after{-webkit-mask-image:none!important;mask-image:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;filter:none!important;mix-blend-mode:normal!important;isolation:auto!important}')],
@@ -571,6 +585,7 @@ async function typing() {
       if (dress) (await js(dress), await sleep(1500))
       const rest = await js('innerHeight')
       await js(WATCH)
+      if (homes) await js(FRAMES)
       await press('the box', BOX)
       await sleep(3500)
       await pic(name)
@@ -578,6 +593,7 @@ async function typing() {
       const seen = it.top >= 0 && it.foot <= it.window
       say(`${seen ? 'PASS' : 'FAIL'} ${name}: the field at ${it.top} to ${it.foot} of the ${it.window} the keyboard leaves${it.focus ? '' : ', without the focus'}; the page at ${it.at}`)
       for (const w of JSON.parse(await js('JSON.stringify(window.__moves || [])')).slice(0, seen ? 12 : 60)) say(`      ${w}`)
+      if (homes) for (const w of JSON.parse(await js('JSON.stringify(window.__frames || [])'))) say(`      | ${w}`)
       say(`   ${name}: ${rest} high at rest, ${await js('innerHeight')} with the keyboard, scrolled ${await js('Math.round(scrollY)')} of ${await js('document.documentElement.scrollHeight')}`)
       if (name !== 'home' && name !== 'plain') continue
       // does it stay: the page moved by a finger, the keyboard sent away, and brought back
@@ -603,7 +619,7 @@ async function typing() {
 
 const what = process.argv[2]
 if (what === 'typing') {
-  await typing()
+  await typing(Number(process.argv[3]) || 0)
   process.exit(bad ? 1 : 0)
 }
 if (what === 'bars') {
