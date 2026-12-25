@@ -5,8 +5,8 @@
 //   «يُستحب»       the recommended days of data/calendar-events.json (the same days the calendar dotted before), unless
 //                  the day is also one of the days below;
 //   «لا يُصام»     the two Eids, the days of Tashreeq (the 13th of Dhul-Hijjah with them, though a white day), the day or
-//                  two before 1 Ramadan (but for a fast of habit, one made up or a vow, as the hadith and its explanation
-//                  say) and the 30th of Sha'ban, the day of doubt;
+//                  two before 1 Ramadan and the 30th of Sha'ban, the day of doubt (but for a fast of habit, one made up or a
+//                  vow, as the hadith and its explanation say: fasting-line.ts `notHabit`);
 //   «يُكره إفراده» Friday alone, «إلا مع يوم قبله أو بعده». A Friday that is itself a recommended day next to another
 //                  day of the same season (the 15th with the 14th on Thursday, Ashura with Tasu'a) is fasted with it, so
 //                  it is not flagged; the weekly Monday-Thursday alone does not count, or no Friday would ever be.
