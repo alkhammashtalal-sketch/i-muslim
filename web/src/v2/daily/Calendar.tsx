@@ -95,6 +95,26 @@ export function Calendar() {
   const fasts = useMemo(() => new Map((month ?? []).map((d) => [d.date.getTime(), fastDayLocal(d.date, offset, eids, new Date(todayNo))] as const)), [month, offset, eids, todayNo])
   const [fastSheet, setFastSheet] = useState<Date | null>(null)
   const f = FAST[lang]
+  // Reply 0045 ج: the short names (in Arabic the whole names, «الخميس») can be wider than a seventh of a 375 px phone
+  // at 115–135% text. Then the narrow names («خ») are shown, the whole name stays for screen readers; measured, so the
+  // calendar at the phone's usual size keeps the short names.
+  const gridRef = useRef<HTMLDivElement>(null)
+  const [narrow, setNarrow] = useState(false)
+  // (a hook, so before the return below: a month past the Umm al-Qura calendar's own years has no grid, one stepped back has)
+  const noGrid = !month
+  useLayoutEffect(() => {
+    const g = gridRef.current
+    if (!g) return
+    const check = () => {
+      const cell = g.querySelector<HTMLElement>('.dt-cal-wd')
+      const widths = [...g.parentElement!.querySelectorAll<HTMLElement>('.dt-cal-wd-measure span')].map((x) => x.getBoundingClientRect().width)
+      if (cell && widths.length) setNarrow(Math.max(...widths) > cell.clientWidth - 2)
+    }
+    check()
+    const ro = new ResizeObserver(check)
+    ro.observe(g)
+    return () => ro.disconnect()
+  }, [lang, noGrid])
 
   if (!month) {
     const none = (
@@ -115,24 +135,6 @@ export function Calendar() {
   const weekdays = weekdayIn('short')
   const weekdaysNarrow = weekdayIn('narrow')
   const weekdaysLong = weekdayIn('long')
-  // Reply 0045 ج: the short names (in Arabic the whole names, «الخميس») can be wider than a seventh of a 375 px phone
-  // at 115–135% text. Then the narrow names («خ») are shown, the whole name stays for screen readers; measured, so the
-  // calendar at the phone's usual size keeps the short names.
-  const gridRef = useRef<HTMLDivElement>(null)
-  const [narrow, setNarrow] = useState(false)
-  useLayoutEffect(() => {
-    const g = gridRef.current
-    if (!g) return
-    const check = () => {
-      const cell = g.querySelector<HTMLElement>('.dt-cal-wd')
-      const widths = [...g.parentElement!.querySelectorAll<HTMLElement>('.dt-cal-wd-measure span')].map((x) => x.getBoundingClientRect().width)
-      if (cell && widths.length) setNarrow(Math.max(...widths) > cell.clientWidth - 2)
-    }
-    check()
-    const ro = new ResizeObserver(check)
-    ro.observe(g)
-    return () => ro.disconnect()
-  }, [lang])
   const sel = month.find((d) => sameDay(d.date, selected)) ?? null
   const hijriName = (d: CalDay) => hijriWritten(d.date, lang, { day: 'numeric', month: 'long' }, undefined, offset) ?? ''
 
