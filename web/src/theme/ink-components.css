@@ -342,7 +342,7 @@ body > .ink-light {
 .ink-empty-title {
   margin: 8px 0 0;
   font-family: var(--font-display);
-  font-size: 1.625rem;
+  font-size: 1.75rem;
   font-weight: 600;
   line-height: 1.25;
   color: var(--text);
@@ -463,10 +463,16 @@ body > .ink-light {
   display: block;
 }
 :root[data-style='ink']:not([data-ink-home]) .suhoor-next > b {
-  font-size: 1.875rem;
+  font-size: 1.75rem;
   font-weight: 500;
   line-height: 1.35;
   color: var(--text);
+}
+:root[data-style='ink']:not([data-ink-home])[dir='rtl'] .suhoor-next > b {
+  font-family: var(--font-display);
+  font-size: 2.125rem;
+  font-weight: 600;
+  line-height: 1.25;
 }
 
 /* ---------- A picture ready to be sent (daily/month/MonthShareSheet.tsx, reading's share sheets): the second button in the edge of a

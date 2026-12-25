@@ -5,6 +5,7 @@
 // the scholars' words and the tafsir between hairlines; dressed by name-ink.css.
 import { useEffect, useRef, type ReactNode } from 'react'
 import { InkFramed, InkPage } from '../kit'
+import { NAME_FRAMES } from './frames'
 import './name-ink.css'
 
 /** `at`: the name shown; the one turned to is read from its first word. */
@@ -14,7 +15,7 @@ export default function NameInk({ title, at, children }: { title: string; at: st
     stage.current?.scrollTo(0, 0)
   }, [at])
   return (
-    <InkPage title={title} testId="name-ink" className="nci" stageRef={stage}>
+    <InkPage title={title} testId="name-ink" className="nci" frames={NAME_FRAMES} stageRef={stage}>
       <InkFramed of=".nc-item > .ma, .nd-ayah, .tool-text" className="ik-hadith">
         {children}
       </InkFramed>

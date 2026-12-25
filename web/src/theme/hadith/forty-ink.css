@@ -90,8 +90,10 @@
   padding: 0 0 18px;
 }
 .fti .wd-hadith-text {
-  font-size: 1.25rem;
-  line-height: 1.95;
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.9;
+  text-wrap: pretty;
 }
 /* covered: its lines alone, inside the frame */
 .fti .wd-hadith-text.is-hidden {

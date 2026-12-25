@@ -8,9 +8,10 @@
   background: transparent;
 }
 .wqi .wd-hadith-text {
-  font-size: 1.25rem;
+  font-size: 1.375rem;
   font-weight: 700;
   line-height: 1.9;
+  text-wrap: pretty;
 }
 .wqi .wd-hadith > .wd-note {
   margin: 8px 0 0;

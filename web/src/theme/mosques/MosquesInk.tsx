@@ -10,7 +10,7 @@
 //   5 «جامع الجمعة», what is done before the Friday prayer (the lesson's own step) and its lesson;
 //   6 the mosques near; 7 the hadith in the manuscript's frame, its translation outside it; 8 the source and the privacy;
 //   and «حولك»: the disc as a thin instrument, the Qibla in gold, its key, and the mosque pressed under it.
-import { createElement, Fragment, useLayoutEffect, useRef, type ReactElement, type ReactNode } from 'react'
+import { createElement, Fragment, useId, useLayoutEffect, useRef, useState, type ReactElement, type ReactNode } from 'react'
 import { directions, OSM_ATTRIBUTION, OSM_COPYRIGHT_URL, type Mosque } from '../../daily/mosques'
 import { qiblaBearing } from '../../daily/qibla'
 import { useI18n } from '../../i18n'
@@ -470,6 +470,30 @@ function Virtue() {
   )
 }
 
+/** Where the mosques' names stand on the disc, in its drawing's own measure: its thin lines are open there, as each ring is where its
+ *  distance is written (a ring ran through «جامع الإحسان»; the council's third round, item 29). */
+function useNames() {
+  const ref = useRef<HTMLDivElement>(null)
+  const [names, setNames] = useState('')
+  useLayoutEffect(() => {
+    const el = ref.current
+    if (!el) return
+    const all = [...el.querySelectorAll('.mo-dot-l')]
+    const look = () => {
+      const b = el.getBoundingClientRect()
+      if (b.width < 1) return
+      const k = 330 / b.width
+      const box = (r: DOMRect) => `M${((r.left - b.left) * k - 5).toFixed(1)} ${((r.top - b.top) * k).toFixed(1)}h${(r.width * k + 10).toFixed(1)}v${(r.height * k).toFixed(1)}h${(-r.width * k - 10).toFixed(1)}z`
+      setNames(all.map((x) => box(x.getBoundingClientRect())).join(''))
+    }
+    look()
+    const ro = new ResizeObserver(look)
+    for (const x of [el, ...all]) ro.observe(x)
+    return () => ro.disconnect()
+  })
+  return [ref, names] as const
+}
+
 /** «حولك»: the disc, thin lines alone; the marks on it stand where the ornate page's do. */
 function Around({ p, place, failed }: { p: MosquesPage; place: { lat: number; lng: number }; failed: boolean }) {
   const { lang } = useI18n()
@@ -487,25 +511,35 @@ function Around({ p, place, failed }: { p: MosquesPage; place: { lat: number; ln
   const [bx, by] = at(18, R)
   const pct = (v: number) => `${(v * 100).toFixed(2)}%`
   const spot = (d: Dot) => onDisc(ringScale(d.distance), screenDeg(bearingDeg(place, d), heading), rim)
+  const [disc, names] = useNames()
+  const open = useId().replace(/\W/g, '')
   return (
     <div data-testid="mo-pane-around">
-      <div className="mo-disc" role="group" aria-label={P.aroundLabel} data-testid="mo-disc" data-heading={heading == null ? '' : Math.round(heading)}>
+      <div ref={disc} className="mo-disc" role="group" aria-label={P.aroundLabel} data-testid="mo-disc" data-heading={heading == null ? '' : Math.round(heading)}>
         <svg viewBox="0 0 330 330" aria-hidden="true" focusable="false">
           {heading != null && <path className="mo-ahead" d={`M${C} ${C}L${ax} ${ay}A${R} ${R} 0 0 1 ${bx} ${by}Z`} />}
-          {RINGS.map((m) => {
-            // open at the lower end, where its distance is written on it
-            const r = R * ringScale(m)
-            const c = 2 * Math.PI * r
-            return <circle key={m} className="mo-ring" cx={C} cy={C} r={r.toFixed(2)} strokeDasharray={`${(c - 40).toFixed(1)} 40`} transform={`rotate(${(45 + (20 / c) * 360).toFixed(2)} ${C} ${C})`} />
-          })}
-          {Array.from({ length: 36 }, (_, i) => {
-            const deg = screenDeg(i * 10, heading)
-            if (Math.abs(deg - 135) < 9) return null // where «٣ كم» is written
-            const [x1, y1] = at(deg, R)
-            const [x2, y2] = at(deg, R - (i % 9 ? 4 : 8))
-            return <line key={i} className="mo-tick" x1={x1} y1={y1} x2={x2} y2={y2} />
-          })}
-          <line className="mo-qline" x1={C} y1={C} x2={qx} y2={qy} />
+          {names && (
+            <mask id={open} maskUnits="userSpaceOnUse" x="0" y="0" width="330" height="330">
+              <rect width="330" height="330" fill="#fff" />
+              <path d={names} fill="#000" />
+            </mask>
+          )}
+          <g mask={names ? `url(#${open})` : undefined}>
+            {RINGS.map((m) => {
+              // open at the lower end, where its distance is written on it
+              const r = R * ringScale(m)
+              const c = 2 * Math.PI * r
+              return <circle key={m} className="mo-ring" cx={C} cy={C} r={r.toFixed(2)} strokeDasharray={`${(c - 40).toFixed(1)} 40`} transform={`rotate(${(45 + (20 / c) * 360).toFixed(2)} ${C} ${C})`} />
+            })}
+            {Array.from({ length: 36 }, (_, i) => {
+              const deg = screenDeg(i * 10, heading)
+              if (Math.abs(deg - 135) < 9) return null // where «٣ كم» is written
+              const [x1, y1] = at(deg, R)
+              const [x2, y2] = at(deg, R - (i % 9 ? 4 : 8))
+              return <line key={i} className="mo-tick" x1={x1} y1={y1} x2={x2} y2={y2} />
+            })}
+            <line className="mo-qline" x1={C} y1={C} x2={qx} y2={qy} />
+          </g>
           <g transform={`translate(${qx} ${qy})`}>
             <circle className="mo-q" r="9" />
             <rect className="mo-q-k" x="-4" y="-4" width="8" height="8" rx="1" />

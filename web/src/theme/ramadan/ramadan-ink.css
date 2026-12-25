@@ -119,6 +119,12 @@
   line-height: 1.35;
   text-wrap: balance;
 }
+[dir='rtl'] .ri-left-n {
+  font-family: var(--font-display);
+  font-size: 2.125rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
 [dir='ltr'] .ri-left-n {
   font-size: 1.5rem;
 }

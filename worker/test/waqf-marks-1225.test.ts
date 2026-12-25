@@ -6,8 +6,8 @@
 //   3. opening words cut short by an earlier version are never shown, and are written anew from the ayah.
 import fs from 'node:fs'
 import path from 'node:path'
-import zlib from 'node:zlib'
 import { beforeEach, describe, expect, it, vi } from 'vitest'
+import { box, glyphOf, outlines, tables } from './woff'
 
 class MemStorage {
   m = new Map<string, string>()
@@ -33,46 +33,6 @@ const { AyahEnd } = await import('../../web/src/quran/AyahEnd')
 const { AyahWords } = await import('../../web/src/quran/AyahWords')
 const { I18nContext, STRINGS } = await import('../../web/src/i18n')
 
-/** A WOFF 1.0 font's tables, inflated. */
-function tables(file: string): Record<string, Buffer> {
-  const buf = fs.readFileSync(path.join(ROOT, file))
-  expect(buf.toString('latin1', 0, 4), file).toBe('wOFF')
-  const out: Record<string, Buffer> = {}
-  for (let i = 0; i < buf.readUInt16BE(12); i++) {
-    const at = 44 + i * 20
-    const [off, comp, orig] = [4, 8, 12].map((k) => buf.readUInt32BE(at + k))
-    const raw = buf.subarray(off, off + comp)
-    out[buf.toString('latin1', at, at + 4)] = comp < orig ? zlib.inflateSync(raw) : raw
-  }
-  return out
-}
-/** Code point → glyph id (cmap format 4). */
-function glyphOf(cmap: Buffer, c: number): number {
-  for (let i = 0; i < cmap.readUInt16BE(2); i++) {
-    const at = cmap.readUInt32BE(4 + i * 8 + 4)
-    if (cmap.readUInt16BE(at) !== 4) continue
-    const n = cmap.readUInt16BE(at + 6)
-    for (let s = 0; s < n; s += 2) {
-      if (c > cmap.readUInt16BE(at + 14 + s)) continue
-      const start = cmap.readUInt16BE(at + 16 + n + s)
-      if (c < start) return 0
-      const delta = cmap.readInt16BE(at + 16 + 2 * n + s)
-      const ro = at + 16 + 3 * n + s
-      const r = cmap.readUInt16BE(ro)
-      const g = r ? cmap.readUInt16BE(ro + r + (c - start) * 2) : c
-      return g ? (g + delta) & 0xffff : 0
-    }
-  }
-  return 0
-}
-/** Every glyph's outline as the file has it. */
-function outlines(t: Record<string, Buffer>): Buffer[] {
-  const long = t.head.readInt16BE(50) === 1
-  const n = t.maxp.readUInt16BE(4)
-  const at = (i: number) => (long ? t.loca.readUInt32BE(i * 4) : t.loca.readUInt16BE(i * 2) * 2)
-  return Array.from({ length: n }, (_, i) => t.glyf.subarray(at(i), at(i + 1)))
-}
-const box = (g: Buffer) => [2, 4, 6, 8].map((k) => g.readInt16BE(k)) // xMin yMin xMax yMax
 const MARKS = [0x6d6, 0x6d7, 0x6d8, 0x6d9, 0x6da, 0x6db]
 const FACES = [
   ['Amiri Arabic', 'web/node_modules/@fontsource/amiri/files/amiri-arabic-400-normal.woff', 'amiri-arabic-400-waqf', 'web/src/styles/amiri-text.css', '../quran/fonts/'],
@@ -81,7 +41,7 @@ const FACES = [
 
 describe('1. the faces', () => {
   it.each(FACES)('%s: the package’s own file, its six pause marks 0.6 em lower and 0.24 em to the left, nothing else', (family, own, name, css, dir) => {
-    const [a, b] = [tables(own), tables(`web/src/quran/fonts/${name}.woff`)]
+    const [a, b] = [own, `web/src/quran/fonts/${name}.woff`].map((f) => tables(path.join(ROOT, f)))
     for (const k of ['cmap', 'GSUB', 'GDEF', 'OS/2']) expect(b[k].equals(a[k]), k).toBe(true)
     const [was, is] = [outlines(a), outlines(b)]
     expect(is).toHaveLength(was.length)

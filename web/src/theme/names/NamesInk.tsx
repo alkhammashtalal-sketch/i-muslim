@@ -26,7 +26,7 @@ export default function NamesInk({ title, sub, sheet, children }: { title: strin
         {order}
         {source}
       </div>
-      <InkFramed of=".tool-text" className="ik-hadith">
+      <InkFramed of=".tool-text" className="ik-hadith is-ayah">
         {sheet}
       </InkFramed>
     </InkPage>

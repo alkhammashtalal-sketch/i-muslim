@@ -175,11 +175,22 @@
 .sb .sb-n[data-len='5'] {
   font-size: calc(var(--sb-w) * 0.12);
 }
-/* the lone Arabic zero is a speck in the font: drawn larger, 15 points of ink, it reads as the number «٠»; larger still it read as
- * a button that stops (the council of 25 December 2026) */
-.sb .sb-n.is-zero {
-  font-size: calc(var(--sb-w) * 0.39);
-  line-height: 0.6;
+/* where the digits are ٠١٢ or ۰۱۲ the number is in the display face, as every large number of the style (fonts/markazi.css has its digits
+ * each as wide as its ink); its lone «٠» is then 15 points, a number: larger it read as a button that stops (the council of 25 December
+ * 2026) */
+[dir='rtl'] .sb .sb-n {
+  font-family: var(--font-display);
+  font-size: calc(var(--sb-w) * 0.285);
+  font-weight: 500;
+}
+[dir='rtl'] .sb .sb-n[data-len='3'] {
+  font-size: calc(var(--sb-w) * 0.25);
+}
+[dir='rtl'] .sb .sb-n[data-len='4'] {
+  font-size: calc(var(--sb-w) * 0.2);
+}
+[dir='rtl'] .sb .sb-n[data-len='5'] {
+  font-size: calc(var(--sb-w) * 0.16);
 }
 .sb-of {
   position: absolute;

@@ -131,6 +131,21 @@
 .cl-day.is-today .cl-g {
   color: var(--bg);
 }
+/* the numbers stand on one line across the week, over the room of a day's mark: in a box of its own, with no mark under them, that
+ * room showed them 1.5 too high (2.25 in the Latin digits), so there they are in its middle by their ink */
+.cl-day.is-bare.is-today > b,
+.cl-day.is-bare.is-today > .cl-g,
+.cl-day.is-bare.is-chosen > b,
+.cl-day.is-bare.is-chosen > .cl-g {
+  position: relative;
+  top: 1.5px;
+}
+[dir='ltr'] .cl-day.is-bare.is-today > b,
+[dir='ltr'] .cl-day.is-bare.is-today > .cl-g,
+[dir='ltr'] .cl-day.is-bare.is-chosen > b,
+[dir='ltr'] .cl-day.is-bare.is-chosen > .cl-g {
+  top: 2.25px;
+}
 .cl-marks {
   position: absolute;
   right: 0;
@@ -543,8 +558,10 @@
   color: var(--gold-dark);
 }
 .cl .cp-ev-quote {
-  font-size: 1.25rem;
-  line-height: 1.85;
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.9;
+  text-wrap: pretty;
   color: var(--text);
 }
 .cl .cp-ev-tr {
@@ -602,6 +619,10 @@
 .cl .dt-hadith-text {
   border: 0;
   background: transparent;
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.9;
+  text-wrap: pretty;
   color: var(--text);
 }
 .cl .dt-hadith-meta {

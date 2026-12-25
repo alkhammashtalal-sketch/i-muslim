@@ -323,11 +323,14 @@ describe('on: every row of SettingsSheet is in the premium page', () => {
     ])
     // HadithBox.tsx differs by the rule of the incomplete hadiths alone (24 December 2026, incomplete-hadiths-140.test.ts):
     // one line replaced (the explanation open from the start for such a hadith), the rest its own component and import; and by the words
-    // that a line's end does not part (25 December 2026, v2/hadith/adab.tsx: its import, and the text through it)
+    // that a line's end does not part (25 December 2026, v2/hadith/adab.tsx: its import, and the text through it); and by the mark of a weak
+    // hadith on the card of its grade (the same day: in «حبر» its words are regular where a sound one's are bold)
     const box = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/v2/answer/HadithBox.tsx'], { cwd: ROOT, encoding: 'utf8' }).split('\n')
-    expect(box.filter((l) => /^-(?!--)/.test(l))).toEqual(['-        {text}', '-  const [explain, setExplain] = useState(false)'])
-    expect(box.filter((l) => /^\+(?!\+\+)/.test(l))).toHaveLength(34)
+    expect(box.filter((l) => /^-(?!--)/.test(l))).toEqual(["-import { getHadith, type HadithPair } from '../hadith/api'", '-        {text}', '-  const [explain, setExplain] = useState(false)', '-    <article className="card v2-card hd-grade" data-testid="grade-card">'])
+    expect(box.filter((l) => /^\+(?!\+\+)/.test(l))).toHaveLength(36)
     expect(box).toContain('+        {adab(text)}')
+    expect(box).toContain("+import { getHadith, isWeak, type HadithPair } from '../hadith/api'")
+    expect(box).toContain("+    <article className=\"card v2-card hd-grade\" data-testid=\"grade-card\" data-weak={isWeak(h) ? '' : undefined}>")
     // TafsirBox.tsx differs by the mark of Android's back button on its tip alone (24 December 2026, android-back-1210.test.ts)
     const tip = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/v2/answer/TafsirBox.tsx'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[-+](?![-+]{2})/.test(l))
     expect(tip).toHaveLength(2)

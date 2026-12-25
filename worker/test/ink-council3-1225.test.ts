@@ -5,7 +5,9 @@
 //   و no word of the downloads that may be read of the Revelation, «تابع» written; the names soon, their order and their book at the
 //     end; the reciters' photos on paper by night;
 //   ز the way back from a reply; the answer's ayah with the reader's marker, its reference said once; no mark left hanging at a line's end; a
-//     version written one way wherever it is; the openings of «عن التطبيق» and «المصادر».
+//     version written one way wherever it is; the openings of «عن التطبيق» and «المصادر»;
+//   ح (its digits in markazi-digits-1225.test.ts) the headings in three sizes; a framed hadith in one type wherever it is, a weak one's and an
+//     ayah's their own; what stands in a circle in its middle by its ink; the room between a name and what is under it; the stars' line.
 // The look itself is web/e2e/ink-screens-1224.spec.ts (37: the words by their ink).
 import fs from 'node:fs'
 import path from 'node:path'
@@ -126,8 +128,10 @@ describe('د. the qibla’s own face in «حبر»', () => {
     expect(src).toContain("import { turnBy } from '../../daily/qibla'")
     expect(src).not.toMatch(/<rect|bearing - heading|requestPermission|deviceorientation/)
   })
-  it('«°» is no «٥»: two fifths of the number, raised, in the dark gold, in the heart and in the line under the dial', () => {
-    expect(dial({ bearing: 243.8 })).toMatch(/٢٤٤<tspan font-size="8\.80" dy="-7\.92" fill="#7e6230">°<\/tspan>/)
+  it('«°» is no «٥»: a third of the number, raised, in the dark gold, in the heart and in the line under the dial', () => {
+    // (the number in the headings' face, 30 of the drawing's points, as every number that is a title: item 25; in Latin digits in the interface's)
+    expect(dial({ bearing: 243.8 })).toMatch(/font-family="&#x27;Markazi Text&#x27;[^"]*" font-weight="600" font-size="30" fill="#1b3466">٢٤٤<tspan font-family="&#x27;IBM Plex Sans Arabic&#x27;[^"]*" font-size="9" dy="-8" fill="#7e6230">°<\/tspan>/)
+    expect(dial({ bearing: 243.8 }, 'en')).toMatch(/font-family="&#x27;IBM Plex Sans Arabic&#x27;[^"]*" font-weight="700" font-size="22" fill="#1b3466">244<tspan [^>]*font-size="9" dy="-8"/)
     expect(read('web/src/theme/qibla/qibla-ink.css')).toMatch(/\.qb-deg \{\s+position: relative;\s+top: -0\.95em;\s+font-size: 0\.8125rem;\s+color: var\(--gold-dark\);\s+\}/)
     const page = read('web/src/theme/qibla/QiblaInk.tsx')
     for (const said of ['p.advice', 'p.noSensor']) expect(page).toContain(`<Degrees>{${said}}</Degrees>`)
@@ -200,5 +204,96 @@ describe('ز. the answer, the sources, the hanging marks', () => {
     const { tied } = await import('../../web/src/theme/about/tied')
     expect(renderToStaticMarkup(tied(h('p', { className: 'x' }, 'ومعها ما يعينك في يومك.')) as never)).toBe('<p class="x">ومعها ما يعينك في\u00a0يومك.</p>')
     expect(tied(h('p', null, h('b', null, 'أ ب')))).toMatchObject({ props: { children: { type: 'b' } } })
+  })
+})
+
+/** The rules of a sheet: each selector alone, with what it declares. */
+const rulesOf = (f: string) =>
+  [...read(f).replace(/\/\*[\s\S]*?\*\//g, '').matchAll(/([^{}]+)\{([^{}]*)\}/g)].flatMap(([, sel, decl]) =>
+    sel
+      .replace(/\s+/g, ' ')
+      .split(/,(?![^(]*\))/)
+      .map((x) => ({ sel: x.trim(), decl })),
+  )
+/** What a selector has of a property at the end of a sheet, its own rules alone. */
+const has = (f: string, sel: string, prop: string) =>
+  rulesOf(f)
+    .filter((r) => r.sel === sel)
+    .map((r) => new RegExp(`(?:^|;)\\s*${prop}:\\s*([^;]+)`).exec(r.decl)?.[1].trim())
+    .filter(Boolean)
+    .at(-1)
+const sheets = (dir: string): string[] => fs.readdirSync(path.join(ROOT, dir), { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? sheets(`${dir}/${e.name}`) : e.name.endsWith('.css') ? [`${dir}/${e.name}`] : []))
+
+describe('ح. the type, the middles, the room', () => {
+  it('a heading in the headings’ face is 28, 34 or 40; larger, the one number or name a page is for', () => {
+    // the next prayer, the ward’s name, the days of the five whole
+    const heroes = ['.ti-next .ti-next-n 50', '.wi-name 46', '.gi-count-n 46']
+    const all = sheets('web/src/theme').flatMap((f) =>
+      rulesOf(f)
+        .filter(({ sel, decl }) => /font-family: (var\(--font-display\)|'Markazi Text')/.test(decl) && !/\[dir='ltr'\]/.test(sel))
+        .map(({ sel, decl }) => ({ sel, size: 16 * Number(/font-size: (?:min\()?([\d.]+)rem/.exec(decl)?.[1] ?? 0) }))
+        .filter(({ size }) => size > 25),
+    )
+    expect(all.length).toBeGreaterThan(25)
+    expect([...new Set(all.filter((x) => ![28, 34, 40].includes(x.size)).map((x) => `${x.sel} ${x.size}`))].sort()).toEqual(heroes.sort())
+  })
+  it('a hadith in the frame is Amiri’s bold, 22 on a line of 42, on every page; a weak one’s words are regular and an ayah’s are its own', () => {
+    for (const [f, sel] of [
+      ['hadith/hadith-ink.css', '.hdi .hd-text'],
+      ['hadith/qudsi-ink.css', '.qdi .qd-text'],
+      ['hadith/forty-ink.css', '.fti .wd-hadith-text'],
+      ['hadith/riyad-ink.css', '.ryi-matn'],
+      ['hadith/riyad-ink.css', '.ryi .ry-text'],
+      ['plan/quote-ink.css', '.wqi .wd-hadith-text'],
+      ['newmuslim/newmuslim-ink.css', '.ni-hadith'],
+      ['mosques/mosques-ink.css', '.mo-virtue-ar'],
+      ['ward/ward-ink.css', '.wi-hadith-t'],
+      ['calendar/calendar-ink.css', '.cl .cp-ev-quote'],
+      ['calendar/calendar-ink.css', '.cl .dt-hadith-text'],
+      ['ask/ask-ink.css', '.ik-page.aq .aq-reply .sacred.hd-ans-text'],
+      ['lessons/lessons-ink.css', ".li #main .lsn .li-frame .ar[data-ref^='hadith:']:not(.pm-big)"],
+      ['lessons/lessons-ink.css', ".li #main .lsn .li-frame .ar[data-ref^='evidence:']"],
+      // the tasbih’s, Friday’s, the seasons’, the two Eids’, a name’s: the tools’ own hadith
+      ['kit/kit.css', '.ik-hadith:not(.is-ayah) .tool-text p'],
+    ])
+      expect(['font-size', 'font-weight', 'line-height'].map((k) => has(`web/src/theme/${f}`, sel, k)), sel).toEqual(['1.375rem', '700', '1.9'])
+    for (const [f, sel] of [
+      ['hadith/hadith-ink.css', '.hdi .hd-frame.is-weak > .hd-text'],
+      ['hadith/riyad-ink.css', '.ryi-weak > .ryi-matn'],
+      ['hadith/riyad-ink.css', '.ryi .ry-text[data-weak]'],
+      ['ask/ask-ink.css', '.ik-page.aq .aq-reply .hd-grade[data-weak] .sacred.hd-ans-text'],
+    ])
+      expect(has(`web/src/theme/${f}`, sel, 'font-weight'), sel).toBe('400')
+    // a weak one is said so by its own source, and has no gold frame in the book either
+    expect(read('web/src/v2/riyad/RiyadBook.tsx')).toContain("data-weak={h.weak ? '' : undefined}>\n        {h.text}")
+    expect(read('web/src/theme/hadith/RiyadInk.tsx')).toContain('<InkFramed of=".ry-text:not([data-weak])">')
+    expect(read('web/src/v2/answer/HadithBox.tsx')).toContain("data-testid=\"grade-card\" data-weak={isWeak(h) ? '' : undefined}>")
+    // the names’ sheet quotes an ayah in the tools’ own box
+    expect(read('web/src/theme/names/NamesInk.tsx')).toContain('className="ik-hadith is-ayah"')
+  })
+  it('what stands in a circle is in its middle by its ink: the medallion’s name, the plan’s ring and the downloads’, a chosen day with no mark', async () => {
+    const [{ NAME_FRAMES }, { PLAN_FRAMES }, { DOWNLOADS_FRAMES }] = await Promise.all([import('../../web/src/theme/names/frames'), import('../../web/src/theme/plan/frames'), import('../../web/src/theme/reciters/frames')])
+    expect([NAME_FRAMES['.nc-disc'], PLAN_FRAMES['.pli-ring'], DOWNLOADS_FRAMES['.dli-ring']]).toEqual(['y', 'y', 'y'])
+    expect(read('web/src/theme/names/NameInk.tsx')).toContain('frames={NAME_FRAMES}')
+    const cal = 'web/src/theme/calendar/calendar-ink.css'
+    for (const day of ['is-today', 'is-chosen'])
+      for (const n of ['b', '.cl-g']) {
+        expect(has(cal, `.cl-day.is-bare.${day} > ${n}`, 'top')).toBe('1.5px')
+        expect(has(cal, `[dir='ltr'] .cl-day.is-bare.${day} > ${n}`, 'top')).toBe('2.25px')
+      }
+    expect(read('web/src/theme/calendar/CalendarInk.tsx')).toContain("!kind && !single && 'is-bare'")
+  })
+  it('a name and what is under it stand apart; the disc’s lines open where a mosque’s name is; the stars’ line is an edge by day', () => {
+    for (const [f, sel] of [
+      ['mosques/mosques-ink.css', '.mo .ik-row-t + .ik-row-s'],
+      ['reciters/downloads-ink.css', '.dli .ik-row-t + .ik-row-s'],
+      ['goals/goals-ink.css', '.gi-goal-t .ik-row-s'],
+      ['reader/saved-ink.css', '.svi-first + .ik-row-s'],
+    ])
+      expect(has(`web/src/theme/${f}`, sel, 'margin-top'), sel).toBe('4px')
+    expect(has('web/src/theme/reader/saved-ink.css', '.svi-first', 'margin-top')).toBe('8px')
+    const disc = read('web/src/theme/mosques/MosquesInk.tsx')
+    expect(disc).toContain('<g mask={names ? `url(#${open})` : undefined}>')
+    expect(has('web/src/theme/kit/kit.css', ".ik-page:not([data-light='night']) .ik-star:not(.is-now) > .ilm-star-art", 'stroke')).toBe('var(--edge)')
   })
 })

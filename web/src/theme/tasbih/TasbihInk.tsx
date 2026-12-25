@@ -23,7 +23,7 @@ import { platform } from '../../native/platform'
 import { TasbihLockSession } from '../../native/TasbihLockSession'
 import { DhikrSay } from '../../v2/daily/mawaqif/DhikrSay'
 import { fill } from '../../v2/daily/strings-tools'
-import { isDotZero, type Limit } from '../../v2/daily/tasbih/tasbih-model'
+import type { Limit } from '../../v2/daily/tasbih/tasbih-model'
 import { Failed, HadithBlock, Loading, useTools } from '../../v2/daily/ToolParts'
 import { adab } from '../../v2/hadith/adab'
 import { useStill } from '../../v2/home/sky/full/states'
@@ -112,7 +112,7 @@ function Dial({ v, still }: { v: TasbihView; still: boolean }) {
           {/* the number's frame (tb-face, tb-count: the names its measure works on, ring-ink.ts) */}
           <span className="tb-face sb-face" aria-hidden="true">
             <span className="tb-count">
-              <span className={`sb-n${isDotZero(shown) ? ' is-zero' : ''}`} data-len={Math.min(5, shown.length)} data-testid="tasbih-n">
+              <span className="sb-n" data-len={Math.min(5, shown.length)} data-testid="tasbih-n">
                 {shown}
               </span>
             </span>

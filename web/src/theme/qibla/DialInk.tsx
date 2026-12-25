@@ -41,7 +41,10 @@ const RIM = 162
 const CLEAR = 9
 
 const PLEX = "'IBM Plex Sans Arabic', system-ui, sans-serif"
-const NUMBER = 22
+/** The number: where the digits are ٠١٢ or ۰۱۲ in the display face, as every large number of the style, as tall as Plex's elsewhere. */
+const NUMBER = { rtl: { size: 30, weight: 600, face: `'Markazi Text', ${PLEX}` }, ltr: { size: 22, weight: 700, face: PLEX } }
+/** «°», two fifths of a number as tall as that in Plex, and raised to its top. */
+const DEGREE = 9
 const LABEL = 13
 
 /** A star of the sky: eight points, all as long (V2_UI_SPEC.md, rule 9: never four). So small, the two squares of the headings' star
@@ -177,13 +180,13 @@ type Ink = { x: number; y: number; w: number; h: number }
 /** Read once for each word (the heading comes many times a second), at four times its size, for the measure is in whole points. */
 const READ = new Map<string, Ink>()
 const FINE = 4
-function inkOf(text: string, size: number, weight: number, rtl: boolean): Ink {
-  const key = `${weight} ${size} ${rtl} ${text}`
+function inkOf(text: string, size: number, weight: number, face: string, rtl: boolean): Ink {
+  const key = `${weight} ${size} ${face} ${rtl} ${text}`
   const had = READ.get(key)
   if (had) return had
   const g = canvas()
   if (!g) return { x: 0, y: size * 0.35, w: text.length * size * 0.5, h: size * 0.7 }
-  const font = `${weight} ${size * FINE}px ${PLEX}`
+  const font = `${weight} ${size * FINE}px ${face}`
   g.font = font
   g.direction = rtl ? 'rtl' : 'ltr'
   g.textAlign = 'left'
@@ -217,7 +220,7 @@ export default function DialInk({ bearing, heading, live, aligned }: { bearing: 
       document.fonts?.removeEventListener?.('loadingdone', again)
     }
   }, [])
-  const ink = (text: string, size: number, weight: number): Ink => (seen ? inkOf(text, size, weight, rtl) : { x: 0, y: size * 0.35, w: 0, h: size * 0.7 })
+  const ink = (text: string, size: number, weight: number, face = PLEX): Ink => (seen ? inkOf(text, size, weight, face, rtl) : { x: 0, y: size * 0.35, w: 0, h: size * 0.7 })
 
   const ghost = bearing == null
   const h = live ? heading : 0
@@ -229,10 +232,10 @@ export default function DialInk({ bearing, heading, live, aligned }: { bearing: 
   const sides: [number, string][] = [[0, s.compass.n], [90, s.compass.e], [180, s.compass.s], [270, s.compass.w]]
 
   /** A text with the middle of its ink at a place. */
-  const word = (text: string, size: number, weight: number, x: number, y: number, fill: string, more?: ReactNode) => {
-    const i = ink(text, size, weight)
+  const word = (text: string, size: number, weight: number, x: number, y: number, fill: string, face = PLEX, more?: ReactNode) => {
+    const i = ink(text, size, weight, face)
     return (
-      <text x={f(x - i.x)} y={f(y + i.y)} textAnchor="middle" fontFamily={PLEX} fontWeight={weight} fontSize={size} fill={fill}>
+      <text x={f(x - i.x)} y={f(y + i.y)} textAnchor="middle" fontFamily={face} fontWeight={weight} fontSize={size} fill={fill}>
         {text}
         {more}
       </text>
@@ -241,7 +244,8 @@ export default function DialInk({ bearing, heading, live, aligned }: { bearing: 
   const heart = () => {
     const n = live ? num(Math.abs(Math.round(t)), lang) : deg
     const label = live ? (t > 0 ? P.sideRight : P.sideLeft) : s.fromNorthShort
-    const [a, b] = [ink(n, NUMBER, 700), ink(label, LABEL, 500)]
+    const face = NUMBER[rtl ? 'rtl' : 'ltr']
+    const [a, b] = [ink(n, face.size, face.weight, face.face), ink(label, LABEL, 500)]
     const gap = 6
     const half = (a.h + gap + b.h) / 2
     // its lower corners inside the paper; longer words than that are left to the line under the dial
@@ -249,8 +253,8 @@ export default function DialInk({ bearing, heading, live, aligned }: { bearing: 
     return (
       <g data-testid="qd-centre">
         <circle r={HEART} fill={`url(#${id}paper)`} stroke="#6f531c" strokeWidth="0.5" />
-        {word(n, NUMBER, 700, 0, fits ? a.h / 2 - half : 0, '#1b3466', (
-          <tspan fontSize={f(NUMBER * 0.4)} dy={f(-NUMBER * 0.36)} fill="#7e6230">
+        {word(n, face.size, face.weight, 0, fits ? a.h / 2 - half : 0, '#1b3466', face.face, (
+          <tspan fontFamily={PLEX} fontSize={DEGREE} dy="-8" fill="#7e6230">
             °
           </tspan>
         ))}

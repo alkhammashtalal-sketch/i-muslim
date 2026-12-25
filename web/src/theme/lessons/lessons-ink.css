@@ -537,6 +537,13 @@
   font-size: 1.25rem;
   line-height: 1.95;
 }
+/* a hadith in the frame: Amiri's bold, 22 on a line of 42, as on every page (what is said, the row's own, stays as it is) */
+.li #main .lsn .li-frame .ar[data-ref^='hadith:']:not(.pm-big),
+.li #main .lsn .li-frame .ar[data-ref^='evidence:'] {
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.9;
+}
 /* a scholar's words, whoever says them: beside a hairline, not in a frame */
 .li #main .lsn .ruling {
   margin: 0 0 14px;
@@ -758,7 +765,7 @@
   margin-top: 18px;
 }
 .li #main .lsn .pm-choose .card h1 {
-  font-size: min(2rem, 9.8vw);
+  font-size: min(1.75rem, 8.6vw);
 }
 .li #main .lsn .pm-choose .intro-text {
   margin-top: 2px;
@@ -934,7 +941,7 @@
 }
 .li #main .lsn .pm-step {
   font-family: var(--font-display);
-  font-size: min(1.625rem, 8vw);
+  font-size: min(1.75rem, 8vw);
   font-weight: 600;
   text-align: center;
   color: var(--text);

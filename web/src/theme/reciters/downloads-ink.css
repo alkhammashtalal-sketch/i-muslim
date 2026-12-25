@@ -96,6 +96,13 @@
   font-weight: 500;
   line-height: 1.2;
 }
+/* (the display face's digits, as every large number's) */
+[dir='rtl'] .dli-ring-v b {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 600;
+  line-height: 1;
+}
 .dli-ring-v > span {
   font-size: 0.8125rem;
   line-height: 1.25;
@@ -155,6 +162,11 @@
   display: grid;
   flex: none;
   width: 26px;
+}
+
+/* the line under a name 4 lower than a row's, to their letters 8 apart */
+.dli .ik-row-t + .ik-row-s {
+  margin-top: 4px;
 }
 
 /* ---------- By reciter ---------- */
@@ -228,7 +240,7 @@
 .dli-empty-t {
   margin: 8px 0 0;
   font-family: var(--font-display);
-  font-size: min(1.875rem, 9.6vw);
+  font-size: min(1.75rem, 9.6vw);
   font-weight: 600;
   line-height: 1.35;
   text-wrap: balance;

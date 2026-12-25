@@ -781,7 +781,7 @@ describe('5. the style sheets', () => {
           // (`transition: none` takes one away that the ornate sheet gave the same element)
           else if (!(k === 'transition' && v === 'none')) expect(k, at).not.toMatch(/^(transition|letter-spacing)/)
           // (the number in the tasbih's dial is a part of the dial's width)
-          if (k === 'font-size' && !/dt-sunan-sep/.test(sel) && !/^\.sb \.sb-n|^\.sb-of$/.test(sel)) {
+          if (k === 'font-size' && !/dt-sunan-sep/.test(sel) && !/^(\[dir='rtl'\] )?\.sb \.sb-n|^\.sb-of$/.test(sel)) {
             // (`min(…rem, …vw)`: a display word that stops growing where it would no longer keep whole; `min(…rem, …px)`: a
             // number in its star)
             const n = /^(?:min\()?([\d.]+)rem(?:$|, [\d.]+(?:vw|px)\)$)/.exec(v)
@@ -847,8 +847,10 @@ describe('5. the style sheets', () => {
   it('Markazi’s faces hold no Latin letter: the Arabic files’ «A» is never drawn', () => {
     const css = read('web/src/theme/fonts/markazi.css').replace(/\/\*[\s\S]*?\*\//g, '')
     const faces = [...css.matchAll(/@font-face \{([^}]*)\}/g)].map((m) => m[1])
-    expect(faces.map((f) => /font-weight: (\d+)/.exec(f)![1])).toEqual(['400', '500', '600'])
-    for (const f of faces) {
+    // the three of the letters, then its digits alone, each as wide as its ink (markazi-digits-1225.test.ts)
+    expect(faces.map((f) => /font-weight: (\d+)/.exec(f)![1])).toEqual(['400', '500', '600', '400', '500', '600'])
+    for (const f of faces.slice(3)) expect(f).toContain('unicode-range: U+0660-0669, U+06F0-06F9;')
+    for (const f of faces.slice(0, 3)) {
       const ranges = /unicode-range: ([^;]+);/.exec(f)![1].split(',').map((r) => r.trim().replace('U+', '').split('-').map((x) => parseInt(x, 16)))
       const covers = (c: number) => ranges.some(([a, b = a]) => c >= a && c <= b)
       for (const ch of 'AZazÁĂ0-') expect(covers(ch.codePointAt(0)!), ch).toBe(false)

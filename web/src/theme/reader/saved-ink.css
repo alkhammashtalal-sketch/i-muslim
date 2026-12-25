@@ -9,8 +9,10 @@
 .svi-list .ik-row-go {
   padding: 11px 0;
 }
+/* (the ayah 8 under its place, to their letters, and the day 8 under it) */
 .svi-first {
   display: block;
+  margin-top: 8px;
   font-family: var(--font-text);
   font-size: 1.125rem;
   line-height: 1.8;
@@ -49,7 +51,11 @@
   text-decoration: none;
   color: var(--muted);
 }
+.svi-first + .ik-row-s {
+  margin-top: 4px;
+}
 .svi-note .svi-first {
+  margin-top: 0;
   font-size: 1rem;
 }
 .svi-foot {
