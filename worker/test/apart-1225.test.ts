@@ -48,8 +48,8 @@ describe('beside a number, the comma where a zero is a dot', () => {
     expect(countsApart('القواعد المثلى · للشيخ ابن عثيمين', 'ar')).toBe('القواعد المثلى · للشيخ ابن عثيمين')
   })
   it('no line of the app’s code writes a dot against a number, nor asks its look first', () => {
-    // «حبر»'s own pages (web/src/theme) and the languages' strings are read by their own tests
-    const files = execFileSync('git', ['ls-files', 'web/src'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((f) => /\.tsx?$/.test(f) && !/^web\/src\/theme\/|\/packs\//.test(f))
+    // (the languages' strings are read by their own tests)
+    const files = execFileSync('git', ['ls-files', 'web/src'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((f) => /\.tsx?$/.test(f) && !/\/packs\//.test(f))
     const NUMBER = String.raw`(?:num|n|arabicDigits|timeOf|timeText|hourText|dateText|numFmt\(\w+\))\([^()]*(?:\([^()]*\)[^()]*)*\)`
     const against = new RegExp(String.raw`· \$?\{${NUMBER}\}|\{${NUMBER}\} ·|=> ${NUMBER}\)\.join\(' · '\)`)
     const bad = files.flatMap((f) =>
@@ -61,6 +61,20 @@ describe('beside a number, the comma where a zero is a dot', () => {
     )
     expect(bad).toEqual([])
     for (const f of files) expect(read(f), f).not.toMatch(/useApart\(|useDigits\(/)
+    // the lines whose number stands inside a string of the app's: the next prayer, the measured date and its count, a
+    // download's size, a book's page under a star, an answer's references
+    for (const [f, now] of [
+      ['v2/daily/HomeSlots.tsx', "countsApart([when, nowText, placeName].filter(Boolean).join(' · '), lang)"],
+      ['verify/Verify.tsx', 'countsApart(fmt(v.tally, {'],
+      ['verify/Verify.tsx', 'countsApart(fmt(v.honest, {'],
+      ['native/MeaningsStrip.tsx', '{countSepOf(lang)}\n            <bdi>{size}</bdi>'],
+      ['v2/home/sky/heritage/StarHeritage.tsx', '{sepOf(pagesText(x.pages, lang))}'],
+      ['v2/home/sky/heritage/StarHeritage.tsx', '{sepOf(anwaRef)}'],
+      ['theme/ramadan/RamadanInk.tsx', 'hourText(h, lang)).join(countSepOf(lang))'],
+      // an answer's tafsir by its ayat: «التفسير الميسر – البقرة: ٢٥٥، تفسير السعدي – البقرة: ٢٥٥»
+      ['components/Cards.tsx', '{i > 0 && countSepOf(lang)}'],
+    ])
+      expect(read(`web/src/${f}`), f).toContain(now)
   })
 })
 

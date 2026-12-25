@@ -6,7 +6,7 @@ import { bookPath, quranPath } from '../quran/route'
 import raw from './data.json'
 import { VERIFY } from './strings'
 import './verify.css'
-import { numberLocale } from '../i18n/digits'
+import { countsApart, numberLocale } from '../i18n/digits'
 
 // «تحقّق بنفسك» (/verify, command 17): the twelve official cases of the challenge's package, what the app did with
 // each, and the comparison with a general model, from eval/reports/ (scripts/verify/build-data.mjs). For the judges;
@@ -264,7 +264,7 @@ export function Verify({ onTry }: { onTry: (q: string) => void }) {
   const num = numFmt(lang)
   const tally = data.cases.reduce((m, c) => ({ ...m, [c.result]: m[c.result] + 1 }), { pass: 0, fail: 0, manual: 0 } as Record<Result, number>)
   const date = new Intl.DateTimeFormat(numberLocale(lang, { ca: 'gregory', region: lang === 'ar' ? 'SA' : undefined }), { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(`${data.date}T00:00:00Z`))
-  const honest = fmt(v.honest, { date, model: '\u0000' }).split('\u0000')
+  const honest = countsApart(fmt(v.honest, { date, model: '\u0000' }), lang).split('\u0000')
   return (
     <main id="main" className="page verify" tabIndex={-1}>
       <header className="verify-head">
@@ -293,7 +293,7 @@ export function Verify({ onTry }: { onTry: (q: string) => void }) {
           {honest[1]}
         </p>
         <p className="verify-tally">
-          {fmt(v.tally, { pass: num(tally.pass), fail: num(tally.fail), manual: num(tally.manual), n: num(data.cases.length) })}
+          {countsApart(fmt(v.tally, { pass: num(tally.pass), fail: num(tally.fail), manual: num(tally.manual), n: num(data.cases.length) }), lang)}
         </p>
         {v.packageArabic && <p className="small">{v.packageArabic}</p>}
       </header>
