@@ -1,6 +1,7 @@
 import fs from 'node:fs'
 import { expect, test, type Page } from '@playwright/test'
 import fatwas from '../../data/fatwas.json' with { type: 'json' }
+import { digitsIn } from '../src/i18n/digits'
 import { TODAY } from '../src/v2/daily/strings-today'
 import { HADITH } from '../src/v2/hadith/strings'
 import { READING } from '../src/v2/reading/strings'
@@ -43,7 +44,8 @@ const minutesIn = (s: string) =>
 test.describe('§3 the hadith page references', () => {
   test('4196: two references shown, «كل المراجع» reveals the rest as written; keyboard and reduced motion', async ({ page }) => {
     const api = (await (await page.request.get('/api/hadith/4196?lang=ar')).json()) as { ar: { reference: string } }
-    const lines = api.ar.reference.split(/\r?\n/).filter((l) => l.trim())
+    // as written, but for the numbers, in Arabic digits on an Arabic page (the council of 24 December 2026, item 12)
+    const lines = api.ar.reference.split(/\r?\n/).filter((l) => l.trim()).map((l) => digitsIn(l, 'ar'))
     expect(lines.length).toBeGreaterThan(2)
     await page.goto('/hadith/4196?lang=ar&theme=light')
     const row = page.locator('#hd-text .hd-row', { has: page.locator('.hd-ref') })
@@ -63,7 +65,7 @@ test.describe('§3 the hadith page references', () => {
     await expect(btn).toHaveAttribute('aria-expanded', 'true')
     await expect(page.locator('#hd-refs-rest')).toBeVisible()
     await expect(refs.filter({ visible: true })).toHaveCount(lines.length)
-    // Every line exactly as stored, in order, nothing added.
+    // Every line as stored, in order, nothing added.
     expect((await refs.allTextContents()).join('\n')).toBe(lines.join('\n'))
     await shot(page, 'hadith-4196-ar-open.png', page.locator('#hd-text'))
     // Keyboard: focus and Enter / Space close and open it.
