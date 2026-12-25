@@ -234,6 +234,15 @@ describe('1. nothing missing, nothing new', () => {
     Reading.toggleBookmark(2, 255, { cut: 'اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ', more: true })
     expect(compare('saved', pair, 6)).toEqual([])
   })
+  it('the search’s field stands alone in the kit’s box: one box, one glass, in each look', () => {
+    for (const lang of LANGS)
+      for (const html of both(SearchPage, SearchInk)(lang)) {
+        const boxes = html.split(/(?=<div[^>]* role="search")/).slice(1)
+        expect(boxes.length, lang).toBe(1)
+        const box = boxes[0].slice(0, boxes[0].indexOf('</div>'))
+        expect([box.split('<svg').length - 1, box.split('<input').length - 1, box.split('<div').length - 1], lang).toEqual([1, 1, 1])
+      }
+  })
   it('the search, the memorised pages, the translations: every text and name of the ornate page', () => {
     expect(compare('search', both(SearchPage, SearchInk), 2)).toEqual([])
     expect(compare('hifz', both(HifzPlan, HifzInk), 4)).toEqual([])
