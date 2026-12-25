@@ -279,3 +279,22 @@ for (const lang of ['ar', 'en', 'ur', 'fr'] as const) {
     if (process.platform !== 'linux') expect(r.bad, `${lang}: off the middle by their ink`).toEqual([])
   })
 }
+
+// The first reminder of an adhkar goal brings a part of the page that is asked for only then (the question which of two reminders
+// stays): the sheet it is turned on in closed by itself, and its button opened nothing after it (review of 25 December 2026).
+test('goals286: the first reminder of «أذكار الصباح», turned on in its sheet: the sheet stays, and opens again once closed', async ({ page }) => {
+  await asIosApp(page, 'ar', [{ id: 'g1', title: 'أذكار الصباح', createdAt: '2026-12-25', doneDays: [], target: 30, adhkar: 'morning' }])
+  await page.goto('/today/goals')
+  const sheet = page.getByTestId('goal-reminder')
+  await page.getByTestId('goal-remind').click()
+  await expect(sheet).toBeVisible()
+  await page.getByTestId('goal-reminder-on').click()
+  await expect.poll(() => page.evaluate(() => JSON.parse(localStorage.getItem('muslim.goals.v1') ?? '[]')[0]?.reminder?.on)).toBe(true)
+  await page.waitForTimeout(1000) // the late part has come, and React's third of a second is over
+  await expect(sheet).toBeVisible()
+  await expect(page.getByTestId('goal-reminder-on')).toHaveAttribute('aria-checked', 'true')
+  await page.getByRole('dialog').last().getByRole('button').first().click()
+  await expect(sheet).toBeHidden()
+  await page.getByTestId('goal-remind').click()
+  await expect(sheet).toBeVisible()
+})

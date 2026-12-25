@@ -1,8 +1,11 @@
 // A sheet that leaves the page with its owner (the ayah's panel, taken away by its «×»): what had the focus before it has
-// it again. The page is a stand-in, its dialog as the HTML standard has it: close() gives the focus back, and a dialog
-// removed while it is open gives it back to nothing. What an engine does is the browser's to show (review-reader-1225.md).
+// it again. The page is a stand-in, its dialog as the HTML standard has it: close() gives the focus back and is told of a
+// moment later (its `close` event), and a dialog removed while it is open gives the focus back to nothing. What an engine
+// does is the browser's to show (review-reader-1225.md).
 import { expect, it, vi } from 'vitest'
 
+/** The `close` events the browser has yet to tell. */
+let told: (() => void)[] = []
 class El {
   nodeType = 1
   namespaceURI = 'http://www.w3.org/1999/xhtml'
@@ -11,10 +14,11 @@ class El {
   was: El | null = null
   parentNode: El | null = null
   kids: El[] = []
+  onclosed: ((e: unknown) => void)[] = []
   constructor(readonly nodeName: string) {}
   get tagName() { return this.nodeName }
   get ownerDocument() { return doc }
-  addEventListener() {}
+  addEventListener(type: string, fn: (e: unknown) => void) { if (type === 'close') this.onclosed.push(fn) }
   removeEventListener() {}
   setAttribute() {}
   removeAttribute() {}
@@ -33,6 +37,7 @@ class El {
   close() {
     this.open = false
     if (this.was && body.contains(this.was)) doc.activeElement = this.was
+    told.push(() => this.onclosed.forEach((fn) => fn({ type: 'close', target: this })))
   }
 }
 const make = (_: unknown, name?: string) => new El((name ?? String(_)).toUpperCase())
@@ -42,9 +47,11 @@ for (const [k, v] of Object.entries({ window: (doc.defaultView = { document: doc
 
 vi.mock('../../web/src/components/Ornaments', () => ({ Tashjir: () => null })) // its ornament is measured by the browser
 
-const { act, createElement: h } = await import('../../web/node_modules/react')
+const { act, createElement: h, lazy, StrictMode, Suspense, useState } = await import('../../web/node_modules/react')
 const { createRoot } = await import('../../web/node_modules/react-dom/client')
 const { Sheet } = await import('../../web/src/components/Sheet')
+
+const later = () => act(async () => { for (const tell of told.splice(0)) tell() })
 
 it('a sheet taken off the page while it is open gives the focus back to what opened it, and tells its owner nothing more', async () => {
   const marker = body.appendChild(new El('SPAN'))
@@ -55,5 +62,55 @@ it('a sheet taken off the page while it is open gives the focus back to what ope
   expect(doc.activeElement?.nodeName).toBe('DIALOG')
   await act(async () => root.render(null))
   expect(doc.activeElement?.nodeName).toBe('SPAN')
+  expect(told).toHaveLength(1)
+  await later()
   expect(closed).not.toHaveBeenCalled()
+})
+
+// The development server (main.tsx: StrictMode) runs a new component's effects, their clean-ups and the effects again: a
+// sheet that comes to the page already open is closed and opened at once, and the browser tells of that close after it is
+// open. The gate's «dev» specs run there (.github/workflows/gate-web.yml).
+it('a sheet that comes to the page already open stays open on the development server; Esc closes it and tells its owner once', async () => {
+  told = []
+  const root = createRoot(body.appendChild(new El('DIV')) as never)
+  const closed = vi.fn()
+  await act(async () => root.render(h(StrictMode, null, h(Sheet, { open: true, onClose: closed, title: 'آية ٢', children: null }))))
+  const sheet = doc.activeElement!
+  expect(sheet.nodeName).toBe('DIALOG')
+  expect(told, 'closed and opened again, as React does it there').toHaveLength(1)
+  await later()
+  expect(closed).not.toHaveBeenCalled()
+  expect(sheet.open).toBe(true)
+  sheet.close() // Esc, and Android's Back (native/android/back.ts)
+  await later()
+  expect(closed).toHaveBeenCalledTimes(1)
+  await act(async () => root.render(null))
+})
+
+// In every build: React hides a page while a late part of it comes, and shows it again. It undoes and does again the page's
+// layout effects alone.
+it('a sheet open in a page that waits for a late part of it is open again when the part has come, and Esc still closes it', async () => {
+  told = []
+  const root = createRoot(body.appendChild(new El('DIV')) as never)
+  const closed = vi.fn()
+  let come = () => undefined as void
+  let ask = () => undefined as void
+  const Late = lazy(() => new Promise<{ default: () => null }>((ok) => { come = () => ok({ default: () => null }) })) as never
+  const Page = () => {
+    const [late, setLate] = useState(false)
+    ask = () => setLate(true)
+    return h('div', null, h(Sheet, { open: true, onClose: closed, title: 'الإعدادات', children: null }), late ? h(Late) : null)
+  }
+  await act(async () => root.render(h(Suspense, { fallback: null }, h(Page))))
+  const sheet = doc.activeElement!
+  await act(async () => ask())
+  await later()
+  await act(async () => { come(); await new Promise((r) => setTimeout(r, 400)) }) // (React shows a page again after 0.3 s at the soonest)
+  await later()
+  expect(sheet.open).toBe(true)
+  expect(closed).not.toHaveBeenCalled()
+  sheet.close()
+  await later()
+  expect(closed).toHaveBeenCalledTimes(1)
+  await act(async () => root.render(null))
 })

@@ -74,7 +74,13 @@
  * two boxes meet. */
 .lib-mine.is-many {
   row-gap: 21px;
-  row-gap: max(8px, calc(44.2px - 1.7em));
+}
+/* (apart from it: of two row-gaps in one rule the minifier keeps the last, and Android 10's web view, which reads no max(), stood them
+ * 8 apart; read.css has its max() so) */
+@supports (row-gap: max(1px, 2px)) {
+  .lib-mine.is-many {
+    row-gap: max(8px, calc(44.2px - 1.7em));
+  }
 }
 .lib-mine a,
 .lib-others a {

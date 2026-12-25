@@ -208,6 +208,22 @@ export function useReadingPlace({ sura, ayat, shown, drawn, tracked, link, last,
     },
     [own],
   )
+  // A phone turned or unfolded: its wider text is shorter, and past the middle of a sura the browser takes the page back to
+  // what it now has, and tells of that scroll before it tells of the text's new width (below). The ayah being read is held
+  // from the turn's first word, and that scroll is nobody's reading.
+  useEffect(() => {
+    let wide = window.innerWidth
+    const onTurn = () => {
+      if (window.innerWidth === wide) return
+      wide = window.innerWidth
+      const el = column()
+      if (!el || el.scrollTop <= 0 || !now.current.tracked) return
+      own.begin(400)
+      c.current.held ??= { aya: live.get().aya, how: 'top' }
+    }
+    window.addEventListener('resize', onTurn)
+    return () => window.removeEventListener('resize', onTurn)
+  }, [live, own])
   // The text grows as its font comes in, and as the size is changed in a sheet over it, and takes another width as an
   // Android phone is turned or unfolded: the same ayah stays at the top.
   useEffect(() => {

@@ -226,7 +226,8 @@ function GoalsBefore() {
             onChange={(g) => update(goals.map((x) => (x.id === g.id ? g : x)))}
           />
           {/* Both reminders of an adhkar goal on (the settings' one turned on after the goal's own time): ask which stays. */}
-          {goals.some((g) => g.adhkar && g.reminder) && <GoalConflict goals={goals} onChange={(g) => update(goals.map((x) => (x.id === g.id ? g : x)), true)} />}
+          {/* (waited for by itself: it comes with the first such reminder, while the sheet above it is open) */}
+          <Suspense fallback={null}>{goals.some((g) => g.adhkar && g.reminder) && <GoalConflict goals={goals} onChange={(g) => update(goals.map((x) => (x.id === g.id ? g : x)), true)} />}</Suspense>
         </Suspense>
       )}
 

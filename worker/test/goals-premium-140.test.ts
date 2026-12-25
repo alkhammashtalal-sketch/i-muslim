@@ -123,6 +123,8 @@ describe('off: the two screens as they were (ramadan-148)', () => {
         .replace('const [target, setTarget] = useState(30)', 'const [target, setTarget] = useState(40)')
         .replace(/\n\/\/ «[^\n]*premium design[\s\S]*?\nfunction (WirdPlanBefore|GoalsBefore)\(\) \{/, '\nfunction $1() {')
         .replace(/function (WirdPlanBefore|GoalsBefore)\(/, (_, n) => `function ${n === 'GoalsBefore' ? 'Goals' : 'WirdPlan'}(`)
+        // the question which of two reminders stays, waited for by itself (25 December 2026: the sheet open beside it was closed)
+        .replace(/ {10}\{\/\* \(waited for by itself: [^\n]*\n( {10})<Suspense fallback=\{null\}>(\{goals\.some\([^\n]*\})<\/Suspense>\n/, '$1$2\n')
         // and by a goal's default days (24 December 2026, the council's item 23: thirty, no more forty)
         .replace(/(?:  \/\/ [^\n]*\n){2}(  const \[target, setTarget\] = useState\()30\)/, '$140)')
     for (const f of ['web/src/v2/daily/Goals.tsx', 'web/src/v2/wird/WirdPlan.tsx', 'web/src/v2/daily/Prayed.tsx']) {
