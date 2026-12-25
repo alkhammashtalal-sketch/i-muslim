@@ -99,7 +99,7 @@ export default function SavedInk() {
                   <span className="ik-row-text">
                     <span className="ik-row-t">{[name(b.sura), num(b.aya), fmt(r.page, { n: num(pageOf(b.sura, b.aya)) })].join(countSepOf(lang))}</span>
                     <First x={b} />
-                    <InkSub>{whenLabel(b.at, r, num)}</InkSub>
+                    <InkSub>{whenLabel(b.at, r, num, lang)}</InkSub>
                   </span>
                 </a>
                 <InkIconButton className="svi-x" label={`${r.removeBookmark}: ${name(b.sura)} ${num(b.aya)}`} onClick={() => removeBookmark(b.sura, b.aya)}>
