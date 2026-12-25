@@ -527,5 +527,25 @@
       "size": 27,
       "words": "«سورة الرعد» بحجم 27 من نقاط اللوحة هو الحجم الذي في نموذج الخيار (أ) الذي اختاره طلال («هذا»، 15 ديس 10:48): لا بكسل واحد مختلف بينه وبين الفرع (review-welcome-island-140.md البند 8). فهو معتمد باختياره."
     }
+  },
+  "home-line-1225": {
+    "approval": "25 ديسمبر 2026، المنسّق: سطر المناسبة مكان عبارة القبلة، والشريط أعلى، والخيط على شكل العقد، والتاريخ الميلادي كحلي، و«اختر مدينتك»",
+    "approvedBy": "w1-coordinator",
+    "date": "2026-12-25T15:19+03:00",
+    "relay": [
+      "relay/w1/QUEUE.md (25 ديس 15:19، البند 18؛ و16:50، البند 21)",
+      "relay/w1/0072-review-queue/first-screen-lock-1225/"
+    ],
+    "words": "نظرتُ إلى اللوحتين. الفروق الخمسة مقبولة، وهي من قائمة 24 ديسمبر التي وافق عليها طلال.",
+    "condition": {
+      "words": "بشرط واحد تتأكد منه: عبارة «اضغط لتفعيل القبلة» تعود في اليوم الذي لا مناسبة فيه، ما لم تُفعَّل القبلة.",
+      "met": "60d9d83da; d754da604 (one place all day)",
+      "answer": "شرط العبارة (`60d9d83da`): معتمد كما بنيته. (25 ديس 16:50، البند 21)"
+    },
+    "pictures": {
+      "words": "والصور المرجعية مرة واحدة بعد حزمة «حبر» كما قلت.",
+      "state": "not taken: the two references of today-mihrab and the two of today stand as they were, and the lock's four tests of «يومك» on the Mac differ from them by these five changes until then"
+    },
+    "files": {}
   }
 }
