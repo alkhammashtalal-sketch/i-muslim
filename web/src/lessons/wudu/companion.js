@@ -540,8 +540,8 @@ const ROBE = { upW: [0.166, 0.19], upD: [0.122, 0.112], lowW: [0.19, 0.205], low
 
 // ---- the scene --------------------------------------------------------------------------------------------------
 const THEMES = {
-  day: { robe: 0xf2ede3, skin: 0xc79e7c, ear: 0xb98468, hair: 0x3a2e28, cap: 0xfbfaf6, hemiSky: 0xe4eef9, hemiGround: 0xcbb795, hemi: 1.45, key: 0xfff0db, keyI: 2.3, fill: 0xd6e4ff, fillI: 0.5, rim: 0xeaf2ff, rimI: 0.75, floor: [236, 228, 210], shadow: 0.22, exposure: 1.0, dot: 0x2f8f86, arrow: 0xffffff },
-  night: { robe: 0xf3ecdc, skin: 0xc29a78, ear: 0xb48064, hair: 0x3a2e28, cap: 0xfbf7ee, hemiSky: 0xc3c8de, hemiGround: 0x54442c, hemi: 1.6, key: 0xfff4e4, keyI: 2.2, fill: 0xffd59a, fillI: 0.8, rim: 0xffe9c4, rimI: 0.5, floor: [58, 80, 140], shadow: 0.34, exposure: 1.05, dot: 0x5fd0c4, arrow: 0xfff6dc },
+  day: { robe: 0xf2ede3, skin: 0xc79e7c, ear: 0xb98468, hair: 0x514440, cap: 0xfbfaf6, hemiSky: 0xe4eef9, hemiGround: 0xcbb795, hemi: 1.45, key: 0xfff0db, keyI: 2.3, fill: 0xd6e4ff, fillI: 0.5, rim: 0xeaf2ff, rimI: 0.75, floor: [236, 228, 210], shadow: 0.22, exposure: 1.0, dot: 0x2f8f86, arrow: 0xffffff },
+  night: { robe: 0xf3ecdc, skin: 0xc29a78, ear: 0xb48064, hair: 0x514440, cap: 0xfbf7ee, hemiSky: 0xc3c8de, hemiGround: 0x54442c, hemi: 1.6, key: 0xfff4e4, keyI: 2.2, fill: 0xffd59a, fillI: 0.8, rim: 0xffe9c4, rimI: 0.5, floor: [58, 80, 140], shadow: 0.34, exposure: 1.05, dot: 0x5fd0c4, arrow: 0xfff6dc },
 }
 
 function rugTexture() {

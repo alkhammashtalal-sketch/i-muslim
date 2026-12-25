@@ -268,7 +268,7 @@ describe('the wiping of the head (al-Ma’ida 6, hadith 3444), in both looks', (
           if (face.dot(n) > 0) out++
         }
         const colour = mat.color?.getHexString()
-        if (colour === '3a2e28') hair++
+        if (colour === '514440') hair++
         if (all) expect(out / all, `${look}: ${mat.type} ${colour ?? ''}`).toBeGreaterThan(0.95)
       })
       // «حبر» draws the hair on the head's own surface (ink-figure.js); the companion's own look has it as a part
