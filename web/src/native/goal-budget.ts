@@ -8,29 +8,28 @@
 //      and before the goals' (AdhanAlarmScheduler.renew); before iOS 26 a notification here, for the same floor days,
 //      before the linked adhkar: never in a prayer's place, and never given up for a goal;
 //   3. the adhkar reminders linked to the legal time (the settings' own), for the same days;
-//   4. what else the person turned on in the settings (the portion, the iqama, the reminders …) for the goals' days;
-//   5. the goals' reminders, for GOAL_DAYS days ahead only;
-//   6. then whatever of the settings' plan is left, nearest first, until the 64 are full.
+//   4. the goals' reminders and what else the person turned on in the settings (the portion, the iqama, the reminders
+//      …), for GOAL_DAYS days ahead, the nearest first whichever it is. The goals came after the others until
+//      prayers-first-1225: with every reminder on they had no place at all;
+//   5. then whatever of the settings' plan is left, nearest first, until the 64 are full.
 // With no goal reminder the plan is exactly the settings' plan, as before 1.3.4. The window keeps moving: the app plans
 // again at every open and every return, and the iPhone's background refresh adds the goals' days ahead into the room
 // left (GoalReminders.swift topUp), never taking a prayer's place. Android has no such limit but follows the same plan.
 // Pure: worker/test/goals-280.test.ts (it fails if more than 64 are planned or a prayer leaves for a goal).
 import type { GoalAlert } from '../daily/goal-reminders'
-import { IOS_PENDING_LIMIT, type PlannedAlert } from './bells'
+import { IOS_PENDING_LIMIT, isBell, PRAYER_FLOOR_DAYS, type PlannedAlert } from './bells'
 
 /** The goals are planned this many days ahead, today counted. */
 export const GOAL_DAYS = 3
-/** The prayers of this many days ahead are never given up for a goal. */
-export const PRAYER_FLOOR_DAYS = 7
+/** The prayers of this many days ahead are never given up for a goal, nor for another reminder (bells.ts planAlerts). */
+export { isBell, PRAYER_FLOOR_DAYS }
 const DAY_MS = 86_400_000
-const BELLS = new Set(['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'])
 const LINKED = new Set(['adhkarMorning', 'adhkarEvening'])
-export const isBell = (kind: string) => BELLS.has(kind)
 const SUHOOR = 'suhoor'
 
 export type Budgeted = { alerts: (PlannedAlert | GoalAlert)[]; base: PlannedAlert[]; goals: GoalAlert[] }
 
-/** The settings' plan (`base`, bells.ts planAlerts, at most 64 in time order, with the suhoor's notifications when
+/** The settings' plan (`base`, bells.ts planAlerts, at most 64: the prayers of these days first; with the suhoor's notifications when
  *  they are planned: suhoor.ts suhoorAlerts) and the goals' alerts, as one plan of at most `limit`. */
 export function budgetPlan(base: readonly PlannedAlert[], goals: readonly GoalAlert[], now: number, limit = IOS_PENDING_LIMIT): Budgeted {
   const cap = Math.max(0, Math.min(limit, IOS_PENDING_LIMIT))
@@ -48,8 +47,7 @@ export function budgetPlan(base: readonly PlannedAlert[], goals: readonly GoalAl
     sorted.filter((a) => isBell(a.kind) && a.at <= floorEnd),
     sorted.filter((a) => a.kind === SUHOOR && a.at <= floorEnd),
     sorted.filter((a) => LINKED.has(a.kind) && a.at <= floorEnd),
-    sorted.filter((a) => !isBell(a.kind) && !LINKED.has(a.kind) && a.kind !== SUHOOR && a.at <= goalEnd),
-    [...nearGoals].sort(byTime),
+    [...sorted.filter((a) => !isBell(a.kind) && !LINKED.has(a.kind) && a.kind !== SUHOOR && a.at <= goalEnd), ...nearGoals].sort(byTime),
     sorted,
   ]
   const taken = new Set<PlannedAlert | GoalAlert>()

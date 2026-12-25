@@ -207,10 +207,10 @@ describe('C3, D4: «تذكير بالورد» on when a khatma begins', () => {
   })
 
   // Measured (13 Dec): the default set alone keeps seven whole days of the five prayers every day of the year; with the
-  // khatma's reminder on as well (one more a day, after Isha) the 64 hold six on 277 days of 366 and seven on 89. Not a
-  // planner change here (bells.ts orders the 64 by time): the coordinator's to weigh before the flag is turned on
-  // (relay/w1/0072-review-queue/defaults140/c3c5-report.md). This test keeps it from getting worse unnoticed.
-  it('the khatma\'s reminder on with the default set: the 64 hold six whole days of the five prayers at the least (seven without it)', async () => {
+  // khatma's reminder on as well (one more a day, after Isha) the 64 held six on 277 days of 366 (bells.ts ordered the 64
+  // by time alone; relay/w1/0072-review-queue/defaults140/c3c5-report.md). Since prayers-first-1225 the prayers of seven
+  // days take their places first: seven, every day of the year, with the khatma's reminder or without it.
+  it('the khatma\'s reminder on with the default set: the 64 hold seven whole days of the five prayers, as without it', async () => {
     const { D } = await device({}, 'fresh')
     // the default set as stored values, so the app's loaders read them whatever the flag's committed value
     const raws = D.MANAGED_KEYS.map((k) => [k, D.rawWithDefault(k, { storage: LS, native: true, live: true })!] as const)
@@ -239,7 +239,7 @@ describe('C3, D4: «تذكير بالورد» on when a khatma begins', () => {
     }
     console.log(`defaults-cond-140: whole days of the five prayers over a year, reminder off ${JSON.stringify(floors.off)}, on ${JSON.stringify(floors.on)}; under seven on ${worst.length} days (${worst.slice(0, 6).join(' ')}…)`)
     expect(Math.min(...Object.keys(floors.off).map(Number))).toBeGreaterThanOrEqual(7)
-    expect(Math.min(...Object.keys(floors.on).map(Number))).toBeGreaterThanOrEqual(6)
+    expect(Math.min(...Object.keys(floors.on).map(Number))).toBeGreaterThanOrEqual(7)
   })
 })
 
