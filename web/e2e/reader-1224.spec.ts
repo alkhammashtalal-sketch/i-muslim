@@ -553,7 +553,7 @@ test.describe('«…»', () => {
     await open(page, '/quran/2')
     let sheet = await openOptions(page)
     const rows = await sheet.locator('.rdr-row').evaluateAll((els) => els.map((e) => [e.querySelector('.rdr-row-label')!.textContent, e.querySelector('.rdr-row-value')?.textContent ?? '']))
-    expect(rows.map((r) => r[0])).toEqual(['القارئ', 'طريقة القراءة', 'المصاحف', 'القراءات', 'الخط والحجم', 'تكرار الآيات', 'تنزيل السورة', 'من أول السورة', 'عن هذه الطبعة والتلاوة'])
+    expect(rows.map((r) => r[0])).toEqual(['القارئ', 'طريقة القراءة', 'المصاحف', 'القراءات', 'الخط والحجم', 'تكرار الآيات', 'السورة على جهازك', 'من أول السورة', 'عن هذه الطبعة والتلاوة'])
     const value = Object.fromEntries(rows)
     expect(value['القارئ']).toBeTruthy()
     expect(value['طريقة القراءة']).toBe('صفحة')

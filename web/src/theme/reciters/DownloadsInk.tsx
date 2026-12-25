@@ -214,7 +214,7 @@ export default function DownloadsInk() {
 /** The suras on the device in a thin ring; its gold arc their share of one Mushaf (whole past 114). */
 function Ring({ n, label, lang }: { n: number; label: string; lang: string }) {
   const C = 2 * Math.PI * 42
-  // «سورة منزّلة» in the ring as on the board; a word longer than the ring is wide (German's, English's) under it
+  // «السور» in the ring; a word longer than the ring is wide (German's, English's) under it
   const under = label.split(/\s+/).some((w) => [...w].length > 8)
   return (
     <div className="dli-ring-w" data-testid="rcp-ring">

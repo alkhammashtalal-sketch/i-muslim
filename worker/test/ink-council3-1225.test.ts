@@ -149,6 +149,27 @@ describe('و. the downloads, the names, the reciters', () => {
     expect(page).toMatch(/<InkButton kind="line" className="dli-on" onClick=\{resumeAll\} disabled=\{!online\} testId="rcp-resume">\s+\{t\.resume\}\s+<\/InkButton>/)
     expect(page).not.toContain('InkPlay')
   })
+  it('in the whole Arabic interface no word of downloading stands beside a sura, an ayah or the Quran: «سورة منزّلة» may be read of the Revelation', async () => {
+    const walk = (d: string): string[] => fs.readdirSync(path.join(ROOT, d), { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(`${d}/${e.name}`) : /\.tsx?$/.test(e.name) ? [`${d}/${e.name}`] : []))
+    const found: string[] = []
+    let read_ = 0
+    for (const f of walk('web/src')) {
+      const src = read(f)
+      if (!/نز[\u064b-\u0650\u0652]*\u0651|تنزيل/.test(src)) continue
+      read_++
+      const code = src.replace(/\/\*[\s\S]*?\*\//g, '').replace(/^\s*\/\/.*$/gm, '')
+      for (const [, one, two, three] of code.matchAll(/'((?:[^'\\\n]|\\.)*)'|"((?:[^"\\\n]|\\.)*)"|`((?:[^`\\]|\\.)*)`/g))
+        for (const said of (one ?? two ?? three ?? '').split(/[.؟!\n]/))
+          // (its shadda is written: «المنزل» is a house)
+          if (/نز[\u064b-\u0650\u0652]*\u0651|تنزيل/.test(said) && /سور|[آا]ي[ةا]|القر[آا]ن/.test(said)) found.push(`${f}: ${said.trim()}`)
+    }
+    expect(read_).toBeGreaterThan(8)
+    expect(found).toEqual([])
+    const [{ RECITERS_PREMIUM_TEXT }, { DOWNLOADS }, { DISPLAY }] = await Promise.all([import('../../web/src/v2/polish/reciters/strings-reciters-premium'), import('../../web/src/quran/download-strings'), import('../../web/src/v2/reading/display-strings')])
+    // the ring's word: no form of the number, whatever it is
+    expect([RECITERS_PREMIUM_TEXT.ar.ringLabel, RECITERS_PREMIUM_TEXT.en.ringLabel]).toEqual(['السور', 'Suras downloaded'])
+    expect([DOWNLOADS.ar.downloaded, DISPLAY.ar.rangeDone]).toEqual(['جاهزة ✓', 'سور هذا النطاق كلها على جهازك ✓'])
+  })
   it('«هو الله»: what the list is and why not the well-known one, the search, the names; then in what order they stand and their book', () => {
     const page = read('web/src/theme/names/NamesInk.tsx')
     const at = ['{intro}', '{why}', '{quote}', '<InkSearchBox', '{list}', '{order}', '{source}'].map((x) => page.indexOf(x))

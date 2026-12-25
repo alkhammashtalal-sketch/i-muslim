@@ -2,7 +2,7 @@
 // photos in gold rings; boards reciters-board-v2.jpg and final-v2-reciters.png), read only in a build with
 // VITE_POLISH_RECITERS=on (quran/Quran.tsx loads it lazily behind the switch; off, v2/reading/Reciters.tsx as it was).
 // Nothing of the page goes: the search, the chips (all, favourites, the riwayat), the favourites' group, the star, the
-// chosen mark, the group of those heard by whole suras, MushafDownload in every state with «تنزيل من سورة إلى سورة»,
+// chosen mark, the group of those heard by whole suras, MushafDownload in every state with «من سورة إلى سورة»,
 // the notes and the Quran Foundation credit; ReciterAvatar with its photos as it is (the initial where there is none).
 // New:
 //   1 «قارئك الآن» on top: the waves (art/rc_wave.jpg, Gemini, as the board places it) under a dark lapis that keeps the

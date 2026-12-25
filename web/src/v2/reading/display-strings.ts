@@ -67,13 +67,13 @@ const ar: DisplayStrings = {
   digitsLatn: 'عربية',
   preview: 'معاينة',
   reset: 'إعادة الضبط',
-  rangeTitle: 'تنزيل من سورة إلى سورة',
+  rangeTitle: 'من سورة إلى سورة',
   rangeFrom: 'من سورة',
   rangeTo: 'إلى سورة',
   rangeSize: 'عدد السور: {n}، نحو {size}',
-  rangeAsk: 'نزّل هذه السور',
-  rangeConfirm: 'تُنزَّل السور من {from} إلى {to} بصوت {name}، نحو {size}، سورةً بعد سورة. ويمكنك إيقافه واستئنافه.',
-  rangeDone: 'سور هذا النطاق كلها منزّلة ✓',
+  rangeAsk: 'احفظها على جهازك',
+  rangeConfirm: 'تُحفظ على جهازك السور من {from} إلى {to} بصوت {name}، نحو {size}، سورةً بعد سورة. ويمكنك إيقافه واستئنافه.',
+  rangeDone: 'سور هذا النطاق كلها على جهازك ✓',
   rangeProgress: 'على جهازك من سور النطاق {n} من {m}',
 }
 

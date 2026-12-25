@@ -85,7 +85,7 @@ test.describe('(أ) a downloaded recitation', () => {
     const box = page.getByTestId('mushaf-download')
     await expect(box).toContainText('١١٤ سورة، نحو')
     await page.getByTestId('mushaf-ask').click()
-    await expect(box).toContainText('يُنزَّل المصحف كاملًا بصوت')
+    await expect(box).toContainText('يُحفظ على جهازك المصحف كاملًا بصوت')
     await page.getByTestId('mushaf-start').click()
     await expect(box).toContainText('على جهازك')
     await page.getByTestId('mushaf-pause').click()

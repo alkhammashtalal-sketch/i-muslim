@@ -471,7 +471,7 @@ describe('the options', () => {
     byAyah: true,
     download: true,
     translit: false,
-    words: { reciter: 'القارئ', mode: 'طريقة القراءة', translit: 'النطق', masahif: 'المصاحف', qiraat: 'القراءات', display: 'الخط والحجم', repeat: 'تكرار الآيات', download: 'تنزيل السورة', start: 'من أول السورة', about: 'عن هذه الطبعة والتلاوة' },
+    words: { reciter: 'القارئ', mode: 'طريقة القراءة', translit: 'النطق', masahif: 'المصاحف', qiraat: 'القراءات', display: 'الخط والحجم', repeat: 'تكرار الآيات', download: 'السورة على جهازك', start: 'من أول السورة', about: 'عن هذه الطبعة والتلاوة' },
     values: { reciter: 'قارئ', mode: 'صفحة', masahif: 'نص', qiraat: 'حفص عن عاصم', display: '١٠٠٪', repeat: 'بلا تكرار' },
     subs: { download: 'للاستماع بلا إنترنت' },
   } as const
