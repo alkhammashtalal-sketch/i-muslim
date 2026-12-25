@@ -198,6 +198,12 @@ test.describe('§7 the forbidden window of «now», calmly', () => {
     await expect(page.locator('.dt-next-forbidden')).toHaveCount(0)
     await expect(page.locator('.dt-row.is-now .dt-row-title')).toContainText('بعد صلاة العصر')
     await expect(page.locator('.dt-row.is-now .dt-now-tag')).toHaveText('الآن، لمن صلّى العصر')
+    // 5:00, after dawn: the row stands first, with no line and no tag, for the sunnah of Fajr is prayed in it
+    await page.clock.setFixedTime(new Date('2026-10-22T02:00:00Z'))
+    await page.goto('/today/times?lang=ar&theme=light')
+    await expect(page.locator('.dt-row-title').filter({ hasText: 'بعد الفجر' })).toHaveText('بعد الفجر')
+    await expect(page.locator('.dt-next-forbidden')).toHaveCount(0)
+    await expect(page.locator('.dt-row.is-now')).toHaveCount(0)
   })
 })
 

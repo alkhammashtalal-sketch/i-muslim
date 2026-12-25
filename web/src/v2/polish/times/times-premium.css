@@ -505,6 +505,10 @@
   white-space: nowrap;
   font-variant-numeric: tabular-nums;
 }
+/* the four times in two even lines, not one word of the last alone */
+.tp-forbidden .tp-row-title {
+  text-wrap: balance;
+}
 .tp-forbidden-sheet .dt-card {
   margin: 0;
   box-shadow: none;

@@ -25,6 +25,7 @@ import { WIDGET_STRINGS } from '../../../native/widget-strings'
 import { writtenInLatin } from '../../../../../shared/langs'
 import { countSepOf } from '../../../i18n/digits'
 import { useDaySky } from '../../daily/day-clock'
+import { forbiddenNames } from '../../daily/forbidden-names'
 import { duration, fill, gregorianText, hijriWritten, num } from '../../daily/format'
 import { useHijriOffset } from '../../daily/hijri-offset'
 import { IcChevron, IcPin } from '../../daily/icons'
@@ -330,7 +331,7 @@ function TRow({ title, sub, value }: { title: string; sub?: string; value: strin
   )
 }
 
-/** The three windows in one row (the board's), their quotes, notes and sources whole in the sheet it opens; the window
+/** The four windows in one row (the board's), their quotes, notes and sources whole in the sheet it opens; the window
  *  the time is in now carries its tag as on the classic screen. */
 function ForbiddenRow({ v, onOpen }: { v: TimesView; onOpen: () => void }) {
   const { lang } = useI18n()
@@ -339,10 +340,10 @@ function ForbiddenRow({ v, onOpen }: { v: TimesView; onOpen: () => void }) {
   const comma = langMeta(lang).dir === 'rtl' ? '، ' : ', '
   return (
     <section className="tp-card tp-list">
-      <button type="button" className="tp-link" onClick={onOpen} data-testid="tp-forbidden-open">
+      <button type="button" className="tp-link tp-forbidden" onClick={onOpen} data-testid="tp-forbidden-open">
         <span className="tp-mark" aria-hidden="true" />
         <span className="tp-link-text">
-          <span className="tp-row-title">{[s.afterSunrise, s.beforeZawal, s.afterAsr].join(comma)}</span>
+          <span className="tp-row-title">{forbiddenNames(lang).join(comma)}</span>
           {cur && <span className="tp-now tp-now-soft">{cur === 'after_asr' ? s.forbiddenNowAsr : s.forbiddenNowTag}</span>}
         </span>
         <IcChevron />

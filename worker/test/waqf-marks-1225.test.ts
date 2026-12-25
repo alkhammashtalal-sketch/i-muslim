@@ -1,7 +1,8 @@
 // The Mushaf's pause marks by their word (the council's sharia critic, 25 December 2026): «ج» of «نَوْمٌ ۚ» lay on the two dots
 // of «الْحَيُّ» in the line above (2:255), as 850 of the Quran's 4,272 marks did in an ayah's sheet; a line could open with a mark,
 // away from the word it stops at; and a bookmark kept by an earlier version said «اللَّهُ لَا إِلَٰهَ إِلَّا …».
-//   1. the two Amiri faces are the packages' own but for the six marks' height and place (scripts/glyphs/amiri-waqf.py);
+//   1. the three Amiri faces are the packages' own but for the six marks' height and place (scripts/glyphs/amiri-waqf.py),
+//      the bold of the new Muslim's steps and of the ayat among the adhkar with them;
 //   2. a mark stays on the line of its word, in every place that draws an ayah, and no letter or space changes;
 //   3. opening words cut short by an earlier version are never shown, and are written anew from the ayah.
 import fs from 'node:fs'
@@ -34,13 +35,16 @@ const { AyahWords } = await import('../../web/src/quran/AyahWords')
 const { I18nContext, STRINGS } = await import('../../web/src/i18n')
 
 const MARKS = [0x6d6, 0x6d7, 0x6d8, 0x6d9, 0x6da, 0x6db]
+/** The family, its weight, the package's file, ours, the sheet that declares it, and the height its marks stay under (the
+ *  bold's «قلى» is drawn 0.008 em taller than the regular's). */
 const FACES = [
-  ['Amiri Arabic', 'web/node_modules/@fontsource/amiri/files/amiri-arabic-400-normal.woff', 'amiri-arabic-400-waqf', 'web/src/styles/amiri-text.css', '../quran/fonts/'],
-  ['Amiri Quran Text', 'web/node_modules/@fontsource/amiri-quran/files/amiri-quran-arabic-400-normal.woff', 'amiri-quran-400-waqf', 'web/src/quran/quran.css', './fonts/'],
+  ['Amiri Arabic', 400, 'web/node_modules/@fontsource/amiri/files/amiri-arabic-400-normal.woff', 'amiri-arabic-400-waqf', 'web/src/styles/amiri-text.css', '../quran/fonts/', 1220],
+  ['Amiri Arabic', 700, 'web/node_modules/@fontsource/amiri/files/amiri-arabic-700-normal.woff', 'amiri-arabic-700-waqf', 'web/src/styles/amiri-text.css', '../quran/fonts/', 1225],
+  ['Amiri Quran Text', 400, 'web/node_modules/@fontsource/amiri-quran/files/amiri-quran-arabic-400-normal.woff', 'amiri-quran-400-waqf', 'web/src/quran/quran.css', './fonts/', 1220],
 ] as const
 
 describe('1. the faces', () => {
-  it.each(FACES)('%s: the package’s own file, its six pause marks 0.6 em lower and 0.24 em to the left, nothing else', (family, own, name, css, dir) => {
+  it.each(FACES)('%s %i: the package’s own file, its six pause marks 0.6 em lower and 0.24 em to the left, nothing else', (family, weight, own, name, css, dir, top) => {
     const [a, b] = [own, `web/src/quran/fonts/${name}.woff`].map((f) => tables(path.join(ROOT, f)))
     for (const k of ['cmap', 'GSUB', 'GDEF', 'OS/2']) expect(b[k].equals(a[k]), k).toBe(true)
     const [was, is] = [outlines(a), outlines(b)]
@@ -55,18 +59,26 @@ describe('1. the faces', () => {
       const [p, q] = [box(was[i]), box(is[i])]
       expect(q, `U+${MARKS[k].toString(16)}`).toEqual([p[0] - 240, p[1] - 600, p[2] - 240, p[3] - 600])
       expect(p[1]).toBeGreaterThanOrEqual(1270) // on the line above, as it was
-      expect(q[3]).toBeLessThanOrEqual(1220) // under the highest vowels (1.34 em, 99 of 100 words)
+      expect(q[3]).toBeLessThanOrEqual(top) // under the highest vowels (1.34 em, 99 of 100 words)
     }
     // no advance changes, so no line of the Quran breaks elsewhere
     const nm = a.hhea.readUInt16BE(34)
     expect(b.hhea.readUInt16BE(34)).toBe(nm)
     for (let i = 0; i < nm; i++) expect(b.hmtx.readUInt16BE(i * 4), `glyph ${i}`).toBe(a.hmtx.readUInt16BE(i * 4))
     // and it is the file the app draws with
-    const face = read(css).split('@font-face').find((x) => x.includes(`font-family: '${family}'`) && x.includes('font-weight: 400'))!
+    const face = read(css).split('@font-face').find((x) => x.includes(`font-family: '${family}'`) && x.includes(`font-weight: ${weight}`))!
     expect(face).toContain(`url('${dir}${name}.woff2') format('woff2')`)
     expect(face).toContain(`url('${dir}${name}.woff') format('woff')`)
     expect(fs.readFileSync(path.join(ROOT, `web/src/quran/fonts/${name}.woff2`)).toString('latin1', 0, 4)).toBe('wOF2')
     expect(read('docs/COMPONENTS.csv')).toContain(name)
+  })
+  it('every place that draws with the two weights of «Amiri Arabic» has these files, and the app carries each weight once', () => {
+    const files = fs
+      .readdirSync(path.join(ROOT, 'web/src'), { recursive: true, encoding: 'utf8' })
+      .filter((f) => /\.(css|tsx?)$/.test(f))
+      .map((f) => [f, read(`web/src/${f}`)] as const)
+    expect(files.filter(([, s]) => /url\([^)]*amiri-arabic-(400|700)-normal|from '[^']*amiri-arabic-(400|700)-normal/.test(s)).map(([f]) => f)).toEqual([])
+    expect(files.filter(([, s]) => s.includes('amiri-arabic-700-waqf')).map(([f]) => f).sort()).toEqual(['styles/amiri-text.css', 'v2/cards/nr.ts'])
   })
 })
 

@@ -1,4 +1,4 @@
-"""The pause marks of the Mushaf (ۖ ۗ ۘ ۙ ۚ ۛ) brought down to their word, in the two Amiri faces that draw the ayat.
+"""The pause marks of the Mushaf (ۖ ۗ ۘ ۙ ۚ ۛ) brought down to their word, in the three Amiri faces that draw the ayat.
 
 The King Saud University text gives a pause mark a space of its own («الْقَيُّومُ ۚ لَا»). On a space Amiri has no place for
 it, so it stood where its outline is drawn: 1.3 em to 1.8 em over the line, on the letters of the line above. Measured on
@@ -9,8 +9,12 @@ left, in the middle of the two spaces between the word and the next: 1 of 4,272 
 the reading, and 2 come within 0.02 em of a letter beside them. No letter, no width and no vowel changes, so no line breaks
 elsewhere; a mark that stands on a letter (the anchors) stands where it stood, by its own word.
 
+The bold (700) draws ayat too: the new Muslim's steps in «مزخرف», and the ayat among the adhkar (2:285-286 of the night and
+of sleep). There «قلى» of 47:19 stood under «إلا الله» of the line above, as a stop within the word of tawhid (the council,
+the same day). It has the same outlines at the same place, so they come down as the regular's.
+
 Reads the files the app installs (@fontsource/amiri 5.3.0 and @fontsource/amiri-quran 5.3.0, SIL OFL 1.1, no reserved
-name) and writes web/src/quran/fonts/amiri-*-400-waqf.woff2 and .woff. worker/test/waqf-marks-1225.test.ts holds them to
+name) and writes web/src/quran/fonts/amiri-*-waqf.woff2 and .woff. worker/test/waqf-marks-1225.test.ts holds them to
 this. Build time only (fontTools, brotli and zopfli; docs/COMPONENTS.csv):
   python3 -m venv /tmp/ft && /tmp/ft/bin/pip install fonttools brotli zopfli
   /tmp/ft/bin/python -I scripts/glyphs/amiri-waqf.py
@@ -25,6 +29,7 @@ sfnt.USE_ZOPFLI = True
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 FACES = {
     'amiri-arabic-400-waqf': 'web/node_modules/@fontsource/amiri/files/amiri-arabic-400-normal.woff',
+    'amiri-arabic-700-waqf': 'web/node_modules/@fontsource/amiri/files/amiri-arabic-700-normal.woff',
     'amiri-quran-400-waqf': 'web/node_modules/@fontsource/amiri-quran/files/amiri-quran-arabic-400-normal.woff',
 }
 OUT = os.path.join(ROOT, 'web/src/quran/fonts')

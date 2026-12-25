@@ -198,7 +198,7 @@ describe('ز. the answer, the sources, the hanging marks', () => {
   })
   it('the answer’s ayah has the reader’s own marker; under the frame its reference is not said a second time, where its tab says it', () => {
     const css = read('web/src/theme/reader/read-ink.css')
-    expect(css.match(/:is\(\.is-reading, \.ayah-sheet, \.rdd-preview, \.mp-fallback, \.aq-reply\) \.mkp/g)).toHaveLength(2)
+    expect(css.match(/:is\(\.is-reading, \.ayah-sheet, \.rdd-preview, \.mp-fallback, \.aq-reply, \.dhikr-ayat\) \.mkp/g)).toHaveLength(2)
     expect(read('web/src/components/Cards.tsx')).toMatch(/\{!\(import\.meta\.env\.VITE_THEME_INK === 'on' && up && many && q\.kind === 'ayah'\) && \(\s+<span className="ref" lang="ar">/)
   })
   it('a version is written one way, in the language’s digits and with no «v»: «الإصدار ١٫٧٫٠»', async () => {

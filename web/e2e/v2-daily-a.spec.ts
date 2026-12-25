@@ -101,7 +101,8 @@ test('prayer times: six times, the next prayer, the night, forbidden times with 
   await expect(page.getByText(ar.lastThird)).toBeVisible()
   // The quotes are the stored texts' own words.
   const quotes = await page.locator('.dt-quote').allTextContents()
-  expect(quotes).toHaveLength(3)
+  expect(quotes).toHaveLength(4)
+  expect(quotes[0]).toBe('«… بعد طلوع الفجر إلى طلوع الشمس، هذا وقت نهي، لا يصلى فيه إلا سنة الفجر، وفريضة الفجر، أو تحية المسجد»')
   const sources = [...fatwas.fatwas.map((f) => f.answer), fatwas.books[0].passage].join('\n')
   // «… » stands where words before a quote are left out (reply 0031-add16 §4).
   for (const q of quotes) expect(sources).toContain(q.replace(/^«(… )?|»$/g, ''))

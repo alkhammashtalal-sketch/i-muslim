@@ -382,6 +382,10 @@
   width: 162px;
   margin: 30px auto 0;
 }
+/* the four forbidden times, where they need a second line, in two even ones */
+.ti [data-testid='ti-forbidden-open'] .ik-row-t {
+  text-wrap: balance;
+}
 /* the forbidden times' sheet: its rows between hairlines on the sheet's own ground */
 .ti-forbidden .dt-card {
   padding: 0;
