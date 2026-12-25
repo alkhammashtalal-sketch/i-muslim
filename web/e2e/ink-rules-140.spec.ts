@@ -140,10 +140,17 @@ const measure = (page: Page, lang: string) =>
       const y = Math.min(...v.map((r) => r.top))
       return new DOMRect(x, y, Math.max(...v.map((r) => r.right)) - x, Math.max(...v.map((r) => r.bottom)) - y)
     }
+    // what the page's own scroller shows of it: a button half gone under the page's foot paints nothing there
+    const cut = (e: Element, r: DOMRect | null) => {
+      const port = r && e.closest('.ik-scroll')?.getBoundingClientRect()
+      if (!r || !port) return r
+      const [y, end] = [Math.max(r.top, port.top), Math.min(r.bottom, port.bottom)]
+      return end > y ? new DOMRect(r.left, y, r.width, end - y) : null
+    }
     const ctl = [...scope.querySelectorAll('a[href], button, [role="button"], [role="switch"], [role="radio"], [role="tab"], summary')]
       .filter((e) => seen(e) && !e.closest('.v2-nav'))
       .filter((e, _, all) => !all.some((o) => o !== e && o.contains(e)))
-      .map((e) => ({ e, r: box(e) }))
+      .map((e) => ({ e, r: cut(e, box(e)) }))
       .filter((x): x is { e: Element; r: DOMRect } => !!x.r)
     for (let i = 0; i < ctl.length; i++)
       for (let j = i + 1; j < ctl.length; j++) {
