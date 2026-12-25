@@ -58,6 +58,8 @@
 .sli-explain a {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
+  min-width: 44px;
   min-height: 44px;
   color: inherit;
   text-decoration: underline;
@@ -74,6 +76,8 @@
 .sli-explain > summary {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
+  min-width: 44px;
   min-height: 44px;
   list-style: none;
   text-decoration: underline;

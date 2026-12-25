@@ -129,7 +129,8 @@ const SCREENS = [
   { key: 'hadith', route: '/hadith/4560', on: '.hdi .ik-framed' },
   { key: 'weak', route: '/hadith/65065', on: '.hdi .hd-frame.is-weak' },
   { key: 'forty', route: '/today/forty', on: '.fti .wd-forty-item', press: '.wd-forty-item:nth-child(2) > .wd-forty-head' },
-  { key: 'qudsi', route: '/today/qudsi/1', on: '.qdi .ik-framed' },
+  // (outside Arabic, with no reviewed translation in the stand-in's files: its one line)
+  { key: 'qudsi', route: '/today/qudsi/1', on: '.qdi .ik-framed, .qdi .qd-none' },
   { key: 'salaf', route: '/today/salaf', on: '.sli .sli-row-t' },
   { key: 'names', route: '/today/names', on: '.nmi .nm-list' },
   { key: 'name', route: '/today/name/1', on: '.nci .nc-shamsa' },
@@ -289,7 +290,7 @@ test('1. every text and name of «مزخرف» is in «حبر», on every screen
         said += was.runs.length
         for (const r of new Set([...was.runs, ...was.names])) if (!now.all.includes(r)) bad.push(`${x.key} ${lang} ${at}: «${r}»`)
       }
-  expect(said, 'the ornate screens speak').toBeGreaterThan(ONLY.length ? 12 * ONLY.length * SAID.length : 4000)
+  expect(said, 'the ornate screens speak').toBeGreaterThan(ONLY.length ? 12 * ONLY.length * TONGUES.length : 4000)
   expect(bad).toEqual([])
 })
 
@@ -386,6 +387,10 @@ const narrow = (page: Page, safe: number) =>
       if (!p || !n.textContent?.trim() || p.closest('.sr-only, dialog, .ik-pinned, .sb-n')) continue
       const cs = getComputedStyle(p)
       if (cs.visibility === 'hidden' || !p.checkVisibility()) continue
+      // (heard, not seen: a part of the page that says the page's name again)
+      if (p.clientWidth <= 1 && p.clientHeight <= 1 && cs.overflowX === 'hidden') continue
+      // (a text folded to its first lines, with what opens it whole under it: its lines out of sight are over nothing)
+      const fold = p.closest('.is-cut')?.getBoundingClientRect().bottom ?? Infinity
       const s = n.textContent.trim().replace(/\s+/g, ' ').slice(0, 28)
       const range = document.createRange()
       range.selectNodeContents(n)
@@ -393,7 +398,7 @@ const narrow = (page: Page, safe: number) =>
       while (side && !/(auto|scroll)/.test(getComputedStyle(side).overflowX)) side = side.parentElement
       const moves = !!side && side.scrollWidth > side.clientWidth + 1
       for (const r of range.getClientRects()) {
-        if (r.width < 2) continue
+        if (r.width < 2 || r.top > fold - 2) continue
         if (!moves && (r.left < -0.5 || r.right > innerWidth + 0.5)) out.push(`past the edge: «${s}»`)
         if (r.top < safe - 1 && r.bottom > 0 && p.closest('.ik-head')) out.push(`under the clock: «${s}»`)
         boxes.push({ p, r, s })
@@ -1185,7 +1190,8 @@ test('26. item 12: in Arabic a source’s and a hadith’s number in Arabic digi
         const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT)
         for (let n = walk.nextNode(); n; n = walk.nextNode()) {
           const e = n.parentElement
-          if (!e || e.closest('script, style, [lang="en"], [dir="ltr"], textarea') || !e.checkVisibility()) continue
+          // (the encyclopedia's explanation is its own text whole: an ayah's number that it writes inside it stays as written)
+          if (!e || e.closest('script, style, [lang="en"], [dir="ltr"], textarea, .hd-ex') || !e.checkVisibility()) continue
           const text = (n.textContent ?? '').trim()
           // a run with a Latin letter keeps its own digits: «Book 2, Hadith 363», «mp3quran.net», a library's version
           const ours = text.replace(/[A-Za-z0-9@][A-Za-z0-9 .,:/_@()+-]*/g, (m) => (/[A-Za-z]/.test(m) ? '' : m))
