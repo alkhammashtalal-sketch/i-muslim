@@ -172,6 +172,16 @@ describe('the gate’s two runs (web/scripts/gate-specs.mjs)', () => {
     // an empty list is never given to Playwright, which would run every file
     expect(gate.match(/if \[ -z "\$(?:DEVS|PREV)" \]; then .*exit 0; fi/g)).toHaveLength(2)
   })
+  it('a spec whose pages the premium build draws by other code has a build of its own there: the store’s with its header’s switch alone', () => {
+    const own = (set: string, only = '') => spawnSync('node', ['scripts/gate-specs.mjs', 'own', set], { cwd: path.join(ROOT, 'web'), encoding: 'utf8', env: { ...process.env, GATE_ONLY: only } }).stdout.trim()
+    expect([own('premium'), own('store')]).toEqual(['VITE_ART_KIT=on', ''])
+    expect([own('premium', 'e2e/art-kit-1224.spec.ts'), own('premium', 'e2e/times-premium-140.spec.ts')]).toEqual(['VITE_ART_KIT=on', ''])
+    expect(read('.github/workflows/gate-web.yml')).toMatch(/OWN=\$\(node scripts\/gate-specs\.mjs own \$RELEASE_FLAGS\)\n\s+if \[ -n "\$OWN" \]; then\n\s+env RELEASE_FLAGS=store \$OWN npx vite build --outDir dist-own/)
+    // and the spec opens it: every page of the kit, and those the premium build still draws by its parts
+    const spec = read('web/e2e/art-kit-1224.spec.ts')
+    expect(spec).toContain('if (OWN) test.use({ baseURL: OWN, storageState: ')
+    expect(spec).toContain('1 clear, with every premium screen on: ')
+  })
   it('a run of the units alone says so in the list, never to be read as the whole gate, and every other run keeps its jobs', () => {
     const gate = read('.github/workflows/gate-web.yml')
     expect(gate).toContain("run-name: \"${{ inputs.only == 'units' && 'units only' || inputs.only && format('named specs only, {0}', inputs.only) || '' }}\"")

@@ -16,6 +16,9 @@
 //   4 «المواقيت»: the page is read in the order it is seen; the first city set keeps its button and the focus;
 //   5 with no connection, the service worker's own copy draws the four pictures.
 // The home in part 1 is measured on any build; the rest needs the switch (ART_KIT=1). SHOTS=<dir> saves the scenes.
+// In the gate's premium run most of these pages are drawn by their premium pages' own code, which has no piece: the whole of
+// it runs there on a build of its own, the store's with the switch alone (OWN_URL; web/scripts/gate-specs.mjs OWN), and the
+// pages that the premium build still draws by these parts are measured in that build too.
 //   cd web && VITE_ART_KIT=on npx vite build --outDir <on> && npx vite preview --outDir <on> --port <p>
 //   ART_KIT=1 BASE_URL=http://localhost:<p> [OFF_URL=http://localhost:<p2>] SHOTS=<dir> npx playwright test e2e/art-kit-1224.spec.ts --project=mobile
 import fs from 'node:fs'
@@ -32,8 +35,10 @@ test.beforeEach(({}, info) => test.skip(info.project.name !== 'mobile', 'phone w
 test.use({ storageState: ORNATE, viewport: { width: 440, height: 956 }, deviceScaleFactor: 3, serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', bypassCSP: true })
 test.setTimeout(180_000)
 
-// the gate's premium run builds with the switch on, and the store's build beside it (gate-web.yml, release-flags.json)
-const KIT = process.env.ART_KIT === '1' || process.env.RELEASE_FLAGS === 'premium'
+// the gate's premium run: a build with the switch alone, the store's, and the premium one (gate-web.yml, release-flags.json)
+const OWN = process.env.OWN_URL ?? ''
+if (OWN) test.use({ baseURL: OWN, storageState: { cookies: [], origins: [...ORNATE.origins, { ...ORNATE.origins[0], origin: OWN }] } })
+const KIT = process.env.ART_KIT === '1' || !!OWN || process.env.RELEASE_FLAGS === 'premium'
 const needsKit = () => test.skip(!KIT, 'a build with VITE_ART_KIT=on (ART_KIT=1)')
 const OFF = process.env.OFF_URL ?? (process.env.RELEASE_FLAGS === 'premium' ? (process.env.OLD_URL ?? '') : '')
 const SHOTS = process.env.SHOTS ?? ''
@@ -316,6 +321,15 @@ for (const p of PAGES)
     const art = { 'ilm-headpiece': 'headpiece', 'ilm-divider': 'divider', 'ilm-frame': 'corner', 'ilm-ring': 'ring' }[p.piece]
     expect(list.map((r) => r.file), 'the piece’s own picture is measured').toContain(`/assets/${art}.webp`)
     judge(p.key, list)
+  })
+
+// the pages with no premium page of their own: the same parts, in the build that has every premium screen on
+for (const p of only(['ward', 'sleep', 'istikhara', 'hadith']))
+  test(`1 clear, with every premium screen on: ${p.key}`, async ({ page }) => {
+    test.skip(!OWN, 'the gate’s premium run, where this spec has a build of its own beside it')
+    await open(page, { ...p, url: `${process.env.BASE_URL}${p.url}` })
+    await dressed(page, p.piece)
+    judge(p.key, await measure(page))
   })
 
 test('1 clear: nine deformations of the live page are each caught', async ({ page }) => {

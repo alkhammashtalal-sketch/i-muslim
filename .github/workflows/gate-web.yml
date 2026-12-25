@@ -128,6 +128,13 @@ jobs:
             RELEASE_FLAGS=store npx vite build --outDir dist-store > /dev/null
             (npx vite preview --outDir dist-store --port 8805 --strictPort &) ; sleep 4
             export OLD_URL=http://localhost:8805 POLISH_G1=1 ADHKAR_FOCUS=1
+            # a spec whose pages the premium build draws by other code: the store's build with its own header's switch beside it
+            OWN=$(node scripts/gate-specs.mjs own $RELEASE_FLAGS)
+            if [ -n "$OWN" ]; then
+              env RELEASE_FLAGS=store $OWN npx vite build --outDir dist-own > /dev/null
+              (npx vite preview --outDir dist-own --port 8806 --strictPort &) ; sleep 4
+              export OWN_URL=http://localhost:8806
+            fi
           fi
           BASE_URL=http://localhost:8804 npx playwright test $PREV $PART --retries=1 --reporter=list,json > ../pw-prev-${{ matrix.shard }}.json || echo "preview specs failed" >> ../failed.txt
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4

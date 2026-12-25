@@ -2,6 +2,7 @@
 //   node scripts/gate-specs.mjs <dev|preview> <store|premium> [<i> <n>]
 //   node scripts/gate-specs.mjs <data|data-part> <store|premium>
 //   node scripts/gate-specs.mjs shard <store|premium> <i> <n>
+//   node scripts/gate-specs.mjs own <store|premium>
 // dev or preview: by the spec's own header, «vite preview» in it (its first 40 lines) or not, as the gate always did.
 // store or premium: a spec whose header gives its build a switch (VITE_POLISH_TIMES=on npx vite build …) runs where
 // web/release-flags.json has that switch on. On the store's build it waited a minute for a screen that is not there and
@@ -14,6 +15,7 @@
 // are left to the Mac: for want of those files, of WebKit, of the native build (its copy of the texts, its CSP), or of
 // the Mac's own font engine (the ink is measured there: Linux draws it 1.5–2 px off).
 // shard: Playwright's arguments for job i of n (jobOf); dev or preview with the same i and n: the specs of that job alone.
+// own: the switches of the build that a spec of the run has to itself (OWN), as its header gives them; nothing when it has none.
 // GATE_ONLY=«e2e/a.spec.ts e2e/b.spec.ts»: the lists hold these alone; a name that is no spec
 // here, or one of the other run's, is refused, so a run of named specs is never green for having run nothing.
 import fs from 'node:fs'
@@ -28,6 +30,11 @@ export const BOTH = ['polish-g1.spec.ts', 'adhkar-focus-140.spec.ts', 'clock-122
 /** Specs that measure the store's screens though their header's build has a switch of its own: ink-webkit-140 opens the
  *  adhkar list, the times, the goals and the settings as they ship, and the reading mode only where the build has it. */
 export const STORE = ['ink-webkit-140.spec.ts']
+
+/** Specs whose pages the premium run draws by other code: they have a build of their own there, the store's with the switches
+ *  of their header alone (OWN_URL). With every premium screen on, the art kit is seen on four of its fifteen pages, and 36
+ *  of its 48 tests waited three minutes each, twice, for a page that is not in that build (run 51784193899). */
+export const OWN = ['art-kit-1224.spec.ts']
 
 /** The specs whose tests take minutes each, and the jobs each is split over in the store's run (each file runs its tests in
  *  parallel mode, so Playwright's shards divide it by test). Measured in runs 51688866356 and 51711298813: the lessons in 30
@@ -96,8 +103,8 @@ if (process.argv[1] && path.resolve(process.argv[1]) === import.meta.filename) {
   }
   // the whole run's list, or one job's part of it
   const takes = i === undefined ? () => true : jobOf(set, Number(i), Number(n)).takes
-  if (!['dev', 'preview', 'data', 'data-part'].includes(kind) || !['store', 'premium'].includes(set)) {
-    console.error('gate-specs.mjs <dev|preview|data|data-part> <store|premium> [<i> <n>] | shard <store|premium> <i> <n>')
+  if (!['dev', 'preview', 'data', 'data-part', 'own'].includes(kind) || !['store', 'premium'].includes(set)) {
+    console.error('gate-specs.mjs <dev|preview|data|data-part> <store|premium> [<i> <n>] | shard <store|premium> <i> <n> | own <store|premium>')
     process.exit(2)
   }
   const only = (process.env.GATE_ONLY ?? '').split(/\s+/).filter(Boolean).map((f) => f.replace(/^(web\/)?e2e\//, ''))
@@ -108,6 +115,11 @@ if (process.argv[1] && path.resolve(process.argv[1]) === import.meta.filename) {
   if (unknown.length || other.length || (process.env.GATE_ONLY && !only.length)) {
     console.error(`gate-specs.mjs: ${[unknown.length ? `no such spec: ${unknown.join(' ')}` : '', other.length ? `not in the ${set} run: ${other.join(' ')}` : ''].filter(Boolean).join('; ') || 'GATE_ONLY names no spec'}`)
     process.exit(2)
+  }
+  if (kind === 'own') {
+    const mine = OWN.filter((f) => setsOf(f).includes(set) && (!only.length || only.includes(f)))
+    console.log([...new Set(mine.flatMap((f) => buildsOf(f).flat().map(([k, v]) => `${k}=${v}`)))].join(' '))
+    process.exit(0)
   }
   for (const f of specs()) {
     if (only.length && !only.includes(f)) continue
