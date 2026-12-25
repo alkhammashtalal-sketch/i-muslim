@@ -49,7 +49,16 @@ build() {
 }
 
 UDID=
+# The phone's own zone is the Mac's: GitHub's is UTC, and an Eid announced for the Kingdom is told only to who is wholly in it
+# (web/src/occasions/engine.ts, announcedDay: the place and the phone). On GitHub's machine alone, never on the project's Mac.
+riyadh() {
+  [ "${GITHUB_ACTIONS:-}" = true ] || return 0
+  sudo systemsetup -settimezone Asia/Riyadh > /dev/null 2>&1
+  [ "$(date +%z)" = +0300 ] || sudo ln -sf /var/db/timezone/zoneinfo/Asia/Riyadh /etc/localtime
+  echo "the phone's zone: $(date +%z)" >> "$RES"
+}
 phone() { # <type> <runtime>
+  riyadh
   UDID=$(sim create "check $1" "com.apple.CoreSimulator.SimDeviceType.$1" "com.apple.CoreSimulator.SimRuntime.$2") || { echo "no simulator $1 $2" >> "$RES"; sim list runtimes >> "$RES"; return 1; }
   # the software keyboard, as on a phone
   defaults write com.apple.iphonesimulator ConnectHardwareKeyboard -bool false
