@@ -60,6 +60,11 @@
 .di .rdd-digits {
   font-weight: inherit;
 }
+/* (the Complex's Hafs draws a mark of its own where Urdu writes its ye: that name is in the app's letters there) */
+[lang='ur'] .di .rdd-font-hafs {
+  font-family: var(--font-ui);
+  font-size: inherit;
+}
 
 /* ---------- The mushafs: rows between hairlines, a tick on the chosen one ---------- */
 .di .rdd-mushafs {
