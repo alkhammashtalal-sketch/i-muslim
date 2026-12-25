@@ -10,7 +10,7 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import App from './App.tsx'
 import { loadPack } from './i18n/pack-load'
-import { isNative } from './native/platform'
+import { isAndroid, isNative } from './native/platform'
 import { watchKeyboardViewport } from './components/keyboard-viewport'
 import { PageStands } from './components/PageStands'
 import { initialLang, initialWorld } from './settings'
@@ -41,7 +41,9 @@ else
 
 // The status area keeps the page's own paper or sky while the keyboard is up (CLAUDE.md §8 «حتى لا يتكرر» 4;
 // components/keyboard-viewport.ts): the column follows the visual viewport, the document is never lifted under the clock.
-watchKeyboardViewport()
+// Not in Android's app, whose window the phone itself makes shorter: its newer web views (Chrome 145 on Android 17) take the keyboard
+// off twice for a moment, 242 points of 578, and a page held to that lost the question's field under the keyboard (25 December 2026).
+if (!isAndroid()) watchKeyboardViewport()
 
 const start = () =>
   createRoot(document.getElementById('root')!).render(

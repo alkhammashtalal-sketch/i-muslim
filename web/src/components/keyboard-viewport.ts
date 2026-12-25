@@ -9,7 +9,7 @@
 // column is made as high as what is left (its own style; html[data-kb] marks it) and the document is held at its top: the
 // page scrolls in its own scroller, as with the keyboard down, and the status area stays the page's own. Nothing else
 // changes: with the keyboard down the attribute is never set (the first screen and every layout as before), Android's
-// web view (which resizes itself) never shortens the visual viewport under the window, and a field in a sheet or
+// app is left out (main.tsx: its window is made shorter by the phone, and stays so), and a field in a sheet or
 // anything fixed keeps the system's own lift (its box would otherwise stay under the keyboard).
 
 /** How much shorter than the column the visual viewport must be to count as the keyboard (the toolbar is less). */

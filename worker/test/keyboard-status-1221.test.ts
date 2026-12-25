@@ -265,7 +265,9 @@ describe('the keyboard up: the column follows the visual viewport and the docume
   })
   it('no style sheet touched (the first screen\u2019s CSS as it was, budget-0072-add160); the watcher installed once at the start', () => {
     expect(read('web/src/styles/app.css')).not.toContain('data-kb')
-    expect(read('web/src/main.tsx')).toContain('watchKeyboardViewport()')
+    // on the iPhone, in its app and its browser, and in Android's browser; Android's app has the phone's own shorter window, and its
+    // newer web views count the keyboard twice for a moment (25 December 2026; on the phone: scripts/android-emu, `field`)
+    expect(read('web/src/main.tsx').match(/^.*watchKeyboardViewport\(.*$/gm)).toEqual(['if (!isAndroid()) watchKeyboardViewport()'])
     // nothing drawn: no new element, no colour (CLAUDE.md §8 «حتى لا يتكرر» 1)
     const src = read('web/src/components/keyboard-viewport.ts')
     expect(src).not.toMatch(/createElement|style\.(background|color)|insertBefore|append\(/)
