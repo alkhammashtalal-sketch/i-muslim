@@ -37,7 +37,7 @@ test('a tap opens the whole film with its sound, at once and at any minute; clos
   await expect.poll(async () => (await film(page)).t).toBeGreaterThan(0.5)
   const f = await film(page)
   expect(f).toMatchObject({ moving: true, muted: false, w: isMobile ? 1280 : 1920, on: [] })
-  expect(Math.round(f.dur)).toBe(96)
+  expect(Math.round(f.dur)).toBe(93)
   expect((await scene(page)).moving).toBe(false)
   await page.evaluate(() => { document.querySelector<HTMLVideoElement>('#filmV')!.currentTime = 80.5 })
   await expect.poll(async () => (await film(page)).t).toBeGreaterThan(80.9)

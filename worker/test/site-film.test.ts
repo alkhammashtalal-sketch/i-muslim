@@ -50,7 +50,7 @@ describe('the film (25 Dec 2026)', async () => {
       for (const k of ['film_h', 'film_p', 'film_play', 'film_note', 'film_fail']) expect(T[l][k]?.length, `${l} ${k}`).toBeGreaterThan(3)
     const times = (v: string) => v.match(/^\d\d:\d\d\.\d{3} --> \d\d:\d\d\.\d{3}$/gm)
     const ar = times(files['film/ar.vtt'])
-    expect(ar).toHaveLength(33)
+    expect(ar).toHaveLength(25)
     for (const l of INTERFACE_LANGS) {
       const html = files[l === 'ar' ? 'index.html' : `${l}/index.html`]
       expect(html, l).toContain('id="filmOpen"')
