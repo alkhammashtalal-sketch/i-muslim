@@ -15,6 +15,7 @@ import { Sheet } from '../../../../components/Sheet'
 import { GOALS_EVENT, loadGoals, saveGoals, setDone, type Goal } from '../../../../daily/goals'
 import { dayStr } from '../../../../daily/goal-reminders'
 import { ymdIn, type PrayerOptions } from '../../../../daily/prayer'
+import { onIftarAsked } from '../../../../native/iftar-tap'
 import { reviewMoment } from '../../../../native/review'
 import { isNative } from '../../../../native/platform'
 import { suhoorText } from '../../../../native/suhoor'
@@ -63,8 +64,10 @@ export function useRamadanParts({ state, place, now, offset, opts }: PartsInput)
     return () => window.removeEventListener(GOALS_EVENT, again)
   }, [])
   const { ward } = useReading()
-  // the plan's days are Ramadan's, by the date and the server's switch; offered while the page shows the month
-  const span: RamadanSpan | null = useMemo(() => (state?.phase === 'ramadan' ? ramadanSpan(today, offset, occasions) : null), [state?.phase, today, offset]) // eslint-disable-line
+  // the plan's days are Ramadan's, by the date and the server's switch; offered while the page shows the month, and while nobody has
+  // said whether its last day is a day of fasting or the Eid ('off'): the day's pages, and their reminder after Isha, are still there
+  const inMonth = state?.phase === 'ramadan' || state?.phase === 'off'
+  const span: RamadanSpan | null = useMemo(() => (inMonth ? ramadanSpan(today, offset, occasions) : null), [inMonth, today, offset]) // eslint-disable-line
   return { today, tz, times, iftar: iftarOpen(times, now), passed: fastPassed(times, now), span, goals, ward, khatma: khatmaCard(span, goals, ward) }
 }
 
@@ -86,9 +89,18 @@ export function RamadanParts({ input, skin, toAdhkar }: { input: PartsInput; ski
 function IftarSection({ open: due, card }: { open: boolean; card: string }) {
   const { lang } = useI18n()
   const notes = useNotes()
-  // opened from the Maghrib adhan's notification (native/iftar-tap.ts): open, and brought to the top of the screen
-  const [asked] = useState(() => new URLSearchParams(location.search).get('part') === 'iftar')
+  // opened from the Maghrib adhan's notification (native/iftar-tap.ts): open, and brought to the top of the screen; and so each
+  // time the alert is tapped with this page open already (`asked` counts them)
+  const [asked, setAsked] = useState(() => (new URLSearchParams(location.search).get('part') === 'iftar' ? 1 : 0))
   const [picked, setPicked] = useState<boolean | null>(asked ? true : null)
+  useEffect(
+    () =>
+      onIftarAsked(() => {
+        setPicked(true)
+        setAsked((n) => n + 1)
+      }),
+    [],
+  )
   const was = useRef(due)
   useEffect(() => {
     if (was.current !== due) setPicked(null)

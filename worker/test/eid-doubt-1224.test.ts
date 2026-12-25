@@ -121,7 +121,7 @@ function says(m: Phone, prefs: object = PREFS) {
   const card = m.home.cardHijri('ar', now, offset, eids)
   const opts = m.store.prayerOptions(m.store.loadPrayerPrefs(m.place as never))
   const keys = m.occ.wantedOccasions(server, now)
-  const ramadan = m.ram.ramadanShownState(now, m.place.timeZone, offset, keys.includes('ramadan'), m.occ.timesAt(m.place, opts))
+  const ramadan = m.ram.ramadanShownState(now, m.place.timeZone, offset, keys.includes('ramadan'), m.occ.timesAt(m.place, opts), 'maghrib', eids)
   const count = keys.includes('ramadan') && ramadan ? m.ram.countdownAt(m.place, now, ramadan.ramadan.days, opts) : null
   const line = (d: Ymd) => m.line.tomorrowLine(m.fast.fastDayYmd(d, offset, eids, today), new Date(Date.UTC(d.y, d.m - 1, d.d, 12)).getUTCDay(), 'ar')?.text ?? null
   const extra = { ...m.rem.EXTRA_DEFAULTS, fastBid: true, fastMonThu: true, fastArafah: true, fastShawwal: true, fastDhulHijjah: true }
@@ -401,10 +401,10 @@ describe('2. «منبّه السحور» on the thirtieth', () => {
         for (const x of s.native.slots.filter((y) => y.ramadan)) expect(x.day <= last, `${JSON.stringify(months)} «${user}» ${x.day} under ${x.globals}`).toBe(true)
       }
   }, LONG)
-  it('elsewhere the person’s own calendar: the calendar’s Eid is silent as before, its thirtieth in doubt whatever the Kingdom’s word', async () => {
+  it('elsewhere the person’s own calendar: its thirtieth in doubt whatever the Kingdom’s word, by a calendar of twenty-nine days as by one of thirty', async () => {
     for (const where of ['jakarta', 'karachi', 'london', 'newyork', 'istanbul'] as const) {
       const s = (await cutOff({ where })).says()
-      expect(s.suhoor.filter((x) => x < '03-11' && x > '03-08 z'), where).toEqual([])
+      expect(s.suhoor.filter((x) => x < '03-11' && x > '03-08 z'), where).toEqual(['03-09 ramadan?'])
       expect([calls(s, '03-09'), calls(s, '03-10'), eidWords(s)], where).toEqual([[], [], []])
     }
     // a day later by their own hand, in a year of thirty: their thirtieth
