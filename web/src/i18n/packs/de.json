@@ -1059,11 +1059,11 @@
   "tajweedBy": "Tajwid-Farben: QUL (Quranic Universal Library)",
   "meaningBy": "Wortbedeutungen: QuranWBW, über QUL",
   "meaningByQf": "Wortbedeutungen:",
-  "ayahLabel": "Vers {n} der Sure {name}, doppelt tippen für den Tafsir",
+  "ayahLabel": "{name}, Vers {n}, doppelt tippen für den Tafsir",
   "switchLabel": "Farbiges Tajwid",
   "switchHint": "Färbt „Seite“ im Hafs-Mushaf und den Vers in seinem Blatt nach den Regeln des Tajwid. Ist es aus, hat der Text keine Farben.",
   "keyTitle": "Farbschlüssel",
-  "ayahName": "Vers {n} der Sure {name}",
+  "ayahName": "{name}, Vers {n}",
   "listenHint": "Um die Rezitation mit der Stimme eines Rezitators zu hören, nutzen Sie die Taste „{listen}“."
  },
  "web/src/v2/daily/strings-today.ts#TODAY": {

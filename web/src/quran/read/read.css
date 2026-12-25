@@ -270,6 +270,9 @@
   gap: 2px;
   padding-inline: 2px;
   text-align: start;
+  /* a name's word longer than the room beside the buttons breaks inside, never under them; `word-break` is the same said
+     for the engines that do not know `anywhere` (WebView 74, iOS 15.0–15.3) */
+  word-break: break-word;
   overflow-wrap: anywhere;
 }
 .rdr-who b {
