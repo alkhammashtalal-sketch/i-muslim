@@ -3,7 +3,7 @@ import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { HOME_LOOKS } from '../src/v2/home/sky/look'
 
-// The phone's clock, signal and battery over every page of the iPhone app, by day and at night, at rest and with the page
+// The phone's clock, signal and battery over every page of the iPhone app, at every light of the day, at rest and with the page
 // moved: they are drawn in the ink that reads better on what is under them (25 December 2026: on the home's default look,
 // lapis from its top, they were black by day and at night alike, since the default had been the light blue sky's).
 // The app's own word (Capacitor's StatusBar.setStyle, kept by the stand-in phone below; «DARK» is a dark ground, so white
@@ -18,7 +18,15 @@ test.describe.configure({ mode: 'parallel' })
 
 const SHOTS = process.env.SHOTS ?? ''
 const TOP = 62
-const TIMES = { day: '2026-11-25T10:00:00+03:00', night: '2026-11-25T22:00:00+03:00' } as const
+// the six lights of a day (native/widgets/times.ts), each at an hour of its middle; `day` and `night` for the pages
+const TIMES = {
+  fajr: '2026-11-25T05:30:00+03:00',
+  day: '2026-11-25T10:00:00+03:00',
+  dhuhr: '2026-11-25T12:30:00+03:00',
+  asr: '2026-11-25T16:00:00+03:00',
+  maghrib: '2026-11-25T17:25:00+03:00',
+  night: '2026-11-25T22:00:00+03:00',
+} as const
 /** Where iOS draws them on that phone (points): the clock, then the signal, the network and the battery. */
 const PLACES = [
   { x: 48, y: 22, width: 66, height: 24 },
@@ -64,6 +72,13 @@ async function open(page: Page, route: string, time: keyof typeof TIMES, look: s
   await page.locator('.shell').first().waitFor({ state: 'attached', timeout: 30000 })
   await page.clock.runFor(3000)
   await page.waitForLoadState('networkidle').catch(() => undefined)
+  // the welcome stands over the home at every launch (CLAUDE.md §8), its own status bar hidden: entered as a person enters
+  const start = page.locator('[data-testid=welcome-start]')
+  if (await start.count()) {
+    await start.click()
+    await page.clock.runFor(3000)
+    await expect(page.locator('[data-testid=welcome]')).toHaveCount(0)
+  }
   await page.evaluate(() => document.fonts.ready)
   await page.waitForTimeout(700)
 }
@@ -119,12 +134,19 @@ async function state(page: Page, name: string, bad: string[]) {
 }
 
 for (const look of HOME_LOOKS)
-  test(`the clock over «يومك», look ${look}`, async ({ page }) => {
-    test.setTimeout(240_000)
+  test(`the clock over «يومك», look ${look}`, async ({ page: first }) => {
+    test.setTimeout(480_000)
     const bad: string[] = []
-    for (const time of ['day', 'night'] as const) {
+    for (const time of Object.keys(TIMES) as (keyof typeof TIMES)[]) {
+      const page = await first.context().newPage()
+      await page.setViewportSize({ width: 440, height: 956 })
       await open(page, '/', time, look)
       await state(page, `home ${look} ${time}`, bad)
+      // at every light the top; the page moved by day and at night
+      if (time !== 'day' && time !== 'night') {
+        await page.close()
+        continue
+      }
       for (const y of [300, 800, 1600]) {
         const at = await moved(page, y)
         await page.waitForTimeout(400)
@@ -133,6 +155,7 @@ for (const look of HOME_LOOKS)
       await moved(page, 0)
       await page.waitForTimeout(400)
       await state(page, `home ${look} ${time} back at the top`, bad)
+      await page.close()
     }
     expect(bad).toEqual([])
   })
