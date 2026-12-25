@@ -1,6 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
+import { countSepOf } from '../src/i18n/digits'
 import { TOOLS } from '../src/v2/daily/strings-tools'
 import { VIRTUE_TEXT } from '../src/v2/daily/adhkar/strings-virtue'
 import { HAVE_ROWS, workerRoutes } from './helpers/worker-data'
@@ -182,10 +183,13 @@ for (const lang of ['en', 'de', 'ar', 'ur'] as const) {
     )
     // link · Arabic grade and narrator · version
     expect(parts.map((x) => x.tag)).toEqual(['A', '#text', 'BDI', '#text', 'SPAN'])
-    expect(parts[1].t).toBe('·')
-    expect(parts[3].t).toBe('·')
-    expect(parts[2].t).toBe('صحيح · رواه مسلم')
-    expect(await src.innerText()).not.toMatch(/·\s*·/)
+    // the separator beside numbers in the reader's language (i18n/digits.ts countSepOf, council of 24 December, item 12: a
+    // comma where the zero is itself a dot, ar and ur; a middle dot elsewhere)
+    const sep = countSepOf(lang)
+    expect(parts[1].t).toBe(sep.trim())
+    expect(parts[3].t).toBe(sep.trim())
+    expect(parts[2].t).toBe(`صحيح${sep}رواه مسلم`)
+    expect(await src.innerText()).not.toMatch(/([·،])\s*[·،]/)
     // one line at 390 px: each part beside the one before it, in the language's direction
     expect(new Set(parts.map((x) => Math.round(x.top / 4))).size, lang).toBe(1)
     const rtl = lang === 'ar' || lang === 'ur'

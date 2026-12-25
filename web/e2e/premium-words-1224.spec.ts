@@ -22,10 +22,11 @@ import { expect, test, type Page } from '@playwright/test'
 import { INTERFACE_LANGS } from '../../shared/langs'
 import { workerRoutes } from './helpers/worker-data'
 import { pastWelcome } from './past-welcome'
+import { ORNATE } from '../playwright.config'
 
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never the live link')
 test.beforeEach(({}, info) => test.skip(info.project.name !== 'mobile', 'phone widths: the mobile project'))
-test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', bypassCSP: true })
+test.use({ storageState: ORNATE, serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', bypassCSP: true })
 test.setTimeout(300_000)
 
 const SHOTS = process.env.SHOTS ?? ''
@@ -408,6 +409,9 @@ for (const at of ['day', 'night'] as const)
     for (const url of ['/quran', '/books', '/quran/reciters', '/quran/downloads', '/ask']) {
       if (url !== '/quran') await go(page, url)
       if (!(await page.locator('.v2-nav').count())) continue
+      // the ground alone: a star of the page's night is no part of it. It moves with the page and melts under the bar as
+      // the page's words do, and where one stands in the margin is the page's length to say (Downloads: one at the foot)
+      await page.addStyleTag({ content: '.tl-stars { visibility: hidden !important }' })
       for (const y of [0, 420]) {
         await scrollTo(page, y)
         await page.locator('.v2-nav').evaluate(async (el) => {

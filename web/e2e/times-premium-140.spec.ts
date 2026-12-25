@@ -23,6 +23,9 @@ import { expect, test, type Browser, type Page } from '@playwright/test'
 import { inkCentred, type Ink } from './helpers/ink'
 import { TP_FRAME_SELECTOR } from '../src/v2/polish/times/frames'
 import { PRAYER_NOW } from '../src/v2/daily/strings-prayer-now'
+import { ORNATE } from '../playwright.config'
+
+test.use({ storageState: ORNATE })
 
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never the live link')
 test.beforeEach(({}, info) => test.skip(info.project.name !== 'mobile', 'phone widths: the mobile project'))

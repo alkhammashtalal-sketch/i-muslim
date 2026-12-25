@@ -21,11 +21,12 @@ import wudu from '../src/lessons/wudu-data.json' with { type: 'json' }
 import prayer from '../src/lessons/prayer-data.json' with { type: 'json' }
 import hajj from '../src/lessons/hajj-data.json' with { type: 'json' }
 import { backgroundFor, COURT, project, rugWorld } from '../src/lessons/prayer/court.js'
+import { ORNATE } from '../playwright.config'
 
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never the live link')
 test.skip(!HAVE_DATA, 'the hadith and ayah rows (data/processed) are not on this machine')
 test.beforeEach(({}, info) => test.skip(info.project.name !== 'mobile', 'phone widths: the mobile project'))
-test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', bypassCSP: true })
+test.use({ storageState: ORNATE, serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', bypassCSP: true })
 test.setTimeout(300_000)
 
 const SHOTS = process.env.SHOTS ?? ''
