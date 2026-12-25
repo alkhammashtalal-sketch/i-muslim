@@ -118,6 +118,9 @@ describe('off: the two screens as they were (ramadan-148)', () => {
         .replace(/\}\n\s*\{countSepOf\(lang\)\}\n\s*\{/g, '} · {')
         // the one line that names v2/in-style.tsx («حبر»'s drawing beside this one), which does nothing by being read
         .replace("import { InStyle } from '../in-style'\n", '')
+        // the day's portion opens as a place left, with no ayah's panel over it, in every build (25 December 2026, the coordinator's answer 16)
+        .replace("import { openPlace } from '../../quran/read/open-place'\n", "import { navigate, quranPath } from '../../quran/route'\n")
+        .replace('onClick={() => openPlace(lang, ...portion.from)}', 'onClick={() => navigate(quranPath(portion.from[0], portion.from[1]))}')
         // a goal's starting number, thirty in every build (that council's item 23, and its second list, item 2)
         .replace(/ {2}\/\/ thirty days by default[^\n]*\n {2}\/\/[^\n]*\n(?=.*useState\(30\))/, '')
         .replace('const [target, setTarget] = useState(30)', 'const [target, setTarget] = useState(40)')
