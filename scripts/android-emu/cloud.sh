@@ -266,7 +266,10 @@ pressnote() {
   press "$1" || return 1
   for i in 2 3; do
     sleep 5; sh_ dumpsys window | grep -E 'mCurrentFocus' | grep -qE 'NotificationShade|StatusBar' || return 0
-    log "the shade is still in front, press $i"; press "$1" || return 0
+    log "the shade is still in front, press $i"; pic "press-$1-$i"
+    # folded to one line, the title stands in the notification's head (beside «now» and the arrow that opens it): the words
+    # under it are pressed next, as a person would
+    press "$([ "$i" = 2 ] && echo '^b\|' || echo "$1")" || return 0
   done
 }
 
