@@ -15,7 +15,7 @@
 //   5 «مزخرف» as it was: with OLD_URL (the same server on the commit before), the same DOM and the same pixels;
 //   6–16 the review of the first screens; 17 the tasbih's number in the middle of its dial at every length; 18 a press counted
 //     once, and where it should be; 34 the Quran's words on the lines, of the size and in the place that they have in «مزخرف»; 35 a
-//     passage's own address; 36 the frame round the reading; 37 the words of the qibla's dial by their ink; 38 the way back from a reply.
+//     passage's own address; 36 the frame round the reading; 37 the words of the qibla's dial by their ink; 38 the way back from a reply; 39 what the day's portion opens.
 // The rest of §8 (a card in a card, 8 points between controls, letter-spacing, Latin) is ink-rules-140.spec.ts's.
 // The letters of the reading mode, dhikr by dhikr in every language, are worker/test/ink-screens-1224.test.ts's.
 //   cd web && VITE_THEME_INK=on VITE_ADHKAR_FOCUS=1 VITE_POLISH_TIMES=on VITE_POLISH_EMPTY=on … npx vite --port <p>
@@ -1732,5 +1732,30 @@ test('38. from a reply, of any kind, the way back is the first thing in the head
     await page.getByTestId('aq-back').click()
     await expect(page.getByTestId('aq-start')).toBeVisible()
     await expect(page.getByTestId('aq-back')).toHaveCount(0)
+  }
+})
+test('39. the day’s portion opens the reading at its ayah: the page of the sura, the ayah in sight, and no ayah’s panel over it (25 December 2026), from the plan and from the khatma, in both looks', async ({ page }) => {
+  test.skip(!!ONLY.length && !ONLY.includes('planday') && !ONLY.includes('ward'), 'neither the plan nor the khatma')
+  // two suras of the right number of ayat, their words one word of ours: no ayah is written here
+  const AYAT: Record<string, number> = { 4: 176, 78: 40 }
+  const sura = (n: string) => ({ n: Number(n), name: 'سورة', basmala: null, ayat: Array.from({ length: AYAT[n] }, (_, i) => ({ aya: i + 1, id: `quran:${n}:${i + 1}`, text: Array(9).fill('كلمة').join(' '), page: 1 })) })
+  const at = { planday: [78, 21], ward: [4, 24] } as const
+  for (const [key, name] of [['planday', 'افتح ورد اليوم'], ['ward', 'ابدأ ورد اليوم']] as const) {
+    if (ONLY.length && !ONLY.includes(key)) continue
+    for (const style of ['ink', 'ornate'] as const) {
+      const x = SCREENS.find((s) => s.key === key)!
+      await open(page, x, { style })
+      await page.route(/\/api\/sura\/(4|78)(\?|$)/, (r) => r.fulfill({ json: sura(new URL(r.request().url()).pathname.split('/').pop()!) }))
+      await page.getByRole('button', { name }).click()
+      const [s, a] = at[key]
+      const said = `${key} ${style}`
+      await expect(page, said).toHaveURL(new RegExp(`/quran/${s}(\\?|$)`))
+      const line = page.locator(`#a-${a}`)
+      await expect(line, said).toBeVisible()
+      const bar = await page.locator('.rdr-top').evaluate((e) => e.getBoundingClientRect().bottom)
+      await expect.poll(() => line.evaluate((e) => e.getClientRects()[0].top), said).toBeLessThan(bar + 120)
+      expect(await line.evaluate((e) => e.getClientRects()[0].top), said).toBeGreaterThan(bar)
+      await expect(page.locator('dialog[open]'), said).toHaveCount(0)
+    }
   }
 })
