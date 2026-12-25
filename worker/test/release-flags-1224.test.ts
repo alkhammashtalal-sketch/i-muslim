@@ -103,6 +103,12 @@ describe('the gate’s two runs (web/scripts/gate-specs.mjs)', () => {
       expect(own.some((m) => premium[m[1]] === m[2] && store[m[1]] === 'off'), f).toBe(true)
     }
   })
+  it('every spec of the premium run names the style its pages are drawn in: «مزخرف» or «حبر», which opens where none was chosen', () => {
+    // unnamed, a painted page's spec found «حبر»'s page in its place and waited its whole time for it, twice (run 51711467970: the
+    // goals', the mosques', the qibla's and the empty pages' whole files)
+    for (const f of lists.premium) expect(read(`web/${f}`), f).toMatch(/^test\.use\(\{\s*storageState: ORNATE\b|muslim\.style\.v1/m)
+    expect(read('web/playwright.config.ts')).toContain(`{ name: 'muslim.style.v1', value: '{"style":"ornate","appearance":"auto"}' }`)
+  })
   it('a spec that also checks what the store ships stays in the store’s run (review of 24 December)', () => {
     // the default build's half of the adhkar's reading mode, told by ADHKAR_FOCUS; the old screens' ink in WebKit
     expect(lists.store).toContain('e2e/adhkar-focus-140.spec.ts')

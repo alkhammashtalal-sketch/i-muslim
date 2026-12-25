@@ -21,6 +21,9 @@ import path from 'node:path'
 import { expect, test, type Browser, type Page } from '@playwright/test'
 import { inkCentred, type Ink } from './helpers/ink'
 import { CP_FRAME_SELECTOR } from '../src/v2/polish/calendar/frames'
+import { ORNATE } from '../playwright.config'
+
+test.use({ storageState: ORNATE })
 import days from '../../data/fasting-days.json' with { type: 'json' }
 
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never the live link')

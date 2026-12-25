@@ -1,4 +1,5 @@
 import { expect, test, type Page } from '@playwright/test'
+import { ORNATE } from '../playwright.config'
 
 // «معلّقات» of the occasions (relay islamic-art-1224.md; web/src/v2/occasions-art/), in a build with VITE_OCC_LANTERNS=on:
 // by the fake clock on the home and the Ramadan page, on the small and the large phones and in the languages with the
@@ -10,7 +11,7 @@ import { expect, test, type Page } from '@playwright/test'
 //   BASE_URL=http://localhost:5291 npx playwright test e2e/occasions-art-1224.spec.ts --project=mobile
 // Against a build without the switch it is skipped.
 
-test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh' })
+test.use({ storageState: ORNATE, serviceWorkers: 'block', timezoneId: 'Asia/Riyadh' })
 const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city', country: 'SA' }
 const WHEN = { dark: '2027-01-25T21:00:00+03:00', dusk: '2027-01-25T17:15:00+03:00', night: '2027-02-15T21:01:00+03:00', day: '2027-02-15T10:00:00+03:00', fitr: '2027-03-09T10:00:00+03:00', adha: '2027-05-16T10:00:00+03:00', normal: '2027-01-25T10:00:00+03:00' }
 const PHONES = [

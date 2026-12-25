@@ -235,7 +235,8 @@ for (const lang of ['ar', 'en', 'ur', 'fr'] as const) {
     const row = page.locator('.dt-goal').first()
     await expect(row.locator('.dt-goal-note')).toHaveText(w.note)
     const remind = row.getByTestId('goal-remind')
-    await expect(remind).toContainText('·')
+    // the two times apart by a middle dot, by the comma beside digits whose zero is a dot (i18n/digits.ts countSepOf)
+    await expect(remind).toContainText({ ar: /٨:٣٠\sص، ٨:١٥\sم/, en: /8:30\sAM · 8:15\sPM/, ur: /۸:۳۰\sصبح، ۸:۱۵\sرات/, fr: /8:30 · 20:15/ }[lang])
     const d = await measure(page, `${lang} list`, [['remind', remind, 'both']])
     // the alerts handed to the system in the plan's last set: the name the person wrote above, the details as the body
     await expect

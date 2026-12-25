@@ -21,6 +21,7 @@ import { expect, test, type Page } from '@playwright/test'
 import { inkCentred, type Ink } from './helpers/ink'
 import { HAVE_ROWS, surasOut, workerRoutes } from './helpers/worker-data'
 import { GOALS_PREMIUM_TEXT } from '../src/v2/polish/goals/strings-goals-premium'
+import { ORNATE } from '../playwright.config'
 
 // The plan's days counted here on their own from the 1439 print's lines (src/quran/mushaf/lines-1439.json: the first
 // word of each line), as days.ts counts them: a day takes the whole ayat that end within its lines (one at the least).
@@ -66,7 +67,7 @@ const planDays = (what: { kind: 'sura' | 'juz'; n: number }, per: number) => end
 
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never the live link')
 test.beforeEach(({}, info) => test.skip(info.project.name !== 'mobile', 'phone widths: the mobile project'))
-test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', bypassCSP: true })
+test.use({ storageState: ORNATE, serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', bypassCSP: true })
 test.setTimeout(300_000)
 
 const SHOTS = process.env.SHOTS ?? ''

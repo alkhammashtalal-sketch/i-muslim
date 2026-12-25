@@ -5,6 +5,9 @@
 //   cd web && VITE_POLISH_TIMES=on npx vite build --outDir <on> && npx vite preview --outDir <on> --port <p>
 //   BASE_URL=http://localhost:<p> npx playwright test e2e/times-share-140.spec.ts --project=mobile
 import { expect, test, type Page } from '@playwright/test'
+import { ORNATE } from '../playwright.config'
+
+test.use({ storageState: ORNATE })
 
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never the live link')
 test.beforeEach(({}, info) => test.skip(info.project.name !== 'mobile', 'phone widths: the mobile project'))

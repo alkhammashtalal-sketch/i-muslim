@@ -22,10 +22,11 @@ import { inkCentred, type Ink } from './helpers/ink'
 import { fakeRecitation } from './helpers/fake-recitation'
 import { RECITERS_PREMIUM_TEXT } from '../src/v2/polish/reciters/strings-reciters-premium'
 import { DOWNLOADS } from '../src/quran/download-strings'
+import { ORNATE } from '../playwright.config'
 
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never the live link')
 test.beforeEach(({}, info) => test.skip(info.project.name !== 'mobile', 'phone widths: the mobile project'))
-test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', bypassCSP: true })
+test.use({ storageState: ORNATE, serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', bypassCSP: true })
 test.setTimeout(300_000)
 
 const SHOTS = process.env.SHOTS ?? ''
