@@ -128,10 +128,8 @@
 .nm-day-btn {
   width: 100%;
   min-height: 48px;
-  display: grid;
-  grid-template-columns: auto 1fr auto;
+  display: flex;
   align-items: center;
-  gap: 10px;
   padding: 6px 0;
   border: 0;
   background: none;
@@ -147,7 +145,9 @@
   color: var(--gold-dark);
 }
 .nm-day-t {
+  flex: 1;
   min-width: 0;
+  margin: 0 10px;
   font-size: 0.875rem;
   line-height: 1.6;
   overflow-wrap: anywhere;

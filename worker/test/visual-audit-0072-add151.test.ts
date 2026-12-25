@@ -42,6 +42,43 @@ describe('round icon buttons: flex, never a grid around an svg (WebView 74)', ()
     })
 })
 
+describe('no <button> of the app is a grid (WebView 74 lays its parts as blocks, an icon at its start)', () => {
+  const files = (dir: string, end: RegExp): string[] =>
+    fs.readdirSync(path.join(WEB, dir), { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? files(`${dir}/${e.name}`, end) : end.test(e.name) ? [`${dir}/${e.name}`] : []))
+  // the classes a rule draws as a grid, each with its files, by the last part of the rule's selector
+  const grids = new Map<string, string[]>()
+  const bare: string[] = []
+  for (const f of files('src', /\.css$/))
+    for (const [, sels, body] of read(f).replace(/\/\*[\s\S]*?\*\//g, '').matchAll(/([^{}]+)\{([^{}]*)\}/g)) {
+      if (!/display:\s*(inline-)?grid/.test(body)) continue
+      for (const sel of sels.split(',')) {
+        const last = sel.trim().split(/[\s>+~]+/).at(-1)!
+        // (the repeat sheet's «−» and «+» are one character each: a button centres its text by itself)
+        if (/^button(\W|$)/.test(last) && sel.trim() !== '.rd-stepper button') bare.push(`${f} ${sel.trim()}`)
+        for (const [, c] of last.matchAll(/\.([\w-]+)/g)) grids.set(c, [...(grids.get(c) ?? []), f])
+      }
+    }
+  // the classes written on a <button>, whole tags read with their braces
+  const buttons = files('src', /\.tsx$/).flatMap((f) => {
+    const s = read(f)
+    return [...s.matchAll(/<button\b/g)].flatMap((m) => {
+      let i = m.index + 7
+      for (let depth = 0; i < s.length && !(s[i] === '>' && depth === 0); i++) depth += s[i] === '{' ? 1 : s[i] === '}' ? -1 : 0
+      const cls = /className=(\{(?:[^{}]|\{[^{}]*\})*\}|"[^"]*")/.exec(s.slice(m.index, i))?.[1] ?? ''
+      return [...new Set(cls.match(/[A-Za-z][\w-]+/g) ?? [])].map((c) => ({ c, f }))
+    })
+  })
+  // `is-…` names a state: its grid is another element's. The welcome's language button (a locked first screen) holds one box as
+  // wide as itself. The Mushaf's tools: the icon's own box is a grid across the button, its word a line under it.
+  const allowed = new Set(['is-on', 'is-done', 'wl-lang', 'mr-tool'])
+  it('in the app as it ships and in the premium pages', () => {
+    expect(buttons.length).toBeGreaterThan(300)
+    expect(bare.join('\n')).toBe('')
+    const bad = buttons.filter(({ c, f }) => grids.has(c) && !allowed.has(c) && !f.startsWith('src/theme/') && grids.get(c)!.some((g) => !g.startsWith('src/theme/')))
+    expect(bad.map(({ c, f }) => `${f} .${c}`).join('\n')).toBe('')
+  })
+})
+
 describe('room under each page for the floating bar', () => {
   it('the bar measures itself into --v2-nav-h, and the page keeps that, its 22 px float and 22 px more', () => {
     const app = read('src/App.tsx')
