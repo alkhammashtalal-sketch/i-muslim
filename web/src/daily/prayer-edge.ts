@@ -125,29 +125,39 @@ function bySun(pt: PrayerTimes, at: At, { rise, set }: { rise: number | null; se
   const lib = { rise: raw(pt, 'sunrise'), set: pt.sunset.getTime(), fajr: raw(pt, 'fajr'), isha: raw(pt, 'isha') }
   const rises = rise !== null && Math.abs(lib.rise - rise) > MIN
   const sets = set !== null && Math.abs(lib.set - set) > MIN
-  if (!rises && !sets) return
   // the night the rule takes its part of: the one that follows, as the library's; the last before the polar day or night, the
   // one that went before
   const after = set !== null ? sunOf(at, noon + DAY).rise : null
   const before = rise !== null ? sunOf(at, noon - DAY).set : null
   const night = set !== null && after !== null ? after - set : rise !== null && before !== null ? rise - before : DAY - (set! - rise!)
+  // Fajr's own night is the one it ends. The library takes the next, the same to some minutes but on the first morning after
+  // the polar day, when it is many times longer and its part begins before the sun has set (Harstad, 22 July 2027: the sun
+  // down from 00:53 to 01:08, and Fajr at 00:51).
+  const dawn = before !== null && night > 1.5 * (rise! - before) ? rise! - before : night
   const reached = (angle: number, end: number) => (sunHeight(at, end) < -angle ? moment(at, noon, end, -angle) : null)
   // the Moonsighting Committee's: a seventh of the night, or its season's own minutes where they are fewer, with no angle
+  // (never under an hour: a shorter part is of the library's false night)
   const season = p.method === 'MoonsightingCommittee' && at.lat >= 55
-  if (rises) {
-    const part = season ? Math.min(night / 7, lib.rise - lib.fajr) : night * p.nightPortions().fajr
+  const part = (n: number, portion: number, was: number) => (season ? (was < 60 * MIN ? n / 7 : Math.min(n / 7, was)) : n * portion)
+  // A sunrise or a sunset that is right may still have a false Fajr or Isha by it: the library's night is false wherever the
+  // sun does not rise the day after (Cambridge Bay, 19 May 2028: sunrise 01:26, Fajr 01:28). South of the equator the
+  // Moonsighting Committee's are its season's minutes, which are not reckoned here.
+  const off = (was: number, want: number) => (season || p.method !== 'MoonsightingCommittee') && Math.abs(was - want) > TRUST_MS
+  if (rise !== null) {
     const own = season ? null : reached(p.fajrAngle, noon - DAY / 2)
-    put('sunrise', rise!)
-    put('fajr', own === null ? rise! - part : Math.max(own, rise! - part))
+    const safe = rise - part(dawn, p.nightPortions().fajr, lib.rise - lib.fajr)
+    const fajr = own === null ? safe : Math.max(own, safe)
+    if (rises) put('sunrise', rise)
+    if (rises || off(lib.fajr, fajr)) put('fajr', fajr)
   }
-  if (sets) {
-    const part = season ? Math.min(night / 7, lib.isha - lib.set) : night * p.nightPortions().isha
+  if (set !== null) {
     const own = season ? null : reached(p.ishaAngle, noon + DAY / 2)
-    const isha = p.ishaInterval > 0 ? set! + p.ishaInterval * MIN : own === null ? set! + part : Math.min(own, set! + part)
+    const safe = set + part(night, p.nightPortions().isha, lib.isha - lib.set)
+    const isha = p.ishaInterval > 0 ? set + p.ishaInterval * MIN : own === null ? safe : Math.min(own, safe)
     // Tehran's Maghrib is by an angle, where the sun reaches it before Isha
     const dusk = p.maghribAngle ? reached(p.maghribAngle, noon + DAY / 2) : null
-    put('maghrib', dusk !== null && dusk < isha ? dusk : set!)
-    put('isha', isha)
+    if (sets) put('maghrib', dusk !== null && dusk < isha ? dusk : set)
+    if (sets || (!p.ishaInterval && off(lib.isha, isha))) put('isha', isha)
   }
 }
 

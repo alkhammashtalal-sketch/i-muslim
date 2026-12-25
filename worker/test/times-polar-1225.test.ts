@@ -32,6 +32,12 @@ const height = (at: LatLng, t: number) => {
   return Horizon(new Date(t), o, e.ra, e.dec).altitude
 }
 const HORIZON = -50 / 60
+/** Its least height by a mean midnight: near the horizon looked for from minute to minute, for the sun's own midnight is up to a
+ *  quarter of an hour from that. */
+const lowest = (at: LatLng, t: number) => {
+  const h = height(at, t)
+  return Math.abs(h - HORIZON) > 0.2 ? h : Math.min(...Array.from({ length: 41 }, (_, k) => height(at, t + (k - 20) * MIN)))
+}
 
 // The United States Naval Observatory's sunrise and sunset (aa.usno.navy.mil/api/rstt/oneday, read 25 December 2026), in the
 // hours east of Greenwich that were asked for. The setting is of that day's evening, after its midnight where it is written +.
@@ -95,6 +101,91 @@ describe('the first and the last days with a sunset or a sunrise', () => {
     const [own, tr] = (['MuslimWorldLeague', 'Turkey'] as const).map((m) => times('Tromso', '2027-01-15', m))
     expect((tr.maghrib.getTime() - own.maghrib.getTime()) / MIN).toBe(7)
     expect((tr.sunrise.getTime() - own.sunrise.getTime()) / MIN).toBe(-7)
+  })
+})
+
+describe('the shortest nights: the first after the polar day, and the last before it', () => {
+  // The Naval Observatory's sunset of the evening and sunrise of the morning after it (read 25 December 2026), in the hours east
+  // of Greenwich that were asked for; null: the sun has not set the evening before.
+  const NIGHT: [string, number, number, string, number, string | null, string][] = [
+    ['Harstad', 68.7986, 16.5415, '2027-07-22', 2, '00:53', '01:08'],
+    ['Hammerfest', 70.6634, 23.6821, '2029-07-30', 2, '00:25', '00:40'],
+    ['Apatity', 67.5641, 33.4031, '2027-07-15', 3, '00:46', '00:59'],
+    ['Qaanaaq', 77.484, -69.3632, '2029-08-22', -2, '02:35', '02:48'],
+    ['Cambridge Bay', 69.1169, -105.0597, '2028-05-19', -6, '00:27', '01:26'],
+    ['Cambridge Bay', 69.1169, -105.0597, '2032-05-19', -6, '00:27', '01:25'],
+    ['Igloolik', 69.376, -81.799, '2029-05-18', -4, '00:52', '01:55'],
+    ['Kotzebue', 66.8983, -162.5966, '2027-06-02', -8, '02:27', '03:09'],
+    ['Sisimiut', 66.9395, -53.6735, '2028-06-01', -1, '02:08', '02:57'],
+    ['Alert', 82.5018, -62.3481, '2027-04-06', -4, null, '01:17'],
+  ]
+  it.each(NIGHT)('%s (%f, %f), the morning of %s: sunset, Isha, Fajr, sunrise', (_name, lat, lng, day, east, set, rise) => {
+    const six = (k: number) => dayObject({ lat, lng }, ymd(dayOf(Date.parse(`${day}T00:00:00Z`) + k * DAY)), { method: 'MuslimWorldLeague', ramadan: false }).pt
+    const [eve, morn] = [six(-1), six(0)]
+    const at = (s: string) => Date.parse(`${day}T${s}:00Z`) - east * 60 * MIN
+    // (four minutes: the sun goes along the horizon there, and a hundredth of a degree is that much)
+    expect(Math.abs(morn.sunrise.getTime() - at(rise)) / MIN, `sunrise ${morn.sunrise.toISOString()}`).toBeLessThanOrEqual(4)
+    expect(morn.fajr.getTime(), `Fajr ${morn.fajr.toISOString()}`).toBeLessThan(at(rise))
+    if (!set) return
+    expect(Math.abs(eve.maghrib.getTime() - at(set)) / MIN, `Maghrib ${eve.maghrib.toISOString()}`).toBeLessThanOrEqual(4)
+    expect(eve.isha.getTime(), 'Maghrib then Isha').toBeGreaterThan(eve.maghrib.getTime())
+    expect(morn.fajr.getTime(), 'Isha then Fajr').toBeGreaterThan(eve.isha.getTime())
+    // the seventh of this night, not of the next, nor of the library's false one (the four minutes again)
+    expect(Math.abs(at(rise) - morn.fajr.getTime() - (at(rise) - at(set)) / 7) / MIN, 'a seventh of the night').toBeLessThanOrEqual(4)
+  })
+  // the method each of them is given by its country (method-auto.ts), and Umm al-Qura's Isha left out: it is by minutes, and no
+  // night is long enough for it here
+  const NIGHTS = { ...TOWN, Harstad: { lat: 68.7986, lng: 16.5415 }, Gallivare: { lat: 67.1339, lng: 20.6528 }, CambridgeBay: { lat: 69.1169, lng: -105.0597 }, Kotzebue: { lat: 66.8983, lng: -162.5966 } }
+  it.each(Object.keys(NIGHTS) as (keyof typeof NIGHTS)[])('%s, every night of six years on which the sun sets and rises: Maghrib, Isha, the middle, the last third, Fajr, sunrise', (town) => {
+    const at = NIGHTS[town]
+    const method = at.lng < -120 || town === 'CambridgeBay' ? 'NorthAmerica' : 'MuslimWorldLeague'
+    let nights = 0
+    for (let u = Date.UTC(2027, 0, 1); u < Date.UTC(2033, 0, 1); u += DAY) {
+      const midnight = u + (1440 - 4 * at.lng) * MIN
+      // a night of some ten minutes at the least, and a sun that is up at both its noons
+      if (lowest(at, midnight) > HORIZON - 0.005 || height(at, midnight - DAY / 2) < HORIZON + 0.02 || height(at, midnight + DAY / 2) < HORIZON + 0.02) continue
+      nights++
+      const t = dayTimes(at, ymd(dayOf(u)), { method, ramadan: false })
+      const next = dayObject(at, ymd(dayOf(u + DAY)), { method, ramadan: false }).pt
+      const seq = [t.maghrib, t.isha, t.midnight, t.lastThird, next.fajr, next.sunrise].map((d) => d.getTime())
+      // (in a night of some ten minutes two of them may be of one minute)
+      const say = `${dayOf(u)} ${seq.map((x) => new Date(x).toISOString().slice(11, 16)).join(' ')}`
+      expect(seq[1], say).toBeGreaterThan(seq[0])
+      expect(seq[4], say).toBeGreaterThan(seq[1])
+      expect(seq[5], say).toBeGreaterThan(seq[4])
+      for (const x of [seq[2], seq[3]]) expect(x > seq[0] && x <= seq[4], say).toBe(true)
+    }
+    expect(nights).toBeGreaterThan(700)
+  }, 60_000)
+})
+
+describe('the rules a method has of its own, on the first days of the sun', () => {
+  it('the Moonsighting Committee’s Fajr and Isha are its season’s minutes from sunrise and sunset, as ten days later', () => {
+    for (const [town, day] of [['Tromso', '2027-01-15'], ['Kiruna', '2028-12-10']] as const) {
+      const gap = (k: number) => {
+        const t = times(town, dayOf(Date.parse(`${day}T00:00:00Z`) + k * DAY), 'MoonsightingCommittee')
+        return [t.sunrise.getTime() - t.fajr.getTime(), t.isha.getTime() - t.maghrib.getTime()].map((x) => x / MIN)
+      }
+      const [edge, plain] = [gap(0), gap(town === 'Tromso' ? 10 : -10)]
+      edge.forEach((x, i) => expect(Math.abs(x - plain[i]), `${town} ${day} ${edge} ${plain}`).toBeLessThanOrEqual(6))
+    }
+  })
+  it('Tehran’s Maghrib is the sun four and a half degrees down', () => {
+    expect(height(TOWN.Tromso, times('Tromso', '2027-01-15', 'Tehran').maghrib.getTime())).toBeCloseTo(-4.5, 1)
+  })
+  it('the Isha of a sunset the library has right is looked at too: on the last day of the sun, a seventh of the night before it', () => {
+    // (the library's was thirteen minutes after that, and ten)
+    for (const [lat, lng, day] of [[78.2232, 15.6267, '2032-10-25'], [68.7986, 16.5415, '2027-12-02']] as const) {
+      const six = (k: number) => dayObject({ lat, lng }, ymd(dayOf(Date.parse(`${day}T00:00:00Z`) + k * DAY)), { method: 'MuslimWorldLeague', ramadan: false }).pt
+      const [eve, last] = [six(-1), six(0)]
+      const night = last.sunrise.getTime() - eve.maghrib.getTime()
+      expect(Math.abs(last.isha.getTime() - last.maghrib.getTime() - night / 7) / MIN, `${day} ${last.isha.toISOString()}`).toBeLessThanOrEqual(2)
+    }
+  })
+  it('an angle the sun reaches before the night’s part is over decides: Rothera, 29 June 2027, fifteen degrees', () => {
+    const at = { lat: -67.5678, lng: -68.1238 }
+    const t = dayObject(at, ymd('2027-06-29'), { method: 'NorthAmerica', ramadan: false }).pt
+    for (const k of ['fajr', 'isha'] as const) expect(height(at, t[k].getTime()), k).toBeCloseTo(-15, 1)
   })
 })
 
