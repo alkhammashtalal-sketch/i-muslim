@@ -426,7 +426,9 @@ async function bars() {
   const STATE = `JSON.stringify({ h: innerHeight, screen: screen.height, safe: (() => { const d = document.createElement('div'); d.style.cssText = 'position:fixed;visibility:hidden;height:env(safe-area-inset-top)'; document.body.appendChild(d); const v = d.getBoundingClientRect().height; d.remove(); return Math.round(v) })(), seen: (window.__h || []).slice(0, 12) })`
   const state = async () => JSON.parse(await js(STATE))
   const PAGES = ['/today/times', '/', '/quran', '/today/ramadan', '/ask', '/', '/books', '/quran/36', '/', '/today/adhkar', '/']
-  for (const lang of ['ar', 'en', 'ar', 'en']) {
+  // the pages at a run in rounds of their own, the last: on Android 14 it is there that the emulator program ends (a segmentation
+  // fault of its own, three times of three on 25 December), and what the rounds before it found stands
+  for (const [lang, run] of [['ar'], ['en'], ['ar'], ['en'], ['ar', true], ['en', true]]) {
     const name = `«${lang}»`
     try {
       seed({ lang, content: lang })
@@ -445,11 +447,14 @@ async function bars() {
         await js(HOLD)
       }
       await js(HOLD)
+      if (run) {
+        for (let i = 0; i < 3; i++) for (const to of PAGES) (await go(to), await sleep(120))
+        await sleep(2500)
+        await same('at a run')
+        continue
+      }
       for (const to of PAGES) (await go(to), await sleep(1600))
       await same('through the pages')
-      for (let i = 0; i < 3; i++) for (const to of PAGES) (await go(to), await sleep(120))
-      await sleep(2500)
-      await same('at a run')
       await go('/')
       await tap('[data-testid=mihrab-settings]')
       await sleep(1500)
