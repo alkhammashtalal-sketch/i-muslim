@@ -2,6 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { HOME_LOOKS } from '../src/v2/home/sky/look'
+import { openSettings } from './helpers/look'
 
 // The phone's clock, signal and battery over every page of the iPhone app, at every light of the day, at rest and with the page
 // moved: they are drawn in the ink that reads better on what is under them (25 December 2026: on the home's default look,
@@ -11,6 +12,7 @@ import { HOME_LOOKS } from '../src/v2/home/sky/look'
 // clock's place on the left and the signs' on the right.
 //   cd web && npx vite --port <port>; BASE_URL=http://localhost:<port> npx playwright test e2e/clock-1225.spec.ts --project=mobile
 // SHOTS=<dir> keeps each state's top, and every state measured in clock.txt.
+// On the premium build (RELEASE_FLAGS=premium) every page twice, in «حبر» and in «مزخرف»: the painted heads are the second's.
 test.skip(/workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never a deployed link')
 test.skip(({ isMobile }) => !isMobile, 'one project: the size is set here')
 test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', viewport: { width: 440, height: 956 }, deviceScaleFactor: 1 })
@@ -18,6 +20,10 @@ test.describe.configure({ mode: 'parallel' })
 
 const SHOTS = process.env.SHOTS ?? ''
 const TOP = 62
+const PREMIUM = process.env.RELEASE_FLAGS === 'premium'
+/** «نمط التصميم» (theme/style.ts): the premium build has both, the store's has neither and stands as «مزخرف». */
+const STYLES = PREMIUM ? (['ink', 'ornate'] as const) : (['ornate'] as const)
+type Style = 'ink' | 'ornate'
 // the six lights of a day (native/widgets/times.ts), each at an hour of its middle; `day` and `night` for the pages
 const TIMES = {
   fajr: '2026-11-25T05:30:00+03:00',
@@ -33,10 +39,11 @@ const PLACES = [
   { x: 326, y: 22, width: 78, height: 24 },
 ]
 
-async function asIosApp(page: Page, look: string) {
+async function asIosApp(page: Page, look: string, style: Style) {
   await page.addInitScript(
-    ([look]) => {
+    ([look, style]) => {
       localStorage.setItem('muslim.welcome.v1', '1')
+      localStorage.setItem('muslim.style.v1', JSON.stringify({ style, appearance: 'auto' }))
       localStorage.setItem('muslim.place.v1', JSON.stringify({ lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }))
       localStorage.setItem('muslim.sources.v1', JSON.stringify({ tipSeen: true }))
       localStorage.setItem('muslim.alertSound.v1', JSON.stringify({ prayer: 'system', asked: true }))
@@ -57,17 +64,17 @@ async function asIosApp(page: Page, look: string) {
         nativeCallback: () => 'cb',
       }
     },
-    [look] as const,
+    [look, style] as const,
   )
 }
 
-async function open(page: Page, route: string, time: keyof typeof TIMES, look: string) {
+async function open(page: Page, route: string, time: keyof typeof TIMES, look: string, style: Style = STYLES[0]) {
   const cdp = await page.context().newCDPSession(page)
   await cdp.send('Emulation.setSafeAreaInsetsOverride' as never, { insets: { top: TOP, bottom: 34, left: 0, right: 0 } } as never)
   await page.clock.install({ time: new Date(TIMES[time]) })
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
   await page.route(/^https?:\/\/[^/]+\/api\//, (r) => r.fulfill({ status: 503, contentType: 'application/json', body: '{"error":"offline"}' }))
-  await asIosApp(page, look)
+  await asIosApp(page, look, style)
   await page.goto(route)
   await page.locator('.shell').first().waitFor({ state: 'attached', timeout: 30000 })
   await page.clock.runFor(3000)
@@ -162,24 +169,96 @@ for (const look of HOME_LOOKS)
 
 /** The pages, by the app's own links. */
 const PAGES = {
-  reading: ['/quran', '/quran/36', '/quran/112', '/quran/page/50', '/quran/saved', '/quran/ward', '/quran/reciters', '/quran/downloads', '/quran/display'],
+  reading: ['/quran', '/quran/36', '/quran/112', '/quran/page/50', '/quran/mushaf/50', '/quran/saved', '/quran/ward', '/quran/reciters', '/quran/downloads', '/quran/display'],
   library: ['/books', '/book/usul', '/hadith/4196', '/today/forty', '/today/riyad', '/ask', '/#about', '/language', '/sources'],
   daily: ['/today/times', '/today/month', '/today/qibla', '/today/calendar', '/today/goals', '/today/adhkar', '/today/tasbih', '/today/names', '/today/name/5', '/today/words'],
   more: ['/mawaqif', '/mawaqif/graves', '/today/salaf/1', '/today/qudsi/1', '/today/reminder/friday', '/today/ramadan', '/today/lesson/prayer', '/today/lesson/wudu', '/today/lesson/tajweed', '/today/wird', '/today/newmuslim', '/start/salah'],
 } as const
-for (const [group, routes] of Object.entries(PAGES))
-  for (const time of ['day', 'night'] as const)
-    test(`the clock over the pages, ${group}, ${time}`, async ({ page }) => {
-      test.setTimeout(420_000)
+for (const style of STYLES)
+  for (const [group, routes] of Object.entries(PAGES))
+    for (const time of ['day', 'night'] as const)
+      test(`the clock over the pages, ${group}, ${time}${PREMIUM ? `, ${style}` : ''}`, async ({ page }) => {
+        test.setTimeout(420_000)
+        const bad: string[] = []
+        for (const route of routes) {
+          const p = await page.context().newPage()
+          await p.setViewportSize({ width: 440, height: 956 })
+          await open(p, route, time, 'mihrab', style)
+          const name = `${route} ${time}${PREMIUM ? ` ${style}` : ''}`
+          await state(p, name, bad)
+          const at = await moved(p, 300)
+          if (at > 60) (await p.waitForTimeout(400), await state(p, `${name} at ${at}`, bad))
+          await p.close()
+        }
+        expect(bad).toEqual([])
+      })
+
+/** What covers the whole page, each opened as a person opens it, and the page it opens from. */
+const COVERS: Record<string, { from: string; look?: string; up: (p: Page) => Promise<void>; shown: string; away: (p: Page) => Promise<unknown> }> = {
+  'the settings': { from: '/', up: openSettings, shown: 'dialog[open]', away: (p) => p.keyboard.press('Escape') },
+  '«صمّم صفحتك»': {
+    from: '/',
+    up: async (p) => {
+      await openSettings(p)
+      await p.locator('[data-testid=build-start]').click()
+    },
+    shown: '[data-testid=builder]',
+    away: (p) => p.locator('.bd-back').click(),
+  },
+  'the whole sky': { from: '/', look: 'viewer', up: (p) => p.locator('[data-testid=sky-open-whole]').click(), shown: '.sv3', away: (p) => p.locator('[data-testid=sky-whole-close]').click() },
+  'the sky’s window': { from: '/', look: 'khalil', up: (p) => p.locator('[data-testid=sky-wide]').click(), shown: '.sky-viewer', away: (p) => p.locator('[data-testid=sky-viewer-close]').click() },
+  'the voice': { from: '/?voicemode=1', up: (p) => p.locator('.voice-toggle').first().click(), shown: 'dialog.voicemode[open]', away: (p) => p.keyboard.press('Escape') },
+}
+for (const style of STYLES)
+  for (const [name, c] of Object.entries(COVERS))
+    test(`the clock over ${name}, and over the page again once it closes${PREMIUM ? `, ${style}` : ''}`, async ({ page: first }) => {
+      test.setTimeout(300_000)
       const bad: string[] = []
-      for (const route of routes) {
-        const p = await page.context().newPage()
+      for (const time of ['day', 'night'] as const) {
+        const p = await first.context().newPage()
         await p.setViewportSize({ width: 440, height: 956 })
-        await open(p, route, time, 'mihrab')
-        await state(p, `${route} ${time}`, bad)
-        const at = await moved(p, 300)
-        if (at > 60) (await p.waitForTimeout(400), await state(p, `${route} ${time} at ${at}`, bad))
+        await open(p, c.from, time, c.look ?? 'mihrab', style)
+        const as = `${name} ${time}${PREMIUM ? ` ${style}` : ''}`
+        await c.up(p)
+        await p.locator(c.shown).first().waitFor({ timeout: 30_000 })
+        await p.clock.runFor(1500)
+        await p.waitForTimeout(700)
+        await state(p, `over ${as}`, bad)
+        await c.away(p)
+        await expect(p.locator(c.shown)).toHaveCount(0, { timeout: 15_000 })
+        await p.clock.runFor(1500)
+        await p.waitForTimeout(500)
+        await state(p, `after ${as}`, bad)
         await p.close()
       }
       expect(bad).toEqual([])
     })
+
+for (const style of STYLES)
+  test(`the clock from the home to a page and back${PREMIUM ? `, ${style}` : ''}`, async ({ page: first }) => {
+    test.setTimeout(300_000)
+    const bad: string[] = []
+    for (const time of ['day', 'night'] as const) {
+      const p = await first.context().newPage()
+      await p.setViewportSize({ width: 440, height: 956 })
+      await open(p, '/', time, 'mihrab', style)
+      const as = `${time}${PREMIUM ? ` ${style}` : ''}`
+      for (const [n, route] of ['/today/adhkar', '/quran', '/today/times'].entries()) {
+        // the app's own move between its pages (quran/route.ts), as its links make it
+        await p.evaluate((to) => {
+          history.pushState({}, '', to)
+          window.dispatchEvent(new Event('imuslim:navigate'))
+        }, route)
+        await p.clock.runFor(1500)
+        await p.waitForTimeout(600)
+        await state(p, `${route} from the home ${as}`, bad)
+        await p.goBack()
+        await p.clock.runFor(1500)
+        await p.waitForTimeout(600)
+        await expect(p.locator('[data-testid=mihrab-home]')).toBeVisible()
+        await state(p, `home again ${n + 1} ${as}`, bad)
+      }
+      await p.close()
+    }
+    expect(bad).toEqual([])
+  })
