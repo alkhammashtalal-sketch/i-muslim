@@ -23,8 +23,9 @@ import { deviceStorage } from '../storage/device'
  *  placeNameIn, 1.3.2 item 2.3). `nameEd`: the edition of that language's names it was taken from (NAMES_EDITION). */
 export type Place = LatLng & { timeZone: string; name?: string; source: 'gps' | 'city'; country?: string; nameLang?: string; nameEd?: number }
 /** The languages whose names in the list were put right after it shipped, and the edition they are at: a city saved with a name
- *  of an earlier one is named again, once, with nothing asked (Arabic, 25 December 2026: «القدس» for «أورسالم»). */
-export const NAMES_EDITION: Readonly<Record<string, number | undefined>> = { ar: 2 }
+ *  of an earlier one is named again, once, with nothing asked (Arabic, 25 December 2026: «القدس» for «أورسالم»; and the same city's
+ *  name in Persian, Urdu and Kurdish). */
+export const NAMES_EDITION: Readonly<Record<string, number | undefined>> = { ar: 2, fa: 2, ur: 2, ku: 2 }
 /** One row of data/processed/cities.json: [name, arabicName, lat, lng, countryCode, timeZone, population], and in the app's list
  *  the Arabic name it was shown by before, searched and never shown («استانبول»; scripts/daily/city-names-ar.mjs). */
 export type CityRow = [string, string | null, number, number, string, string, number, string?]
