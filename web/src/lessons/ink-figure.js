@@ -14,7 +14,8 @@
 //     cap's band, a part's own edge before another) are in the material; the line round him is the same surfaces once more,
 //     a little larger, seen only outside him; his shadow is the same surfaces laid on the ground along the light;
 //   - in ihram (opts.ihram) two cloths: a wrap from the waist down and a sheet over the shoulders, the forearms bare and
-//     the head uncovered, as the companion's own figure in ihram.
+//     the head uncovered, as the companion's own figure in ihram;
+//   - in the wudu (opts.bare) his thobe and no cap: the head itself is wiped, over its hair (../wudu/companion.js).
 // Everything is a few merged meshes with their points written each frame: fewer draws than the figure it stands for.
 import * as THREE from 'three'
 
@@ -241,7 +242,7 @@ precision highp float;
 centroid varying vec3 vN; centroid varying vec3 vP; centroid varying float vW;
 varying vec3 vL; varying vec3 vM; varying vec4 vA; varying float vO; varying float vD;
 uniform vec3 uLit, uCloth, uShade, uFold, uSkin, uSkinShade, uHair, uInk, uStone, uStoneShade;
-uniform sampler2D uNoise; uniform float opacity, uIn, uPer, uIhram;
+uniform sampler2D uNoise; uniform float opacity, uIn, uPer, uBare;
 // a fold: soft on one side, closed on the other, between two places along the cloth
 float fold(float a, float q, float at, float w, float lean, float q0, float q1) {
   float x = a - at - lean * (1.0 - q);
@@ -331,7 +332,7 @@ void main() {
     float back = vL.y + 0.014 + clamp(-vL.z - 0.012, 0.0, 0.07) * 0.72;
     float side = 0.021 - vL.z - clamp(0.03 - vL.y, 0.0, 0.05) * 0.35;
     float h = min(back, side);
-    if (uIhram > 0.5) h = max(h, vL.y - 0.066 + abs(vL.x) * 0.22 - max(-vL.z, 0.0) * 0.6);
+    if (uBare > 0.5) h = max(h, vL.y - 0.066 + abs(vL.x) * 0.22 - max(-vL.z, 0.0) * 0.6);
     float hw = max(fwidth(h), 0.0006);
     float hair = smoothstep(-hw, hw, h);
     col = mix(col, uHair * (1.0 + 0.2 * (1.0 - dark)) , hair * 0.94);
@@ -484,7 +485,8 @@ const SLEEVE_ROWS = (() => {
 
 /** The figure: `fig` the companion's group, its own meshes no longer drawn. */
 export function inkFigure(fig, opts = {}) {
-  const ihram = !!opts.ihram
+  const ihram = !!opts.ihram, bare = ihram || !!opts.bare // the head uncovered
+  const wipes = bare && !ihram // the wudu: his hands on his head, bent back from the arms
   const look = { ...INK_LOOK, ...(opts.look ?? {}) }
   const cloth = new Sheets(), skin = new Sheets()
 
@@ -496,7 +498,7 @@ export function inkFigure(fig, opts = {}) {
   const sheet = ihram ? cloth.grid(35, 60, KIND.sheet, true) : null
   const neck = skin.grid(9, 20, KIND.skin)
   const arms = [KIND.armR, KIND.armL].map((k) => skin.grid(24, 16, k))
-  const palms = [KIND.armR, KIND.armL].map((k) => skin.grid(13, 16, k))
+  const palms = [KIND.armR, KIND.armL].map((k) => skin.grid(wipes ? 18 : 13, 16, k))
   const digits = [KIND.armR, KIND.armL].map((k) => Array.from({ length: 5 }, () => skin.grid(12, 9, k)))
   const feetG = ['R', 'L'].map(() => ({ body: skin.grid(19, 16, KIND.skin), shin: skin.grid(9, 14, KIND.skin), toes: Array.from({ length: 5 }, () => skin.grid(9, 9, KIND.skin)) }))
   cloth.build()
@@ -524,16 +526,17 @@ export function inkFigure(fig, opts = {}) {
   // under the cap no more of the head than its rim needs, as inside the robe no more of the legs than its hem: a surface that
   // is hidden, where it stands edge on to the view, can show through in a point
   for (let r = 0; r < skull.rows; r++) {
-    const f = lerp(-88, ihram ? 88 : 38, r / (skull.rows - 1)) * (Math.PI / 180), sy = Math.sin(f), cr = Math.cos(f), dn = Math.max(0, -sy)
+    const f = lerp(-88, wipes ? 90 : bare ? 88 : 38, r / (skull.rows - 1)) * (Math.PI / 180), sy = Math.sin(f), cr = Math.cos(f), dn = Math.max(0, -sy)
     const X = HEAD.x * (1 - 0.26 * dn ** 1.3), ZF = HEAD.z * (1 - 0.15 * dn ** 1.3), ZB = HEAD.back * (1 - 0.24 * dn), chin = HEAD.chin * dn * dn
     for (let k = 0; k <= skull.cols; k++) {
       const a = (k / skull.cols) * TAU, sa = Math.sin(a)
       // the hair a little fuller than the head under it, where the head is uncovered
-      const full = ihram ? 1 + 0.035 * sstep(0.02, 0.07, sy * HEAD.y - Math.max(0, sa) * 0.03) + 0.03 * Math.max(0, -sa) * sstep(-0.5, 0, sy) : 1
+      const full = bare ? 1 + 0.035 * sstep(0.02, 0.07, sy * HEAD.y - Math.max(0, sa) * 0.03) + 0.03 * Math.max(0, -sa) * sstep(-0.5, 0, sy) * (wipes ? cr : 1) : 1
       put(headS, skull, r, k, X * cr * Math.cos(a) * full, HEAD.y * sy * full - chin, (sa > 0 ? ZF : ZB) * cr * sa * full)
     }
   }
   headS.normals(skull)
+  if (wipes) for (let k = 0; k <= skull.cols; k++) headS.nor.set([0, 1, 0], (skull.off + (skull.rows - 1) * skull.w + k) * 3) // the crown closed: he bends over his feet, and it is seen from above
   ears.forEach((g, n) => {
     const s = n ? 1 : -1
     const Q = new THREE.Matrix4().makeRotationFromEuler(new THREE.Euler(-10 * (Math.PI / 180), -s * 20 * (Math.PI / 180), 0, 'YXZ'))
@@ -552,7 +555,7 @@ export function inkFigure(fig, opts = {}) {
   })
   const capS = new Sheets()
   let capG = null
-  if (!ihram) {
+  if (!bare) {
     const rows = 20
     capG = capS.grid(rows, 36, KIND.cap)
     capS.build()
@@ -589,7 +592,7 @@ export function inkFigure(fig, opts = {}) {
     uCloth: { value: hex(look.cloth) }, uShade: { value: hex(look.clothShade) }, uFold: { value: hex(look.clothFold) },
     uSkin: { value: hex(look.skin) }, uSkinShade: { value: hex(look.skinShade) }, uHair: { value: hex(look.hair) }, uInk: { value: hex(look.ink) },
     uStone: { value: hex(look.stone) }, uStoneShade: { value: hex(look.stoneShade) },
-    uNoise: { value: noise() }, uIhram: { value: ihram ? 1 : 0 }, uIn: { value: 1 }, uPer: { value: 100 },
+    uNoise: { value: noise() }, uBare: { value: bare ? 1 : 0 }, uIn: { value: 1 }, uPer: { value: 100 },
     uA: { value: Array.from({ length: 8 }, () => new THREE.Vector4(0, -9, 0, 0.01)) },
     uB: { value: Array.from({ length: 8 }, () => new THREE.Vector4(0, -9, 0, 0.01)) },
     uG: { value: [0, 0, 1, 1, 2, 2, 3, 0] },
@@ -973,9 +976,19 @@ export function inkFigure(fig, opts = {}) {
     const on = bare ? 0 : (s2 - 0.06 - from) / (s2 + 0.022 - from)
     tubeOf(g, bare ? from : s2 - 0.06, s2 + 0.022, bare ? 0.07 : 0.05, tmpB.x, tmpB.y, tmpB.z, (t) => { const r = read(ARM, lerp(on, 1, t), 1); return [r, r, r] })
     // the palm, from before the wrist to the knuckles
+    const along = (m) => small.add(W.x + d.x * m - h.n.x * 0.002, W.y + d.y * m - h.n.y * 0.002, W.z + d.z * m - h.n.z * 0.002)
+    const palm = (m) => [read(PALM, m, 1), read(PALM, m, 2), read(PALM, m, 2)]
     small.start()
-    for (const m of [-0.02, 0.112]) small.add(W.x + d.x * m - h.n.x * 0.002, W.y + d.y * m - h.n.y * 0.002, W.z + d.z * m - h.n.z * 0.002)
-    tubeOf(palms[n], 0, 0.128, 0.004, sTh.x, sTh.y, sTh.z, (t) => { const m = lerp(-0.02, 0.108, t); return [read(PALM, m, 1), read(PALM, m, 2), read(PALM, m, 2)] })
+    if (wipes) {
+      // from the knuckles back, its end round at the wrist, where a hand so bent is seen from behind
+      along(0.112)
+      along(-0.02)
+      tubeOf(palms[n], 0.004, 0.112, 0.004, sTh.x, sTh.y, sTh.z, (t) => palm(lerp(0.108, 0, t)), 0.022)
+    } else {
+      along(-0.02)
+      along(0.112)
+      tubeOf(palms[n], 0, 0.128, 0.004, sTh.x, sTh.y, sTh.z, (t) => palm(lerp(-0.02, 0.108, t)))
+    }
     const R = [[0.0091, 0.0066], [0.0092, 0.0067], [0.0089, 0.0064], [0.0081, 0.0058], [0.0122, 0.0084]]
     h.fingers.concat([h.thumb]).forEach((pts, i) => {
       small.start()
@@ -1089,6 +1102,9 @@ export function inkFigure(fig, opts = {}) {
     update,
     mark,
     seat,
+    /** the uncovered head's hair as a hand passes over it: half its size across, up, forward and back from the head's centre,
+     *  and how much narrower the head is down to its nape */
+    hair: { x: HEAD.x * 1.025, y: HEAD.y * 1.043, front: HEAD.z * 1.013, back: HEAD.back * 1.056, nape: 0.24 },
     look: U,
     /** the light, from the painting it stands in */
     light(dir, lit) {
