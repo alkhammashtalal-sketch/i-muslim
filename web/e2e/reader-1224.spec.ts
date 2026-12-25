@@ -33,7 +33,7 @@ const LANGS: Lang[] = ['ar', 'en', 'ur', 'fr']
 const SIZES = { se: [375, 667], mini: [375, 812], max: [440, 956], narrow: [320, 568] } as const
 /** Each phone's status area and home indicator, px (measured in the simulator, relay overlap263/insets.md; the 13 mini's 50
  *  is its kind's): the page's own env(safe-area-inset-*) are these, by Chrome's own command, as in home-top-talal1216. */
-const SAFE: Record<string, readonly [top: number, bottom: number]> = { '375×667': [20, 0], '375×812': [50, 34], '440×956': [62, 34], '320×568': [20, 0], '390×844': [47, 34] }
+const SAFE: Record<string, readonly [top: number, bottom: number]> = { '375×667': [20, 0], '375×812': [50, 34], '440×956': [62, 34], '320×568': [20, 0], '390×844': [47, 34], '360×640': [24, 0], '844×390': [0, 21] }
 const inChrome = (page: Page) => page.context().browser()?.browserType().name() === 'chromium'
 /** (WebKit has no such command: there the page begins at the screen's edge) */
 const safeOf = (page: Page) => (inChrome(page) ? SAFE[`${page.viewportSize()!.width}×${page.viewportSize()!.height}`] : ([0, 0] as const))

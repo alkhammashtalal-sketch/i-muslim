@@ -1,4 +1,4 @@
-import { useEffect, useId, useRef, type ReactNode, type SyntheticEvent } from 'react'
+import { useEffect, useId, useLayoutEffect, useRef, type ReactNode, type SyntheticEvent } from 'react'
 import { useI18n } from '../i18n'
 import { IconClose } from './Icons'
 import { Tashjir } from './Ornaments'
@@ -28,6 +28,15 @@ export function Sheet({ open, onClose, title, sub, children }: Props) {
     }
     if (!open && d.open) d.close()
   }, [open])
+  // One that leaves the page with its owner while it is open (the ayah's panel) is closed first: the browser gives the
+  // focus back to what had it as a dialog closes, and to nothing as an open one is removed.
+  useLayoutEffect(() => {
+    const d = ref.current
+    return () => {
+      openRef.current = false
+      if (d?.open) d.close()
+    }
+  }, [])
 
   return (
     <dialog
