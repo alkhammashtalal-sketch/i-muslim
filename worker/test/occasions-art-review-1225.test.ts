@@ -255,7 +255,16 @@ describe('a season’s or an Eid’s page, a hadith with no translation in the r
       expect(VIRTUE_TEXT[l].noApprovedText.length, l).toBeGreaterThan(10)
     }
     for (const l of PACK_LANGS) expect((JSON.parse(read(`web/src/i18n/packs/${l}.json`)) as Record<string, Record<string, string>>)['web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT']?.noApprovedText?.length, l).toBeGreaterThan(5)
-    expect(read('web/src/v2/daily/reminders/OccasionPage.tsx')).toMatch(/<HadithBlock h=\{h\} trGrade>\s*\{none && \(/)
+    // only once our own «معناه» has been asked for and there is none
+    expect(read('web/src/v2/daily/reminders/OccasionPage.tsx')).toMatch(/<HadithBlock h=\{h\} trGrade>\s*\{none && meaning\?\.rows\.sharh && <SharhM2 [^\n]*\n\s*\{none && meaning !== undefined && !meaning\?\.rows\.sharh && \(/)
+  })
+  it('where we have its explanation translated, that stands there: the days of eating and drinking (65519), in twenty languages', async () => {
+    const { readSharhFile } = await import('../../web/src/v2/hadith/sharh-m2-model')
+    const { EID_PAGES } = await import('../../web/src/native/occasions')
+    expect(EID_PAGES.eidAdha.hadiths.map((h) => h.id)).toContain('65519')
+    const langs = fs.readdirSync(path.join(ROOT, 'web/public/sharh')).filter((l) => fs.existsSync(path.join(ROOT, `web/public/sharh/${l}/65519.json`)))
+    expect(langs.length).toBeGreaterThanOrEqual(20)
+    for (const l of langs) expect(readSharhFile(JSON.parse(read(`web/public/sharh/${l}/65519.json`)), '65519', l)?.rows.sharh?.sentences.join(' ').length, l).toBeGreaterThan(80)
   })
 })
 

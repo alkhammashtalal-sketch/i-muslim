@@ -16,6 +16,8 @@ import { FAST } from '../strings-fasting'
 import { TODAY } from '../strings-today'
 import { Failed, HadithBlock, HadithTitle, Loading } from '../ToolParts'
 import { VIRTUE_TEXT } from '../adhkar/strings-virtue'
+import { getSharhM2, type SharhFile } from '../../hadith/sharh-m2'
+import { SharhM2 } from '../../hadith/SharhM2'
 import { ShareHadith } from '../ShareHadith'
 import { InStyle } from '../../in-style'
 import { titleInText } from './title-in-text'
@@ -28,20 +30,32 @@ const quoteOf = (o: Pick<Occasion, 'fast'>, id: string) => {
   return f && f.id === id ? [f.quote.ar] : []
 }
 
-/** What stands under a hadith the Encyclopedia has not in the reader's language: that it has none yet, in the words the adhkar say it
- *  with (adhkar/Virtue.tsx), so the Arabic is never left alone with nothing said (CLAUDE.md §1, the first rule). Null in Arabic, or with
- *  a translation. */
+/** What stands under a hadith the Encyclopedia has not in the reader's language, where we have no «معناه» of it either: that it has
+ *  none yet, in the words the adhkar say it with (adhkar/Virtue.tsx), so the Arabic is never left alone with nothing said (CLAUDE.md
+ *  §1, the first rule). Null in Arabic, or with a translation. */
 export const untranslated = (lang: Lang, content: string, h: Pick<ToolHadith, 'translation'>): string | null =>
   lang === 'ar' || content === 'ar' || h.translation ? null : VIRTUE_TEXT[lang].noApprovedText
 
 export function OneHadith({ o, id, title }: { o: Pick<Occasion, 'fast'>; id: string; title: string }) {
   const { lang, content } = useI18n()
   const [h, setH] = useState<ToolHadith | 'loading' | 'error'>('loading')
+  // our reviewed «معناه», its explanation translated and marked, as under the day's hadith (home/DayCard.tsx): undefined while it is read
+  const [meaning, setMeaning] = useState<SharhFile | null>()
   const load = useCallback(() => {
     setH('loading')
     getToolHadith(id, content).then((v) => setH({ ...v, highlights: quoteOf(o, id) }), () => setH('error'))
   }, [id, content, o])
   useEffect(load, [load])
+  const bare = typeof h === 'object' && !!untranslated(lang, content, h)
+  useEffect(() => {
+    if (!bare) return
+    let here = true
+    setMeaning(undefined)
+    void getSharhM2(id, content).then((f) => here && setMeaning(f))
+    return () => {
+      here = false
+    }
+  }, [bare, id, content])
   if (h === 'loading') return <Loading />
   if (h === 'error') return <Failed onRetry={load} />
   const none = untranslated(lang, content, h)
@@ -49,7 +63,8 @@ export function OneHadith({ o, id, title }: { o: Pick<Occasion, 'fast'>; id: str
     <div className="occ-hadith" data-testid={`occasion-hadith-${id}`}>
       <OwnTitle h={h} />
       <HadithBlock h={h} trGrade>
-        {none && (
+        {none && meaning?.rows.sharh && <SharhM2 file={meaning} row={meaning.rows.sharh} field="sharh" withSource={false} />}
+        {none && meaning !== undefined && !meaning?.rows.sharh && (
           <p className="tool-note" data-testid="occasion-untranslated">
             {none}
           </p>

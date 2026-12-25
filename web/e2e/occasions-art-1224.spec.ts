@@ -612,6 +612,25 @@ test('the motion: transform and opacity only, over within twenty seconds', async
   }
 })
 
+test('an Eid’s page, a hadith with no translation of the Encyclopedia’s: our explanation of it, marked, or that there is none yet', async ({ page }) => {
+  await phone(page, PHONES[2])
+  await page.route(/\/api\/adhkar\/hadith\/(\d+)/, (r) => r.fulfill({ json: { id: r.request().url().match(/hadith\/(\d+)/)![1], title: 'عنوان للقياس', text: 'نص للقياس وحده.', grade: 'صحيح', attribution: 'سطر للقياس', tier: '1', version: 'v1' } }))
+  for (const lang of ['de', 'ur', 'ja', 'ar']) {
+    await open(page, 'adha', `/today/reminder/eidAdha?lang=${lang}`)
+    const one = page.locator('[data-testid=occasion-hadith-65519]')
+    const has = lang !== 'ja' && lang !== 'ar'
+    await expect(one.locator('.tool-text p'), lang).toHaveText('نص للقياس وحده.')
+    await expect(one.locator('[data-testid=sharh-m2-sharh]'), lang).toHaveCount(has ? 1 : 0)
+    if (has) {
+      await expect(one.locator('.hd-m2-badges .m2-mark').first(), lang).toBeVisible()
+      expect((await one.locator('.hd-m2-text').innerText()).length, lang).toBeGreaterThan(80)
+    }
+    await expect(one.locator('[data-testid=occasion-untranslated]'), lang).toHaveCount(lang === 'ja' ? 1 : 0)
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), lang).toBe(true)
+    if (process.env.SHOTS) await page.screenshot({ path: `${process.env.SHOTS}/eid-page-${lang}.png` })
+  }
+})
+
 test('an Eid’s page in the premium build: each hadith whole in one card with no box in it, its two stars at the title’s sides, clear of every text', async ({ page }) => {
   test.setTimeout(180_000)
   // (the server's texts are not in the repository: a stand-in that says what it is, long enough to fill a card)
