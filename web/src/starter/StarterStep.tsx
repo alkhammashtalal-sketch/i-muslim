@@ -2,7 +2,7 @@
 // step stands in the path, its question and «اسأل هذا السؤال» (sent to the conversation as before), «قصص من السنة»
 // when the step has stories, «أنهيت هذه الخطوة» (on this device only) and the next step. The board's dashed «جديد»
 // tag is for the review only and is not drawn.
-import { useEffect, useState } from 'react'
+import { lazy, useEffect, useState } from 'react'
 import { useI18n } from '../i18n'
 import { fmt, numFmt } from '../quran/format'
 import { hadithPath, navigate, starterPath } from '../quran/route'
@@ -10,11 +10,15 @@ import { SourceSheet } from '../v2/answer/SourceSheets'
 import { IconChevronEnd, IconOpenBook } from '../v2/answer/icons'
 import { ANSWER } from '../v2/answer/strings'
 import { openToday, Screen } from '../v2/daily/Screen'
+import { InStyle } from '../v2/in-style'
 import { markRead, setDone, STEPS, useProgress } from './progress'
 import { getStories, type StoriesResponse, type Story } from './stories'
 import { StarterLessonCard } from '../lessons/StarterLessonCard'
 import '../v2/answer/answer.css'
 import './starter.css'
+
+// The step in «حبر» (theme/starter/StepInk.tsx), in a build with VITE_THEME_INK=on only; in any other it is null (v2/in-style.tsx).
+const StepInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../theme/starter/StepInk')) : null
 
 const RTL = new Set(['ar', 'ur'])
 const dirOf = (l: string) => (RTL.has(l) ? 'rtl' : 'ltr')
@@ -182,7 +186,7 @@ export function StarterStep({ id, onAsk }: { id: string; onAsk: (q: string) => v
     onAsk(q)
   }
 
-  return (
+  const page = (
     <Screen title={title}>
       <p className="ss-where">{fmt(t.starterStepOf, { n: num(i + 1), total: num(STEPS.length) })}</p>
       <section className="dt-card ss-ask" aria-labelledby="ss-q">
@@ -225,4 +229,5 @@ export function StarterStep({ id, onAsk }: { id: string; onAsk: (q: string) => v
       </div>
     </Screen>
   )
+  return StepInk ? <InStyle ink={<StepInk title={title}>{page.props.children}</StepInk>} ornate={page} /> : page
 }
