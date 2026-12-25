@@ -1,0 +1,183 @@
+// What the independent review of the occasions' layer found (relay/w1/0072-review-queue/review-occasions-art-1225.md; the switch
+// VITE_OCC_LANTERNS), one by one: the Ramadan page's top and the phone's clock over it, the moon of the month's first nights, the
+// Eid's morning with «مظهر المناسبات» off, the next prayer's line under a finger, a hadith with no translation, and the pictures'
+// records. What a phone draws of it: web/e2e/occasions-art-1224.spec.ts.
+import { createHash } from 'node:crypto'
+import fs from 'node:fs'
+import path from 'node:path'
+import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
+import { hijriParts } from '../../web/src/daily/hijri'
+import { LEAST_LIT, moonDayOf, moonLit, moonPath } from '../../web/src/v2/occasions-art/model'
+import { PACK_LANGS } from '../../shared/langs'
+
+const ROOT = path.resolve(__dirname, '../..')
+const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
+/** A sheet's rules by their selector, its comments taken out. */
+const rules = (f: string) => {
+  const css = read(f).replace(/\/\*[\s\S]*?\*\//g, '')
+  return (sel: string) => [...css.matchAll(/([^{}]+)\{([^{}]*)\}/g)].filter((m) => m[1].trim().replace(/\s+/g, ' ') === sel).map((m) => m[2]).join('\n')
+}
+
+const mem = new Map<string, string>()
+beforeEach(() => {
+  mem.clear()
+  vi.stubGlobal('localStorage', { getItem: (k: string) => mem.get(k) ?? null, setItem: (k: string, v: string) => void mem.set(k, String(v)), removeItem: (k: string) => void mem.delete(k) })
+})
+afterEach(() => {
+  vi.useRealTimers()
+  vi.unstubAllEnvs()
+  vi.unstubAllGlobals()
+  vi.resetModules()
+})
+
+describe('the Ramadan page under the phone’s clock (CLAUDE.md §8, 16 Dec, 4)', () => {
+  const page = read('web/src/v2/occasions-art/RamadanMihrab.tsx')
+  const rule = rules('web/src/v2/occasions-art/ramadan-mihrab.css')
+
+  it('its ground beside the scroller, not in it: the melt would take the ground away with the page', async () => {
+    const { createElement: h } = await import('../../web/node_modules/react')
+    const { renderToStaticMarkup } = await import('../../web/node_modules/react-dom/server')
+    const { default: RamadanMihrab } = await import('../../web/src/v2/occasions-art/RamadanMihrab')
+    const html = renderToStaticMarkup(h(RamadanMihrab, { v: { state: null, sheets: null } as never }))
+    expect(html).toMatch(/^<div class="rmh-ground" data-light="(day|night)" aria-hidden="true"[^>]*><\/div><div class="dt-screen rmh" data-light="\1" data-testid="ramadan-page">/)
+    expect(page).toContain('<div ref={softTop} className="dt-screen rmh"')
+  })
+
+  it('the scroller has no ground of its own and begins at the status area’s foot; the ground stands from the screen’s top to its foot', () => {
+    for (const sel of ['.rmh', ".rmh[data-light='night']"]) {
+      expect(rule(sel), sel).not.toMatch(/background/)
+      expect(rule(sel), sel).not.toMatch(/safe-area-inset-top|margin-top|padding-top/)
+    }
+    expect(rule(':root .column > .rmh-ground.rmh-ground[data-light][aria-hidden]')).toMatch(/position: absolute;\s*z-index: 0;/)
+    expect(rule('.rmh-ground')).toMatch(/inset: 0;[\s\S]*background: #f4efe3 /)
+    expect(rule(".rmh-ground[data-light='night']")).toMatch(/background: #0d1a33 /)
+  })
+
+  it('by night the clock, the signal and the battery are white over its lapis, and dark again once it is left', () => {
+    // black there was 1.6 to one at the ground's lightest (its top), white is over 13
+    const lum = (hex: string) => [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255).map((c) => (c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4)).reduce((a, c, i) => a + c * [0.2126, 0.7152, 0.0722][i], 0)
+    const top = lum(rule(".rmh-ground[data-light='night']").match(/at 50% 0, (#[0-9a-f]{6})/)![1])
+    expect((top + 0.05) / 0.05).toBeLessThan(3)
+    expect(1.05 / (top + 0.05)).toBeGreaterThan(4.5)
+    if (!/export const OVER\b/.test(read('web/src/native/status-bar.ts'))) {
+      expect(page).toMatch(/\n    if \(light !== 'night'\) return\n    clockOver\('night'\)\n    return \(\) => clockOver\('paper'\)\n  \}, \[light\]\)/)
+      return
+    }
+    // where the clock has one owner, a word said to it stands until it is dropped: left as above, the home's clock would be black over
+    // its lapis after this page. And the ground's two ends, for an Android web view that stops at the phone's bars
+    expect(page).toContain("\n  useEffect(() => clockOver(light === 'night' ? 'night' : 'paper', OVER.page, ENDS[light]).drop, [light])\n")
+    const ends = (sel: string) => rule(sel).match(/background: (#[0-9a-f]{6}) .* at 50% 0, (#[0-9a-f]{6})/)!.slice(1)
+    const [day, night] = [ends('.rmh-ground'), ends(".rmh-ground[data-light='night']")]
+    expect(page).toContain(`const ENDS = { day: { top: '${day[1]}', bottom: '${day[0]}' }, night: { top: '${night[1]}', bottom: '${night[0]}' } }`)
+  })
+})
+
+describe('the moon of Ramadan', () => {
+  const day = (iso: string) => moonDayOf(hijriParts(new Date(iso), 0, 'Asia/Riyadh'))
+  /** The lit part at its widest, in the hero's units (the disc is 40.8 across): the path's second arc is the shadow's edge. */
+  const widest = (d: number) => {
+    const w = Number(moonPath(d, 0, 0, 20.4).match(/A([\d.]+) 20\.4 0 0 [01] 0\.00 -20\.40Z$/)![1])
+    return moonLit(d) < 0.5 ? 20.4 - w : 20.4 + w
+  }
+
+  it('on the night before the first it is the new month’s, never the old one’s last', () => {
+    expect(day('2027-02-07T18:30:00+03:00')).toBe(1) // Ramadan 1448 from the eve's Maghrib: 30 Sha'ban by the civil day
+    expect(day('2027-02-07T23:59:00+03:00')).toBe(1)
+    expect(day('2027-02-08T21:00:00+03:00')).toBe(1)
+    expect(day('2027-02-09T21:00:00+03:00')).toBe(2)
+    // the approved board's own night (home-ramadan-night: the 8th, half a moon) as it was
+    expect(day('2027-02-15T21:00:00+03:00')).toBe(8)
+    // a thirtieth day by the announcement, that the calendar counts as the Eid's
+    expect(day('2027-03-09T12:00:00+03:00')).toBe(30)
+    expect(moonDayOf(null)).toBeUndefined()
+    expect(read('web/src/v2/home/mihrab/MihrabHome.tsx')).toContain("moonDay: artOn.set === 'ramadan' ? moonDayOf(hijriParts(now, offset)) : undefined")
+  })
+
+  it('a crescent every night, on its own side; no night an empty disc', () => {
+    for (let d = 1; d <= 30; d++) {
+      expect(widest(d), `day ${d}`).toBeGreaterThanOrEqual(2)
+      // the outer limb: the right while it waxes, the left while it wanes
+      expect(moonPath(d, 0, 0, 20.4), `day ${d}`).toMatch(d <= 15 ? /^M0\.00 -20\.40 A20\.4 20\.4 0 0 1 / : /^M0\.00 -20\.40 A20\.4 20\.4 0 0 0 /)
+      // its own share by the numbers but in the month's first two nights and its last three
+      expect(widest(d) > moonLit(d) * 40.8 + 0.02, `day ${d}`).toBe([1, 2, 28, 29, 30].includes(d))
+    }
+    expect(LEAST_LIT).toBeLessThanOrEqual(moonLit(3))
+  })
+})
+
+describe('an Eid’s morning with «مظهر المناسبات» off', () => {
+  const RIYADH = { lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }
+  /** What the home's hook gives at a moment, with the server's file as announced. */
+  const eidDay = async (iso: string, eidFitr: object | undefined, look: boolean) => {
+    vi.resetModules()
+    vi.stubEnv('VITE_OCC_LANTERNS', 'on')
+    vi.useFakeTimers({ toFake: ['Date'] })
+    vi.setSystemTime(new Date(iso))
+    mem.set('muslim.place.v1', JSON.stringify(RIYADH))
+    const file = { ...(JSON.parse(read('web/public/config/hijri.json')) as { occasions: object }) }
+    file.occasions = { ...file.occasions, ...(eidFitr ? { eidFitr } : {}) }
+    vi.stubGlobal('fetch', async () => ({ ok: true, json: async () => file, headers: { get: () => null } }))
+    const { createElement: h } = await import('../../web/node_modules/react')
+    const { renderToStaticMarkup } = await import('../../web/node_modules/react-dom/server')
+    const { loadServerHijri } = await import('../../web/src/v2/daily/store')
+    await loadServerHijri()
+    const l = await import('../../web/src/v2/occasions-art/look')
+    l.setOccasionLook(look)
+    expect(l.occasionLook()).toBe(look)
+    return renderToStaticMarkup(h(() => h('i', null, String(l.useEidDay()))))
+  }
+  const SAID = { on: true, date: '2027-03-09', zones: ['Asia/Riyadh'] }
+
+  it('it is the Eid all the same: the home still leaves out that no prayer is due now, and Dhuhr’s sunnahs', async () => {
+    expect(await eidDay('2027-03-09T10:00:00+03:00', SAID, false)).toBe('<i>true</i>')
+    expect(await eidDay('2027-03-09T10:00:00+03:00', SAID, true)).toBe('<i>true</i>')
+    // the day before, and the calendar's own first of Shawwal with nothing announced
+    expect(await eidDay('2027-03-08T10:00:00+03:00', SAID, false)).toBe('<i>false</i>')
+    expect(await eidDay('2027-03-09T10:00:00+03:00', undefined, false)).toBe('<i>false</i>')
+    const home = read('web/src/v2/home/mihrab/MihrabHome.tsx')
+    expect(home).toContain("const eidDay = import.meta.env.VITE_OCC_LANTERNS === 'on' ? useEidDay() : false")
+    expect(home).toContain("const eidMorning = import.meta.env.VITE_OCC_LANTERNS === 'on' && eidDay && !state.now.current && next === 'dhuhr'")
+  })
+})
+
+describe('the home’s lines under an occasion', () => {
+  it('the next prayer’s line opens the prayer times under a finger, 44 high, and takes nothing of the guidance’s below it', () => {
+    const rule = rules('web/src/v2/occasions-art/occasion-head.css')
+    expect(rule('.oh-next')).toMatch(/position: relative;/)
+    expect(rule('.oh-next::before')).toMatch(/position: absolute;\s*top: -4px;\s*right: 0;\s*left: 0;\s*height: 44px;/)
+    // drawn after it, so over it
+    expect(rule('.oh-guide')).toMatch(/position: relative;[\s\S]*min-height: 44px;/)
+  })
+})
+
+describe('a season’s or an Eid’s page, a hadith with no translation in the reader’s language', () => {
+  it('says so, in the adhkar’s own words for it, in every language; nothing in Arabic or where there is one', async () => {
+    const { untranslated } = await import('../../web/src/v2/daily/reminders/OccasionPage')
+    const { VIRTUE_TEXT } = await import('../../web/src/v2/daily/adhkar/strings-virtue')
+    expect(untranslated('ar', 'ar', {})).toBeNull()
+    expect(untranslated('en', 'ar', {})).toBeNull()
+    expect(untranslated('en', 'en', { translation: { lang: 'en', title: '', text: 'x', grade: null, attribution: null } as never })).toBeNull()
+    for (const l of ['en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'] as const) {
+      expect(untranslated(l, l, {}), l).toBe(VIRTUE_TEXT[l].noApprovedText)
+      expect(VIRTUE_TEXT[l].noApprovedText.length, l).toBeGreaterThan(10)
+    }
+    for (const l of PACK_LANGS) expect((JSON.parse(read(`web/src/i18n/packs/${l}.json`)) as Record<string, Record<string, string>>)['web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT']?.noApprovedText?.length, l).toBeGreaterThan(5)
+    expect(read('web/src/v2/daily/reminders/OccasionPage.tsx')).toMatch(/<HadithBlock h=\{h\} trGrade>\s*\{none && \(/)
+  })
+})
+
+describe('the ornaments’ records (docs/COMPONENTS.csv)', () => {
+  it('each picture’s size and sha1 are its file’s own', () => {
+    const csv = read('docs/COMPONENTS.csv').split('\n')
+    const dir = 'web/src/v2/occasions-art/art'
+    const files = fs.readdirSync(path.join(ROOT, dir)).filter((f) => /\.(webp|png|jpe?g|avif)$/.test(f))
+    expect(files).toHaveLength(6)
+    for (const f of files) {
+      const b = fs.readFileSync(path.join(ROOT, dir, f))
+      const row = csv.filter((r) => r.includes(`${dir}/${f}`))
+      expect(row, f).toHaveLength(1)
+      // the first size and sha1 of the row are the file's; what it was made from comes after
+      expect(row[0].match(/([\d,]+) bytes, sha1 ([0-9a-f]+)/)?.slice(1), f).toEqual([b.length.toLocaleString('en-US'), createHash('sha1').update(b).digest('hex').slice(0, 8)])
+    }
+  })
+})

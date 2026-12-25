@@ -37,6 +37,9 @@ export const useOccasionLook = () => useSyncExternalStore(subscribe, occasionLoo
 export function useOccasionArt(): OccasionArt | null {
   return artOf(useOccasions(), useOccasionLook())
 }
+/** An Eid announced, on its day, whatever «مظهر المناسبات» says: that switch turns the ornaments off, not the day. For what the home
+ *  does not say on that morning (MihrabHome.tsx). */
+export const useEidDay = (): boolean => !!artOf(useOccasions(), true)?.set.startsWith('eid')
 
 /** The Eid's gold falls once a day: true for the first asking of a day (and the day is kept). */
 export const GLITTER_KEY = 'muslim.occasions.glitter.v1'

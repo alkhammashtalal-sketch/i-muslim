@@ -5,6 +5,7 @@
 // beside them, and the source line whose sheet holds the link (ToolParts HadithBlock). Where the fasting calendar quotes
 // a part of the same hadith (data/fasting-days.json), that part is marked, the text unchanged. Then the calendar.
 import { lazy, Suspense, useCallback, useEffect, useState } from 'react'
+import type { Lang } from '../../../../../shared/api'
 import { useI18n } from '../../../i18n'
 import { REMINDER_TEXT } from '../../../native/reminder-strings'
 import { EID_PAGES, isEidPage, occasionOf, type EidPage, type Occasion, type OccasionId } from '../../../native/occasions'
@@ -14,6 +15,7 @@ import { openToday, Screen } from '../Screen'
 import { FAST } from '../strings-fasting'
 import { TODAY } from '../strings-today'
 import { Failed, HadithBlock, HadithTitle, Loading } from '../ToolParts'
+import { VIRTUE_TEXT } from '../adhkar/strings-virtue'
 import { ShareHadith } from '../ShareHadith'
 import { InStyle } from '../../in-style'
 import { titleInText } from './title-in-text'
@@ -26,8 +28,14 @@ const quoteOf = (o: Pick<Occasion, 'fast'>, id: string) => {
   return f && f.id === id ? [f.quote.ar] : []
 }
 
+/** What stands under a hadith the Encyclopedia has not in the reader's language: that it has none yet, in the words the adhkar say it
+ *  with (adhkar/Virtue.tsx), so the Arabic is never left alone with nothing said (CLAUDE.md §1, the first rule). Null in Arabic, or with
+ *  a translation. */
+export const untranslated = (lang: Lang, content: string, h: Pick<ToolHadith, 'translation'>): string | null =>
+  lang === 'ar' || content === 'ar' || h.translation ? null : VIRTUE_TEXT[lang].noApprovedText
+
 export function OneHadith({ o, id, title }: { o: Pick<Occasion, 'fast'>; id: string; title: string }) {
-  const { content } = useI18n()
+  const { lang, content } = useI18n()
   const [h, setH] = useState<ToolHadith | 'loading' | 'error'>('loading')
   const load = useCallback(() => {
     setH('loading')
@@ -36,10 +44,17 @@ export function OneHadith({ o, id, title }: { o: Pick<Occasion, 'fast'>; id: str
   useEffect(load, [load])
   if (h === 'loading') return <Loading />
   if (h === 'error') return <Failed onRetry={load} />
+  const none = untranslated(lang, content, h)
   return (
     <div className="occ-hadith" data-testid={`occasion-hadith-${id}`}>
       <OwnTitle h={h} />
-      <HadithBlock h={h} trGrade />
+      <HadithBlock h={h} trGrade>
+        {none && (
+          <p className="tool-note" data-testid="occasion-untranslated">
+            {none}
+          </p>
+        )}
+      </HadithBlock>
       {/* «شارك كبطاقة» (all-pages-1224 §3): the page's hadith under the occasion's name; to a screen reader, which hadith */}
       <ShareHadith h={h} title={title} trGrade which />
     </div>
