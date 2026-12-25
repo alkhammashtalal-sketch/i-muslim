@@ -377,6 +377,15 @@ describe('3. the corrections of the fourth batch', () => {
     const between = dial(225, 'ink')
     for (const n of [210, 240]) expect(at(between, n), String(n)).toBe(true)
   })
+  it('the line to the mark ends before a side’s letter that stands in its way, and goes to the mark elsewhere; the ornate line always does', () => {
+    const reach = (html: string) => {
+      const m = /<line x1="180" y1="180" x2="([\d.]+)" y2="([\d.]+)"/.exec(html)
+      return Math.round(Math.hypot(Number(m![1]) - 180, Number(m![2]) - 180))
+    }
+    // straight south, and Madinah's 176: through «ج»
+    for (const b of [180, 176, 90, 274, 359]) expect([b, reach(dial(b, 'ink')), reach(dial(b, 'ornate'))]).toEqual([b, 92, 150])
+    for (const b of [243.8, 190, 225, 78]) expect([b, reach(dial(b, 'ink'))]).toEqual([b, 150])
+  })
   it('«شارك كبطاقة» stands with the text shown, under it, in «حبر»; where it was in the ornate card', () => {
     const cards = read('web/src/components/Cards.tsx')
     const row = /<div className="cd-make-row">\s+<MakeCardsButton onClick=\{\(\) => setCards\(answerCards\(res, question, lang, content, t\)\)\} \/>\s+<\/div>/.source

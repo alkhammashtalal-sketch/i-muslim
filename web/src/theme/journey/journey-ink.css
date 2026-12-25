@@ -66,6 +66,12 @@
   font-size: 1rem;
   line-height: 1.5;
 }
+/* the Fajr alarm's row, under what is on */
+.ji .ji-on + .ik-list,
+.ji .ik-list + .ik-list,
+.ji .ik-headpiece + .ik-list {
+  margin-top: 14px;
+}
 .ji-on svg,
 .ji-ic {
   flex: none;
@@ -120,4 +126,22 @@
 }
 .ji-later:disabled {
   opacity: 0.45;
+}
+/* up to 900 points high (most phones) the rows stand a little closer, so that all the phone will ask for is above the button, as on the
+ * board */
+@media (max-height: 900px) {
+  .ji-on li {
+    min-height: 32px;
+  }
+  .ji .ji-on + .ik-list,
+  .ji .ik-list + .ik-list {
+    margin-top: 8px;
+  }
+  .ji .ik-list + .ik-h {
+    margin: 18px 0 6px;
+  }
+  .ji .ik-row:not(.has-end) {
+    min-height: 54px;
+    padding-block: 5px;
+  }
 }

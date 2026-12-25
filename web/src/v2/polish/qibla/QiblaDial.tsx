@@ -73,7 +73,7 @@ export function QiblaDial({ bearing, heading, live, aligned }: { bearing: number
   const ghost = bearing == null
   // eslint-disable-next-line react-hooks/rules-of-hooks -- the condition is the build's constant, the same on every render
   const ink = import.meta.env.VITE_THEME_INK === 'on' ? useInk() : false
-  const under = (a: number) => bearing != null && Math.abs(((a - bearing + 540) % 360) - 180) < UNDER
+  const under = (a: number, by = UNDER) => bearing != null && Math.abs(((a - bearing + 540) % 360) - 180) < by
   const h = live ? heading : 0
   // the qibla's angle on the screen, from the top
   const t = ghost ? 0 : turnBy(h, bearing)
@@ -81,7 +81,8 @@ export function QiblaDial({ bearing, heading, live, aligned }: { bearing: number
   const labels = s.compass
   const gold = `url(#${id}gold)`
   const [mx, my] = pol(158, t)
-  const [lx, ly] = pol(150, t)
+  // in «حبر» its line ends before a side's letter that stands in its way
+  const [lx, ly] = pol(import.meta.env.VITE_THEME_INK === 'on' && ink && [0, 90, 180, 270].some((a) => under(a, 9)) ? LETTER_IN - 18 : 150, t)
   const arc = (() => {
     if (ghost || !live || aligned || Math.abs(t) <= 1) return null
     const [sx, sy] = pol(158, 0)

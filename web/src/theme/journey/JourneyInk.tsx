@@ -82,7 +82,7 @@ export default function JourneyInk({ v }: { v: JourneyDraw }) {
             </>
           )}
           {v.fajr && (
-            <InkList testId="journey-fajr" style={{ marginTop: 14 }}>
+            <InkList testId="journey-fajr">
               <InkRow
                 lead={icon(<Alarm />)}
                 // the line says the switch's state, in step with it
