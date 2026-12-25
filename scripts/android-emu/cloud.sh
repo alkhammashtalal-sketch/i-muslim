@@ -353,6 +353,8 @@ if [ "$1" != build ] && [ -z "${GPU:-}" ]; then # the round as a process of its 
   for g in $GPUS; do
     echo "---- $1 on $API, drawn with -gpu $g" >> "$RES"; GPU=$g bash "$0" "$1"; r=$?; [ $r = 99 ] || break
     echo "---- no phone with -gpu $g: the emulator program itself ended, or did not come up (nothing about the app; what failed after the phone's last answer does not count)" | tee -a "$RES"; adb_ kill-server
+    # why it ended: killed for the machine's memory, or a fault of its own (on 14 it ends on the sura's page, 25 Dec 2026)
+    { free -m | awk '/^Mem|^Swap/{print "     the machine after it: "$1" "$3" of "$2" MB used"}'; sudo -n dmesg -T 2> /dev/null | grep -iE 'out of memory|oom-kill|killed process|segfault|general protection|traps:' | tail -4 | sed 's/^/     /'; } >> "$RES"
   done
   echo; cat "$RES"; exit $r
 fi
