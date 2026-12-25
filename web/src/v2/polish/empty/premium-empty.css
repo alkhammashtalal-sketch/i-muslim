@@ -103,13 +103,16 @@ html[data-kb] .pe:not(.ak) {
   --gold-dark: var(--pe-gold-d);
   color: var(--pe-ink);
 }
-/* the framed paper and the paper buttons keep the day's ink by night (a lit page on the lapis) */
+/* the framed paper and the paper buttons keep the day's ink by night (a lit page on the lapis), and so does a sheet opened from the
+ * page (components/Sheet.tsx, SourceSheets.tsx): it lies on the app's own paper by night as by day, and in the night's ink its words
+ * were 1.1 to 1.7:1 (worker/test/ornate-night-sheets-1225.test.ts) */
 .pe[data-light='night'] .pe-frame,
 .pe[data-light='night'] .pe-cart,
 .pe[data-light='night'] .pe-btn,
 .pe[data-light='night'] .pe-cta2,
 .pe[data-light='night'] .pe-chip[aria-pressed='false'],
-.pe[data-light='night'] .pe-word {
+.pe[data-light='night'] .pe-word,
+.pe[data-light='night'] dialog {
   --pe-ink: #1d1914;
   --pe-muted: #5f574b;
   --pe-gold-d: #795d24;

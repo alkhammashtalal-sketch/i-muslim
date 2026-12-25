@@ -22,7 +22,8 @@
   color: var(--text);
 }
 .nci .nc[data-light] .nc-body,
-.nci .nc[data-light] .nc-foot {
+.nci .nc[data-light] .nc-foot,
+.nci .nc[data-light] dialog {
   --text: inherit;
   --muted: inherit;
   --gold: inherit;

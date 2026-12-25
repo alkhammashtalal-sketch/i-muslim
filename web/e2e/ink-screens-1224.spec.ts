@@ -16,7 +16,7 @@
 //   6–16 the review of the first screens; 17 the tasbih's number in the middle of its dial at every length; 18 a press counted
 //     once, and where it should be; 34 the Quran's words on the lines, of the size and in the place that they have in «مزخرف»; 35 a
 //     passage's own address; 36 the frame round the reading; 37 the words of the qibla's dial by their ink; 38 the way back from a reply; 39 what the day's portion opens;
-//     40 «تراجع» after a bookmark taken off and a count begun again.
+//     40 «تراجع» after a bookmark taken off and a count begun again; 41 the sheets of «مزخرف» by night.
 // The rest of §8 (a card in a card, 8 points between controls, letter-spacing, Latin) is ink-rules-140.spec.ts's.
 // The letters of the reading mode, dhikr by dhikr in every language, are worker/test/ink-screens-1224.test.ts's.
 //   cd web && VITE_THEME_INK=on VITE_ADHKAR_FOCUS=1 VITE_POLISH_TIMES=on VITE_POLISH_EMPTY=on … npx vite --port <p>
@@ -363,12 +363,12 @@ test('1. every text and name of «مزخرف» is in «حبر», on every screen
 })
 
 /** Every text's contrast with the ground painted under it: the page shot with its letters clear, and under each word's own
- *  box the middle of that ground's lightness (a hairline or a star crossing it is not the ground). */
-async function contrasts(page: Page) {
+ *  box the middle of that ground's lightness (a hairline or a star crossing it is not the ground). `within`: of the sheet on top alone. */
+async function contrasts(page: Page, within?: string) {
   const tag = await page.addStyleTag({ content: '* { color: transparent !important; -webkit-text-fill-color: transparent !important; text-shadow: none !important } svg text, svg tspan { fill: transparent !important }' })
   const ground = (await page.screenshot({ animations: 'disabled', caret: 'hide' })).toString('base64')
   await tag.evaluate((e) => e.remove())
-  return page.evaluate(async (src) => {
+  return page.evaluate(async ([src, within]) => {
     const im = new Image()
     im.src = `data:image/png;base64,${src}`
     await im.decode()
@@ -380,10 +380,11 @@ async function contrasts(page: Page) {
       const f = (v: number) => (v / 255 <= 0.03928 ? v / 255 / 12.92 : ((v / 255 + 0.055) / 1.055) ** 2.4)
       return 0.2126 * f(r[0]) + 0.7152 * f(r[1]) + 0.0722 * f(r[2])
     }
-    const head = document.querySelector('.ik-head')?.getBoundingClientRect().bottom ?? 0
-    const foot = Math.min(document.querySelector('.ik-foot')?.getBoundingClientRect().top ?? innerHeight, document.querySelector('.v2-nav:not(.is-hidden)')?.getBoundingClientRect().top ?? innerHeight)
-    const out: { text: string; ratio: number }[] = []
-    const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT)
+    const top = within ? [...document.querySelectorAll(within)].pop()! : null
+    const head = top ? top.getBoundingClientRect().top - 24 : (document.querySelector('.ik-head')?.getBoundingClientRect().bottom ?? 0)
+    const foot = top ? innerHeight + 24 : Math.min(document.querySelector('.ik-foot')?.getBoundingClientRect().top ?? innerHeight, document.querySelector('.v2-nav:not(.is-hidden)')?.getBoundingClientRect().top ?? innerHeight)
+    const out: { text: string; ratio: number; off: boolean }[] = []
+    const walk = document.createTreeWalker(top ?? document.body, NodeFilter.SHOW_TEXT)
     for (let n = walk.nextNode(); n; n = walk.nextNode()) {
       const p = n.parentElement
       if (!p || !n.textContent?.trim() || p.closest('.v2-nav, .sr-only, [inert]')) continue
@@ -411,10 +412,10 @@ async function contrasts(page: Page) {
       alpha *= m[3] ?? 1
       const ink = [0, 1, 2].map((i) => m[i] * alpha + under[i] * (1 - alpha))
       const [a, b] = [lum(ink), lum(under)].sort((u, v) => v - u)
-      out.push({ text: `${p.tagName.toLowerCase()}.${(p.getAttribute('class') ?? '').split(' ')[0]} «${n.textContent.trim().slice(0, 24)}»`, ratio: (a + 0.05) / (b + 0.05) })
+      out.push({ text: `${p.tagName.toLowerCase()}.${(p.getAttribute('class') ?? '').split(' ')[0]} «${n.textContent.trim().slice(0, 24)}»`, ratio: (a + 0.05) / (b + 0.05), off: !!p.closest(':disabled') })
     }
     return out
-  }, ground)
+  }, [ground, within] as const)
 }
 test('2. the contrast of every text with what is painted under it, by day and by night: 4.5 and over', async ({ page }) => {
   const bad: string[] = []
@@ -1834,5 +1835,27 @@ test('40. a bookmark taken off and a count begun again are put back by «ترا�
       await page.getByTestId(reset).click()
       await expect(toast, `${where}: at zero already`).toHaveCount(0)
     }
+  }
+})
+test('41. by night a sheet opened from a page of «مزخرف» is read as by day: its paper is the day’s, and so is its ink', async ({ page }) => {
+  // (a page's own night ink reached the sheets drawn inside it: cream on ivory, 1.1 to 1.7:1, 25 December 2026)
+  const rows = [
+    ['times', '[data-testid="tp-forbidden-open"]'],
+    ['times', '[data-testid="times-explain-open"]'],
+    ['goals', '[data-testid="goal-add"]'],
+    ['mosques', '[data-testid="mp-leave-options"]'],
+    ['ramadan', '[data-testid="khatma-open"]'],
+    ['name', '[data-testid="name-book"]'],
+    ['dhikr', '[data-testid="focus-more"] >> dialog.fx-sheet .dhikr-more >> dialog.fx-sheet .tool-source'],
+  ] as const
+  for (const [key, presses] of rows.filter(([key]) => !ONLY.length || ONLY.includes(key))) {
+    await open(page, SCREENS.find((x) => x.key === key)!, { style: 'ornate', at: 'night' })
+    for (const sel of presses.split(' >> ')) await page.locator(sel).first().click()
+    await expect(page.locator('dialog.sheet[open]')).toBeVisible()
+    await page.waitForTimeout(400)
+    const said = await contrasts(page, 'dialog.sheet[open]')
+    expect(said.length, `${key} ${presses}: its words`).toBeGreaterThan(3)
+    // (a button that cannot be pressed yet is exempt, WCAG 1.4.3: «أضف» with no name written)
+    expect(said.filter((t) => t.ratio < 4.5 && !t.off).map((t) => `${t.text} ${t.ratio.toFixed(2)}`), `${key} ${presses}`).toEqual([])
   }
 })
