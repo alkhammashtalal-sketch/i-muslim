@@ -108,18 +108,24 @@ async function open(page: Page, lang: string, route: string, hhmm: string, o: { 
 const stored = (page: Page, k: string) => page.evaluate((k) => JSON.parse(localStorage.getItem(k) ?? 'null'), k)
 const iftar = (page: Page) => page.getByTestId('ramadan-iftar')
 
-/** §8: one frame to a section. A frame inside `card`: a bordered or shadowed box with a ground of its own that holds words
- *  and is neither a control nor a badge. */
+/** §8: one layer of frame to a section. A frame inside another, the section's own or one within it: a bordered or shadowed box
+ *  that holds words and is neither a control nor a badge. A section open on the page's paper, with no frame of its own (the page in
+ *  its night mihrab), may hold one layer: the iftar's words in a manuscript's rule. */
 const framesInside = (card: Locator) =>
   card.evaluate((root) => {
+    const framed = (e: Element) => {
+      const s = getComputedStyle(e)
+      const sides = ['top', 'right', 'bottom', 'left'].filter((x) => parseFloat(s.getPropertyValue(`border-${x}-width`)) > 0 && s.getPropertyValue(`border-${x}-style`) !== 'none')
+      return sides.length === 4 || s.boxShadow !== 'none'
+    }
     const out: string[] = []
     for (const e of root.querySelectorAll<HTMLElement>('*')) {
       if (e.closest('button, a, summary, [role=radiogroup], [role=progressbar], .tool-badge, .tool-badge-tr')) continue
-      const s = getComputedStyle(e)
       const r = e.getBoundingClientRect()
-      if (r.width < 120 || r.height < 24 || !e.textContent?.trim()) continue
-      const sides = ['Top', 'Right', 'Bottom', 'Left'].filter((x) => parseFloat(s.getPropertyValue(`border-${x.toLowerCase()}-width`)) > 0 && s.getPropertyValue(`border-${x.toLowerCase()}-style`) !== 'none')
-      if (sides.length === 4 || s.boxShadow !== 'none') out.push(`${e.tagName}.${e.className}`)
+      if (r.width < 120 || r.height < 24 || !e.textContent?.trim() || !framed(e)) continue
+      let up = e.parentElement
+      while (up && up !== root && !framed(up)) up = up.parentElement
+      if (up && framed(up)) out.push(`${e.tagName}.${e.className}`)
     }
     return out
   })

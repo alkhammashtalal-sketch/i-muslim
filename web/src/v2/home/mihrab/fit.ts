@@ -1,7 +1,8 @@
 // The text-in-frame rule (add-on 0072-add255 §5, Talal 26 November; a standing rule for every new skin): no text ever
 // leaves its frame, in any language. Frames size to their measured text (cartouches, buttons, pills, capsules, cells);
 // a long text shrinks to a readable minimum of about 85 % of its size, then wraps; it is never clipped, never
-// ellipsised. One hook for every new skin: useFit on the text's element (its frame is its parent, or `frame`).
+// ellipsised. Where the phone's text is at its largest, one word can be wider than the frame even so («20 minutes» at 200 % on a
+// phone of 320): then the text is as large as the frame holds its longest word. One hook for every new skin: useFit on the text's element (its frame is its parent, or `frame`).
 // The test: web/e2e/home-mihrab-0072-add255.spec.ts «text in frame» (every text box inside its frame box, 32 languages).
 import { useLayoutEffect, type RefObject } from 'react'
 
@@ -14,6 +15,9 @@ export function fitOf(natural: number, room: number, min = FIT_MIN): { scale: nu
   const scale = Math.max(min, Math.floor((room / natural) * 1000) / 1000)
   return { scale, wrap: natural * scale > room + 0.5 }
 }
+/** The scale of a wrapped text whose longest word is still `wide` at `scale`, in `room`. Pure. */
+export const wordFit = (scale: number, wide: number, room: number): number =>
+  room > 0 && wide > room + 0.5 ? Math.floor(((scale * room) / wide) * 1000) / 1000 : scale
 
 /** The room from a text's start edge to the far inner edge of the box `frame` (a selector of one of its ancestors): for a
  *  text that may run past its own narrow column to its card's edge, as the next prayer's name beside the Kaaba does
@@ -48,7 +52,8 @@ export function useFit(ref: RefObject<HTMLElement | null>, room?: () => number, 
         el.style.whiteSpace = 'normal'
         el.style.width = 'min-content'
         const longest = el.scrollWidth
-        const { scale, wrap } = fitOf(longest, avail)
+        const { scale: least, wrap } = fitOf(longest, avail)
+        const scale = wordFit(least, longest * least, avail)
         if (scale < 1) el.style.setProperty('--fit', String(scale))
         if (wrap) el.dataset.wrap = ''
         el.style.width = `${Math.floor(avail)}px`
@@ -64,6 +69,9 @@ export function useFit(ref: RefObject<HTMLElement | null>, room?: () => number, 
       if (wrap) el.dataset.wrap = ''
       // a text given its own room (wider than its parent's box) wraps at that room, not at the parent's
       if (wrap && room) el.style.width = `${Math.floor(avail)}px`
+      if (!wrap) return
+      const less = wordFit(scale, Math.max(el.scrollWidth, el.offsetWidth), avail)
+      if (less < scale) el.style.setProperty('--fit', String(less))
     }
     return watchFit(el, measure)
     // eslint-disable-next-line react-hooks/exhaustive-deps

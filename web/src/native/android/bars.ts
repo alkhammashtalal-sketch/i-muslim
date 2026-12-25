@@ -27,8 +27,12 @@ const AndroidBars = registerPlugin<{
  *  else the night's or the paper's; nothing outside the Android app. */
 export async function androidBars({ ground, foot = ground, top, bottom }: Ends & { ground: Ground }): Promise<void> {
   if (!isAndroid()) return
-  // The style first: Capacitor's SystemBars.setStyle puts the theme's window background back (SystemBars.java).
-  await SystemBars.setStyle({ style: foot === 'night' ? SystemBarsStyle.Dark : SystemBarsStyle.Light, bar: SystemBarType.NavigationBar }).catch(() => undefined)
+  // The styles first: Capacitor's SystemBars.setStyle puts the theme's window background back (SystemBars.java). The status
+  // bar's with the navigation bar's, though its owner has told StatusBar: at every change of the configuration (the phone
+  // turned, its dark theme come at sunset, the screen split) SystemBars puts back the last style IT was told, after
+  // StatusBar's own; that was the theme's at the launch, and the clock was black on the lapis until the page's top changed.
+  const icons = (g: Ground, bar: SystemBarType) => SystemBars.setStyle({ style: g === 'night' ? SystemBarsStyle.Dark : SystemBarsStyle.Light, bar }).catch(() => undefined)
+  await Promise.all([icons(ground, SystemBarType.StatusBar), icons(foot, SystemBarType.NavigationBar)])
   await AndroidBars.setBehind({ top: top ?? (ground === 'night' ? WELCOME_SKY : SKY_TOP), bottom: bottom ?? (foot === 'night' ? WELCOME_SKY : PAPER) }).catch(() => undefined)
 }
 

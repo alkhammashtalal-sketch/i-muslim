@@ -10,7 +10,8 @@
 // The two Eids by the one rule (occasions/eid-rule.ts): «اليوم» and «غدًا» of an Eid by the server's announcement alone;
 // not announced, the line passes over it from the day before its computed day to the day after, to the next occasion; and
 // from the twenty-ninth of Ramadan in a calendar of thirty days, whose thirtieth may be the Eid (`fitrWaits`): «بعد يومين»
-// would deny it.
+// would deny it. Nor is any other occasion counted to while the Fitr waits: «الأيام البيض بعد ١٣ يومًا», said on the twenty-ninth,
+// tells that Shawwal begins tomorrow. In the line's place stands that the announcement decides (cardHijri `unsaid`).
 import type { Lang } from '../../../../shared/api'
 import calendar from '../../../../data/calendar-events.json'
 import data from '../../../../data/occasions.json'
@@ -90,14 +91,15 @@ export function nextOccasion(today: Date, hijriOf: (d: Date) => HDay | null, hor
 
 /** The date card's Hijri date and its occasion line, from one offset (add-on 0071-add15 §3: the disc applies the same
  *  offset as the line, the user's and the global one), so the two never name different days. `unsaid`: the calendar writes
- *  «١ شوال» or «١٠ ذو الحجة» and nobody announced an Eid, so in the line's place stands that the announcement decides
- *  (daily/court-line.ts), and the date is not taken for the Eid. */
+ *  «١ شوال» or «١٠ ذو الحجة» and nobody announced an Eid, or today or tomorrow is a thirtieth of Ramadan nobody has spoken of; so in
+ *  the line's place stands that the announcement decides (daily/court-line.ts), and neither the date nor a count is taken for the
+ *  Eid's word. */
 export function cardHijri(lang: string, now: Date, offset: number, eids: Eids = NO_EIDS) {
   const of = (d: Date) => hijriParts(d, offset)
   const noon = new Date(now.getFullYear(), now.getMonth(), now.getDate(), 12)
   // today or tomorrow a thirtieth nobody has spoken of: it may be the Fitr
   const fitrWaits = [0, 1].some((k) => thirtieth(civilOf(new Date(now.getFullYear(), now.getMonth(), now.getDate() + k, 12)), offset, eids) === 'doubt')
-  return { disc: hijriDisc(lang, now, undefined, offset), occasion: nextOccasion(now, of, undefined, eids, fitrWaits), unsaid: !!dayWordOf(civilOf(now), of(noon), eids)?.hidden }
+  return { disc: hijriDisc(lang, now, undefined, offset), occasion: nextOccasion(now, of, undefined, eids, fitrWaits), unsaid: fitrWaits || !!dayWordOf(civilOf(now), of(noon), eids)?.hidden }
 }
 
 /** How far it is, in the words the line uses: today, tomorrow, in n days (under a month), in about n months. */

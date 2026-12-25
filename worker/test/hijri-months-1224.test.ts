@@ -172,7 +172,7 @@ describe('the app: every date read and written by it', () => {
       expect(t.countryLine && t.countryLine !== t.courtLine, f).toBeTruthy()
     }
     // every place that writes it asks where the reader is
-    const src = (await import('node:child_process')).execFileSync('git', ['grep', '-lE', '\\.courtLine\\b', '--', 'web/src'], { cwd: ROOT, encoding: 'utf8' }).trim().split('\n').sort()
+    const src = (await import('node:child_process')).execFileSync('git', ['grep', '-lE', '\\.courtLine([^A-Za-z]|$)', '--', 'web/src'], { cwd: ROOT, encoding: 'utf8' }).trim().split('\n').sort()
     expect(src).toEqual(['web/src/v2/daily/court-line.ts'])
   })
   it('the home says it too: under the line in the days the announcement decides (home/occasions.ts byCalendar; occasions-word-1225.test.ts)', () => {
