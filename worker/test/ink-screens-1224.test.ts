@@ -881,7 +881,7 @@ describe('the council’s words', () => {
       'تخطَّ اليوم',
       'قبلها ٤، الفرض ٤، بعدها ٢',
     ])
-    expect([MQ_PREMIUM_TEXT.ar.tabMawaqif, MQ_PREMIUM_TEXT.ar.tabDuas]).toEqual(['أذكار المواقف', 'أذكار وأدعية'])
+    expect([MQ_PREMIUM_TEXT.ar.tabMawaqif, MQ_PREMIUM_TEXT.ar.tabDuas]).toEqual(['أذكار', 'أدعية'])
     // the Arabic voice's sentence is said in the Arabic interface of the Arabic voice alone
     expect(read('web/src/listen/Listen.tsx')).toContain("const line = lang === 'ar' && tag.split('-')[0] === 'ar' ? NO_ARABIC_VOICE : LISTEN[lang].installVoice.replace('{lang}', langName(tag, lang))")
   })
