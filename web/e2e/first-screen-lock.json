@@ -24,10 +24,12 @@
     "today-cards-16promax-mobile-darwin.png": "5e6210f60aa13dd38ab7ea3729fd0d78ce7fb5744153844f17d87f48203bd6a8",
     "today-cards-se-mobile-darwin.png": "24626e790cfe62afcbbda70d7b1e1b03232c4b6c0eb2f88e07ee5ad74fa59ef8",
     "today-se-mobile-darwin.png": "b5231d7092fb23ae7926283a9eee83fcb387f2c6821dcf878519dabb2290434c",
-    "welcome-16promax-mobile-darwin.png": "b3b7d6c0fcf2242983cca75826249e1afa0b583a1d75c8275388e43189d331c7",
-    "welcome-se-mobile-darwin.png": "db079bf5586c6173569f6bb3aeeaf22ab0dcb5e27a3068ba020f5042f94d636b",
+    "welcome-16promax-mobile-darwin.png": "d4f874a2cb79287a899345efd6356195cf371813e6c4162515ff5e75c5f4ed3f",
+    "welcome-se-mobile-darwin.png": "9484337e0dd008e701f857af5cfe74e82d6edffd6ae6a021b7846ed1aed5fbdf",
     "today-mihrab-16promax-mobile-darwin.png": "c6337ee27db6ba6cf41f1f88a0bd9812c19c4e8553f57cc772376a1ce8b1a325",
-    "today-mihrab-se-mobile-darwin.png": "089c70a75be20656dab6d61d99383242345c7eecc764861c0d3a2944e09c6653"
+    "today-mihrab-se-mobile-darwin.png": "089c70a75be20656dab6d61d99383242345c7eecc764861c0d3a2944e09c6653",
+    "welcome-flower-16promax-mobile-darwin.png": "f7157b433a4fc014569ec23de79a5450eeff0a76cbfc1e6b58c469a118870b81",
+    "welcome-flower-se-mobile-darwin.png": "da62d48c5a526366e8d3809ea6efe0b41e052d1bc2bb505be0d16ede6a5513e9"
   },
   "add177": {
     "approval": "قرار طلال 15/11 20:44 (0072-add177 §٠)",
@@ -280,6 +282,70 @@
     "rendered": "build:native of welcome-cloud-140, vite preview, the spec's own devices (16 Pro Max 440x956 @3, SE 375x667 @2), CSP in force: npx playwright test e2e/v2-0072-first-screen-lock.spec.ts --project mobile --grep \"the welcome page as in build 17\" --update-snapshots (Chrome), 13 Dec 2026. Taken again after the ruling of 13 December 18:15 (foot 100, LABEL_GAP 21) with --update-snapshots=all. Against the premium references (previous): 16 Pro Max 17,841 of 420,640 pixels differ, within y 191-305 (the cloud, the ayah and the label under it); SE 8,835 within y 134-214 (the same).",
     "kept": "Only the two welcome references and the launch fingerprint change. The language picker and every «يومك» reference (today-*, today-cards-*, today-mihrab-*) keep their hashes and pass unchanged."
   },
+  "welcome-label-140": {
+    "approval": "حكم المنسّق 18:15: الوضع بالحبر، والحدّان ≥2 و≥4",
+    "approvedBy": "w1-coordinator",
+    "relay": [
+      "relay/w1/QUEUE.md",
+      "relay/w1/0072-review-queue/welcome-garden/flower-arch/report-1.md"
+    ],
+    "date": "2026-12-13T18:15+03:00",
+    "reason": "B7 left «سورة الرعد» touching the foot's gold rim in Chromium (−0.44 / −0.85 CSS px at 440 / 393, ar). B8 closes it on both welcomes: the label set by its drawn ink into the band between the foot's rim + 2 and the ring − 4 painting px (AyahCloud.tsx labelInkTop, its spare 0.55 to the rim's side), at 27 painting px (9 of 440). The approval covers the placement by the ink and the two bounds only; the size 27 (B7's 29 measured 1.63 painting px under the rim in Chromium at 393, ar) awaits the coordinator's decision. Only the label moves and shrinks, so the default's two welcome references are taken again; the launch image leaves the label out and is unchanged.",
+    "from": "welcome-flower-140",
+    "files": {
+      "welcome-16promax-mobile-darwin.png": "d4f874a2cb79287a899345efd6356195cf371813e6c4162515ff5e75c5f4ed3f",
+      "welcome-se-mobile-darwin.png": "9484337e0dd008e701f857af5cfe74e82d6edffd6ae6a021b7846ed1aed5fbdf"
+    },
+    "previous": {
+      "welcome-16promax-mobile-darwin.png": "b3b7d6c0fcf2242983cca75826249e1afa0b583a1d75c8275388e43189d331c7",
+      "welcome-se-mobile-darwin.png": "db079bf5586c6173569f6bb3aeeaf22ab0dcb5e27a3068ba020f5042f94d636b"
+    },
+    "rendered": "build:native (premium, the default) of welcome-flower-140 after the merge of ramadan-148 (1d9309c28), vite preview, CSP in force: npx playwright test e2e/v2-0072-first-screen-lock.spec.ts --project mobile --grep \"welcome page as in build\" --update-snapshots=all",
+    "kept": "The language picker, «يومك» and every other reference as they were; the launch image (welcome-cloud-140's) as it was."
+  },
+  "welcome-flower-140": {
+    "approval": "طلال 13 ديس 16:34–17:03، topics/welcome-flower-arch.md",
+    "approvedBy": "Talal",
+    "note": "B8: لوحة الترحيب «القوس من الورد» خلف VITE_WELCOME_DESIGN=flower، مراجعها بجانب مراجع التصميم الافتراضي حتى تصير الافتراضية بعد المراجعة",
+    "relay": [
+      "relay/w1/topics/welcome-flower-arch.md",
+      "relay/w1/0072-review-queue/welcome-garden/flower-arch/mock-island.png",
+      "relay/w1/0072-review-queue/welcome-garden/flower-arch/mock-notch.png",
+      "relay/w1/0072-review-queue/welcome-garden/flower-arch/mock-no-cutout.png",
+      "relay/w1/0072-review-queue/welcome-garden/flower-arch/report-1.md"
+    ],
+    "date": "2026-12-13T17:03+03:00",
+    "words": [
+      {
+        "date": "2026-12-13T16:34+03:00",
+        "words": "يا ليت المحراب كان يصير برضو جزء من اللي هو فيه ورد هذا… ويبقى الفانوس اللي منور وتبقى الشمس والهلال."
+      },
+      {
+        "date": "2026-12-13T16:41+03:00",
+        "words": "في خط كده وفوق النجوم… والخط هذا لازم ينشال. وبرضه انت لازم تجهز تصاميم للايلاند… مو عاجبني الخط اللي طالع من النهر رايح للنافورة. شيله… ابغى الالوان متطابقة مع مسلم… كخلفية وكلون الخط."
+      },
+      {
+        "date": "2026-12-13T16:58+03:00",
+        "words": "الجوالات اللي بيكون فيها ايلاند المفروض يكون التصميم متوافق مع الايلاند حقتها، والجوالات اللي ما راح يكون فيها راح تكون الصورة ممسوحة… فلازم تشوف لها حل."
+      }
+    ],
+    "reason": "B8 items 1-7: the flower-arch welcome is a third design (VITE_WELCOME_DESIGN=flower), premium staying the default until review. Its two references are taken from a flower build and kept beside the default's (the lock spec names them welcome-flower-* when the page says data-design=\"flower\"), so both designs are locked; the default's welcome, language picker and «يومك» references are not touched.",
+    "from": "welcome-flower-140",
+    "files": {
+      "welcome-flower-16promax-mobile-darwin.png": "f7157b433a4fc014569ec23de79a5450eeff0a76cbfc1e6b58c469a118870b81",
+      "welcome-flower-se-mobile-darwin.png": "da62d48c5a526366e8d3809ea6efe0b41e052d1bc2bb505be0d16ede6a5513e9"
+    },
+    "launch": {
+      "prepared": {
+        "@3x": "8b035d1a0652eac23c514ee8b18aaa9f85b926c5eb6cfae55a8b1383d0e3d2ba",
+        "@2x": "e05a6b7b88aa5bb0c872ab02727673a0c907a811d091e1bc6276edb242429bb5"
+      },
+      "made": "web/scripts/launch-image.mjs <https preview of a flower build:native> --top chain (the @3x) and --top rosette (the @2x), with the app's CSP in force (no bypass), WebKit, 1320 x 2857, after the merge of ramadan-148 (1d9309c28: B7's foot 100). Rows 0-399 of the @3x are the chain painting to the pixel (0 differing), of the @2x the rosette painting (0); outside «مسلم» (rows 1052-1237), the cloud (581-902) and the marks (2543-2725) nothing differs.",
+      "shipped": "Not yet: LaunchWelcomeFull keeps the default (premium) image until the flower arch is made the default. Then: DEFAULT_DESIGN = 'flower' (src/v2/welcome/design.ts), the two images drawn again by launch-image.mjs and written by design/welcome-flower/flip-launch.py (LaunchWelcomeFull @3x and @2x with a 2x entry in its Contents.json; LaunchWelcomeEdge, the painting's edge strip, behind them in LaunchScreen.storyboard), and these hashes become its launch.sha256 (relay/w1/0072-review-queue/welcome-garden/flower-arch/report-1.md, the switch)."
+    },
+    "rendered": "build:native with VITE_WELCOME_DESIGN=flower of welcome-flower-140 after the merge of ramadan-148 (1d9309c28) with the label set by its ink, vite preview, the spec's own devices (16 Pro Max 440x956 @3, SE 375x667 @2), CSP in force: npx playwright test e2e/v2-0072-first-screen-lock.spec.ts --project mobile --grep \"the welcome page as in build 17\" (written, then passed again unchanged), Chrome, 13 Dec 2026. A browser draws the rosette top.",
+    "kept": "The default welcome references (welcome-16promax, welcome-se: welcome-cloud-140's), the language picker and every «يومك» reference keep their hashes; the language picker of the flower build passes against the default references unchanged."
+  },
   "talal-1216": {
     "approval": "النافذة 1، 16 ديس، من QUEUE 16 ديس 11:58",
     "approvedBy": "Talal",
@@ -400,5 +466,59 @@
     },
     "rendered": "CSS px, down and right positive, for the day of the lock spec (25 Oct 2026 10:00) in Arabic, on its two devices (16 Pro Max 440x956 @3, SE 375x667 @2): the dev server of rules8-fix-1224 in Chrome on Linux, 24 Dec 2026, the measure (ink-nudge) refused against the measure read, each frame's words read from their own box. The amounts are the measure's own for the letters as that engine draws them; the iPhone's may differ by a fraction. diff: pixels of the CSS-scale picture that differ by more than 1 of 255, by frame; sunPathNoise: the sun path's animated dots, which differ between two runs of the same code (911 pixels on 16 Pro Max); outside: everything else. On the SE the occasion's line is behind the floating bar and the band's title starts under the first screen, so nothing seen there changes.",
     "kept": "Every reference and its hash as they were (today-mihrab-* are talal-1216's): the move is within the lock's tolerance (1 % of the pixels). The lock spec itself was not run with this line: its references are the Mac's (darwin). The welcome and the language picker do not read these frames."
+  },
+  "welcome-island-140": {
+    "approval": "النافذة 1، 15 ديس، من QUEUE 15 ديس 10:52",
+    "approvedBy": "Talal",
+    "note": "الترحيب «القوس من الورد» هو الافتراضي (DEFAULT_DESIGN = flower)، والبستان يبقى خيارًا؛ وحول الجزيرة الخيار (أ): سماء صافية من اللوحة نفسها وإطار ذهبي SVG",
+    "relay": [
+      "relay/w1/topics/welcome-island.md",
+      "relay/w1/QUEUE.md (15 ديس 10:52)",
+      "relay/w1/0072-review-queue/welcome-garden/flower-arch/island-options/talal-choice-A.png",
+      "relay/w1/0072-review-queue/welcome-garden/flower-arch/after-island/"
+    ],
+    "date": "2026-12-15T10:48+03:00",
+    "words": [
+      {
+        "date": "2026-12-15T10:45+03:00",
+        "words": "هذا الي عجبني لاكن محتاج تشوف حل لتصميم الايلاند الي فوق"
+      },
+      {
+        "date": "2026-12-15T10:48+03:00",
+        "words": "هذا"
+      }
+    ],
+    "reason": "The default build now draws the flower arch, so the lock spec checks it against welcome-flower-{16promax,se} (B8's, data-design=\"flower\"), not welcome-{16promax,se} (the garden's, kept for a VITE_WELCOME_DESIGN=premium build). The sky patch and the gold frame are drawn only where a cutout is measured (.wl-isle, after .wl-drawn), and the lock's runs have none, so no reference is taken again: the flower references keep B8's hashes.",
+    "from": "welcome-island-140",
+    "files": {
+      "welcome-flower-16promax-mobile-darwin.png": "f7157b433a4fc014569ec23de79a5450eeff0a76cbfc1e6b58c469a118870b81",
+      "welcome-flower-se-mobile-darwin.png": "da62d48c5a526366e8d3809ea6efe0b41e052d1bc2bb505be0d16ede6a5513e9"
+    },
+    "diff": {
+      "welcome-flower-16promax-mobile-darwin.png": {
+        "changed": 0,
+        "total": 420640
+      },
+      "welcome-flower-se-mobile-darwin.png": {
+        "changed": 17,
+        "total": 250125,
+        "where": "x 46-340, y 519-655: text anti-aliasing, within the spec's tolerance; the reference kept"
+      },
+      "defaultBefore": "The default welcome against the garden's references, for information: 16 Pro Max 416,676 of 420,640 pixels, SE 248,438 of 250,125 (the whole painting changes)"
+    },
+    "launch": {
+      "file": "web/ios/App/App/Assets.xcassets/LaunchWelcomeFull.imageset/launch-welcome@3x.png",
+      "sha256": "8b035d1a0652eac23c514ee8b18aaa9f85b926c5eb6cfae55a8b1383d0e3d2ba",
+      "file2x": "web/ios/App/App/Assets.xcassets/LaunchWelcomeFull.imageset/launch-welcome@2x.png",
+      "sha256_2x": "e05a6b7b88aa5bb0c872ab02727673a0c907a811d091e1bc6276edb242429bb5",
+      "edge": "a79385656bccd61a77ed16bf4445e3795968fe3b6c746c41a5ab16e98adc812a",
+      "previous": "833d72828fce1838ba079f2211528d456c8bc49618cf1791394f94135b190db5",
+      "made": "web/scripts/launch-image.mjs <https static server of build:native of welcome-island-140 (c1e84c21b)> --top chain (@3x) and --top rosette (@2x), WebKit, the app's CSP in force: both byte for byte B8's prepared images (welcome-flower-140.launch.prepared); then design/welcome-flower/flip-launch.py web <@3x> <@2x> web/public/art/welcome-flower-edge.webp (the coordinator, 21 Dec: «make the change; this is iOS work, where web/ios is allowed»).",
+      "shipped": "Yes: LaunchWelcomeFull is the flower arch (chain @3x, rosette @2x), with LaunchWelcomeEdge behind it; the garden's image (welcome-cloud-140's) is `previous`. web/ios differs from ramadan-148 by the launch assets alone.",
+      "isle": "Nothing of the island's sky or frame is in a launch image: .wl-isle is hidden by launch-image.mjs and fades in after .wl-drawn.",
+      "jump": "Simulator, a clean install in Arabic, screenshots as fast as simctl takes them (after-island/jump/): the last launch frame against the welcome settled, the best shift of the cloud, the ring and the trees found by search over ±6 px is 0,0 on the 17 Pro Max (iOS 26.3) and the SE (iOS 18.1): no jump. What differs is what the launch image leaves out (the sky and frame, the language, the label, «ابدأ») and the ayah's text, which desktop WebKit draws heavier than the phone (as in B7's and B8's images); on the SE the painting's resampling too (mean 4 of 255)."
+    },
+    "rendered": "build:native (flower, the default) of welcome-island-140 after the merge of ramadan-148 (25f8d2349), vite preview --mode native, CSP in force: npx playwright test e2e/v2-0072-first-screen-lock.spec.ts --project mobile --workers=1 (Chrome), 15 passed, 21 Dec 2026; then --update-snapshots=all to count the pixels, every reference put back.",
+    "kept": "The language picker and every «يومك» reference (today-*, today-cards-*, today-mihrab-*) keep their hashes and pass unchanged; the garden's welcome references (welcome-16promax, welcome-se) stay as welcome-label-140 left them."
   }
 }

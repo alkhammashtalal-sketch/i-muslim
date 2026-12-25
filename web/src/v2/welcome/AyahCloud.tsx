@@ -7,12 +7,24 @@
 // not in welcome.css, to keep the first screen's style sheet within its budget (budget-0072-add160).
 // Its ink is centred on the cream by measure (Talal's rule, CLAUDE.md §8): the drawn letters, their marks with them,
 // read from the font (canvas metrics) against each line's baseline, the block moved by the difference.
-import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties, type Ref } from 'react'
+// B8 (relay/w1/topics/welcome-flower-arch.md item 4; Talal 13 December 16:41 «ابغى الالوان متطابقة مع مسلم… كخلفية وكلون
+// الخط»): on the flower-arch welcome the cream is the «مسلم» medallion's own (its tile, ./flower.ts CREAM_SRC, at the
+// painting's scale), without the white glow or the paper noise, and the ayah is «مسلم»'s lapis #1b3466; the gold, the
+// shadow, the hairline and every number of B7 as they are. The premium welcome keeps its own cream and ink.
+// «سورة الرعد» under the foot by its ink, in every engine (B8, the coordinator's ruling of 13 December 18:15 and its
+// follow-up: ≥ 2 painting px under the foot's gold rim and ≥ 4 over the «مسلم» ring, in WebKit and in Chromium alike):
+// set at LABEL_GAP under the foot, then its drawn letters (read from a canvas as drawn, as «ابدأ»'s: ./ink.ts, on its
+// own laid-out baseline) moved into that band (its spare shared 0.55 to the rim's side), by half device pixels.
+// Chromium sets the label's alef and lam about 3 painting px higher than WebKit in the same line box, so a fixed gap
+// touched the rim there (−0.44 / −0.85 CSS px at 440 / 393) while WebKit cleared it.
+import { useCallback, useEffect, useLayoutEffect, useRef, useState, type CSSProperties, type Ref } from 'react'
 import {
   AYAH_END,
   AYAH_SIZE,
+  CLOUD,
   CLOUD_UNIT,
   LABEL_GAP,
+  LABEL_SIZE,
   RIM,
   ayahLines,
   ayahScale,
@@ -23,6 +35,29 @@ import {
   type CloudShape,
 } from './cloud'
 import { AYAH_FOR_SCREEN_READER } from './design'
+import { CREAM_SRC, CREAM_TILE } from './flower'
+import { drawnInkY } from './ink'
+
+/** The cloud's look: the premium welcome's (its gradient cream, glow and paper, ink #1b3563), or the flower arch's
+ *  (the medallion's cream, ink #1b3466 as «مسلم»). */
+export type CloudLook = 'premium' | 'flower'
+export const AYAH_INK: Record<CloudLook, string> = { premium: '#1b3563', flower: '#1b3466' }
+/** The top of the «مسلم» ring's gold over «سورة الرعد» (painting px of 2857; its columns x 500–819, r − b > 40 and
+ *  r > 90): 917 in welcome-premium.webp, 916 in the flower-arch paintings (design/welcome-flower/measure.py). */
+export const RING_TOP: Record<CloudLook, number> = { premium: 917, flower: 916 }
+/** The label's least room under the foot's gold rim and over the ring (painting px; the ruling's 2 and 4), and the share
+ *  of the band's spare given to the rim's side (where the two engines' drawn alef and lam vary most: measured up to
+ *  2.1 painting px higher than the canvas reads them, the descenders over the ring's scallops 0.6 at most). */
+export const LABEL_ROOM = { rim: 2, ring: 4, rimShare: 0.55 } as const
+
+/** Where «سورة الرعد»'s ink top goes, in cloud-local px (`pp`: px per painting px; `inkH`: its drawn height in px): in
+ *  the band between the foot's gold rim (its lowest, under the label's middle) + LABEL_ROOM.rim and the ring's top −
+ *  LABEL_ROOM.ring, the band's spare shared LABEL_ROOM.rimShare to the rim's side. */
+export function labelInkTop(look: CloudLook, pp: number, inkH: number, c: CloudShape = SHAPE): number {
+  const top = (c.bottom + RIM) * CLOUD_UNIT + LABEL_ROOM.rim
+  const bottom = RING_TOP[look] - CLOUD.y * 2857 - LABEL_ROOM.ring
+  return top * pp + LABEL_ROOM.rimShare * ((bottom - top) * pp - inkH)
+}
 
 /** The pause mark lowered under its space (the spec: Amiri raises it ~1.4em above the space, onto the line above):
  *  `top: .8em` of its own size, .9 of the line's. */
@@ -115,7 +150,20 @@ function blockInk(block: HTMLElement) {
   return { top, bottom, left, right }
 }
 
-function CloudSvg({ c, cu }: { c: CloudShape; cu: number }) {
+/** The flower cloud's cream drawn: its tile loaded in the cloud's own SVG pattern (WebKit loads a pattern's <image> on
+ *  its own, after a separate Image of the same file has decoded: the iPhone showed the gold under it for 0.85 s after
+ *  the launch screen, B8's simulator run). The welcome waits for it before it is shown (./Welcome.tsx). */
+let creamLoaded: () => void = () => undefined
+export const creamDrawn = new Promise<void>((r) => {
+  creamLoaded = r
+})
+/** The tile's mean (#dac8a5, its spread under 6 a channel), under the tile: never the gold rim's fill while it loads. */
+export const CREAM_MEAN = '#dac8a5'
+
+function CloudSvg({ c, cu, look }: { c: CloudShape; cu: number; look: CloudLook }) {
+  const flower = look === 'flower'
+  // the medallion's tile at the painting's scale: 400 painting px, in cloud units
+  const tile = CREAM_TILE / CLOUD_UNIT
   const box = cloudBox(c)
   const shape = (
     <>
@@ -136,6 +184,12 @@ function CloudSvg({ c, cu }: { c: CloudShape; cu: number }) {
       focusable="false"
     >
       <defs>
+        {flower && (
+          <pattern id="wlc-cream" patternUnits="userSpaceOnUse" x={-tile / 2} y={c.top} width={tile} height={tile}>
+            <rect x="0" y="0" width={tile} height={tile} fill={CREAM_MEAN} />
+            <image href={CREAM_SRC} x="0" y="0" width={tile} height={tile} preserveAspectRatio="none" onLoad={() => creamLoaded()} onError={() => creamLoaded()} />
+          </pattern>
+        )}
         <linearGradient id="wlc-fill" gradientUnits="userSpaceOnUse" x1="0" y1={c.top} x2="0" y2={c.bottom}>
           <stop offset="0" stopColor="#fffbf1" />
           <stop offset=".55" stopColor="#f5ead0" />
@@ -184,9 +238,9 @@ function CloudSvg({ c, cu }: { c: CloudShape; cu: number }) {
       <g fill="#7a5a1e" stroke="#7a5a1e" strokeWidth="3" opacity=".35">
         {shape}
       </g>
-      <g fill="url(#wlc-fill)">{shape}</g>
-      <rect {...band} fill="url(#wlc-glow)" clipPath="url(#wlc-clip)" />
-      <rect {...band} filter="url(#wlc-paper)" clipPath="url(#wlc-clip)" />
+      <g fill={flower ? 'url(#wlc-cream)' : 'url(#wlc-fill)'}>{shape}</g>
+      {!flower && <rect {...band} fill="url(#wlc-glow)" clipPath="url(#wlc-clip)" />}
+      {!flower && <rect {...band} filter="url(#wlc-paper)" clipPath="url(#wlc-clip)" />}
       <g filter="url(#wlc-hair)" fill="#000">
         {shape}
       </g>
@@ -197,7 +251,7 @@ function CloudSvg({ c, cu }: { c: CloudShape; cu: number }) {
 /** The cloud and the reference under it, in the painting's box (`u`: one of 440 in px; `fonts`: measured again when
  *  the fonts come). `a11y`: the cloud's name for the screen reader, its reference alone (the ayah's text is hidden from
  *  it: no automated reading of the Quran, CLAUDE.md §11). */
-export function AyahCloud({ u, fonts, label, labelLang, labelRef, labelFit, a11y }: { u: number; fonts: number; label: string; labelLang: string; labelRef: Ref<HTMLParagraphElement>; labelFit: number; a11y: string }) {
+export function AyahCloud({ u, fonts, label, labelLang, labelRef, labelFit, a11y, look = 'premium' }: { u: number; fonts: number; label: string; labelLang: string; labelRef: Ref<HTMLParagraphElement>; labelFit: number; a11y: string; look?: CloudLook }) {
   // px per cloud unit
   const cu = (u * CLOUD_UNIT) / 3
   const [lay, setLay] = useState<Layout>(START)
@@ -251,10 +305,37 @@ export function AyahCloud({ u, fonts, label, labelLang, labelRef, labelFit, a11y
     setLay((o) => (o.s === s && Math.abs(o.dx - dx) < 0.01 && Math.abs(o.dy - dy) < 0.01 ? o : { s, dx, dy }))
   }, [u, cu, fonts, again])
   const labelTop = (SHAPE.bottom + LABEL_GAP) * cu
+  // «سورة الرعد» by its ink (see the head of this file): measured unmoved, then its ink top put on labelInkTop.
+  const labelEl = useRef<HTMLParagraphElement | null>(null)
+  const setLabel = useCallback(
+    (el: HTMLParagraphElement | null) => {
+      labelEl.current = el
+      if (typeof labelRef === 'function') labelRef(el)
+      else if (labelRef) (labelRef as { current: HTMLParagraphElement | null }).current = el
+    },
+    [labelRef],
+  )
+  const [labelDy, setLabelDy] = useState(0)
+  useLayoutEffect(() => {
+    const el = labelEl.current
+    const node = el?.lastChild
+    const base = el?.querySelector<HTMLElement>('.wl-bs')
+    if (!el || !base || !(node instanceof Text) || !(u > 0)) return
+    const transform = el.style.transform
+    el.style.transform = 'translate(-50%, -50%)'
+    const ink = drawnInkY(node, base.getBoundingClientRect().top)
+    const origin = (el.offsetParent ?? el.parentElement)!.getBoundingClientRect().top
+    el.style.transform = transform
+    if (!ink) return
+    // a half device pixel is as fine as the screen draws (as «ابدأ», Welcome.tsx)
+    const step = 1 / (2 * (window.devicePixelRatio || 1))
+    const dy = Math.round((labelInkTop(look, u / 3, ink.bottom - ink.top) - (ink.top - origin)) / step) * step
+    setLabelDy((o) => (Math.abs(o - dy) < 0.01 ? o : dy))
+  }, [u, fonts, again, label, labelFit, look, cu])
   return (
     <div className="wl-cloud" data-testid="welcome-cloud" style={S_CLOUD} role="img" lang={labelLang} aria-label={a11y}>
       <span className="wl-rem" ref={probe} aria-hidden="true" style={S_REM} />
-      <CloudSvg c={SHAPE} cu={cu} />
+      <CloudSvg c={SHAPE} cu={cu} look={look} />
       <div
         className="wl-ayah"
         ref={block}
@@ -263,7 +344,7 @@ export function AyahCloud({ u, fonts, label, labelLang, labelRef, labelFit, a11y
         aria-hidden={AYAH_FOR_SCREEN_READER ? undefined : 'true'}
         data-testid="welcome-ayah"
         data-scale={lay.s}
-        style={{ ...S_AYAH, fontSize: u * AYAH_SIZE * lay.s, transform: `translate(calc(-50% + ${lay.dx}px), calc(-50% + ${lay.dy}px))` }}
+        style={{ ...S_AYAH, color: AYAH_INK[look], fontSize: u * AYAH_SIZE * lay.s, transform: `translate(calc(-50% + ${lay.dx}px), calc(-50% + ${lay.dy}px))` }}
       >
         {LINES.map(({ words, mark }, i) => (
           <div className="wl-ayah-line" key={i}>
@@ -286,17 +367,18 @@ export function AyahCloud({ u, fonts, label, labelLang, labelRef, labelFit, a11y
       <p
         className="wl-ref wl-ref-cloud"
         lang={labelLang}
-        ref={labelRef}
+        ref={setLabel}
         aria-hidden="true"
         data-testid="welcome-ref"
+        data-dy={labelDy.toFixed(2)}
         style={{
           top: labelTop,
           left: 0,
-          transform: 'translate(-50%, -50%)',
+          transform: `translate(-50%, calc(-50% + ${labelDy}px))`,
           maxWidth: 'none',
           fontFamily: 'var(--font-text)',
           fontWeight: 400,
-          fontSize: `calc(var(--u) * 9.667 * ${labelFit})`,
+          fontSize: `calc(var(--u) * ${LABEL_SIZE} * ${labelFit})`,
           lineHeight: 1.5,
           letterSpacing: 'calc(var(--u) * 0.19)',
           color: '#ecd9a6',
@@ -304,6 +386,7 @@ export function AyahCloud({ u, fonts, label, labelLang, labelRef, labelFit, a11y
           ['--fit' as string]: String(labelFit),
         }}
       >
+        <span className="wl-bs" style={S_BASE} />
         {label}
       </p>
     </div>
