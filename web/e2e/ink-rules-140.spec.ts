@@ -17,6 +17,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { inkCentred } from './helpers/ink'
+import { measure } from './helpers/rules-scan'
 
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never the live link')
 test.beforeEach(({}, info) => test.skip(info.project.name !== 'mobile', 'phone widths: the mobile project'))
@@ -81,97 +82,6 @@ const openSettings = async (page: Page) => {
   await page.locator('dialog[open]').first().waitFor()
   await page.waitForTimeout(500)
 }
-
-/** The geometric rules (card, glue, spacing, latin) over the whole page, or the open sheet. */
-const measure = (page: Page, lang: string) =>
-  page.evaluate((lang) => {
-    const out: string[] = []
-    const dlg = document.querySelector('dialog[open]')
-    const scope: Element = dlg ?? document.body
-    const AR = /[؀-ۿ]/
-    const seen = (e: Element) => {
-      const r = e.getBoundingClientRect()
-      const s = getComputedStyle(e)
-      return r.width > 0 && r.height > 0 && s.visibility !== 'hidden' && s.display !== 'none' && !e.closest('[inert], [aria-hidden="true"], .sr-only')
-    }
-    const name = (e: Element) => {
-      const c = typeof e.className === 'string' && e.className ? `.${e.className.trim().split(/\s+/).slice(0, 2).join('.')}` : ''
-      return `${e.tagName.toLowerCase()}${c} «${(e.textContent ?? '').trim().replace(/\s+/g, ' ').slice(0, 24)}»`
-    }
-    const clear = (c: string) => c === 'transparent' || /rgba\([^)]*,\s*0\)$/.test(c)
-    // a painted box: a ground of its own, a border on three sides or more, or a shadow (inset hairlines count)
-    const painted = (e: Element) => {
-      const s = getComputedStyle(e)
-      const sides = ['Top', 'Right', 'Bottom', 'Left'].filter((k) => parseFloat(s.getPropertyValue(`border-${k.toLowerCase()}-width`)) > 0 && !clear(s.getPropertyValue(`border-${k.toLowerCase()}-color`))).length
-      return !clear(s.backgroundColor) || s.backgroundImage !== 'none' || sides >= 3 || (s.boxShadow !== 'none' && !/^rgba\([^)]*,\s*0\)/.test(s.boxShadow))
-    }
-    const rounded = (e: Element) => parseFloat(getComputedStyle(e).borderTopLeftRadius) > 0 || parseFloat(getComputedStyle(e).borderTopRightRadius) > 0
-    const control = 'a, button, input, select, textarea, summary, label, [role="button"], [role="switch"], [role="radio"], [role="tab"]'
-    const DECOR = '.v2-nav, .ink-light, .sheet-backdrop, [data-decor], [data-full-bleed], canvas, svg'
-    // card in card
-    const card = (e: Element) => !e.matches(control) && !e.closest(DECOR) && seen(e) && rounded(e) && painted(e) && e.getBoundingClientRect().height >= 48
-    const cards = [...scope.querySelectorAll('*')].filter(card)
-    for (const c of cards) {
-      for (let p = c.parentElement; p && p !== scope.parentElement; p = p.parentElement) {
-        if (p === dlg) break
-        if (cards.includes(p) && c.getBoundingClientRect().width >= p.getBoundingClientRect().width / 2) {
-          out.push(`card: ${name(c)} inside ${name(p)}`)
-          break
-        }
-      }
-    }
-    // glue: what each control paints
-    const box = (e: Element) => {
-      if (painted(e)) return e.getBoundingClientRect()
-      const rs: DOMRect[] = []
-      const w = document.createTreeWalker(e, NodeFilter.SHOW_TEXT)
-      for (let t = w.nextNode(); t; t = w.nextNode()) if (t.textContent?.trim()) {
-        const r = document.createRange()
-        r.selectNodeContents(t)
-        rs.push(...r.getClientRects())
-      }
-      for (const g of e.querySelectorAll('svg, img')) rs.push(g.getBoundingClientRect())
-      const v = rs.filter((r) => r.width > 0 && r.height > 0)
-      if (!v.length) return null
-      const x = Math.min(...v.map((r) => r.left))
-      const y = Math.min(...v.map((r) => r.top))
-      return new DOMRect(x, y, Math.max(...v.map((r) => r.right)) - x, Math.max(...v.map((r) => r.bottom)) - y)
-    }
-    const ctl = [...scope.querySelectorAll('a[href], button, [role="button"], [role="switch"], [role="radio"], [role="tab"], summary')]
-      .filter((e) => seen(e) && !e.closest('.v2-nav'))
-      .filter((e, _, all) => !all.some((o) => o !== e && o.contains(e)))
-      .map((e) => ({ e, r: box(e) }))
-      .filter((x): x is { e: Element; r: DOMRect } => !!x.r)
-    for (let i = 0; i < ctl.length; i++)
-      for (let j = i + 1; j < ctl.length; j++) {
-        const a = ctl[i].r
-        const b = ctl[j].r
-        const vy = Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top)
-        const vx = Math.min(a.right, b.right) - Math.max(a.left, b.left)
-        let gap: number | null = null
-        if (vy > 0 && vx <= 0) gap = Math.max(a.left, b.left) - Math.min(a.right, b.right)
-        else if (vx > 0 && vy <= 0) gap = Math.max(a.top, b.top) - Math.min(a.bottom, b.bottom)
-        if (gap !== null && gap < 8 - 0.5) out.push(`glue: ${name(ctl[i].e)} and ${name(ctl[j].e)} ${gap.toFixed(1)} px apart`)
-      }
-    // letter-spacing on Arabic, and Latin inside an Arabic line
-    const w = document.createTreeWalker(scope, NodeFilter.SHOW_TEXT)
-    const spaced = new Set<Element>()
-    for (let t = w.nextNode(); t; t = w.nextNode()) {
-      const p = t.parentElement
-      const s = t.textContent ?? ''
-      if (!p || !seen(p) || !s.trim()) continue
-      if (AR.test(s)) {
-        const ls = getComputedStyle(p).letterSpacing
-        if (ls !== 'normal' && parseFloat(ls) !== 0 && !spaced.has(p)) {
-          spaced.add(p)
-          out.push(`spacing: ${name(p)} letter-spacing ${ls}`)
-        }
-      }
-      if (lang === 'ar' && AR.test(s) && /[A-Za-z]{2,}/.test(s) && !p.closest('[dir="ltr"], [lang]:not([lang="ar"])') && !/^(https?:|www\.|[a-z0-9.-]+\.[a-z]{2,})/i.test(s.trim()))
-        out.push(`latin: ${name(p)} «${s.trim().slice(0, 40)}»`)
-    }
-    return out
-  }, lang)
 
 const centre = async (page: Page) => {
   const frames = page.locator('dialog[open], body').last().locator('button, a[href], [role="button"], [role="switch"], [role="radio"], [role="tab"], .dt-chip, [class*="badge"]')
