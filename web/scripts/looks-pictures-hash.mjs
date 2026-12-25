@@ -76,8 +76,9 @@ export function sourcesHash(alter = (rel, b) => b) {
   return h.digest('hex').slice(0, 16)
 }
 
-/** The branches work is done on, as gate-web.yml names them; never a release's own (ramadan-148, hotfix-1216, release-…). */
-const WORK = /^(?!(?:hotfix|release|rel|candidate)-)(?:.+-(?:140|144|12\d\d)|(?:rnd|qf)-.+)$/
+/** The branches work is done on, as gate-web.yml names them; never a release's own (ramadan-148, hotfix-1216, release-…), nor a
+ *  name with a slash: a run started by hand takes `refs/heads/hotfix-1216` or `origin/hotfix-1216` too. */
+const WORK = /^(?!(?:hotfix|release|rel|candidate)-)(?:[^/]+-(?:140|144|12\d\d)|(?:rnd|qf)-[^/]+)$/
 /** Whether old pictures are only told of here: on GitHub, on a work branch named by the job (LOOKS_REF, gate-web.yml). All
  * else, this Mac, a commit given by its number and a branch not known here included, refuses them. */
 export const warnsOnly = (env = process.env) => env.GITHUB_ACTIONS === 'true' && WORK.test(env.LOOKS_REF ?? '')

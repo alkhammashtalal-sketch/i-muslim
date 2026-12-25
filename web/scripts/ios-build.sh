@@ -83,6 +83,11 @@ case "$MODE" in
     if ! grep -q 'name="muslim-flags" content="store"' "$INDEX"; then
       echo "ios-build: not the store's build ($(grep -o 'name="muslim-flags"[^>]*' "$INDEX" || echo 'no mark: built before it')); run npm run build:native && npm run cap:sync" >&2; exit 1
     fi
+    # And it carries this code's pictures (the check above reads the tree alone): an app built and synced before they were drawn
+    # again is the same in web/dist and in App/public, and would take the old ones to the store.
+    for f in "$WEB"/public/looks/*.webp; do
+      cmp -s "$f" "$(dirname "$INDEX")/looks/$(basename "$f")" || { echo "ios-build: the app does not carry this code's $(basename "$f"); run npm run build:native && npm run cap:sync, then archive" >&2; exit 1; }
+    done
     TEAM=Z5XP77C6S7
     AUTH=()
     if [ "$MODE" != archive ]; then
