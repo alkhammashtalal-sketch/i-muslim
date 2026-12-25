@@ -266,10 +266,10 @@ async function skyPainted(page: Page) {
     })
     .toBeGreaterThan(60)
 }
-/** How far inside the margin each line of the sura's first page begins, by its ink, of those on the screen clear of the
- *  player: a line that is justified begins at the margin itself (up to 2 px of that is the letter's own shape). */
-async function lineStarts(page: Page) {
-  const p = page.locator('.mushaf-text').first()
+/** How far inside the margin each line of a page of the sura (its first, unless it is said) begins, by its ink, of those on
+ *  the screen clear of the player: a line that is justified begins at the margin itself (up to 2 px of that is the letter's
+ *  own shape). */
+async function lineStarts(page: Page, p = page.locator('.mushaf-text').first()) {
   const { x, y, width, height: whole } = (await p.boundingBox())!
   const line = await p.evaluate((el) => parseFloat(getComputedStyle(el).lineHeight))
   const height = line * Math.min(Math.round(whole / line), Math.floor((page.viewportSize()!.height - 110 - y) / line))
@@ -922,6 +922,25 @@ test.describe('in WebKit, the iPhone’s engine', () => {
       }
   })
   inWebKit('every line of the page begins at its margin, those with an ayah’s end in them too; so does each of another riwaya', linesAtTheMargin)
+  inWebKit('a line that opens with «۞» begins at its margin too, on the page coloured by the tajweed', async (page) => {
+    // the colours' file is made outside git: one letter of each ayah coloured here, and never the first of its line
+    const a = Object.fromEntries(Array.from({ length: 286 }, (_, i) => [i + 1, [[1, 1, 2, 0]]]))
+    await page.route(/\/qul\/tajweed\/2\.json/, (r) => r.fulfill({ json: { s: 2, a } }))
+    for (const size of [SIZES.mini, [390, 844], SIZES.max] as const) {
+      await open(page, '/quran/2', { size, store: { 'imuslim.reader.v1': { mode: 'mushaf', tajweed: true } } })
+      await expect(page.locator('#a-142 [aria-hidden]').first()).toHaveText('۞') // word by word, the mark the first of its page
+      const p = page.locator('.mushaf-text', { has: page.locator('#a-142') })
+      await p.evaluate((el) => {
+        ;(el as HTMLElement).style.scrollMarginTop = '150px' // clear of the bar
+        el.scrollIntoView({ block: 'start' })
+      })
+      await page.waitForTimeout(400)
+      const starts = await lineStarts(page, p)
+      expect(starts.length, `${size[0]}`).toBeGreaterThanOrEqual(5)
+      expect(Math.max(...starts), `${size[0]}: ${starts.join(' ')}`).toBeLessThanOrEqual(2.5)
+      await shot(page, `wk-hizb-tajweed-${size[0]}`)
+    }
+  })
   inWebKit('the ground behind the clock never changes, day and night; the bars away and back', async (page) => {
     for (const at of [NOON, NIGHT]) {
       await open(page, '/quran/2', { at })

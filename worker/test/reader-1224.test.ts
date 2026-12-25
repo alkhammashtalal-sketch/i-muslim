@@ -69,6 +69,7 @@ const { setMushaf } = await import('../../web/src/quran/uthmani')
 const { setTajweedColors } = await import('../../web/src/quran/tajweed')
 const { SURA_AYAT, pageOf, juzOf } = await import('../../web/src/v2/reading/meta')
 const { AyahEnd } = await import('../../web/src/quran/AyahEnd')
+const { AyahWords } = await import('../../web/src/quran/AyahWords')
 const Before = (await import('../../web/.reader1224/Before')).SuraView
 const After = (await import('../../web/.reader1224/After')).SuraView
 
@@ -190,7 +191,7 @@ describe('the ayat are the same', () => {
   it.skipIf(!full).each(COLOURED)('%s, coloured by the tajweed, the full text: the same markup as before, letter for letter', (...c) => coloured(c, fullSura(c[1], c[5]), mushafs!.hafs.suras[c[1] - 1]))
 })
 
-describe('an ayah and its marker (AyahEnd.tsx)', () => {
+describe('an ayah and its marker (AyahEnd.tsx, AyahWords.tsx)', () => {
   const read = (html: string) => html.replace(/<[^>]+>/g, '')
   const draw = (text: string, hidden: boolean) => renderToStaticMarkup(h(AyahEnd, { text, hidden, children: null }))
   it.each([true, false])('the text as stored, letter for letter and space for space (its words hidden from VoiceOver: %s)', (hidden) => {
@@ -198,6 +199,14 @@ describe('an ayah and its marker (AyahEnd.tsx)', () => {
   })
   it('the space before the last word is a node of its own: at the end of the words before it, WebKit left it tight and began the line inside the margin', () => {
     expect(draw('كَلِمَةٌ أُخْرَى وَآخِرُ', true)).toBe('<span aria-hidden="true">كَلِمَةٌ أُخْرَى</span> <span class="ayah-end"><span aria-hidden="true">وَآخِرُ</span>\u00A0</span>')
+  })
+  it('its words coloured by the tajweed: the same text, and no space at the end of a word or of «۞»', () => {
+    const words = ['كَلِمَةٌ', 'أُخْرَى', 'وَآخِرُ']
+    for (const hizb of [true, false]) {
+      const out = render('ar', h(AyahWords, { words, spans: [[0, 1, 2, 0]], hizb, children: null } as never))
+      expect(read(out)).toBe(`${hizb ? '۞ ' : ''}${words.join(' ')}\u00A0`)
+      expect(out).not.toMatch(/ <\/span>/)
+    }
   })
 })
 
