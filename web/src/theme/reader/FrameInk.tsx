@@ -5,16 +5,50 @@
 //   - Under the top bar and over the recitation's, whatever height the phone's text size gives them; with the two bars away, round the
 //     whole reading, the rosette gone with them.
 //   - Not a letter of the Mushaf moves for it: it lies in the margin the lines have always had.
+//   - And in the cartouche of the sura's name (read-ink.css .sura-head-name::before) the name stands in the middle by its ink, for no two
+//     names stand alike on their line («يس» and «القيامة»); neither takes room, so no line under them moves.
 // Read only in a build with VITE_THEME_INK=on, in that style, while a sura is drawn (quran/read/ReaderParts.tsx ReadingGround).
 import { useLayoutEffect, useRef } from 'react'
+import { afterFonts, inkBox } from '../../v2/ink-centre'
 
 /** From the bar's foot to the line, from the line to the recitation's pill, and from the screen's safe edges with the bars away. */
-const UNDER = 14
+const UNDER = 26
 const OVER = 10
 const AWAY = 4
 
+/** Where the middle of the name's ink is from the middle of its box: the name is moved back by it, and its cartouche stays. */
+function useCartouche() {
+  useLayoutEffect(() => {
+    const col = document.getElementById('main')
+    if (!col) return
+    let alive = true
+    const lay = () => {
+      const name = alive ? col.querySelector<HTMLElement>('.sura-head-name') : null
+      const ink = name && inkBox(name)
+      if (!name || !ink) return
+      const at = name.getBoundingClientRect()
+      name.style.setProperty('--car-x', `${((ink.left + ink.right - at.left - at.right) / 2).toFixed(2)}px`)
+      name.style.setProperty('--car-y', `${((ink.top + ink.bottom - at.top - at.bottom) / 2).toFixed(2)}px`)
+    }
+    afterFonts(lay)
+    document.fonts?.addEventListener?.('loadingdone', lay)
+    // the sura that comes after this file does, the phone's text made larger
+    const mo = new MutationObserver(lay)
+    mo.observe(col, { childList: true })
+    const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(lay) : null
+    ro?.observe(col)
+    return () => {
+      alive = false
+      document.fonts?.removeEventListener?.('loadingdone', lay)
+      mo.disconnect()
+      ro?.disconnect()
+    }
+  }, [])
+}
+
 export default function FrameInk() {
   const ref = useRef<HTMLDivElement>(null)
+  useCartouche()
   useLayoutEffect(() => {
     const el = ref.current
     const col = document.getElementById('main')

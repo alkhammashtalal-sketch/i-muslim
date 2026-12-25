@@ -148,12 +148,31 @@ describe('the two pages by the newer boards of 24 December (islamic-art-1224/scr
     const of = (end: string) => Object.fromEntries(css.find(({ sel }) => sel === `${P} ${end}`)!.decl)
     expect([of('.rdf').left, of('.rdf').right, of('.rdf')['pointer-events']]).toEqual(['8px', '8px', 'none'])
     expect(of('.rdf > i').border).toBe('1px solid var(--gold)')
-    // the ayat are gone 4 points past --rdr-over (quran/read/read.css): under the rosette's foot, 14 + 17 below the bar
-    expect(of('.scroll.is-reading[data-bars]')['--rdr-over']).toBe('calc(var(--rdr-bar, 57px) + 29px)')
+    // the ayat are gone 4 points past --rdr-over (quran/read/read.css): under the rosette's foot, 26 + 17 below the bar
+    expect(of('.scroll.is-reading[data-bars]')['--rdr-over']).toBe('calc(var(--rdr-bar, 57px) + 41px)')
     expect(read('web/src/quran/read/read.css')).toContain('transparent calc(var(--rdr-over) + 4px)')
-    expect(read('web/src/theme/reader/FrameInk.tsx')).toMatch(/const UNDER = 14\nconst OVER = 10\nconst AWAY = 4/)
+    expect(read('web/src/theme/reader/FrameInk.tsx')).toMatch(/const UNDER = 26\nconst OVER = 10\nconst AWAY = 4/)
     expect(of('.rdr-top')['--rdr-line']).toBe('transparent')
     expect(css.some(({ sel }) => /\.sura-head::before/.test(sel))).toBe(false)
+  })
+  it('its rosette alone, a picture of its own cut from the divider, kept offline too; the sura’s name in a cartouche that takes no room, so no line of the Quran moves for it', () => {
+    const css = rules(read(READ))
+    const of = (end: string) => Object.fromEntries(css.find(({ sel }) => sel === `${P} ${end}`)!.decl)
+    expect(of('.rdf > b').background).toBe("url('../kit/art/rosette.webp') center / auto 34px no-repeat")
+    const art = fs.readFileSync(path.join(ROOT, 'web/src/theme/kit/art/rosette.webp'))
+    expect(art.toString('ascii', 0, 4) + art.toString('ascii', 8, 12)).toBe('RIFFWEBP')
+    expect(read('web/vite.config.ts')).toContain(".concat(env.VITE_THEME_INK === 'on' ? INK_ART : [])")
+    expect(read('docs/COMPONENTS.csv')).toMatch(/^asset,Illumination rosette \(rosette\.webp\),scripts\/art\/divider-cuts\.py/m)
+    // the name's own box and what is under it, as before the cartouche
+    const name = of('.is-reading .sura-head-name')
+    expect([name['font-size'], name['line-height'], name.height, name.padding, name.position]).toEqual(['2.125rem', '3.28125rem', 'auto', '0', 'relative']) // (2.625rem × 1.25)
+    expect([of('.is-reading .sura-meta')['margin-top'], of('.is-reading .sura-meta').position]).toEqual(['-10px', 'relative'])
+    const car = of('.is-reading .sura-head-name::before')
+    expect([car.position, car['pointer-events'], car.width, car.height, car.background]).toEqual(['absolute', 'none', '18.75rem', '3.5rem', 'var(--gold)'])
+    // the ink's own middle in it (theme/reader/FrameInk.tsx), given back by the drawing, which stays
+    expect([name.top, name.left]).toEqual(['calc(0px - var(--car-y, 0px))', 'calc(0px - var(--car-x, 0px))'])
+    expect(car.transform).toBe('translate(calc(-50% + var(--car-x, 0px)), calc(-50% + var(--car-y, 0px)))')
+    expect(read('web/src/theme/reader/FrameInk.tsx')).toContain("import { afterFonts, inkBox } from '../../v2/ink-centre'")
   })
   it('«رمضان»: in a build with the occasions’ look what is left stands in the night mihrab, drawn once for both looks; without it the arc on the page', () => {
     const own = read('web/src/theme/ramadan/RamadanInk.tsx')

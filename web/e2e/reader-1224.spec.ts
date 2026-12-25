@@ -375,7 +375,7 @@ test.describe('the top bar', () => {
   test('the sura, and the juz and page of the ayah at the top, following the scroll; the app’s own header and bar are not here', async ({ page }) => {
     await open(page, '/quran/2')
     await expect(top(page).locator('h1')).toHaveText('البقرة')
-    await expect(at(page)).toHaveText('الجزء ١صفحة ٢')
+    await expect(at(page)).toHaveText('الجزء ١، صفحة ٢') // (a dot beside a number reads as a zero in these numerals)
     await expect(page.locator('.topbar')).toHaveCount(0)
     await expect(page.locator('.v2-nav')).toHaveCount(0)
     const juzOf = (a: number) => (a < 142 ? 1 : a < 253 ? 2 : 3)

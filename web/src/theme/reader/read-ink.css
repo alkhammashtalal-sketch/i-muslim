@@ -6,7 +6,7 @@
  *   - the paper by day and the deep blue by night are the app's own ground, whole and still behind the page;
  *   - the ayah's marker is the Complex's own thin, hollow one, from its Hafs font as it is;
  *   - round the reading a gold line, a small rosette in the middle of its top (FrameInk.tsx), the page's one ornament: the sura opens
- *     under it with its name alone, and no band;
+ *     under it with its name in a cartouche of two gold lines, and no band;
  *   - the bar, the recitation's pill and its button in ink; the options between hairlines (what else opens above the reading:
  *     sheets-ink.css). */
 
@@ -124,7 +124,7 @@
 }
 
 /* ---------- The frame round the reading (FrameInk.tsx), and the ayat gone before they come to its line ----------
- * the line 14 points under the bar, its rosette 17 more; 10 over the recitation's pill. The column's fade (read.css) begins and ends
+ * the line 26 points under the bar, its rosette 17 over it and 17 under; 10 over the recitation's pill. The column's fade (read.css) begins and ends
  * inside it, and its room at the start and at the end is the same more. */
 :root[data-style='ink']:not([data-ink-home]) .rdf {
   position: absolute;
@@ -174,7 +174,7 @@
 :root[data-style='ink']:not([data-ink-home]) .rdf.is-away::after {
   opacity: 0.8;
 }
-/* the middle of the kit's divider, as it is drawn */
+/* the rosette of the kit's divider alone, with no end of its branches beside it (scripts/art/divider-cuts.py) */
 :root[data-style='ink']:not([data-ink-home]) .rdf > b {
   position: absolute;
   top: -17px;
@@ -182,7 +182,7 @@
   width: 33px;
   height: 34px;
   margin-left: -16.5px;
-  background: url('../../v2/ornament/art/divider.webp') center / auto 34px no-repeat;
+  background: url('../kit/art/rosette.webp') center / auto 34px no-repeat;
   transition: opacity 0.18s ease;
 }
 :root[data-style='ink']:not([data-ink-home]) .rdf.is-away > b {
@@ -193,11 +193,11 @@
   --gold: #a3824b;
 }
 :root[data-style='ink']:not([data-ink-home]) .scroll.is-reading[data-bars] {
-  --rdr-over: calc(var(--rdr-bar, 57px) + 29px);
+  --rdr-over: calc(var(--rdr-bar, 57px) + 41px);
   --rdr-under: calc(var(--rdr-foot, 0px) + var(--rdr-foot-gap) + 14px);
-  padding-top: calc(var(--rdr-bar, 57px) + 45px);
+  padding-top: calc(var(--rdr-bar, 57px) + 57px);
   padding-bottom: calc(var(--rdr-foot, 0px) + var(--rdr-foot-gap) + 46px);
-  scroll-padding-top: calc(var(--rdr-bar, 57px) + 47px);
+  scroll-padding-top: calc(var(--rdr-bar, 57px) + 59px);
   scroll-padding-bottom: calc(var(--rdr-foot, 0px) + var(--rdr-foot-gap) + 46px);
 }
 :root[data-style='ink']:not([data-ink-home]) .scroll.is-reading[data-bars='off'] {
@@ -206,7 +206,7 @@
   scroll-padding-top: 24px;
 }
 
-/* ---------- The sura's opening: the name large, and what it holds; no band behind them ---------- */
+/* ---------- The sura's opening: the name large in its cartouche, and what it holds; no band behind them ---------- */
 :root[data-style='ink']:not([data-ink-home]) .is-reading .sura-head {
   display: flex;
   flex-direction: column;
@@ -220,18 +220,41 @@
   display: none;
 }
 :root[data-style='ink']:not([data-ink-home]) .is-reading .sura-head-name {
-  position: static;
+  position: relative;
+  top: calc(0px - var(--car-y, 0px));
+  left: calc(0px - var(--car-x, 0px));
   display: block;
   height: auto;
   padding: 0;
   font-family: var(--font-display);
-  font-size: 2.625rem;
+  font-size: 2.125rem;
   font-weight: 600;
-  line-height: 1.25;
+  /* (the box it has always had, so nothing under it moves: 2.625 × 1.25) */
+  line-height: 3.28125rem;
   text-align: center;
   color: var(--text);
 }
+/* the cartouche of a sura's name, as the Mushaf has its headings (the council of 25 December 2026): two gold lines, a point at each end. It
+ * stands round the name's own box and takes no room, so no line under it moves; in it the name is brought to the middle by its ink
+ * (FrameInk.tsx useCartouche), 34 points, so the tallest name (سورة الأنعام) keeps clear of the inner line; it grows with the phone's
+ * text as the name does. */
+:root[data-style='ink']:not([data-ink-home]) .is-reading .sura-head-name::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 18.75rem;
+  max-width: calc(100vw - 48px);
+  height: 3.5rem;
+  background: var(--gold);
+  -webkit-mask: url('../kit/art/cartouche.svg') center / 100% 100% no-repeat;
+  mask: url('../kit/art/cartouche.svg') center / 100% 100% no-repeat;
+  transform: translate(calc(-50% + var(--car-x, 0px)), calc(-50% + var(--car-y, 0px)));
+  pointer-events: none;
+}
 :root[data-style='ink']:not([data-ink-home]) .is-reading .sura-meta {
+  position: relative;
+  top: 6px;
   margin-top: -10px;
   color: var(--muted);
 }

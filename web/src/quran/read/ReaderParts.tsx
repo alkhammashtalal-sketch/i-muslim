@@ -8,6 +8,7 @@ import { createPortal } from 'react-dom'
 import { Sheet } from '../../components/Sheet'
 import { IconChevronBack } from '../../components/Icons'
 import { langMeta, useI18n } from '../../i18n'
+import { countSepOf, dotZero } from '../../i18n/digits'
 import { useClockOver } from '../../native/status-bar'
 import { useDaySky } from '../../v2/daily/day-clock'
 import { TimeLayer } from '../../v2/daily/names/time-layers-lazy'
@@ -168,6 +169,13 @@ export function ReadingTop({ sura, name, num, place, riwaya, light, onOptions }:
           <p data-testid="reading-at">
             {at.riwaya ? (
               <bdi lang={lang === 'ar' || lang === 'ur' ? 'ar' : 'en-Latn'}>{at.riwaya}</bdi>
+            ) : dotZero(lang) ? (
+              // (where the numerals are ٠١٢ a dot beside one reads as its zero, «الجزء ١٠»: the comma)
+              <span>
+                {at.juz}
+                {countSepOf(lang)}
+                {at.page}
+              </span>
             ) : (
               <>
                 <span>{at.juz}</span>

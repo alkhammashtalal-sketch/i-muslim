@@ -1607,7 +1607,7 @@ test('36. the frame round the reading: under the bar and over the recitation’s
       expect(Math.round(col.width - f.width), at).toBe(16)
       if (bars === 'on') {
         const [bar, pill] = [(await page.locator('.rdr-top').boundingBox())!, (await page.locator('.rdr-pill').boundingBox())!]
-        expect(f.y - bar.y - bar.height, at).toBeCloseTo(14, 0)
+        expect(f.y - bar.y - bar.height, at).toBeCloseTo(26, 0)
         expect(pill.y - f.y - f.height, at).toBeCloseTo(10, 0)
       }
       // the words keep the margins they have always had: clear of the sides
@@ -1618,7 +1618,7 @@ test('36. the frame round the reading: under the bar and over the recitation’s
       expect(words[0] - f.x, at).toBeGreaterThanOrEqual(8)
       expect(f.x + f.width - words[1], at).toBeGreaterThanOrEqual(8)
       // the strips of its two lines, with the ayat passing and with none: the same to the pixel
-      const strips = async () => [await page.screenshot({ clip: { x: 0, y: f.y - (bars === 'on' ? 14 : 3), width: w, height: bars === 'on' ? 31 : 6 } }), await page.screenshot({ clip: { x: 0, y: f.y + f.height - 4, width: w, height: 7 } })]
+      const strips = async () => [await page.screenshot({ clip: { x: 0, y: f.y - (bars === 'on' ? 26 : 3), width: w, height: bars === 'on' ? 43 : 6 } }), await page.screenshot({ clip: { x: 0, y: f.y + f.height - 4, width: w, height: 7 } })]
       const hide = await page.addStyleTag({ content: '#main > * { visibility: hidden !important }' })
       const bare = await strips()
       await hide.evaluate((e) => (e as HTMLElement).remove())
