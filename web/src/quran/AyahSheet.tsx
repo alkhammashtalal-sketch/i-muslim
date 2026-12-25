@@ -393,7 +393,7 @@ export function AyahSheet({ open, sura, aya, suraName, suraAyat, onClose, onNav,
                   <h3 className="rd-section-title" id="ayp-ayah-h">
                     {r.ayahHeading}
                   </h3>
-                  <div className={`rd-ayah-box${reciting ? ' is-reciting' : ''}`}>
+                  <div className={`rd-ayah-box${reciting ? ' is-reciting' : ''}${import.meta.env.VITE_THEME_INK === 'on' && uthmaniOn ? ' is-coloured' : ''}`}>
                     <SuraFrameHead
                       sura={sura}
                       label={lang === 'ar' ? `سورة ${suraName.replace(/^سورة /, '')}` : fmt(t.suraNum, { n: num(sura) })}

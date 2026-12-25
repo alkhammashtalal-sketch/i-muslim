@@ -1,9 +1,9 @@
 /* «حبر» over what opens above the reading: an ayah's panel with its word, its note and its repetition (quran/AyahSheet.tsx,
  * WordSheet.tsx, v2/reading/), the recitation (NowPlaying.tsx), «الخط والحجم», a sheet here and a page of its own (ReaderDisplay.tsx,
- * theme/display/), the prints and the qiraat (quran/mushaf/MushafSheets.tsx, quran/QiraatSheets.tsx). Their elements are the same
- * in both looks and nothing of theirs is hidden here: a part has a hairline over it and no card, a choice stands between two
- * hairlines or in a thin chip, no icon has a ground behind it, and the one filled button is the sheet's own act. Read with the
- * style (theme/ink-styles.ts). */
+ * theme/display/), the prints and the qiraat (quran/mushaf/MushafSheets.tsx, quran/QiraatSheets.tsx), a passage of a book of the
+ * creed (library/SegmentSheet.tsx). Their elements are the same in both looks and nothing of theirs is hidden here: a part has a
+ * hairline over it and no card, a choice stands between two hairlines or in a thin chip, no icon has a ground behind it, and the
+ * one filled button is the sheet's own act. Read with the style (theme/ink-styles.ts). */
 
 /* ---------- A part of a sheet: a hairline over it, its name in the text gold ---------- */
 :root[data-style='ink']:not([data-ink-home]) dialog.sheet .rd-section,
@@ -72,17 +72,27 @@
   text-underline-offset: 0.5em;
 }
 
-/* ---------- The ayah in its panel: its sura on one quiet line, its words, its place; no box round them ---------- */
+/* ---------- The ayah in its panel: its sura on one quiet line, its words and its place, in the manuscript's frame
+ * (SheetFrames.tsx draws it; its room is here, before the picture comes, as the kit's .ik-framed.is-full). Its words have the width
+ * they have in the ornate panel (reading.css: 17 for the card and 13 for the box, on each side), so each line ends where it did ---------- */
 :root[data-style='ink']:not([data-ink-home]) dialog.sheet .rd-ayah-box {
-  padding: 0;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 220px;
+  box-sizing: border-box;
+  margin: 0 0 6px;
+  padding: 40px 30px 32px;
   border: 0;
-  border-radius: 10px;
+  border-radius: 0;
   background: transparent;
+  text-align: center;
 }
-/* recited now: a light gold ground round it, which moves nothing */
+/* recited now: a light gold ground, which moves nothing */
 :root[data-style='ink']:not([data-ink-home]) dialog.sheet .rd-ayah-box.is-reciting {
-  background: rgba(163, 130, 75, 0.16);
-  box-shadow: 0 0 0 8px rgba(163, 130, 75, 0.16);
+  background: rgba(163, 130, 75, 0.12);
+  box-shadow: none;
 }
 :root[data-style='ink']:not([data-ink-home]) dialog.sheet .rd-ayah-box .ma-head {
   display: flex;
@@ -161,17 +171,22 @@
 
 /* ---------- The colours of the tajweed, made for the paper: by night the ayah and the word in them stand on it, and a colour's
  * sample is ringed with it, its name in the page's own ink ---------- */
-:root[data-style='ink']:not([data-ink-home])[data-ink='night'] dialog.sheet .ayah-uthmani,
+:root[data-style='ink']:not([data-ink-home])[data-ink='night'] dialog.sheet .rd-ayah-box.is-coloured,
 :root[data-style='ink']:not([data-ink-home])[data-ink='night'] dialog.sheet .word-big {
   --text: #17202d;
   --muted: #6b655c;
   --gold-dark: #7e6230;
   --gold: #a3824b;
   --azure: #17202d;
-  padding: 8px 14px 4px;
-  border-radius: 18px;
   background: #f4efe5;
   color: #17202d;
+}
+:root[data-style='ink']:not([data-ink-home])[data-ink='night'] dialog.sheet .rd-ayah-box.is-coloured.is-reciting {
+  background: #ece4d6;
+}
+:root[data-style='ink']:not([data-ink-home])[data-ink='night'] dialog.sheet .word-big {
+  padding: 8px 14px 4px;
+  border-radius: 18px;
 }
 :root[data-style='ink']:not([data-ink-home])[data-ink='night'] :is(.rdd-tajweed-key, .word-rules) .tj-swatch,
 :root[data-style='ink']:not([data-ink-home])[data-ink='night'] dialog.sheet .ms-key i {
@@ -676,6 +691,70 @@
 }
 :root[data-style='ink']:not([data-ink-home]) dialog.sheet .ms-paper.paper-night .ms-swatch {
   background: #0d1828;
+}
+
+/* ---------- A passage of a book of the creed (library/SegmentSheet.tsx): its words on the sheet itself, no box round them; its notes
+ * folded between hairlines ---------- */
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .segment-box {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .segment-page-line {
+  margin: 0;
+  font-weight: 400;
+}
+/* «مطابق للمصدر» in words, no ring (a ring is a control's), and the way to the source a quiet link */
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .ayah-sheet .badge-verified {
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-size: 0.8125rem;
+  font-weight: 400;
+  color: var(--text);
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .ayah-sheet > a.text-link {
+  align-self: flex-start;
+  border: 0;
+  text-decoration: underline;
+  text-decoration-color: var(--edge);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.45em;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .footnotes {
+  padding: 0;
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .footnotes summary {
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 52px;
+  font-size: 0.9375rem;
+  font-weight: 400;
+  color: var(--text);
+  list-style: none;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .footnotes summary::-webkit-details-marker {
+  display: none;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .footnotes summary::after {
+  content: '';
+  flex: none;
+  width: 7px;
+  height: 7px;
+  margin-inline-end: 5px;
+  border: solid var(--muted);
+  border-width: 0 1.6px 1.6px 0;
+  transform: translateY(-2px) rotate(45deg);
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .footnotes[open] summary::after {
+  transform: translateY(2px) rotate(-135deg);
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .footnotes-text {
+  margin-bottom: 14px;
 }
 
 @media (forced-colors: active) {

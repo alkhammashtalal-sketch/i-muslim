@@ -38,10 +38,9 @@ describe('1. the Quran’s reading', () => {
     const said: string[] = []
     for (const f of FILES) for (const { sel, decl } of rules(read(f))) for (const one of each(sel)) if (text.test(one)) for (const [k] of decl) if (!k.startsWith('--') && !quiet.has(k)) said.push(`${one.replace(P, '').trim()} ${k}`)
     expect(said).toEqual([])
-    // two stand on a sheet of the paper by night, for the tajweed's colours: a ground and its room, no size
-    const plate = rules(read(SHEETS)).filter(({ sel }) => /\.ayah-uthmani|\.word-big/.test(sel))
-    expect(plate).toHaveLength(1)
-    expect(plate[0].decl.map(([k]) => k).filter((k) => !k.startsWith('--'))).toEqual(['padding', 'border-radius', 'background', 'color'])
+    // the word alone in its sheet stands on the paper by night, for the tajweed's colours: a ground and its room, no size
+    const plate = rules(read(SHEETS)).filter(({ sel }) => /\.word-big/.test(sel))
+    expect(plate.flatMap(({ decl }) => decl.map(([k]) => k)).filter((k) => !k.startsWith('--'))).toEqual(['background', 'color', 'padding', 'border-radius'])
   })
   it('the ayah’s marker: the Complex’s own, from its font as it is, in the box it has in both looks', () => {
     const css = rules(read(READ))
@@ -92,7 +91,9 @@ describe('1. the Quran’s reading', () => {
       expect(ratio(color, '#132238'), color).toBeLessThan(3)
     }
     const css = rules(read(SHEETS))
-    expect(Object.fromEntries(css.find(({ sel }) => sel.includes('.ayah-uthmani'))!.decl).background).toBe('#f4efe5')
+    // the panel's ayah when it is coloured (AyahSheet.tsx says so), and the word in its sheet
+    expect(Object.fromEntries(css.find(({ sel }) => sel.endsWith('dialog.sheet .rd-ayah-box.is-coloured, ' + P + "[data-ink='night'] dialog.sheet .word-big"))!.decl).background).toBe('#f4efe5')
+    expect(read('web/src/quran/AyahSheet.tsx')).toContain("${import.meta.env.VITE_THEME_INK === 'on' && uthmaniOn ? ' is-coloured' : ''}")
     expect(css.find(({ sel }) => sel.endsWith('.rdd-tajweed-key .tj-swatch + span'))!.decl).toEqual([['color', 'var(--text) !important']])
     // the sura's page itself: its light is the day's when it is coloured (SuraView.tsx), and «حبر» lays the paper under it
     expect(read('web/src/quran/SuraView.tsx')).toMatch(/'dhuhr'/)
@@ -103,7 +104,7 @@ describe('1. the Quran’s reading', () => {
       for (const { sel, decl } of rules(read(f)))
         for (const [k, v] of decl) {
           const at = `${f} ${sel} { ${k}: ${v} }`
-          if (k === 'box-shadow') expect(v, at).toMatch(/^(none|inset 0 0 0 [\d.]+px |0 0 0 [38]px )/)
+          if (k === 'box-shadow') expect(v, at).toMatch(/^(none|inset 0 0 0 [\d.]+px |0 0 0 3px )/)
           expect(v, at).not.toMatch(/gradient/)
           expect(k, at).not.toMatch(/^(animation|transition|letter-spacing|word-spacing)/)
           if (k !== 'font-size') continue
@@ -113,12 +114,13 @@ describe('1. the Quran’s reading', () => {
           else expect(sel, at).toMatch(/\.mkp(::before| \.mkp-n)$/)
         }
   })
-  it('a sheet’s framed words are centred by their ink in «حبر» alone; without the switch it is the element it was', () => {
-    const sheet = read('web/src/components/Sheet.tsx')
-    const two = /\{import\.meta\.env\.VITE_THEME_INK === 'on' \? \(\s*<div className="sheet-body" ref=\{inked\}>\s*\{children\}\s*<\/div>\s*\) : \(\s*(<div className="sheet-body">\{children\}<\/div>)\s*\)\}/.exec(sheet)
-    expect(two).not.toBeNull()
-    expect(sheet).toContain("const inked = import.meta.env.VITE_THEME_INK === 'on' ? useInkSheet() : undefined")
-    expect(read('web/src/v2/in-style.tsx')).toMatch(/return useSyncExternalStore\(subscribe, isInkPage, isInkPage\) \? watch : undefined/)
+  it('a sheet’s framed words are centred by their ink, and the ayah of a panel has the manuscript’s frame, in «حبر» alone; without the switch it is the element it was', () => {
+    expect(read('web/src/components/Sheet.tsx')).toContain("{import.meta.env.VITE_THEME_INK === 'on' ? <SheetBody>{children}</SheetBody> : <div className=\"sheet-body\">{children}</div>}")
+    const parts = read('web/src/v2/ink-parts.tsx')
+    expect(parts).toContain('<div className="sheet-body" ref={ink ? ref : undefined}>')
+    expect(parts).toContain('{SheetFrames && ink && body && (')
+    expect(parts).toContain('const ink = useSyncExternalStore(subscribe, isInkPage, isInkPage)')
+    expect(read('web/src/theme/reader/SheetFrames.tsx')).toContain('<InkFramed root={body} of=".rd-ayah-box" full />')
   })
   it('the reciter has the thin ring of «القرّاء», not the ornate one; without the switch the line folds to the one it was', () => {
     expect(read('web/src/v2/reading/NowPlaying.tsx')).toContain("{import.meta.env.VITE_ART_KIT === 'on' && !(import.meta.env.VITE_THEME_INK === 'on' && ink) ? (")

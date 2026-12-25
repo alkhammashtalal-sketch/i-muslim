@@ -71,12 +71,12 @@ export const InkRing = ({ children, size }: { children: ReactNode; size?: string
  *  outside. The frame has a place of its own in the text's box (a span React does not know, put back if the text is written
  *  again), and the text's room is written in kit.css (`.ik-framed`), before the page is painted, so its words stand where
  *  they are with or without the picture. `full`: the page's one text, in the frame and the room of <InkFrame>, not the small
- *  one of a list's. */
-export function InkFramed({ of, full = false, className, children }: { of: string; full?: boolean; className?: string; children: ReactNode }) {
+ *  one of a list's. `root`: a box that is another's to draw (a sheet's body), looked under as it stands, with nothing round it. */
+export function InkFramed({ of, full = false, className, root: given, children }: { of: string; full?: boolean; className?: string; root?: HTMLElement; children?: ReactNode }) {
   const root = useRef<HTMLDivElement>(null)
   const [places, setPlaces] = useState<Element[]>([])
   useLayoutEffect(() => {
-    const el = root.current
+    const el = given ?? root.current
     if (!el) return
     const look = () => {
       const now = [...el.querySelectorAll(of)].map((b) => {
@@ -95,11 +95,13 @@ export function InkFramed({ of, full = false, className, children }: { of: strin
     const mo = new MutationObserver(look)
     mo.observe(el, { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] })
     return () => mo.disconnect()
-  }, [of, full])
+  }, [of, full, given])
+  const frames = places.map((b, i) => createPortal(<TextFrame small={!full} />, b, String(i)))
+  if (given) return <>{frames}</>
   return (
     <div ref={root} className={className}>
       {children}
-      {places.map((b, i) => createPortal(<TextFrame small={!full} />, b, String(i)))}
+      {frames}
     </div>
   )
 }
