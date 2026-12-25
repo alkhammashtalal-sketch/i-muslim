@@ -78,7 +78,7 @@ const lines = (page: Page) =>
 test('probe', async ({ page: first, context }) => {
   test.setTimeout(600_000)
   void first
-  for (const [size, bottom, list] of [[[390, 844, 47], 34, ['en', 'ar', 'hi']], [[375, 667, 20], 0, ['ml', 'ta', 'hi', 'th', 'bn']]] as const)
+  for (const [size, bottom, list] of [[[375, 667, 20], 0, ['ml', 'ta', 'hi', 'th', 'bn', 'am', 'en', 'ar']]] as const)
     for (const lang of list) {
       const page = await context.newPage()
       await phone(page, size as unknown as readonly [number, number, number], bottom)
@@ -100,6 +100,7 @@ test('probe', async ({ page: first, context }) => {
           const range = document.createRange()
           range.selectNodeContents(n)
           const r = range.getClientRects()[0]
+          if (!r) return null
           const i = document.createElement('i')
           i.style.cssText = 'display:inline-block;width:0;height:0'
           n.parentElement!.insertBefore(i, n)
