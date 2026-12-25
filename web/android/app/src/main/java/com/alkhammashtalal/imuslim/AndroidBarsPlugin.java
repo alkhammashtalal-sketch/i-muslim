@@ -90,8 +90,17 @@ public class AndroidBarsPlugin extends Plugin {
     @Override
     protected void handleOnConfigurationChanged(Configuration newConfig) {
         super.handleOnConfigurationChanged(newConfig);
+        View web = getBridge().getWebView();
         // After SystemBars' own handler, which runs in the same pass.
-        getBridge().getWebView().post(this::apply);
+        web.post(this::apply);
+        // When the phone's own theme changes, Android takes its gesture bar away and brings it back. Once in four, on Android 14, the
+        // page was left with the room it had in between, its foot under that bar (the run of 25 Dec 2026): so the bars' room is asked
+        // for again when the change is over.
+        for (int ms : new int[] { 400, 1500 }) web.postDelayed(this::askRoom, ms);
+    }
+
+    private void askRoom() {
+        if (getActivity() != null) ViewCompat.requestApplyInsets(getActivity().getWindow().getDecorView());
     }
 
     private void apply() {
