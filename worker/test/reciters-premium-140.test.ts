@@ -94,8 +94,10 @@ describe('off: «القرّاء» and «التنزيلات» as they were (ramad
     expect(dn).toMatch(/export const RecitersSlot = import\.meta\.env\.VITE_POLISH_RECITERS === 'on' \? createContext/)
     expect(dn).toMatch(/const P = import\.meta\.env\.VITE_POLISH_RECITERS === 'on' && RecitersSlot \? useContext\(RecitersSlot\) : null/)
     expect(dn.match(/import\.meta\.env\.VITE_POLISH_RECITERS === 'on' && P\?\.(waiting|cellular)/g)).toEqual(['import.meta.env.VITE_POLISH_RECITERS === \'on\' && P?.waiting', 'import.meta.env.VITE_POLISH_RECITERS === \'on\' && P?.cellular'])
-    // the base page itself is untouched
-    expect(git('diff', '--name-only', BASE, '--', 'web/src/v2/reading/Reciters.tsx', 'web/src/v2/reading/ReciterAvatar.tsx', 'web/src/v2/reading/ReciterAvatar.css', 'web/src/v2/reading/downloads.css', 'web/src/v2/reading/reading.css').trim()).toBe('')
+    // the base page itself is untouched; reading.css but for one line outside it: the ayat inside Ibn Kathir's English in
+    // the app's Naskh (gate-rest-1225; arabic-type-talal1216.test.ts)
+    expect(git('diff', '--name-only', BASE, '--', 'web/src/v2/reading/Reciters.tsx', 'web/src/v2/reading/ReciterAvatar.tsx', 'web/src/v2/reading/ReciterAvatar.css', 'web/src/v2/reading/downloads.css').trim()).toBe('')
+    expect(git('diff', '-U0', BASE, '--', 'web/src/v2/reading/reading.css').split('\n').filter((l) => /^[+-](?![+-])/.test(l))).toEqual(["-  font-family: 'Amiri', var(--font-ar, serif);", '+  font-family: var(--font-text);'])
     expect(import.meta.env.VITE_POLISH_RECITERS).toBeUndefined()
   })
   for (const lang of ['ar', 'en', 'ur'] as Lang[]) {
