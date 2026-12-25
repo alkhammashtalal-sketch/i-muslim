@@ -18,11 +18,16 @@
   border-radius: 16px;
   background: var(--tint-blue);
 }
+/* «20 minutes» does not part (format.ts unparted), so with the phone's largest text it grows as far as its box holds it: a
+ * number and the longest word of it, six em, and in Tamil nine and a half. At the usual size nothing changes. */
 .rm-count-left {
-  font-size: 1.5rem;
+  font-size: min(1.5rem, calc((100vw - 96px) / 6.2));
   font-weight: 600;
   color: var(--text);
   font-variant-numeric: tabular-nums;
+}
+.rm-count-left:lang(ta) {
+  font-size: min(1.5rem, calc((100vw - 96px) / 9.6));
 }
 .rm-lock {
   margin-top: 8px;
