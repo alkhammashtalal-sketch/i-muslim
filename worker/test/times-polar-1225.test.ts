@@ -4,7 +4,9 @@
 // minute, until the reviewer's word (docs/SHARIA_REVIEW_QUEUE.md).
 import { describe, expect, it } from 'vitest'
 import { Body, Equator, Horizon, Observer } from '../../web/node_modules/astronomy-engine'
-import { dayObject, dayTimes, isRamadan, type LatLng, type Method, type Ymd } from '../../web/src/daily/prayer'
+import { Coordinates, HighLatitudeRule } from '../../web/node_modules/adhan'
+import { dayObject, dayTimes, isRamadan, methodParams, type LatLng, type Method, type Ymd } from '../../web/src/daily/prayer'
+import { edgeTimes } from '../../web/src/daily/prayer-edge'
 
 const MIN = 60_000
 const DAY = 86_400_000
@@ -183,9 +185,16 @@ describe('the rules a method has of its own, on the first days of the sun', () =
     }
   })
   it('an angle the sun reaches before the night’s part is over decides: Rothera, 29 June 2027, fifteen degrees', () => {
+    // the app's part is a seventh of the night there, as at the same latitude north, and it is over before any method's angle:
+    // the middle of the night, whose part is longer, is given by hand
     const at = { lat: -67.5678, lng: -68.1238 }
-    const t = dayObject(at, ymd('2027-06-29'), { method: 'NorthAmerica', ramadan: false }).pt
+    const p = methodParams('NorthAmerica', 'shafi', at)
+    p.highLatitudeRule = HighLatitudeRule.MiddleOfTheNight
+    const t = edgeTimes(new Coordinates(at.lat, at.lng), new Date(2027, 5, 29), p)
     for (const k of ['fajr', 'isha'] as const) expect(height(at, t[k].getTime()), k).toBeCloseTo(-15, 1)
+    const app = dayObject(at, ymd('2027-06-29'), { method: 'NorthAmerica', ramadan: false }).pt
+    const night = DAY - (app.maghrib.getTime() - app.sunrise.getTime())
+    for (const part of [app.sunrise.getTime() - app.fajr.getTime(), app.isha.getTime() - app.maghrib.getTime()]) expect(Math.abs(part - night / 7) / MIN).toBeLessThanOrEqual(3)
   })
 })
 
