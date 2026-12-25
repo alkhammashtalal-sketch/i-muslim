@@ -27,6 +27,7 @@ const { registerPack } = await import('../../web/src/i18n/pack-core')
 for (const c of PACK_LANGS) registerPack(c, JSON.parse(read(`web/src/i18n/packs/${c}.json`)))
 const { buildWidgetData } = await import('../../web/src/native/widget-data')
 const { suhoorSlots } = await import('../../web/src/native/suhoor')
+const { forgetGlobalOffset } = await import('../../web/src/v2/daily/store')
 
 let swiftc = true
 try {
@@ -65,14 +66,17 @@ afterAll(() => {
 
 const RIYADH = { lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' as const, country: 'SA' }
 const ms = (s: string) => Date.parse(`${s}+03:00`)
-/** widgets.json as the app writes it at `at` (Riyadh), the server's calendar read then, with the suhoor alarm's choices. */
-async function file(at: string, lang = 'ar', suhoor?: { on: boolean; monThu: boolean; white: boolean }) {
+/** widgets.json as the app writes it at `at` (Riyadh), the server's calendar read then, with the suhoor alarm's choices and
+ *  the Eids the server has announced (none unless given). */
+async function file(at: string, lang = 'ar', suhoor?: { on: boolean; monThu: boolean; white: boolean }, occasions: Record<string, { on: boolean; date: string }> = {}) {
   vi.useFakeTimers({ toFake: ['Date'] })
   vi.setSystemTime(new Date(ms(at)))
   store.clear()
   store.setItem('imuslim.settings.v1', JSON.stringify({ lang, content: lang }))
   store.setItem('muslim.place.v1', JSON.stringify(RIYADH))
-  store.setItem('muslim.hijri.server.v1', JSON.stringify({ at: ms(at), occasions: {} }))
+  store.setItem('muslim.hijri.server.v1', JSON.stringify({ at: ms(at), occasions }))
+  // the app opened again: what it read of the server five minutes ago is not taken for this read
+  forgetGlobalOffset()
   if (suhoor) store.setItem('muslim.suhoor.v1', JSON.stringify({ before: 45, ...suhoor }))
   const data = await buildWidgetData(new Date(ms(at)))
   vi.useRealTimers()
@@ -143,8 +147,11 @@ describe.skipIf(!swiftc)('which is shown, on the iPhone and on the watch', () =>
     expect(lines(phone, 'moments', f, moments[0])[0]).toContain(day.to)
     const slice = JSON.parse(execFileSync(slicer, ['slice', f, String(moments[0])], { encoding: 'utf8' }))
     expect(slice.iftar.days.find((x: { date: string }) => x.date === '2027-03-09')).toMatchObject({ fast: false, wait: true })
-    // opened again after midnight, the Eid announced: the next fast at once
-    const eid = put(await file('2027-03-09T03:00:00'))
+    // opened again after midnight with no word from the server: still neither, for the calendar alone never says that an Eid
+    // is today; the Eid announced: the next fast at once
+    const still = put(await file('2027-03-09T03:00:00'))
+    expect(lines(phone, 'state', still, ms('2027-03-09T12:00:00'))[0].kind).toBe('none')
+    const eid = put(await file('2027-03-09T03:00:00', 'ar', undefined, { eidFitr: { on: true, date: '2027-03-09' } }))
     expect(lines(phone, 'state', eid, ms('2027-03-09T12:00:00'))[0].kind).toBe('next')
   })
   it('the slice that wakes the watch’s face stays under Apple’s 65,536 bytes in the longest script: the iftar’s last weeks give way, not its first days', async () => {
