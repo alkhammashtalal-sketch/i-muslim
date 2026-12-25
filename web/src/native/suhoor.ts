@@ -298,7 +298,7 @@ export function suhoorPath(platform: 'ios' | 'android' | 'web', alarm: { support
 /** The id of a day's suhoor in the notifications' plan (bells.ts alertId, kind «suhoor»). `globals`: the server offsets
  *  under which its day is fasted, when not all of them (fasting-moon.ts). */
 /** `intended`: a day only the person's intention gives an alarm (B16): calendar-plan.ts places it in the room the adhan
- *  leaves, not in the suhoor's own place of the budget. */
+ *  leaves, or in the place of an adhan a week away or more, not in the suhoor's own place of the budget. */
 export type SuhoorAlert = { id: number; at: number; kind: 'suhoor'; title: string; body: string; url: string; sound: SuhoorSound; intended?: true; ramadan?: true; globals?: number[] }
 export const SUHOOR_URL = '/today/ramadan'
 

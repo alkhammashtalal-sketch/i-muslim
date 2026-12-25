@@ -741,6 +741,104 @@ describe('item 8: the one budget of 64 (the coordinator\'s rule of 15 Dec for B1
     expect(read('web/src/native/bells.ts')).not.toContain('bellFloorDays')
     expect(read('web/src/native/notify.ts')).not.toContain('bellFloorDays')
   })
+  describe('the suhoor of a day intended where the adhan fills the 64 by itself (before iOS 26; the coordinator, 25 Dec)', () => {
+    const DAY = 86_400_000
+    const FIVE = BELLS.filter((k) => k !== 'sunrise')
+    const isBell = (a: { kind: string }) => BELLS.includes(a.kind)
+    /** The plan of a person with these reminders on, `days` ahead of today intended and the suhoor alarm's own switch off. */
+    async function planned(place: (typeof CITIES)[number], now: Date, days: string[], more: object = {}) {
+      const { B } = await inputs()
+      const S = await import('../../web/src/native/suhoor')
+      const { planWithCalendar } = await import('../../web/src/native/calendar-plan')
+      const input = { place, bells: FIVE, ward: false, method: 'UmmAlQura', asr: 'shafi', lang: 'ar', now, ...more } as never as Parameters<typeof B.planAlerts>[0]
+      const prefs = { ...S.SUHOOR_DEFAULTS, on: false, days }
+      const suhoor = S.suhoorAlerts(S.suhoorSlots({ place, method: 'UmmAlQura', asr: 'shafi', offset: 0, prefs, now } as never), prefs, 'ar', place.timeZone, (d) => B.alertId(d, 'suhoor'))
+      const base = B.planAlerts(input)
+      const without = planWithCalendar(input, { intended: days })
+      const out = planWithCalendar(input, { intended: days, suhoor })
+      const ids = new Set(out.map((a) => a.id))
+      const gone = base.filter((a) => !ids.has(a.id))
+      return { base, without, out, ids, gone, asked: suhoor.map((a) => a.id), nights: out.filter((a) => a.kind === 'suhoor').map((a) => a.id) }
+    }
+    const key = (now: Date, k: number, zone: string) => new Intl.DateTimeFormat('en-CA', { timeZone: zone }).format(new Date(now.getTime() + k * DAY))
+    /** The farthest adhans of a plan (the sunrise is none: an alert the person chose beside them). */
+    const far = (base: { kind: string; at: number }[], n: number) => base.filter((a) => isBell(a) && a.kind !== 'sunrise').sort((a, b) => b.at - a.at).slice(0, n)
+    it('5 cities × 5 moments, the five adhans alone or with the sunrise, the day after tomorrow intended: its suhoor is in, for the farthest adhan, a week away or more; nothing else moves', async () => {
+      let met = 0
+      for (const place of CITIES)
+        for (const [at, bells] of MOMENTS.flatMap((m) => [[m, FIVE], [m, BELLS]] as const)) {
+          const now = new Date(at)
+          const r = await planned(place, now, [key(now, 2, place.timeZone)], { bells })
+          const tag = `${place.timeZone} ${at} ${bells.length}`
+          // (a day of Ramadan, an Eid's, or one with no Fajr has none of its own)
+          expect(r.nights, tag).toEqual(r.asked)
+          expect(r.gone, tag).toEqual(far(r.base, r.asked.length))
+          for (const a of r.gone) expect(a.at, tag).toBeGreaterThanOrEqual(now.getTime() + 7 * DAY)
+          expect(r.out.length, tag).toBe(64)
+          met += r.asked.length
+        }
+      expect(met).toBeGreaterThan(30)
+    })
+    it('one place for a day, three at most, the nearest days first; the adhan of the week ahead never gives way', async () => {
+      const [place, now] = [CITIES[0], new Date('2026-12-14T09:00:00Z')]
+      const r = await planned(place, now, [1, 2, 3, 4, 5].map((k) => key(now, k, place.timeZone)))
+      expect(r.asked).toHaveLength(5)
+      expect(r.nights).toEqual(r.asked.slice(0, 3))
+      expect(r.gone.sort((a, b) => b.at - a.at)).toEqual(far(r.base, 3))
+      // a plan with no adhan a week away: the adhan and the iqama fill the 64 in six days. The farthest other alert gives way, as before
+      const six = await planned(place, now, [key(now, 2, place.timeZone)], { iqama: { on: true, min: { fajr: 20, dhuhr: 20, asr: 20, maghrib: 10, isha: 20 } } })
+      expect(Math.max(...six.base.map((a) => a.at)) - now.getTime()).toBeLessThan(7 * DAY)
+      expect(six.nights).toEqual(six.asked)
+      expect(six.gone.length).toBeGreaterThan(0)
+      expect(six.gone.some(isBell)).toBe(false)
+      expect(Math.min(...six.gone.map((a) => a.at))).toBeGreaterThanOrEqual(Math.max(...six.base.filter((a) => !isBell(a) && six.ids.has(a.id)).map((a) => a.at)))
+    })
+    it('no other alert the person chose gives way to it while an adhan a week away is there; and with a place free no adhan does', async () => {
+      const [place, now] = [CITIES[0], new Date('2026-12-14T09:00:00Z')]
+      const day = [key(now, 2, place.timeZone)]
+      const { EXTRA_DEFAULTS } = await import('../../web/src/native/reminders')
+      const others = (xs: { id: number; kind: string }[]) => xs.filter((a) => !isBell(a) && a.kind !== 'suhoor').map((a) => a.id)
+      for (const more of [{ extra: { ...EXTRA_DEFAULTS, nameDay: true } }, { adhkar: { morning: true, evening: true, morningMin: 15, eveningMin: 15 }, adhkarTexts: { title: 'مسلم', morning: 'أ', evening: 'م', morningUrl: '/a', eveningUrl: '/a' } }]) {
+        const r = await planned(place, now, day, more)
+        expect(r.nights).toEqual(r.asked)
+        // theirs are what they are without the suhoor
+        expect(others(r.out)).toEqual(others(r.without))
+        expect(r.gone.filter(isBell)).toEqual(far(r.base, 1))
+      }
+      // one adhan alone: sixty days of it, and places free
+      const one = await planned(place, now, day, { bells: ['fajr'] })
+      expect([one.nights, one.gone]).toEqual([one.asked, []])
+      // the goals keep the places given them (notify.ts: the 64 less theirs)
+      const goals = await planned(place, now, day, { limit: 58 })
+      expect([goals.nights, goals.out.length, goals.gone]).toEqual([goals.asked, 58, far(goals.base, 1)])
+    })
+    it('the app opened again: the adhan that gave its place is back, the next day already and once the day has passed', async () => {
+      const [place, now] = [CITIES[0], new Date('2026-12-14T09:00:00Z')]
+      const day = [key(now, 2, place.timeZone)]
+      const first = await planned(place, now, day)
+      const gave = first.gone[0]
+      expect([first.gone.length, first.ids.has(gave.id)]).toEqual([1, false])
+      const next = await planned(place, new Date(now.getTime() + DAY), day)
+      expect([next.nights, next.ids.has(gave.id), next.gone.length]).toEqual([first.nights, true, 1])
+      const after = await planned(place, new Date(now.getTime() + 3 * DAY), day)
+      expect([after.nights, after.ids.has(gave.id), after.out]).toEqual([[], true, after.base])
+      // with ten days still before it
+      expect(gave.at - (now.getTime() + 3 * DAY)).toBeGreaterThan(8 * DAY)
+    })
+    it('Ramadan\'s own suhoor has its places in the plan itself, for the week ahead, and gives and takes none of these', async () => {
+      const { B } = await inputs()
+      const S = await import('../../web/src/native/suhoor')
+      const { budgetPlan } = await import('../../web/src/native/goal-budget')
+      const [place, now] = [CITIES[0], new Date('2027-02-14T09:00:00Z')]
+      const prefs = { ...S.SUHOOR_DEFAULTS, on: true, days: [] }
+      const suhoor = S.suhoorAlerts(S.suhoorSlots({ place, method: 'UmmAlQura', asr: 'shafi', offset: 0, prefs, now } as never), prefs, 'ar', place.timeZone, (d) => B.alertId(d, 'suhoor'))
+      const base = B.planAlerts({ place, bells: FIVE, ward: false, method: 'UmmAlQura', asr: 'shafi', lang: 'ar', now } as never)
+      const plan = budgetPlan([...base, ...suhoor], [], now.getTime()).alerts.map((a) => a.id)
+      const week = suhoor.filter((a) => a.at <= now.getTime() + 7 * DAY)
+      expect(week.length).toBe(7)
+      for (const a of week) expect(plan).toContain(a.id)
+    })
+  })
   it('notify plans through calendar-plan.ts in the premium build, the intended suhoor among the new; an occasion rings the reminders\' quiet sound', () => {
     const n = read('web/src/native/notify.ts')
     // after the goals' budget, in the room it leaves, on the leave alerts' fit (the chain review of 15 Dec)
@@ -865,7 +963,7 @@ describe('the four arbiters in one plan (merge with ramadan-148, then the chain 
     }
     return { sent, api: api as never }
   }
-  it('6 cities × 14 moments × 2 settings × iOS and Android × (no goals, goals, goal alarms), the suhoor as notifications: the adhan, suhoor and goal alerts exactly as with the switches off; only the farthest others give way; ≤ 64; every id once and in its range', async () => {
+  it('6 cities × 14 moments × 2 settings × iOS and Android × (no goals, goals, goal alarms), the suhoor as notifications: the adhan, suhoor and goal alerts exactly as with the switches off, but the adhans a week away that give their places to days intended; only the farthest others give way; ≤ 64; every id once and in its range', async () => {
     const B = await import('../../web/src/native/bells')
     const S = await import('../../web/src/native/suhoor')
     const { EXTRA_DEFAULTS } = await import('../../web/src/native/reminders')
@@ -889,6 +987,7 @@ describe('the four arbiters in one plan (merge with ramadan-148, then the chain 
     const seen = new Set<string>()
     let cases = 0
     let gaveWay = 0
+    let gaveBells = 0
     for (const [sn, settings] of Object.entries(SETTINGS))
       for (const place of CITIES)
         for (const at of MOMENTS)
@@ -930,13 +1029,24 @@ describe('the four arbiters in one plan (merge with ramadan-148, then the chain 
               // none of them the switches add (the intended days' suhoor being B16's own new alerts)
               const onById = new Map(on.sent.map((p) => [p.id, p]))
               const offIds = new Set(off.sent.map((p) => p.id))
-              for (const p of off.sent.filter((p) => KEPT.has(p.kind))) expect(onById.get(p.id)?.json, `${tag} ${p.kind} ${new Date(p.at).toISOString()}`).toBe(p.json)
               const intendedIds = new Set(onSuhoor.filter((a) => a.intended).map((a) => a.id))
+              // but the farthest adhans, a week away or more, that gave their places to the suhoor of days intended: one each, three at most
+              // (the coordinator, 25 December)
+              const nights = on.sent.filter((p) => intendedIds.has(p.id) && !offIds.has(p.id)).length
+              const adhan = (p: Sent) => BELLS.includes(p.kind) && p.kind !== 'sunrise'
+              const gave = off.sent.filter((p) => adhan(p) && !onById.has(p.id))
+              const gaveIds = new Set(gave.map((p) => p.id))
+              expect(gave.length, `${tag} gave`).toBeLessThanOrEqual(Math.min(3, nights))
+              if (gave.length) {
+                expect(Math.min(...gave.map((p) => p.at)), `${tag} gave`).toBeGreaterThanOrEqual(Math.max(now.getTime() + 7 * DAY, ...on.sent.filter(adhan).map((p) => p.at)))
+                gaveBells += gave.length
+              }
+              for (const p of off.sent.filter((p) => KEPT.has(p.kind) && !gaveIds.has(p.id))) expect(onById.get(p.id)?.json, `${tag} ${p.kind} ${new Date(p.at).toISOString()}`).toBe(p.json)
               for (const p of on.sent.filter((p) => KEPT.has(p.kind) && !offIds.has(p.id))) expect(p.kind === 'suhoor' && intendedIds.has(p.id), `${tag} added ${p.kind}`).toBe(true)
               // (b) what gave way: never kept, and farther than every other alert kept (a voluntary evening a season took
               // is a replacement: one fasting reminder an evening)
               const seasonNights = new Set(on.sent.filter((p) => p.kind === 'fastSeason').map((p) => Math.floor((p.id - 1) / B.DAY_SLOTS)))
-              const dropped = off.sent.filter((p) => !onById.has(p.id))
+              const dropped = off.sent.filter((p) => !onById.has(p.id) && !gaveIds.has(p.id))
               for (const p of dropped) expect(KEPT.has(p.kind), tag).toBe(false)
               const gone = dropped.filter((p) => !((p.kind === 'fastBid' || p.kind === 'fastMonThu') && seasonNights.has(Math.floor((p.id - 1) / B.DAY_SLOTS))))
               const keptOthers = off.sent.filter((p) => !KEPT.has(p.kind) && onById.has(p.id))
@@ -952,6 +1062,7 @@ describe('the four arbiters in one plan (merge with ramadan-148, then the chain 
     // all four planned beside the settings' own, and some of the base's farthest alerts really gave way
     for (const k of ['leave', 'myEvent', 'fastSeason', 'goal', 'newmuslim', 'suhoor', 'fajr']) expect(seen.has(k), k).toBe(true)
     expect(gaveWay).toBeGreaterThan(0)
+    expect(gaveBells).toBeGreaterThan(0)
   }, 900_000)
 })
 
