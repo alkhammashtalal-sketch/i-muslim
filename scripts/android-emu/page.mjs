@@ -417,8 +417,10 @@ async function walk(lang) {
  *  was left under them from the first such change to the end: every head under the clock, in one language of the two. So:
  *  the page opens clear of the bars, and through pages of every ground, slowly and then at a run, the phone's dark theme on and
  *  off, the keyboard come and gone and the app left and given back, its height never changes; what it was given in between
- *  counts as well (a page laid out under the bar and back is a jump the eye sees). A newer web view goes under the bars, by
- *  design: there its own safe area must hold the clock's height. */
+ *  counts as well (a page laid out under the bar and back is a jump the eye sees). But at a change of the phone's own theme Android
+ *  itself takes its gesture bar away and brings it back (14, on 25 December: 866 for an instant), so there the height after it is
+ *  what counts, six times in each round: once in eight the page was left under that bar (AndroidBarsPlugin.java askRoom). A newer web
+ *  view goes under the bars, by design: there its own safe area must hold the clock's height. */
 async function bars() {
   const HOLD = `(() => { window.__h = []; if (!window.__held) { window.__held = 1; addEventListener('resize', () => window.__h.push(innerHeight)) } return 1 })()`
   const STATE = `JSON.stringify({ h: innerHeight, screen: screen.height, safe: (() => { const d = document.createElement('div'); d.style.cssText = 'position:fixed;visibility:hidden;height:env(safe-area-inset-top)'; document.body.appendChild(d); const v = d.getBoundingClientRect().height; d.remove(); return Math.round(v) })(), seen: (window.__h || []).slice(0, 12) })`
@@ -454,12 +456,14 @@ async function bars() {
       await same('the settings over the home')
       await back()
       await sleep(1500)
-      sh('cmd uimode night yes')
-      await sleep(4000)
-      await same('the phone gone dark')
-      sh('cmd uimode night no')
-      await sleep(4000)
-      await same('and light again')
+      for (const n of [1, 2, 3]) {
+        sh('cmd uimode night yes')
+        await sleep(4000)
+        await same(`the phone gone dark, ${n}`, true)
+        sh('cmd uimode night no')
+        await sleep(4000)
+        await same(`and light again, ${n}`, true)
+      }
       await go('/ask')
       await until('the question’s box', `document.querySelector('textarea')`)
       await sleep(1500)
@@ -470,6 +474,9 @@ async function bars() {
       if (/mInputShown=true/.test(quiet(() => sh('dumpsys input_method')))) await back()
       await sleep(3000)
       await same(`the keyboard come (${typing.h}) and gone`, true)
+      // (the box left, for with it held the phone brings its keyboard back with the app)
+      await js('(document.activeElement?.blur(), 1)')
+      await sleep(500)
       sh('input keyevent 3')
       await sleep(2500)
       sh(`am start -W -n ${ID}/.MainActivity`)
