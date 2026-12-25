@@ -35,7 +35,7 @@ describe('the rule of reply 0067: the iPhone app as it is', () => {
     // Every Android module of web/src is in its own folder, and imported only behind the switch or by Android files
     // (webview74-polyfills.js by none: the Android build's polyfills chunk carries it, add-on 0072-add122 §5).
     const dir = path.join(WEB, 'src/native/android')
-    expect(fs.readdirSync(dir).sort()).toEqual(['Mawaqif.tsx', 'VoiceMissing.tsx', 'alert-channels.ts', 'android.css', 'back.ts', 'bars.ts', 'calendar.ts', 'date-names.ts', 'dates.ts', 'goal-suhoor.ts', 'hijri-names-later.ts', 'hijri-names.ts', 'hijri.ts', 'journey-android.ts', 'maps.ts', 'adhan-alarm.ts', 'media.ts', 'notify-android.ts', 'shortcuts.ts', 'speech.ts', 'strings.ts', 'uthmani-paths.ts', 'uthmani-remote.ts', 'voice-missing.ts', 'webview74-polyfills.js'].sort())
+    expect(fs.readdirSync(dir).sort()).toEqual(['Mawaqif.tsx', 'VoiceMissing.tsx', 'alert-channels.ts', 'android.css', 'back.ts', 'bars.ts', 'calendar.ts', 'date-names.ts', 'dates.ts', 'goal-suhoor.ts', 'hijri-names-later.ts', 'hijri-names.ts', 'hijri.ts', 'journey-android.ts', 'maps.ts', 'adhan-alarm.ts', 'adhan-tap.ts', 'media.ts', 'notify-android.ts', 'shortcuts.ts', 'speech.ts', 'strings.ts', 'uthmani-paths.ts', 'uthmani-remote.ts', 'voice-missing.ts', 'webview74-polyfills.js'].sort())
     expect(fs.existsSync(path.join(WEB, 'src/native/android-bars.ts'))).toBe(false)
   })
 })
@@ -117,7 +117,7 @@ describe('2. «أذكار المواقف» opened by itself in Android', () => {
     expect(main).toContain('if (data != null && "imuslim".equals(data.getScheme())) intent.setAction(Intent.ACTION_VIEW);')
     expect(main).toMatch(/asLink\(getIntent\(\)\);\s*super\.onCreate/)
     // …and on both, a widget's link with its own query (add-on 0072-add247 §1.1: ?part=…&wp=…)
-    expect(read('web/src/native/NativeDevice.tsx')).toContain("if (isAndroid() || path.includes('?')) history.replaceState(history.state, '', location.pathname)")
+    expect(read('web/src/native/NativeDevice.tsx')).toContain("if (isAndroid() || path.includes('?')) history.replaceState(history.state, '', location.pathname + location.hash)")
     const plugin = read('web/android/app/src/main/java/com/alkhammashtalal/imuslim/ShortcutsPlugin.java')
     expect(plugin).toContain('ShortcutManagerCompat.setDynamicShortcuts(getContext(), list);')
     expect(plugin).toContain('ShortcutManagerCompat.requestPinShortcut(getContext(), s, null)')

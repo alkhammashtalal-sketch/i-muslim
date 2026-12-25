@@ -674,6 +674,14 @@
  "web/src/native/share-text.ts#PLAY_STORE_NAME": {
   "": "Play Store"
  },
+ "web/src/quran/read/strings.ts#READ": {
+  "fromAyah": "{n}. ayədən",
+  "repeatAyat": "Ayələri təkrarla",
+  "downloadSura": "Surəni yüklə",
+  "downloadSub": "İnternetsiz dinləmək üçün",
+  "fromStart": "Surənin əvvəlindən",
+  "about": "Bu nəşr və tilavət haqqında"
+ },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "Dinlə",
   "listenAyah": "Ayəni dinlə",

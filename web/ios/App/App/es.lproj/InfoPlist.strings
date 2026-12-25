@@ -14,4 +14,4 @@
 "NSCalendarsWriteOnlyAccessUsageDescription" = "Se usa solo cuando eliges añadir un evento o las ocasiones a tu calendario. La app puede añadir eventos, pero no puede leer tu calendario.";
 
 /* La alarma del Fayr (0072-add34 §ب6) */
-"NSAlarmKitUsageDescription" = "Para que el adhan de cada oración se oiga a su hora con la voz del muecín que elegiste, aunque el teléfono esté en silencio o en Concentración, y para la alarma del Fajr si la activas. Puedes desactivarlo en los ajustes del adhan cuando quieras.";
+"NSAlarmKitUsageDescription" = "Para que el adhan de cada oración se oiga a su hora con la voz del muecín que elegiste, aunque el teléfono esté en silencio o en Concentración, y para la alarma del Fayr, la alarma del suhur y las alarmas de tus metas si las activas. Puedes desactivar cualquiera de ellos en la app cuando quieras.";

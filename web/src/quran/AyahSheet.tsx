@@ -44,7 +44,7 @@ import { alignWords } from './align'
 import { useSuraTajweed, useTajweedColors } from './tajweed'
 import { useWordMeanings } from './word-meanings'
 import { addMushafFont, mushafFamily, READER_MUSHAF, useUthmaniSura, uthmaniAyah, type UthmaniAyah } from './uthmani'
-import { QcfAyah, SuraFrameHead, useQcfFace } from './mushaf-ayah/MushafAyah'
+import { QcfAyah, SuraFrameHead, UNDER_HEAD, useQcfFace } from './mushaf-ayah/MushafAyah'
 import { complexText } from './mushaf-ayah/glyphs'
 import { HOME } from '../v2/home/strings'
 import { loadPrefs, savePrefs } from './prefs'
@@ -419,13 +419,13 @@ export function AyahSheet({ open, sura, aya, suraName, suraAyat, onClose, onNav,
                         </AyahWords>
                       </p>
                     ) : complex && wordMap ? (
-                      <p className="sacred sacred-reader" lang="ar" dir="rtl" data-ayah={p.id} data-testid="ayah-words">
+                      <p className="sacred sacred-reader" lang="ar" dir="rtl" data-ayah={p.id} style={UNDER_HEAD} data-testid="ayah-words">
                         <AyahWords text={p.text} map={wordMap} total={complex.words.length} onWord={setWord}>
                           <Mkp n={ayahDigits(ayahOf(p.id), display.digits)} size={Math.round(28 * display.quran)} />
                         </AyahWords>
                       </p>
                     ) : (
-                      <p className="sacred sacred-reader" lang="ar" dir="rtl" data-ayah={p.id}>
+                      <p className="sacred sacred-reader" lang="ar" dir="rtl" data-ayah={p.id} style={UNDER_HEAD}>
                         <AyahEnd text={p.text}>
                           <Mkp n={ayahDigits(ayahOf(p.id), display.digits)} size={Math.round(28 * display.quran)} />
                         </AyahEnd>

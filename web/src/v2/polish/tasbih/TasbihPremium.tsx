@@ -516,6 +516,7 @@ function Focus(p: FocusProps) {
     <div
       ref={ref}
       className="tb-focus"
+      data-back
       data-light={p.light}
       dir={p.rtl ? 'rtl' : 'ltr'}
       role="dialog"

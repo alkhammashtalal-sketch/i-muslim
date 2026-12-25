@@ -28,6 +28,12 @@ const BOARD = process.env.CARDS_ILL_BOARD ?? ''
  *  «تشجير» as r8 drew it (add-ons 0072-add108 §1, 0072-add110). */
 const STYLES = (process.env.CARDS_ILL_ONLY ? process.env.CARDS_ILL_ONLY.split(',') : ['tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'iznik2', 'kufic']) as ('tadhhib' | 'goldleaf' | 'tashjir' | 'mamluk' | 'zellige' | 'iznik' | 'iznik2' | 'kufic')[]
 const SHAPES = ['post', 'story', 'square'] as const
+/** Every design is shown at every size (add-on 0072-add273 §4, Talal 2 December 15:40, which replaced decision 72's square
+ *  without these three): one that does not suit a size is there with the line that says so, and chosen, the set is drawn in
+ *  one of the three last resorts (src/v2/cards/CardsSheet.tsx NOT_SQUARE and FALLBACK). */
+const EVERY = 23
+const NOT_SQUARE: readonly string[] = ['zellige', 'iznik', 'iznik2']
+const LAST_RESORTS = ['manuscript', 'paper', 'geometry']
 const NAME = {
   ar: { tadhhib: 'تذهيب', goldleaf: 'ورق الذهب', tashjir: 'تشجير', mamluk: 'النجمة المملوكية', zellige: 'زليج', iznik: 'إزنيق الكلاسيكي', iznik2: 'إزنيق', kufic: 'كوفي' },
   en: { tadhhib: 'Illumination', goldleaf: 'Gold leaf', tashjir: 'Floral Gilding', mamluk: 'Mamluk Star', zellige: 'Zellige', iznik: 'Iznik · Classic', iznik2: 'Iznik', kufic: 'Kufic' },
@@ -51,18 +57,17 @@ async function throughBuilder(page: Page, lang: 'ar' | 'en' | 'ur') {
     if (lang !== 'ur') await sheet.getByRole('tab', { name: SHAPE[lang][shape], exact: true }).click()
     for (const style of STYLES) {
       const radio = sheet.getByRole('radio', { name: NAME[lang][style], exact: true })
-      // decision 72 (the review of add-on 0072-add171): «زليج» and «إزنيق» are not offered in the square
-      if (shape === 'square' && (style === 'zellige' || style === 'iznik' || style === 'iznik2')) {
-        await expect(radio).toHaveCount(0)
-        continue
-      }
+      const unsuited = shape === 'square' && NOT_SQUARE.includes(style)
       // every design's cover in the picker: twenty since add-on 0072-add163 §4 (the ten of 0072-add162 §4 beside the ten),
-      // twenty-two with «الأندلس» (add203) and «المسجد النبوي» (add204), twenty-three with the new «إزنيق» beside «إزنيق الكلاسيكي», twenty in the square
-      await expect(page.getByTestId('cards-styles').locator('img')).toHaveCount(Number(await page.getByTestId('cards-styles').getAttribute('data-count')), { timeout: 45_000 })
-      expect(Number(await page.getByTestId('cards-styles').getAttribute('data-count'))).toBe(shape === 'square' ? 20 : 23)
-      // decision 72: a design whose frame does not hold the set says so on its swatch before it is chosen, and only then
+      // twenty-two with «الأندلس» (add203) and «المسجد النبوي» (add204), twenty-three with the new «إزنيق» beside
+      // «إزنيق الكلاسيكي», the same at every size (add-on 0072-add273 §4)
+      await expect(page.getByTestId('cards-styles')).toHaveAttribute('data-count', String(EVERY))
+      await expect(page.getByTestId('cards-styles').locator('img')).toHaveCount(EVERY, { timeout: 45_000 })
+      // decision 72: a design whose frame does not hold the set says so on its swatch before it is chosen, and only then;
+      // the three that do not suit the square say it of every set
       await expect(page.getByTestId('cards-styles')).toHaveAttribute('data-measured', 'true', { timeout: 60_000 })
       const said = (await radio.getAttribute('data-fits')) === 'false'
+      if (unsuited) expect(said, `${style} square: said on its swatch`).toBe(true)
       await expect(radio.getByTestId('cards-style-nofit')).toHaveCount(said ? 1 : 0)
       await radio.click()
       await expect(radio).toHaveAttribute('aria-checked', 'true')
@@ -71,7 +76,12 @@ async function throughBuilder(page: Page, lang: 'ar' | 'en' | 'ur') {
       const unfitLine = page.getByTestId('cards-style-unfit')
       await expect(strip).toHaveAttribute('data-ready', 'true', { timeout: 30_000 })
       expect(await unfitLine.count(), `${style} ${shape}: the swatch's line and the builder's agree`).toBe(said ? 1 : 0)
-      await expect(strip).toHaveAttribute('data-style', (await unfitLine.count()) ? (await unfitLine.getAttribute('data-drawn'))! : style)
+      const drawn = (await unfitLine.count()) ? (await unfitLine.getAttribute('data-drawn'))! : style
+      await expect(strip).toHaveAttribute('data-style', drawn)
+      if (unsuited) {
+        expect(LAST_RESORTS, `${style} square: drawn in a last resort`).toContain(drawn)
+        await expect(unfitLine).toContainText(lang === 'en' ? `“${NAME.en[style]}”` : `«${NAME[lang][style]}»`)
+      }
       const n = Number(await strip.getAttribute('data-count'))
       expect(n).toBeGreaterThanOrEqual(3)
       const fits = await strip.locator('img').evaluateAll((xs) => xs.map((x) => x.getAttribute('data-fits')))
@@ -98,9 +108,11 @@ async function measured(page: Page, name: string, picks: [string, Pick][]) {
     const all = f.cards.filter((c) => c.kind === id)
     return all[Number(k)]?.page ?? -999
   }
-  // Every problem of every card reported, not the first alone.
+  // Every problem of every card reported, not the first alone. The three that do not suit the square are not measured there:
+  // the builder never draws a card of theirs at it (decision 72, add-on 0072-add273 §4), but the set in a last resort
+  // (throughBuilder above), whose own cards are measured in the square below.
   const problems: string[] = []
-  for (const f of r.forms)
+  for (const f of r.forms.filter((x) => !(x.shape === 'square' && NOT_SQUARE.includes(x.style))))
     for (const c of f.cards) {
       const where = `${name} ${c.style} ${c.shape} card ${c.page + 1} (${c.kind})`
       if (c.fits !== 'true') problems.push(`${where}: does not fit`)

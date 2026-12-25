@@ -7,7 +7,8 @@
 //     own state (day-clock.ts useDaySky), as «هو الله» and the adhkar's reading mode (names/TimeLayers.tsx); by night the
 //     widget's stars clear of every text and frame;
 //   - every framed text and icon of the page centred by its ink with the app's own measure (ink-nudge.ts watchNudge;
-//     CLAUDE.md §8, Talal 3 Dec 09:43), read lazily after the page is drawn.
+//     CLAUDE.md §8, Talal 3 Dec 09:43), read lazily after the page is drawn;
+//   - at the phone's larger text sizes no word broken inside itself (whole-words.ts), before the paint.
 // The page scrolls as a daily screen does (.dt-screen), so the bar, the back gesture and the polish's room under the bar
 // stay as they are.
 // Motion (relay/w1/topics/motion-premium.md; motion-empty.ts): the page comes in the way the language reads, the header
@@ -21,6 +22,7 @@ import { goBack } from '../../daily/Screen'
 import { TODAY } from '../../daily/strings-today'
 import { lightOf } from '../../home/wcard/wcard-model'
 import type { InkAxes } from '../../ink-centre'
+import { useWholeWords } from '../../whole-words'
 import { markBack, pressTap, slideFrom, takeWay } from './motion-empty'
 import '../../motion/motion.css'
 import './premium-empty.css'
@@ -79,6 +81,7 @@ export function PremiumPage({
   const root = useRef<HTMLDivElement>(null)
   // the way this page came: read once, when it mounts
   const [from] = useState(() => slideFrom(takeWay(), rtl))
+  useWholeWords(root)
   useEffect(() => {
     const el = root.current
     if (!el) return

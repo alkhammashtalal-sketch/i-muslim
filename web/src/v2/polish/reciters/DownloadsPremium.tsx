@@ -20,6 +20,7 @@ import {
   resumeAll,
   suraBytes,
   useDownloads,
+  useSizes,
 } from '../../../quran/downloads'
 import { DOWNLOADS } from '../../../quran/download-strings'
 import { fmt, numFmt } from '../../../quran/format'
@@ -50,6 +51,7 @@ export default function DownloadsPremium() {
   const num = numFmt(lang)
   // the page follows the downloads' list (its own reads below)
   useDownloads()
+  useSizes()
   const suras = useSuras()
   const [ask, setAsk] = useState<number | null>(null)
   const [open, setOpen] = useState<number | null>(null)

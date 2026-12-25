@@ -55,8 +55,9 @@ const HADITH_ID = '10108'
 //  least sizes, and a set none of their frames holds goes to «المخطوطة» with its line, as add162 §2, add172 §٤ and
 //  decision 72 have it; the three first designs still hold every section (checked below, never listed). The list as
 //  measured on 27 November (F-reg2), in e2e/cards-158-left-known.json, replaces the one of 12 November.
-const KNOWN_FILE = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, 'cards-158-left-known.json'), 'utf8')) as { left: Record<string, string[]>; classic?: { sets: Record<string, { left?: string[]; whole?: string[] }> } }
-const LEFT_KNOWN: Record<string, string[]> = KNOWN_FILE.left
+const KNOWN_FILE = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, 'cards-158-left-known.json'), 'utf8')) as { left: Record<string, string[]>; linux: { sets: Record<string, string[]> }; classic?: { sets: Record<string, { left?: string[]; whole?: string[] }> } }
+// (four sets of its own on Linux, whose letters are not the Mac's to the pixel: said in the file)
+const LEFT_KNOWN: Record<string, string[]> = { ...KNOWN_FILE.left, ...(process.platform === 'linux' ? KNOWN_FILE.linux.sets : {}) }
 // The new «إزنيق» (iznik2, Talal 1 December) has «إزنيق الكلاسيكي»'s window point for point: it leaves out exactly what «إزنيق» does
 for (const [k, v] of Object.entries(KNOWN_FILE.left)) if (/ iznik /.test(k)) LEFT_KNOWN[k.replace(' iznik ', ' iznik2 ')] = v
 /** The three last resorts' known faults, each with its reason in the file (add172 §٤ step 3 vs add111, decisions 378 and

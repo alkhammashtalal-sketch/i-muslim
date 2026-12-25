@@ -8,7 +8,7 @@
 //   - the fan as the sheet places it: the middle card upright in the middle, the next one 62 css px and 9° further at
 //     the reading's end, 14 px lower and 7% smaller, none past 2.4 cards shown fully.
 import { beforeAll, describe, expect, it } from 'vitest'
-import { clipRanges, ease, placeAt, shotsOf, timeline, VIDEO } from '../../web/src/v2/cards/video/timeline'
+import { clipRanges, ease, nextFrame, placeAt, placesOf, shotsOf, timeline, VIDEO } from '../../web/src/v2/cards/video/timeline'
 import { placesAt, videoCard } from '../../web/src/v2/cards/video/paint'
 import { deckOf, draw, load, model } from './cards-harness'
 
@@ -86,6 +86,40 @@ describe('the timeline', () => {
     }
     // the fan's ease-out: past half way in the first third
     expect(placeAt(turn, 5) - 3).toBeGreaterThan(0.5)
+  })
+
+  // a browser records in real time (video/export.ts webClip): the clip's length is the clock's, not the count of the
+  // frames painted (on a busy machine a clip came out 14 s longer than its cards)
+  it('in a browser, a machine that paints fewer than 30 a second leaves frames out: the clip keeps its length, every card is shown at rest', () => {
+    for (const still of [false, true])
+      for (const paint of [5, 33, 34, 50, 100, 400, 2000]) {
+        const [c] = timeline(20, still)
+        const places = placesOf(c)
+        expect(places.length).toBe(c.frames)
+        // the recorder's loop on a clock of its own: wait for the frame's time, paint it, go to the next one
+        let f = 0
+        let now = 0
+        const shown: number[] = []
+        const at: number[] = []
+        for (;;) {
+          now = Math.max(now, (f * 1000) / VIDEO.fps) + paint
+          if (f === places.length) break
+          shown.push(places[f])
+          at.push(f)
+          f = nextFrame(places, f, now)
+        }
+        // the end one frame's painting after the clip's own, whatever the machine
+        expect(now).toBeGreaterThanOrEqual(c.ms)
+        expect(now - c.ms).toBeLessThanOrEqual(2 * paint)
+        // forward only, and all 20 cards at rest among the frames painted
+        expect(at.every((x, i) => i === 0 || x > at[i - 1])).toBe(true)
+        expect(new Set(shown.filter(Number.isInteger))).toEqual(new Set(Array.from({ length: 20 }, (_, i) => i)))
+        // at 30 a second or faster every frame, none left out
+        if (paint <= 33) expect(at.length).toBe(c.frames)
+      }
+    // a machine that needs longer than a card's 3 s for a frame: the next card at rest all the same, none passed over
+    const places = placesOf(timeline(4)[0])
+    expect([nextFrame(places, 0, 10_000), nextFrame(places, 90, 10_000), nextFrame(places, 180, 10_000), nextFrame(places, 270, 13_000)]).toEqual([90, 180, 270, 360])
   })
 
   it('the native writers get each picture once with its frames: a hold one picture, a turn one a frame', () => {

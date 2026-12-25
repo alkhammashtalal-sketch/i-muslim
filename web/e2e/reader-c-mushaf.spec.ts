@@ -3,6 +3,9 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { DISPLAY } from '../src/v2/reading/display-strings'
+import { openRow } from './helpers/reader-options'
+// The options of the text reader are the rows of «…» since its new screen (approved by Talal 24 December, reader-1224):
+// what was pressed before the first ayah is opened from there; what each sheet holds is checked as before.
 
 // Add-on 0072-add65 §1–§2, agent (ج): «صفحة» shows the King Fahd Complex's Uthmanic text of the chosen mushaf, Hafs by
 // default, each ayah's words exactly as in the data file, in the Complex's font, with its source line; the mushaf is one
@@ -75,7 +78,7 @@ test('«المصحف في صفحة»: one choice with each riwaya, its edition a
   await page.addInitScript(() => localStorage.getItem('imuslim.reader.v1') || localStorage.setItem('imuslim.reader.v1', JSON.stringify({ mode: 'mushaf' })))
   await page.goto('/quran/2?lang=ar')
   await expect(page.locator('.mushaf[data-mushaf=hafs]')).toBeVisible()
-  await page.getByTestId('open-display').click()
+  await openRow(page, 'display')
   const sheet = page.locator('dialog.sheet[open]')
   const group = sheet.getByRole('radiogroup', { name: DISPLAY.ar.mushafHeading })
   await expect(group.getByRole('radio')).toHaveCount(8) // al-Susi added (add-on 0072-add160 §ب2)
@@ -104,7 +107,7 @@ test('«المصحف في صفحة»: one choice with each riwaya, its edition a
   await expect(page.locator('.mushaf[data-mushaf=warsh]')).toBeVisible()
   // English names it in Latin letters, with the edition and size.
   await page.goto('/quran/2?lang=en')
-  await page.getByTestId('open-display').click()
+  await openRow(page, 'display')
   await expect(page.locator('dialog.sheet[open]').getByTestId('mushaf-hafs')).toContainText("Hafs ‘an ‘Asim")
   await expect(page.locator('dialog.sheet[open]').getByTestId('mushaf-hafs')).toContainText("the Complex's computer font, version 3.0")
 })
@@ -116,7 +119,7 @@ test('«صفحة» opened at an ayah scrolls to it, once the mushaf is there; th
   await expect(page.locator('.mushaf[data-mushaf=hafs]')).toBeVisible()
   await expect(page.locator('#a-255')).toBeInViewport()
   await page.keyboard.press('Escape')
-  await page.getByTestId('open-display').click()
+  await openRow(page, 'display')
   const sheet = page.locator('dialog.sheet[open]')
   await sheet.getByTestId('mushaf-hafs').focus()
   await page.keyboard.press('ArrowDown')

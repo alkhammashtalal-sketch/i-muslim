@@ -40,10 +40,11 @@ export const PAINTED: Record<'crescent' | 'sun' | 'roses', Rect[]> = {
 /** The painting's columns the small header shows: its middle, sky only (no crescent, sun or roses in them). */
 export const SKY_COLS = [460, 1340] as const
 
-/** The header's measures, pt: the big one under the status area, the small one, the bar, the gap under it, the edge
- *  zone of the back button. */
+/** The header's measures, pt: the big one under the status area, the small one, the small one's soft foot
+ *  (painted-header.css), the bar, the gap under it, the edge zone of the back button. */
 export const BIG = 176
 export const SMALL = 118
+export const FOOT = 14
 export const BAR = 56
 export const GAP = 8
 export const EDGE = 64

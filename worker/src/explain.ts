@@ -300,10 +300,10 @@ export function alignedCheck(
  *  asked for, and the English must not carry six words in a row of the ayah's Sahih International meaning (a translated
  *  ayah inside a non-Latin explanation, which the checks on its own letters cannot see). Null: it passes. */
 export async function reviewExplanation(env: Env, text: string, lang: string, ayahEn?: string | null): Promise<string | null> {
-  const r = await runModel(env.AI, anylangCfg.reviewModel, backMessages([text]))
+  const r = await runModel(env, anylangCfg.reviewModel, backMessages([text]))
   // counted in the layer's day and the month as before, but not in the layer's lifetime $35 (add-on 0072-add211 §2):
   // «اشرح لي بلغتي», like «اسأل», stays inside the $50 monthly budget of limits.json
-  await record(env, anylangCfg.reviewModel, r.usage, undefined, false)
+  await record(env, r.model, r.usage, undefined, false)
   if (!r.ok) return 'review_failed'
   const back = itemsOf(r.raw, 1)?.[0]
   if (!back) return 'review_failed'

@@ -111,6 +111,11 @@
   align-items: center;
   gap: 10px;
   margin: 0 40px;
+  transition: opacity var(--motion-base) var(--ease-enter);
+}
+/* reached by the box (AskPremium.tsx: the keyboard up): gone whole, never a half star at the box's edge */
+.ak-orn.is-under {
+  opacity: 0;
 }
 .ak-orn i {
   flex: 1;
@@ -149,6 +154,8 @@
 .ak-sgs {
   display: grid;
   grid-template-columns: 1fr 1fr;
+  /* one under the other where a word does not fit in half the width (the phone's larger text) */
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, max(8.4rem, calc(50% - 4px))), 1fr));
   gap: 8px;
 }
 .ak-sg {

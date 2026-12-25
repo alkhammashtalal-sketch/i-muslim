@@ -1,9 +1,8 @@
-import { useSyncExternalStore } from 'react'
+import { useEffect, useSyncExternalStore } from 'react'
 import { Capacitor, registerPlugin } from '@capacitor/core'
 import { Directory, Filesystem } from '@capacitor/filesystem'
 import { Network } from '@capacitor/network'
 import config from '../config/recitation.json'
-import sizes from '../config/recitation-sizes.json'
 import { isAndroid, isNative } from '../native/platform'
 import { deviceStorage } from '../storage/device'
 import { api } from '../api/base'
@@ -65,7 +64,34 @@ export const rememberedQfReciters = (): QfWho[] =>
     .map((r) => sync[String(r)]?.who)
     .filter((w): w is QfWho => !!w)
 export const qfTimingUrl = (read: number, sura: number) => api(`/api/qf/recitation/${qfId(read)}/${sura}`)
-const SIZES = sizes as Record<string, number[]>
+/** Read → the bytes of its 114 suras. */
+type Sizes = Record<string, number[]>
+let SIZES: Sizes = {}
+let sizesRead: Promise<void> | null = null
+/** The sizes of mp3quran's files (39 KB gzip; docs/PERFORMANCE.md): a file of the app read when a screen shows a size
+ *  or a download starts, never before the first screen, which shows none. Until then a sura not on the device has 0. */
+export const readSizes = (): Promise<void> =>
+  (sizesRead ??= import('../config/recitation-sizes.json').then(
+    (m) => {
+      SIZES = m.default as Sizes
+      emit()
+    },
+    () => {
+      sizesRead = null // the web's first visit with no connection: asked for again by the next screen
+    },
+  ))
+/** Whether a read's sizes are known now: the table's, or Quran Foundation's own list. */
+export const sizesHere = (read: number) => isQfRead(read) || SIZES[String(read)] !== undefined
+/** For a screen that shows sizes: reads them, and again when the connection is back if they did not come (the web's first
+ *  visit); `useDownloads` draws the screen again once they are here. */
+export function useSizes() {
+  useEffect(() => {
+    const read = () => void readSizes()
+    read()
+    window.addEventListener('online', read)
+    return () => window.removeEventListener('online', read)
+  }, [])
+}
 const KEY = 'imuslim.downloads.v1'
 const QUEUE_KEY = 'imuslim.downloads.queue.v1'
 const CACHE = 'imuslim-recitations-v1'
@@ -79,8 +105,10 @@ const timingUrl = (read: number, sura: number) => (isQfRead(read) ? qfTimingUrl(
 const timingPath = (read: number, sura: number) => `${DIR}/${read}/${pad(sura)}.json`
 const filePath = (read: number, sura: number) => `${DIR}/${read}/${pad(sura)}.mp3`
 
-/** The size of a sura's recording, in bytes, as mp3quran's server gave it (scripts/ingest/recitation-sizes.mjs). */
-export const suraBytes = (read: number, sura: number) => (isQfRead(read) ? (qfFile(read, sura)?.bytes ?? 0) : (SIZES[String(read)]?.[sura - 1] ?? 0))
+/** The size of a sura's recording, in bytes, as mp3quran's server gave it (scripts/ingest/recitation-sizes.mjs); before
+ *  the table is read, a downloaded sura's own bytes. */
+export const suraBytes = (read: number, sura: number) =>
+  isQfRead(read) ? (qfFile(read, sura)?.bytes ?? 0) : (SIZES[String(read)]?.[sura - 1] ?? index[String(read)]?.[String(sura)] ?? 0)
 /** A whole Mushaf in one reciter's voice. */
 export const reciterBytes = (read: number) =>
   isQfRead(read) ? Object.values(sync[String(read)]?.files ?? {}).reduce((a, f) => a + f.bytes, 0) : (SIZES[String(read)] ?? []).reduce((a, b) => a + b, 0)
@@ -157,10 +185,11 @@ function setQueue(q: Queue | null) {
   emit()
 }
 
-export type DownloadsState = { index: Index; job: Job | null; queue: Queue | null; failed: { read: number; sura: number } | null }
-let snapshot: DownloadsState = { index, job, queue, failed }
+export type DownloadsState = { index: Index; job: Job | null; queue: Queue | null; failed: { read: number; sura: number } | null; sizes: Sizes }
+let snapshot: DownloadsState = { index, job, queue, failed, sizes: SIZES }
 function snap(): DownloadsState {
-  if (snapshot.index !== index || snapshot.job !== job || snapshot.queue !== queue || snapshot.failed !== failed) snapshot = { index, job, queue, failed }
+  if (snapshot.index !== index || snapshot.job !== job || snapshot.queue !== queue || snapshot.failed !== failed || snapshot.sizes !== SIZES)
+    snapshot = { index, job, queue, failed, sizes: SIZES }
   return snapshot
 }
 export function useDownloads(): DownloadsState {
@@ -314,6 +343,7 @@ async function applySync(read: number, was: SyncState[string] | undefined, ans: 
 export async function downloadSura(read: number, sura: number): Promise<void> {
   if (isDownloaded(read, sura)) return
   if (job) throw new Error('busy')
+  void readSizes() // the bar's whole where the server gives no length
   failed = null
   job = { read, sura, bytes: 0, total: suraBytes(read, sura) }
   emit()

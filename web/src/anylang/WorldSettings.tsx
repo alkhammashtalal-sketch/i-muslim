@@ -25,7 +25,7 @@ export function WorldSettings({ world, content, onSupport }: { world: string; co
       <DraftMtNote code={world} />
       <label className="v2-set-row">
         <span className="v2-set-label">{anyText('supportLang', lang)}</span>
-        <select className="v2-set-value" value={content} onChange={(e) => onSupport(e.target.value)} data-testid="anylang-support">
+        <select className="v2-set-value al-select" value={content} onChange={(e) => onSupport(e.target.value)} data-testid="anylang-support">
           {options.map((o) => (
             <option key={o.code} value={o.code} lang={o.code}>
               {o.name}

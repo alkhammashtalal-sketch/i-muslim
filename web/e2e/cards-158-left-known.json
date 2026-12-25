@@ -695,6 +695,26 @@
    "hadith"
   ]
  },
+ "linux": {
+  "why": "On Linux (the gate on GitHub) four sets fall on the other side of what a card holds: three hold a text more, and one (a square the app never draws, add273 §4) a text less; the same four in the runs 51572378105, 51573848995 and 51661980127. The likely cause: Chrome there fits the letters to whole pixels by the system's light hinting, which the Mac and the iPhone do not. There these lines stand in place of the same sets' in `left`, and as exact.",
+  "sets": {
+   "name en goldleaf square": [
+    "evidence",
+    "heart"
+   ],
+   "name hi goldleaf post": [],
+   "name hi goldleaf square": [
+    "evidence",
+    "heart"
+   ],
+   "daily hi zellige square": [
+    "ayah",
+    "footnotes",
+    "muyassar",
+    "saadi"
+   ]
+  }
+ },
  "newly_left_add258_add259": {
   "decision": "Decision 382 (the coordinator, 28 November 2026): added as measured, the layout not tuned to hold them. Decision 83: a set the design cannot hold is drawn in «المخطوطة» with the builder's line.",
   "measured": "28 November 2026, vite dev, model.layoutSectionX on the builder's own set (e2e/zz probe), rc3 (65d6ada52) against cards258-1.3.1; room = the card's room for text in px",

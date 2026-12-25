@@ -9,6 +9,10 @@ import { RIYADH } from './helpers/audit-screens'
 test.skip(/workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never a deployed link')
 test.use({ serviceWorkers: 'block' })
 
+// The page read downwards is the library's list of the 114 suras: a sura's own page has no floating bar since its new
+// screen (approved by Talal 24 December, reader-1224), which has its own two bars (reader-1224.spec.ts «the bars»).
+const LONG = '/quran'
+
 const SIZES: [number, number][] = [
   [320, 568],
   [360, 640],
@@ -65,16 +69,17 @@ for (const [w, h] of SIZES)
     test.skip(test.info().project.name !== 'mobile', 'one project: the sizes are set here')
     test.setTimeout(120_000)
     await page.setViewportSize({ width: w, height: h })
-    await open(page, '/quran/2')
+    await open(page, LONG)
     expect(await bar(page)).toMatchObject({ hidden: false, onScreen: true, ariaHidden: false })
-    // al-Baqarah's ayat arrive after the page (a cold server takes a few seconds): it scrolls once they are in
-    await expect.poll(() => max(page), { timeout: 30000, message: 'al-Baqarah scrolls' }).toBeGreaterThan(1000)
+    // the suras arrive after the page (a cold server takes a few seconds): it scrolls once they are in
+    await expect.poll(() => max(page), { timeout: 30000, message: 'the list scrolls' }).toBeGreaterThan(1000)
     const m = await max(page)
 
     // down: hidden, off the screen, still in the accessibility tree
     await scrollTo(page, 600)
     expect(await bar(page)).toMatchObject({ hidden: true, onScreen: false, ariaHidden: false })
-    await expect(page.getByRole('navigation').getByRole('link')).toHaveCount(3)
+    // (the bar's own links, as a screen reader finds them: the library has a second navigation, «وردي» and the rest)
+    await expect(page.locator('nav.v2-nav').getByRole('link')).toHaveCount(3)
     // a pause of a second: back
     await page.waitForTimeout(1100)
     expect(await bar(page)).toMatchObject({ hidden: false, onScreen: true })
@@ -111,7 +116,7 @@ for (const [w, h] of SIZES)
     await scrollTo(page, Math.round(m / 2))
     await scrollTo(page, Math.round(m / 2) + 300)
     expect((await bar(page)).hidden).toBe(true)
-    await page.goto('/quran')
+    await page.goto('/today')
     await page.locator('nav.v2-nav').waitFor()
     expect(await bar(page)).toMatchObject({ hidden: false, onScreen: true })
   })
@@ -132,7 +137,7 @@ test('reduce motion: it fades where it stands, no slide', async ({ page }) => {
   test.skip(test.info().project.name !== 'mobile', 'one project')
   await page.emulateMedia({ reducedMotion: 'reduce' })
   await page.setViewportSize({ width: 390, height: 844 })
-  await open(page, '/quran/2')
+  await open(page, LONG)
   const before = await bar(page)
   await scrollTo(page, 600)
   const after = await bar(page)
@@ -145,7 +150,7 @@ test('reduce motion: it fades where it stands, no slide', async ({ page }) => {
 test('the motion takes 200 ms at most', async ({ page }) => {
   test.skip(test.info().project.name !== 'mobile', 'one project')
   await page.setViewportSize({ width: 390, height: 844 })
-  await open(page, '/quran/2')
+  await open(page, LONG)
   const t = await page.evaluate(() => getComputedStyle(document.querySelector('nav.v2-nav')!).transitionDuration)
   for (const d of t.split(',')) expect(parseFloat(d) * (d.trim().endsWith('ms') ? 1 : 1000)).toBeLessThanOrEqual(200)
 })

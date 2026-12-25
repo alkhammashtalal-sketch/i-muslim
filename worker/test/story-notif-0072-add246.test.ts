@@ -335,7 +335,8 @@ describe('4. a tap opens the right text with its source', () => {
     }
     // the share link of the widget still opens with its image
     expect(parseRoute('/today/salaf/3/share')).toEqual({ view: 'today', tool: 'salaf' })
-    expect(read('web/src/v2/daily/salaf/SalafPage.tsx')).toContain('useState(() => /\\/share\\/?$/.test(location.pathname))')
+    // (only for the saying the link names: a number since taken out of the list shows the day's, final-review-1224 أ4.5)
+    expect(read('web/src/v2/daily/salaf/SalafPage.tsx')).toContain('useState(() => !!named && /\\/share\\/?$/.test(location.pathname))')
   })
   it('the name card the notification names is the card its page opens (the daily names file’s own order)', () => {
     const daily = JSON.parse(read('data/names-daily.json')) as { epoch: string; entries: { n: number; name: string }[] }

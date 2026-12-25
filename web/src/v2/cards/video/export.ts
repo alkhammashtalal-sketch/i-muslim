@@ -19,7 +19,7 @@ import { isNative, platform } from '../../../native/platform'
 import { SIZES } from '../model'
 import { cardDrawer, type DrawOpts } from '../draw'
 import { paintFrame, videoCard, type FanFrame, type FanLook } from './paint'
-import { shotsOf, timeline, VIDEO, placeAt, type Clip } from './timeline'
+import { nextFrame, placesOf, shotsOf, timeline, VIDEO, type Clip } from './timeline'
 
 type CardsVideoPlugin = {
   start(o: { width: number; height: number; fps: number; name: string; fresh: boolean }): Promise<{ id: string }>
@@ -173,7 +173,9 @@ async function nativeClip(clip: Clip, paint: (p: number, on: CanvasRenderingCont
   }
 }
 
-/** A clip in a browser: the canvas recorded in real time, a frame requested at each of the 30 a second. */
+/** A clip in a browser: the canvas recorded in real time, a frame requested at each of the 30 a second, or at as many of
+ *  them as the machine paints: the clip's length is the clock's, never the count of the frames painted (on a busy machine
+ *  a clip came out 14 s longer than its cards, and one of twenty cards would have passed the 60 s a story takes). */
 async function webClip(clip: Clip, paint: (p: number) => Promise<void>, ready: (p: number) => Promise<void>, canvas: HTMLCanvasElement, nameOf: (k: number, ext: string) => string, k: number, check: () => void, tell: (k: number) => void): Promise<VideoFile> {
   const type = webType()
   if (!type) throw new Error('no video type')
@@ -192,28 +194,31 @@ async function webClip(clip: Clip, paint: (p: number) => Promise<void>, ready: (
   const chunks: Blob[] = []
   rec.ondataavailable = (e) => e.data.size && chunks.push(e.data)
   const stopped = new Promise<void>((ok) => (rec.onstop = () => ok()))
-  // each frame's place, in order
-  const places: number[] = []
-  for (const s of clip.steps) for (let f = 0; f < s.frames; f++) places.push(placeAt(s, f))
+  const places = placesOf(clip)
   await paint(places[0])
   rec.start(1000)
   const t0 = performance.now()
   const frameMs = 1000 / VIDEO.fps
+  let f = 0
+  let told = 0
   try {
-    for (let f = 0; f <= places.length; f++) {
+    for (;;) {
       check()
-      const wait = t0 + f * frameMs - performance.now()
-      if (wait > 1) await later(wait)
+      // a pause at every frame, late or not: the browser takes a canvas's picture at the end of the task that drew it, so
+      // frames painted one after another without one were recorded as their last alone
+      await later(Math.max(0, t0 + f * frameMs - performance.now()))
       // painted at every frame, the same picture too: a browser records a canvas only when it was drawn on (Chrome
       // drops requestFrame on an unchanged canvas, and a card at rest came out as one frame); and once more at the
       // end, so the last card has its whole 3 s
       const at = places[Math.min(f, places.length - 1)]
       await paint(at)
       track.requestFrame?.()
-      if (f % 15 === 0) tell(f)
+      if (f === places.length) break
+      if (f - told >= 15) tell((told = f))
       // a card come to rest: the cards the next turn shows drawn now, in its 2.4 s, not in the turn's 0.6 s (drawing
       // them in the turn made the clip run late, and longer, on a busy machine)
-      if (f < places.length && Number.isInteger(at) && (f === 0 || places[f - 1] !== at)) await ready(at + 1)
+      if (Number.isInteger(at) && (f === 0 || places[f - 1] !== at)) await ready(at + 1)
+      f = nextFrame(places, f, performance.now() - t0)
     }
   } finally {
     if (rec.state !== 'inactive') rec.stop()

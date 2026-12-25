@@ -71,7 +71,10 @@
   padding: calc(2px + var(--ink-y, 0px)) calc(2px - var(--ink-x, 0px)) calc(2px - var(--ink-y, 0px)) calc(2px + var(--ink-x, 0px));
 }
 .fx-title {
+  /* as wide as its place between the two buttons, its words whole (longest-word.ts wholeWords) */
+  min-width: 0;
   margin: 0;
+  overflow-wrap: normal;
   font-family: var(--font-text);
   font-size: 1.5rem;
   font-weight: 700;

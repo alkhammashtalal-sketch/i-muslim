@@ -653,6 +653,14 @@
  "web/src/native/share-text.ts#PLAY_STORE_NAME": {
   "": "เพลย์สโตร์"
  },
+ "web/src/quran/read/strings.ts#READ": {
+  "fromAyah": "ตั้งแต่อายะฮ์ที่ {n}",
+  "repeatAyat": "ทวนอายะฮ์ต่าง ๆ",
+  "downloadSura": "ดาวน์โหลดสูเราะฮ์",
+  "downloadSub": "เพื่อฟังโดยไม่ใช้อินเทอร์เน็ต",
+  "fromStart": "จากต้นสูเราะฮ์",
+  "about": "เกี่ยวกับฉบับพิมพ์และการอ่านนี้"
+ },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "ฟัง",
   "listenAyah": "ฟังอายะฮ์",

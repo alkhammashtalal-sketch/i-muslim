@@ -4,6 +4,7 @@
   "reviewModel": "@cf/openai/gpt-oss-120b",
   "prices": {
     "@cf/deepseek-ai/deepseek-v4.1-flash-1017": { "input": 0.3, "output": 1.2 },
+    "@cf/deepseek-ai/deepseek-v4.1-flash-1214": { "input": 0.3, "output": 1.2 },
     "@cf/openai/gpt-oss-120b": { "input": 0.35, "output": 0.75 },
     "@cf/google/gemma-4-26b-a4b-it": { "input": 0.1, "output": 0.3 },
     "@cf/meta/llama-4-scout-17b-16e-instruct": { "input": 0.27, "output": 0.85 }

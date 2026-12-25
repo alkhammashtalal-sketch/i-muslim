@@ -118,7 +118,7 @@ test.describe('flag off (the default): nothing changes', () => {
     await expect(page.locator('.mushaf[data-mushaf=hafs] .mushaf-text')).toBeVisible()
     await expect(page.locator('.qcf-page')).toHaveCount(0)
     await expect(page.getByTestId('qcf-credit')).toHaveCount(0)
-    await expect(page.getByTestId('lines-pending')).toBeVisible()
+    await expect(page.getByText('تقسيم الأسطر ينتظر مصدره')).toHaveCount(0)
     expect(asked.filter((p) => p.startsWith('/api/qf/page'))).toEqual([])
   })
   test('«المصادر والشكر»: no Quran Foundation row', async ({ page }) => {
@@ -176,7 +176,7 @@ test.describe('flag on: they appear', () => {
     await expect.poll(() => page.evaluate(() => document.fonts.check('30px "QCF v2 p1"', 'ﱁ'))).toBe(true)
     await expect(page.getByTestId('qcf-credit')).toContainText('خطوط صفحات المصحف من')
     await expect(page.getByTestId('qcf-credit').locator('a')).toHaveText('Quran Foundation')
-    await expect(page.getByTestId('lines-pending')).toHaveCount(0)
+    await expect(page.getByText('تقسيم الأسطر ينتظر مصدره')).toHaveCount(0)
     if (SHOTS) await page.locator('.mushaf section').first().screenshot({ path: path.join(SHOTS, 'd-qcf-page1-ar.png') })
     await page.locator('#a-3').click()
     await expect(page.locator('dialog.sheet[open]')).toBeVisible()

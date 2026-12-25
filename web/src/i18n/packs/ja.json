@@ -648,6 +648,14 @@
  "web/src/native/share-text.ts#PLAY_STORE_NAME": {
   "": "Play ストア"
  },
+ "web/src/quran/read/strings.ts#READ": {
+  "fromAyah": "アーヤ {n} から",
+  "repeatAyat": "アーヤの繰り返し",
+  "downloadSura": "スーラをダウンロード",
+  "downloadSub": "オフラインで聴くため",
+  "fromStart": "スーラの最初から",
+  "about": "この版と読誦について"
+ },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "聴く",
   "listenAyah": "アーヤを聴く",

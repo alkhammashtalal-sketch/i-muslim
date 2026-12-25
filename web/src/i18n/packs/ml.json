@@ -658,6 +658,14 @@
  "web/src/native/share-text.ts#PLAY_STORE_NAME": {
   "": "പ്ലേ സ്റ്റോർ"
  },
+ "web/src/quran/read/strings.ts#READ": {
+  "fromAyah": "ആയത്ത് {n} മുതൽ",
+  "repeatAyat": "ആയത്തുകൾ ആവർത്തിക്കുക",
+  "downloadSura": "സൂറത്ത് ഡൗൺലോഡ് ചെയ്യുക",
+  "downloadSub": "ഇന്റർനെറ്റില്ലാതെ കേൾക്കാൻ",
+  "fromStart": "സൂറത്തിന്റെ തുടക്കം മുതൽ",
+  "about": "ഈ പതിപ്പിനെയും പാരായണത്തെയും കുറിച്ച്"
+ },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "കേൾക്കുക",
   "listenAyah": "ആയത്ത് കേൾക്കുക",

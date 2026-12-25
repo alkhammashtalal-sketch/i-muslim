@@ -15,6 +15,8 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 
         // Launched from the icon's menu (add-on 0072-add30 §3): its page once the page has appeared (QuickActions).
         if let item = connectionOptions.shortcutItem, let url = QuickActions.url(item) { QuickActions.deliver(url) }
+        // Or from a title found in the phone's search (TitleIndexPlugin.swift).
+        if let url = connectionOptions.userActivities.compactMap(TitleIndex.url).first { QuickActions.deliver(url) }
     }
 
     /// The icon's menu while the app is running (QuickActions.swift).
@@ -35,6 +37,7 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
     }
 
     func scene(_ scene: UIScene, continue userActivity: NSUserActivity) {
+        if let url = TitleIndex.url(userActivity) { return QuickActions.deliver(url) }
         SceneDelegateProxy.shared.scene(scene, continue: userActivity)
     }
 }

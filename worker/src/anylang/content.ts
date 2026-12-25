@@ -21,6 +21,7 @@ import { splitPassage } from '../../../web/src/trust/sacred'
 import { glossaryFor, translateReviewed } from './method2'
 import { refEnglish } from './ref'
 import { dropPending, failedOut, holdPending, isLongText, noteFailed, refusal, takePending } from './spend'
+import { modelNow } from '../model-swap'
 
 const json = (data: unknown, status = 200) => new Response(JSON.stringify(data), { status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' } })
 
@@ -119,7 +120,7 @@ export async function handleText(request: Request, env: Env, url: URL): Promise<
     if (!out || (kind === 'muyassar' && carriesAyah(back, src.ayahEn))) return failed()
     const text = fillSlots(out, slots.quotes)
     await env.DB.prepare('INSERT OR REPLACE INTO anylang_text (kind, id, lang, text, back, score, model, reviewer, created) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)')
-      .bind(kind, id, lang, text, back, r.score[0], cfg.translateModel, cfg.reviewModel, new Date().toISOString())
+      .bind(kind, id, lang, text, back, r.score[0], modelNow(env, cfg.translateModel), modelNow(env, cfg.reviewModel), new Date().toISOString())
       .run()
     return json({ ...head, status: 'made', text })
   } finally {

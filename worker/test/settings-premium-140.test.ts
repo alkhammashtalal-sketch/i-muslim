@@ -160,16 +160,35 @@ describe('off: the settings as they were (ramadan-148)', () => {
       // the engine at the launch, a screen change and the way back, set aside as their own
       .replace("import { refreshOccasions } from './occasions/occasion-store'\n", '')
       .replace(/ {2}\/\/ «المناسبات» \(occasions-148[\s\S]*?document\.removeEventListener\('resume', back\)\n {4}\}\n {2}\}, \[\]\)\n\n/, '')
+      // «القرّاء» and «التنزيلات» in the premium design (premium-night-1224): their switch, the app's header kept off them, and
+      // the two pages with no margin round them
+      .replace(/ {2}\/\/ «القرّاء» and «التنزيلات» in the premium design[\s\S]*?const premiumReciters = [^\n]*\n/, '')
+      .replace('!premiumLibrary && !premiumReciters && !premiumAsk', '!premiumLibrary && !premiumAsk')
+      .replace(/ {10}\) : premiumReciters \? \(\n {12}<Suspense fallback=\{null\}>\n[\s\S]*? {12}<\/Suspense>\n/, '')
       // the bar's language button centred by its ink (rules8-1224, CLAUDE.md §8): two imports, the hook, and its ref
       .replace("import { useInk } from './v2/use-ink'\nimport { BAR_INK } from './v2/ink-frames-rules8'\n", '')
       .replace(/ {2}\/\/ the bar's language button centred by its ink[^\n]*\n {2}const barInk = useInk\(true, BAR_INK\)\n/, '')
       .replace('className="v2-lang-pill" ref={barInk} onClick', 'className="v2-lang-pill" onClick')
+      // the Quran's reading screen (reader-1224, approved by Talal 24 December 2026): a sura being read has its own bar and
+      // player in the places given here, instead of the app's header, its short sky and the floating bar; and its own line
+      // of «no connection», under that bar (CLAUDE.md §8: nothing but paper or sky behind the clock)
+      .replace(/ {2}\/\/ A sura being read \(approved by Talal 24 December[\s\S]*?const inReading = inLibrary && route\.view === 'quran' && !!route\.sura\n/, '')
+      .replace('const showNav = !inReading && ', 'const showNav = ')
+      .replace("tall on the home page, short elsewhere; the reading's own ground. */}", 'tall on the home page, short elsewhere. */}')
+      .replace(/\{inReading \? <div id="reading-ground"[^\n]*? \/> : (<div className=\{`v2-sky[^\n]*? \/>)\}\n/, '$1\n')
+      .replace('{!inReading && !inToday && !inLang', '{!inToday && !inLang')
+      .replace(/ {10}\{inReading && <div id="reading-(?:top|foot)"[^\n]*\n/g, '')
+      .replace("className={`scroll reader${inReading ? ' is-reading' : ''}`}", 'className="scroll reader"')
+      .replace(/ {10}\{\/\* \(in a sura being read it is the reading's own, under its bar[^\n]*\n/, '')
+      .replace('{!online && !premiumAsk && !inReading && (', '{!online && !premiumAsk && (')
       // the name Android's back button finds «سؤال جديد» by (play-back-1210, native/android/back.ts)
       .replace('aria-label={t.newChat} data-testid="new-chat">', 'aria-label={t.newChat}>')
       // and the answer it clears in either design of «اسأل» (24 Dec): the shell's mark, and the event App.tsx hears
       .replace(' data-answer={turns.length > 0 || undefined}>', '>')
       .replace(/ {4}\/\/ Android's back button on an answer[^\n]*\n {4}const answerBack = [^\n]*\n {4}window\.addEventListener\('muslim:answer-back', answerBack\)\n/, '')
       .replace("      window.removeEventListener('muslim:answer-back', answerBack)\n", '')
+      // and a path opened from outside the app without the open page's own query (spotlight-1224: a title in the phone's search)
+      .replace(/ {6}\/\/ From outside the app \(a title in the phone's search[^\n]*\n[^\n]*\n {6}if \(location\.search\) history\.replaceState\([^\n]*\n/, '')
       // (the update prompt now reads the same at-rest value the engine does)
       .replace('atRest={atRest}', "atRest={!welcome && view === 'chat' && route.view === 'chat' && turns.length === 0 && !draft && !homeVoice && sheet === null && !building && aboutSource === null}")
       // the bar's «اسأل» lit on «اسأل» alone (the council of 24 December, item 4: a page of «اليوم» lights none of the three)
@@ -273,7 +292,7 @@ describe('on: every row of SettingsSheet is in the premium page', () => {
     const src = read('web/src/v2/polish/settings/SettingsPremium.tsx')
     expect(src).toMatch(/<Sheet open=\{lookOpen\} onClose=\{\(\) => setLookOpen\(false\)\} title=\{sky\.section\}>\n\s*<LookSettings\n/)
     expect(src).toMatch(/onClick=\{\(\) => openLook\(\)\} data-testid="sp-look-all"/)
-    expect(execFileSync('git', ['diff', '--stat', BASE, '--', 'web/src/native/AppIconSettings.tsx', 'web/src/native/FajrAlarmSettings.tsx', 'web/src/storage', ':!web/src/storage/erase.ts', 'web/src/trust', ':!web/src/trust/DisputedBadge.tsx', 'web/src/v2/answer', ':!web/src/v2/answer/HadithBox.tsx', ':!web/src/v2/answer/Clarify.tsx', ':!web/src/v2/answer/ReplyAyah.tsx', 'web/src/anylang', ':!web/src/anylang/ready-ui/ko.json', ...WORDS.map((f) => `:!${f}`)], { cwd: ROOT, encoding: 'utf8' })).toBe('')
+    expect(execFileSync('git', ['diff', '--stat', BASE, '--', 'web/src/native/AppIconSettings.tsx', 'web/src/native/FajrAlarmSettings.tsx', 'web/src/storage', ':!web/src/storage/erase.ts', 'web/src/trust', ':!web/src/trust/DisputedBadge.tsx', 'web/src/v2/answer', ':!web/src/v2/answer/HadithBox.tsx', ':!web/src/v2/answer/Clarify.tsx', ':!web/src/v2/answer/ReplyAyah.tsx', ':!web/src/v2/answer/TafsirBox.tsx', 'web/src/anylang', ':!web/src/anylang/ready-ui/ko.json', ':!web/src/anylang/WorldSettings.tsx', ':!web/src/anylang/anylang.css', ...WORDS.map((f) => `:!${f}`)], { cwd: ROOT, encoding: 'utf8' })).toBe('')
     for (const f of WORDS) expect(beforeArList(f, read(f)), f).toBe(execFileSync('git', ['show', `${BASE}:${f}`], { cwd: ROOT, encoding: 'utf8' }))
     // DisputedBadge.tsx and Clarify.tsx differ by the ayah in «حبر»'s own letters alone (24 December 2026, ReplyAyah.tsx), folding to the base without it
     const folded = read('web/src/trust/DisputedBadge.tsx')
@@ -284,17 +303,28 @@ describe('on: every row of SettingsSheet is in the premium page', () => {
       .replace("import { ReplyAyah } from './ReplyAyah'\n", '')
       .replace(/ {8}\) : import\.meta\.env\.VITE_THEME_INK === 'on' \? \(\n {10}<ReplyAyah id=\{q\.id\} text=\{q\.text\} \/>\n/, '')
     expect(near).toBe(execFileSync('git', ['show', `${BASE}:web/src/v2/answer/Clarify.tsx`], { cwd: ROOT, encoding: 'utf8' }))
+    // anylang.css: two rules added (that list, and the report's note), nothing of it changed
+    const css = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/anylang/anylang.css'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[+-](?![+-])/.test(l))
+    expect(css.filter((l) => l.startsWith('-'))).toEqual([])
+    expect(css.filter((l) => l.includes('{'))).toEqual(['+.al-select {', '+.al-report textarea {'])
+    // WorldSettings.tsx differs by one class alone: its list drawn as the app's own, not the browser's (visible-1224)
+    expect(execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/anylang/WorldSettings.tsx'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[+-](?![+-])/.test(l)).map((l) => l.slice(1).replace(' al-select', ''))).toEqual(Array(2).fill('        <select className="v2-set-value" value={content} onChange={(e) => onSupport(e.target.value)} data-testid="anylang-support">'))
     // HadithBox.tsx differs by the rule of the incomplete hadiths alone (24 December 2026, incomplete-hadiths-140.test.ts):
     // one line replaced (the explanation open from the start for such a hadith), the rest its own component and import
     const box = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/v2/answer/HadithBox.tsx'], { cwd: ROOT, encoding: 'utf8' }).split('\n')
     expect(box.filter((l) => /^-(?!--)/.test(l))).toEqual(['-  const [explain, setExplain] = useState(false)'])
     expect(box.filter((l) => /^\+(?!\+\+)/.test(l))).toHaveLength(32)
+    // TafsirBox.tsx differs by the mark of Android's back button on its tip alone (24 December 2026, android-back-1210.test.ts)
+    const tip = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/v2/answer/TafsirBox.tsx'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[-+](?![-+]{2})/.test(l))
+    expect(tip).toHaveLength(2)
+    expect(tip[1].slice(1).replace(' data-back', '')).toBe(tip[0].slice(1))
     // erase.ts differs from the base by the occasions' keys alone, each named in its group: the server's file kept
     // (occasions-148, NOT_ERASED), and «مظهر المناسبات» with the day the Eid's gold last fell (islamic-art-1224.md, 24
     // December 2026: a setting, and a mark of this device), the evening «غدًا عيد الفطر» was said late (eid-late.ts), and «حبر»'s one
-    // kept setting (ink-foundation-140: «muslim.style.v1»)
+    // kept setting (ink-foundation-140: «muslim.style.v1»); and the last ayah read in each sura, an activity erased (the reading
+    // screen, reader-1224: in ACTIVITY_KEYS)
     const erase = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/storage/erase.ts'], { cwd: ROOT, encoding: 'utf8' })
-    expect(erase.split('\n').filter((l) => /^[+-](?![+-])/.test(l) && !/^\+\s*\/\//.test(l)).map((l) => l.replace(/, \/\/.*$/, ','))).toEqual(["+  'muslim.occasions.look.v1',", "+  'muslim.style.v1',", "+  'muslim.hijri.server.v1',", "+  'muslim.occasions.glitter.v1',", "+  'muslim.eid.late.v1',"])
+    expect(erase.split('\n').filter((l) => /^[+-](?![+-])/.test(l) && !/^\+\s*\/\//.test(l)).map((l) => l.replace(/, \/\/.*$/, ','))).toEqual(["+  'muslim.reader.places.v1',", "+  'muslim.occasions.look.v1',", "+  'muslim.style.v1',", "+  'muslim.hijri.server.v1',", "+  'muslim.occasions.glitter.v1',", "+  'muslim.eid.late.v1',"])
     // LookSettings.tsx and the Korean names changed after, by Talal's word of 16 December (talal-1216-review.md §3: four
     // looks removed, six renamed, no line under the default), in worker/test/looks-retired-talal1216.test.ts; nothing else
     const look = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/v2/home/sky/LookSettings.tsx'], { cwd: ROOT, encoding: 'utf8' })

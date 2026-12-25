@@ -129,9 +129,17 @@
   color: #1d1914;
   font-size: 0.875rem;
 }
+/* Four in a row; two by two as soon as a word is wider than its tile (quran/index-fit.ts, the phone's large text): a word
+ * is never broken into two lines. */
 .lbp .rd-shortcuts {
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 8px;
+}
+.lbp .rd-shortcuts.is-two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.lbp .rd-shortcuts:not(.is-two) .rd-shortcut {
+  overflow-wrap: normal;
 }
 .lbp .rd-shortcut {
   min-height: 90px;
@@ -289,9 +297,28 @@
 .lbp .sura-list > li + li {
   border-top: 1px solid rgba(201, 162, 74, 0.4);
 }
+/* (the name keeps its longest word whole beside its medallion; the count goes under it, at the row's end, where the two
+ * do not fit side by side: the phone's larger text; the medallion's column as in quran.css, 2.75rem) */
 .lbp .sura-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 12px;
   min-height: 56px;
   color: #1d1914;
+}
+.lbp .sura-num {
+  flex: none;
+  margin-inline-end: 0.25rem;
+}
+.lbp .sura-row-main {
+  flex: 1 1 0;
+  min-width: auto;
+  max-width: calc(100% - 2.75rem - 12px);
+  overflow-wrap: break-word;
+}
+.lbp .sura-list .sura-row > .small:last-child {
+  margin-inline-start: auto;
+  overflow-wrap: break-word;
 }
 .lbp .sura-row-name {
   font-weight: 700;

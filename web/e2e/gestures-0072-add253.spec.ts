@@ -3,6 +3,9 @@ import path from 'node:path'
 import { expect, test, type CDPSession, type Locator, type Page } from '@playwright/test'
 import { workerRoutes } from './helpers/worker-data'
 import { fromData } from './names-stub'
+import { openRow } from './helpers/reader-options'
+// The options of the text reader are the rows of «…» since its new screen (approved by Talal 24 December, reader-1224):
+// what was pressed before the first ayah is opened from there; what each sheet holds is checked as before.
 
 // Add-on 0072-add253 §1–§2 (Talal 26 November 11:03, cards-glitch-26nov.mp4): the «شارك العلم» fan and the app's
 // other swiped places. On the phone, with real touch events (CDP Input.dispatchTouchEvent, one move a frame):
@@ -604,7 +607,7 @@ const IP_HERE = fs.existsSync(path.resolve(import.meta.dirname, '../public/musha
 const MUSHAF_SEL = { moving: '[data-testid="mushaf-turn"]', id: 'section.mp', attr: 'data-page' }
 async function openMushaf(page: Page) {
   await page.goto('/quran/2?lang=ar&theme=light')
-  await page.getByTestId('open-masahif').click()
+  await openRow(page, 'masahif')
   const card = page.locator('dialog.sheet[open]').getByTestId('print-indopak')
   await card.getByTestId('download-indopak').click()
   await expect(card.getByTestId('pkg-indopak')).toHaveAttribute('data-status', 'ready', { timeout: 60_000 })

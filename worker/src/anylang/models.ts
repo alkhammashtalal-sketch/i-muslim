@@ -2,10 +2,11 @@
 // llm.json) translates, another model reviews (anylang.json reviewModel). The two families answer in two shapes:
 // DeepSeek and Gemma as chat completions (choices[0].message.content), gpt-oss as the Responses API (output[] of
 // message items with output_text parts). Both shapes are read here, and the JSON inside the reply (a ```json fence
-// allowed). Temperature 0, JSON asked for; no retry but the one Workers AI's minute limit (3021) calls for.
+// allowed). Temperature 0, JSON asked for; no retry but the one Workers AI's minute limit (3021) calls for, and the next
+// model when Workers AI says this one is gone (src/model-swap.ts). The reply names the model that answered.
 import type { ChatMessage, Usage } from '../llm'
-import { RATE_RETRY_MS } from '../llm'
 import cfg from '../config/anylang.json'
+import { isGone, modelNow, nextModel, priceOf, RATE_RETRY_MS, reviewerNow, type ModelEnv } from '../model-swap'
 
 export type ModelReply = { ok: true; raw: unknown; text: string; usage: Usage; ms: number; model: string } | { ok: false; error: string; usage: Usage; ms: number; model: string }
 
@@ -65,16 +66,19 @@ export function inputFor(model: string, messages: ChatMessage[], maxTokens: numb
 }
 
 /** One call; never throws. */
-export async function runModel(ai: Ai | AiLike, model: string, messages: ChatMessage[], maxTokens = cfg.maxTokensPart, timeoutMs = cfg.timeoutMs): Promise<ModelReply> {
+export async function runModel(env: ModelEnv & { AI: Ai | AiLike }, asked: string, messages: ChatMessage[], maxTokens = cfg.maxTokensPart, timeoutMs = cfg.timeoutMs): Promise<ModelReply> {
   const t0 = Date.now()
-  const input = inputFor(model, messages, maxTokens)
-  for (let attempt = 0; ; attempt++) {
+  let model = modelNow(env, asked)
+  // no model reviews its own words (model-swap.ts): with no other one there is no review, no call and nothing kept
+  if (asked === cfg.reviewModel && !reviewerNow(env)) return { ok: false, error: 'no_reviewer', usage: { in: 0, out: 0 }, ms: 0, model }
+  let retried = false
+  for (;;) {
     let timer: ReturnType<typeof setTimeout> | undefined
     try {
       const timeout = new Promise<never>((_, reject) => {
         timer = setTimeout(() => reject(new Error('timeout')), timeoutMs)
       })
-      const body = await Promise.race([(ai as AiLike).run(model, input), timeout])
+      const body = await Promise.race([(env.AI as AiLike).run(model, inputFor(model, messages, maxTokens)), timeout])
       const usage = replyUsage(body)
       const text = replyText(body)
       if (text === null) return { ok: false, error: 'no_content', usage, ms: Date.now() - t0, model }
@@ -83,8 +87,14 @@ export async function runModel(ai: Ai | AiLike, model: string, messages: ChatMes
       return { ok: true, raw, text, usage, ms: Date.now() - t0, model }
     } catch (e) {
       const message = e instanceof Error ? e.message : String(e)
-      if (attempt === 0 && message.includes('3021')) {
+      if (!retried && message.includes('3021')) {
+        retried = true
         await new Promise((r) => setTimeout(r, RATE_RETRY_MS))
+        continue
+      }
+      const next = isGone(message) ? nextModel(env, asked, model) : null
+      if (next) {
+        model = next
         continue
       }
       return { ok: false, error: message === 'timeout' ? 'timeout' : `ai_error: ${message.slice(0, 160)}`, usage: { in: 0, out: 0 }, ms: Date.now() - t0, model }
@@ -94,9 +104,9 @@ export async function runModel(ai: Ai | AiLike, model: string, messages: ChatMes
   }
 }
 
-/** Dollars of a call at the model's published price (anylang.json prices, with their source). */
-export function costUsd(model: string, usage: Usage): number {
-  const p = (cfg.prices as Record<string, { input: number; output: number }>)[model]
+/** Dollars of a call at the model's published price (anylang.json and limits.json, with their source; model-swap.ts). */
+export function costUsd(model: string, usage: Usage, env?: ModelEnv): number {
+  const p = priceOf(model, env)
   if (!p) return 0
   return (usage.in * p.input + usage.out * p.output) / 1_000_000
 }

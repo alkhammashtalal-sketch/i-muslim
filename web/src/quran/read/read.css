@@ -1,0 +1,426 @@
+/* The Quran reading screen in the present look (approved by Talal 24 December 11:36; ReaderParts.tsx): the ayat on the
+ * whole screen, a bar over them at the top and the player at the foot, both without a ground of their own. The reading
+ * column fades under them (a mask on it alone), so nothing has a hard edge and nothing changes colour behind the clock:
+ * the ground (.rdr-ground, App.tsx's #reading-ground) is one still paper or one still sky from edge to edge. Read with
+ * the reader, never with the first screen. Colours from the V2 tokens; the night's are time-light.css's. */
+@property --rdr-over {
+  syntax: '<length>';
+  inherits: false;
+  initial-value: 0px;
+}
+@property --rdr-under {
+  syntax: '<length>';
+  inherits: false;
+  initial-value: 0px;
+}
+
+/* ── The ground ── */
+.rdr-ground,
+.rdr-stars {
+  position: absolute;
+  inset: 0;
+  isolation: isolate;
+}
+.rdr-ground {
+  background: var(--bg);
+}
+/* the sky's own colour at once, before its layers are read, for the text on it is the paper's */
+.rdr-ground[data-light='night'] {
+  background: #0f1f45;
+}
+/* faint, for they are behind the ayat */
+.rdr-stars {
+  opacity: 0.3;
+}
+
+/* ── The reading column ── */
+.scroll.is-reading {
+  padding: 8px 20px 24px;
+}
+/* while the sura is drawn (useReader.ts sets data-bars): the room under each bar, and what fades there */
+.scroll.is-reading[data-bars] {
+  --rdr-foot-gap: 14px;
+  --rdr-over: var(--rdr-bar, 57px);
+  --rdr-under: calc(var(--rdr-foot, 0px) + var(--rdr-foot-gap));
+  padding-top: calc(var(--rdr-bar, 57px) + 14px);
+  padding-bottom: calc(var(--rdr-foot, 0px) + var(--rdr-foot-gap) + 32px);
+  scroll-padding-top: calc(var(--rdr-bar, 57px) + 18px);
+  scroll-padding-bottom: calc(var(--rdr-foot, 0px) + var(--rdr-foot-gap) + 32px);
+  /* the first px under the bar's line (or under the clock, with the bars away) are clear, so no half letter touches it;
+   * whole from the 14 px where the sura's head begins */
+  -webkit-mask-image: linear-gradient(to bottom, transparent calc(var(--rdr-over) + 4px), #000 calc(var(--rdr-over) + 14px), #000 calc(100% - var(--rdr-under) - 28px), transparent calc(100% - var(--rdr-under)));
+  mask-image: linear-gradient(to bottom, transparent calc(var(--rdr-over) + 4px), #000 calc(var(--rdr-over) + 14px), #000 calc(100% - var(--rdr-under) - 28px), transparent calc(100% - var(--rdr-under)));
+  transition:
+    --rdr-over 0.18s ease,
+    --rdr-under 0.18s ease;
+}
+.scroll.is-reading[data-bars='off'] {
+  --rdr-over: 0px;
+  --rdr-under: 0px;
+  scroll-padding-top: 20px;
+}
+@supports (padding: max(1px, 2px)) {
+  .scroll.is-reading[data-bars] {
+    --rdr-foot-gap: max(-6px, calc(14px - env(safe-area-inset-bottom, 0px)));
+  }
+}
+/* the sura's ornamented head keeps its width, the ayat stand a little further in, as on the board */
+.is-reading .sura-head {
+  width: auto;
+  margin-inline: -10px;
+}
+/* every colour of the page in one place for each light: by day the small lines a shade deeper where the time's light
+ * warms the paper most (time-light.css), by night the text in the paper's colour over the lapis. The lights listed, not
+ * :is(): an old WebView that cannot read it would keep dark words on the night's ground */
+.is-reading .sura[data-light='fajr'],
+.is-reading .sura[data-light='morning'],
+.is-reading .sura[data-light='asr'],
+.is-reading .sura[data-light='maghrib'],
+.is-reading .reader-state[data-light='fajr'],
+.is-reading .reader-state[data-light='morning'],
+.is-reading .reader-state[data-light='asr'],
+.is-reading .reader-state[data-light='maghrib'],
+.rdr-top[data-light='fajr'],
+.rdr-top[data-light='morning'],
+.rdr-top[data-light='asr'],
+.rdr-top[data-light='maghrib'] {
+  --gold-dark: #5a4213;
+  --muted: #4e4336;
+}
+.is-reading .sura[data-light='night'],
+.is-reading .reader-state[data-light='night'],
+.rdr-top[data-light='night'],
+.rdr-foot[data-light='night'] {
+  --text: #f3ead6;
+  --muted: #c9cfe0;
+  --gold: #e2c27c;
+  --gold-dark: #e2c27c;
+  --gold-line: #e2c27c;
+  --primary: #e2c27c;
+  --on-primary: #0f1f45;
+  --azure: #bcd0f7;
+  --border: rgba(226, 194, 124, 0.38);
+  --hairline: rgba(226, 194, 124, 0.38);
+  --card: rgba(6, 16, 46, 0.5);
+  --soft-box: rgba(6, 16, 46, 0.5);
+  --tint-gold: rgba(226, 194, 124, 0.14);
+  --focus: #e2c27c;
+  /* the ornament's outer rays and rules, dark on the paper, in gold on the sky */
+  --o-tig: #c9a24a;
+  --o-rule: #c9a24a;
+  color: var(--text);
+}
+/* what has its own light ground keeps its dark ink: the ayah's marker and the sura's name in its cartouche */
+.is-reading .sura[data-light='night'] .mkp-n,
+.is-reading .sura[data-light='night'] .sura-head {
+  color: #1e3a6b;
+  --azure: #1e3a6b;
+}
+/* the lines of the text's source and the recitation's, at the text's end */
+.reading-sources {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+}
+.reading-sources > p {
+  margin: 0;
+}
+
+/* ── The two bars ── */
+.rdr-top {
+  position: absolute;
+  inset: 0 0 auto;
+  display: grid;
+  /* the name in the middle, and never under the buttons where the screen is narrow */
+  grid-template-columns: minmax(44px, 1fr) auto minmax(96px, 1fr);
+  grid-template-rows: minmax(48px, auto);
+  align-items: center;
+  column-gap: 8px;
+  min-height: 57px;
+  padding: 4px 10px;
+  border-bottom: 1px solid var(--rdr-line, rgba(167, 127, 51, 0.28));
+  transition:
+    transform 0.18s ease,
+    opacity 0.18s ease;
+}
+.rdr-top > .rdr-btn {
+  justify-self: start;
+}
+.rdr-acts {
+  justify-self: end;
+  display: flex;
+  gap: 8px;
+}
+.rdr-btn {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: var(--text);
+  cursor: pointer;
+}
+.rdr-btn:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.rdr-title {
+  min-width: 0;
+  text-align: center;
+}
+/* the app's line of «no connection» (app.css), from edge to edge at the bar's foot */
+.rdr-top > .banner {
+  grid-column: 1 / -1;
+  margin: 4px -10px -4px;
+  border-bottom: 0;
+  color: #ffffff;
+}
+.rdr-title h1 {
+  margin: 0;
+  font-family: var(--font-text);
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.3;
+  color: var(--azure);
+}
+.rdr-title h1.is-num {
+  font-family: inherit;
+  font-size: 1.0625rem;
+}
+.rdr-title p {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  column-gap: 7px;
+  margin: 0;
+  min-height: 1.3em;
+  font-size: 0.8125rem;
+  line-height: 1.3;
+  color: var(--muted);
+}
+.rdr-dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--gold);
+}
+.rdr-foot {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 14px;
+  bottom: max(-6px, calc(14px - env(safe-area-inset-bottom, 0px)));
+  padding-inline: 14px;
+  container: rdr-foot / inline-size;
+  transition:
+    transform 0.18s ease,
+    opacity 0.18s ease;
+}
+.rdr-pill {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 60px;
+  padding: 7px;
+  border: 1px solid rgba(167, 127, 51, 0.3);
+  border-radius: 30px;
+  background: #fffdf8;
+  box-shadow: 0 6px 18px rgba(40, 30, 15, 0.1);
+}
+.rdr-foot[data-light='night'] .rdr-pill {
+  border-color: rgba(226, 194, 124, 0.3);
+  background: #15275a;
+  box-shadow: 0 6px 18px rgba(3, 8, 28, 0.35);
+}
+.rdr-play {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #1e3a6b;
+  color: #ffffff;
+  cursor: pointer;
+}
+.rdr-foot[data-light='night'] .rdr-play {
+  background: #f3ead6;
+  color: #0f1f45;
+}
+.rdr-play:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.rdr-who {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-inline: 2px;
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+.rdr-who b {
+  font-size: 0.90625rem;
+  font-weight: 500;
+  line-height: 1.35;
+  color: var(--text);
+}
+.rdr-who .listen-now {
+  font-size: 0.8125rem;
+  line-height: 1.35;
+  color: var(--muted);
+}
+/* Where the reciter's name has no room beside the buttons, it stands over them, each word whole: on the narrowest phones
+ * while it plays (the stop beside the pause), and wherever the text is large. The room is the buttons with their gaps, and
+ * the longest word of a name (6.5rem, which grows with the text; the media query for a web view with no containers). */
+@media (max-width: 359px) {
+  .rdr-pill.is-on {
+    flex-wrap: wrap;
+    justify-content: center;
+    border-radius: 26px;
+  }
+  .rdr-pill.is-on .rdr-who {
+    order: -1;
+    flex: 1 0 100%;
+    padding: 4px 6px 0;
+    text-align: center;
+  }
+}
+/* stylelint-disable-next-line plugin/no-unsupported-browser-features -- where it is not read (WebView 74, Safari 15) the
+   narrowest phones have the rule above, and at a large text the name stays beside the buttons and wraps: never cut */
+@container rdr-foot (max-width: calc(227px + 6.5rem)) {
+  .rdr-pill.is-on {
+    flex-wrap: wrap;
+    justify-content: center;
+    border-radius: 26px;
+  }
+  .rdr-pill.is-on .rdr-who {
+    order: -1;
+    flex: 1 0 100%;
+    padding: 4px 6px 0;
+    text-align: center;
+  }
+}
+/* stylelint-disable-next-line plugin/no-unsupported-browser-features -- where it is not read, as above */
+@container rdr-foot (max-width: calc(176px + 6.5rem)) {
+  .rdr-pill {
+    flex-wrap: wrap;
+    justify-content: center;
+    border-radius: 26px;
+  }
+  .rdr-pill .rdr-who {
+    order: -1;
+    flex: 1 0 100%;
+    padding: 4px 6px 0;
+    text-align: center;
+  }
+}
+/* Away while the page is read down: moved off, still there for the keyboard and a screen reader (their focus brings
+ * them back). With «reduce motion» they are simply gone and back. */
+.rdr-top.is-hidden {
+  transform: translateY(calc(-100% - env(safe-area-inset-top, 0px) - 2px));
+  opacity: 0;
+  pointer-events: none;
+}
+.rdr-foot.is-hidden {
+  transform: translateY(calc(100% + 60px));
+  opacity: 0;
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .rdr-top,
+  .rdr-foot,
+  .scroll.is-reading[data-bars] {
+    transition: none;
+  }
+  .rdr-top.is-hidden,
+  .rdr-foot.is-hidden {
+    transform: none;
+  }
+}
+
+/* ── The options' sheet: rows, one hairline between two, no box in the sheet ── */
+.rdr-rows {
+  display: flex;
+  flex-direction: column;
+}
+.rdr-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  width: 100%;
+  min-height: 56px;
+  padding: 8px 0;
+  border: 0;
+  border-bottom: 1px solid var(--border);
+  background: none;
+  color: var(--text);
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+div.rdr-row {
+  cursor: default;
+}
+.rdr-row:last-child {
+  border-bottom: 0;
+}
+/* as tall as its row, so a row with a switch has its words centred in it on their own (ReaderParts.tsx READ_INK) */
+.rdr-row-main {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 2px;
+  min-width: 0;
+}
+.rdr-row-label {
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+.rdr-row-sub {
+  font-size: 0.8125rem;
+  line-height: 1.4;
+  color: var(--muted);
+}
+.rdr-row-value {
+  min-width: 0;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  color: var(--muted);
+  text-align: end;
+}
+.rdr-row-own {
+  flex: 0 1 auto;
+  min-width: 0;
+  text-align: end;
+}
+.rdr-row-check {
+  flex: none;
+  min-width: 1.2em;
+  font-size: 1.125rem;
+  color: var(--azure);
+  text-align: center;
+}
+.rdr-about {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.rdr-about > p {
+  margin: 0;
+  text-align: start;
+}

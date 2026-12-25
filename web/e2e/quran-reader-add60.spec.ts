@@ -6,6 +6,9 @@ import { ALL_RECITERS } from './helpers/all-reciters'
 import { DISPLAY } from '../src/v2/reading/display-strings'
 import { fakeRecitation } from './helpers/fake-recitation'
 import { check } from './fit-check'
+import { openRow } from './helpers/reader-options'
+// The options of the text reader are the rows of «…» since its new screen (approved by Talal 24 December, reader-1224):
+// what was pressed before the first ayah is opened from there; what each sheet holds is checked as before.
 
 // Add-on 0072-add60, agent (ب): §5 «الخط والحجم» in the reader, §6 the larger list of reciters, its search, the star,
 // and «من سورة … إلى سورة …». Runs on a plain web build (vite build + vite preview): the reader's API is answered
@@ -61,7 +64,7 @@ test('§5 the Quranic text larger, Amiri Quran, Western digits; saved, and the t
   const text = await page.locator('.mushaf-text').innerText()
   const before = parseFloat(await px(page, '.mushaf-text'))
   if (SHOTS) await page.screenshot({ path: path.join(SHOTS, 'sura-before-ar.png') })
-  await page.getByTestId('open-display').click()
+  await openRow(page, 'display')
   const sheet = page.locator('dialog.sheet[open]')
   await expect(sheet.getByTestId('reader-display')).toBeVisible()
   await expect(sheet.getByTestId('display-preview')).toBeVisible()
@@ -83,7 +86,7 @@ test('§5 the Quranic text larger, Amiri Quran, Western digits; saved, and the t
   await expect(page.locator('#a-2 .mkp-n')).toHaveText('2')
   await expect.poll(async () => parseFloat(await px(page, '.mushaf-text')) / before).toBeCloseTo(1.3, 2)
   // Reset: back as it was.
-  await page.getByTestId('open-display').click()
+  await openRow(page, 'display')
   await page.locator('dialog.sheet[open]').getByTestId('display-reset').click()
   await page.keyboard.press('Escape')
   await expect(page.locator('#a-2 .mkp-n')).toHaveText('٢')
@@ -142,7 +145,7 @@ test('§6 the reciters: the larger list, the search, the star first in the playe
   if (SHOTS) await page.screenshot({ path: path.join(SHOTS, 'reciters-ar.png') })
   // The player's list on the sura page: the favourite first, and a search.
   await page.goto('/quran/1?lang=ar')
-  await page.locator('.listen-bar .listen-reciter').click()
+  await openRow(page, 'reciter')
   const picker = page.locator('dialog.sheet[open]', { has: page.locator('.np-picker') })
   await expect(picker.locator('.np-pick').first()).toContainText(last.name.ar)
   await picker.locator('#np-reciter-q').fill(config.reciters[1].name.ar)
@@ -199,7 +202,7 @@ for (const lang of ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'])
     const screens: { name: string; url: string; open?: () => Promise<unknown> }[] = [
       { name: 'library', url: '/quran' },
       { name: 'display', url: '/quran/display' },
-      { name: 'sheet', url: '/quran/1', open: () => page.getByTestId('open-display').click() },
+      { name: 'sheet', url: '/quran/1', open: () => openRow(page, 'display') },
       { name: 'reciters', url: '/quran/reciters', open: () => page.getByTestId('range-open').click() },
     ]
     for (const s of screens)

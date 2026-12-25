@@ -45,6 +45,25 @@ html[data-polish='g1'] .polish-fade.on-paper {
 html[data-polish='g1'] .polish-fade.on-paper.no-rails {
   background: #f1e6cc url('/art/paper3x.webp') 0 0 / 320px;
 }
+/* on a premium page: that page's own ground (start.ts layGround; its paper and its night sky in premium-empty.css), as
+ * tall as the page and standing on its foot, faded in by the same mask */
+html[data-polish='g1'] .polish-ground {
+  display: none;
+}
+html[data-polish='g1'] .polish-fade.on-pe {
+  overflow: hidden;
+  background: none;
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 44px);
+  mask-image: linear-gradient(to bottom, transparent, #000 44px);
+}
+html[data-polish='g1'] .polish-fade.on-pe .polish-ground {
+  display: block;
+  position: absolute;
+  isolation: isolate;
+  bottom: 0;
+  height: 100vh;
+  height: 100dvh;
+}
 html[data-polish='g1'] .polish-fade.is-hidden {
   opacity: 0;
 }

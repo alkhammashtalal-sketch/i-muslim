@@ -34,6 +34,13 @@
 .pe[data-light='night'] {
   background: #0f1f45 url('/art/lapis3x.webp') center top / 384px;
 }
+/* the same ground under the floating bar (polish/start.ts layGround): the two rules above, on a box of the page's size */
+.polish-ground {
+  background: #f3e9d2 url('./art/paper2.webp') 0 0 / 360px;
+}
+.polish-ground[data-light='night'] {
+  background: #0f1f45 url('/art/sky-lapis.png') center top / cover no-repeat;
+}
 
 /* ── The head: polish/header/painted-header.css; the pill and the tag on its bar ── */
 .pe-pill,
@@ -131,6 +138,18 @@
   line-height: 1.5;
   color: #1e3a6b;
   text-align: center;
+}
+/* Words taller than its clear window (a name on two lines, the phone's larger text; whole-words.ts fitCart): the same
+ * piece in nine slices, its bands as thick as at its usual height and its ends as wide, only its middle taller, so no
+ * line of the words lies on the pattern. */
+.pe-cart.is-tall {
+  padding-top: 17px;
+  padding-bottom: 17px;
+  background: none;
+  border-image: url('./art/cartouche.png') 54 200 fill / 15.6px 20% / 0 stretch;
+}
+.pe[data-light='night'] .pe-cart.is-tall {
+  background: linear-gradient(#f6eedb, #f6eedb) center / 74% calc(100% - 24px) no-repeat;
 }
 .pe-sub {
   margin: -8px 0 14px;
@@ -325,6 +344,7 @@
   mix-blend-mode: normal;
 }
 .pe-cnt {
+  white-space: nowrap;
   font-size: 0.8125rem;
   font-weight: 500;
   color: var(--pe-muted);

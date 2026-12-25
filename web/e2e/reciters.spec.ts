@@ -6,6 +6,9 @@ import { fakeRecitation } from './helpers/fake-recitation'
 import { noTip } from './helpers/no-tip'
 import { textView } from './helpers/text-view'
 import { openSettings } from './helpers/look'
+import { closeSheet, openCredit, openRow } from './helpers/reader-options'
+// The options of the text reader are the rows of «…» since its new screen (approved by Talal 24 December, reader-1224):
+// what was pressed before the first ayah is opened from there; what each sheet holds is checked as before.
 
 // Several reciters by name (command 20). Nothing real is fetched from mp3quran: fake-recitation.ts answers every
 // request with a local silent file, so the reciter's server in each request shows whose recording was asked for.
@@ -21,29 +24,32 @@ test.beforeEach(async ({ page }) => {
 const [first, second] = config.reciters
 const folder = (server: string) => new URL(server).pathname
 
-test('the Mushaf: «تغيير القارئ» under «استمع» (reply 0047 §4), changed while reciting from the same ayah, kept on the device', async ({ page }) => {
+test('the Mushaf: «القارئ» in «…» (reader-1224; under «استمع» since reply 0047 §4), changed while reciting from the same ayah, kept on the device', async ({ page }) => {
   const mp3 = await fakeRecitation(page, { timing: () => Array.from({ length: 7 }, (_, i): [number, number, number] => [i + 1, 300 + i * 900, 1200 + i * 900]) })
   await page.goto('/quran/1?lang=ar')
-  await expect(page.locator('.listen-bar .listen-credit a')).toHaveText(`التلاوة بصوت ${first.name.ar} · موقع إم بي ثري قرآن`)
+  await expect(await openCredit(page)).toHaveText(`التلاوة بصوت ${first.name.ar} · موقع إم بي ثري قرآن`)
+  await closeSheet(page)
   await page.locator('.listen-bar .listen-main').click()
   await expect(page.locator('#a-2.is-reciting')).toBeVisible({ timeout: 10_000 })
   expect(mp3.some((u) => u.includes(folder(first.server)))).toBe(true)
 
-  await page.locator('.listen-bar .listen-reciter').click()
+  await openRow(page, 'reciter')
   const picker = page.locator('dialog.sheet[open]', { has: page.locator('.np-picker') })
   await expect(picker.locator('.np-pick')).toHaveCount(ALL_RECITERS.length)
   await expect(picker.locator('.np-pick[aria-pressed="true"]')).toContainText(first.name.ar)
   await picker.locator('.np-pick', { hasText: second.name.ar }).click()
   await expect(picker).toHaveCount(0)
-  await expect(page.locator('.listen-bar .listen-credit a')).toHaveText(`التلاوة بصوت ${second.name.ar} · موقع إم بي ثري قرآن`)
+  await expect(page.locator('.listen-bar .rdr-who b')).toHaveText(second.name.ar)
+  await expect(await openCredit(page)).toHaveText(`التلاوة بصوت ${second.name.ar} · موقع إم بي ثري قرآن`)
+  await closeSheet(page)
   await expect.poll(() => mp3.some((u) => u.includes(`${folder(second.server)}001.mp3`))).toBe(true)
   // It goes on (from the ayah that was being recited, not from the start of the sura).
-  await expect(page.locator('.listen-bar .listen-main')).toHaveText('إيقاف مؤقت')
+  await expect(page.locator('.listen-bar .listen-main')).toHaveAccessibleName('إيقاف مؤقت')
   await expect(page.locator('#a-1.is-reciting')).toHaveCount(0)
   await page.locator('.listen-bar .listen-stop').click()
 
   await page.reload()
-  await page.locator('.listen-bar .listen-reciter').click()
+  await openRow(page, 'reciter')
   await expect(page.locator('dialog.sheet[open] .np-pick[aria-pressed="true"]')).toContainText(second.name.ar)
 })
 
@@ -72,8 +78,9 @@ test('the name in the ayah sheet, the answer card and the settings; English name
   await listen.click()
 
   await page.goto('/quran/1?lang=en')
-  await expect(page.locator('.listen-bar .listen-credit a')).toHaveText(`Recited by ${first.name.en} · mp3quran.net`)
-  await page.locator('.listen-bar .listen-reciter').click()
+  await expect(await openCredit(page)).toHaveText(`Recited by ${first.name.en} · mp3quran.net`)
+  await closeSheet(page)
+  await openRow(page, 'reciter')
   await expect(page.locator('dialog.sheet[open] .np-pick').first()).toContainText(first.name.en!)
   await page.keyboard.press('Escape')
 

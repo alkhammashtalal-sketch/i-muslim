@@ -108,6 +108,10 @@ describe('the gate’s two runs (web/scripts/gate-specs.mjs)', () => {
     const part = [...run('data-part', 'store'), ...run('data-part', 'premium')]
     expect(part).toEqual(expect.arrayContaining(['e2e/home-top-talal1216.spec.ts', 'e2e/adhkar-merge-1.3.spec.ts', 'e2e/decisions-1.3.spec.ts', 'e2e/v2-0072-nav-prev.spec.ts']))
     expect(part).not.toContain('e2e/update-prompt-ink-144.spec.ts')
+    // the native build's own (its copy of the texts, its CSP), the Complex's words, and the ink (the Mac's font engine):
+    // left to the Mac, so named
+    for (const f of ['qf-compliance-140', 'v2-0072-reminders', 'v2-0072-welcome-persist', 'welcome-cloud-csp-140', 'a11y-1.3', 'rules8-1224', 'ramadan-screens-1224', 'ask-286', 'qa134-ink']) expect(part, f).toContain(`e2e/${f}.spec.ts`)
+    for (const f of all) if (/process\.platform (?:===|!==) 'linux'/.test(read(`web/${f}`))) expect(part, f).toContain(f)
     expect(part.filter((f) => [...data.store, ...data.premium].includes(f))).toEqual([])
   })
   it('the specs asked for by name alone, and a name that is no spec refused, never the whole list in its place', () => {
@@ -130,6 +134,12 @@ describe('the gate’s two runs (web/scripts/gate-specs.mjs)', () => {
     expect(gate).toMatch(/POLISH_G1=1 ADHKAR_FOCUS=1/)
     // an empty list is never given to Playwright, which would run every file
     expect(gate.match(/if \[ -z "\$(?:DEVS|PREV)" \]; then .*exit 0; fi/g)).toHaveLength(2)
+  })
+  it('a run of the units alone says so in the list, never to be read as the whole gate, and every other run keeps its jobs', () => {
+    const gate = read('.github/workflows/gate-web.yml')
+    expect(gate).toContain("run-name: \"${{ inputs.only == 'units' && 'units only' || inputs.only && format('named specs only, {0}', inputs.only) || '' }}\"")
+    const ifOf = (job: string) => gate.match(new RegExp(`\\n  ${job}:\\n    if: \\$\\{\\{ (.*) \\}\\}\\n`))?.[1]
+    expect([ifOf('cards'), ifOf('units'), ifOf('playwright')]).toEqual(['!inputs.only', "!inputs.only || inputs.only == 'units'", "inputs.only != 'units'"])
   })
 })
 
