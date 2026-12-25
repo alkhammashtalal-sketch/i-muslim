@@ -116,6 +116,9 @@
   line-height: 1.5;
   overflow-wrap: normal;
   text-align: center;
+  /* small, at a larger text: its letters in the middle of the room under the bar (fitTitle; 0 at the usual text) */
+  position: relative;
+  top: calc(var(--ph-ti, 0px) * var(--ph-k, 0));
   color: #fbf0d2;
   text-shadow:
     0 2px 6px rgba(5, 12, 35, 0.75),

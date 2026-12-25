@@ -1102,7 +1102,12 @@
   justify-content: center;
   gap: 8px;
 }
+/* no wider than the page at the phone's larger text: a long name on two lines in its chip */
 .gp-chip {
+  flex: 0 1 auto;
+  max-width: 100%;
+  padding-top: 4px;
+  padding-bottom: 4px;
   white-space: normal;
   text-align: center;
 }

@@ -3,7 +3,8 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
-import { leastOf, linesOf, sizeFor } from '../../web/src/v2/whole-words'
+import { hintSize } from '../../web/src/v2/fit-hint'
+import { leastOf, linesOf, sizeFor, wordsOf } from '../../web/src/v2/whole-words'
 
 const SRC = path.resolve(import.meta.dirname, '../../web/src')
 const read = (p: string) => fs.readFileSync(path.join(SRC, p), 'utf8')
@@ -18,6 +19,33 @@ describe('on how many lines a word stands', () => {
     expect(linesOf([box(100), box(126)])).toBe(2)
     expect(linesOf([box(100), box(200, 40, 0)])).toBe(1)
     expect(linesOf([])).toBe(0)
+  })
+})
+
+describe('what must stand on one line', () => {
+  const words = (s: string) => wordsOf(s).map((w) => w.word)
+  it('a word with the marks that stand against it, so no line begins with its comma nor ends with its opening quote', () => {
+    expect(words('Kompassabweichung, automatisch')).toEqual(['Kompassabweichung,', 'automatisch'])
+    expect(words('«صحيح» (العصر).')).toEqual(['«صحيح»', '(العصر).'])
+    expect(words('Gebetszeiten — Dezember')).toEqual(['Gebetszeiten', 'Dezember'])
+    expect(wordsOf('· im Umkreis')[0]).toEqual({ at: 2, word: 'im' })
+  })
+  it('not one letter alone, nor a script written without spaces', () => {
+    expect(words('a 1 13')).toEqual(['13'])
+    expect(words('تذكير 清真寺 ละหมาด')).toEqual(['تذكير'])
+  })
+})
+
+describe('a field’s hint', () => {
+  it('as it is where it fits; else the largest quarter of a pixel that does; never under 11', () => {
+    expect(hintSize(30, 200, 200)).toBe(0)
+    expect(hintSize(30, 300, 200)).toBe(20)
+    expect((301 * hintSize(30, 301, 200)) / 30).toBeLessThanOrEqual(200)
+    expect(hintSize(15, 400, 100)).toBe(11)
+  })
+  it('the two fields’ style sheets read what it sets', () => {
+    expect(read('quran/quran-ink.css')).toMatch(/\.reader-search input::placeholder \{\s*font-size: var\(--hint, 1em\);\s*line-height: var\(--hint-line, inherit\);/)
+    expect(read('v2/polish/empty/premium-empty.css')).toMatch(/\.pe input\[style\*='--hint'\]::placeholder,\s*\.pe textarea\[style\*='--hint'\]::placeholder \{\s*font-size: var\(--hint\);\s*line-height: var\(--hint-line\);/)
   })
 })
 
@@ -52,7 +80,24 @@ describe('every premium frame keeps its words whole', () => {
     walk('.')
     expect(own.sort()).toEqual(['v2/polish/ask/AskPremium.tsx', 'v2/polish/empty/PremiumPage.tsx', 'v2/polish/qibla/QiblaPremium.tsx'])
   })
-  it('at the usual text nothing is measured but the cartouche and the header’s bar', () => {
-    expect(read('v2/whole-words.ts')).toContain('if (scale > 1.02) fit(root, scale, own, kinds)')
+  it('at the usual text the tiles, the plank, the columns and the saying keep the sizes they had', () => {
+    // each `max(<usual>, …rem …)` is its usual figure at 16 px, and grows from there
+    const at = (css: string, rem: number) => {
+      const m = css.match(/^max\((\d+)px, calc\(([\d.]+)rem ([+-]) ([\d.]+)px\)\)$/)!
+      return Math.max(+m[1], +m[2] * rem + (m[3] === '+' ? 1 : -1) * +m[4])
+    }
+    for (const [file, css, usual, twice] of [
+      ['library/premium/library-premium.css', 'max(24px, calc(1.21875rem + 4.5px))', 24, 43.5],
+      ['v2/polish/times/times-premium.css', 'max(3px, calc(0.5rem - 5px))', 3, 11],
+      ['v2/polish/empty/premium-empty.css', 'max(10px, calc(1rem - 6px))', 10, 26],
+    ] as const) {
+      expect(read(file), file).toContain(css)
+      expect(at(css, 16), css).toBe(usual)
+      expect(at(css, 32), css).toBe(twice)
+    }
+    expect(read('v2/polish/times/times-premium.css')).toContain('font-size: min(1.1875rem, 26px);')
+  })
+  it('at the usual text nothing is measured but the cartouche, the header’s bar and the hints', () => {
+    expect(read('v2/whole-words.ts')).toContain('if (scale > 1.02) fit(root, scale, own, kinds, cut)')
   })
 })

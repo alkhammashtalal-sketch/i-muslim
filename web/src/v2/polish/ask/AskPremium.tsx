@@ -247,7 +247,8 @@ function OfflineExtras() {
 }
 
 /** welcomeTitle on one line (19:15): the largest size up to Amiri 27 that fits, down to 15 px; a longer title (a language
- *  whose words run longer than the screen at 15 px) wraps, balanced. */
+ *  whose words run longer than the screen at 15 px) wraps, balanced. At a larger text of the phone the 15 grows with it, so
+ *  the title is never smaller than the lines under it. */
 function useOneLine() {
   const ref = useRef<HTMLHeadingElement>(null)
   useLayoutEffect(() => {
@@ -257,7 +258,7 @@ function useOneLine() {
       el.style.removeProperty('font-size')
       el.classList.remove('is-wrap')
       const max = parseFloat(getComputedStyle(el).fontSize) || 27
-      const min = Math.min(max, 15)
+      const min = Math.min(max, 15 * Math.max(1, (parseFloat(getComputedStyle(document.documentElement).fontSize) || 16) / 16))
       let size = max
       while (el.scrollWidth > el.clientWidth + 0.5 && size > min) {
         size -= 0.5
