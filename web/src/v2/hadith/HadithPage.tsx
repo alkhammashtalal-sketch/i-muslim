@@ -8,6 +8,7 @@ import { hadithPath, navigate } from '../../quran/route'
 import { webOrigin } from '../../api/base'
 import { getHadith, getQuiz, getSameTopic, hadithShareText, isWeak, knownToday, NotFound, quizLang, splitIntro, type Hadith, type HadithBrief, type HadithPair, type QuizQuestion } from './api'
 import { DorarGrade } from './DorarGrade'
+import { adab } from './adab'
 import { GradeBadge } from './GradeBadge'
 import { trSource, withMethod2 } from '../daily/tr-source'
 import { loadMethod2, useMethod2 } from '../method2/m2-load'
@@ -326,11 +327,11 @@ export function HadithPage({ id }: { id: string }) {
     <div className={`hd-frame${weak ? ' is-weak' : ''}`} style={import.meta.env.VITE_ART_KIT === 'on' && !weak ? UNBOXED : undefined}>
       {split.intro && (
         <p className="hd-intro" lang="ar" dir="rtl">
-          {split.intro}
+          {adab(split.intro)}
         </p>
       )}
       <p className="hd-text" lang="ar" dir="rtl" data-hadith={ar.id}>
-        {split.body}
+        {adab(split.body)}
       </p>
     </div>
   )
@@ -438,7 +439,7 @@ export function HadithPage({ id }: { id: string }) {
                 <li key={x.id} data-understood={x.understood ? '' : undefined}>
                   <a href={hadithPath(x.id)} onClick={(e) => (e.preventDefault(), navigate(hadithPath(x.id)))}>
                     <span className="hd-same-text" lang="ar" dir="rtl">
-                      {x.text}
+                      {adab(x.text)}
                     </span>
                     {x.tr?.text && content !== 'ar' && (
                       <span className="hd-same-tr" lang={x.tr.lang} dir={contentDir(x.tr.lang)}>

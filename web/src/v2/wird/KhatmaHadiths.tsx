@@ -8,6 +8,7 @@
 import { useI18n } from '../../i18n'
 import { num } from '../daily/format'
 import { IcCheckBadge } from '../daily/icons'
+import { adab } from '../hadith/adab'
 import { PENDING } from './pending'
 import { WIRD_PLAN } from './strings-plan'
 import { countSepOf } from '../../i18n/digits'
@@ -22,7 +23,7 @@ export function KhatmaHadiths() {
       {PENDING.khatma.map((h) => (
         <figure key={h.source} className="dt-hadith" data-source={h.source}>
           <blockquote className="dt-hadith-text" lang="ar" dir="rtl">
-            {h.text}
+            {adab(h.text)}
           </blockquote>
           <figcaption className="dt-hadith-meta">
             <span className="dt-grade" lang="ar" dir="rtl">
@@ -44,7 +45,7 @@ export function KhatmaHadiths() {
         <figure className="dt-hadith wd-ibn-rajab" data-testid="khatma-ibn-rajab">
           <figcaption className="dt-row-sub">{P.ibnRajabTimes}</figcaption>
           <blockquote className="dt-hadith-text" lang="ar" dir="rtl">
-            {r.text}
+            {adab(r.text)}
           </blockquote>
           <a className="dt-source" href={r.url} target="_blank" rel="noopener noreferrer">
             <span className="dt-source-text" lang="ar" dir="rtl">

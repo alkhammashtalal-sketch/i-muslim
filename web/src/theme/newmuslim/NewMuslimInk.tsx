@@ -41,6 +41,7 @@ import { showLookToast } from '../../v2/home/sky/look-toast'
 import { SKY_TEXT } from '../../v2/home/sky/strings'
 import { focusAskSoon } from '../../v2/home/focus-ask'
 import { contentDir } from '../../v2/lang/served'
+import { adab } from '../../v2/hadith/adab'
 import { InkBell, InkBook, InkButton, InkChevron, InkChip, InkChips, InkFrame, InkHeadpiece, InkLink, InkList, InkNum, InkOut, InkPage, InkPrivacy, InkRow, InkSection, InkSub, InkSwitch, InkTick } from '../kit'
 import { NM_FRAMES } from './frames'
 import { HafsAyah } from './HafsAyah'
@@ -492,7 +493,7 @@ export function StepText({ id, lang, tr }: { id: string; lang: Lang; tr: LangTex
     <figure className="ni-text" data-text={id}>
       <InkFrame>
         <blockquote className="ni-hadith" lang="ar" dir="rtl" data-testid="nm-hadith">
-          {h.text}
+          {adab(h.text)}
         </blockquote>
       </InkFrame>
       <figcaption className="ni-ref">
@@ -583,7 +584,7 @@ function StepInk({ step, lang }: { step: NmStep; lang: Lang }) {
           </span>
         </div>
         <Ours lang={lang}>
-          <p className="ni-body">{withPbuh(step.body[lang] ?? step.body.en)}</p>
+          <p className="ni-body">{adab(step.body[lang] ?? step.body.en, withPbuh)}</p>
         </Ours>
         <section aria-labelledby="nm-texts-h">
           <InkSection id="nm-texts-h">{S.texts}</InkSection>

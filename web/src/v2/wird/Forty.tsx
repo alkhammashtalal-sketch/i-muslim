@@ -15,6 +15,7 @@ import { Screen } from '../daily/Screen'
 import { InStyle } from '../in-style'
 import { fill, num } from '../daily/format'
 import { IcCheckBadge } from '../daily/icons'
+import { adab } from '../hadith/adab'
 import { addHadith, inReview, isDue, rateHadith, useFortyCards } from './forty-store'
 import { loadForty, trFor, type FortyItem } from './hadiths'
 import { PENDING } from './pending'
@@ -44,7 +45,7 @@ function Item({ h, book }: { h: FortyItem; book: FortyFile | null }) {
     <li className="wd-forty-item" data-hadith={h.id} data-part={h.part}>
       <button type="button" className="wd-forty-head" aria-expanded={open} onClick={() => setOpen(!open)}>
         <span className="wd-forty-title" lang="ar" dir="rtl">
-          {h.title}
+          {adab(h.title)}
         </span>
         {t?.tr.title && (
           <span className="dt-row-sub" lang={t.lang} dir={contentDir(t.lang)}>
@@ -73,7 +74,7 @@ function Item({ h, book }: { h: FortyItem; book: FortyFile | null }) {
       {open && (
         <div className="wd-forty-body">
           <blockquote className={`dt-hadith-text wd-hadith-text${hidden ? ' is-hidden' : ''}`} lang="ar" dir="rtl" aria-hidden={hidden}>
-            {h.text}
+            {adab(h.text)}
           </blockquote>
           {/* add-on 0072-add178 §2: the same hadith in the reader's language from IslamHouse's book, under the Arabic */}
           {!hidden && <FortyMeaning file={book} id={h.id} />}
@@ -103,7 +104,7 @@ function Item({ h, book }: { h: FortyItem; book: FortyFile | null }) {
             <figure className="dt-hadith wd-ibn-rajab" data-testid="forty-ibn-rajab">
               <figcaption className="dt-row-sub">{P.ibnRajab41}</figcaption>
               <blockquote className="dt-hadith-text" lang="ar" dir="rtl">
-                {rajab.text}
+                {adab(rajab.text)}
               </blockquote>
               <a className="dt-source" href={rajab.url} target="_blank" rel="noopener noreferrer">
                 <span className="dt-source-text" lang="ar" dir="rtl">

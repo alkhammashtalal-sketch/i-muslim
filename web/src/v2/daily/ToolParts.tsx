@@ -13,6 +13,7 @@ import { navigate } from '../../quran/route'
 import type { ToolHadith } from './api'
 import { hadeethEncUrl } from './api'
 import { contentDir } from '../lang/served'
+import { adab } from '../hadith/adab'
 import { fill, TOOLS } from './strings-tools'
 import { trSource, withMethod2, type TrSource } from './tr-source'
 import { useMethod2 } from '../method2/m2-load'
@@ -88,7 +89,7 @@ export function SourceLine({ name, detail, href, children, book }: { name: strin
 export function Highlighted({ text, phrases }: { text: string; phrases: string[] }) {
   return (
     <>
-      {highlightParts(text, phrases).map((p, i) => (p.mark ? <mark key={i}>{p.text}</mark> : <span key={i}>{p.text}</span>))}
+      {highlightParts(text, phrases).map((p, i) => (p.mark ? <mark key={i}>{adab(p.text)}</mark> : <span key={i}>{adab(p.text)}</span>))}
     </>
   )
 }

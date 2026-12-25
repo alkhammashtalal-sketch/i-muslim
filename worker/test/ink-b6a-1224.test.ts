@@ -98,7 +98,7 @@ const { default: FiveInk } = await import('../../web/src/theme/plan/FiveInk')
 const { planStore } = await import('../../web/src/v2/wird/stores')
 const { makePlan } = await import('../../web/src/v2/wird/days')
 const { localDay } = await import('../../web/src/v2/wird/model')
-const { SALAF_CARDS, salafAttribution } = await import('../../web/src/v2/daily/salaf/salaf-model')
+const { SALAF_CARDS, salafSaidBy } = await import('../../web/src/v2/daily/salaf/salaf-model')
 const { riyadParts } = await import('../../web/src/v2/riyad/riyad-parts')
 const Reading = await import('../../web/src/v2/reading/store')
 import type { Lang } from '../../shared/api'
@@ -119,9 +119,12 @@ const at = (p: string) => {
 }
 
 const LANGS = INTERFACE_LANGS as readonly Lang[]
+/** (The words that a line's end does not part are a box each in a text, v2/hadith/adab.tsx: taken off here, so that a text is read whole and
+ *  every letter of it compared.) */
+const PIECE = /<span style="display:inline-block;max-width:100%">([^<]*)<\/span>/g
 const render = (lang: Lang, node: unknown) => {
   root.dir = lang === 'ar' || lang === 'ur' ? 'rtl' : 'ltr'
-  return renderToStaticMarkup(h(I18nContext.Provider, { value: { lang, t: STRINGS[lang], content: lang, world: null } as never }, node as never))
+  return renderToStaticMarkup(h(I18nContext.Provider, { value: { lang, t: STRINGS[lang], content: lang, world: null } as never }, node as never)).replace(PIECE, '$1')
 }
 const decode = (s: string) =>
   s
@@ -303,12 +306,15 @@ describe('3. the rules of the texts', () => {
     // and on the hadith's own page the frame is laid round what is not weak alone, whichever build draws it
     expect(read('web/src/theme/hadith/HadithInk.tsx')).toContain('of=".hd-frame:not(.is-weak) > .hd-text"')
   })
+  // (a text with words that a line's end does not part is one box, v2/hadith/adab.tsx)
+  const said = (x: string) => (/عبد |رضي الله/.test(x) ? `<span>${x}</span>` : x)
   it('«قال فلان», or «يُروى عن فلان، ولا يثبت», over and in every row as the review decided; the saying in the frame, whole', () => {
     for (const c of SALAF_CARDS) {
       at(`/today/salaf/${c.n}`)
       const html = render('ar', h(SalafInk))
       expect(framed(html), String(c.n)).toEqual([c.text])
-      expect(decode(html), String(c.n)).toContain(`<p class="sli-by">${salafAttribution(c)}</p>`)
+      expect(decode(html), String(c.n)).toContain(`<p class="sli-by">${said(salafSaidBy(c))}</p>`)
+      for (const x of SALAF_CARDS) expect(decode(html)).toContain(`<span class="ik-row-s">${said(salafSaidBy(x))}</span>`)
     }
     // no saying of the list is cut
     const css = read('web/src/theme/salaf/salaf-ink.css')

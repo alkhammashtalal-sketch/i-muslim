@@ -76,7 +76,7 @@ describe("an-Nawawi's Forty from IslamHouse (add-on 0072-add178 §2)", () => {
 
   it('the screen shows it under the Arabic, hidden with it, credited and linked', () => {
     const src = read('web/src/v2/wird/Forty.tsx')
-    expect(src).toMatch(/\{h\.text\}\s*<\/blockquote>\s*\{\/\*[^]*?\*\/\}\s*\{!hidden && <FortyMeaning file=\{book\} id=\{h\.id\} \/>\}/)
+    expect(src).toMatch(/\{adab\(h\.text\)\}\s*<\/blockquote>\s*\{\/\*[^]*?\*\/\}\s*\{!hidden && <FortyMeaning file=\{book\} id=\{h\.id\} \/>\}/)
     const m = read('web/src/v2/wird/forty-meanings.tsx')
     expect(m).toMatch(/href=\{file\.source\.url\}/)
     expect(m).toMatch(/fortyCredit\(file\)/)

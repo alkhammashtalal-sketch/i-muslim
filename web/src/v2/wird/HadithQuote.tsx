@@ -6,6 +6,7 @@ import { navigate, hadithPath } from '../../quran/route'
 import { contentDir } from '../lang/served'
 import { fill, num } from '../daily/format'
 import { IcBook, IcCheckBadge, IcChevron } from '../daily/icons'
+import { adab } from '../hadith/adab'
 import { trFor, type Quote } from './hadiths'
 import { sahihLine } from './sahih'
 
@@ -20,8 +21,7 @@ export function HadithQuote({ q, text, testId }: { q: Quote; text?: string; test
   return (
     <figure className="wd-hadith dt-hadith" data-testid={testId} data-hadith={q.id}>
       <blockquote className="dt-hadith-text wd-hadith-text" lang="ar" dir="rtl">
-        {shown}
-        {shown !== q.text ? ' …' : ''}
+        {adab(shown !== q.text ? `${shown} …` : shown)}
       </blockquote>
       {/* the translation only when the whole hadith is shown (a part of it has no translation of its own) */}
       {lang !== 'ar' &&

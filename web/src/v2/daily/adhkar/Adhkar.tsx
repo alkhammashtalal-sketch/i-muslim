@@ -31,6 +31,7 @@ import { ShareHadith } from '../ShareHadith'
 import type { SayFiles } from '../mawaqif/say-model'
 import { ADHKAR_SPLIT, boxText, CATS, chipsOf, countKey, isPart, loadCounts, MORNING_EVENING, partItems, partNow, saveCounts, widgetItems, type AdhkarChip, type AdhkarItem, type AdhkarPart } from './adhkar-model'
 import { introOf } from './intro'
+import { adab } from '../../hadith/adab'
 import { batch3Shown, DhikrVirtue, TimesPanel, timesOf, useNotes, VirtueBlock, type NotesFile, type TimeKey } from './Virtue'
 import { InStyle } from '../../in-style'
 import { watchInk } from '../../ink-centre'
@@ -119,7 +120,7 @@ export function SayBox({ h, part, say }: { h: AdhkarItem; part: AdhkarPart; say:
         <QuranBox h={h} />
       ) : (
         <p className="dhikr-box" id={`adhkar-${h.id}`} lang="ar" dir="rtl" data-testid={`box-${h.id}`}>
-          ({boxText(h.box)})
+          {adab(`(${boxText(h.box)})`)}
         </p>
       )}
       {/* Decision 15 of 1.3 and add-on 0072-add266: under the box, outside Arabic, how to say it and its meaning

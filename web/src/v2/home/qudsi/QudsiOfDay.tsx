@@ -28,6 +28,7 @@ import { webOrigin } from '../../../api/base'
 import { useI18n } from '../../../i18n'
 import { shareLink } from '../../../native/share'
 import { fmt, numFmt } from '../../../quran/format'
+import { adab } from '../../hadith/adab'
 import { GradeBadge } from '../../hadith/GradeBadge'
 import { getSharhM2, type SharhFile } from '../../hadith/sharh-m2'
 import { SharhM2 } from '../../hadith/SharhM2'
@@ -127,7 +128,7 @@ export function QudsiOfDay({ n, why = false }: { n?: number; why?: boolean } = {
       </p>
       <div className="qd-body">
         <p className="qd-text" lang="ar" dir="rtl" data-testid="qudsi-text">
-          {item.text}
+          {adab(item.text)}
         </p>
         <p className="qd-grade" lang="ar" dir="rtl" data-testid="qudsi-grade">
           {item.takhrij && <span className="qd-takhrij">{item.takhrij}</span>} <GradeBadge h={{ grade: item.grade, class: 'sahih' }} />
@@ -135,7 +136,7 @@ export function QudsiOfDay({ n, why = false }: { n?: number; why?: boolean } = {
         {item.more.map((x, k) => (
           <div className="qd-more" key={k}>
             <p className="qd-text" lang="ar" dir="rtl">
-              {x.text}
+              {adab(x.text)}
             </p>
             {x.grade && (
               <p className="qd-grade" lang="ar" dir="rtl">
@@ -283,7 +284,7 @@ function QudsiW({ day, item, tr, mode, m2 }: { day: QudsiDay; item: QudsiItem; t
           </span>
         )}
         <span className="wc-ar" lang="ar" dir="rtl" style={{ marginTop: 8 }} data-testid="qudsi-text">
-          {item.text}
+          {adab(item.text)}
         </span>
         <span className="wc-grade" style={{ marginTop: 10 }} data-testid="qudsi-grade">
           <Badge>{item.grade}</Badge>
@@ -296,7 +297,7 @@ function QudsiW({ day, item, tr, mode, m2 }: { day: QudsiDay; item: QudsiItem; t
         {item.more.map((m, k) => (
           <span className="qd-more" key={k} style={{ display: 'block' }}>
             <span className="wc-ar" lang="ar" dir="rtl">
-              {m.text}
+              {adab(m.text)}
             </span>
             {m.grade && (
               <span className="wc-grade" style={{ marginTop: 8 }}>

@@ -13,6 +13,7 @@ import { MushafFrame } from '../../components/Ornaments'
 import { hadithPath, navigate } from '../../quran/route'
 import { incompleteHadith } from '../../../../shared/incomplete-hadiths'
 import { getHadith, type HadithPair } from '../hadith/api'
+import { adab } from '../hadith/adab'
 import { GradeBadge } from '../hadith/GradeBadge'
 import { HADITH } from '../hadith/strings'
 import { ListenText } from '../../listen/Listen'
@@ -31,7 +32,7 @@ export function HadithText({ text }: { text: string }) {
   return (
     <>
       <p id={id} className={`sacred hd-ans-text${long && !open ? ' is-folded' : ''}`} lang="ar" dir="rtl">
-        {text}
+        {adab(text)}
       </p>
       {long && (
         <button type="button" className="text-link hd-ans-more" aria-expanded={open} aria-controls={id} onClick={() => setOpen(!open)}>

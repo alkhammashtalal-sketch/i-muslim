@@ -11,6 +11,7 @@ import { useEffect, useId, useLayoutEffect, useRef, type ReactNode } from 'react
 import { JOURNEY_TEXT } from '../../native/journey-strings'
 import { Alarm } from '../../v2/journey/icons'
 import type { JourneyDraw } from '../../v2/journey/Journey'
+import { adab } from '../../v2/hadith/adab'
 import { coverHome } from '../ink-runtime'
 import { InkButton, InkHeadpiece, InkList, InkRow, InkSection, InkSub, InkTick, KIT_FRAMES, useInkVariant } from '../kit'
 import './journey-ink.css'
@@ -50,7 +51,7 @@ export default function JourneyInk({ v }: { v: JourneyDraw }) {
           <InkHeadpiece>
             <div className="ji-head">
               <h1 id={`${ids}-t`} ref={title} tabIndex={-1}>
-                {v.upgrade ? t.upgradeTitle : t.title}
+                {adab(v.upgrade ? t.upgradeTitle : t.title)}
               </h1>
               {v.rows.length > 0 && <p>{v.upgrade ? t.upgradeLead : t.lead}</p>}
             </div>
@@ -63,7 +64,7 @@ export default function JourneyInk({ v }: { v: JourneyDraw }) {
                   {v.rows.map((r) => (
                     <InkRow
                       key={r.id}
-                      title={r.text}
+                      title={adab(r.text)}
                       titleId={`${ids}-${r.id}`}
                       end={<button type="button" role="switch" className="switch" aria-checked={r.on} aria-labelledby={`${ids}-${r.id}`} disabled={v.busy} data-testid={`journey-row-${r.id}`} onClick={r.toggle} />}
                     />
@@ -74,7 +75,7 @@ export default function JourneyInk({ v }: { v: JourneyDraw }) {
                   {v.rows.map((r) => (
                     <li key={r.id}>
                       <InkTick size={18} w={1.8} />
-                      <span>{r.text}</span>
+                      <span>{adab(r.text)}</span>
                     </li>
                   ))}
                 </ul>

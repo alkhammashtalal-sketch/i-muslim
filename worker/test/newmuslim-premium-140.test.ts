@@ -205,7 +205,8 @@ describe('the texts byte for byte, in the premium frames', () => {
     for (const s of D.NM_STEPS)
       for (const id of s.texts.filter((x) => !X.isAyah(x))) {
         const hd = X.HADITH[X.hadithIdOf(id)!]
-        const html = decode(render('ar', h(TextFrame, { id, lang: 'ar', tr: null })))
+        // (the words that a line's end does not part are a box each in a text, v2/hadith/adab.tsx: taken off, every letter compared)
+        const html = decode(render('ar', h(TextFrame, { id, lang: 'ar', tr: null })).replace(/<span style="display:inline-block;max-width:100%">([^<]*)<\/span>/g, '$1').replace(/<span>([^<]*)<\/span><\/blockquote>/g, '$1</blockquote>'))
         expect(html, id).toContain(`>${hd.text}</blockquote>`)
         expect(html, id).toMatch(new RegExp(`data-testid="nm-grade">(<svg[\\s\\S]*?</svg>)${hd.grade.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}</span>`))
         expect(html, id).toContain(`data-testid="nm-attribution">${hd.attribution}</span>`)
@@ -214,7 +215,7 @@ describe('the texts byte for byte, in the premium frames', () => {
   it('no text of an ayah or a hadith is written in the premium files: they read ../texts.ts alone', () => {
     const src = code(`${PDIR}/NewMuslimPremium.tsx`)
     expect(src).toMatch(/\{waqfTied\(a\.text\)\}/)
-    expect(src).toMatch(/\{h\.text\}/)
+    expect(src).toMatch(/\{adab\(h\.text\)\}/)
     expect(src).toMatch(/\{h\.grade\}/)
     expect(src).toMatch(/\{h\.attribution\}/)
     expect(src).toMatch(/\{a\.muyassar\}/)

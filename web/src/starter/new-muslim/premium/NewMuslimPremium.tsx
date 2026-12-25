@@ -48,6 +48,7 @@ import { AYAT, HADITH, hadithIdOf, isAyah, loadLangTexts, type LangTexts } from 
 import { dayDots, dayItems, dayName, hereStep, listenShown, stepLine, stepLinks, stepStates, type NmItem } from './nm-premium-model'
 import { loadRemind, saveRemind, useRemind, type NmRemind } from './nm-remind-prefs'
 import { countsApart } from '../../../i18n/digits'
+import { adab } from '../../../v2/hadith/adab'
 import { NM_PREMIUM } from './strings-nm-premium'
 import hero from './art/nm_hero.jpg'
 import '../../starter.css'
@@ -609,7 +610,7 @@ export function TextFrame({ id, lang, tr }: { id: string; lang: Lang; tr: LangTe
   return (
     <figure className="pe-frame nmp-text" data-text={id}>
       <blockquote className="nmp-hadith" lang="ar" dir="rtl" data-testid="nm-hadith">
-        {h.text}
+        {adab(h.text)}
       </blockquote>
       {row && (
         <>

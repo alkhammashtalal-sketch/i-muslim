@@ -48,6 +48,7 @@ import hero from './art/ms_hero.jpg'
 import heroNight from './art/ms_hero_night.jpg'
 import { MP_FRAMES, MP_WHOLE } from './frames'
 import { countsApart, countSepOf } from '../../../i18n/digits'
+import { adab } from '../../hadith/adab'
 import '../mawaqif/mawaqif-premium.css'
 import './mosques-premium.css'
 
@@ -684,7 +685,7 @@ export default function MosquesPremium() {
     >
       <span className="pe-ttag">{P.virtueTitle}</span>
       <span className="mp-virtue-ar" lang="ar" dir="rtl" data-testid="mp-virtue-ar">
-        «{MOSQUE_HADITH.quote.text}»
+        {adab(`«${MOSQUE_HADITH.quote.text}»`)}
       </span>
       {tr && (
         <span className="mp-virtue-tr" lang={lang} dir="auto" data-testid="mp-virtue-tr">

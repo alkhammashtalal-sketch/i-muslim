@@ -24,6 +24,7 @@ import { NEW_MUSLIM_QUESTIONS } from './flag'
 import { goToDay, markStep, nextDay, pausePlan, rate, restartPlan, resumePlan, skipDay, startPlan, useNm } from './store'
 import { NM } from './strings'
 import { ShareAsCard } from '../../v2/cards/ShareAsCard'
+import { adab } from '../../v2/hadith/adab'
 import { makeStepDeck } from './share-step'
 import { AYAT, HADITH, hadithIdOf, isAyah, loadLangTexts, type LangTexts } from './texts'
 import { ArtHeadpiece, ArtStar } from '../../v2/ornament/ArtKit'
@@ -114,7 +115,7 @@ export function TextCard({ id, lang, tr }: { id: string; lang: Lang; tr: LangTex
   return (
     <figure className="nm-text dt-hadith" data-text={id}>
       <blockquote className="dt-hadith-text" lang="ar" dir="rtl">
-        {h.text}
+        {adab(h.text)}
       </blockquote>
       {row && (
         <>

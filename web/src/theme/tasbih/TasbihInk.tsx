@@ -25,6 +25,7 @@ import { DhikrSay } from '../../v2/daily/mawaqif/DhikrSay'
 import { fill } from '../../v2/daily/strings-tools'
 import { isDotZero, type Limit } from '../../v2/daily/tasbih/tasbih-model'
 import { Failed, HadithBlock, Loading, useTools } from '../../v2/daily/ToolParts'
+import { adab } from '../../v2/hadith/adab'
 import { useStill } from '../../v2/home/sky/full/states'
 import { InkDraw } from '../../v2/in-style'
 import { TASBIH_PREMIUM_TEXT } from '../../v2/polish/tasbih/strings-tasbih-premium'
@@ -34,7 +35,6 @@ import { InkButton, InkChip, InkChips, InkFramed, InkIconButton, InkList, InkNum
 import { TASBIH_FRAMES } from './frames'
 import '../../v2/daily/tools.css'
 import './tasbih-ink.css'
-import { countSepOf } from '../../i18n/digits'
 
 const DRAW = { tasbih: (v: TasbihView) => <Drawn v={v} /> }
 
@@ -226,7 +226,7 @@ export function Drawn({ v }: { v: TasbihView }) {
                 <input className="sb-field" value={st.custom} maxLength={80} placeholder={s.customPlaceholder} aria-label={s.customDhikr} onChange={(e) => v.change((x) => ({ ...x, custom: e.target.value }))} />
               )}
               <p className="sb-word" lang="ar" dir="rtl" data-testid="tasbih-word">
-                {v.current || '\u00a0'}
+                {v.current ? adab(v.current) : '\u00a0'}
               </p>
               <Dial v={v} still={still} />
               <p className="sb-hint">{st.after ? s.autoNext : s.tapHint}</p>
@@ -266,11 +266,12 @@ export function Drawn({ v }: { v: TasbihView }) {
                   <p className="sb-note">{s.autoNext}</p>
                 </section>
               )}
-              <p className="sb-total">
-                <span>{s.todayTotal}</span>
-                {countSepOf(lang)}
-                <b data-testid="tasbih-total">{fill(s.tasbihUnit, { n: num(st.total) })}</b>
-              </p>
+              {/* (nothing counted yet: nothing said of it; the council of 25 December 2026) */}
+              {st.total > 0 && (
+                <p className="sb-total">
+                  <span>{s.todayTotal}</span> <b data-testid="tasbih-total">{fill(s.tasbihUnit, { n: num(st.total) })}</b>
+                </p>
+              )}
               {platform() === 'ios' && (
                 <div className="sb-lock">
                   <TasbihLockSession lang={lang} texts={texts} rtl={rtl} />
@@ -345,7 +346,7 @@ function Focus({ v, still, rtl }: { v: TasbihView; still: boolean; rtl: boolean 
     <div ref={ref} className="sb sb-focus" data-back dir={rtl ? 'rtl' : 'ltr'} role="dialog" aria-modal="true" aria-label={P.focus} tabIndex={-1} data-testid="tasbih-focus" onKeyDown={onKey} onClick={(e) => focusCounts(e.target as Element) && v.tap()}>
       <div className="sb-fm">
         <p className="sb-word" lang="ar" dir="rtl">
-          {v.current || '\u00a0'}
+          {v.current ? adab(v.current) : '\u00a0'}
         </p>
         <Dial v={v} still={still} />
         <p className="sb-hint">{P.focusHint}</p>

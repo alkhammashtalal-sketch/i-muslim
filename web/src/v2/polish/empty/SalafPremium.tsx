@@ -15,7 +15,7 @@ import { salafDeck } from '../../cards/decks'
 import { arabicIndicIn, quoteNote, sepOf } from '../../daily/arabic-marks'
 import { num } from '../../daily/format'
 import { openToday } from '../../daily/Screen'
-import { salafAttribution, salafDay, salafExplainPath, salafExplainQuote, salafParts, salafProofUrl, salafSource, type SalafCard } from '../../daily/salaf/salaf-model'
+import { salafDay, salafExplainPath, salafExplainQuote, salafParts, salafProofUrl, salafSaidBy, salafSource, type SalafCard } from '../../daily/salaf/salaf-model'
 import { SALAF_TITLE, SalafShareSheet } from '../../daily/salaf/SalafShare'
 import { IcShare } from '../../reading/icons'
 import { Divider, Medal, PremiumPage } from './PremiumPage'
@@ -135,7 +135,7 @@ export default function SalafPremium() {
             <blockquote cite={card.url} style={{ margin: 0 }}>
               <Saying card={card} />
             </blockquote>
-            <p className="pe-by">{salafAttribution(card)}</p>
+            <p className="pe-by">{salafSaidBy(card)}</p>
             <p className="pe-src">
               {sepOf(srcOf(card)) === ' · ' ? (
                 <>
@@ -193,7 +193,7 @@ export default function SalafPremium() {
               <span className="pe-row-t" lang="ar" dir="rtl">
                 <span className="pe-row-top">{c.topic}</span>
                 <span className="pe-row-x">{c.text}</span>
-                <span className="pe-row-by">{salafAttribution(c)}</span>
+                <span className="pe-row-by">{salafSaidBy(c)}</span>
               </span>
               <Chev />
             </button>

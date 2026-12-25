@@ -44,7 +44,9 @@
   font-family: var(--font-text);
   font-size: 1rem;
   line-height: 1.95;
-  text-align: justify;
+  /* (not justified: «رضي الله عنه» goes to the next line whole, adab.tsx, and a line spread to both sides had holes in it) */
+  text-align: start;
+  text-wrap: pretty;
   color: var(--muted);
 }
 .ryi-matn {

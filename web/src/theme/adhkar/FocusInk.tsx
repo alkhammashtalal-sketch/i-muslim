@@ -18,6 +18,7 @@ import { FocusSheet } from '../../v2/daily/adhkar/focus/FocusSheet'
 import { FOCUS_TEXT } from '../../v2/daily/adhkar/focus/strings-focus'
 import { boxText, PARTS, type AdhkarPart } from '../../v2/daily/adhkar/adhkar-model'
 import { introOf } from '../../v2/daily/adhkar/intro'
+import { adab } from '../../v2/hadith/adab'
 import { QuranBox } from '../../v2/daily/adhkar/QuranBox'
 import { DhikrSay } from '../../v2/daily/mawaqif/DhikrSay'
 import { MAWAQIF } from '../../v2/daily/mawaqif/strings-mawaqif'
@@ -174,7 +175,7 @@ function Drawn({ v, p, onPart, onHome }: { v: FocusView; p: FocusProps; onPart: 
                   ) : (
                     <InkFrame>
                       <p className="dhikr-box" id={`adhkar-${h.id}`} lang="ar" dir="rtl" data-testid={`box-${h.id}`}>
-                        ({boxText(h.box)})
+                        {adab(`(${boxText(h.box)})`)}
                       </p>
                     </InkFrame>
                   )}

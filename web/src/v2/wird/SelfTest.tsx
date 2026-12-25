@@ -56,7 +56,8 @@ function AyahBox({ a, label }: { a: Ayah; label: string }) {
   return (
     <figure className="wd-ayah-box">
       <blockquote className="wd-ayah" lang="ar" dir="rtl">
-        {waqfTied(a.text)}
+        {/* one box: a frame that sets its text in its middle takes it as one (theme/kit/kit.css .ik-framed) */}
+        <span>{waqfTied(a.text)}</span>
       </blockquote>
       <figcaption className="dt-row-sub">{label}</figcaption>
     </figure>

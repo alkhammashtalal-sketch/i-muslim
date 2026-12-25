@@ -27,6 +27,7 @@ import '../../v2/polish/mosques/MosquesPremium'
 import type { Dot, MosquesPage } from '../../v2/polish/mosques/MosquesPremium'
 import { MOSQUES_PREMIUM_TEXT } from '../../v2/polish/mosques/strings-mosques-premium'
 import { MOSQUE_HADITH, VIRTUE_PATH, virtueTranslation } from '../../v2/polish/mosques/virtue'
+import { adab } from '../../v2/hadith/adab'
 import { QIBLA_PREMIUM_TEXT } from '../../v2/polish/qibla/strings-qibla-premium'
 import { bareTime } from '../../v2/polish/times/times-format'
 import { InkBell, InkButton, InkDivider, InkFrame, InkIconButton, InkLink, InkPage, InkPrayer, InkPrivacy, InkRow, InkSection, InkSegments, InkSub, InkSwitch, InkTime } from '../kit'
@@ -68,12 +69,6 @@ const Minaret = () => (
   <Ic size={21}>
     <path d="M5 20V12a7 7 0 0 1 14 0v8" />
     <path d="M3.5 20h17M12 5V3M9.5 20v-4a2.5 2.5 0 0 1 5 0v4" />
-  </Ic>
-)
-const Walk = () => (
-  <Ic size={13} w={1.6}>
-    <circle cx="13" cy="4.5" r="1.6" />
-    <path d="M10 21l2-6 3 3v3M9 12l2-4 3 1.5 2 3M11 8L8 10v3" />
   </Ic>
 )
 
@@ -322,10 +317,8 @@ function List({ p, failed, search }: { p: MosquesPage; failed: boolean; search: 
           <ol className="mo-line" ref={line}>
             <Stop at={time(trip.leave)} name={P.stopLeave} testId="mo-leave-at" />
             <li className="mo-gap is-walk">
-              <span className="mo-gap-t">
-                <Walk />
-                {fill(P.walkShort, { n: num(trip.walk, lang) })}
-              </span>
+              {/* (the words alone: no figure of a person walks here; the council's sharia critic, 25 December 2026) */}
+              <span className="mo-gap-t">{fill(P.walkShort, { n: num(trip.walk, lang) })}</span>
             </li>
             <Stop at={time(trip.arrive)} name={P.stopArrive} />
             <li className="mo-gap">
@@ -459,7 +452,7 @@ function Virtue() {
       <span className="mo-virtue-h">{MOSQUES_PREMIUM_TEXT[lang].virtueTitle}</span>
       <InkFrame small>
         <span className="mo-virtue-ar" lang="ar" dir="rtl">
-          «{MOSQUE_HADITH.quote.text}»
+          {adab(`«${MOSQUE_HADITH.quote.text}»`)}
         </span>
       </InkFrame>
       {tr && (

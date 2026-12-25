@@ -69,6 +69,18 @@ export const NOT_ESTABLISHED = '، ولا يثبت'
 /** «قال فلان», or «يُروى عن فلان، ولا يثبت», as the review decided for each card (§1; 0072-add155 §4.2). */
 export const salafAttribution = (c: SalafCard): string => (c.attribution === 'yurwa' ? `يُروى عن ${c.sayer}${NOT_ESTABLISHED}` : `قال ${c.sayer}`)
 
+/** The Companions among them, and what is said after each one's name (the council's sharia critic, 25 December 2026): our words, on the
+ *  page of the sayings and in its list; the cards and the widget say the name as the data has it. */
+const RADIYA: Record<string, string> = {
+  'أبو بكر الصديق': 'رضي الله عنه',
+  'عبد الله بن مسعود': 'رضي الله عنه',
+  'عوف بن مالك': 'رضي الله عنه',
+  // his father too was one of them
+  'عبد الله بن عمر': 'رضي الله عنهما',
+}
+/** Who said it, as the page of the sayings writes it: «قال عبد الله بن مسعود رضي الله عنه». */
+export const salafSaidBy = (c: SalafCard): string => (RADIYA[c.sayer] ? salafAttribution(c).replace(c.sayer, `${c.sayer} ${RADIYA[c.sayer]}`) : salafAttribution(c))
+
 /** «ج3، ص65» from the Shamela form «ج3 - ص65»; «ص99» as it is. */
 export const salafVolPage = (c: SalafCard): string => c.vol_page.replace(/\s*-\s*/g, '، ')
 
