@@ -10,7 +10,7 @@ import { describe, expect, it } from 'vitest'
 // @ts-expect-error a plain script, no types
 import { args, changed, itsWords, run, SERVERS } from '../../scripts/announce.mjs'
 // @ts-expect-error a plain script, no types
-import { announcement, check, knownZone, leftOut, namesOf, WHICH, zoneText } from '../../scripts/announce/rule.mjs'
+import { announcement, check, EARLY_WORD, knownZone, leftOut, namesOf, WHICH, zoneText } from '../../scripts/announce/rule.mjs'
 import { announcedOf, announcedZones } from '../../shared/hijri-announced'
 import { handleAppFiles } from '../src/app-files'
 import { withAnnounced } from '../src/hijri-announced'
@@ -43,11 +43,15 @@ describe('the dates of the three announcements of 1448', () => {
     expect(announcement('ramadan', at('2027-03-10T00:10')).key).toBe('1449-09-01')
   })
 
-  it('takes the calendar’s day or the next, and no other', () => {
+  it('takes the calendar’s day or the next, the day before it (for which the tool asks a word), and no other', () => {
     const night = at('2027-03-08T18:40')
     expect(check('fitr', '2027-03-09', night).ok).toBe(true)
     expect(check('fitr', '2027-03-10', night).ok).toBe(true)
-    for (const d of ['2027-03-08', '2027-03-11', '2026-03-09', '2027-04-09']) expect(check('fitr', d, night), d).toMatchObject({ ok: false, why: expect.stringContaining('التقويم') })
+    expect(check('fitr', '2027-03-08', night)).toMatchObject({ ok: true, of: { before: '2027-03-08' } })
+    for (const d of ['2027-03-07', '2027-03-11', '2026-03-09', '2027-04-09']) expect(check('fitr', d, night), d).toMatchObject({ ok: false, why: expect.stringContaining('التقويم') })
+    expect(announcement('ramadan', at('2027-02-06T18:00'))).toMatchObject({ before: '2027-02-07', month: 30 })
+    for (const d of ['2027-02-06', '2027-02-10']) expect(check('ramadan', d, at('2027-02-06T18:00')).ok, d).toBe(false)
+    for (const d of ['2027-05-14', '2027-05-18']) expect(check('adha', d, at('2027-05-06T18:00')).ok, d).toBe(false)
     for (const d of ['2027-02-30', '9-3-2027', '', undefined]) expect(check('fitr', d, night).ok, String(d)).toBe(false)
     expect(check('mawlid', '2027-03-09', night).ok).toBe(false)
   })
@@ -61,17 +65,35 @@ describe('the dates of the three announcements of 1448', () => {
     expect(check('adha', '2027-05-17', at('2027-05-05T19:00')).ok).toBe(false)
   })
 
+  it('a day before the calendar’s from the evening before its month: the twenty-ninth of Sha’ban, and for the Fitr and the Adha an evening before the calendar’s', () => {
+    for (const [which, date, from] of [['ramadan', '2027-02-07', '2027-02-06'], ['fitr', '2027-03-08', '2027-03-07'], ['adha', '2027-05-15', '2027-05-05']] as const) {
+      expect(check(which, date, at(`${from}T17:00`)).ok, which).toBe(true)
+      expect(check(which, date, at(`${from}T16:59`)), which).toMatchObject({ ok: false, early: true })
+    }
+  })
+
+  it('a Ramadan begun a day before the calendar’s has its twenty-ninth a day earlier: the Fitr is said from that evening, completed to thirty or not', () => {
+    const early = () => '2027-02-07'
+    for (const d of ['2027-03-08', '2027-03-09']) {
+      expect(check('fitr', d, at('2027-03-07T17:00'), early).ok, d).toBe(true)
+      expect(check('fitr', d, at('2027-03-07T16:59'), early), d).toMatchObject({ ok: false, early: true })
+    }
+    // on the calendar's day, or a day after it, nothing moves
+    for (const began of ['2027-02-08', '2027-02-09', null]) expect(announcement('fitr', at('2027-03-01T12:00'), () => began).evening, String(began)).toBe('2027-03-08')
+  })
+
   it('knows Ramadan and the two Eids alone', () => {
     expect(Object.keys(WHICH)).toEqual(['ramadan', 'fitr', 'adha'])
   })
 })
 
-type Held = Record<string, string | { date: string; zones: string[] }>
+type Held = Record<string, string | { date: string; zones?: string[]; early?: true }>
 /** One run with everything outside it given: the live file, the answer to the question, what the writing does. */
-async function tool(list: string[], o: { now?: string; announced?: Held | null; typed?: string | null; writes?: boolean; lands?: boolean; says?: () => string } = {}) {
+async function tool(list: string[], o: { now?: string; announced?: Held | null; typed?: string | null; word?: string | null; writes?: boolean; lands?: boolean; says?: () => string } = {}) {
   const lines: string[] = []
   const wrote: { env: string; value: Held }[] = []
   const reads: string[] = []
+  const asked: string[] = []
   let live: Held | null | undefined = o.announced === undefined ? {} : o.announced
   const code = await run(list, {
     now: at(o.now ?? '2027-03-08T18:40'),
@@ -79,7 +101,8 @@ async function tool(list: string[], o: { now?: string; announced?: Held | null; 
     wait: async () => {},
     live: async (url: string) => (reads.push(url), { offset: 0, ...(live ? { announced: live } : {}) }),
     say: async ({ announced, date, zone }: { announced: Held; date: string; zone?: string }) => o.says?.() ?? `SAYS ${date} ${JSON.stringify(announced)}${zone ? ` IN ${zone}` : ''}`,
-    ask: async () => (o.typed === undefined ? '2027-03-09' : o.typed),
+    // the date first, then the word of a day before the calendar's
+    ask: async (q: string) => (asked.push(q), asked.length > 1 ? (o.word === undefined ? null : o.word) : o.typed === undefined ? '2027-03-09' : o.typed),
     write: async (env: string, value: Held) => {
       if (o.writes === false) return { ok: false, text: 'REFUSE: next is frozen (FREEZE_NEXT)' }
       wrote.push({ env, value })
@@ -87,7 +110,7 @@ async function tool(list: string[], o: { now?: string; announced?: Held | null; 
       return { ok: true, text: '' }
     },
   })
-  return { code, out: lines.join('\n'), wrote, reads }
+  return { code, out: lines.join('\n'), wrote, reads, asked }
 }
 
 describe('the tool', () => {
@@ -113,7 +136,9 @@ describe('the tool', () => {
 
   it('writes nothing for another date, before the evening, on a server that does not know the announcement, or when the app’s words cannot be shown', async () => {
     expect(await tool(['fitr', '2027-03-11'])).toMatchObject({ code: 1, wrote: [], reads: [] })
-    expect(await tool(['fitr', '2027-03-09'], { now: '2027-03-08T12:00' })).toMatchObject({ code: 1, wrote: [], reads: [] })
+    // (before its evening by the calendar the server is asked for the first of Ramadan it holds, and nothing more)
+    expect(await tool(['fitr', '2027-03-09'], { now: '2027-03-08T12:00' })).toMatchObject({ code: 1, wrote: [], asked: [] })
+    expect(await tool(['fitr', '2027-03-09'], { now: '2027-03-07T18:00', announced: { [RAMADAN]: '2027-02-08' } })).toMatchObject({ code: 1, wrote: [], asked: [] })
     expect(await tool(['fitr', '2027-03-09'], { announced: null })).toMatchObject({ code: 1, wrote: [] })
     const broken = await tool(['fitr', '2027-03-09'], {
       says: () => {
@@ -129,6 +154,52 @@ describe('the tool', () => {
     expect(r.out).toContain('SAYS 2027-03-10')
     // but not for a date the rule refuses
     expect((await tool(['fitr', '2027-03-12', '--show'], { now: '2026-12-25T00:10' })).code).toBe(1)
+  })
+
+  it('a day before the calendar’s: how long the month that ends becomes, the date again, then its word typed by hand; without the word nothing is written', async () => {
+    const night = { now: '2027-02-06T19:00', typed: '2027-02-07' }
+    const r = await tool(['ramadan', '2027-02-07'], { ...night, word: EARLY_WORD })
+    expect(r).toMatchObject({ code: 0, wrote: [{ env: 'next', value: { [RAMADAN]: { date: '2027-02-07', early: true } } }] })
+    expect(r.out).toMatch(/قبل يوم التقويم بيوم، وبه يكون شعبان 29 يومًا \(في التقويم 30\)\.\n/)
+    expect(r.asked).toHaveLength(2)
+    expect(r.asked[1]).toContain(EARLY_WORD)
+    expect((await tool(['ramadan', '2027-02-07'], { ...night, word: ` ${EARLY_WORD.replace(' ', '  ')} ` })).wrote).toHaveLength(1)
+    for (const word of [null, '', 'نعم', 'قبل', '2027-02-07']) {
+      const no = await tool(['ramadan', '2027-02-07'], { ...night, word })
+      expect([no.code, no.wrote.length], String(word)).toEqual([1, 0])
+      expect(no.out).toContain(EARLY_WORD)
+    }
+    // a wrong date is stopped before the word is asked for; the calendar's day asks for none, nor has it the mark
+    expect(await tool(['ramadan', '2027-02-07'], { ...night, typed: '2027-02-08', word: EARLY_WORD })).toMatchObject({ code: 1, wrote: [], asked: [expect.any(String)] })
+    const plain = await tool(['ramadan', '2027-02-08'], { now: night.now, typed: '2027-02-08' })
+    expect(plain).toMatchObject({ code: 0, wrote: [{ value: { [RAMADAN]: '2027-02-08' } }], asked: [expect.any(String)] })
+    // the button's two, given beforehand, are held to the same
+    const button = (...more: string[]) => tool(['ramadan', '2027-02-07', '--confirm', '2027-02-07', ...more], { now: night.now, typed: null })
+    expect((await button('--early', EARLY_WORD)).wrote).toHaveLength(1)
+    for (const more of [[], ['--early'], ['--early', ''], ['--early', 'yes']]) expect((await button(...more)).wrote, more.join(' ')).toEqual([])
+    // shown alone it asks for nothing
+    expect(await tool(['ramadan', '2027-02-07', '--show'], { now: '2026-12-25T15:00' })).toMatchObject({ code: 0, wrote: [], asked: [] })
+    // two days before it: refused, whatever is typed
+    expect(await tool(['ramadan', '2027-02-06'], { ...night, typed: '2027-02-06', word: EARLY_WORD })).toMatchObject({ code: 1, wrote: [], reads: [] })
+  })
+
+  it('a Fitr that leaves Ramadan twenty-eight days is said to do so; after a Ramadan begun a day early it is twenty-nine', async () => {
+    const fitr = (announced: Held, now: string) => tool(['fitr', '2027-03-08'], { announced, now, typed: '2027-03-08', word: EARLY_WORD })
+    const short = await fitr({ [RAMADAN]: '2027-02-08' }, '2027-03-07T19:00')
+    expect(short.out).toMatch(/وبه يكون رمضان 28 يومًا \(في التقويم 29\)\. ولا يكون الشهر أقل من 29، فراجع نص الإعلان/)
+    // (the announcement is the judge: with its word it is written)
+    expect(short.wrote).toHaveLength(1)
+    const whole = await fitr({ [RAMADAN]: { date: '2027-02-07', early: true } }, '2027-03-07T19:00')
+    expect(whole.out).toMatch(/وبه يكون رمضان 29 يومًا \(في التقويم 29\)\.\n/)
+    expect(whole.wrote).toEqual([{ env: 'next', value: { [RAMADAN]: { date: '2027-02-07', early: true }, [FITR]: { date: '2027-03-08', early: true } } }])
+    // completed to thirty instead, on the same evening: the calendar's day, and no word
+    expect(await tool(['fitr', '2027-03-09'], { announced: { [RAMADAN]: { date: '2027-02-07', early: true } }, now: '2027-03-07T19:00' })).toMatchObject({ code: 0, wrote: [{ value: { [FITR]: '2027-03-09' } }], asked: [expect.any(String)] })
+    // other countries added to it, and one taken back: the mark stays, and the word is not asked for again
+    const held: Held = { [FITR]: { date: '2027-03-08', early: true } }
+    const more = await tool(['fitr', '2027-03-08', '--zones', 'Asia/Kuwait'], { announced: held, now: '2027-03-07T20:00', typed: '2027-03-08' })
+    expect(more).toMatchObject({ code: 0, wrote: [{ value: { [FITR]: { date: '2027-03-08', zones: ['Asia/Kuwait'], early: true } } }], asked: [expect.any(String)] })
+    expect((await tool(['undo', 'fitr', '--zones', 'Asia/Kuwait'], { announced: more.wrote[0].value, now: '2027-03-07T20:00', typed: '2027-03-08' })).wrote[0].value).toEqual(held)
+    expect((await tool(['undo', 'fitr'], { announced: held, now: '2027-03-07T20:00', typed: '2027-03-08' })).wrote[0].value).toEqual({})
   })
 
   it('takes an announcement back, and it alone', async () => {
@@ -256,14 +327,16 @@ describe('the server lays it over its file (src/hijri-announced.ts)', () => {
   const sent = (value: object | string | undefined, t: string, file = FILE) =>
     JSON.parse(hijriFileAt(withAnnounced(file, typeof value === 'object' ? JSON.stringify(value) : value), Date.parse(`${t}:00+03:00`))) as Sent
 
-  it('a day is judged as the tool judges it: the same two for each of the three, this year and the next ones', () => {
+  it('a day is judged as the tool judges it: the same two for each of the three, this year and the next ones, and the day before them with the mark alone', () => {
     for (const which of ['ramadan', 'fitr', 'adha'])
       for (const from of ['2026-12-25', '2027-06-01', '2028-06-01', '2029-06-01']) {
         const of = announcement(which, at(`${from}T12:00`))
         for (let k = -4; k <= 4; k++) {
           const day = new Date(Date.parse(`${of.calendar}T12:00:00Z`) + k * 86_400_000).toISOString().slice(0, 10)
           const night = at(`${of.evening}T18:00`)
-          expect([day, announcedOf(of.key, day) !== null]).toEqual([day, check(which, day, night).ok])
+          expect([day, announcedOf(of.key, day, true) !== null]).toEqual([day, check(which, day, night).ok])
+          expect([day, announcedOf(of.key, day) !== null]).toEqual([day, k === 0 || k === 1])
+          for (const mark of [false, 'true', 1, undefined]) expect(announcedOf(of.key, day, mark) !== null, `${day} ${mark}`).toBe(k === 0 || k === 1)
         }
       }
     for (const [k, d] of [['1448-10-02', '2027-03-10'], ['1448-1-1', '2027-03-09'], [FITR, '2027-02-30'], [FITR, 20270309], [FITR, null], ['mawlid', '2027-03-09']] as const) expect(announcedOf(k, d), `${k} ${d}`).toBeNull()
@@ -277,6 +350,19 @@ describe('the server lays it over its file (src/hijri-announced.ts)', () => {
   it('Ramadan names its month: 0 on the calendar’s day, −1 a day later', () => {
     expect(sent({ [RAMADAN]: '2027-02-08' }, '2027-02-06T20:00')).toMatchObject({ months: { '1448-09': 0 }, offset: 0, announced: { [RAMADAN]: '2027-02-08' } })
     expect(sent({ [RAMADAN]: '2027-02-09' }, '2027-02-08T20:00')).toMatchObject({ months: { '1448-09': -1 }, offset: -1 })
+  })
+
+  it('a day before the calendar’s with the tool’s mark: Ramadan 1, an Eid on that day; without the mark, or two days before it, nobody’s word', () => {
+    const early = { [RAMADAN]: { date: '2027-02-07', early: true } }
+    expect(sent(early, '2027-02-06T20:00')).toMatchObject({ months: { '1448-09': 1 }, offset: 1, announced: early })
+    expect(sent({ ...early, [FITR]: { date: '2027-03-08', early: true } }, '2027-03-07T19:00')).toMatchObject({ occasions: { eidFitr: { on: true, date: '2027-03-08', zones: ['Asia/Riyadh'] } }, announced: { [FITR]: { date: '2027-03-08', early: true } } })
+    expect(sent({ ...early, [FITR]: { date: '2027-03-08', early: true } }, '2027-03-07T18:40').occasions.eidFitr.on).toBe(false)
+    // the month it makes of thirty, where the Eid is on the calendar's day
+    expect(sent({ ...early, [FITR]: '2027-03-09' }, '2027-03-07T20:00').months).toEqual({ '1448-09': 1, '1448-10': 0 })
+    for (const v of ['2027-02-07', { date: '2027-02-07' }, { date: '2027-02-07', early: 'true' }, { date: '2027-02-06', early: true }, { date: '2027-02-10', early: true }]) expect(sent({ [RAMADAN]: v }, '2027-02-06T20:00').announced, JSON.stringify(v)).toEqual({})
+    // the mark on a day that needs none is not said back
+    expect(sent({ [RAMADAN]: { date: '2027-02-08', early: true } }, '2027-02-06T20:00').announced).toEqual({ [RAMADAN]: '2027-02-08' })
+    expect(sent({ [FITR]: { date: '2027-03-08', zones: ['Asia/Kuwait'], early: true } }, '2027-03-07T19:00').announced).toEqual({ [FITR]: { date: '2027-03-08', zones: ['Asia/Kuwait'], early: true } })
   })
 
   it('an Eid is on from seven in the evening before its day, for the Kingdom, and Ramadan completed to thirty is said at once', () => {
@@ -367,6 +453,19 @@ describe('what the app will say (scripts/announce/say.ts), by the app’s own fu
     const ramadan = say('Asia/Riyadh', { which: 'ramadan', evening: '2027-02-06', date: '2027-02-08', announced: { [RAMADAN]: '2027-02-08' } }).join('\n')
     expect(ramadan).toMatch(/7 فبراير، ليلًا: ٣٠ شعبان[\s\S]*ومنبّه السحور يرنّ قبل فجر الغد[\s\S]*8 فبراير، ظهرًا: ١ رمضان ١٤٤٨ هـ · رمضان اليوم/)
   }, 60_000)
+
+  it('Ramadan a day before the calendar’s: tomorrow, with its suhoor; and its twenty-ninth evening, with no word of the Eid yet, neither names nor denies it', () => {
+    const early = { [RAMADAN]: { date: '2027-02-07', early: true } }
+    const [, evening, day] = say('Asia/Riyadh', { which: 'ramadan', evening: '2027-02-06', date: '2027-02-07', announced: early })
+    expect(evening).toMatch(/6 فبراير[^:]*: ٢٩ شعبان ١٤٤٨ هـ · رمضان غدًا[\s\S]*ومنبّه السحور يرنّ قبل فجر الغد/)
+    expect(day).toMatch(/7 فبراير، ظهرًا: ١ رمضان ١٤٤٨ هـ · رمضان اليوم/)
+    const waits = say('Asia/Riyadh', { which: 'fitr', evening: '2027-03-07', date: '2027-03-09', announced: early })
+    expect(waits[1]).toMatch(/7 مارس[^:]*: ٢٩ رمضان ١٤٤٨ هـ · بلا اسم للعيد، وتحت التاريخ أن العبرة بالإعلان[\s\S]*ومنبّه السحور يرنّ قبل فجر الغد/)
+    expect(waits[2]).toMatch(/8 مارس، ظهرًا: ٣٠ رمضان ١٤٤٨ هـ · بلا اسم للعيد/)
+    const eid = say('Asia/Riyadh', { which: 'fitr', evening: '2027-03-07', date: '2027-03-08', announced: { ...early, [FITR]: { date: '2027-03-08', early: true } } })
+    expect(eid[1]).toMatch(/٢٩ رمضان ١٤٤٨ هـ · عيد الفطر غدًا[\s\S]*ولا منبّه سحور/)
+    expect(eid[2]).toMatch(/8 مارس، ظهرًا: ١ شوال ١٤٤٨ هـ · عيد الفطر اليوم/)
+  }, 60_000)
 })
 
 describe('the way from a phone (.github/workflows/announce.yml)', () => {
@@ -400,6 +499,8 @@ describe('the way from a phone (.github/workflows/announce.yml)', () => {
     expect(step({ WHICH: 'fitr', DATE: '2027-03-09', AGAIN: '2027-03-09', CLOUDFLARE_API_TOKEN: 'x' }).out).toBe('[fitr][2027-03-09][--confirm][2027-03-09]')
     expect(step({ WHICH: 'undo fitr', DATE: '2027-03-09', AGAIN: '2027-03-09', CLOUDFLARE_API_TOKEN: 'x' }).out).toBe('[undo][fitr][--confirm][2027-03-09]')
     expect(step({ WHICH: 'fitr', DATE: '2027-03-09', AGAIN: '', ZONES: 'Asia/Kuwait, Asia/Qatar' }).out).toBe('[fitr][2027-03-09][--zones][Asia/Kuwait, Asia/Qatar][--show]')
+    // a day before the calendar's: its word goes with it, one word of two
+    expect(step({ WHICH: 'ramadan', DATE: '2027-02-07', AGAIN: '2027-02-07', EARLY: EARLY_WORD, CLOUDFLARE_API_TOKEN: 'x' }).out).toBe(`[ramadan][2027-02-07][--confirm][2027-02-07][--early][${EARLY_WORD}]`)
     // a date that is a command stays a word
     expect(step({ WHICH: 'fitr', DATE: '$(touch /tmp/x); 1', AGAIN: '' }).out).toBe('[fitr][$(touch /tmp/x); 1][--show]')
   })
