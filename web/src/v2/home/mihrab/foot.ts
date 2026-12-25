@@ -178,7 +178,7 @@ export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasi
       // what the most of the foot leaves lacking, the prayer's name gives, and «when» with it
       for (let k = 1; next && !short && k > NAME_LEAST; ) {
         const lack = next.foot + y + given + 8 - bar - FOOT_MOST * s
-        if (lack <= 0.25) break
+        if (lack <= 0) break
         k = Math.max(NAME_LEAST, Math.floor((k - Math.max(0.01, (lack * k) / next.gives)) * 1000) / 1000)
         next = setLine(page, k)
       }
