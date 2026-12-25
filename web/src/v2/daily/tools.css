@@ -120,6 +120,7 @@
   display: inline-flex;
   align-items: center;
   min-height: 44px;
+  padding: 2px 0; /* (two long credits, one under the other: 8 px between their words) */
   color: var(--gold-dark);
   text-decoration: underline;
   text-underline-offset: 3px;

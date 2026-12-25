@@ -205,12 +205,16 @@ describe('off: the settings as they were (ramadan-148)', () => {
       .replace(/ {6}\{\/\* «منبّه السحور» and «ضبط التاريخ الهجري»[\s\S]*?<\/Suspense>\n/, '')
       .replace(/\/\/ «نمط التصميم».*\n\/\/ VITE_THEME_INK=on only.*\nconst StyleSettings = .*\n/, '')
       .replace(/ {6}\{import\.meta\.env\.VITE_THEME_INK === 'on' && StyleSettings \? \(\n[\s\S]*?\n {6}\) : \(\n {8}(.*)\n {6}\)\}\n/, '      $1\n')
+      // the buttons at the foot: the same six in the same grid, each column as wide as its longest word (small-screens-1225)
+      .replace("import { Actions } from './Actions'\n", '')
+      .replace(/ {6}<Actions>\n([\s\S]*?) {6}<\/Actions>\n/, '      <div className="actions">\n$1      </div>\n')
     expect(strip).toBe(execFileSync('git', ['show', `${BASE}:web/src/components/Sheets.tsx`], { cwd: ROOT, encoding: 'utf8' }))
   })
   for (const lang of ['ar', 'en', 'ur'] as Lang[]) {
     it(`${lang}: SettingsSheet renders the base's markup, in a browser and in the app`, () => {
       // the two rows of Ramadan 1.4.0 are chunks of their own: here, before they load, an empty boundary and nothing else
-      const render = (l: Lang, node: unknown) => bare(renderIn(l, node))
+      // (and the foot's grid with its one class more: the same buttons, small-screens-1225)
+      const render = (l: Lang, node: unknown) => bare(renderIn(l, node)).replace('<div class="actions is-whole">', '<div class="actions">')
       const web = render(lang, h(SettingsSheet, props()))
       expect(web).toBe(render(lang, h(SettingsSheetB, props())))
       expect(web).not.toContain('sp-')

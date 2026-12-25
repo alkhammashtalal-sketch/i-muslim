@@ -1,0 +1,43 @@
+/* The words of the settings' controls whole on the smallest phones, in every language (CLAUDE.md §8 «لا تلاصق ولا قص»;
+ * e2e/new-screens-langs-1225.spec.ts). Each rule acts only where a word is wider than the room it had: elsewhere nothing moves.
+ * Read with the settings, never at the first screen. */
+
+/* The buttons at the foot (components/Actions.tsx): a column is no narrower than its longest word; one column where two do not fit. */
+.actions.is-whole {
+  grid-template-columns: repeat(2, minmax(min-content, 1fr));
+}
+.actions.is-whole.is-one {
+  grid-template-columns: minmax(0, 1fr);
+}
+.actions.is-whole .btn {
+  overflow-wrap: break-word;
+}
+
+/* The adhan's three choices beside each prayer (native/AdhanSettings.tsx): on one line as long as the longest word of each has its
+ * room («മൃദുവായ ഓർമ്മപ്പെടുത്തൽ» at 320), and 10 px between two lines, so each keeps its own touch above and below (app.css). */
+.adhan-simple .segmented {
+  flex-wrap: wrap;
+  row-gap: 10px;
+}
+.adhan-simple .segmented button {
+  flex: 1 1 0;
+  min-width: min-content;
+  max-width: max-content;
+}
+/* (the settings' own page has a track the choices fill: polish/settings, theme/settings) */
+.sp .adhan-simple .segmented button {
+  max-width: none;
+}
+
+/* The builder's entry (v2/home/sky/LookSettings.tsx) at 320: its two pages stand nearer its words, and nearer its edges. */
+@media (max-width: 340px) {
+  .v2-build-entry {
+    padding: 20px 12px;
+  }
+  .v2-build-row {
+    gap: 8px;
+  }
+}
+.v2-build-hint {
+  overflow-wrap: anywhere;
+}

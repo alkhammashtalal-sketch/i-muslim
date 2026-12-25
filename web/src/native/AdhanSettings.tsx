@@ -24,6 +24,7 @@ import { loadPushPrefs } from '../v2/daily/push'
 import { SoundRows } from './SoundRows'
 import type { Listen } from './sound-listen'
 import './adhan-settings.css'
+import '../components/settings-fit.css'
 import './adhan-always.css'
 import { checkText } from './adhan-check-strings'
 
@@ -430,7 +431,7 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
       {PRAYERS.map((p) => {
         const now = simpleOf(modeFor(prefs, p, legacy))
         return (
-          <div key={p} className="row" data-testid={`adhan-simple-${p}`}>
+          <div key={p} className="row adhan-simple" data-testid={`adhan-simple-${p}`}>
             <span className="row-label" id={`adhan-simple-${p}-label`}>
               {prayerName(lang, p)}
             </span>
