@@ -81,11 +81,12 @@ for (const lang of ['ar', 'en'] as const)
     let gone = true
     await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
     await page.route((u) => u.pathname.startsWith('/api/'), (r) => r.abort())
-    await page.route((u) => u.pathname.startsWith('/qudsi/'), (r) =>
-      gone
-        ? r.abort('internetdisconnected')
-        : r.fulfill({ json: { v: 1, m: 164, epoch: '2026-11-20', source: { name: '', url: '', note: '' }, items: [{ n: row.n, text: row.text, grade: row.grade, takhrij: '', narrator: null, more: [] }], he: {} } }),
-    )
+    // (the Arabic's file, and a language's own: its numbers and its translations, here none)
+    const files: Record<string, object> = {
+      ar: { v: 1, m: 164, epoch: '2026-11-20', source: { name: '', url: '', note: '' }, items: [{ n: row.n, text: row.text, grade: row.grade, takhrij: '', narrator: null, more: [] }], he: {} },
+      en: { v: 1, lang: 'en', numbers: [], tr: {} },
+    }
+    await page.route((u) => u.pathname.startsWith('/qudsi/'), (r) => (gone ? r.abort('internetdisconnected') : r.fulfill({ json: files[/(\w+)\.json$/.exec(new URL(r.request().url()).pathname)![1]] })))
     await page.goto(`/today/qudsi/1?lang=${lang}`)
     const said = page.getByTestId('qudsi-page').getByRole('alert')
     await expect(said).toContainText(TOOLS[lang].failed, { timeout: 30_000 })
