@@ -55,7 +55,7 @@ test('a file that a release took away is a fault of ours, and Back from the card
   await page.route(/\/assets\/Books-[^/]+\.js$/, (r) => r.fulfill({ status: 200, contentType: 'text/html; charset=utf-8', body: '<!doctype html><title>muslim</title>' }))
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
   await page.goto('/today/tasbih?lang=ar')
-  const before = page.locator('main h1, main h2').first()
+  const before = page.locator('.dt-head h1')
   await expect(before).toContainText(/\S/, { timeout: 30_000 })
   const words = await before.innerText()
   // the app's own way to the library, in the same document

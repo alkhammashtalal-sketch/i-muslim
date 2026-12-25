@@ -218,8 +218,7 @@ export function AskCard({
     const whole = empty && !short
     const grow = short ? Math.max(1, parseFloat(cs.fontSize) / 19) : whole ? Math.max(1, parseFloat(getComputedStyle(document.documentElement).fontSize) / 16) : 1
     const box = Math.min(h, (empty ? 260 : 140) * grow)
-    // (and the field's own edge, where a look draws one: «الخليل», 1 px above and under)
-    el.style.height = `${box + el.offsetHeight - el.clientHeight}px`
+    el.style.height = `${box}px`
     el.style.maxHeight = whole ? 'none' : ''
     // Its ink in the box's middle, by moving the text within the same height (add-on 0072-add286 §3: on one line, and on
     // two or three as well, where build 40 left the lines low): the first line's letters make the top, the last line's
@@ -257,13 +256,12 @@ export function AskCard({
         // capsule is the form's), and WebKit leaves a textarea's placeholder where it was when only its padding changes
         // (the simulator: «Écrivez votre question» stayed 2.7 px high while typed text moved).
         if (Math.abs(k) >= 0.05) el.style.translate = `0 ${-k}px`
-      } else if (room) {
-        // as without the room, where a negative padding is dropped: the room, and what is left of the move above it
-        el.style.paddingTop = `${room + Math.max(0, pt - k)}px`
-        el.style.paddingBottom = `${pb + k}px`
       } else {
-        el.style.paddingTop = `${pt - k}px`
-        el.style.paddingBottom = `${pb + k}px`
+        // What is taken from above goes under, and no more: with nothing above to take, nothing moves and the field stays as high as its
+        // lines («الخليل» at the largest text: 132 px in 130). Above it the look's room, where it keeps one.
+        const up = Math.min(k, pt)
+        el.style.paddingTop = `${room + pt - up}px`
+        el.style.paddingBottom = `${pb + up}px`
       }
     }
   }, [t.placeholder, shown, short])
