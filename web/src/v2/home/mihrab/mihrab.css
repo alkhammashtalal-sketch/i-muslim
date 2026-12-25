@@ -634,8 +634,10 @@
   color: #8a5a1c;
 }
 .mh-next-sunan {
-  margin: 0;
+  /* clear of the screen's edges: at Asr the German line was as wide as the iPhone SE */
+  margin: 0 24px;
   text-align: center;
+  text-wrap: balance;
   font: 400 13px var(--mh-plex);
   color: #5b4630;
 }
