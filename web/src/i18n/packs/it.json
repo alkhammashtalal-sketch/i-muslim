@@ -2089,7 +2089,7 @@
   "before": "Prima dell’adhan del Fajr",
   "next": "Suona {day} alle {time}; l’adhan del Fajr è alle {fajr}.",
   "other": "Altri giorni di digiuno",
-  "otherNote": "Non suona nei giorni che il calendario segna come non di digiuno.",
+  "otherNote": "Non suona nei due Eid né nei giorni del Tashriq.",
   "monThu": "Lunedì e giovedì",
   "snoozeNote": "Il rinvio è di dieci minuti, mai oltre l’adhan del Fajr.",
   "gentle": "Un suono delicato",
@@ -2118,6 +2118,7 @@
   "setHijri": "Data hijri",
   "todayAfter": "Oggi dopo la regolazione: {date}",
   "appliesTo": "Si applica al calendario, al Ramadan, alla sveglia del suhur e ai widget.",
+  "appliesHere": "Si applica al calendario, al Ramadan e ai widget. Nel Ramadan la sveglia del suhur segue il calendario dell’Arabia Saudita.",
   "globalNote": "Con una regolazione generale dopo l’annuncio della Corte Suprema: {n}"
  },
  "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
@@ -2183,7 +2184,7 @@
   "status.recSix": "digiunare sei dei suoi giorni è raccomandato",
   "status.recMore": "digiunare molto in esso è raccomandato",
   "status.not": "non è un giorno di digiuno",
-  "status.notHabit": "non si digiuna, tranne chi vi ha il suo digiuno abituale",
+  "status.notHabit": "si digiuna solo per abitudine, recupero o voto",
   "status.single": "digiunarlo da solo è sconsigliato, se non con un giorno prima o dopo",
   "names.mon": "Lunedì",
   "names.thu": "Giovedì",
@@ -3846,7 +3847,9 @@
   "alarmSub": "Adhan del Fajr alle {time}",
   "notifBody": "L’adhan del Fajr è alle {time}, tra {d}.",
   "snooze": "Posticipa",
-  "doubt": "Se l’Eid è annunciato, oggi non si digiuna; altrimenti si completano i trenta."
+  "doubt": "Se l’Eid è annunciato, oggi non si digiuna; altrimenti si completano i trenta.",
+  "thirtieth": "Se il Ramadan è annunciato, oggi è il suo primo giorno; altrimenti si digiuna solo per abitudine, recupero o voto.",
+  "before": "Oggi si digiuna solo per abitudine, recupero o voto."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "Pronto dalla prima apertura",

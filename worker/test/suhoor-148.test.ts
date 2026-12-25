@@ -19,6 +19,7 @@ afterAll(() => vi.unstubAllGlobals())
 const S = await import('../../web/src/native/suhoor')
 const { suhoorSide } = await import('../../web/src/native/suhoor-device')
 const { SUHOOR_TEXT } = await import('../../web/src/native/suhoor-strings')
+const { RAMADAN_PARTS } = await import('../../web/src/v2/daily/ramadan/parts/strings')
 const { planAlerts, alertId, IOS_PENDING_LIMIT, ALL_KINDS } = await import('../../web/src/native/bells')
 const { budgetPlan, PRAYER_FLOOR_DAYS, isBell } = await import('../../web/src/native/goal-budget')
 const { reschedule } = await import('../../web/src/native/notify')
@@ -118,6 +119,8 @@ describe('the other fasting days (the person’s choice)', () => {
     expect(may.map((x) => hijri(x.day).day)).toEqual([14, 15])
     const eid = slots('2027-03-01T00:00:00Z', { monThu: true, white: true })
     expect(eid.some((x) => hijri(x.day).month === 10 && hijri(x.day).day === 1)).toBe(false)
+    // and that is what the settings say of the days it leaves out, no more
+    expect(RAMADAN_PARTS.ar.otherNote).toBe('لا يرنّ في العيدين ولا أيام التشريق.')
   })
   it('off: none of them', () => {
     expect(slots('2026-12-10T00:00:00Z').filter((x) => x.reason !== 'ramadan')).toEqual([])

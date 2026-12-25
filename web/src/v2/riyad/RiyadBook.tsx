@@ -17,6 +17,7 @@ import { riyadDeck } from '../cards/decks'
 import type { Deck } from '../cards/model'
 import { num } from '../daily/format'
 import { openToday, Screen } from '../daily/Screen'
+import { InStyle } from '../in-style'
 import { contentDir } from '../lang/served'
 import { GradeBadge } from '../hadith/GradeBadge'
 import { useRiyad } from './riyad-data'
@@ -42,6 +43,11 @@ import './riyad.css'
 // One hadith in the premium design (relay/w1/topics/empty-screens-premium.md B9 item 2), in a build with
 // VITE_POLISH_EMPTY=on only (polish/empty/RiyadHadithPremium.tsx); off, the branch is dead code and not in the build.
 const HadithPremium = import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => import('../polish/empty/RiyadHadithPremium')) : null
+// The book in «حبر» (theme/hadith/): a hadith (the approved board all-pages-1224/screens/hadith.png) beside the premium one, its
+// index and its chapters beside the screen below; in a build with VITE_THEME_INK=on only, in any other each is null
+// (v2/in-style.tsx).
+const HadithInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => import('../../theme/hadith/RiyadHadithInk')) : null
+const RiyadInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../theme/hadith/RiyadInk')) : null
 
 function go(path: string) {
   openToday(path)
@@ -290,19 +296,33 @@ export function RiyadBook() {
   if (import.meta.env.VITE_POLISH_EMPTY === 'on' && HadithPremium) {
     const one = ar && chapter && n ? (ar.hadiths[String(n)] ?? null) : null
     const view = riyadPremiumView(bab, n, ready, !!one)
-    if (view)
-      return (
+    if (view) {
+      const page = (
         <Suspense fallback={null}>
           <HadithPremium book={view === 'hadith' ? ar : null} h={view === 'hadith' ? one : null} own={own} en={en} />
         </Suspense>
       )
+      return HadithInk ? <InStyle ink={<HadithInk book={view === 'hadith' ? ar : null} h={view === 'hadith' ? one : null} own={own} en={en} />} ornate={page} /> : page
+    }
   }
-  return (
+  const page = (
     <Screen title={s.title}>
       <div className="tool ry-screen" data-testid="riyad">
         {ready && !ar && <p className="dt-intro">{s.missing}</p>}
         {ar && (chapter ? <Chapter book={ar} bab={chapter} focus={n} own={own} en={en} /> : <Index book={ar} own={own} en={en} />)}
       </div>
     </Screen>
+  )
+  return RiyadInk ? (
+    <InStyle
+      ink={
+        <RiyadInk title={s.title} bab={chapter ? bab : null}>
+          {page.props.children}
+        </RiyadInk>
+      }
+      ornate={page}
+    />
+  ) : (
+    page
   )
 }

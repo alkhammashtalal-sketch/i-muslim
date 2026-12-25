@@ -80,18 +80,22 @@ describe('the suhoor of the thirtieth of Sha’ban, for who fasts it by habit or
     const that = (t: number) => show(t).startsWith('2028-01-27')
     const day = async (choice: object, extra?: Record<string, boolean>) => {
       const x = await open(now, { suhoor: true, choice, global: 0, eids, ...(extra ? { extra } : {}) })
+      const first = (body: unknown) => String(body).split('\n')[0].replace(/^أذان الفجر .+/, 'the Fajr')
       return [
-        x.notifications.filter((n) => that(n.extra.at) && n.title === 'السحور').length,
+        x.notifications.filter((n) => that(n.extra.at) && n.title === 'السحور').map((n) => first(n.body)),
         // what the phone's own read may take away or bring (SuhoorPlanCore.swift moonPlan): the numbers each is right under
-        (x.moon?.items ?? []).filter((i) => i.kind === 'suhoor' && that(i.at)).map((i) => i.globals.join()),
+        Object.fromEntries((x.moon?.items ?? []).filter((i) => i.kind === 'suhoor' && that(i.at)).map((i) => [i.globals.join(), first(i.notification.body)])),
       ]
     }
-    expect(await day({ monThu: true })).toEqual([1, []])
-    expect(await day({ days: ['2028-01-27'] })).toEqual([1, []])
-    expect(await day({ on: false, days: ['2028-01-27'] })).toEqual([1, []])
+    expect(await day({ monThu: true })).toEqual([['the Fajr'], {}])
+    // one intended: under every number one of the three is right, each with what the day is by it (suhoor.ts eveOf)
+    const [thirtieth, before] = ['إن أُعلن رمضان فهو أوله، وإلا فلا يُصام إلا لعادة أو قضاء أو نذر.', 'لا يُصام إلا لعادة أو قضاء أو نذر.']
+    const three = [[thirtieth], { '0': thirtieth, '-1': before, '-2,1,2': 'the Fajr' }]
+    expect(await day({ days: ['2028-01-27'] })).toEqual(three)
+    expect(await day({ on: false, days: ['2028-01-27'] })).toEqual(three)
     // the same with the reminders on, where the calendar's own planner places a day intended (calendar-plan.ts)
-    expect(await day({ days: ['2028-01-27'] }, { fastMonThu: true })).toEqual([1, []])
-    expect(await day({})).toEqual([0, ['1,2']])
+    expect(await day({ days: ['2028-01-27'] }, { fastMonThu: true })).toEqual(three)
+    expect(await day({})).toEqual([[], { '1,2': 'the Fajr' }])
   })
 })
 describe('east of Riyadh', () => {

@@ -238,9 +238,9 @@ describe('Android back button (Testers Community report, 10 Dec)', () => {
         ;(/data-back/.test(m[0]) ? marked : unmarked).push(path.basename(f, '.tsx'))
       }
     }
-    expect([...new Set(marked)].sort()).toEqual(['Builder', 'SkyCard', 'SkyViewer', 'SkyWhole', 'TafsirBox', 'TasbihPremium'])
+    expect([...new Set(marked)].sort()).toEqual(['Builder', 'SkyCard', 'SkyViewer', 'SkyWhole', 'TafsirBox', 'TasbihInk', 'TasbihPremium'])
     // the builder's own two questions are inside it, and its Esc answers them; the rest are left as the welcome is
-    expect([...new Set(unmarked)].sort()).toEqual(['Builder', 'Journey', 'UpdatePrompt', 'Welcome'])
+    expect([...new Set(unmarked)].sort()).toEqual(['Builder', 'Journey', 'JourneyInk', 'UpdatePrompt', 'Welcome'])
     for (const f of new Set(marked)) expect(fs.readFileSync(path.join(src, files.find((x) => x.endsWith(`/${f}.tsx`))!), 'utf8'), f).toContain("'Escape'")
   })
 

@@ -1974,7 +1974,7 @@
   "before": "Ka hor aadaanka Subax",
   "next": "Wuxuu dhawaaqayaa {day} {time}; aadaanka Subax waa {fajr}.",
   "other": "Maalmaha kale ee soonka",
-  "otherNote": "Ma dhawaaqo maalmaha jadwalku u calaamadeeyo in aan la soomin.",
+  "otherNote": "Ma dhawaaqo labada Ciid iyo maalmaha Tashriiqa.",
   "monThu": "Isniin iyo Khamiis",
   "snoozeNote": "Dib u dhigistu waa toban daqiiqo, mana dhaafto aadaanka Subax.",
   "gentle": "Cod deggan",
@@ -2001,6 +2001,7 @@
   "setHijri": "Taariikhda Hijriga",
   "todayAfter": "Maanta hagaajinta ka dib: {date}",
   "appliesTo": "Wuxuu khuseeyaa jadwalka, Ramadaanka, saacadda suxuurka iyo widget-yada.",
+  "appliesHere": "Wuxuu khuseeyaa jadwalka, Ramadaanka iyo widget-yada. Ramadaanka, saacadda suxuurku waxay raacdaa jadwalka Sacuudi Carabiya.",
   "globalNote": "Oo ay weheliso hagaajin guud ka dib ku dhawaaqista Maxkamadda Sare: {n}"
  },
  "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
@@ -2064,7 +2065,7 @@
   "status.recSix": "soonka lix maalmood oo ka mid ah waa la jecel yahay",
   "status.recMore": "in badan la soomo waa la jecel yahay",
   "status.not": "ma aha maalin la soomo",
-  "status.notHabit": "lama soomo, marka laga reebo qofka uu soonkiisa caadiga ahi ku beegmo",
+  "status.notHabit": "waa soonka caadiga ah, qadada ama nadarka oo keliya",
   "status.single": "in keligiis la soomo waa karaahiyo, marka laga reebo maalin ka horreysa ama ka dambeysa oo lala soomo",
   "names.mon": "Isniin",
   "names.thu": "Khamiis",
@@ -3719,7 +3720,9 @@
   "alarmSub": "Aadaanka Subax {time}",
   "notifBody": "Aadaanka Subax waa {time}, {d} kadib.",
   "snooze": "Dib u dhig",
-  "doubt": "Haddii Ciid lagu dhawaaqay, maanta lama soomo; haddii kale soddon buuxiya."
+  "doubt": "Haddii Ciid lagu dhawaaqay, maanta lama soomo; haddii kale soddon buuxiya.",
+  "thirtieth": "Haddii Ramadaan lagu dhawaaqay, maanta ayuu bilaabmayaa; haddii kale waa soonka caadiga ah, qadada ama nadarka oo keliya.",
+  "before": "Maanta waa soonka caadiga ah, qadada ama nadarka oo keliya."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "Diyaar laga bilaabo furitaanka koowaad",

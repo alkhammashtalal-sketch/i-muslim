@@ -8,7 +8,10 @@
 //   - the scene: standing, he is 28–36% of the picture's height as the board has him; the window stays in the painting, of the
 //     stage's shape, and moves with the joints alone; the Hajj's marble lies exactly over the rug's place in the painting;
 //   - the surfaces: whole numbers everywhere in every posture, nothing under the ground, the robe one surface from the hem to
-//     the collar and each sleeve one to the cuff.
+//     the collar and each sleeve one to the cuff;
+//   - the wiping of the head in the wudu (25 Dec 2026: «وامسحوا برءوسكم», 3444): the head uncovered through the whole lesson in
+//     both looks, the hands on the hair itself from its line above the forehead to its end at the nape and back, in the same
+//     time, and never through the head; the prayer's cap and the ihram's bare head as they were.
 import crypto from 'node:crypto'
 import fs from 'node:fs'
 import path from 'node:path'
@@ -24,6 +27,17 @@ const cut = (src: string, from: string, to: string) => {
   return crypto.createHash('sha256').update(src.slice(a, b)).digest('hex').slice(0, 16)
 }
 
+/** The wudu's companion without what wipes the head, which is no longer c962c267f's (the describe at the end). */
+const butTheWiping = (src: string) => {
+  const out = (s: string, from: string, to: string) => {
+    const a = s.indexOf(from)
+    expect(a, from).toBeGreaterThan(-1)
+    return s.slice(0, a) + s.slice(s.indexOf(to, a))
+  }
+  const its = out(out(src, '  // wudu, the head: the hand laid over', '  // wudu, the ears (Ibn Baz 8680'), "// the figure's short hair, as the hands pass", 'function wuduTargets(')
+  return out(its, "    case 'head': {", "    case 'ears':")
+}
+
 const PRAYER = 'web/src/lessons/prayer/companion.js', WUDU = 'web/src/lessons/wudu/companion.js'
 
 describe('what was reviewed is untouched', () => {
@@ -31,7 +45,8 @@ describe('what was reviewed is untouched', () => {
     const p = read(PRAYER), w = read(WUDU)
     // the postures and their angles, the joints solved from them, the hands' places, palms and fingers, the elbows
     expect(cut(p, 'const L = { thigh', '// ---- tubes: rings around')).toBe('095c3e16e58f36ae')
-    expect(cut(w, 'const L = { thigh', '// ---- tubes: rings around')).toBe('660928cb310f5357')
+    // (the wudu's but for the wiping of the head: c962c267f's own text without its places of it has this same hash)
+    expect(cut(butTheWiping(w), 'const L = { thigh', '// ---- tubes: rings around')).toBe('985832533cf860ee')
     // the easing between two postures, and the robe under a hand laid on it
     for (const src of [p, w]) {
       expect(cut(src, '  function poseAt(k) {', '  // the robe over the knees and thighs')).toBe('d7b5304135972e9c')
@@ -64,7 +79,8 @@ describe('what was reviewed is untouched', () => {
         const a = figures(was.measure()), b = figures(now.measure())
         expect(Object.keys(b).length, `${kind} ${pose}`).toBe(Object.keys(a).length)
         let worst = 0
-        for (const k of Object.keys(a)) (numbers++, (worst = Math.max(worst, Math.abs(a[k] - b[k]))))
+        // the hands that wipe the head follow each figure's own hair (below)
+        for (const k of Object.keys(a)) if (pose !== 'wHead' || !k.startsWith('hands')) (numbers++, (worst = Math.max(worst, Math.abs(a[k] - b[k]))))
         expect(worst, `${kind} ${pose}`).toBe(0)
         // and what is drawn round them: whole numbers, nothing under the ground, every normal a direction
         let low = 9, bad = 0
@@ -170,6 +186,175 @@ describe('the scene', () => {
     const src = read('web/src/lessons/ink-figure.js')
     expect(src).not.toMatch(/\b(eye|nose|mouth|lip|brow|beard)s?\b/i)
     expect(read('web/src/lessons/hajj/lesson.js')).toContain("h('span', { class: 'noface', text: t.noface })")
+  })
+})
+
+describe('the wudu’s painted court in the current look', () => {
+  it('is seen from the first frame, with reduced motion perhaps the only one: the canvas over it is cleared to nothing, where three.js begins with opaque black', async () => {
+    const canvas = stage()
+    const { createCompanion } = await import('../../web/src/lessons/wudu/companion.js')
+    const c = canvas(), gl = c.getContext('webgl2') as unknown as Record<string, unknown>
+    let colour = [0, 0, 0, 0], buffer: unknown = null
+    const cleared: number[] = []
+    gl.clearColor = (...x: number[]) => void (colour = x)
+    gl.bindFramebuffer = (_: number, b: unknown) => void (buffer = b)
+    gl.clear = () => void (buffer || cleared.push(colour[3]))
+    const w = createCompanion(c, { still: true, rug: false, quality: true, stage: 'painted' })
+    w.setPose('ready', { instant: true })
+    w.renderNow()
+    expect(cleared.length).toBeGreaterThan(0)
+    expect(cleared.every((alpha) => alpha === 0), cleared.join()).toBe(true)
+  })
+})
+
+describe('the wiping of the head (al-Ma’ida 6, hadith 3444), in both looks', () => {
+  type Hand = { palmC: THREE.Vector3; d: THREE.Vector3; fingers: THREE.Vector3[][]; thumb: THREE.Vector3[] }
+  type Hair = { x: number; y: number; front: number; back: number; nape: number }
+  type Built = { j: { head: THREE.Vector3; headQ: THREE.Quaternion }; hands: Record<'R' | 'L', Hand> }
+  const R = [[0.0088, 0.0082, 0.0074], [0.0089, 0.0083, 0.0075], [0.0086, 0.008, 0.0072], [0.0078, 0.0072, 0.0066]], T = [0.0115, 0.0102, 0.0092]
+  const looks = async () => {
+    const canvas = stage()
+    const w = await import('../../web/src/lessons/wudu/companion.js')
+    const { inkScene } = await import('../../web/src/lessons/ink-scene.js')
+    const { inkFigure } = await import('../../web/src/lessons/ink-figure.js')
+    const ink = inkFigure(new THREE.Group(), { bare: true }).hair as Hair
+    const make = (look: string, still: boolean) => w.createCompanion(canvas(), { still, rug: false, ...(look === 'ink' ? { painted: inkScene('wudu', () => null) } : {}) })
+    return { w, make, hair: { ornate: w.HAIR as Hair, ink } as Record<string, Hair> }
+  }
+  const local = (m: Built, P: THREE.Vector3) => P.clone().sub(m.j.head).applyQuaternion(m.j.headQ.clone().invert())
+  /** each part of a hand: how far it is over the hair (metres) */
+  const over = (overHair: (h: Hair, p: THREE.Vector3) => number, h: Hair, m: Built, hand: Hand) => {
+    const at = (P: THREE.Vector3, r: number) => overHair(h, local(m, P)) - r
+    const digits = [...hand.fingers.map((p, i) => [p, R[i]] as const), [hand.thumb, T] as const]
+    const bones = digits.flatMap(([p, r]) => p.flatMap((P, k) => (k ? [at(P, r[k - 1]), at(P.clone().lerp(p[k - 1], 0.5), r[k - 1])] : [])))
+    return { palm: at(hand.palmC, 0.0135), bones: Math.min(...bones), tips: hand.fingers.map((p, i) => at(p[3], R[i][2])) }
+  }
+
+  it('the head is uncovered from the first step to the last, its hair short; the prayer keeps its cap and the ihram its bare head', () => {
+    const w = read(WUDU), p = read(PRAYER), ink = read('web/src/lessons/ink-figure.js')
+    expect(w).not.toMatch(/const cap\b|\bcap\.(visible|scale)/)
+    expect(w).toContain('const hair = hm(shortHair(), hairM)')
+    expect(w).toContain('const K = inkFig ? P.figure(inkFig, { bare: true }) : null')
+    expect(p).toContain('cap.visible = !opts.ihram')
+    expect(p).toContain('const K = inkFig ? P.figure(inkFig, { ihram: opts.ihram }) : null')
+    expect(ink).toContain('const ihram = !!opts.ihram, bare = ihram || !!opts.bare')
+    // the Hajj's figure is the prayer's in ihram, not the wudu's
+    expect(read('web/src/lessons/hajj/lesson.js')).toContain("from '../prayer/companion.js'")
+  })
+
+  it('the hair, the head and the hands are turned to whoever looks at them: no part is drawn inside out, which a browser leaves out', async () => {
+    const canvas = stage()
+    const { createCompanion } = await import('../../web/src/lessons/wudu/companion.js')
+    const { inkScene } = await import('../../web/src/lessons/ink-scene.js')
+    const [a, b, c, n, q] = Array.from({ length: 5 }, () => new THREE.Vector3())
+    for (const [look, more] of [['ornate', {}], ['ornate, the premium design', { quality: true, stage: 'painted' }], ['ink', { painted: inkScene('wudu', () => null) }]] as const) {
+      const w = createCompanion(canvas(), { still: true, rug: false, ...more })
+      w.setPose('wHead', { instant: true })
+      w.renderNow()
+      let hair = 0
+      w.scene.traverseVisible((o: THREE.Object3D) => {
+        const m = o as THREE.Mesh, g = m.geometry, mat = m.material as THREE.MeshStandardMaterial
+        if (!m.isMesh || mat.side !== THREE.FrontSide || !g.attributes.normal) return
+        const P = g.attributes.position as THREE.BufferAttribute, N = g.attributes.normal as THREE.BufferAttribute, ix = g.index, count = ix ? ix.count : P.count
+        let out = 0, all = 0
+        for (let i = 0; i < count; i += 3) {
+          const at = [0, 1, 2].map((t) => (ix ? ix.getX(i + t) : i + t))
+          a.fromBufferAttribute(P, at[0]), b.fromBufferAttribute(P, at[1]), c.fromBufferAttribute(P, at[2])
+          const face = b.sub(a).cross(c.sub(a))
+          if (face.length() < 2e-9) continue
+          n.set(0, 0, 0)
+          for (const t of at) n.add(q.fromBufferAttribute(N, t))
+          all++
+          if (face.dot(n) > 0) out++
+        }
+        const colour = mat.color?.getHexString()
+        if (colour === '514440') hair++
+        if (all) expect(out / all, `${look}: ${mat.type} ${colour ?? ''}`).toBeGreaterThan(0.95)
+      })
+      // «حبر» draws the hair on the head's own surface (ink-figure.js); the companion's own look has it as a part
+      expect(hair, look).toBe(look === 'ink' ? 0 : 1)
+      // and the crown is closed: over the feet he bends his head, and it is seen from above
+      const { j } = w.measure() as Built, down = new THREE.Vector3(0, -1, 0).applyQuaternion(j.headQ), ray = new THREE.Raycaster(), parts: THREE.Mesh[] = []
+      w.scene.updateMatrixWorld(true)
+      w.scene.traverseVisible((o: THREE.Object3D) => ((o as THREE.Mesh).isMesh && (o as THREE.Mesh).material !== undefined && parts.push(o as THREE.Mesh)))
+      let open = 0
+      for (let x = -4; x <= 4; x++)
+        for (let z = -4; z <= 4; z++) {
+          ray.set(new THREE.Vector3(x * 0.0011 + 0.0002, 0.15, z * 0.0011 + 0.0003).applyQuaternion(j.headQ).add(j.head), down)
+          const hit = ray.intersectObjects(parts, false)[0]
+          if (!hit || hit.distance > 0.06) open++
+        }
+      expect(open, `${look}: the crown`).toBe(0)
+    }
+  })
+
+  it('from the hair’s line above the forehead to its end at the nape and back, on the hair, in the same time', async () => {
+    const { w, make, hair } = await looks()
+    expect(w.CYCLE.head).toEqual({ period: 3800, still: 0.5 })
+    try {
+      for (const look of ['ornate', 'ink'])
+        for (let i = 0; i <= 10; i++) {
+          w.CYCLE.head.still = i / 10
+          const c = make(look, true)
+          c.setPose('wHead', { instant: true })
+          c.renderNow()
+          const m = c.measure() as Built
+          for (const s of ['R', 'L'] as const) {
+            const h = m.hands[s], o = over(w.overHair, hair[look], m, h), said = `${look} ${s} at ${i / 10}`
+            // on it: the palm and every finger within a few millimetres, and no part of the hand within the head
+            expect(o.palm, said).toBeGreaterThan(-0.0005)
+            expect(o.palm, said).toBeLessThan(0.004)
+            expect(o.bones, said).toBeGreaterThan(-0.0005)
+            for (const t of o.tips) expect(t, said).toBeLessThan(0.008)
+            if (i === 0) {
+              const heel = local(m, h.palmC.clone().addScaledVector(h.d, -0.05))
+              expect(heel.z, said).toBeGreaterThan(0.05)
+              expect(Math.abs(w.hairLine(heel.x, heel.y, heel.z)), said).toBeLessThan(0.012)
+            }
+            if (i === 10) {
+              const tip = local(m, h.fingers[1][3])
+              expect(tip.z, said).toBeLessThan(-0.05)
+              expect(Math.abs(w.hairLine(tip.x, tip.y, tip.z)), said).toBeLessThan(0.012)
+            }
+          }
+          // neither hand on the other
+          const [a, b] = [m.hands.R, m.hands.L].map((h) => [...h.fingers.flat(), ...h.thumb])
+          expect(Math.min(...a.flatMap((P) => b.map((Q) => P.distanceTo(Q)))), `${look} at ${i / 10}`).toBeGreaterThan(0.018)
+        }
+    } finally {
+      w.CYCLE.head.still = 0.5
+    }
+  })
+
+  it('on the way to it and from it the hands go round the head, not through it, and never leap', async () => {
+    const { w, make, hair } = await looks()
+    const g = globalThis as unknown as { requestAnimationFrame: (f: (t: number) => void) => number }, raf = g.requestAnimationFrame
+    let frame: ((t: number) => void) | null = null
+    g.requestAnimationFrame = (f) => ((frame = f), 1)
+    try {
+      for (const look of ['ornate', 'ink'])
+        for (const [from, to] of [['wArm', 'wHead'], ['wHead', 'wEars'], ['ready', 'wHead']]) {
+          const c = make(look, false)
+          c.setPose(from, { instant: true })
+          c.renderNow()
+          c.setPose(to)
+          const step = frame!, t0 = performance.now(), was: Record<string, THREE.Vector3> = {}
+          for (let i = 0; i <= 60; i++) {
+            step(t0 + Math.min(1499, i * 25))
+            const m = c.measure() as Built
+            for (const s of ['R', 'L'] as const) {
+              const h = m.hands[s], said = `${look} ${from} > ${to} ${s} at ${i} of 60`
+              // (the finger's own way into the ear is within the side of the head)
+              expect(over(w.overHair, hair[look], m, h).bones, said).toBeGreaterThan(to === 'wEars' ? -0.014 : -0.002)
+              const P = h.fingers[1][2]
+              if (was[s]) expect(P.distanceTo(was[s]), said).toBeLessThan(0.05)
+              was[s] = P.clone()
+            }
+          }
+        }
+    } finally {
+      g.requestAnimationFrame = raf
+    }
   })
 })
 

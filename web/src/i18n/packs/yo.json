@@ -2015,7 +2015,7 @@
   "before": "Ṣaaju Adhan Fajr",
   "next": "Yoo dun {day} ni {time}; Adhan Fajr jẹ ni {fajr}.",
   "other": "Awọn ọjọ aawẹ miiran",
-  "otherNote": "Ko dun ni awọn ọjọ ti kalẹnda samisi pe a ki i gba aawẹ.",
+  "otherNote": "Ko dun ni Ọdun mejeeji ati awọn ọjọ Tashriq.",
   "monThu": "Ọjọ Aje ati Ọjọbọ",
   "snoozeNote": "Idaduro jẹ iṣẹju mẹwaa, ko si kọja Adhan Fajr lae.",
   "gentle": "Ohun pẹlẹ",
@@ -2040,6 +2040,7 @@
   "setHijri": "Ọjọ Hijrah",
   "todayAfter": "Oni lẹyin atunṣe: {date}",
   "appliesTo": "O kan kalẹnda, Ramadan, itaniji saari ati awọn widget.",
+  "appliesHere": "O kan kalẹnda, Ramadan ati awọn widget. Ni Ramadan, itaniji saari n tẹle kalẹnda Saudi Arabia.",
   "globalNote": "Pẹlu atunṣe gbogbogbo lẹyin ikede Ile-ẹjọ Giga julọ: {n}"
  },
  "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
@@ -2101,7 +2102,7 @@
   "status.recSix": "a ṣe gbigba awẹ ọjọ mẹfa ninu rẹ ni ẹni ire",
   "status.recMore": "a ṣe gbigba awẹ pupọ ninu rẹ ni ẹni ire",
   "status.not": "kii ṣe ọjọ awẹ",
-  "status.notHabit": "a ki i gba awẹ rẹ, ayafi ẹni ti awẹ ti o maa n gba ba bọ si i",
+  "status.notHabit": "awẹ ti a maa n gba, awẹ isanpada tabi ti ẹ̀jẹ́ nikan ni a n gba",
   "status.single": "a korira gbigba awẹ rẹ nikan, ayafi pẹlu ọjọ kan ṣaaju rẹ tabi lẹyin rẹ",
   "names.mon": "Ọjọ Aje",
   "names.thu": "Ọjọ Alamisi",
@@ -3748,7 +3749,9 @@
   "alarmSub": "Adhan Fajr ni {time}",
   "notifBody": "Adhan Fajr wa ni {time}, ni {d}.",
   "snooze": "Sun siwaju",
-  "doubt": "Bi a ba ti kede Ọdun, ẹ ma gba awẹ loni. Bi bẹẹ kọ, ẹ pari ọgbọn ọjọ."
+  "doubt": "Bi a ba ti kede Ọdun, ẹ ma gba awẹ loni. Bi bẹẹ kọ, ẹ pari ọgbọn ọjọ.",
+  "thirtieth": "Bi a ba ti kede Ramadan, oni ni ọjọ akọkọ rẹ. Bi bẹẹ kọ, awẹ ti a maa n gba, awẹ isanpada tabi ti ẹ̀jẹ́ nikan ni a n gba loni.",
+  "before": "Awẹ ti a maa n gba, awẹ isanpada tabi ti ẹ̀jẹ́ nikan ni a n gba loni."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "Ó ti ṣetán láti ìgbà àkọ́kọ́ tí o ṣí i",

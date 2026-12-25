@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { lazy, useState } from 'react'
 import type { Grade } from 'ts-fsrs'
 import { useI18n } from '../../i18n'
 import { fmt, numFmt } from '../format'
@@ -9,9 +9,14 @@ import { dismissDueLine, dueLine, GRADES, plan, preview, ratePages, removeFromPl
 import { MORE, MUSHAF } from './strings'
 import { useSuras } from '../../v2/reading/useSuraNames'
 import { numberLocale } from '../../i18n/digits'
+import { InStyle } from '../../v2/in-style'
 
 // Memorisation's screens (add-on 0072-add130 §1.1, the v130 design): the bar over the page while words are hidden, the
 // four answers with each one's next date, the quiet due line, and «خطتي».
+
+// «خطتي» in «حبر» (theme/reader/HifzInk.tsx), in a build with VITE_THEME_INK=on only; in any other it is null
+// (v2/in-style.tsx).
+const HifzInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../theme/reader/HifzInk')) : null
 
 // Intl.DateTimeFormat, not toLocaleDateString: the Android app's dates for Urdu and Malay go through it (native/android/dates.ts).
 const dateFmt = (d: Date, lang: string) => new Intl.DateTimeFormat(numberLocale(lang), { day: 'numeric', month: 'long' }).format(d)
@@ -123,7 +128,7 @@ export function HifzPlan() {
       </button>
     </li>
   )
-  return (
+  const view = (
     <div className="rd-page hifz-plan">
       <PageHead title={m.plan} onBack={() => navigate('/quran')} />
       <p>{m.planIntro}</p>
@@ -143,5 +148,17 @@ export function HifzPlan() {
       <p className="small">{m.planNote}</p>
       <p className="small">{m.fsrsNote}</p>
     </div>
+  )
+  return HifzInk ? (
+    <InStyle
+      ink={
+        <HifzInk title={m.plan} onBack={() => navigate('/quran')}>
+          {view.props.children}
+        </HifzInk>
+      }
+      ornate={view}
+    />
+  ) : (
+    view
   )
 }

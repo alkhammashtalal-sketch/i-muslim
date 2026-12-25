@@ -2057,7 +2057,7 @@
   "before": "Vor dem Fadschr-Adhan",
   "next": "Klingelt {day} um {time}; der Fadschr-Adhan ist um {fajr}.",
   "other": "Andere Fastentage",
-  "otherNote": "Er klingelt nicht an Tagen, die der Kalender als Tage ohne Fasten kennzeichnet.",
+  "otherNote": "Er klingelt weder an den beiden Festen noch an den Taschriq-Tagen.",
   "monThu": "Montag und Donnerstag",
   "snoozeNote": "Das Schlummern dauert zehn Minuten und reicht nie über den Fadschr-Adhan hinaus.",
   "gentle": "Ein sanfter Ton",
@@ -2084,6 +2084,7 @@
   "setHijri": "Hidschra-Datum",
   "todayAfter": "Heute nach der Anpassung: {date}",
   "appliesTo": "Gilt für den Kalender, den Ramadan, den Suhur-Wecker und die Widgets.",
+  "appliesHere": "Gilt für den Kalender, den Ramadan und die Widgets. Im Ramadan folgt der Suhur-Wecker dem Kalender Saudi-Arabiens.",
   "globalNote": "Mit einer allgemeinen Anpassung nach der Bekanntgabe des Obersten Gerichts: {n}"
  },
  "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
@@ -2147,7 +2148,7 @@
   "status.recSix": "das Fasten an sechs seiner Tage ist empfohlen",
   "status.recMore": "viel in ihm zu fasten ist empfohlen",
   "status.not": "an ihm wird nicht gefastet",
-  "status.notHabit": "an ihm wird nicht gefastet, außer von dem, dessen gewohntes Fasten auf ihn fällt",
+  "status.notHabit": "nur gewohntes, nachzuholendes oder gelobtes Fasten",
   "status.single": "ihn allein zu fasten ist verpönt, außer zusammen mit einem Tag davor oder danach",
   "names.mon": "Montag",
   "names.thu": "Donnerstag",
@@ -3802,7 +3803,9 @@
   "alarmSub": "Fadschr-Adhan um {time}",
   "notifBody": "Der Fadschr-Adhan ist um {time}, in {d}.",
   "snooze": "Schlummern",
-  "doubt": "Ist das Fest verkündet, fasten Sie heute nicht; sonst vollenden Sie die dreißig."
+  "doubt": "Ist das Fest verkündet, fasten Sie heute nicht; sonst vollenden Sie die dreißig.",
+  "thirtieth": "Ist der Ramadan verkündet, beginnt er heute; sonst nur gewohntes, nachzuholendes oder gelobtes Fasten.",
+  "before": "Heute nur gewohntes, nachzuholendes oder gelobtes Fasten."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "Bereit ab dem ersten Öffnen",

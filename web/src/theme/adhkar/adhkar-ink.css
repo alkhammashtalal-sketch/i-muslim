@@ -247,6 +247,27 @@
   font-weight: 500;
   color: var(--text);
 }
+/* «الحديث كاملًا» opens downward, by the small chevron the other folds have (and not by WebKit's triangle) */
+.ai .mq-full > summary {
+  justify-content: space-between;
+}
+.ai .mq-full > summary::-webkit-details-marker {
+  display: none;
+}
+.ai .mq-full > summary::after {
+  content: '';
+  flex: none;
+  width: 7px;
+  height: 7px;
+  margin: -4px 5px 0;
+  border: solid var(--muted);
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg);
+}
+.ai .mq-full[open] > summary::after {
+  margin-top: 4px;
+  transform: rotate(-135deg);
+}
 .ai .tool-source {
   min-height: 48px;
 }

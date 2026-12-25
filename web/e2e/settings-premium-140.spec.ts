@@ -250,11 +250,11 @@ test('search (ar, web): «الأذان» = «الاذان» = «الأَذَان
   expect(await page.locator('[data-testid="sp-results"] mark.sp-mark').count()).toBeGreaterThan(0)
   for (const m of await page.locator('[data-testid="sp-results"] mark.sp-mark').allInnerTexts()) expect(m.replace(/[ً-ْ]/g, '').replace(/[أإآ]/g, 'ا')).toBe('الاذان')
   const n = a.length
-  const want = n === 1 ? 'نتيجة' : n === 2 ? 'نتيجتان' : n <= 10 ? `${n.toLocaleString('ar-SA')} نتائج` : `${n.toLocaleString('ar-SA')} نتيجة`
+  const want = n === 1 ? 'نتيجة واحدة' : n === 2 ? 'نتيجتان' : n <= 10 ? `${n.toLocaleString('ar-SA')} نتائج` : `${n.toLocaleString('ar-SA')} نتيجة`
   await expect(page.getByTestId('sp-count')).toHaveText(want.replace(/٬/g, ''))
   // two results exactly: «نتيجتان»
   await q.fill('التنزيلات')
-  await expect(page.getByTestId('sp-count')).toHaveText('نتيجة')
+  await expect(page.getByTestId('sp-count')).toHaveText('نتيجة واحدة')
   // ta marbuta as ha, and the shadda dropped
   await q.fill('نسخه احتياطيه')
   await expect(page.locator('[data-testid="sp-results"] .sp-row')).toHaveCount(1)

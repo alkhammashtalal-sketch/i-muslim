@@ -223,7 +223,16 @@ describe('1. the switch VITE_THEME_INK: off, nothing of «حبر» in the build'
     // «اسأل» (v2/polish/ask/AskPremium.tsx)
     // fifth batch: «القرّاء» and «التنزيلات» (quran/Quran.tsx), «اللغة» (v2/lang/LangPicker.tsx), «عن التطبيق»
     // (components/About.tsx), «المصادر» (v2/sources/Sources.tsx), and the settings' dress (B21's page)
-    const screens = 6 + 3 + 4 + 3 + 6
+    // sixth batch, its second half: «رمضان» (v2/daily/ramadan/RamadanPage.tsx), the occasions and the reminders
+    // (v2/daily/reminders/OccasionPage.tsx, ReminderPage.tsx), the first opening (v2/journey/Journey.tsx), «الخط والحجم»
+    // (v2/reading/ReaderDisplay.tsx)
+    // sixth batch, its first section: a hadith (v2/hadith/HadithPage.tsx), «رياض الصالحين» and a hadith of it
+    // (v2/riyad/RiyadBook.tsx), «الأربعون» (v2/wird/Forty.tsx), the qudsi hadith (v2/home/qudsi/QudsiPage.tsx), «من أقوال السلف»
+    // (v2/daily/salaf/SalafPage.tsx), «هو الله» and a name's page (v2/daily/names/Names.tsx, NamePage.tsx) with the ayah's own
+    // font in a name's card and its sheet (NameCard.tsx, Names.tsx), «محفوظاتي» (quran/Quran.tsx), the Quran's search
+    // (quran/mushaf/SearchPage.tsx), the memorised pages (quran/mushaf/HifzViews.tsx), «عن الترجمات»
+    // (v2/sources/AboutTranslations.tsx), «خطتي» (v2/wird/WirdPlan.tsx) and «جلسة خمس دقائق» (v2/wird/FiveMinutes.tsx)
+    const screens = 6 + 3 + 4 + 3 + 6 + 5 + (1 + 2 + 1 + 1 + 1 + 2 + 2 + 1 + 1 + 1 + 1 + 2)
     expect(ways).toBe(6 + screens)
     expect(read('web/src/main.tsx')).toMatch(/import\.meta\.env\.VITE_THEME_INK === 'on'\n\s+\? import\('\.\/sky-test'\)\.then\(\(m\) => m\.applySkyTest\(\)\)\.then\(\(\) => import\('\.\/theme\/ink-runtime'\)\.then\(\(m\) => m\.startInk\(\), \(\) => undefined\)\)\n\s+: import\('\.\/sky-test'\)\.then\(\(m\) => m\.applySkyTest\(\)\)\n\s+\)\.finally\(start\)/)
     expect(read('web/src/main.tsx')).toMatch(/import\.meta\.env\.VITE_THEME_INK === 'on'\n\s+\? Promise\.all\(\[loadPack\(initialLang\(\)\), w0 && readyUi\(w0\) \? loadReadyUi\(w0\) : null, import\('\.\/theme\/ink-runtime'\)/)

@@ -56,7 +56,7 @@ const ar: FastStrings = {
     recSix: 'يُستحب صيام ستة أيام منه',
     recMore: 'يُستحب الإكثار من الصيام فيه',
     not: 'لا يُصام',
-    notHabit: 'لا يُصام إلا لمن وافق صومًا اعتاده',
+    notHabit: 'لا يُصام إلا لعادة أو قضاء أو نذر',
     single: 'يُكره إفراده بالصيام، إلا مع يوم قبله أو بعده',
   },
   names: {
@@ -96,7 +96,7 @@ const en: FastStrings = {
     recSix: 'fasting six of its days is recommended',
     recMore: 'fasting much in it is recommended',
     not: 'it is not a day of fasting',
-    notHabit: 'it is not fasted, except by one whose habitual fast falls on it',
+    notHabit: 'it is fasted only by habit, as a make-up or for a vow',
     single: 'fasting it alone is disliked, except with a day before or after it',
   },
   names: {
@@ -136,7 +136,7 @@ const ur: FastStrings = {
     recSix: 'اس کے چھ دنوں کے روزے مستحب ہیں',
     recMore: 'اس میں کثرت سے روزے رکھنا مستحب ہے',
     not: 'اس دن روزہ نہیں رکھا جاتا',
-    notHabit: 'اس دن روزہ نہیں رکھا جاتا، سوائے اس کے جس کا معمول کا روزہ اس دن آ جائے',
+    notHabit: 'اس دن معمول، قضا یا نذر کے سوا روزہ نہیں رکھا جاتا',
     single: 'صرف اسی دن کا روزہ مکروہ ہے، سوائے اس کے کہ ایک دن پہلے یا بعد بھی رکھا جائے',
   },
   names: {
@@ -176,7 +176,7 @@ const id: FastStrings = {
     recSix: 'dianjurkan berpuasa enam hari darinya',
     recMore: 'dianjurkan memperbanyak puasa di dalamnya',
     not: 'bukan hari untuk berpuasa',
-    notHabit: 'bukan hari untuk berpuasa, kecuali bagi yang bertepatan dengan puasa kebiasaannya',
+    notHabit: 'hanya untuk puasa kebiasaan, qada, atau nazar',
     single: 'makruh berpuasa pada hari itu saja, kecuali bersama sehari sebelum atau sesudahnya',
   },
   names: {
@@ -216,7 +216,7 @@ const ms: FastStrings = {
     recSix: 'disunatkan berpuasa enam hari daripadanya',
     recMore: 'disunatkan memperbanyak puasa padanya',
     not: 'bukan hari untuk berpuasa',
-    notHabit: 'bukan hari untuk berpuasa, kecuali bagi yang bertepatan dengan puasa kebiasaannya',
+    notHabit: 'hanya untuk puasa kebiasaan, qada atau nazar',
     single: 'makruh berpuasa pada hari itu sahaja, kecuali bersama sehari sebelum atau selepasnya',
   },
   names: {
@@ -256,7 +256,7 @@ const tr: FastStrings = {
     recSix: 'altı gününde oruç tutmak müstehaptır',
     recMore: 'bu ayda çok oruç tutmak müstehaptır',
     not: 'oruç tutulmaz',
-    notHabit: 'âdet edindiği oruca denk gelen dışında oruç tutulmaz',
+    notHabit: 'yalnız alışılagelen, kaza veya adak orucu tutulur',
     single: 'yalnız bu günü oruçla ayırmak mekruhtur, bir gün öncesi veya sonrasıyla birlikte olursa değil',
   },
   names: {
@@ -296,7 +296,7 @@ const fr: FastStrings = {
     recSix: 'jeûner six de ses jours est recommandé',
     recMore: 'jeûner beaucoup en ce mois est recommandé',
     not: 'ce n’est pas un jour de jeûne',
-    notHabit: 'ce n’est pas un jour de jeûne, sauf pour qui y rencontre son jeûne habituel',
+    notHabit: 'on n’y jeûne que par habitude, rattrapage ou vœu',
     single: 'jeûner ce jour seul est déconseillé, sauf avec un jour avant ou après',
   },
   names: {
@@ -336,7 +336,7 @@ const es: FastStrings = {
     recSix: 'se recomienda ayunar seis de sus días',
     recMore: 'se recomienda ayunar mucho en él',
     not: 'no es día de ayuno',
-    notHabit: 'no es día de ayuno, salvo para quien coincida con su ayuno habitual',
+    notHabit: 'solo se ayuna por costumbre, recuperación o voto',
     single: 'ayunarlo solo es desaconsejable, salvo con un día antes o después',
   },
   names: {
@@ -376,7 +376,7 @@ const bn: FastStrings = {
     recSix: 'এর ছয় দিনের রোজা মুস্তাহাব',
     recMore: 'এ মাসে বেশি রোজা রাখা মুস্তাহাব',
     not: 'এ দিন রোজা রাখা হয় না',
-    notHabit: 'এ দিন রোজা রাখা হয় না, তবে যার নিয়মিত রোজা এ দিনে পড়ে তার কথা আলাদা',
+    notHabit: 'এ দিন কেবল নিয়মিত, কাযা বা মানতের রোজা রাখা হয়',
     single: 'শুধু এ দিনটি আলাদা করে রোজা রাখা মাকরূহ, তবে আগের বা পরের একদিন সহ হলে নয়',
   },
   names: {
@@ -416,7 +416,7 @@ const hi: FastStrings = {
     recSix: 'इसके छह दिनों के रोज़े मुस्तहब हैं',
     recMore: 'इसमें अधिक रोज़े रखना मुस्तहब है',
     not: 'इस दिन रोज़ा नहीं रखा जाता',
-    notHabit: 'इस दिन रोज़ा नहीं रखा जाता, सिवाय उसके जिसका नियमित रोज़ा इस दिन पड़े',
+    notHabit: 'इस दिन केवल नियमित, क़ज़ा या मन्नत का रोज़ा रखा जाता है',
     single: 'केवल इसी दिन का रोज़ा मकरूह है, सिवाय इसके कि एक दिन पहले या बाद भी रखा जाए',
   },
   names: {

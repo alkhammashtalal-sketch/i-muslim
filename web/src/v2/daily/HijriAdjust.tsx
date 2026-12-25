@@ -9,9 +9,10 @@ import { IconChevronEnd } from '../answer/icons'
 import { Sheet } from '../../components/Sheet'
 import { useI18n } from '../../i18n'
 import { isNative } from '../../native/platform'
+import { useEids } from '../../occasions/eid-store'
 import { courtLine } from './court-line'
 import { fill, hijriWritten, num } from './format'
-import { hijriRow, offsetChoices } from './hijri-adjust'
+import { appliesTo, hijriRow, offsetChoices } from './hijri-adjust'
 import { RAMADAN_PARTS } from './ramadan/parts/strings'
 import { lastServerHijri, loadGlobalOffset, loadHijriOffset, saveHijriOffset } from './store'
 import { TODAY } from './strings-today'
@@ -54,6 +55,7 @@ export default function HijriSettings({ lang }: { lang: Lang }) {
   const [user, setUser] = useState(loadHijriOffset)
   const [global, setGlobal] = useState(() => lastServerHijri().offset)
   const [open, setOpen] = useState(false)
+  const applies = P[appliesTo(useEids())]
   useEffect(() => {
     let alive = true
     void loadGlobalOffset().then((n) => alive && setGlobal(n), () => undefined)
@@ -90,7 +92,7 @@ export default function HijriSettings({ lang }: { lang: Lang }) {
             <OffsetChoices userOffset={user} set={setUser} />
             <p className="dt-body">{after}</p>
             {global !== 0 && <p className="dt-note">{fill(P.globalNote, { n: num(global, lang) })}</p>}
-            {isNative() && <p className="dt-note">{P.appliesTo}</p>}
+            {isNative() && <p className="dt-note">{applies}</p>}
             <p className="dt-note">{courtLine(lang)}</p>
           </>
         )}

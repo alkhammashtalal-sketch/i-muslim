@@ -1904,7 +1904,7 @@
   "before": "晨礼宣礼前",
   "next": "{day}{time}响铃；晨礼宣礼为{fajr}。",
   "other": "其他斋戒日",
-  "otherNote": "日历标为不封斋的日子不响铃。",
+  "otherNote": "开斋节、宰牲节和晒肉日不响铃。",
   "monThu": "星期一和星期四",
   "snoozeNote": "稍后提醒为十分钟，绝不超过晨礼宣礼。",
   "gentle": "柔和的声音",
@@ -1929,6 +1929,7 @@
   "setHijri": "伊斯兰历日期",
   "todayAfter": "调整后的今天：{date}",
   "appliesTo": "适用于日历、莱麦丹月、封斋饭闹钟和小组件。",
+  "appliesHere": "适用于日历、莱麦丹月和小组件。莱麦丹月里，封斋饭闹钟遵循沙特阿拉伯的日历。",
   "globalNote": "另有最高法院公告后的统一调整：{n}"
  },
  "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
@@ -1990,7 +1991,7 @@
   "status.recSix": "在此月封斋六天是可嘉的",
   "status.recMore": "在此月多封斋是可嘉的",
   "status.not": "这一天不封斋",
-  "status.notHabit": "这一天不封斋，除非恰逢其惯常的斋戒",
+  "status.notHabit": "这一天只封惯常的斋、补斋或许愿的斋",
   "status.single": "单独在这一天封斋是受憎恶的，除非连同前一天或后一天",
   "names.mon": "星期一",
   "names.thu": "星期四",
@@ -3637,7 +3638,9 @@
   "alarmSub": "晨礼宣礼 {time}",
   "notifBody": "晨礼宣礼在 {time}，还有 {d}。",
   "snooze": "稍后提醒",
-  "doubt": "若已宣布开斋节，今天请勿封斋；否则请封满三十天。"
+  "doubt": "若已宣布开斋节，今天请勿封斋；否则请封满三十天。",
+  "thirtieth": "若已宣布莱麦丹月，今天是第一天；否则今天只封惯常的斋、补斋或许愿的斋。",
+  "before": "今天只封惯常的斋、补斋或许愿的斋。"
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "首次打开即可使用",

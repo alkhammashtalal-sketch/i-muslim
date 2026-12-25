@@ -1,0 +1,136 @@
+/* «من أقوال السلف» in «حبر» (all-pages-1224/screens/salaf.png and its code, models_emi.py), read with this page alone. */
+.sli-note {
+  margin: 8px 0 0;
+  text-align: center;
+  text-wrap: balance;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.sli-k {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0 6px;
+  margin: 16px 0 0;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--gold-dark);
+}
+.sli-say {
+  margin: 0;
+}
+.sli-say p {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.5625rem;
+  font-weight: 600;
+  line-height: 1.55;
+}
+.sli-gloss {
+  font-weight: 400;
+  color: var(--muted);
+}
+.sli-by {
+  margin: 10px 0 0;
+  text-align: center;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--gold-dark);
+}
+/* its links apart by their room alone: a dot between two could begin a line */
+.sli-src {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0 18px;
+  margin: 0;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  text-align: center;
+  color: var(--muted);
+}
+.sli-src a,
+.sli-explain a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--edge);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+}
+.sli-explain {
+  margin: 0;
+  text-align: center;
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+.sli-explain > summary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  list-style: none;
+  text-decoration: underline;
+  text-decoration-color: var(--edge);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
+  cursor: pointer;
+}
+.sli-explain > summary::-webkit-details-marker {
+  display: none;
+}
+.sli-explain > p {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  line-height: 1.6;
+  text-wrap: pretty;
+  color: var(--text);
+}
+/* (inside the saying's own line: 44 to the finger, and the lines as they are) */
+.sli-explain a {
+  display: inline-block;
+  min-height: 0;
+  margin: -12px 0;
+  padding: 12px 0;
+  font-family: var(--font-ui);
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+.sli-acts {
+  display: flex;
+  justify-content: center;
+  margin: 8px 0 0;
+}
+/* a saying of the list: its topic, its words whole, who said it */
+.sli .ik-row {
+  padding: 13px 0;
+}
+.sli-row-k {
+  display: block;
+  font-size: 0.8125rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+.sli-row-t {
+  display: block;
+  margin: 1px 0 2px;
+  font-family: var(--font-display);
+  font-size: 1.1875rem;
+  font-weight: 500;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+.sli .ik-row[aria-current] .sli-row-k {
+  color: var(--gold-dark);
+}

@@ -20,6 +20,8 @@ afterAll(() => vi.unstubAllGlobals())
 const A = await import('../../web/src/v2/daily/hijri-adjust')
 const { loadHijriOffset, saveHijriOffset } = await import('../../web/src/v2/daily/store')
 const S = await import('../../web/src/native/suhoor')
+const { eidsOf } = await import('../../web/src/occasions/eid-rule')
+const { RAMADAN_PARTS } = await import('../../web/src/v2/daily/ramadan/parts/strings')
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
 
@@ -67,5 +69,11 @@ describe('one store, and the suhoor follows it', () => {
     expect(at(1)).toBe('2027-02-07')
     expect(at(-1)).toBe('2027-02-09')
     expect([-1, 0, 1].map((user) => at(user, 0))).toEqual(['2027-02-08', '2027-02-08', '2027-02-08'])
+  })
+  it('and the sheet says so, to them alone: in Riyadh the alarm is not among what follows the adjustment, in Karachi it is', () => {
+    const said = (zone: string) => RAMADAN_PARTS.ar[A.appliesTo(eidsOf({ offset: 0, occasions: {} }, [zone, zone]))]
+    expect(said('Asia/Riyadh')).toBe('يُطبَّق على التقويم ورمضان والودجات. ومنبّه السحور في رمضان يتبع تقويم السعودية.')
+    expect(said('Asia/Karachi')).toBe('يُطبَّق على التقويم ورمضان ومنبّه السحور والودجات.')
+    expect(read('web/src/v2/daily/HijriAdjust.tsx')).toContain('const applies = P[appliesTo(useEids())]')
   })
 })

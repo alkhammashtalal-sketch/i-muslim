@@ -15,6 +15,7 @@ import { FAST } from '../strings-fasting'
 import { TODAY } from '../strings-today'
 import { Failed, HadithBlock, HadithTitle, Loading } from '../ToolParts'
 import { ShareHadith } from '../ShareHadith'
+import { InStyle } from '../../in-style'
 import { titleInText } from './title-in-text'
 import '../tools.css'
 import './reminders.css'
@@ -70,14 +71,18 @@ export function useOccasionPage(id: OccasionId | EidPage) {
 // In the premium design (polish/times/OccasionPremium.tsx), in a build with VITE_POLISH_TIMES=on only: read where it is written, as
 // the Ramadan page's (RamadanPage.tsx); off, the branch is dead code and its chunk is not in the build.
 const Premium = import.meta.env.VITE_POLISH_TIMES === 'on' ? lazy(() => import('../../polish/times/OccasionPremium')) : null
+// and in «حبر» (theme/occasions/OccasionInk.tsx), in a build with VITE_THEME_INK=on, while the reader's style is that one
+const OccasionInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_TIMES === 'on' ? lazy(() => import('../../../theme/occasions/OccasionInk')) : null
 
 export function OccasionPage({ id }: { id: OccasionId | EidPage }) {
-  if (import.meta.env.VITE_POLISH_TIMES === 'on' && Premium)
-    return (
+  if (import.meta.env.VITE_POLISH_TIMES === 'on' && Premium) {
+    const page = (
       <Suspense fallback={null}>
         <Premium id={id} />
       </Suspense>
     )
+    return OccasionInk ? <InStyle ink={<OccasionInk id={id} />} ornate={page} /> : page
+  }
   return <OccasionBefore id={id} />
 }
 
