@@ -32,7 +32,7 @@ const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
 const { LANG_REGISTRY } = await import('../../shared/langs')
 const G = await import('../../web/src/daily/goal-reminders')
 const { loadGoals, saveGoals, setDone, mergeGoalMarks } = await import('../../web/src/daily/goals')
-const { planAlerts, alertId, IOS_PENDING_LIMIT, ALL_KINDS } = await import('../../web/src/native/bells')
+const { planAlerts, alertId, isDated, IOS_PENDING_LIMIT, ALL_KINDS } = await import('../../web/src/native/bells')
 const { budgetPlan, GOAL_DAYS, PRAYER_FLOOR_DAYS, isBell } = await import('../../web/src/native/goal-budget')
 const { reschedule, toGoalNotification, GOAL_CATEGORY } = await import('../../web/src/native/notify')
 const { GOAL_ACTION_TEXT, goalActionWords } = await import('../../web/src/native/goal-actions-strings')
@@ -228,11 +228,13 @@ describe('one budget with the prayers (64 on the iPhone)', () => {
         // the settings' adhkar of the same days come before the goals too
         for (const p of base.filter((a) => (a.kind === 'adhkarMorning' || a.kind === 'adhkarEvening') && a.at <= floor)) expect(kept.has(p.id), `${p.kind} ${new Date(p.at).toISOString()}`).toBe(true)
         for (const g of b.goals) expect(g.at).toBeLessThanOrEqual(NOW.getTime() + GOAL_DAYS * DAY)
-        // the room after what comes first (the week's bells and linked adhkar) goes to the goals and the settings' other
+        // and so does what has a day of its own in the goals' days: a Friday, the eve of a fast, an occasion
+        const gEnd = NOW.getTime() + GOAL_DAYS * DAY
+        for (const p of base.filter((a) => isDated(a.kind) && a.at <= gEnd)) expect(kept.has(p.id), `${p.kind} ${new Date(p.at).toISOString()}`).toBe(true)
+        // the room after what comes first (the week's bells and linked adhkar, those days' own) goes to the goals and the settings' other
         // alerts of the goals' days together, the nearest first whichever it is: neither ever pushes the other out whole
         // (until prayers-first-1225 the goals came after the others: with everything on and a full week of bells, none)
-        const gEnd = NOW.getTime() + GOAL_DAYS * DAY
-        const early = (a: { kind: string; at: number }) => (isBell(a.kind) || a.kind === 'adhkarMorning' || a.kind === 'adhkarEvening') && a.at <= floor
+        const early = (a: { kind: string; at: number }) => ((isBell(a.kind) || a.kind === 'adhkarMorning' || a.kind === 'adhkarEvening') && a.at <= floor) || (isDated(a.kind) && a.at <= gEnd)
         const first = base.filter(early).length
         const near = goals.filter((g) => g.at <= gEnd)
         const shared = [...base.filter((a) => !early(a) && a.at <= gEnd), ...near].sort((x, y) => x.at - y.at || x.id - y.id).slice(0, IOS_PENDING_LIMIT - first)

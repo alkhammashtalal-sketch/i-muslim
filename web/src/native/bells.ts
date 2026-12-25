@@ -7,7 +7,8 @@
 // with all six bells and the reminder that is nine days, with one bell two months (PLAN_DAYS caps it). The morning and
 // evening adhkar reminders (add-on 0072-add18 §2) and the optional reminders (add-on 0072-add30 §5, reminders.ts) share
 // the same 64. The prayers come first: the five of PRAYER_FLOOR_DAYS days ahead, then the adhkar and the sunrise's bell of
-// LINKED_FLOOR_DAYS days, then the nearest of everything else.
+// LINKED_FLOOR_DAYS days, then what has a day of its own (a Friday, the eve of a fast, an occasion) of those days, then the
+// nearest of everything else.
 // The app plans again at every launch and every return to the foreground (web/src/native/NativeDevice.tsx), so the
 // window keeps moving while the app is used. This file is pure (no Capacitor): worker/test/native-device.test.ts.
 import { dayTimes, type AsrSchool, type LatLng, type Method, type PrayerOptions, type Ymd, ymdIn } from '../daily/prayer'
@@ -87,6 +88,9 @@ export const isBell = (kind: string) => PRAYER_BELLS.has(kind)
 /** One of the five prayers' own bells. */
 export const isFive = (kind: string) => isBell(kind) && kind !== 'sunrise'
 export const isLinked = (kind: string) => kind === 'adhkarMorning' || kind === 'adhkarEvening' || kind === 'sunrise'
+/** Then, for as many days, what has a day of its own: a Friday, the eve of a fast, an occasion. A daily reminder given up
+ *  comes again the day after; the eve of Arafah does not. */
+export const isDated = (kind: string) => kind === 'friday' || kind === 'fastBid' || kind === 'fastMonThu' || kind === 'occasion'
 /** However few alerts are on, plan no further than this many days ahead. */
 export const PLAN_DAYS = 60
 /** The reminder after Isha (board WardAfter, reply 0031-add16 §7): the same 30 minutes as the Worker. */
@@ -151,8 +155,8 @@ export function occasionWords(lang: string, id: keyof (typeof OCCASION_TEXT)['ar
   return { name: TODAY[L].events[calendar], line: OCCASION_TEXT[L].line[id] }
 }
 
-/** The next alerts after `now`, at most `limit` (64): the prayers of PRAYER_FLOOR_DAYS days, then what is linked to the
- *  legal time of LINKED_FLOOR_DAYS days, then the nearest of the rest; in time order. */
+/** The next alerts after `now`, at most `limit` (64): the prayers of PRAYER_FLOOR_DAYS days, then of LINKED_FLOOR_DAYS days
+ *  what is linked to the legal time and what has a day of its own, then the nearest of the rest; in time order. */
 export function planAlerts(input: PlanInput): PlannedAlert[] {
   const limit = Math.max(0, Math.min(input.limit ?? IOS_PENDING_LIMIT, IOS_PENDING_LIMIT))
   const days = Math.max(1, Math.min(input.days ?? PLAN_DAYS, PLAN_DAYS))
@@ -177,7 +181,7 @@ export function planAlerts(input: PlanInput): PlannedAlert[] {
   const out: PlannedAlert[] = []
   // The days to plan before the limit may end it: the ranks' own (the cut below) and one more, since a prayer of the civil
   // day after them still comes within them where the phone's clock is not the place's (a traveller's, left on home's time).
-  const floor = 1 + (input.bells.some(isFive) ? PRAYER_FLOOR_DAYS : [...on].some(isLinked) ? LINKED_FLOOR_DAYS : -1)
+  const floor = 1 + (input.bells.some(isFive) ? PRAYER_FLOOR_DAYS : [...on].some(isLinked) || ex || occ ? LINKED_FLOOR_DAYS : -1)
   // From yesterday (an Isha + 30 minutes may fall after midnight) until the limit is passed by whole days.
   const today = ymdIn(input.now, input.place.timeZone)
   for (let k = -1; k < days; k++) {
@@ -251,6 +255,6 @@ export function planAlerts(input: PlanInput): PlannedAlert[] {
   out.sort(byTime)
   if (out.length <= limit) return out
   const within = (a: PlannedAlert, d: number) => a.at <= now + d * DAY_MS
-  const rank = (a: PlannedAlert) => (isFive(a.kind) && within(a, PRAYER_FLOOR_DAYS) ? 0 : isLinked(a.kind) && within(a, LINKED_FLOOR_DAYS) ? 1 : 2)
-  return [0, 1, 2].flatMap((r) => out.filter((a) => rank(a) === r)).slice(0, limit).sort(byTime)
+  const rank = (a: PlannedAlert) => (isFive(a.kind) && within(a, PRAYER_FLOOR_DAYS) ? 0 : !within(a, LINKED_FLOOR_DAYS) ? 3 : isLinked(a.kind) ? 1 : isDated(a.kind) ? 2 : 3)
+  return [0, 1, 2, 3].flatMap((r) => out.filter((a) => rank(a) === r)).slice(0, limit).sort(byTime)
 }

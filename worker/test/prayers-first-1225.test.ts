@@ -1,14 +1,14 @@
 // prayers-first-1225 (DELIVERY-1.4 row 1.18; the fake clock's scenario 3, note N3): the 64 alerts iOS keeps are chosen
 // with the prayers of the next seven days first, then three days of what is linked to the legal time (the two adhkar and the
-// sunrise's bell; add-on 0072-add280 §4: «ثم الأذكار المرتبطة»), then the nearest of everything else (web/src/native/bells.ts
-// planAlerts).
+// sunrise's bell; add-on 0072-add280 §4: «ثم الأذكار المرتبطة») and of what has a day of its own (a Friday, the eve of a
+// fast, an occasion), then the nearest of everything else (web/src/native/bells.ts planAlerts).
 // Before, they were the nearest 64 of everything: with every reminder on (up to twenty a day) the adhan was planned for
 // little more than three days, so a phone not opened for four lost its adhan with the reminders.
 import { describe, expect, it, vi } from 'vitest'
 
 vi.stubGlobal('localStorage', { getItem: () => null, setItem: () => undefined, removeItem: () => undefined })
 
-const { planAlerts, isBell, isFive, isLinked, IOS_PENDING_LIMIT, LINKED_FLOOR_DAYS, PRAYER_FLOOR_DAYS } = await import('../../web/src/native/bells')
+const { planAlerts, isBell, isDated, isFive, isLinked, ALL_KINDS, IOS_PENDING_LIMIT, LINKED_FLOOR_DAYS, PRAYER_FLOOR_DAYS } = await import('../../web/src/native/bells')
 const { budgetPlan, GOAL_DAYS } = await import('../../web/src/native/goal-budget')
 const { dayTimes, ymdIn } = await import('../../web/src/daily/prayer')
 const { addDays } = await import('../../web/src/native/add-days')
@@ -78,6 +78,8 @@ describe('the prayers of seven days first', () => {
     expect(LINKED_FLOOR_DAYS).toBe(GOAL_DAYS)
     expect(SIX.filter(isFive)).toEqual(FIVE)
     expect(['sunrise', 'adhkarMorning', 'adhkarEvening', 'iqFajr', 'ward', 'fajr'].filter(isLinked)).toEqual(['sunrise', 'adhkarMorning', 'adhkarEvening'])
+    // every kind that comes on its own day alone; the Name of the day, the portion, the wird and the story come every day
+    expect(ALL_KINDS.filter(isDated)).toEqual(['friday', 'fastBid', 'fastMonThu', 'occasion'])
   })
 
   it.each(cases)('%s, %s: every reminder on, every prayer of the seven days is in the 64, then the adhkar and the sunrise of three; the rest is the nearest of the others', (city, now) => {
@@ -103,6 +105,30 @@ describe('the prayers of seven days first', () => {
       // and a whole day of them at the least: who opens the app every day misses nothing
       expect(others[others.length - 1].at - i.now.getTime()).toBeGreaterThan(DAY)
     }
+  })
+
+  it.each([...cases, ['riyadh', '2027-05-12T18:00:00Z'], ['jakarta', '2027-05-12T18:00:00Z']] as const)('%s, %s: a Friday, the eve of a fast and an occasion of the three days before any daily reminder, with goals or none', (city, m) => {
+    const extra = { friday: true, fastBid: true, fastMonThu: true, nameDay: true, fridayMin: 60, fastBidMin: 30, fastMonThuMin: 30, nameDayMin: 30, fastArafah: false, fastAshura: false, fastShawwal: false, fastDhulHijjah: false, fastSeasonMin: 30 }
+    const own = { extra, occasions: { on: true, off: [] } } as unknown as Partial<Input>
+    const i = input(city, m, SIX, { ...REST, ...own })
+    const now = i.now.getTime()
+    // what they are, planned with nothing beside them (fewer than the 64)
+    const all = planAlerts(input(city, m, [], { ...own, days: 14 }))
+    expect(all.length).toBeLessThan(IOS_PENDING_LIMIT)
+    const three = ids(all.filter((a) => isDated(a.kind) && a.at <= now + LINKED_FLOOR_DAYS * DAY))
+    expect(three.length).toBeGreaterThan(0)
+    const p = planAlerts(i)
+    expect(p).toHaveLength(IOS_PENDING_LIMIT)
+    expect(ids(p.filter((a) => isDated(a.kind) && a.at <= now + LINKED_FLOOR_DAYS * DAY))).toEqual(three)
+    expect(bellsOf(p, i)).toEqual(week(i))
+    expect(linkedOf(p, i)).toEqual(linkedDays(i))
+    const goals = Array.from({ length: 60 }, (_, k) => ({ id: 900_000 + k, at: now + (k + 1) * 3_600_000, kind: 'goal' }))
+    const b = budgetPlan(p, goals as never, now)
+    expect(b.alerts).toHaveLength(IOS_PENDING_LIMIT)
+    const kept = new Set(ids(b.base))
+    expect(three.filter((id) => !kept.has(id))).toEqual([])
+    expect(bellsOf(b.base, i)).toEqual(week(i))
+    expect(b.goals.length).toBeGreaterThan(0)
   })
 
   it('a traveller’s phone left on the clock of home (Auckland, the clock of Los Angeles): the prayers of the seven days, all of them', () => {
