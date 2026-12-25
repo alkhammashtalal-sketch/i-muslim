@@ -150,6 +150,16 @@ function contrast(): string[] {
     }
     return null
   }
+  /** A drawing of its own under the words, beside a box that holds them (the ayah's marker under its number, the sura's
+   *  cartouche under its name): a picture, whatever ground the page has. */
+  const drawn = (a: Element, words: DOMRect) => {
+    for (let b = a.previousElementSibling; b; b = b.previousElementSibling) {
+      if (!/^(svg|img|canvas)$/i.test(b.tagName)) continue
+      const q = b.getBoundingClientRect()
+      if (q.left <= words.left + 1 && q.right >= words.right - 1 && q.top <= words.top + 1 && q.bottom >= words.bottom - 1) return true
+    }
+    return false
+  }
   const root = document.querySelector('dialog[open]') ?? document.body
   for (const e of root.querySelectorAll('*')) {
     if (e.closest('svg, .sr-only, canvas')) continue
@@ -173,6 +183,10 @@ function contrast(): string[] {
       const c = rgba(acs.backgroundColor)
       if ((c[3] ?? 1) >= 0.99) {
         bg = c
+        break
+      }
+      if (drawn(a, r)) {
+        painted = true
         break
       }
       const layer = behind(a)

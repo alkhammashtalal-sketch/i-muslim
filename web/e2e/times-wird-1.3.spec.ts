@@ -325,7 +325,8 @@ test.describe('#15 the wird’s reminder in «التنبيهات» (the app)', (
 
   test('off by default, «بعد العصر بـ١٠ دقائق»; on: the prayers and the minutes; the plan carries it after the prayer chosen', async ({ page }) => {
     const w = WIRD_REMINDER_TEXT.ar
-    await seed(page, 'ar', RIYADH_CITY, undefined, { 'muslim.push.v1': JSON.stringify({ bells: ['asr', 'maghrib'], ward: false }) })
+    // the bells on, by one the sound's sheet has asked already (it opens by itself once, over the settings' button)
+    await seed(page, 'ar', RIYADH_CITY, undefined, { 'muslim.push.v1': JSON.stringify({ bells: ['asr', 'maghrib'], ward: false }), 'muslim.alertSound.v1': JSON.stringify({ prayer: 'system', asked: true }) })
     const group = await openAlerts(page)
     const sw = group.getByRole('switch', { name: w.title })
     await expect(sw).toHaveAttribute('aria-checked', 'false')
