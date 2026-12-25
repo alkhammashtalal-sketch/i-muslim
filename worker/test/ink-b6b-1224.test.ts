@@ -446,7 +446,8 @@ describe('4b. seen in the pictures', () => {
     expect(adhkar).toMatch(/\.ai \.mq-full\[open\] > summary::after \{[^}]*transform: rotate\(-135deg\)/)
   })
   it('the Complex’s Hafs has a mark of its own at the ye of Urdu: that name is in the app’s letters there', () => {
-    expect(read('web/src/theme/display/display-ink.css')).toMatch(/\[lang='ur'\] \.di \.rdd-font-hafs \{\n {2}font-family: var\(--font-ui\)/)
+    // (the panel's dress is shared with the reading's sheet: theme/reader/sheets-ink.css)
+    expect(read('web/src/theme/reader/sheets-ink.css')).toMatch(/\[lang='ur'\] :is\(dialog\.sheet, \.di\) \.rdd-font-hafs \{\n {2}font-family: var\(--font-ui\)/)
   })
 })
 

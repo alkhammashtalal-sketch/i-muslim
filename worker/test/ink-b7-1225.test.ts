@@ -1,0 +1,131 @@
+// «حبر»'s seventh batch (the coordinator's order of 25 Dec; the board final-review-1224/reader-ink), in the way of
+// ink-b6b-1224.test.ts:
+//   1 the Quran's reading (quran/SuraView.tsx, quran/mushaf/MushafReader.tsx) keeps its elements in both looks, so its dress is a style
+//     sheet alone (theme/reader/read-ink.css, sheets-ink.css): not a letter of the Mushaf, not a size, a line or a width of it, is
+//     named there; the marker keeps its box; what is on the paper by night, or on the night by day, has tokens-ink.css's own values;
+//     the colours of the tajweed always stand on the paper.
+// The look itself, the contrast on the screen, 320 points and «مزخرف» untouched are web/e2e/ink-screens-1224.spec.ts.
+import fs from 'node:fs'
+import path from 'node:path'
+import { describe, expect, it } from 'vitest'
+
+const ROOT = path.resolve(import.meta.dirname, '../..')
+const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
+
+/** The CSS as [selector, declarations] pairs, the conditional groups (@media, @supports, @container) opened. */
+function rules(css: string): { sel: string; decl: [string, string][] }[] {
+  const out: { sel: string; decl: [string, string][] }[] = []
+  const src = css.replace(/\/\*[\s\S]*?\*\//g, '').replace(/@(media|supports|container)[^{]+\{((?:[^{}]*\{[^{}]*\})*)\s*\}/g, '$2')
+  for (const m of src.matchAll(/([^{}]+)\{([^{}]*)\}/g))
+    out.push({ sel: m[1].trim().replace(/\s+/g, ' '), decl: m[2].split(/;(?![^(]*\))/).map((d) => d.trim()).filter(Boolean).map((d) => [d.slice(0, d.indexOf(':')).trim(), d.slice(d.indexOf(':') + 1).trim()]) })
+  return out
+}
+/** A selector's list, its own commas left alone. */
+const each = (sel: string) => sel.split(/,(?![^(]*\))/).map((x) => x.trim())
+const P = ":root[data-style='ink']:not([data-ink-home])"
+const READ = 'web/src/theme/reader/read-ink.css'
+const SHEETS = 'web/src/theme/reader/sheets-ink.css'
+const FILES = [READ, SHEETS]
+
+describe('1. the Quran’s reading', () => {
+  it('every rule is under the root’s «حبر», and never on the home or in «مزخرف»', () => {
+    for (const f of FILES) for (const { sel } of rules(read(f))) for (const one of each(sel)) expect(one.replace("[data-quran-latn]", '').startsWith(P), `${f}: ${one}`).toBe(true)
+  })
+  it('not a letter of the Mushaf, not its font, its size, its line or its width, is named', () => {
+    // the elements that hold the words of the Quran, in the page, the ayat, the prints, the panel and the recitation
+    const text = /\.(mushaf-text|ayah-line|basmala|mushaf|mushaf-uthmani|qcf-(?:page|line|word|end)|mw|mw-end|mg|mp-(?:line|body|bsm|hdr|fallback-text)|sacred(?:-reader)?|ayah-qcf|ayah-own|ayah|ayw|ma-(?:w|end|glyphs|qcf|hafs)|np-ayah(?:-next)?|rd-first)(?![\w-])(?:\[[^\]]*\]|:[\w-]+(?:\([^)]*\))?)*$/
+    const quiet = new Set(['color', 'background', 'outline-color', 'opacity'])
+    const said: string[] = []
+    for (const f of FILES) for (const { sel, decl } of rules(read(f))) for (const one of each(sel)) if (text.test(one)) for (const [k] of decl) if (!k.startsWith('--') && !quiet.has(k)) said.push(`${one.replace(P, '').trim()} ${k}`)
+    expect(said).toEqual([])
+    // two stand on a sheet of the paper by night, for the tajweed's colours: a ground and its room, no size
+    const plate = rules(read(SHEETS)).filter(({ sel }) => /\.ayah-uthmani|\.word-big/.test(sel))
+    expect(plate).toHaveLength(1)
+    expect(plate[0].decl.map(([k]) => k).filter((k) => !k.startsWith('--'))).toEqual(['padding', 'border-radius', 'background', 'color'])
+  })
+  it('the ayah’s marker: the Complex’s own, from its font as it is, in the box it has in both looks', () => {
+    const css = rules(read(READ))
+    const of = (end: RegExp) => css.filter(({ sel }) => each(sel).some((x) => end.test(x)))
+    // no rule on the box itself (Ornaments.tsx Mkp writes its side)
+    expect(of(/\.mkp$/)).toEqual([])
+    expect(of(/\.mkp > svg$/).flatMap((r) => r.decl)).toEqual([['visibility', 'hidden']])
+    const n = Object.fromEntries(of(/:is\(\.is-reading, \.ayah-sheet, \.rdd-preview, \.mp-fallback\) \.mkp \.mkp-n$/)[0].decl)
+    expect(n['font-family']).toMatch(/^'KFGQPC Hafs'/)
+    expect(n['font-size']).toBe('calc(28px * var(--rd-quran-scale, 1))')
+    expect(read('web/src/components/Ornaments.tsx')).toMatch(/<span className="mkp" style=\{\{ width: size, height: size \}\}>/)
+    // the font draws the Arabic digits alone in its ring: with «123» chosen the ring is its own sign, empty, under the app's digits
+    const latn = css.filter(({ sel }) => sel.includes('[data-quran-latn]'))
+    expect(latn).toHaveLength(2)
+    expect(Object.fromEntries(latn[0].decl).content).toBe("'\\06DD'")
+    expect(read('web/src/quran/reader-display.ts')).toMatch(/if \(import\.meta\.env\.VITE_THEME_INK === 'on'\) \{\n\s+if \(d\.digits === 'latn'\) root\.dataset\.quranLatn = ''\n\s+else delete root\.dataset\.quranLatn\n\s+\}/)
+  })
+  it('the paper by night and the night by day have the values of the root’s two', () => {
+    const tok = rules(read('web/src/theme/tokens-ink.css'))
+    const root = (ink: string) => Object.fromEntries(tok.find(({ sel }) => sel === `${P}[data-ink='${ink}']`)!.decl)
+    const blocks = rules(read(READ)).filter(({ decl }) => decl.some(([k, v]) => k === '--bg' && v.startsWith('#')))
+    expect(blocks).toHaveLength(2)
+    for (const [i, ink] of (['day', 'night'] as const).entries()) for (const [k, v] of blocks[i].decl) expect(v, `${ink} ${k}`).toBe(root(ink)[k])
+    // and the sheets over a print keep the root's own: its names are given to what stands round the page, never to a sheet
+    for (const { sel } of blocks) for (const one of each(sel)) if (one.includes('.mr')) expect(one).toMatch(/> :not\(dialog\)$/)
+    // the names said again there are those that tokens-ink.css makes of them
+    const alias = Object.fromEntries(tok.find(({ sel }) => sel === P)!.decl)
+    const again = rules(read(READ)).find(({ decl }) => decl.some(([k, v]) => k === '--card' && v === 'var(--bg)'))!
+    for (const [k, v] of again.decl) expect(v, k).toBe(alias[k])
+    // a print's paper is the same two
+    const paper = (sel: string) => Object.fromEntries(rules(read(READ)).find((r) => r.sel === sel)!.decl)
+    expect([paper(`${P} :is(.mr, .mp)`)['--mp-paper'], paper(`${P} :is(.mr, .mp)`)['--mp-ink']]).toEqual([root('day')['--bg'], root('day')['--text']])
+    expect([paper(`${P} :is(.mr, .mp).paper-night`)['--mp-paper'], paper(`${P} :is(.mr, .mp).paper-night`)['--mp-ink']]).toEqual([root('night')['--bg'], root('night')['--text']])
+  })
+  it('the tajweed’s colours stand on the paper by night too, where each reads: on the night’s ground none would', () => {
+    const lum = (h: string) => {
+      const c = [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16) / 255).map((v) => (v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4))
+      return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]
+    }
+    const ratio = (a: string, b: string) => {
+      const [x, y] = [lum(a), lum(b)].sort((p, q) => q - p)
+      return (x + 0.05) / (y + 0.05)
+    }
+    const shown = (JSON.parse(read('web/src/quran/tajweed-rules.json')).rules as { color: string; show?: boolean }[]).filter((r) => r.show !== false)
+    expect(shown.length).toBeGreaterThan(15)
+    for (const { color } of shown) {
+      expect(ratio(color, '#f4efe5'), color).toBeGreaterThanOrEqual(4.5)
+      expect(ratio(color, '#132238'), color).toBeLessThan(3)
+    }
+    const css = rules(read(SHEETS))
+    expect(Object.fromEntries(css.find(({ sel }) => sel.includes('.ayah-uthmani'))!.decl).background).toBe('#f4efe5')
+    expect(css.find(({ sel }) => sel.endsWith('.rdd-tajweed-key .tj-swatch + span'))!.decl).toEqual([['color', 'var(--text) !important']])
+    // the sura's page itself: its light is the day's when it is coloured (SuraView.tsx), and «حبر» lays the paper under it
+    expect(read('web/src/quran/SuraView.tsx')).toMatch(/'dhuhr'/)
+    expect(read('web/src/quran/read/ReaderParts.tsx')).toContain("if (import.meta.env.VITE_THEME_INK === 'on' && ink) return ink === light ? null : createPortal(<PaperByNight />, slot)")
+  })
+  it('no shadow but a hairline drawn inside or a flat ring, no gradient, no motion, no letter-spacing, nothing under 13 px', () => {
+    for (const f of FILES)
+      for (const { sel, decl } of rules(read(f)))
+        for (const [k, v] of decl) {
+          const at = `${f} ${sel} { ${k}: ${v} }`
+          if (k === 'box-shadow') expect(v, at).toMatch(/^(none|inset 0 0 0 [\d.]+px |0 0 0 [38]px )/)
+          expect(v, at).not.toMatch(/gradient/)
+          expect(k, at).not.toMatch(/^(animation|transition|letter-spacing|word-spacing)/)
+          if (k !== 'font-size') continue
+          const rem = /^([\d.]+)rem$/.exec(v)
+          // (the rest are the marker's, in its box of 28, 30, 24 and 22 points)
+          if (rem) expect(Number(rem[1]) * 16, at).toBeGreaterThanOrEqual(13)
+          else expect(sel, at).toMatch(/\.mkp(::before| \.mkp-n)$/)
+        }
+  })
+  it('a sheet’s framed words are centred by their ink in «حبر» alone; without the switch it is the element it was', () => {
+    const sheet = read('web/src/components/Sheet.tsx')
+    const two = /\{import\.meta\.env\.VITE_THEME_INK === 'on' \? \(\s*<div className="sheet-body" ref=\{inked\}>\s*\{children\}\s*<\/div>\s*\) : \(\s*(<div className="sheet-body">\{children\}<\/div>)\s*\)\}/.exec(sheet)
+    expect(two).not.toBeNull()
+    expect(sheet).toContain("const inked = import.meta.env.VITE_THEME_INK === 'on' ? useInkSheet() : undefined")
+    expect(read('web/src/v2/in-style.tsx')).toMatch(/return useSyncExternalStore\(subscribe, isInkPage, isInkPage\) \? watch : undefined/)
+  })
+  it('the reciter has the thin ring of «القرّاء», not the ornate one; without the switch the line folds to the one it was', () => {
+    expect(read('web/src/v2/reading/NowPlaying.tsx')).toContain("{import.meta.env.VITE_ART_KIT === 'on' && !(import.meta.env.VITE_THEME_INK === 'on' && ink) ? (")
+  })
+  it('a print by night: its first paper is the night’s in «حبر», in the page, its two previews and the key of its colours', () => {
+    const night = "import.meta.env.VITE_THEME_INK === 'on' && inkNight && prefs.paper === 'cream'"
+    expect(read('web/src/quran/mushaf/MushafReader.tsx').split(night)).toHaveLength(4)
+    expect(read('web/src/quran/mushaf/MushafSheets.tsx').split(`prefs.paper === 'night' || (${night})`)).toHaveLength(4)
+  })
+})

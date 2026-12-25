@@ -19,6 +19,7 @@ import { PLAYER } from '../../v2/reading/player-strings'
 import { IcTextSize } from '../../v2/reading/ReaderDisplay'
 import { useReadingStrings } from '../../v2/reading/ui'
 import type { InkAxes } from '../../v2/ink-centre'
+import { useInkClock, useInkLight } from '../../v2/in-style'
 import { useInk } from '../../v2/use-ink'
 import { fmt } from '../format'
 import { RecitationCredit } from '../Listen'
@@ -38,6 +39,10 @@ import './read.css'
  *  is known, for there are no times to follow. */
 export function useReadingLight() {
   const { state } = useDaySky()
+  // in «حبر» the paper or its night, as the style has it (theme/reader/read-ink.css)
+  // eslint-disable-next-line react-hooks/rules-of-hooks -- the condition is the build's constant, the same on every render
+  const ink = import.meta.env.VITE_THEME_INK === 'on' ? useInkLight() : null
+  if (import.meta.env.VITE_THEME_INK === 'on' && ink) return ink
   return state ? lightOf(state) : 'dhuhr'
 }
 export type ReadingLight = ReturnType<typeof useReadingLight>
@@ -59,7 +64,9 @@ function useSlot(id: string) {
 export function ReadingGround({ light }: { light: ReadingLight }) {
   const { lang } = useI18n()
   const slot = useSlot('reading-ground')
-  const night = light === 'night'
+  // eslint-disable-next-line react-hooks/rules-of-hooks -- the condition is the build's constant, the same on every render
+  const ink = import.meta.env.VITE_THEME_INK === 'on' ? useInkLight() : null
+  const night = import.meta.env.VITE_THEME_INK === 'on' && ink ? false : light === 'night'
   // the phone's clock in the paper's colour over the night's sky
   useEffect(() => {
     if (!night) return
@@ -74,6 +81,8 @@ export function ReadingGround({ light }: { light: ReadingLight }) {
     }
   }, [night])
   if (!slot) return null
+  // «حبر»'s ground and its light are the app's own, behind every page; only a page that stays on the paper by night brings its own
+  if (import.meta.env.VITE_THEME_INK === 'on' && ink) return ink === light ? null : createPortal(<PaperByNight />, slot)
   return createPortal(
     <div className="rdr-ground" data-light={light}>
       <TimeLayer part="paper" light={light} rtl={langMeta(lang).dir === 'rtl'} ground={night} />
@@ -85,6 +94,12 @@ export function ReadingGround({ light }: { light: ReadingLight }) {
     </div>,
     slot,
   )
+}
+
+/** The paper of «حبر» under a page coloured by the tajweed, whose colours are made for it (SuraView.tsx), and the clock with it. */
+function PaperByNight() {
+  useInkClock('paper')
+  return <div className="rdr-ground" data-light="dhuhr" />
 }
 
 /** A bar's height, for the column's room under it (read.css): it grows with the phone's text size, and the top bar with

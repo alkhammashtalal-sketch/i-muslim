@@ -1,0 +1,372 @@
+/* «حبر» over the Quran's reading (the board final-review-1224/reader-ink: ink-1-day.png, ink-2-night.png, ink-3-options.png). The
+ * reading is drawn by its own elements in both looks (quran/read/, quran/mushaf/), so what is here is their dress alone, under
+ * the root's data-style="ink", read with the style's own sheets (theme/ink-styles.ts) before the first sura opens. Nothing here
+ * touches a letter of the Mushaf: no font, no size, no line height, no width of a line; the marker keeps its box, so every
+ * line breaks where it breaks in the other look.
+ *   - the paper by day and the deep blue by night are the app's own ground, whole and still behind the page;
+ *   - the ayah's marker is the Complex's own thin, hollow one, from its Hafs font as it is;
+ *   - the sura's opening has the kit's divider over its name, and no band;
+ *   - the bar, the recitation's pill and its button in ink; the options between hairlines (what else opens above the reading:
+ *     sheets-ink.css). */
+
+/* ---------- Every name as the root has it: the other look's night stands aside ---------- */
+:root[data-style='ink']:not([data-ink-home]) .is-reading .sura[data-light],
+:root[data-style='ink']:not([data-ink-home]) .is-reading .reader-state[data-light],
+:root[data-style='ink']:not([data-ink-home]) .rdr-top[data-light],
+:root[data-style='ink']:not([data-ink-home]) .rdr-foot[data-light] {
+  --text: inherit;
+  --muted: inherit;
+  --gold: inherit;
+  --gold-dark: inherit;
+  --gold-line: inherit;
+  --primary: inherit;
+  --on-primary: inherit;
+  --azure: inherit;
+  --border: inherit;
+  --hairline: inherit;
+  --card: inherit;
+  --soft-box: inherit;
+  --tint-gold: inherit;
+  --focus: inherit;
+  --o-tig: inherit;
+  --o-rule: inherit;
+  color: var(--text);
+}
+
+/* ---------- A page on the paper by night, and on the night by day ----------
+ * the tajweed's colours are made for the paper (SuraView.tsx), and a print has the paper its reader chose (mushaf/editions.ts):
+ * there the names are the paper's or the night's, whatever the root shows. The values are tokens-ink.css's. */
+:root[data-style='ink']:not([data-ink-home])[data-ink='night'] .is-reading .sura[data-light='dhuhr'],
+:root[data-style='ink']:not([data-ink-home])[data-ink='night'] .is-reading .reader-state[data-light='dhuhr'],
+:root[data-style='ink']:not([data-ink-home])[data-ink='night'] .rdr-top[data-light='dhuhr'],
+:root[data-style='ink']:not([data-ink-home])[data-ink='night'] .rdr-foot[data-light='dhuhr'],
+:root[data-style='ink']:not([data-ink-home])[data-ink='night'] .rdr-ground[data-light='dhuhr'],
+:root[data-style='ink']:not([data-ink-home]) .mr > :not(dialog) {
+  --bg: #f4efe5;
+  --raised: #fbf8f1;
+  --text: #17202d;
+  --muted: #6b655c;
+  --faint: #6b655c;
+  --gold-dark: #7e6230;
+  --gold: #a3824b;
+  --hair: rgba(23, 32, 45, 0.13);
+  --edge: #a07c3f;
+  --off: #857b68;
+  --surface: rgba(23, 32, 45, 0.035);
+  --track: #ece8df;
+}
+:root[data-style='ink']:not([data-ink-home]) .mr.paper-night > :not(dialog) {
+  --bg: #0d1828;
+  --raised: #132238;
+  --text: #eee6d4;
+  --muted: #98a1b3;
+  --faint: #98a1b3;
+  --gold-dark: #cdae72;
+  --gold: #cdae72;
+  --hair: rgba(238, 230, 212, 0.13);
+  --edge: #8e7a4e;
+  --off: #6b7690;
+  --surface: rgba(238, 230, 212, 0.05);
+  --track: #182231;
+}
+:root[data-style='ink']:not([data-ink-home])[data-ink='night'] .is-reading .sura[data-light='dhuhr'],
+:root[data-style='ink']:not([data-ink-home])[data-ink='night'] .is-reading .reader-state[data-light='dhuhr'],
+:root[data-style='ink']:not([data-ink-home])[data-ink='night'] .rdr-top[data-light='dhuhr'],
+:root[data-style='ink']:not([data-ink-home])[data-ink='night'] .rdr-foot[data-light='dhuhr'],
+:root[data-style='ink']:not([data-ink-home]) .mr > :not(dialog) {
+  --card: var(--bg);
+  --field: var(--bg);
+  --chip: var(--bg);
+  --icon-btn: var(--bg);
+  --soft-box: var(--bg);
+  --seg-on: var(--surface);
+  --border: var(--hair);
+  --hairline: var(--hair);
+  --gold-line: var(--hair);
+  --ink-line: var(--hair);
+  --primary: var(--text);
+  --on-primary: var(--bg);
+  --azure: var(--text);
+  --tint-gold: var(--surface);
+  --tint-blue: var(--surface);
+  --focus: var(--text);
+}
+
+/* ---------- The bar: the name in the display face, the juz and the page under it, a hairline at its foot ---------- */
+:root[data-style='ink']:not([data-ink-home]) .rdr-top {
+  --rdr-line: var(--hair);
+}
+:root[data-style='ink']:not([data-ink-home]) .rdr-title h1:not(.is-num) {
+  font-family: var(--font-display);
+  font-size: 1.5625rem;
+  font-weight: 600;
+  line-height: 1.15;
+}
+:root[data-style='ink']:not([data-ink-home]) .rdr-title h1.is-num {
+  font-weight: 500;
+}
+:root[data-style='ink']:not([data-ink-home]) .rdr-btn svg {
+  stroke-width: 1.5;
+}
+/* the three points of «…» hollow, as the board has them */
+:root[data-style='ink']:not([data-ink-home]) .rdr-acts .rdr-btn svg > circle:first-child,
+:root[data-style='ink']:not([data-ink-home]) .rdr-acts .rdr-btn svg > circle + circle {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.4;
+}
+/* «no connection»: a quiet line in the colour of a warning, under a hairline of its own */
+:root[data-style='ink']:not([data-ink-home]) .rdr-top > .banner {
+  border-top: 1px solid var(--hair);
+  background: transparent;
+  color: var(--text);
+}
+
+/* ---------- The sura's opening: the kit's divider, the name large, and what it holds; no band behind them ---------- */
+:root[data-style='ink']:not([data-ink-home]) .is-reading .sura-head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+  height: auto;
+  margin-inline: 0;
+  color: var(--text);
+}
+:root[data-style='ink']:not([data-ink-home]) .is-reading .sura-head-art {
+  display: none;
+}
+:root[data-style='ink']:not([data-ink-home]) .is-reading .sura-head::before {
+  content: '';
+  width: 228px;
+  max-width: 100%;
+  height: 49px;
+  background: url('../../v2/ornament/art/divider.webp') center / contain no-repeat;
+}
+:root[data-style='ink']:not([data-ink-home]) .is-reading .sura-head-name {
+  position: static;
+  display: block;
+  height: auto;
+  padding: 0;
+  font-family: var(--font-display);
+  font-size: 2.625rem;
+  font-weight: 600;
+  line-height: 1.25;
+  text-align: center;
+  color: var(--text);
+}
+:root[data-style='ink']:not([data-ink-home]) .is-reading .sura-meta {
+  margin-top: -10px;
+  color: var(--muted);
+}
+
+/* ---------- The ayah's marker: the Complex's own, thin and hollow ----------
+ * Its Hafs font (quran.css «KFGQPC Hafs», the file as the Complex publishes it) draws the Arabic digits of a number inside its
+ * marker, one, two or three of them; so the number stays the page's own text and the drawing is its font's. The box is the other
+ * look's, 28 points times the reader's size, so no line moves; the ring in it is 0.72 wide and 0.89 high of its size, brought to
+ * the box's middle by its outline (0.05 up, 0.01 to the right). */
+:root[data-style='ink']:not([data-ink-home]) :is(.is-reading, .ayah-sheet, .rdd-preview, .mp-fallback) .mkp > svg {
+  visibility: hidden;
+}
+:root[data-style='ink']:not([data-ink-home]) :is(.is-reading, .ayah-sheet, .rdd-preview, .mp-fallback) .mkp .mkp-n {
+  font-family: 'KFGQPC Hafs', var(--font-ui);
+  font-size: calc(28px * var(--rd-quran-scale, 1));
+  font-weight: 400;
+  white-space: nowrap;
+  color: var(--gold-dark);
+  transform: translate(0.011em, -0.05em);
+}
+:root[data-style='ink']:not([data-ink-home]) .np-ayah .mkp .mkp-n {
+  font-size: 30px;
+}
+:root[data-style='ink']:not([data-ink-home]) .np-ayah-next .mkp .mkp-n {
+  font-size: 22px;
+}
+:root[data-style='ink']:not([data-ink-home]) .mp-fallback .mkp .mkp-n {
+  font-size: 24px;
+}
+/* «123» chosen for the markers: the same ring, empty, and the number in it in the app's letters, for the font's ring holds the
+ * Arabic digits alone */
+:root[data-style='ink'][data-quran-latn]:not([data-ink-home]) :is(.is-reading, .ayah-sheet, .rdd-preview) .mkp::before {
+  content: '\06DD';
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'KFGQPC Hafs', serif;
+  font-size: calc(28px * var(--rd-quran-scale, 1));
+  line-height: 1;
+  color: var(--gold-dark);
+  transform: translate(0.011em, -0.05em);
+}
+:root[data-style='ink'][data-quran-latn]:not([data-ink-home]) :is(.is-reading, .ayah-sheet, .rdd-preview) .mkp .mkp-n {
+  font-family: var(--font-ui);
+  font-size: calc(9.5px * var(--rd-quran-scale, 1));
+  font-weight: 500;
+  transform: none;
+}
+
+/* ---------- The page's foot in the text, the place of a prostration, the ayah pressed and the one recited ---------- */
+:root[data-style='ink']:not([data-ink-home]) .is-reading .page-mark .rose {
+  display: none;
+}
+:root[data-style='ink']:not([data-ink-home]) .is-reading .page-mark .orn-divider {
+  gap: 14px;
+}
+:root[data-style='ink']:not([data-ink-home]) .is-reading .page-mark .orn-rule {
+  height: 0;
+  border-top: 1px solid var(--hair);
+  border-bottom: 0;
+  opacity: 1;
+}
+:root[data-style='ink']:not([data-ink-home]) .is-reading .page-mark .orn-divider-label {
+  font-size: 0.8125rem;
+}
+:root[data-style='ink']:not([data-ink-home]) .is-reading .rd-sajda > span {
+  background: transparent;
+  font-weight: 500;
+}
+:root[data-style='ink']:not([data-ink-home]) .is-reading .ayah.is-reciting {
+  outline-color: transparent;
+}
+/* (the text gold read at 4 to 1 on their ground: the marker there is in the page's ink) */
+:root[data-style='ink']:not([data-ink-home]) .is-reading .ayah:is(.is-reciting, .is-selected) .mkp .mkp-n {
+  color: var(--text);
+}
+/* the meaning's language and its translator, over the ayat */
+:root[data-style='ink']:not([data-ink-home]) .is-reading :is(.ayah-list-label, .ayah-list-label .badge) {
+  font-weight: 500;
+}
+
+/* ---------- The recitation: its pill on the raised paper in a hairline, its button in ink ---------- */
+:root[data-style='ink']:not([data-ink-home]) .rdr-foot .rdr-pill {
+  border-color: var(--hair);
+  background: var(--raised);
+  box-shadow: none;
+}
+:root[data-style='ink']:not([data-ink-home]) .rdr-foot .rdr-play {
+  background: var(--text);
+  color: var(--bg);
+}
+
+/* ---------- The options' sheet: one hairline under each row; the download's act is its row's end, with no line of its own ---------- */
+:root[data-style='ink']:not([data-ink-home]) .rdr-row {
+  border-bottom-color: var(--hair);
+}
+:root[data-style='ink']:not([data-ink-home]) .rdr-row-own .text-link {
+  border-bottom: 0;
+}
+
+/* ---------- The prints (/quran/page/…): the page on the style's own paper, or on the one its reader chose; its bars on the same, a
+ * hairline at their edge. A sheet over it keeps the root's own names ---------- */
+:root[data-style='ink']:not([data-ink-home]) :is(.mr, .mp) {
+  --mp-paper: #f4efe5;
+  --mp-ink: #17202d;
+  --mp-muted: #6b655c;
+  --mp-select: rgba(163, 130, 75, 0.18);
+  --mp-bar: #f4efe5;
+  --mp-line: rgba(23, 32, 45, 0.13);
+}
+:root[data-style='ink']:not([data-ink-home]) :is(.mr, .mp).paper-white {
+  --mp-paper: #ffffff;
+  --mp-bar: #ffffff;
+}
+:root[data-style='ink']:not([data-ink-home]) :is(.mr, .mp).paper-sepia {
+  --mp-paper: #f4ecd8;
+  --mp-ink: #2a1e14;
+  --mp-muted: #5a4c37;
+  --mp-bar: #f4ecd8;
+}
+:root[data-style='ink']:not([data-ink-home]) :is(.mr, .mp).paper-night {
+  --mp-paper: #0d1828;
+  --mp-ink: #eee6d4;
+  --mp-muted: #98a1b3;
+  --mp-select: rgba(205, 174, 114, 0.2);
+  --mp-cover: #26364d;
+  --mp-bar: #0d1828;
+  --mp-line: rgba(238, 230, 212, 0.13);
+}
+:root[data-style='ink']:not([data-ink-home]) .mr-title b {
+  font-family: var(--font-display);
+  font-size: 1.4375rem;
+  font-weight: 600;
+  line-height: 1.1;
+}
+:root[data-style='ink']:not([data-ink-home])[dir='ltr'] .mr-title b {
+  font-size: 1.0625rem;
+  line-height: 1.5;
+}
+:root[data-style='ink']:not([data-ink-home]) .mr-title span {
+  font-size: 0.8125rem;
+  line-height: 1.4;
+}
+:root[data-style='ink']:not([data-ink-home]) .mr :is(.mr-top, .mr-slider) .icon-btn svg {
+  stroke-width: 1.5;
+}
+/* the way through the pages: a thin line, and its place on it in ink */
+:root[data-style='ink']:not([data-ink-home]) .mr .mr-slider input {
+  height: 44px;
+  margin: 0;
+  background: transparent;
+  -webkit-appearance: none;
+  appearance: none;
+  cursor: pointer;
+}
+:root[data-style='ink']:not([data-ink-home]) .mr .mr-slider input::-webkit-slider-runnable-track {
+  height: 2px;
+  border-radius: 1px;
+  background: var(--edge);
+}
+:root[data-style='ink']:not([data-ink-home]) .mr .mr-slider input::-webkit-slider-thumb {
+  width: 20px;
+  height: 20px;
+  margin-top: -9px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--text);
+  -webkit-appearance: none;
+  appearance: none;
+}
+:root[data-style='ink']:not([data-ink-home]) .mr .mr-tool {
+  font-size: 0.8125rem;
+}
+:root[data-style='ink']:not([data-ink-home]) .mr .mr-tool-ic,
+:root[data-style='ink']:not([data-ink-home]) .mr.paper-night .mr-tool-ic {
+  color: var(--text);
+}
+:root[data-style='ink']:not([data-ink-home]) .mr .mr-tool[aria-pressed='true'] {
+  background: var(--surface);
+}
+:root[data-style='ink']:not([data-ink-home]) .mr .mr-bm-n {
+  font-weight: 500;
+}
+:root[data-style='ink']:not([data-ink-home]) .mr .mr-hifz .segmented button {
+  flex: 1;
+}
+:root[data-style='ink']:not([data-ink-home]) .mr .mr-grade,
+:root[data-style='ink']:not([data-ink-home]) .mr.paper-night .mr-grade {
+  border: 0;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+}
+
+/* (its line is the interface's, begun where the interface begins its lines) */
+:root[data-style='ink']:not([data-ink-home])[dir='ltr'] .mp-fallback-note {
+  direction: ltr;
+  text-align: left;
+}
+
+@media (forced-colors: active) {
+  :root[data-style='ink']:not([data-ink-home]) .is-reading .sura-head::before {
+    display: none;
+  }
+  :root[data-style='ink']:not([data-ink-home]) .mr .mr-grade {
+    border: 1px solid ButtonText;
+  }
+  :root[data-style='ink']:not([data-ink-home]) .mr .mr-slider input::-webkit-slider-runnable-track {
+    background: ButtonText;
+  }
+  :root[data-style='ink']:not([data-ink-home]) .mr .mr-slider input::-webkit-slider-thumb {
+    background: Highlight;
+  }
+}

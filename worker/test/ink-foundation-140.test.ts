@@ -270,10 +270,14 @@ describe('1. the switch VITE_THEME_INK: off, nothing of «حبر» in the build'
       './fonts/markazi.css',
       './tokens-ink.css',
       './ink-components.css',
+      // seventh batch: the Quran's reading and the sheets over it keep their elements in both looks (quran/read/, quran/mushaf/), so
+      // their dress is here, read before the first sura opens
+      './reader/read-ink.css',
+      './reader/sheets-ink.css',
     ])
     for (const f of all) if (f !== `${THEME}/ink-runtime.ts`) expect(read(f), f).not.toMatch(/ink-styles/)
     expect(read(`${THEME}/ink-runtime.ts`)).toContain("import('./ink-styles')")
-    for (const list of ['boot-css-web.ts', 'boot-css-native.ts']) expect(read(`web/src/styles/${list}`)).not.toMatch(/tokens-ink|ink-components|markazi/i)
+    for (const list of ['boot-css-web.ts', 'boot-css-native.ts']) expect(read(`web/src/styles/${list}`)).not.toMatch(/tokens-ink|ink-components|read-ink|sheets-ink|markazi/i)
   })
 })
 

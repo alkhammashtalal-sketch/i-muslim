@@ -1,5 +1,6 @@
 import { useEffect, useId, useRef, type ReactNode, type SyntheticEvent } from 'react'
 import { useI18n } from '../i18n'
+import { useInkSheet } from '../v2/in-style'
 import { IconClose } from './Icons'
 import { Tashjir } from './Ornaments'
 
@@ -12,6 +13,9 @@ export function Sheet({ open, onClose, title, sub, children }: Props) {
   const ref = useRef<HTMLDialogElement>(null)
   const titleId = useId()
   const { t } = useI18n()
+
+  // eslint-disable-next-line react-hooks/rules-of-hooks -- the condition is the build's constant, the same on every render
+  const inked = import.meta.env.VITE_THEME_INK === 'on' ? useInkSheet() : undefined
 
   const openRef = useRef(open)
 
@@ -64,7 +68,13 @@ export function Sheet({ open, onClose, title, sub, children }: Props) {
               <IconClose />
             </button>
           </div>
-          <div className="sheet-body">{children}</div>
+          {import.meta.env.VITE_THEME_INK === 'on' ? (
+            <div className="sheet-body" ref={inked}>
+              {children}
+            </div>
+          ) : (
+            <div className="sheet-body">{children}</div>
+          )}
         </>
       )}
     </dialog>

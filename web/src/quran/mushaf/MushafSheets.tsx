@@ -17,6 +17,7 @@ import { IP_STRINGS } from './indopak-strings'
 import { IndopakPage } from './IndopakPage'
 import { DISPLAY } from '../../v2/reading/display-strings'
 import { digitsIn } from '../../i18n/digits'
+import { useInkNight } from '../../v2/in-style'
 
 // The reader's sheets (add-on 0072-add129 §4–§6): «المصاحف» with each print as an optional package (Talal, 5 Nov
 // 2026: its size before it downloads, an online preview first, progress and stop, resume, delete, and a print chosen
@@ -34,6 +35,9 @@ const online = () => typeof navigator === 'undefined' || navigator.onLine !== fa
 function Preview({ e, page }: { e: Edition; page: number }) {
   const [w, setW] = useState(320)
   const prefs = useMushafPrefs()
+  // the first of the papers is the night's by night in «حبر» (MushafReader.tsx)
+  // eslint-disable-next-line react-hooks/rules-of-hooks -- the condition is the build's constant, the same on every render
+  const inkNight = import.meta.env.VITE_THEME_INK === 'on' ? useInkNight() : false
   return (
     <div className="ms-preview" aria-hidden="true" data-testid={`preview-${e.key}`} ref={(el) => {
         if (el && el.clientWidth && el.clientWidth !== w) setW(el.clientWidth)
@@ -47,7 +51,7 @@ function Preview({ e, page }: { e: Edition; page: number }) {
         suraName={() => ''}
         juzName={() => ''}
         tajweed="off"
-        paper={prefs.paper === 'night' ? 'night' : 'white'}
+        paper={prefs.paper === 'night' || (import.meta.env.VITE_THEME_INK === 'on' && inkNight && prefs.paper === 'cream') ? 'night' : 'white'}
         onAyah={() => undefined}
         onPaper={() => undefined}
       />
@@ -202,13 +206,15 @@ function PrintCard({ e, chosen, onAbout, onTajweed, onChoose }: { e: Edition; ch
 function IpPreview({ online: fromServer }: { online: boolean }) {
   const [w, setW] = useState(320)
   const prefs = useMushafPrefs()
+  // eslint-disable-next-line react-hooks/rules-of-hooks -- the condition is the build's constant, the same on every render
+  const inkNight = import.meta.env.VITE_THEME_INK === 'on' ? useInkNight() : false
   const pg = useIpPages(true, fromServer)
   return (
     <div className="ms-preview" aria-hidden="true" data-testid="preview-indopak" data-state={pg === undefined ? 'loading' : pg ? 'ready' : 'none'} ref={(el) => {
         if (el && el.clientWidth && el.clientWidth !== w) setW(el.clientWidth)
       }} style={{ height: PREVIEW_H }}>
       {pg && (
-        <IndopakPage page={IP_PREVIEW_PAGE} lines={pg.data.pages[IP_PREVIEW_PAGE - 1]} index={pg.index} width={w} height={Math.round(w * 1.55)} head={false} suraName={() => ''} juzName={() => ''} paper={prefs.paper === 'night' ? 'night' : 'white'} onAyah={() => undefined} onPaper={() => undefined} />
+        <IndopakPage page={IP_PREVIEW_PAGE} lines={pg.data.pages[IP_PREVIEW_PAGE - 1]} index={pg.index} width={w} height={Math.round(w * 1.55)} head={false} suraName={() => ''} juzName={() => ''} paper={prefs.paper === 'night' || (import.meta.env.VITE_THEME_INK === 'on' && inkNight && prefs.paper === 'cream') ? 'night' : 'white'} onAyah={() => undefined} onPaper={() => undefined} />
       )}
     </div>
   )
@@ -405,7 +411,9 @@ export function TajweedSheet({ open, onClose }: { open: boolean; onClose: () => 
     ['marifa', s.marifa, s.marifaNote],
     ['simple', s.simple, s.simpleNote],
   ]
-  const key = prefs.paper === 'night' ? SIMPLE_NIGHT : SIMPLE_KEY.map((k) => k.color)
+  // eslint-disable-next-line react-hooks/rules-of-hooks -- the condition is the build's constant, the same on every render
+  const inkNight = import.meta.env.VITE_THEME_INK === 'on' ? useInkNight() : false
+  const key = prefs.paper === 'night' || (import.meta.env.VITE_THEME_INK === 'on' && inkNight && prefs.paper === 'cream') ? SIMPLE_NIGHT : SIMPLE_KEY.map((k) => k.color)
   return (
     <Sheet open={open} onClose={onClose} title={s.tajweed}>
       <div className="ms-opts" role="radiogroup" aria-label={s.tajweed}>

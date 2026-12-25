@@ -1,0 +1,697 @@
+/* «حبر» over what opens above the reading: an ayah's panel with its word, its note and its repetition (quran/AyahSheet.tsx,
+ * WordSheet.tsx, v2/reading/), the recitation (NowPlaying.tsx), «الخط والحجم», a sheet here and a page of its own (ReaderDisplay.tsx,
+ * theme/display/), the prints and the qiraat (quran/mushaf/MushafSheets.tsx, quran/QiraatSheets.tsx). Their elements are the same
+ * in both looks and nothing of theirs is hidden here: a part has a hairline over it and no card, a choice stands between two
+ * hairlines or in a thin chip, no icon has a ground behind it, and the one filled button is the sheet's own act. Read with the
+ * style (theme/ink-styles.ts). */
+
+/* ---------- A part of a sheet: a hairline over it, its name in the text gold ---------- */
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .rd-section,
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .rd-section.rd-asbab {
+  padding: 16px 0 0;
+  border: 0;
+  border-top: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet :is(.rd-panel, .rdd-panel) > .rd-section:first-child {
+  padding-top: 0;
+  border-top: 0;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .rd-section-title {
+  font-weight: 500;
+}
+/* a choice of one among a few: the kit's chips, 36 drawn and 44 to touch */
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rd-chips {
+  gap: 12px 8px;
+}
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rd-chip {
+  position: relative;
+  min-height: 36px;
+  padding: 5px 14px;
+  border: 0;
+  border-radius: 18px;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rd-chip::after {
+  content: '';
+  position: absolute;
+  inset: -4px 0;
+}
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rd-chip[aria-pressed='true'] {
+  background: transparent;
+  box-shadow: inset 0 0 0 1.5px var(--text);
+  color: var(--text);
+  font-weight: 600;
+}
+/* the second button of a sheet, and the pill of the cards: the edge of a control and no ground */
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet :is(.rd-secondary, .cd-make, .rd-asbab-btn) {
+  border: 0;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+}
+/* the third, in a row of its like: the kit's text link, 44 to touch */
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet :is(.qr-actions, .ms-acts, .ms-offline, .ms-row-wrap) .btn-quiet {
+  justify-content: flex-start;
+  min-width: 44px;
+  padding: 0;
+  border-radius: 0;
+  box-shadow: none;
+  color: var(--text);
+  font-size: 0.875rem;
+  font-weight: 400;
+  text-decoration: underline;
+  text-decoration-color: var(--edge);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.5em;
+}
+
+/* ---------- The ayah in its panel: its sura on one quiet line, its words, its place; no box round them ---------- */
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .rd-ayah-box {
+  padding: 0;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+}
+/* recited now: a light gold ground round it, which moves nothing */
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .rd-ayah-box.is-reciting {
+  background: rgba(163, 130, 75, 0.16);
+  box-shadow: 0 0 0 8px rgba(163, 130, 75, 0.16);
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .rd-ayah-box .ma-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: center;
+  gap: 0 14px;
+  margin: 0 0 4px;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .rd-ayah-box :is(.ma-cartouche, .ma-frame) {
+  display: block;
+  width: auto;
+  min-height: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  /* (its picture is written on the element: the Complex's own frame, where this device has it) */
+  background-image: none !important;
+  box-shadow: none;
+  aspect-ratio: auto;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .rd-ayah-box .ma-name {
+  font-size: 1.375rem;
+  line-height: 1.4;
+  color: var(--text);
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .rd-ayah-box .ma-name.is-text {
+  font-family: var(--font-display);
+  font-size: 1.4375rem;
+  font-weight: 600;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .rd-ayah-box .ma-fields {
+  display: contents;
+  font-weight: 400;
+  color: var(--muted);
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .ayah-sheet .sacred-reader.ayah-qcf {
+  color: var(--text);
+}
+/* what is done with it: an icon over its word, nothing behind it; kept, it is filled in the gold */
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .rd-act {
+  gap: 0;
+  min-height: 60px;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .rd-act > span {
+  height: 34px;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .rd-act[aria-pressed='true'] > span {
+  border: 0;
+  background: transparent;
+  color: var(--gold-dark);
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .rd-all-num {
+  background: transparent;
+  border-color: var(--edge);
+  font-weight: 500;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .rd-source-facts {
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .rd-asbab-frame {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+/* ---------- The colours of the tajweed, made for the paper: by night the ayah and the word in them stand on it, and a colour's
+ * sample is ringed with it, its name in the page's own ink ---------- */
+:root[data-style='ink']:not([data-ink-home])[data-ink='night'] dialog.sheet .ayah-uthmani,
+:root[data-style='ink']:not([data-ink-home])[data-ink='night'] dialog.sheet .word-big {
+  --text: #17202d;
+  --muted: #6b655c;
+  --gold-dark: #7e6230;
+  --gold: #a3824b;
+  --azure: #17202d;
+  padding: 8px 14px 4px;
+  border-radius: 18px;
+  background: #f4efe5;
+  color: #17202d;
+}
+:root[data-style='ink']:not([data-ink-home])[data-ink='night'] :is(.rdd-tajweed-key, .word-rules) .tj-swatch,
+:root[data-style='ink']:not([data-ink-home])[data-ink='night'] dialog.sheet .ms-key i {
+  box-shadow: 0 0 0 3px #f4efe5;
+}
+/* (over a print on the night's paper the key's colours are the night's own) */
+:root[data-style='ink']:not([data-ink-home]) .mr.paper-night dialog.sheet .ms-key i {
+  box-shadow: none;
+}
+:root[data-style='ink']:not([data-ink-home])[data-ink='day'] .mr.paper-night dialog.sheet .ms-key i {
+  box-shadow: 0 0 0 3px #0d1828;
+}
+:root[data-style='ink']:not([data-ink-home])[data-ink='night'] .rdd-tajweed-key .tj-swatch + span {
+  /* (its colour is written on the element) */
+  color: var(--text) !important;
+}
+
+/* ---------- A note, and the repetition ---------- */
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .rd-note-ayah {
+  padding: 0 0 12px;
+  border-bottom: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .rd-note-ayah > div:first-child {
+  font-weight: 500;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .rd-textarea {
+  border: 1px solid var(--edge);
+  background: transparent;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .rd-tabs + .rd-block {
+  border-top: 0;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .rd-range label {
+  border-color: var(--edge);
+  background: transparent;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .rd-stepper button {
+  border: 0;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+}
+
+/* ---------- The recitation: the reciter in a thin ring, the sura's name with no cartouche, the ayat of the range in ink, the one
+ * recited in the gold; what is chosen for it in rows, as the options are ---------- */
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .np-name {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .np .cartouche {
+  width: auto;
+  height: auto;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .np .cartouche > svg {
+  display: none;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .np .cartouche-name {
+  position: static;
+  padding: 0;
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  font-weight: 600;
+  line-height: 1.4;
+  white-space: normal;
+  color: var(--text);
+}
+/* (a word in a line of them, 44 to touch) */
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .np-link {
+  position: relative;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .np-link::after {
+  content: '';
+  position: absolute;
+  inset: -12px -4px;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .np-ayah-next {
+  opacity: 1;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .np-hint {
+  margin-top: 0;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .np-hint,
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .np-progress-text,
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .np-credit {
+  font-size: 0.8125rem;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .np-segs {
+  gap: 3px;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .np-seg,
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .np-bar {
+  height: 3px;
+  border-radius: 2px;
+  background: var(--hair);
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .np-seg.is-done,
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .np-bar > span {
+  background: var(--text);
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .np-seg.is-now {
+  background: var(--gold);
+  box-shadow: none;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .np-step {
+  border: 0;
+  background: transparent;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .np-main {
+  box-shadow: none;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .np-tiles {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+  margin-top: 16px;
+  border-top: 1px solid var(--hair);
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .np-tile {
+  gap: 14px;
+  min-height: 54px;
+  padding: 8px 0;
+  border: 0;
+  border-bottom: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .np-tile-icon,
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .np-tile-icon.is-strong {
+  width: 22px;
+  height: 22px;
+  background: transparent;
+  color: var(--text);
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .np-tile-text {
+  flex: 1;
+  flex-flow: row wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2px 16px;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .np-tile-label {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text);
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .np-tile-value {
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+/* ---------- «الخط والحجم», the sheet and the page ---------- */
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rdd-panel {
+  gap: 0;
+}
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rdd-panel .rd-section {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rdd-panel .rd-section-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 28px 0 6px;
+  font-size: 0.90625rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--gold-dark);
+}
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rdd-panel .rd-section:first-child .rd-section-title {
+  margin-top: 12px;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .rdd-panel .rd-section:first-child .rd-section-title {
+  margin-top: 0;
+}
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rdd-hint {
+  margin: 0 0 10px;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+}
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rdd-digits {
+  font-weight: inherit;
+}
+/* (the Complex's Hafs draws a mark of its own where Urdu writes its ye: that name is in the app's letters there) */
+:root[data-style='ink']:not([data-ink-home])[lang='ur'] :is(dialog.sheet, .di) .rdd-font-hafs {
+  font-family: var(--font-ui);
+  font-size: 0.875rem;
+}
+/* the mushafs: rows between hairlines, a tick on the chosen one */
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rdd-mushafs {
+  gap: 0;
+  border-top: 1px solid var(--hair);
+}
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rdd-mushaf,
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rdd-mushaf[aria-checked='true'] {
+  position: relative;
+  min-height: 58px;
+  padding: 7px 0;
+  padding-inline-end: 34px;
+  border: 0;
+  border-bottom: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+  font: inherit;
+  line-height: 1.5;
+}
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rdd-mushaf .rdd-mushaf-name,
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rdd-mushaf[aria-checked='true'] .rdd-mushaf-name {
+  font-size: 1rem;
+  font-weight: 500;
+}
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rdd-mushaf-sub {
+  font-size: 0.8125rem;
+}
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rdd-mushaf[aria-checked='true']::after,
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .ms-row[aria-pressed='true']::after {
+  content: '';
+  position: absolute;
+  inset-inline-end: 6px;
+  top: 50%;
+  width: 7px;
+  height: 13px;
+  margin-top: -10px;
+  border: solid var(--text);
+  border-width: 0 1.8px 1.8px 0;
+  transform: rotate(42deg);
+}
+/* the coloured tajweed: the app's one switch (ink-components.css .switch), 46 × 28 in a hairline, ink when on */
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rdd-switch-row {
+  margin-top: 22px;
+}
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rdd-panel .rdd-switch-row .rd-section-title {
+  margin: 0;
+}
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rdd-switch {
+  width: 46px;
+  height: 28px;
+  margin: 8px 0;
+  border-color: var(--off);
+  background: transparent;
+}
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rdd-switch::before {
+  inset: -9px 0;
+}
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rdd-switch-knob {
+  top: 2px;
+  inset-inline-start: 2px;
+  width: 22px;
+  height: 22px;
+  background: var(--muted);
+  box-shadow: none;
+  opacity: 0.55;
+}
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rdd-switch[aria-checked='true'] {
+  border-color: var(--text);
+  background: var(--text);
+}
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rdd-switch[aria-checked='true'] .rdd-switch-knob {
+  inset-inline-start: 20px;
+  background: var(--bg);
+  opacity: 1;
+}
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rdd-panel .rdd-tajweed-key .rd-section-title {
+  margin-top: 14px;
+}
+/* the three sizes */
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rdd-panel .rd-section > .rdd-size:first-child {
+  margin-top: 26px;
+  border-top: 1px solid var(--hair);
+}
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rdd-size {
+  min-height: 58px;
+  box-sizing: border-box;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--hair);
+}
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rdd-size + .rdd-size {
+  border-top: 0;
+}
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rdd-size-label {
+  font-size: 1rem;
+}
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rdd-value {
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rdd-step {
+  position: relative;
+  border: 0;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  color: var(--text);
+}
+/* the kit's own plus (kit/icons.tsx InkPlus) and its lying half for the minus, in the place of the letters of them */
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rdd-step > span {
+  visibility: hidden;
+}
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rdd-step::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M5.5 12h13'/%3E%3C/svg%3E") center / 22px no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M5.5 12h13'/%3E%3C/svg%3E") center / 22px no-repeat;
+}
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rdd-step[data-testid$='-plus']::before {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M12 5.5v13M5.5 12h13'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M12 5.5v13M5.5 12h13'/%3E%3C/svg%3E");
+}
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rdd-step[aria-disabled='true'] {
+  box-shadow: inset 0 0 0 1px var(--hair);
+  color: var(--off);
+  opacity: 1;
+}
+/* the way back to the app's own; with nothing to put back, quiet, and read all the same */
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rdd-reset {
+  position: relative;
+  width: auto;
+  min-height: 42px;
+  margin-top: 26px;
+  padding: 6px 20px;
+  border: 0;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  color: var(--text);
+  font-size: 0.90625rem;
+  font-weight: 500;
+}
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rdd-reset::after {
+  content: '';
+  position: absolute;
+  inset: -4px 0;
+}
+:root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rdd-reset[aria-disabled='true'] {
+  box-shadow: inset 0 0 0 1px var(--hair);
+  color: var(--muted);
+}
+
+/* ---------- A row with a switch in a sheet: the app's own switch ---------- */
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .switch-row input[type='checkbox'] {
+  position: relative;
+  flex: none;
+  width: 46px;
+  height: 28px;
+  margin: 0;
+  border: 1px solid var(--off);
+  border-radius: 14px;
+  background: transparent;
+  -webkit-appearance: none;
+  appearance: none;
+  cursor: pointer;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .switch-row input[type='checkbox']::before {
+  content: '';
+  position: absolute;
+  top: 2px;
+  inset-inline-start: 2px;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--muted);
+  opacity: 0.55;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .switch-row input[type='checkbox']:checked {
+  border-color: var(--text);
+  background: var(--text);
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .switch-row input[type='checkbox']:checked::before {
+  inset-inline-start: 20px;
+  background: var(--raised);
+  opacity: 1;
+}
+
+/* ---------- The prints and the qiraat: rows between hairlines, a print's acts beside each other under its name ---------- */
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .ms-list {
+  gap: 0;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .ms-list > .ms-note {
+  margin-bottom: 8px;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .ms-print,
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .ms-print[aria-current='true'] {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 22px;
+  padding: 10px 0 12px;
+  border-bottom: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .ms-print > :is(.ms-pick, .ms-preview, .small, [data-status='downloading']) {
+  flex: 1 0 100%;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .ms-print > .ms-preview {
+  margin: 4px 0 6px;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .ms-acts,
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .ms-offline {
+  gap: 4px 22px;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet :is(.ms-row, .ms-opt),
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .ms-row[aria-pressed='true'],
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .ms-opt[aria-checked='true'] {
+  position: relative;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet button.ms-row,
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet button.ms-row[aria-pressed='true'] {
+  padding-inline-end: 34px;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .ms-row-wrap {
+  gap: 16px;
+  border-bottom: 1px solid var(--hair);
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet :is(.ms-row-wrap, .qr-riwaya) .ms-row {
+  border-bottom: 0;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .ms-opts {
+  gap: 0;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .ms-t {
+  font-weight: 500;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .ms-print[aria-current='true'] .ms-s {
+  color: var(--muted);
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .ms-qcf {
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--hair);
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .ms-qcf > input {
+  order: 1;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .ms-radio i {
+  box-shadow: inset 0 0 0 1.5px var(--edge);
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet [aria-current='true'] > .ms-pick .ms-radio i,
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet [aria-checked='true'] > .ms-radio i {
+  box-shadow: inset 0 0 0 7px var(--text);
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .ms-h {
+  margin-top: 22px;
+  font-size: 0.90625rem;
+  font-weight: 500;
+  color: var(--gold-dark);
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .qr-group {
+  gap: 0;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .qr-riwaya {
+  gap: 0;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--hair);
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .qr-actions {
+  gap: 0 22px;
+}
+/* (a name in Latin letters begins where the page's lines begin) */
+:root[data-style='ink']:not([data-ink-home])[dir='rtl'] dialog.sheet .qr-latn {
+  text-align: right;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .qr-dl dt {
+  font-weight: 500;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet :is(.qr-change, .qr-moshaf) {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet :is(.qr-changes, .qr-moshafs) {
+  gap: 0;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .qr-ref {
+  font-size: 0.8125rem;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .ms-paper {
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  font-weight: 400;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .ms-paper[aria-checked='true'] {
+  box-shadow: inset 0 0 0 1.5px var(--text);
+  font-weight: 500;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .ms-paper.paper-cream .ms-swatch {
+  background: #f4efe5;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .ms-paper.paper-night .ms-swatch {
+  background: #0d1828;
+}
+
+@media (forced-colors: active) {
+  :root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) :is(.rd-chip, .rdd-step, .rdd-reset),
+  :root[data-style='ink']:not([data-ink-home]) dialog.sheet :is(.rd-secondary, .cd-make, .rd-asbab-btn, .ms-paper, .ms-radio i) {
+    border: 1px solid ButtonText;
+  }
+  :root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rd-chip[aria-pressed='true'],
+  :root[data-style='ink']:not([data-ink-home]) dialog.sheet .ms-paper[aria-checked='true'] {
+    outline: 2px solid Highlight;
+  }
+  :root[data-style='ink']:not([data-ink-home]) dialog.sheet .ms-radio i {
+    border-radius: 50%;
+  }
+  :root[data-style='ink']:not([data-ink-home]) dialog.sheet [aria-checked='true'] > .ms-radio i,
+  :root[data-style='ink']:not([data-ink-home]) dialog.sheet [aria-current='true'] > .ms-pick .ms-radio i {
+    background: Highlight;
+  }
+}

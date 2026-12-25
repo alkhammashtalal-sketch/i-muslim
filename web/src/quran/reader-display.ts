@@ -47,6 +47,11 @@ export function applyDisplay(d: ReaderDisplay = display, root: HTMLElement | nul
   root.style.setProperty('--rd-tafsir-scale', String(d.tafsir))
   if (d.font === 'amiri') delete root.dataset.quranFont
   else root.dataset.quranFont = d.font
+  // «حبر»'s marker is the Complex's own glyph, which holds the Arabic digits alone (theme/reader/read-ink.css)
+  if (import.meta.env.VITE_THEME_INK === 'on') {
+    if (d.digits === 'latn') root.dataset.quranLatn = ''
+    else delete root.dataset.quranLatn
+  }
 }
 applyDisplay()
 
