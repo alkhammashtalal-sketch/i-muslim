@@ -1,5 +1,5 @@
 // The browser specs of one gate run (.github/workflows/gate-web.yml), one path a line:
-//   node scripts/gate-specs.mjs <dev|preview> <store|premium>
+//   node scripts/gate-specs.mjs <dev|preview> <store|premium> [<i> <n>]
 //   node scripts/gate-specs.mjs <data|data-part> <store|premium>
 //   node scripts/gate-specs.mjs shard <store|premium> <i> <n>
 // dev or preview: by the spec's own header, «vite preview» in it (its first 40 lines) or not, as the gate always did.
@@ -13,7 +13,7 @@
 // the gate names them and the Mac runs them. data-part: the specs where only some of the tests, or one line of a test,
 // are left to the Mac: for want of those files, of WebKit, of the native build (its copy of the texts, its CSP), or of
 // the Mac's own font engine (the ink is measured there: Linux draws it 1.5–2 px off).
-// shard: Playwright's arguments for job i of n (shardOf).
+// shard: Playwright's arguments for job i of n (jobOf); dev or preview with the same i and n: the specs of that job alone.
 // GATE_ONLY=«e2e/a.spec.ts e2e/b.spec.ts»: the lists hold these alone; a name that is no spec
 // here, or one of the other run's, is refused, so a run of named specs is never green for having run nothing.
 import fs from 'node:fs'
@@ -27,6 +27,12 @@ export const BOTH = ['polish-g1.spec.ts', 'adhkar-focus-140.spec.ts', 'clock-122
 /** Specs that measure the store's screens though their header's build has a switch of its own: ink-webkit-140 opens the
  *  adhkar list, the times, the goals and the settings as they ship, and the reading mode only where the build has it. */
 export const STORE = ['ink-webkit-140.spec.ts']
+
+/** The specs whose tests take minutes each, and the jobs each is split over in the store's run (each file runs its tests in
+ *  parallel mode, so Playwright's shards divide it by test). Measured in runs 51688866356 and 51711298813: the lessons in 30
+ *  languages 218 minutes, the visual audit over 100, the overlap sweeps 115 and 20, and the other 240 files 230 together.
+ *  In Playwright's own shards the first three each fell whole into one job, which ran for hours while the rest had ended. */
+export const LONG = { 'langs-lessons-0072-add157.spec.ts': 4, 'overlap-0072-add263.spec.ts': 2, 'v2-0072-visual-audit.spec.ts': 3 }
 
 const header = (file) => fs.readFileSync(path.join(WEB, 'e2e', file), 'utf8').split('\n').slice(0, 40)
 export const kindOf = (file) => (header(file).some((l) => l.includes('vite preview')) ? 'preview' : 'dev')
@@ -61,25 +67,36 @@ export const needsDataPart = (file) =>
 
 export const specs = () => fs.readdirSync(path.join(WEB, 'e2e')).filter((f) => f.endsWith('.spec.ts')).sort()
 
-/** Playwright's arguments for job i of n, every test in one job and only one. The premium specs are the phone's alone.
- *  In the store's run an eighth of the jobs take the desktop's tests (most specs skip there: run 51572378105) and the
- *  rest the phone's. */
-export function shardOf(set, i, n) {
+/** Job i of n: Playwright's arguments and the specs it takes, every test in one job and only one. The premium specs are the
+ *  phone's alone. In the store's run each spec of LONG has its own jobs on the phone, an eighth of the jobs take the
+ *  desktop's tests (most specs skip there: run 51572378105), those of LONG among them, and the rest the phone's others. */
+export function jobOf(set, i, n) {
   if (!(Number.isInteger(i) && Number.isInteger(n) && i >= 1 && i <= n)) throw new Error(`gate-specs.mjs: shard ${i} of ${n}`)
-  const desktop = set === 'premium' ? 0 : Math.floor(n / 8)
-  if (set !== 'premium' && !desktop) return `--shard=${i}/${n}`
-  const phone = n - desktop
-  return i <= phone ? `--project=mobile --shard=${i}/${phone}` : `--project=desktop --shard=${i - phone}/${desktop}`
+  const all = () => true
+  if (set === 'premium') return { args: `--project=mobile --shard=${i}/${n}`, takes: all }
+  const desktop = Math.floor(n / 8)
+  const long = Object.values(LONG).reduce((a, b) => a + b, 0)
+  const phone = n - desktop - long
+  if (!desktop || phone < 1) return { args: `--shard=${i}/${n}`, takes: all }
+  if (i <= phone) return { args: `--project=mobile --shard=${i}/${phone}`, takes: (f) => !(f in LONG) }
+  if (i <= phone + desktop) return { args: `--project=desktop --shard=${i - phone}/${desktop}`, takes: all }
+  let k = i - phone - desktop
+  for (const [file, jobs] of Object.entries(LONG)) {
+    if (k <= jobs) return { args: `--project=mobile --shard=${k}/${jobs}`, takes: (f) => f === file }
+    k -= jobs
+  }
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === import.meta.filename) {
   const [kind, set, i, n] = process.argv.slice(2)
   if (kind === 'shard' && ['store', 'premium'].includes(set)) {
-    console.log(shardOf(set, Number(i), Number(n)))
+    console.log(jobOf(set, Number(i), Number(n)).args)
     process.exit(0)
   }
+  // the whole run's list, or one job's part of it
+  const takes = i === undefined ? () => true : jobOf(set, Number(i), Number(n)).takes
   if (!['dev', 'preview', 'data', 'data-part'].includes(kind) || !['store', 'premium'].includes(set)) {
-    console.error('gate-specs.mjs <dev|preview|data|data-part> <store|premium> | shard <store|premium> <i> <n>')
+    console.error('gate-specs.mjs <dev|preview|data|data-part> <store|premium> [<i> <n>] | shard <store|premium> <i> <n>')
     process.exit(2)
   }
   const only = (process.env.GATE_ONLY ?? '').split(/\s+/).filter(Boolean).map((f) => f.replace(/^(web\/)?e2e\//, ''))
@@ -94,6 +111,6 @@ if (process.argv[1] && path.resolve(process.argv[1]) === import.meta.filename) {
   for (const f of specs()) {
     if (only.length && !only.includes(f)) continue
     if (kind !== 'dev' && f === LOCK) continue
-    if ((kind === 'data' ? needsData(f) : kind === 'data-part' ? needsDataPart(f) : kindOf(f) === kind) && setsOf(f).includes(set)) console.log(`e2e/${f}`)
+    if ((kind === 'data' ? needsData(f) : kind === 'data-part' ? needsDataPart(f) : kindOf(f) === kind) && setsOf(f).includes(set) && takes(f)) console.log(`e2e/${f}`)
   }
 }

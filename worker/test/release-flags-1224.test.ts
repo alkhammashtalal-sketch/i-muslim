@@ -65,9 +65,25 @@ describe('the gate’s two runs (web/scripts/gate-specs.mjs)', () => {
     const shard = (set: string, i: number, n: number) => execFileSync('node', ['scripts/gate-specs.mjs', 'shard', set, String(i), String(n)], { cwd: path.join(ROOT, 'web'), encoding: 'utf8' }).trim()
     const all = (set: string, n: number) => Array.from({ length: n }, (_, k) => shard(set, k + 1, n))
     const parts = (project: string, of: number) => Array.from({ length: of }, (_, k) => `--project=${project} --shard=${k + 1}/${of}`)
-    expect(all('store', 16)).toEqual([...parts('mobile', 14), ...parts('desktop', 2)])
+    // the long ones apart, each split over its own jobs (LONG): 4 + 2 + 3 of the nineteen
+    expect(all('store', 19)).toEqual([...parts('mobile', 8), ...parts('desktop', 2), ...parts('mobile', 4), ...parts('mobile', 2), ...parts('mobile', 3)])
     expect(all('premium', 4)).toEqual(parts('mobile', 4))
     expect(all('store', 4)).toEqual(['--shard=1/4', '--shard=2/4', '--shard=3/4', '--shard=4/4'])
+  })
+  it('each job’s own list: on the phone a long spec is in its own jobs and in no other, every other spec in all eight of the rest; on the desktop all are', () => {
+    const list = (kind: string, i: number, n: number) => execFileSync('node', ['scripts/gate-specs.mjs', kind, 'store', String(i), String(n)], { cwd: path.join(ROOT, 'web'), encoding: 'utf8' }).split('\n').filter(Boolean)
+    const long = ['langs-lessons-0072-add157', 'overlap-0072-add263', 'v2-0072-visual-audit'].map((f) => `e2e/${f}.spec.ts`)
+    for (const kind of ['dev', 'preview']) {
+      const whole = run(kind, 'store').filter(Boolean)
+      for (const i of [1, 8]) expect(list(kind, i, 19)).toEqual(whole.filter((f) => !long.includes(f)))
+      for (const i of [9, 10]) expect(list(kind, i, 19)).toEqual(whole)
+      const own = [11, 12, 13, 14, 15, 16, 17, 18, 19].map((i) => list(kind, i, 19))
+      expect(own).toEqual(kind === 'preview' ? own.map(() => []) : [...Array(4).fill([long[0]]), ...Array(2).fill([long[1]]), ...Array(3).fill([long[2]])])
+    }
+    // Playwright divides a file over its jobs by test only where the file says its tests may run apart
+    for (const f of long) expect(read(`web/${f}`), f).toMatch(/^test\.describe\.configure\(\{ mode: 'parallel' \}\)/m)
+    // a run of named specs is one job with all it was asked for
+    expect(list('dev', 1, 1)).toEqual(run('dev', 'store'))
   })
   const run = (kind: string, set: string) => execFileSync('node', ['scripts/gate-specs.mjs', kind, set], { cwd: path.join(ROOT, 'web'), encoding: 'utf8' }).trim().split('\n')
   const lists = { store: [...run('dev', 'store'), ...run('preview', 'store')], premium: [...run('dev', 'premium'), ...run('preview', 'premium')] }
@@ -129,8 +145,11 @@ describe('the gate’s two runs (web/scripts/gate-specs.mjs)', () => {
   })
   it('the workflow takes both lists from it, for the set it was asked for', () => {
     const gate = read('.github/workflows/gate-web.yml')
-    expect(gate).toContain('node scripts/gate-specs.mjs dev $RELEASE_FLAGS')
-    expect(gate).toContain('node scripts/gate-specs.mjs preview $RELEASE_FLAGS')
+    // the same job's number to its list and to its part: one without the other would leave tests out, or run them twice
+    const job = '$RELEASE_FLAGS ${{ matrix.shard }} ${{ strategy.job-total }}'
+    expect(gate).toContain(`node scripts/gate-specs.mjs dev ${job}`)
+    expect(gate).toContain(`node scripts/gate-specs.mjs preview ${job}`)
+    expect(gate).toContain(`'[${Array.from({ length: 19 }, (_, k) => k + 1).join(', ')}]'`)
     expect(gate).toContain('node scripts/gate-specs.mjs data $RELEASE_FLAGS')
     expect(gate).toContain('node scripts/gate-specs.mjs shard $RELEASE_FLAGS ${{ matrix.shard }} ${{ strategy.job-total }}')
     expect(gate).not.toMatch(/playwright test \$(DEVS|PREV) (?!\$PART)/)
