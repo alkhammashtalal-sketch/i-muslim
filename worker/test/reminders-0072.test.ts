@@ -451,9 +451,13 @@ describe('the 64 (iOS), shared with everything', () => {
     expect(new Set(p.map((a) => a.id)).size).toBe(64)
     for (let i = 1; i < p.length; i++) expect(p[i].at).toBeGreaterThanOrEqual(p[i - 1].at)
     expect(p.every((a) => a.at > now.getTime())).toBe(true)
-    // Nine a day and the name: six days and a little; the Friday, a Monday-Thursday eve and the eve of the 13th inside them.
+    // Nine a day and the name: the bells of seven days to the hour (a part of the eighth date, prayers-first-1225), the
+    // others six days and a little; the Friday, a Monday-Thursday eve and the eve of the 13th inside them.
     const days = new Set(p.map((a) => dayOf(a.at)))
-    expect(days.size).toBeLessThanOrEqual(7)
+    const others = p.filter((a) => !ALL.includes(a.kind))
+    expect(new Set(others.map((a) => dayOf(a.at))).size).toBeLessThanOrEqual(7)
+    expect(days.size).toBeLessThanOrEqual(8)
+    expect(Math.max(...p.map((a) => a.at)) - now.getTime()).toBeLessThanOrEqual(7 * 86_400_000)
     for (const k of ['friday', 'fastBid', 'fastMonThu', 'nameDay']) expect(p.some((a) => a.kind === k), k).toBe(true)
     // The bells alone reach further (nine days): the reminders take their share of the 64.
     const bells = plan({ now, bells: ALL, ward: true })

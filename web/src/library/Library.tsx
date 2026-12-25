@@ -91,7 +91,7 @@ function BookCard({ b, focus }: { b: Book; focus: boolean }) {
         </a>
       </p>
       {mine.length > 0 && (
-        <div className="lib-mine" data-testid="library-edition">
+        <div className={`lib-mine${mine.length > 1 ? ' is-many' : ''}`} data-testid="library-edition">
           <span className="lib-k">{s.yourEdition}</span>
           {mine.map((e) => (
             <a key={e.url} href={e.url} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer" lang={e.lang} dir={dirOf(e.lang)}>

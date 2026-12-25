@@ -38,6 +38,7 @@ import { pathToFileURL } from 'node:url'
 import { highlightFor } from '../../worker/src/adhkar-rules.ts'
 import { MEANING_EXCLUSIONS, meaningExcluded } from '../index/meaning-exclusions.mjs'
 import { SCRIPT_OF } from '../names/pron.mjs'
+import { isName } from '../ingest/reciter-name-rule.mjs'
 
 export const ROOT = path.resolve(import.meta.dirname, '../..')
 // PROCESSED_DIR=<dir> reads data/processed from another checkout (a worktree has none of its own).
@@ -986,7 +987,8 @@ export async function audit(opts = {}) {
       let ex = ''
       for (const r of rec) {
         const name = l === 'ar' ? r.name.ar : (rn[l]?.[String(r.read)] ?? r.name.en)
-        if (latinLeft(name)) {
+        // (a row that is no name, a page's search words in its place, is not read either)
+        if (latinLeft(name) || !isName(name)) {
           n++
           ex ||= name
         }

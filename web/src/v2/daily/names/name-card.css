@@ -373,6 +373,10 @@
 .nc-qf {
   margin-top: 6px;
 }
+/* the ayat quoted in Ibn Kathir's English, in the app's Naskh (as in the reader's sheet, reading.css) */
+.nc-qf p[lang='ar'] {
+  font-family: var(--font-text);
+}
 .nc-qf-h {
   margin: 10px 0 4px;
   font-size: 0.9375rem;

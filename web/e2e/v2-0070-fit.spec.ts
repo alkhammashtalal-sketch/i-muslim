@@ -77,13 +77,14 @@ for (const width of [390, 320]) {
   })
 
   test(`a look whose box turns the suggestions holds each one it shows, at ${width} px, in the ten languages`, async ({ page }) => {
-    test.setTimeout(240_000)
+    test.setTimeout(420_000)
     await page.setViewportSize({ width, height: 800 })
     await lookOf(page, 'sky')
     for (const lang of LANGS) {
       await page.goto(`/?lang=${lang}`)
       const box = page.locator('.ask-card textarea')
-      for (const q of SUGGESTIONS[lang].slice(0, 3)) {
+      // every one of them: the last is the longest in nine of the ten languages
+      for (const q of SUGGESTIONS[lang]) {
         await expect(box, `${lang}: its turn`).toHaveAttribute('placeholder', q, { timeout: 9_000 })
         await atRest(page)
         const r = await page.evaluate(() => {
@@ -140,12 +141,16 @@ test('the box still grows with what is written, and comes back to the examples\'
 const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }
 for (const lang of ['ar', 'en'] as const) {
   test(`mosques (${lang}): «${TODAY[lang].directions}» and «${TODAY[lang].appleMapsLink}» are not mirrored; the arrow turns in left-to-right pages only`, async ({ page }) => {
-    await page.addInitScript((place) => localStorage.setItem('muslim.place.v1', JSON.stringify(place)), RIYADH)
+    await page.addInitScript((place) => {
+      localStorage.setItem('muslim.place.v1', JSON.stringify(place))
+      // The Apple Maps link shows on Apple devices: said to be one here, whatever machine runs the test.
+      const ua = navigator.userAgent.replace(/\([^)]*\)/, '(Macintosh; Intel Mac OS X 10_15_7)')
+      Object.defineProperty(navigator, 'userAgent', { get: () => ua })
+    }, RIYADH)
     await page.route(/\/api\/mosques/, (r) => r.fulfill({ json: { cell: '24.69,46.72', mosques: [{ id: 'node/1', name: 'جامع الحي', lat: 24.69, lng: 46.723 }] } }))
     await page.goto(`/today/mosques?lang=${lang}`)
     const btn = page.locator('.dt-mosque a.dt-dir-btn').first()
     await expect(btn).toHaveText(TODAY[lang].directions)
-    // The Apple Maps link shows on Apple devices; the tests run on a Mac.
     await expect(page.locator('.dt-mosque a.dt-dir-apple').first()).toHaveText(TODAY[lang].appleMapsLink)
     // Nothing between the page and the buttons' text is flipped.
     const flipped = await page.evaluate(() => {

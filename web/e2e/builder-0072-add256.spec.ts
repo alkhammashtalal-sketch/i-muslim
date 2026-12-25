@@ -299,21 +299,34 @@ test('memory stays flat across 50 option changes', async ({ page }) => {
   }
   // («الجدول المذهّب», next-lattice, removed with «المخطوطة المذهّبة ٢» on 16 December: the paper's two tables)
   const opts = ['next-simple', 'next-glyphs']
-  // a warm-up round, so every chunk the changes use is in
-  for (const o of opts) await page.locator(`[data-testid=builder-opt-${o}]`).click()
-  await page.clock.runFor(2000)
-  const before = await heap()
-  for (let i = 0; i < 50; i++) {
-    await page.locator(`[data-testid=builder-opt-${opts[i % opts.length]}]`).click()
-    await page.clock.runFor(250)
+  const fifty = async () => {
+    for (let i = 0; i < 50; i++) {
+      await page.locator(`[data-testid=builder-opt-${opts[i % opts.length]}]`).click()
+      await page.clock.runFor(250)
+    }
+    await page.clock.runFor(2000)
   }
-  await page.clock.runFor(2000)
+  // a warm-up round, so every chunk the changes use is in, and with them what the app reads after its first screen
+  // (branch boot-1225: read on the page's own timers, which wait for this clock, then over the network, which does not)
+  for (const o of opts) await page.locator(`[data-testid=builder-opt-${o}]`).click()
+  for (let i = 0; i < 3; i++) {
+    await page.clock.runFor(2000)
+    await page.waitForLoadState('networkidle')
+  }
+  const before = await heap()
+  await fifty()
   const after = await heap()
+  // what grows once is a cache filled; what leaks grows again with every fifty
+  await fifty()
+  const later = await heap()
   const growth = (after - before) / before
-  const line = `memory across 50 option changes: before ${(before / 1048576).toFixed(2)} MB, after ${(after / 1048576).toFixed(2)} MB, growth ${(growth * 100).toFixed(1)} %`
+  const again = (later - after) / after
+  const mb = (n: number) => (n / 1048576).toFixed(2)
+  const line = `memory across 50 option changes: before ${mb(before)} MB, after ${mb(after)} MB, growth ${(growth * 100).toFixed(1)} %; a second fifty: ${mb(later)} MB, ${(again * 100).toFixed(1)} %`
   console.log(line)
   if (process.env.MEM_OUT) fs.writeFileSync(process.env.MEM_OUT, line + '\n')
-  expect(growth).toBeLessThan(0.1)
+  expect(growth, line).toBeLessThan(0.1)
+  expect(again, line).toBeLessThan(0.05)
 })
 
 // ---- text in its frame, 32 languages × 375 and 430, every builder screen

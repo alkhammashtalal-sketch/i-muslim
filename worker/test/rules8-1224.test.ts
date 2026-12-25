@@ -81,7 +81,9 @@ describe('the audits’ frames centred by their ink, each watched where it is dr
     expect(home).toContain('const occInk = useInk(true, OCC_INK)')
     expect(home).toContain('<a ref={occInk} className="mh-occ"')
     const band = read('web/src/v2/home/mihrab/TitleBand.tsx')
-    expect(band).toContain('const ink = useInk(true, BAND_INK)')
+    // every section's by the app's one measure; an occasion's title is set by its own (occasions-art/occ-air.ts)
+    expect(band).toContain('const ink = useInk(true, aired ? OCC_BAND_INK : BAND_INK)')
+    expect(band).toContain('const OCC_BAND_INK: Record<string, InkAxes> = {}')
     expect(band).toContain('<h2 ref={hRef}')
     const app = read('web/src/App.tsx')
     expect(app).toContain('const barInk = useInk(true, BAR_INK)')
@@ -175,7 +177,11 @@ describe('«ضوء الوقت» on the prayer times', () => {
 describe('the library’s links at least 8 pt apart', () => {
   it('the editions’ lines and the reader’s own editions', () => {
     const css = read('web/src/library/library-books.css')
-    expect(css).toMatch(/\.lib-others li \+ li \{\s*margin-top: 6px;/)
+    // and 44 px from one edition to the next, each touched on 44 (docs/V2_UI_SPEC.md; the review of gate-rest-1225)
+    expect(css).toMatch(/\.lib-others li \+ li \{\s*margin-top: 20px;/)
+    expect(css).toMatch(/\.lib-mine\.is-many \{\s*row-gap: 20px;/)
+    expect(css).toMatch(/\.lib-mine a::after,\s*\.lib-others a::after \{[^}]*min-height: 44px;/)
+    expect(read('web/src/library/Library.tsx')).toContain("mine.length > 1 ? ' is-many' : ''")
     expect(css).toMatch(/\.lib-mine \{[^}]*gap: 6px 8px;/)
   })
 })

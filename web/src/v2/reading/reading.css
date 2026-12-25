@@ -1118,7 +1118,7 @@ dialog.sheet .text-link {
   font-weight: 600;
   margin: 12px 0 4px;
 }
-.rd-qf p[dir='rtl'] {
+.rd-qf p[lang='ar'] {
   font-family: var(--font-text);
   text-align: right;
 }

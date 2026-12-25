@@ -20,8 +20,8 @@ export const COPIES = [
     ]),
   ),
   ['web/node_modules/@fontsource/ibm-plex-sans-arabic/LICENSE', 'fonts/LICENSE-ibm-plex-sans-arabic.txt'],
-  ['web/public/icons/icon-192.png', 'assets/icon-192.png'],
-  ['web/public/icons/apple-touch-icon.png', 'assets/apple-touch-icon.png'],
+  // The site's icons are no longer copies of the app's (add-on 0072-add285, Talal 4 Dec 23:25): assets/icon-192.png,
+  // icon-512.png, apple-touch-icon.png and favicon-32/48.png are the simplified mark of og285, pinned by site.test.ts.
   // The live date card (add-on 0072-add89 §1, site/live/): the painting and the sky's two masks at the app's own /art/
   // paths, so the app's sky.css and home.css rules work unchanged, and the shamsa's day in Amiri Bold (OFL, its
   // licence beside it), the Arabic subset the app self-hosts.

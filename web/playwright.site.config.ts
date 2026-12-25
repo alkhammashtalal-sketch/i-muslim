@@ -17,9 +17,12 @@ export default defineConfig({
   retries: 0,
   reporter: [['list']],
   webServer: { command: `node ../site/scripts/serve.mjs ${local[2]}`, url: `http://127.0.0.1:${local[2]}/`, reuseExistingServer: true },
-  use: { baseURL: BASE_URL, channel: 'chrome', serviceWorkers: 'block' },
+  use: { baseURL: BASE_URL, serviceWorkers: 'block' },
   projects: [
-    { name: 'mobile', use: { viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true } },
-    { name: 'desktop', use: { viewport: { width: 1280, height: 900 } } },
+    { name: 'mobile', testIgnore: /site281/, use: { channel: 'chrome', viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true } },
+    { name: 'desktop', testIgnore: /site281/, use: { channel: 'chrome', viewport: { width: 1280, height: 900 } } },
+    // Safari's engine at an iPhone's width (add-on 0072-add281: Talal's notes were on his iPhone, and the checks that
+    // passed on Chrome alone did not see them); its tests open 1440 themselves where they need it
+    { name: 'iphone', testMatch: /site281/, use: { browserName: 'webkit', viewport: { width: 390, height: 844 }, deviceScaleFactor: 3, isMobile: true, hasTouch: true } },
   ],
 })
