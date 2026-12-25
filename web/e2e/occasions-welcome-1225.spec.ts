@@ -31,13 +31,16 @@ const asApp = (page: Page) =>
     }
   })
 
-async function open(page: Page, when: keyof typeof WHEN, o: { lang?: string; occasions?: object; look?: string; seen?: boolean; app?: boolean } = {}) {
+async function open(page: Page, when: keyof typeof WHEN, o: { lang?: string; occasions?: object; look?: string; seen?: boolean; app?: boolean; late?: number } = {}) {
   if (o.app) await asApp(page)
   const asked: string[] = []
   page.on('request', (r) => void (/(?:lamp\d|fitr\d|adha\d|wl-(?:moon|sun))[^/]*\.webp/.test(r.url()) && asked.push(r.url())))
   await page.clock.install({ time: new Date(WHEN[when]) })
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
-  await page.route('**/config/hijri.json', (r) => r.fulfill({ json: { offset: 0, months: { '1448-09': 0 }, occasions: o.occasions ?? EIDS } }))
+  await page.route('**/config/hijri.json', async (r) => {
+    if (o.late) await new Promise((f) => setTimeout(f, o.late))
+    await r.fulfill({ json: { offset: 0, months: { '1448-09': 0 }, occasions: o.occasions ?? EIDS } })
+  })
   await page.addInitScript(
     ([p, look, seen]) => {
       localStorage.setItem('muslim.place.v1', JSON.stringify(p))
@@ -116,6 +119,24 @@ test('nothing on an ordinary day, on an Eid nobody announced, or with the look o
     await p.evaluate(() => localStorage.clear())
     await p.close()
   }
+})
+
+test('an Eid announced since the phone was last opened: the server’s answer, late, brings it to the welcome that stands, and the page does not move', async ({ page }) => {
+  test.setTimeout(120_000)
+  test.skip(!(await built(page)), 'a build without VITE_OCC_LANTERNS')
+  const p = await page.context().newPage()
+  // (the app waits four seconds for its file: store.ts GLOBAL_OFFSET_TIMEOUT_MS)
+  await open(p, 'eidFitr', { late: 3000 })
+  const places = () => p.evaluate(() => [...document.querySelectorAll('.wl-name, .wl-ref, .wl-lang-pill, .wl-start, .wl-ayah-text, .wl-mark')].map((e) => { const r = e.getBoundingClientRect(); return [r.top, r.left, r.width, r.height].map(Math.round) }))
+  const before = await places()
+  await expect(occasion(p)).toHaveAttribute('data-set', 'eidFitr')
+  await expect(p.locator('.wl-occ .oa-hang')).toHaveCount(2)
+  expect(await places()).toEqual(before)
+  // and the home behind it is in the same look when «ابدأ» shows it
+  await p.getByTestId('welcome-start').click()
+  await expect(p.getByTestId('occ-hangings')).toHaveAttribute('data-set', 'eidFitr')
+  await p.evaluate(() => localStorage.clear())
+  await p.close()
 })
 
 test('on every launch of the app after the first as well, and «ابدأ» goes to the home in the same look', async ({ page }) => {

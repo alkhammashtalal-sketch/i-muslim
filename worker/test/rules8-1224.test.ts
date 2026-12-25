@@ -74,6 +74,15 @@ describe('the audits’ frames centred by their ink, each watched where it is dr
     expect(QURAN_INK).toEqual({ '.rd-shortcut': 'y' })
   })
 
+  it('a section’s title is centred in its cartouche as it is drawn: its box is as far under the band’s as the picture is', () => {
+    const band = read('web/src/v2/home/mihrab/TitleBand.tsx')
+    const [, up, more] = band.match(/viewBox=\{`0 -(\d+) \$\{W\} \$\{hh \+ (\d+)\}`\}/)!
+    expect([up, more]).toEqual(['2', '4'])
+    const rule = read('web/src/v2/home/mihrab/mihrab.css').match(/\n\.mh-band-h \{([^}]*)\}/)![1]
+    expect(rule).toMatch(new RegExp(`\\n\\s*top: ${up}px;`))
+    expect(rule).toMatch(/height: 100%;/)
+  })
+
   it('each screen watches its own (use-ink.ts: the measure read lazily, nothing before the first screen)', () => {
     const home = read('web/src/v2/home/mihrab/MihrabHome.tsx')
     expect(home).toContain('const ink = useInk(false, HEAD_INK)')

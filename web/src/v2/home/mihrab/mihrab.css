@@ -594,6 +594,9 @@
 }
 .mh-band-h {
   position: relative;
+  /* the band is drawn 2 px under its box's top (TitleBand.tsx, the picture's own -2): the title's box on the cartouche as it
+     is seen, so what is centred in it (ink-frames-rules8.ts) is centred there */
+  top: 2px;
   margin: 0 auto;
   width: calc(var(--cw, 150px) - 60px);
   height: 100%;

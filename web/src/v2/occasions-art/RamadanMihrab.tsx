@@ -299,11 +299,13 @@ function MihrabPage({ v, light }: { v: RamadanView; light: 'day' | 'night' }) {
                     {v.methodLine}
                   </p>
                   <div className="rmh-seg" role="group" aria-label={R.tableTitle}>
-                    {([false, true] as const).map((x) => (
-                      <button key={String(x)} type="button" aria-pressed={all === x} onClick={() => setAll(x)} data-testid={x ? 'ramadan-view-all' : 'ramadan-view-suhoor'}>
-                        {x ? P.allTimes : P.suhoorIftar}
-                      </button>
-                    ))}
+                    <div>
+                      {([false, true] as const).map((x) => (
+                        <button key={String(x)} type="button" aria-pressed={all === x} onClick={() => setAll(x)} data-testid={x ? 'ramadan-view-all' : 'ramadan-view-suhoor'}>
+                          {x ? P.allTimes : P.suhoorIftar}
+                        </button>
+                      ))}
+                    </div>
                   </div>
                   <div ref={table} className="rm-scroll" tabIndex={0} role="region" aria-labelledby="rm-table-h">
                     <table className="rm-table" data-testid="ramadan-table" data-view={all ? 'all' : 'suhoor'}>
