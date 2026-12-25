@@ -425,6 +425,10 @@
   line-height: 1.5;
   cursor: pointer;
 }
+/* (one line for all of them, so by a measure of the letters and not each by its own: the Arabic ones stood a point under the middle) */
+[dir='rtl'] .ik-tabs button {
+  padding: 7px 0 9px;
+}
 .ik-chips {
   display: flex;
   gap: 8px;
