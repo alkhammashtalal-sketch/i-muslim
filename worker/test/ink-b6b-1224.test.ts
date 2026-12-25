@@ -5,8 +5,8 @@
 //     rendered in every interface language: every text and every name for a screen reader of the one is in the other, at
 //     least as many times; and nothing new is said, but where a line below names it (each a word the app has already);
 //   2 Ramadan's own: its arc by the countdown's two ends, its phases, one filled button; no date and no Eid reckoned here;
-//   3 the corrections of the fourth batch: the qibla's mark and the number under it, «شارك كبطاقة» by the answer's text, the
-//     listening line on a line of its own;
+//   3 the corrections of the fourth batch: the ornate qibla's dial whole, «شارك كبطاقة» by the answer's text, the listening line on a
+//     line of its own;
 //   4 the style sheets: every rule under a class of its own, no shadow, no gradient, nothing under 13 px, no letter-spacing,
 //     no colour but the root's names;
 //   5 each screen comes in by one lazy way behind its switches, beside its ornate drawing.
@@ -366,25 +366,18 @@ describe('3. the corrections of the fourth batch', () => {
     root.dataset.style = 'ink'
     return html
   }
-  it('no number of the dial under the qibla’s mark: within 14 degrees of it «حبر» has none, the others all; the ornate dial keeps every one', () => {
-    const at = (html: string, n: number) => says(html).runs.includes(num(n, 'ar'))
-    // Riyadh’s, 243.8: over «٢٤٠»
-    expect(at(dial(243.8, 'ornate'), 240)).toBe(true)
-    const ink = dial(243.8, 'ink')
-    expect(at(ink, 240)).toBe(false)
-    for (const n of [30, 60, 120, 150, 210, 300, 330]) expect(at(ink, n), String(n)).toBe(true)
-    // half-way between two: neither is under it
-    const between = dial(225, 'ink')
-    for (const n of [210, 240]) expect(at(between, n), String(n)).toBe(true)
-  })
-  it('the line to the mark ends before a side’s letter that stands in its way, and goes to the mark elsewhere; the ornate line always does', () => {
+  // («حبر» has a face of its own since the council's third round, where the mark covers nothing: ink-council3-1225.test.ts)
+  it('the ornate dial keeps every number, the one under the qibla’s mark too, and its line to the mark; the style changes nothing in it', () => {
     const reach = (html: string) => {
       const m = /<line x1="180" y1="180" x2="([\d.]+)" y2="([\d.]+)"/.exec(html)
       return Math.round(Math.hypot(Number(m![1]) - 180, Number(m![2]) - 180))
     }
-    // straight south, and Madinah's 176: through «ج»
-    for (const b of [180, 176, 90, 274, 359]) expect([b, reach(dial(b, 'ink')), reach(dial(b, 'ornate'))]).toEqual([b, 92, 150])
-    for (const b of [243.8, 190, 225, 78]) expect([b, reach(dial(b, 'ink'))]).toEqual([b, 150])
+    for (const b of [243.8, 180, 176, 90, 225]) {
+      const html = dial(b, 'ornate')
+      for (const n of [30, 60, 120, 150, 210, 240, 300, 330]) expect(says(html).runs, `${b}: ${n}`).toContain(num(n, 'ar'))
+      expect(reach(html)).toBe(150)
+      expect(dial(b, 'ink')).toBe(html)
+    }
   })
   it('«شارك كبطاقة» stands with the text shown, under it, in «حبر»; where it was in the ornate card', () => {
     const cards = read('web/src/components/Cards.tsx')

@@ -15,14 +15,14 @@
 //   5 «مزخرف» as it was: with OLD_URL (the same server on the commit before), the same DOM and the same pixels;
 //   6–16 the review of the first screens; 17 the tasbih's number in the middle of its dial at every length; 18 a press counted
 //     once, and where it should be; 34 the Quran's words on the lines, of the size and in the place that they have in «مزخرف»; 35 a
-//     passage's own address.
+//     passage's own address; 36 the frame round the reading; 37 the words of the qibla's dial by their ink.
 // The rest of §8 (a card in a card, 8 points between controls, letter-spacing, Latin) is ink-rules-140.spec.ts's.
 // The letters of the reading mode, dhikr by dhikr in every language, are worker/test/ink-screens-1224.test.ts's.
 //   cd web && VITE_THEME_INK=on VITE_ADHKAR_FOCUS=1 VITE_POLISH_TIMES=on VITE_POLISH_EMPTY=on … npx vite --port <p>
 //   BASE_URL=http://127.0.0.1:<p> [OLD_URL=http://127.0.0.1:<q>] npx playwright test e2e/ink-screens-1224.spec.ts --project=mobile
 import fs from 'node:fs'
 import path from 'node:path'
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Locator, type Page } from '@playwright/test'
 import counts from '../../data/adhkar-counts.json' with { type: 'json' }
 import highlights from '../../data/adhkar-highlights.json' with { type: 'json' }
 import split from '../../data/adhkar-split.json' with { type: 'json' }
@@ -945,6 +945,40 @@ const setCount = async (page: Page, n: number, limit: number) => {
   await page.waitForTimeout(250)
 }
 const TASBIH = SCREENS.find((x) => x.key === 'tasbih')!
+/** The box of what `hide` draws, read off the screen: the element shot with it and without it; in points of the page, from the element's corner. */
+async function painted(page: Page, el: Locator, hide: string): Promise<{ l: number; r: number; t: number; b: number; w: number; h: number }> {
+  const a = await el.screenshot({ animations: 'disabled' })
+  const tag = await page.addStyleTag({ content: `${hide} { visibility: hidden }` })
+  const b = await el.screenshot({ animations: 'disabled' })
+  await tag.evaluate((e) => e.remove())
+  return page.evaluate(
+    async (two) => {
+      const [x, y] = await Promise.all(
+        two.map(async (src) => {
+          const im = new Image()
+          im.src = `data:image/png;base64,${src}`
+          await im.decode()
+          const c = Object.assign(document.createElement('canvas'), { width: im.width, height: im.height })
+          const g = c.getContext('2d', { willReadFrequently: true })!
+          g.drawImage(im, 0, 0)
+          return g.getImageData(0, 0, c.width, c.height)
+        }),
+      )
+      const k = devicePixelRatio
+      const box = { l: 1e9, r: -1, t: 1e9, b: -1 }
+      for (let i = 0; i < x.data.length; i += 4)
+        if (Math.abs(x.data[i] - y.data[i]) + Math.abs(x.data[i + 1] - y.data[i + 1]) + Math.abs(x.data[i + 2] - y.data[i + 2]) > 200) {
+          const [px, py] = [(i / 4) % x.width, Math.floor(i / 4 / x.width)]
+          box.l = Math.min(box.l, px / k)
+          box.r = Math.max(box.r, (px + 1) / k)
+          box.t = Math.min(box.t, py / k)
+          box.b = Math.max(box.b, (py + 1) / k)
+        }
+      return { ...box, w: box.r - box.l, h: box.b - box.t }
+    },
+    [a.toString('base64'), b.toString('base64')],
+  )
+}
 test('17. the tasbih’s number: in the middle of its dial by its letters, inside the inner circle and clear of «من ٣٣», at every length; the lone «٠» a number and no button; «بعد الصلاة» whole over the bar', async ({ page }) => {
   test.skip(!!ONLY.length && !ONLY.includes('tasbih'), 'not the tasbih')
   const bad: string[] = []
@@ -953,42 +987,16 @@ test('17. the tasbih’s number: in the middle of its dial by its letters, insid
       await open(page, TASBIH, { style: 'ink', lang, w, h, safe })
       for (const [n, limit] of [[0, 33], [7, 33], [33, 33], [100, 100], [1234, 0], [12345, 0]] as const) {
         await setCount(page, n, limit)
-        // the letters' own box, read off the screen: the dial shot with the number and without it
-        const dial = page.locator('.sb-dial')
-        const [a, b] = [await dial.screenshot({ animations: 'disabled' }), (await page.addStyleTag({ content: '.sb-n { visibility: hidden }' }), await dial.screenshot({ animations: 'disabled' }))]
-        await page.evaluate(() => [...document.head.querySelectorAll('style')].at(-1)!.remove())
-        const r = await page.evaluate(
-          async (two) => {
-            const [x, y] = await Promise.all(
-              two.map(async (src) => {
-                const im = new Image()
-                im.src = `data:image/png;base64,${src}`
-                await im.decode()
-                const c = Object.assign(document.createElement('canvas'), { width: im.width, height: im.height })
-                const g = c.getContext('2d', { willReadFrequently: true })!
-                g.drawImage(im, 0, 0)
-                return g.getImageData(0, 0, c.width, c.height)
-              }),
-            )
-            const k = devicePixelRatio
-            const box = { l: 1e9, r: -1, t: 1e9, b: -1 }
-            for (let i = 0; i < x.data.length; i += 4)
-              if (Math.abs(x.data[i] - y.data[i]) + Math.abs(x.data[i + 1] - y.data[i + 1]) + Math.abs(x.data[i + 2] - y.data[i + 2]) > 200) {
-                const [px, py] = [(i / 4) % x.width, Math.floor(i / 4 / x.width)]
-                box.l = Math.min(box.l, px)
-                box.r = Math.max(box.r, px + 1)
-                box.t = Math.min(box.t, py)
-                box.b = Math.max(box.b, py + 1)
-              }
-            const [mx, my] = [x.width / 2, x.height / 2]
-            const inner = (document.querySelectorAll('.sb-line')[1].getBoundingClientRect().width / 2) * k
-            const of = document.querySelector('.sb-of')
-            const d = document.querySelector('.sb-dial')!.getBoundingClientRect()
-            const o = of && ((of.getBoundingClientRect().top + 4 - d.top) * k - box.b) / k
-            return { w: (box.r - box.l) / k, h: (box.b - box.t) / k, x: ((box.l + box.r) / 2 - mx) / k, y: ((box.t + box.b) / 2 - my) / k, far: Math.max(...[box.l, box.r].flatMap((a) => [box.t, box.b].map((b) => Math.hypot(a - mx, b - my)))) / inner, gap: o ?? 99 }
-          },
-          [a.toString('base64'), b.toString('base64')],
-        )
+        // the letters' own box, read off the screen
+        const box = await painted(page, page.locator('.sb-dial'), '.sb-n')
+        const r = await page.evaluate((box) => {
+          const d = document.querySelector('.sb-dial')!.getBoundingClientRect()
+          const [mx, my] = [d.width / 2, d.height / 2]
+          const inner = document.querySelectorAll('.sb-line')[1].getBoundingClientRect().width / 2
+          const of = document.querySelector('.sb-of')
+          const o = of && of.getBoundingClientRect().top + 4 - d.top - box.b
+          return { w: box.w, h: box.h, x: (box.l + box.r) / 2 - mx, y: (box.t + box.b) / 2 - my, far: Math.max(...[box.l, box.r].flatMap((a) => [box.t, box.b].map((b) => Math.hypot(a - mx, b - my)))) / inner, gap: o ?? 99 }
+        }, box)
         const at = `${lang} ${w} ${n}`
         if (Math.abs(r.x) > 1.5 || Math.abs(r.y) > 1.5) bad.push(`${at}: ${r.x.toFixed(1)}, ${r.y.toFixed(1)} from the middle`)
         if (r.far > 1) bad.push(`${at}: past the inner circle, ${r.far.toFixed(2)}`)
@@ -1649,4 +1657,30 @@ test('36. the frame round the reading: under the bar and over the recitation’s
   // «مزخرف» has none of it
   await open(page, READER.find((x) => x.key === 'ayat')!, { style: 'ornate' })
   await expect(page.getByTestId('reading-frame')).toHaveCount(0)
+})
+test('37. the qibla’s dial: the words of its heart in the middle by their ink, each side’s letter upright in the middle of the ring and 10 clear of the degrees; nothing past it, small or large', async ({ page }) => {
+  test.skip(!!ONLY.length && !ONLY.includes('qibla'), 'not the qibla')
+  const bad: string[] = []
+  const x = SCREENS.find((s) => s.key === 'qibla')!
+  for (const lang of ['ar', 'en', 'ur'])
+    for (const [w, h, safe] of [[390, 844, 47], [320, 568, 20]] as const) {
+      await open(page, x, { style: 'ink', lang, w, h, safe })
+      const dial = page.getByTestId('qp-dial-v4')
+      const { k, sides } = await dial.evaluate((e) => ({ k: e.getBoundingClientRect().width / 336, sides: [...e.querySelectorAll<SVGTextElement>(':scope > g > text')].filter((t) => !t.closest('[data-testid]')?.matches('g')).length }))
+      expect(sides, `${lang} ${w}: the four sides`).toBe(4)
+      const heart = await painted(page, dial, '.qdi [data-testid="qd-centre"] text')
+      const [cx, cy] = [(heart.l + heart.r) / 2 / k - 168, (heart.t + heart.b) / 2 / k - 181]
+      if (Math.abs(cx) > 2 || Math.abs(cy) > 1.2) bad.push(`${lang} ${w}: its heart ${cx.toFixed(1)}, ${cy.toFixed(1)}`)
+      for (const [i, [px, py]] of ([[0, -146], [146, 0], [0, 146], [-146, 0]] as const).entries()) {
+        await dial.evaluate((e, i) => [...e.querySelectorAll<SVGTextElement>(':scope > g > text')].filter((t) => !t.closest('[data-testid]')?.matches('g')).forEach((t, j) => t.classList.toggle('one', i === j)), i)
+        const b = await painted(page, dial, '.qdi .one')
+        const [lx, ly] = [(b.l + b.r) / 2 / k - 168, (b.t + b.b) / 2 / k - 181]
+        if (Math.abs(lx - px) > 1.2 || Math.abs(ly - py) > 1.2) bad.push(`${lang} ${w}: side ${i} at ${lx.toFixed(1)}, ${ly.toFixed(1)}`)
+        // its ink's nearest point to the middle, and the ticks' outer end at 128; its farthest, and the ring's lapis to 158
+        const far = [b.l, b.r].flatMap((l) => [b.t, b.b].map((t) => Math.hypot(l / k - 168, t / k - 181)))
+        const near = Math.hypot(Math.max(0, b.l / k - 168, 168 - b.r / k), Math.max(0, b.t / k - 181, 181 - b.b / k))
+        if (near < 136 || Math.max(...far) > 157) bad.push(`${lang} ${w}: side ${i} from ${near.toFixed(1)} to ${Math.max(...far).toFixed(1)}`)
+      }
+    }
+  expect(bad).toEqual([])
 })

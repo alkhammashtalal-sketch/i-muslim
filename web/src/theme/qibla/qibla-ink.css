@@ -1,5 +1,5 @@
-/* «القبلة» in «حبر», over the kit (kit.css): the board all-pages-1224/screens/qibla.png. Prefix .qb. The dial's own drawing has no
- * rule here but its width: it is the approved one, with nothing round it. */
+/* «القبلة» in «حبر», over the kit (kit.css): the board all-pages-1224/screens/qibla.png. Prefix .qb. The dial's own drawing
+ * (DialInk.tsx) has no rule here but its width and its mark's colour, with nothing round it. */
 .qb-city {
   display: flex;
   flex-wrap: wrap;
@@ -45,6 +45,10 @@
   /* its light on facing goes past its box */
   overflow: visible;
 }
+/* where the phone points, over the ring and still: on the page's own ground */
+.qdi-top {
+  fill: var(--gold);
+}
 /* no place yet: the dial faint, smaller, over what asks for one */
 .qb-dial.is-faint {
   max-width: 230px;
@@ -65,6 +69,12 @@
   text-wrap: balance;
 }
 .qb-adv.is-ok {
+  color: var(--gold-dark);
+}
+.qb-deg {
+  position: relative;
+  top: -0.95em;
+  font-size: 0.42em;
   color: var(--gold-dark);
 }
 .qb-now,
