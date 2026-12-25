@@ -308,7 +308,9 @@ test('the evening of the 29th of Ramadan: the lanterns stay until the word, and 
     await expect(page.locator('[data-testid=occ-big]'), at).toHaveCount(0)
     const line = (await page.locator('[data-testid=mihrab-occasion]').allTextContents()).join(' ')
     if (said) expect(line, at).toContain('عيد الفطر غدًا')
-    else expect(line, at).not.toContain('عيد')
+    // and no count to any other occasion either: that the announcement decides stands in the line's place
+    else expect(line, at).toBe('')
+    await expect(page.locator('[data-testid=mihrab-eid-note]'), at).toHaveCount(said ? 0 : 1)
     if (process.env.SHOTS) await page.screenshot({ path: `${process.env.SHOTS}/doubt-home-${said ? 'said' : 'waits'}.png` })
     if (!(await page.goto('/today/ramadan?lang=ar').then(() => page.locator('.rmh-arch').waitFor({ timeout: 8_000 }).then(() => true, () => false)))) continue // the premium page, or «حبر»'s own
     await expect(page.locator('[data-testid=ramadan-head]'), at).toHaveAttribute('data-phase', said ? 'before' : 'off')
