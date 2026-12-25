@@ -131,4 +131,4 @@ if (fail.length) {
   console.error(`reminders-dist-check: the build does not carry the approved reminders and only them:\n  ${[...new Set(fail)].join('\n  ')}`)
   process.exit(1)
 }
-console.log(`reminders-dist-check: the ${Object.keys(APPROVED).length} approved hadiths (${Object.values(APPROVED).map((a) => a[0]).join(', ')}) ship as approved with Friday's Abu Dawud 1047 and the seasons' ${Object.keys(SEASON_ROWS).length} rows of data/fasting-days.json, and 10603 and 65519 do not, in ${files.length} files of ${path.relative(web, dist)}`)
+console.log(`reminders-dist-check: the ${Object.keys(APPROVED).length} approved hadiths (${Object.values(APPROVED).map((a) => a[0]).join(', ')}) ship as approved with Friday's Abu Dawud 1047 and the seasons' ${Object.keys(SEASON_ROWS).length} rows of data/fasting-days.json, and 10603 and 65519 are none of theirs, in ${files.length} files of ${path.relative(web, dist)}`)
