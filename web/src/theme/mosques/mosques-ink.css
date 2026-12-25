@@ -332,10 +332,6 @@
 .mo-row .ik-row-text {
   flex: 1 1 7.5rem;
 }
-/* the line under a name 4 lower than a row's: names here go below their own line («الخروج», «الإحسان») */
-.mo .ik-row-t + .ik-row-s {
-  margin-top: 4px;
-}
 .mo-kick {
   display: block;
   font-size: 0.8125rem;

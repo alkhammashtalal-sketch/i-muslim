@@ -174,14 +174,14 @@
 :root[data-style='ink']:not([data-ink-home]) .rdf.is-away::after {
   opacity: 0.8;
 }
-/* the rosette of the kit's divider alone, with no end of its branches beside it (scripts/art/divider-cuts.py) */
+/* the rosette of the kit's divider alone, with no end of its branches beside it and no head on its petals (scripts/art/divider-cuts.py) */
 :root[data-style='ink']:not([data-ink-home]) .rdf > b {
   position: absolute;
   top: -17px;
   left: 50%;
-  width: 33px;
+  width: 34px;
   height: 34px;
-  margin-left: -16.5px;
+  margin-left: -17px;
   background: url('../kit/art/rosette.webp') center / auto 34px no-repeat;
   transition: opacity 0.18s ease;
 }

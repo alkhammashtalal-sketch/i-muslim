@@ -338,8 +338,9 @@
 .ri-views {
   margin-top: 14px;
 }
+/* the table inside the page's own column, as its board has it (the month's page lays its wider one past it) */
 .ri .ri-scroll {
-  margin-top: 16px;
+  margin: 16px 0 0;
 }
 .ri-table {
   width: 100%;

@@ -464,13 +464,39 @@
   color: var(--text);
   font-weight: 500;
 }
+/* the grade first and its takhrij beside it, on one line however long it is, as on every page; then the source and the way to it */
+.li #main .lsn .src > .grade {
+  order: -2;
+}
+.li #main .lsn .src > [data-field='attribution'] {
+  order: -1;
+  max-width: calc(100% - 4rem);
+}
 .li #main .lsn details.full summary {
   color: var(--text);
 }
+/* «+» in the middle of its circle: drawn on the circle's own box, and not written in it, for a letter's line is taller than the circle and
+ * an engine sets it on a whole point, one high here and one low there; «–» once the text is open */
 .li #main .lsn details.full summary::before {
+  content: '';
   flex: none;
+  box-sizing: border-box;
   border-color: var(--hair);
-  font-size: 0.8125rem;
+}
+.li #main .lsn details.full summary::after {
+  content: '';
+  flex: none;
+  order: -1;
+  width: 18px;
+  height: 18px;
+  margin-inline-end: -18px;
+  background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18' fill='none' stroke='black' stroke-width='1.25' stroke-linecap='round'%3E%3Cpath d='M5.6 9h6.8M9 5.6v6.8'/%3E%3C/svg%3E") center / 18px 18px no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18' fill='none' stroke='black' stroke-width='1.25' stroke-linecap='round'%3E%3Cpath d='M5.6 9h6.8M9 5.6v6.8'/%3E%3C/svg%3E") center / 18px 18px no-repeat;
+}
+.li #main .lsn details.full[open] summary::after {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18' fill='none' stroke='black' stroke-width='1.25' stroke-linecap='round'%3E%3Cpath d='M5.6 9h6.8'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18' fill='none' stroke='black' stroke-width='1.25' stroke-linecap='round'%3E%3Cpath d='M5.6 9h6.8'/%3E%3C/svg%3E");
 }
 
 /* each evidence: a row between hairlines, the thin book circle at its start */

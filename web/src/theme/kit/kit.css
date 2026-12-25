@@ -300,6 +300,10 @@
   line-height: 1.55;
   color: var(--muted);
 }
+/* a name and what is said under it, never nearer than 4 by their ink: a name goes below its own line («الخروج», «السحور») */
+.ik-row-t + .ik-row-s {
+  margin-top: 4px;
+}
 .ik-row-v {
   flex: none;
   max-width: 62%;

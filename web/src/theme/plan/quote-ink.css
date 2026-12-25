@@ -44,6 +44,7 @@
   box-sizing: border-box;
   padding: 12px 0;
   text-align: center;
+  text-decoration: none;
   text-wrap: balance;
   font-size: 0.8125rem;
   line-height: 1.55;
@@ -51,8 +52,13 @@
 .wqi .wd-hadith .dt-source-ic {
   display: none;
 }
+/* (one line under it, gold as every link's) */
 .wqi .wd-hadith .dt-source-text {
   line-height: inherit;
+  text-decoration: underline;
+  text-decoration-color: var(--edge);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 5px;
 }
 .wqi .wd-hadith > .dt-source > svg {
   display: inline-block;

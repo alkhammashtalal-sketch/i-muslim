@@ -366,7 +366,7 @@
   cursor: pointer;
 }
 .pli-more {
-  margin-top: 22px;
+  margin-top: 0;
 }
 .pli-more .ik-row > svg:first-child {
   flex: none;

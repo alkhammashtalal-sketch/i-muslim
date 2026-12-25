@@ -70,6 +70,10 @@
 .oi .cd-make-row {
   margin: 10px 0 0;
 }
+/* Friday's: as far from the line over it as from the line under it */
+.oi .reminder-whole + .cd-make-row {
+  margin-top: 16px;
+}
 .oi .cd-make {
   position: relative;
   min-height: 42px;
@@ -111,7 +115,7 @@
 /* Friday's Kahf: apart from the hadith over it by a hairline, a button in a line, and right under it its own evidence */
 .oi .reminder-go.is-kahf {
   gap: 2px;
-  margin-top: 22px;
+  margin-top: 16px;
   padding-top: 22px;
   border-top: 1px solid var(--hair);
 }

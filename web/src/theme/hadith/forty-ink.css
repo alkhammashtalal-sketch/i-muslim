@@ -181,10 +181,12 @@
   line-height: 1.65;
   text-align: start;
 }
+/* (one line under a link, the gold one of its words; the link's own was a second, grey) */
 .fti .wd-forty-body .dt-source {
   justify-content: center;
   margin-top: 8px;
   text-align: center;
+  text-decoration: none;
 }
 .fti .wd-ibn-rajab > .dt-source {
   justify-content: flex-start;

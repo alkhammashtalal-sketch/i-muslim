@@ -336,8 +336,8 @@ describe('ح. the type, the middles, the room', () => {
   })
   it('a name and what is under it stand apart; the disc’s lines open where a mosque’s name is; the stars’ line is an edge by day', () => {
     for (const [f, sel] of [
-      ['mosques/mosques-ink.css', '.mo .ik-row-t + .ik-row-s'],
-      ['reciters/downloads-ink.css', '.dli .ik-row-t + .ik-row-s'],
+      // (the mosques’ and the downloads’ own, every row’s since the fourth round)
+      ['kit/kit.css', '.ik-row-t + .ik-row-s'],
       ['goals/goals-ink.css', '.gi-goal-t .ik-row-s'],
       ['reader/saved-ink.css', '.svi-first + .ik-row-s'],
     ])
@@ -429,7 +429,7 @@ describe('ط. the small frame, the divider, the wide button, the words', () => {
       for (const x of fs.readdirSync(path.join(ROOT, f)).filter((n) => /\.(tsx?|css)$/.test(n))) expect(read(`${f}/${x}`).replace(/\/\*[\s\S]*?\*\/|\/\/.*$/gm, ''), `${f}/${x}`).not.toMatch(/<(?:Headpiece|Divider)\b|ornament\/art\/(?:headpiece|divider)\.webp/)
     expect(read('web/src/v2/ornament/Headpiece.tsx')).toContain("import art from './art/headpiece.webp'")
     const rows = read('docs/COMPONENTS.csv').split('\n')
-    for (const [name, w, h] of [['headpiece-five', 1290, 616], ['divider-five', 690, 148], ['rosette', 144, 148]] as const) {
+    for (const [name, w, h] of [['headpiece-five', 1290, 616], ['divider-five', 690, 148], ['rosette', 124, 124]] as const) {
       const webp = fs.readFileSync(path.join(ROOT, `web/src/theme/kit/art/${name}.webp`))
       expect([webp.toString('latin1', 8, 12), webp.readUIntLE(24, 3) + 1, webp.readUIntLE(27, 3) + 1], name).toEqual(['WEBP', w, h])
       // the file its row speaks of, made by the script

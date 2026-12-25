@@ -164,11 +164,6 @@
   width: 26px;
 }
 
-/* the line under a name 4 lower than a row's, to their letters 8 apart */
-.dli .ik-row-t + .ik-row-s {
-  margin-top: 4px;
-}
-
 /* ---------- By reciter ---------- */
 .dli .dli-name {
   overflow-wrap: anywhere;

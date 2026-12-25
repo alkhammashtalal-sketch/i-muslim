@@ -47,13 +47,18 @@
   line-height: 1.9;
 }
 .qdi .qd-grade {
+  flex-wrap: nowrap;
+  align-items: baseline;
   gap: 2px 12px;
   margin: 12px 0 0;
 }
 .qdi .qd-more {
   margin-top: 22px;
 }
+/* the grade before its takhrij, as on every page, and on the line of its first words */
 .qdi .grade-badge {
+  flex: none;
+  order: -1;
   flex-wrap: wrap;
   justify-content: center;
   min-height: 0;

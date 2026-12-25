@@ -42,7 +42,7 @@ import { WIRD } from '../../v2/wird/strings'
 import { WIRD_PLAN } from '../../v2/wird/strings-plan'
 import { at, DaysList, linesLabel, PauseSheet, useNames } from '../../v2/wird/WirdPlan'
 import { countsApart } from '../../i18n/digits'
-import { InkBar, InkButton, InkChevron, InkDivider, InkFramed, InkLink, InkList, InkNum, InkPage, InkPause, InkPrayer, InkPrivacy, InkRow, InkSection, InkSegments, InkStar, InkSub, InkSwitch, InkTick } from '../kit'
+import { InkBar, InkButton, InkChevron, InkDivider, InkFramed, InkLink, InkList, InkNum, InkPage, InkPrayer, InkPrivacy, InkRow, InkSection, InkSegments, InkStar, InkSub, InkSwitch, InkTick } from '../kit'
 import { PLAN_FRAMES } from './frames'
 import '../../v2/daily/today.css'
 import '../../v2/wird/wird.css'
@@ -69,13 +69,6 @@ function Shell({ foot, children }: { foot?: ReactNode; children: ReactNode }) {
     </InkPage>
   )
 }
-
-/** The pencil of «عدّل الخطة», as the board draws it. */
-const Pen = () => (
-  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
-    <path d="M5 19l1-4L16.5 4.5l3 3L9 18z" />
-  </svg>
-)
 
 /** After which prayer a part comes: its words, and the sheet of the five that a press opens. */
 function useAfter(part: Part, label: string, after: Five, onChange: (p: Five) => void) {
@@ -489,11 +482,11 @@ function Today({ plan }: { plan: Plan }) {
       </section>
 
       <div className="pli-links">
-        <InkLink icon={<Pen />} onClick={() => setEditing(true)} popup="dialog" testId="edit-plan">
+        <InkLink onClick={() => setEditing(true)} popup="dialog" testId="edit-plan">
           {G.editPlan}
         </InkLink>
         {!paused && (
-          <InkLink icon={<InkPause size={15} w={1.5} />} onClick={() => setPause(true)} popup="dialog" testId="open-pause">
+          <InkLink onClick={() => setPause(true)} popup="dialog" testId="open-pause">
             {P.pausePlan}
           </InkLink>
         )}

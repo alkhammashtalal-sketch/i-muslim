@@ -4,6 +4,8 @@ docs/AI_USE.md), for «حبر» alone (the council of 25 December 2026). Nothing
   rosette.webp       its eight-pointed rosette alone, for the gold frame round the Quran's reading: cut as a picture of the whole divider it
                      had the ends of four branches beside it (the luxury critic, item 1). The branch is parted from it at the thinnest place of
                      the join, 3 pixels, and only what is joined to the rosette is kept.
+                     Its eight heads, each a leaf of three lobes on a neck, are left out too: enlarged, one could be read as a small cross, and
+                     the board's rosette has none (the luxury critic, the fourth round). Each petal ends in the point its own two edges meet at.
   divider-five.webp  the divider with its four flowers beside the rosette, of six petals each, replaced by its own flower of five, from the
                      ends of its branches: white and pointed on the night's ground the six read as a six-pointed star (the same critic; the
                      rule: no mark that reads as another religion's).
@@ -24,6 +26,7 @@ HEAD = os.path.join(ROOT, 'web/src/v2/ornament/art/headpiece.webp')
 OUT = os.path.join(ROOT, 'web/src/theme/kit/art')
 W, H = 690, 148
 CUT = 272  # the last column of the branch, on the left; the other side is its mirror
+TIP = 62.5  # from the rosette's middle, where the two edges of a petal meet: its heads begin there
 SIX = (264, 52)  # the flower of six beside the rosette, on the left over the middle; the other three are its mirrors
 FIVE = (175, 94)  # the flower of five, on the left under the middle, one petal up
 REACH = 10.6  # a flower's petals end inside this
@@ -36,7 +39,19 @@ def rosette(a: np.ndarray) -> np.ndarray:
     parts, _ = ndimage.label(r[..., 3] > 24, structure=np.ones((3, 3)))
     own = ndimage.binary_dilation(parts == parts[H // 2, r.shape[1] // 2], structure=np.ones((3, 3)))
     r[~own] = 0
-    return r
+    # the heads: past the point where a petal's edges, 45 degrees each, meet on its axis; the same at every axis, 45 degrees apart
+    y, x = np.mgrid[0 : r.shape[0], 0 : r.shape[1]]
+    y, x = y - (r.shape[0] - 1) / 2, x - (r.shape[1] - 1) / 2
+    keep = np.ones(r.shape[:2])
+    for k in range(8):
+        t = np.pi * k / 4
+        out, side = x * np.sin(t) + y * np.cos(t), np.abs(x * np.cos(t) - y * np.sin(t))
+        tip = np.clip(TIP + 0.5 - out - side, 0, 1)
+        keep = np.where((out > TIP - 6) & (side < 12), np.minimum(keep, tip), keep)
+    r[..., 3] = np.round(r[..., 3] * keep)
+    r[r[..., 3] == 0] = 0
+    at = np.nonzero(r[..., 3])
+    return r[at[0].min() : at[0].max() + 1, at[1].min() : at[1].max() + 1]
 
 
 def five(a: np.ndarray) -> np.ndarray:
