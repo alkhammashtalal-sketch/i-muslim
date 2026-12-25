@@ -1,15 +1,15 @@
 // Add-on 0072-add209 replaced the /get Worker code that read this file by public/_redirects; kept for get.html, en/get.html and the tests.
-// The two stores' links for the site (add-on 0072-add81 §2), read by the /get Worker (get.js) and checked against the
-// pages by worker/test/site-get-0072.test.ts.
+// The two stores' links for the site (add-on 0072-add81 §2): the buttons of get.html and en/get.html
+// (node site/scripts/stores.mjs writes them), checked against the pages by worker/test/site-get-0072.test.ts.
 //
-// THE ONE LINE TO FLIP when the Android app is published on the Play Store: set PLAY_STORE_URL to the app's store link
-// (https://play.google.com/store/apps/details?id=…), and run `node site/scripts/stores.mjs` once: it writes the enabled
-// «حمّله من بلاي ستور» button into the two old pages (get.html, en/get.html) in place of the disabled «بلاي ستور: قيد
-// الاختبار». The test fails until the pages agree with this line. add209's home page has its own pill, changed by hand.
+// The Play Store's link is on since 20 Dec, and it is written in four places, all to change together:
+// site/src/site-config.json (the 32 home pages and their QR code, by site-build.mjs), PLAY_STORE_URL here,
+// public/assets/route.js (/get and /app on a phone) and public/app.html. None of them asks whether the store's page is
+// public: the site is deployed only once that page answers 200 to a visitor who is not signed in.
 //
 // The store is named «بلاي ستور» / «Play Store», never «Google Play» or «جوجل بلاي», and its button is the site's own
 // pill, as the App Store's, never Google's badge (add-on 0072-add179 §3; worker/test/play-store-0072-add179.test.ts).
-export const PLAY_STORE_URL = null
+export const PLAY_STORE_URL = 'https://play.google.com/store/apps/details?id=com.alkhammashtalal.imuslim'
 
 /** The App Store page of the app (id6822315551), as web/src/native/share-text.ts APP_STORE_URL. */
 export const APP_STORE_URL = 'https://apps.apple.com/app/id6822315551'

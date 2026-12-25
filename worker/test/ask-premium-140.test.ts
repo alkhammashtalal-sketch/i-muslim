@@ -420,11 +420,13 @@ describe('the words: 32 languages, the packs\' own block, no exclamation mark', 
 describe('the privacy policy: one line in each of the ten pages', () => {
   const pages = ['privacy.html', ...['en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'].map((l) => `${l}/privacy.html`)]
   it('the line is under «what stays on your device», once', () => {
+    const device = (h: string) => h.slice(h.indexOf('id="p-device"'), h.indexOf('</section>', h.indexOf('id="p-device"')))
     for (const p of pages) {
       const html = read(`site/public/${p}`)
-      const dev = html.slice(html.indexOf('id="p-device"'), html.indexOf('</section>', html.indexOf('id="p-device"')))
+      const dev = device(html)
       const before = execFileSync('git', ['show', `${BASE}:site/public/${p}`], { cwd: ROOT, encoding: 'utf8' })
-      expect(html.split('\n').length - before.split('\n').length, p).toBe(1)
+      // its own section alone: the page's head has lines of its own (the link preview's tags, add-on 0072-add285)
+      expect(dev.split('\n').length - device(before).split('\n').length, p).toBe(1)
       expect((html.match(/<li>/g) ?? []).length - (before.match(/<li>/g) ?? []).length, p).toBe(1)
       expect(dev, p).toMatch(/«[^»]+»/)
       expect(html, p).not.toMatch(/<li><strong>[^<]*<\/strong>[^<]*!/)

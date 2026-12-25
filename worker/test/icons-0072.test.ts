@@ -10,6 +10,10 @@ import { OLD_MD5, ROOT, SOURCE, SOURCE_MD5, TARGETS, decodePng, lanczos, md5, so
 const bytes = (f: string) => fs.readFileSync(path.join(ROOT, f))
 const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
 const V = '?v=0072-add88'
+// The site's own icons became the simplified mark of add-on 0072-add285 (Talal 4 Dec 23:25, live), checked byte for
+// byte in site.test.ts; the downscale of add88 still holds for the web app's icons.
+const SITE285 = new Set(['site/public/assets/icon-192.png', 'site/public/assets/apple-touch-icon.png'])
+const V285 = '?v=0072-add285'
 
 // The files as committed (add-on 0072-add88): file md5, then the md5 of their decoded RGB pixels.
 const COMMITTED: Record<string, [string, string]> = {
@@ -32,7 +36,7 @@ describe('the web and site icons: the approved app icon scaled down (add-on 0072
   it('each icon is a fresh Lanczos-3 downscale of AppIcon.png at its own size: the same pixels, 8-bit RGB, square', () => {
     const { img } = source()
     const fresh = new Map<number, Buffer>()
-    for (const { file, size } of TARGETS) {
+    for (const { file, size } of TARGETS.filter((t) => !SITE285.has(t.file))) {
       if (!fresh.has(size)) fresh.set(size, lanczos(img, size).px)
       const got = decodePng(bytes(file))
       expect([got.w, got.h], file).toEqual([size, size])
@@ -49,22 +53,25 @@ describe('the web and site icons: the approved app icon scaled down (add-on 0072
       fs.readdirSync(path.join(ROOT, d), { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(`${d}/${e.name}`) : [`${d}/${e.name}`]))
     const files = [...walk('web/public/icons'), ...walk('web/public/art'), ...walk('web/public/app-icons'), ...walk('site/public/assets')].filter((f) => f.endsWith('.png'))
     for (const f of files) expect(OLD_MD5, f).not.toContain(md5(bytes(f)))
-    // No favicon.ico or .svg favicon to go stale.
-    for (const d of ['web/public', 'site/public', 'site/public/assets']) expect(fs.readdirSync(path.join(ROOT, d)).filter((f) => /^favicon/.test(f)), d).toEqual([])
+    // No favicon.ico or .svg favicon to go stale; the site's two PNG favicons are add285's mark at 32 and 48.
+    for (const d of ['web/public', 'site/public']) expect(fs.readdirSync(path.join(ROOT, d)).filter((f) => /^favicon/.test(f)), d).toEqual([])
+    expect(fs.readdirSync(path.join(ROOT, 'site/public/assets')).filter((f) => /^favicon/.test(f)).sort()).toEqual(['favicon-32.png', 'favicon-48.png'])
   })
 
   it('the icon links and the manifest carry the new ?v=', () => {
-    for (const f of ['support.html', 'en/support.html', 'privacy.html', 'en/privacy.html', '404.html', 'en/404.html']) {
+    for (const f of ['404.html', 'en/404.html']) expect(read(`site/public/${f}`), f).toContain(`<link rel="icon" href="/assets/icon-192.png${V}" type="image/png">`)
+    // the pages of add-on 0072-add285: the new mark at its sizes, with its own ?v=
+    for (const f of ['support.html', 'en/support.html', 'privacy.html', 'en/privacy.html']) {
       const html = read(`site/public/${f}`)
-      expect(html, f).toContain(`<link rel="icon" href="/assets/icon-192.png${V}" type="image/png">`)
-      if (!f.endsWith('404.html')) expect(html, f).toContain(`<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png${V}">`)
+      expect(html, f).toContain(`<link rel="icon" href="/assets/icon-192.png${V285}" sizes="192x192" type="image/png">`)
+      expect(html, f).toContain(`<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png${V285}" sizes="180x180">`)
     }
-    // The home page of add-on 0072-add209 (the tour, as Talal approved it) links its own icon file and the site's
-    // apple-touch-icon, with no ?v=; en/index.html is gone (/en/ redirects to /?lang=en).
-    const home = read('site/public/index.html')
-    expect(home).toContain('<link rel="icon" href="img/icon.webp">')
-    expect(home).toContain('<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">')
-    expect(fs.existsSync(path.join(ROOT, 'site/public/en/index.html'))).toBe(false)
+    // The home page in each of the 32 languages (add-on 0072-add277 ج11) carries add285's icons too.
+    for (const f of ['index.html', ...fs.readdirSync(path.join(ROOT, 'site/public')).filter((d) => fs.existsSync(path.join(ROOT, 'site/public', d, 'index.html'))).map((d) => `${d}/index.html`)]) {
+      const home = read(`site/public/${f}`)
+      expect(home, f).toContain(`<link rel="icon" href="/assets/icon-192.png${V285}" sizes="192x192" type="image/png">`)
+      expect(home, f).toContain(`<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png${V285}" sizes="180x180">`)
+    }
     const web = read('web/index.html')
     expect(web).toContain(`<link rel="icon" type="image/png" href="/icons/icon-192.png${V}" />`)
     expect(web).toContain(`<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png${V}" />`)

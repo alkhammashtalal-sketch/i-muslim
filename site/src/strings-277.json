@@ -1,0 +1,3564 @@
+{
+ "_about": "The site texts of add-on 0072-add277 in its 38 languages (32 + the six machine ones), merged into site/public/i18n/ by site/scripts/site-build.mjs. Written for this add-on: Arabic and English by the agent, the rest machine translation of the interface (CLAUDE.md §4), to be reviewed like the site’s other texts. «{books}», «{muezzins}», «{langs}» are numbers from the app’s code; «{look}», «{builder}», «{qudsi}» the app’s own words (i18n «app»). No sacred text: «الصلاة خير من النوم» is the adhan’s words, never translated.",
+ "ar": {
+  "feats": {
+   "muezzins": [
+    "المؤذنون",
+    "{muezzins} مؤذنين، وفي الفجر «الصلاة خير من النوم»"
+   ],
+   "meaning": [
+    "النطق والمعنى",
+    "تحت كل ذكر، لغير العربي بلغته"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "حديث قدسي كل يوم بدرجته ومصدره"
+   ],
+   "library": [
+    "المكتبة",
+    "{books} كتابًا ينقل منها التطبيق"
+   ],
+   "widgets": [
+    "الويدجت",
+    "الصلاة القادمة، والأذكار، وآية اليوم"
+   ],
+   "look": [
+    "{look}",
+    "اختر شكل رئيسيتك، أو «{builder}»"
+   ],
+   "times": [
+    "الأذان والمواقيت",
+    "كل وقت ونهايته، ومصدر حسابه"
+   ]
+  },
+  "steps": {
+   "home": [
+    "يومك في صفحة واحدة",
+    "السماء في المحراب تتبع ساعتك، وفيها مسار الشمس بأوقات الصلاة، والقبلة. وتحتها الصلاة القادمة بنهاية وقتها ومصدره، والحديث القدسي لليوم، ونصوص يومك.",
+    "كل شيء على بُعد لمسة من الصفحة الرئيسية."
+   ],
+   "ramadan": [
+    "رمضان في صفحة واحدة",
+    "الوقت الباقي على الإفطار، وما يُقال عنده بمرجعه، ومواقيت الشهر كلها، وختمة تتوزع صفحاتها على ما بقي من الشهر. و«منبّه السحور» يرنّ قبل أذان الفجر بالوقت الذي تختاره، وهو مطفأ حتى تشغّله.",
+    "تعرف من أول نظرة كم بقي على الإفطار."
+   ],
+   "muezzins": [
+    "الأذان بصوت من تختار",
+    "{muezzins} مؤذنين: الدوحة، ومؤذنو المسجد الحرام والمسجد النبوي. لكل صلاة صوتها، الأذان كاملًا أو مطلعه، وفي الفجر «الصلاة خير من النوم».",
+    "تسمع كل مؤذن قبل أن تختاره."
+   ],
+   "adhkar": [
+    "الأذكار",
+    "أذكار الصباح والمساء بنصها ودرجتها ومصدرها، وذكر لكل موقف. ولغير العربي النطق والمعنى بلغته تحت كل ذكر.",
+    "تذكر الله بما ثبت، وتفهم ما تقول."
+   ],
+   "library": [
+    "المكتبة",
+    "{books} كتابًا ينقل منها التطبيق، كل كتاب بعنوانه ومؤلفه ورابطه، وما عندنا نصه يُقرأ في التطبيق نفسه.",
+    "تعرف من أين جاء كل نص."
+   ],
+   "widgets": [
+    "ويدجت على شاشتك",
+    "الصلاة القادمة، ومواقيت اليوم، والتاريخ، وآية اليوم، وحديث اليوم، والمسبحة، والأذكار. وعلى الآيفون أيضًا: مسار الشمس، والإفطار في أيام الصيام، والحديث القدسي، ومن الويدجتات ما يظهر على شاشة القفل والساعة.",
+    "يومك على الشاشة الرئيسية دون أن تفتح التطبيق."
+   ],
+   "look": [
+    "{look}",
+    "اختر شكل رئيسيتك، أو «{builder}»: رتّب أقسامها وأخفِ ما لا تحتاجه.",
+    "صفحتك كما تحبها."
+   ],
+   "calendar": [
+    "التقويم ويومك",
+    "تقويم أم القرى بالأيام التي يُستحب صيامها وتذكير قبلها بدليلها، وصلواتك الخمس وخطة حفظك وختمتك، تبقى على جهازك وحده.",
+    "لا تفوتك الأيام الفاضلة، وعبادتك منتظمة بلا ضغط."
+   ],
+   "end": [
+    "ابدأ يومك مع «مسلم»",
+    "هذه جولة سريعة، وفي التطبيق أكثر: المسبحة، والقبلة، والمساجد القريبة، وكتب العقيدة، وكل ذلك بـ{langs} لغة.",
+    "مجاني، بلا إعلانات، بلا حساب."
+   ]
+  },
+  "listen_h": "استمع إلى الأذان",
+  "listen_p": "أصوات الأذان في التطبيق: {muezzins} مؤذنين، لكلٍّ منهم مطلع الأذان، وفي الفجر «الصلاة خير من النوم». اضغط لتسمع مقطعًا قصيرًا.",
+  "listen_credit": "تسجيل الدوحة في الملك العام، وتسجيلات مؤذني الحرمين الشريفين تُستعمل بإذن.",
+  "view_open": "اعرض البطاقة بملء الشاشة",
+  "view_close": "إغلاق",
+  "view_prev": "السابق",
+  "web_ad_not": "ويبقى للتطبيق المحمّل وحده: الأذان بأصوات المؤذنين، وتذكير الأذكار والصيام، والويدجت.",
+  "ch": {
+   "day": "يومك"
+  },
+  "play_small": "حمّله من"
+ },
+ "en": {
+  "feats": {
+   "muezzins": [
+    "The muezzins",
+    "{muezzins} voices, and at Fajr “⁨الصلاة خير من النوم⁩”"
+   ],
+   "meaning": [
+    "Pronunciation and meaning",
+    "Under every dhikr, in your language"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "A hadith qudsi each day, with its grade and source"
+   ],
+   "library": [
+    "The library",
+    "{books} books the app quotes"
+   ],
+   "widgets": [
+    "Widgets",
+    "Next prayer, adhkar, ayah of the day"
+   ],
+   "look": [
+    "{look}",
+    "Pick your home’s look, or “{builder}”"
+   ],
+   "times": [
+    "Adhan and times",
+    "Each time, when it ends, and its source"
+   ]
+  },
+  "steps": {
+   "home": [
+    "Your day on one page",
+    "The sky in the mihrab follows your hour, with the sun’s path through the prayer times and the qibla. Below it, the next prayer with when it ends and its source, the qudsi hadith of the day, and the day’s texts.",
+    "Everything is one tap from home."
+   ],
+   "ramadan": [
+    "Ramadan on one page",
+    "The time left to iftar, what is said at iftar with its reference, the prayer times of the whole month, and a khatma whose pages are spread over what is left of the month. The “Suhoor alarm” rings before the Fajr adhan, as long before it as you choose, and it stays off until you turn it on.",
+    "You see at first glance how long is left until iftar."
+   ],
+   "muezzins": [
+    "The adhan in the voice you choose",
+    "{muezzins} muezzins: Doha, and the muezzins of al-Masjid al-Haram and the Prophet’s Mosque. Each prayer its own sound, the full adhan or its opening, and at Fajr “⁨الصلاة خير من النوم⁩”.",
+    "Listen to each muezzin before you choose."
+   ],
+   "adhkar": [
+    "Adhkar",
+    "Morning and evening adhkar with their text, grade and source, and a dhikr for every moment. Under each one, its pronunciation and its meaning in your language.",
+    "Remember Allah with what is authentic, and understand what you say."
+   ],
+   "library": [
+    "The library",
+    "{books} books the app quotes, each with its title, author and link; those whose text we hold open inside the app.",
+    "You know where every text comes from."
+   ],
+   "widgets": [
+    "Widgets on your screen",
+    "Next prayer, Today’s times, Date, Ayah of the day, Hadith of the day, Tasbih and Adhkar. On iPhone also: Sun path, Iftar on fasting days and the Qudsi hadith of the day, with some widgets on the Lock Screen and the watch too.",
+    "Your day on the Home Screen, without opening the app."
+   ],
+   "look": [
+    "{look}",
+    "Pick a look for your home, or “{builder}”: arrange its sections and hide what you don’t need.",
+    "Your page, the way you like it."
+   ],
+   "calendar": [
+    "Calendar and your day",
+    "The Umm al-Qura calendar with the days it is recommended to fast and a reminder before them with its evidence, and your five prayers, hifz plan and khatma, kept on your phone only.",
+    "Never miss the virtuous days, and stay steady without pressure."
+   ],
+   "end": [
+    "Start your day with “Muslim”",
+    "This was a quick tour. The app has more: tasbih, qibla, nearby mosques and books of creed, all in {langs} languages.",
+    "Free, no ads, no account."
+   ]
+  },
+  "listen_h": "Listen to the adhan",
+  "listen_p": "The adhan voices in the app: {muezzins} muezzins, each with the opening of the adhan and, at Fajr, “⁨الصلاة خير من النوم⁩”. Tap to hear a short clip.",
+  "listen_credit": "The Doha recording is in the public domain; the recordings of the muezzins of the Two Holy Mosques are used with permission.",
+  "view_open": "View the card full screen",
+  "view_close": "Close",
+  "view_prev": "Previous",
+  "web_ad_not": "Only in the installed app: the adhan in the muezzins’ voices, adhkar and fasting reminders, and widgets.",
+  "play_small": "Get it on"
+ },
+ "ur": {
+  "feats": {
+   "muezzins": [
+    "مؤذن",
+    "{muezzins} آوازیں، اور فجر میں «الصلاة خير من النوم»"
+   ],
+   "meaning": [
+    "تلفظ اور معنی",
+    "ہر ذکر کے نیچے، آپ کی زبان میں"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "ہر دن ایک حدیثِ قدسی، درجے اور ماخذ کے ساتھ"
+   ],
+   "library": [
+    "لائبریری",
+    "{books} کتابیں جن سے ایپ نقل کرتی ہے"
+   ],
+   "widgets": [
+    "وجیٹس",
+    "اگلی نماز، اذکار، آج کی آیت"
+   ],
+   "look": [
+    "{look}",
+    "اپنے ہوم کی شکل چنیں، یا «{builder}»"
+   ],
+   "times": [
+    "اذان اور اوقات",
+    "ہر وقت، اس کا اختتام، اور اس کا ماخذ"
+   ]
+  },
+  "steps": {
+   "home": [
+    "آپ کا دن ایک صفحے پر",
+    "محراب میں آسمان آپ کے وقت کے ساتھ بدلتا ہے، اس میں نمازوں کے اوقات کے ساتھ سورج کا راستہ اور قبلہ ہے۔ اس کے نیچے اگلی نماز اس کے وقت کے اختتام اور ماخذ کے ساتھ، آج کی حدیثِ قدسی، اور دن کے متون۔",
+    "ہر چیز ہوم سے ایک لمس کے فاصلے پر۔"
+   ],
+   "ramadan": [
+    "رمضان ایک صفحے پر",
+    "افطار تک باقی وقت، افطار کے وقت کہے جانے والے الفاظ حوالے کے ساتھ، پورے مہینے کے نماز کے اوقات، اور ختمِ قرآن جس کے صفحات مہینے کے باقی دنوں میں تقسیم ہوتے ہیں۔ «سحری کا الارم» فجر کی اذان سے اتنی دیر پہلے بجتا ہے جتنی آپ منتخب کریں، اور جب تک آپ اسے چالو نہ کریں، بند رہتا ہے۔",
+    "پہلی نظر میں معلوم ہو جاتا ہے کہ افطار میں کتنا وقت باقی ہے۔"
+   ],
+   "muezzins": [
+    "اذان اس آواز میں جو آپ چنیں",
+    "{muezzins} مؤذن: دوحہ، اور مسجدِ حرام اور مسجدِ نبوی کے مؤذن۔ ہر نماز کی اپنی آواز، مکمل اذان یا اس کا آغاز، اور فجر میں «الصلاة خير من النوم»۔",
+    "چننے سے پہلے ہر مؤذن کو سن لیں۔"
+   ],
+   "adhkar": [
+    "اذکار",
+    "صبح و شام کے اذکار اپنے متن، درجے اور ماخذ کے ساتھ، اور ہر موقع کا ذکر۔ ہر ذکر کے نیچے اس کا تلفظ اور آپ کی زبان میں معنی۔",
+    "اللہ کو ثابت شدہ اذکار سے یاد کریں، اور جو کہیں اسے سمجھیں۔"
+   ],
+   "library": [
+    "لائبریری",
+    "{books} کتابیں جن سے ایپ نقل کرتی ہے، ہر ایک عنوان، مصنف اور لنک کے ساتھ؛ جن کا متن ہمارے پاس ہے وہ ایپ ہی میں کھلتی ہیں۔",
+    "آپ جانتے ہیں ہر متن کہاں سے آیا۔"
+   ],
+   "widgets": [
+    "آپ کی اسکرین پر وجیٹس",
+    "اگلی نماز، آج کے اوقات، تاریخ، آج کی آیت، آج کی حدیث، تسبیح اور اذکار۔ اور آئی فون پر مزید: سورج کا راستہ، روزے کے دنوں میں افطار اور آج کی حدیثِ قدسی، اور کچھ وجیٹس لاک اسکرین اور گھڑی پر بھی دکھائی دیتے ہیں۔",
+    "ایپ کھولے بغیر آپ کا دن ہوم اسکرین پر۔"
+   ],
+   "look": [
+    "{look}",
+    "اپنے ہوم کی شکل چنیں، یا «{builder}»: اس کے حصے ترتیب دیں اور جو نہ چاہیں چھپا دیں۔",
+    "آپ کا صفحہ، جیسا آپ پسند کریں۔"
+   ],
+   "calendar": [
+    "کیلنڈر اور آپ کا دن",
+    "ام القریٰ کیلنڈر ان دنوں کے ساتھ جن میں روزہ مستحب ہے اور ان سے پہلے دلیل کے ساتھ یاد دہانی، اور آپ کی پانچ نمازیں، حفظ کا منصوبہ اور ختم، صرف آپ کے فون پر۔",
+    "فضیلت والے دن نہ چھوٹیں، اور عبادت بغیر دباؤ کے باقاعدہ رہے۔"
+   ],
+   "end": [
+    "«مسلم» کے ساتھ اپنا دن شروع کریں",
+    "یہ ایک مختصر جائزہ تھا۔ ایپ میں اور بھی ہے: تسبیح، قبلہ، قریبی مساجد اور عقیدے کی کتابیں، سب {langs} زبانوں میں۔",
+    "مفت، بغیر اشتہارات، بغیر اکاؤنٹ۔"
+   ]
+  },
+  "listen_h": "اذان سنیں",
+  "listen_p": "ایپ میں اذان کی آوازیں: {muezzins} مؤذن، ہر ایک کے ساتھ اذان کا آغاز، اور فجر میں «الصلاة خير من النوم»۔ مختصر حصہ سننے کے لیے دبائیں۔",
+  "listen_credit": "دوحہ کی ریکارڈنگ پبلک ڈومین میں ہے؛ حرمین شریفین کے مؤذنوں کی ریکارڈنگز اجازت سے استعمال کی گئی ہیں۔",
+  "view_open": "کارڈ پوری اسکرین پر دیکھیں",
+  "view_close": "بند کریں",
+  "view_prev": "پچھلا",
+  "web_ad_not": "صرف انسٹال شدہ ایپ میں: مؤذنوں کی آواز میں اذان، اذکار اور روزوں کی یاد دہانی، اور وجیٹس۔",
+  "play_small": "ڈاؤن لوڈ کریں"
+ },
+ "id": {
+  "feats": {
+   "muezzins": [
+    "Para muazin",
+    "{muezzins} suara, dan saat Subuh “⁨الصلاة خير من النوم⁩”"
+   ],
+   "meaning": [
+    "Pelafalan dan makna",
+    "Di bawah setiap zikir, dalam bahasamu"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "Satu hadis qudsi setiap hari, dengan derajat dan sumbernya"
+   ],
+   "library": [
+    "Perpustakaan",
+    "{books} buku yang dikutip aplikasi"
+   ],
+   "widgets": [
+    "Widget",
+    "Salat berikutnya, zikir, ayat hari ini"
+   ],
+   "look": [
+    "{look}",
+    "Pilih tampilan berandamu, atau “{builder}”"
+   ],
+   "times": [
+    "Azan dan waktu salat",
+    "Setiap waktu, kapan berakhir, dan sumbernya"
+   ]
+  },
+  "steps": {
+   "home": [
+    "Harimu dalam satu halaman",
+    "Langit di mihrab mengikuti jammu, dengan lintasan matahari melewati waktu salat dan arah kiblat. Di bawahnya, salat berikutnya beserta akhir waktunya dan sumbernya, hadis qudsi hari ini, dan teks harianmu.",
+    "Semua hanya satu sentuhan dari beranda."
+   ],
+   "ramadan": [
+    "Ramadan dalam satu halaman",
+    "Sisa waktu hingga berbuka, bacaan saat berbuka beserta rujukannya, waktu salat sebulan penuh, dan khatam yang halamannya dibagi ke sisa hari bulan ini. “Alarm sahur” berbunyi sebelum azan Subuh, selang waktunya Anda pilih sendiri, dan alarm ini mati sampai Anda menyalakannya.",
+    "Sekali pandang, Anda tahu berapa lama lagi waktu berbuka."
+   ],
+   "muezzins": [
+    "Azan dengan suara pilihanmu",
+    "{muezzins} muazin: Doha, serta muazin Masjidil Haram dan Masjid Nabawi. Setiap salat punya suaranya, azan lengkap atau pembukanya, dan saat Subuh “⁨الصلاة خير من النوم⁩”.",
+    "Dengarkan setiap muazin sebelum memilih."
+   ],
+   "adhkar": [
+    "Zikir",
+    "Zikir pagi dan petang dengan teks, derajat, dan sumbernya, serta zikir untuk setiap keadaan. Di bawah tiap zikir, pelafalan dan maknanya dalam bahasamu.",
+    "Berzikir dengan yang sahih, dan memahami yang kamu ucapkan."
+   ],
+   "library": [
+    "Perpustakaan",
+    "{books} buku yang dikutip aplikasi, masing-masing dengan judul, penulis, dan tautannya; yang teksnya kami miliki dibuka di dalam aplikasi.",
+    "Kamu tahu dari mana setiap teks berasal."
+   ],
+   "widgets": [
+    "Widget di layarmu",
+    "Salat berikutnya, Waktu salat hari ini, Tanggal, Ayat hari ini, Hadis hari ini, Tasbih, dan Zikir. Di iPhone juga: Jalur matahari, Berbuka pada hari puasa, dan Hadis qudsi hari ini, dan sebagian widget tampil juga di layar kunci dan jam.",
+    "Harimu di layar utama tanpa membuka aplikasi."
+   ],
+   "look": [
+    "{look}",
+    "Pilih tampilan berandamu, atau “{builder}”: atur bagiannya dan sembunyikan yang tidak kamu perlukan.",
+    "Halamanmu, sesuai keinginanmu."
+   ],
+   "calendar": [
+    "Kalender dan harimu",
+    "Kalender Umm al-Qura dengan hari-hari yang dianjurkan berpuasa dan pengingat sebelumnya beserta dalilnya, juga lima salatmu, rencana hafalan, dan khatammu, tersimpan hanya di ponselmu.",
+    "Tak terlewat hari-hari utama, dan ibadah teratur tanpa tekanan."
+   ],
+   "end": [
+    "Mulai harimu bersama “Muslim”",
+    "Ini tur singkat. Di aplikasi masih banyak lagi: tasbih, kiblat, masjid terdekat, dan buku akidah, semuanya dalam {langs} bahasa.",
+    "Gratis, tanpa iklan, tanpa akun."
+   ]
+  },
+  "listen_h": "Dengarkan azan",
+  "listen_p": "Suara azan di aplikasi: {muezzins} muazin, masing-masing dengan pembuka azan, dan saat Subuh “⁨الصلاة خير من النوم⁩”. Ketuk untuk mendengar potongan singkat.",
+  "listen_credit": "Rekaman Doha berada dalam domain publik; rekaman para muazin Dua Masjid Suci digunakan dengan izin.",
+  "view_open": "Lihat kartu layar penuh",
+  "view_close": "Tutup",
+  "view_prev": "Sebelumnya",
+  "web_ad_not": "Hanya di aplikasi yang terpasang: azan dengan suara para muazin, pengingat zikir dan puasa, serta widget.",
+  "play_small": "Unduh di"
+ },
+ "ms": {
+  "feats": {
+   "muezzins": [
+    "Para muazin",
+    "{muezzins} suara, dan pada Subuh “⁨الصلاة خير من النوم⁩”"
+   ],
+   "meaning": [
+    "Sebutan dan makna",
+    "Di bawah setiap zikir, dalam bahasa anda"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "Satu hadis qudsi setiap hari, dengan darjat dan sumbernya"
+   ],
+   "library": [
+    "Perpustakaan",
+    "{books} buku yang dipetik aplikasi"
+   ],
+   "widgets": [
+    "Widget",
+    "Solat seterusnya, zikir, ayat hari ini"
+   ],
+   "look": [
+    "{look}",
+    "Pilih rupa laman utama anda, atau “{builder}”"
+   ],
+   "times": [
+    "Azan dan waktu solat",
+    "Setiap waktu, bila berakhir, dan sumbernya"
+   ]
+  },
+  "steps": {
+   "home": [
+    "Hari anda dalam satu halaman",
+    "Langit dalam mihrab mengikut jam anda, dengan laluan matahari melalui waktu solat dan arah kiblat. Di bawahnya, solat seterusnya dengan akhir waktunya dan sumbernya, hadis qudsi hari ini, dan teks harian anda.",
+    "Semuanya hanya satu sentuhan dari laman utama."
+   ],
+   "ramadan": [
+    "Ramadan dalam satu halaman",
+    "Baki masa hingga berbuka, bacaan ketika berbuka beserta rujukannya, waktu solat sepanjang bulan, dan khatam yang halamannya dibahagikan kepada baki hari bulan ini. “Penggera sahur” berbunyi sebelum azan Subuh, pada tempoh yang anda pilih, dan ia dimatikan sehingga anda menghidupkannya.",
+    "Sekali pandang, anda tahu berapa lama lagi sebelum berbuka."
+   ],
+   "muezzins": [
+    "Azan dengan suara pilihan anda",
+    "{muezzins} muazin: Doha, serta muazin Masjidil Haram dan Masjid Nabawi. Setiap solat dengan suaranya, azan penuh atau pembukaannya, dan pada Subuh “⁨الصلاة خير من النوم⁩”.",
+    "Dengar setiap muazin sebelum memilih."
+   ],
+   "adhkar": [
+    "Zikir",
+    "Zikir pagi dan petang dengan teks, darjat dan sumbernya, serta zikir untuk setiap keadaan. Di bawah setiap zikir, sebutan dan maknanya dalam bahasa anda.",
+    "Berzikir dengan yang sahih, dan memahami apa yang anda ucapkan."
+   ],
+   "library": [
+    "Perpustakaan",
+    "{books} buku yang dipetik aplikasi, setiap satu dengan tajuk, pengarang dan pautannya; yang teksnya ada pada kami dibuka dalam aplikasi.",
+    "Anda tahu dari mana setiap teks datang."
+   ],
+   "widgets": [
+    "Widget pada skrin anda",
+    "Solat seterusnya, Waktu solat hari ini, Tarikh, Ayat hari ini, Hadis hari ini, Tasbih dan Zikir. Pada iPhone juga: Laluan matahari, Berbuka pada hari puasa dan Hadis qudsi hari ini, dan sebahagian widget turut muncul pada skrin kunci dan jam.",
+    "Hari anda di skrin utama tanpa membuka aplikasi."
+   ],
+   "look": [
+    "{look}",
+    "Pilih rupa laman utama anda, atau “{builder}”: susun bahagiannya dan sembunyikan yang tidak diperlukan.",
+    "Halaman anda, seperti yang anda suka."
+   ],
+   "calendar": [
+    "Kalendar dan hari anda",
+    "Kalendar Umm al-Qura dengan hari-hari yang disunatkan berpuasa dan peringatan sebelumnya berserta dalilnya, juga lima solat anda, pelan hafazan dan khatam, disimpan hanya dalam telefon anda.",
+    "Tidak terlepas hari-hari mulia, dan ibadah teratur tanpa tekanan."
+   ],
+   "end": [
+    "Mulakan hari anda bersama “Muslim”",
+    "Ini lawatan ringkas. Dalam aplikasi ada lagi: tasbih, kiblat, masjid berdekatan dan buku akidah, semuanya dalam {langs} bahasa.",
+    "Percuma, tanpa iklan, tanpa akaun."
+   ]
+  },
+  "listen_h": "Dengar azan",
+  "listen_p": "Suara azan dalam aplikasi: {muezzins} muazin, setiap seorang dengan pembukaan azan, dan pada Subuh “⁨الصلاة خير من النوم⁩”. Ketik untuk mendengar keratan pendek.",
+  "listen_credit": "Rakaman Doha dalam domain awam; rakaman para muazin Dua Masjid Suci digunakan dengan izin.",
+  "view_open": "Lihat kad skrin penuh",
+  "view_close": "Tutup",
+  "view_prev": "Sebelumnya",
+  "web_ad_not": "Hanya dalam aplikasi yang dipasang: azan dengan suara para muazin, peringatan zikir dan puasa, serta widget.",
+  "play_small": "Muat turun di"
+ },
+ "tr": {
+  "feats": {
+   "muezzins": [
+    "Müezzinler",
+    "{muezzins} ses, sabahta “⁨الصلاة خير من النوم⁩”"
+   ],
+   "meaning": [
+    "Okunuş ve anlam",
+    "Her zikrin altında, kendi dilinde"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "Her gün bir kutsî hadis, derecesi ve kaynağıyla"
+   ],
+   "library": [
+    "Kütüphane",
+    "Uygulamanın alıntı yaptığı {books} kitap"
+   ],
+   "widgets": [
+    "Widget’lar",
+    "Sıradaki namaz, zikirler, günün ayeti"
+   ],
+   "look": [
+    "{look}",
+    "Ana sayfanın görünümünü seç ya da “{builder}”"
+   ],
+   "times": [
+    "Ezan ve vakitler",
+    "Her vakit, ne zaman bittiği ve kaynağı"
+   ]
+  },
+  "steps": {
+   "home": [
+    "Günün tek sayfada",
+    "Mihraptaki gökyüzü saatine göre değişir; içinde namaz vakitleriyle güneşin yolu ve kıble var. Altında bir sonraki namaz, vaktinin bitişi ve kaynağıyla, günün kutsî hadisi ve günün metinleri.",
+    "Her şey ana sayfadan bir dokunuş uzakta."
+   ],
+   "ramadan": [
+    "Ramazan tek sayfada",
+    "İftara kalan süre, iftarda söylenen sözler (kaynağıyla birlikte), bütün ayın namaz vakitleri ve sayfaları ayın kalan günlerine paylaştırılan bir hatim. “Sahur alarmı” sabah ezanından, seçtiğin süre kadar önce çalar; sen açana kadar kapalıdır.",
+    "İftara ne kadar kaldığını ilk bakışta görürsün."
+   ],
+   "muezzins": [
+    "Ezan, seçtiğin sesle",
+    "{muezzins} müezzin: Doha ile Mescid-i Haram ve Mescid-i Nebevî müezzinleri. Her namazın kendi sesi, tam ezan ya da başlangıcı, sabahta da “⁨الصلاة خير من النوم⁩”.",
+    "Seçmeden önce her müezzini dinle."
+   ],
+   "adhkar": [
+    "Zikirler",
+    "Sabah ve akşam zikirleri metni, derecesi ve kaynağıyla, her duruma bir zikir. Her zikrin altında okunuşu ve kendi dilinde anlamı.",
+    "Sahih olanla Allah’ı an, söylediğini anla."
+   ],
+   "library": [
+    "Kütüphane",
+    "Uygulamanın alıntı yaptığı {books} kitap, her biri başlığı, yazarı ve bağlantısıyla; metni bizde olanlar uygulamanın içinde açılır.",
+    "Her metnin nereden geldiğini bilirsin."
+   ],
+   "widgets": [
+    "Ekranında widget’lar",
+    "Sıradaki namaz, Bugünün vakitleri, Tarih, Günün ayeti, Günün hadisi, Tesbih ve Zikirler. iPhone’da ayrıca: Güneşin yolu, oruç günlerinde İftar ve Günün kutsî hadisi; bazı widget’lar kilit ekranında ve saatte de görünür.",
+    "Uygulamayı açmadan günün ana ekranda."
+   ],
+   "look": [
+    "{look}",
+    "Ana sayfan için bir görünüm seç ya da “{builder}”: bölümlerini sırala, ihtiyacın olmayanı gizle.",
+    "Sayfan, istediğin gibi."
+   ],
+   "calendar": [
+    "Takvim ve günün",
+    "Oruç tutulması müstehap günleri ve öncesinde deliliyle bir hatırlatma içeren Ümmü’l-Kurâ takvimi; beş vakit namazın, hıfz planın ve hatmin, yalnızca telefonunda.",
+    "Faziletli günleri kaçırma, ibadetin baskısız ve düzenli olsun."
+   ],
+   "end": [
+    "Gününe “Muslim” ile başla",
+    "Bu kısa bir turdu. Uygulamada daha fazlası var: tesbih, kıble, yakın camiler ve akaid kitapları, hepsi {langs} dilde.",
+    "Ücretsiz, reklamsız, hesapsız."
+   ]
+  },
+  "listen_h": "Ezanı dinle",
+  "listen_p": "Uygulamadaki ezan sesleri: {muezzins} müezzin, her birinin ezan başlangıcı ve sabahta “⁨الصلاة خير من النوم⁩”. Kısa bir bölüm dinlemek için dokun.",
+  "listen_credit": "Doha kaydı kamu malıdır; Harameyn müezzinlerinin kayıtları izinle kullanılmaktadır.",
+  "view_open": "Kartı tam ekran gör",
+  "view_close": "Kapat",
+  "view_prev": "Önceki",
+  "web_ad_not": "Yalnızca yüklü uygulamada: müezzinlerin sesiyle ezan, zikir ve oruç hatırlatmaları ve widget’lar.",
+  "play_small": "İndirin"
+ },
+ "fr": {
+  "feats": {
+   "muezzins": [
+    "Les muezzins",
+    "{muezzins} voix, et à Fajr « ⁨الصلاة خير من النوم⁩ »"
+   ],
+   "meaning": [
+    "Prononciation et sens",
+    "Sous chaque dhikr, dans votre langue"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "Un hadith qudsi chaque jour, avec son degré et sa source"
+   ],
+   "library": [
+    "La bibliothèque",
+    "{books} livres que l’application cite"
+   ],
+   "widgets": [
+    "Widgets",
+    "Prochaine prière, adhkar, verset du jour"
+   ],
+   "look": [
+    "{look}",
+    "Choisissez l’aspect de votre accueil, ou « {builder} »"
+   ],
+   "times": [
+    "Adhan et horaires",
+    "Chaque horaire, sa fin et sa source"
+   ]
+  },
+  "steps": {
+   "home": [
+    "Votre journée sur une seule page",
+    "Le ciel dans le mihrab suit votre heure, avec la course du soleil à travers les horaires de prière et la qibla. En dessous, la prochaine prière avec l’heure où elle prend fin et sa source, le hadith qudsi du jour et les textes de la journée.",
+    "Tout est à une touche de l’accueil."
+   ],
+   "ramadan": [
+    "Le Ramadan sur une seule page",
+    "Le temps restant jusqu’à l’iftar, ce que l’on dit à l’iftar avec sa référence, les horaires de prière de tout le mois, et une khatma dont les pages sont réparties sur ce qui reste du mois. L’« Alarme du suhour » sonne avant l’adhan du Fajr, avec l’avance que vous choisissez, et reste désactivée tant que vous ne l’activez pas.",
+    "D’un coup d’œil, vous savez combien de temps il reste avant l’iftar."
+   ],
+   "muezzins": [
+    "L’adhan à la voix que vous choisissez",
+    "{muezzins} muezzins : Doha, et les muezzins de la Mosquée sacrée et de la Mosquée du Prophète. À chaque prière son son, l’adhan complet ou son début, et à Fajr « ⁨الصلاة خير من النوم⁩ ».",
+    "Écoutez chaque muezzin avant de choisir."
+   ],
+   "adhkar": [
+    "Adhkar",
+    "Les adhkar du matin et du soir avec leur texte, leur degré et leur source, et un dhikr pour chaque moment. Sous chacun, sa prononciation et son sens dans votre langue.",
+    "Invoquez Allah par ce qui est authentique, et comprenez ce que vous dites."
+   ],
+   "library": [
+    "La bibliothèque",
+    "{books} livres que l’application cite, chacun avec son titre, son auteur et son lien ; ceux dont nous avons le texte s’ouvrent dans l’application.",
+    "Vous savez d’où vient chaque texte."
+   ],
+   "widgets": [
+    "Des widgets sur votre écran",
+    "Prochaine prière, Horaires du jour, Date, Verset du jour, Hadith du jour, Tasbih et Invocations. Sur iPhone aussi : Trajectoire du soleil, Iftar les jours de jeûne et Hadith qudsi du jour, et certains widgets s’affichent aussi sur l’écran verrouillé et sur la montre.",
+    "Votre journée sur l’écran d’accueil, sans ouvrir l’application."
+   ],
+   "look": [
+    "{look}",
+    "Choisissez un aspect pour votre accueil, ou « {builder} » : ordonnez ses sections et masquez ce dont vous n’avez pas besoin.",
+    "Votre page, comme vous l’aimez."
+   ],
+   "calendar": [
+    "Le calendrier et votre journée",
+    "Le calendrier Umm al-Qura avec les jours où le jeûne est recommandé et un rappel la veille avec sa preuve, ainsi que vos cinq prières, votre plan de mémorisation et votre khatma, gardés sur votre téléphone seulement.",
+    "Ne manquez pas les jours de mérite, et restez régulier sans pression."
+   ],
+   "end": [
+    "Commencez votre journée avec « Muslim »",
+    "C’était une visite rapide. L’application en offre davantage : tasbih, qibla, mosquées proches et livres de croyance, le tout en {langs} langues.",
+    "Gratuite, sans publicité, sans compte."
+   ]
+  },
+  "listen_h": "Écoutez l’adhan",
+  "listen_p": "Les voix de l’adhan dans l’application : {muezzins} muezzins, chacun avec le début de l’adhan et, à Fajr, « ⁨الصلاة خير من النوم⁩ ». Touchez pour écouter un court extrait.",
+  "listen_credit": "L’enregistrement de Doha est dans le domaine public ; ceux des muezzins des deux Saintes Mosquées sont utilisés avec permission.",
+  "view_open": "Voir la carte en plein écran",
+  "view_close": "Fermer",
+  "view_prev": "Précédent",
+  "web_ad_not": "Seulement dans l’application installée : l’adhan à la voix des muezzins, les rappels des adhkar et du jeûne, et les widgets.",
+  "play_small": "Télécharger sur le"
+ },
+ "es": {
+  "feats": {
+   "muezzins": [
+    "Los almuédanos",
+    "{muezzins} voces, y en Fajr «⁨الصلاة خير من النوم⁩»"
+   ],
+   "meaning": [
+    "Pronunciación y significado",
+    "Bajo cada dhikr, en tu idioma"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "Un hadiz qudsi cada día, con su grado y su fuente"
+   ],
+   "library": [
+    "La biblioteca",
+    "{books} libros que cita la aplicación"
+   ],
+   "widgets": [
+    "Widgets",
+    "Próxima oración, adhkar, aleya del día"
+   ],
+   "look": [
+    "{look}",
+    "Elige el aspecto de tu inicio, o «{builder}»"
+   ],
+   "times": [
+    "Adhan y horarios",
+    "Cada horario, cuándo termina y su fuente"
+   ]
+  },
+  "steps": {
+   "home": [
+    "Tu día en una sola página",
+    "El cielo en el mihrab sigue tu hora, con el recorrido del sol por los horarios de oración y la alquibla. Debajo, la próxima oración con la hora en que termina y su fuente, el hadiz qudsi del día y los textos de tu día.",
+    "Todo a un toque del inicio."
+   ],
+   "ramadan": [
+    "Ramadán en una sola página",
+    "El tiempo que falta para el iftar, lo que se dice en el iftar con su referencia, los horarios de oración de todo el mes y una jatma cuyas páginas se reparten entre los días que quedan del mes. La «Alarma del suhur» suena antes del adhan del Fajr, con la antelación que elijas, y está desactivada hasta que la actives.",
+    "De un vistazo sabes cuánto falta para el iftar."
+   ],
+   "muezzins": [
+    "El adhan con la voz que elijas",
+    "{muezzins} almuédanos: Doha, y los almuédanos de la Mezquita Sagrada y de la Mezquita del Profeta. Cada oración con su sonido, el adhan completo o su inicio, y en Fajr «⁨الصلاة خير من النوم⁩».",
+    "Escucha a cada almuédano antes de elegir."
+   ],
+   "adhkar": [
+    "Adhkar",
+    "Los adhkar de la mañana y de la tarde con su texto, su grado y su fuente, y un dhikr para cada momento. Bajo cada uno, su pronunciación y su significado en tu idioma.",
+    "Recuerda a Allah con lo auténtico, y entiende lo que dices."
+   ],
+   "library": [
+    "La biblioteca",
+    "{books} libros que cita la aplicación, cada uno con su título, su autor y su enlace; los que tenemos se abren dentro de la aplicación.",
+    "Sabes de dónde viene cada texto."
+   ],
+   "widgets": [
+    "Widgets en tu pantalla",
+    "Próxima oración, Horarios de hoy, Fecha, Aleya del día, Hadiz del día, Tasbih y Adhkar. En iPhone, además: Trayectoria del sol, Iftar en los días de ayuno y Hadiz qudsi del día, y algunos widgets aparecen también en la pantalla de bloqueo y en el reloj.",
+    "Tu día en la pantalla de inicio, sin abrir la aplicación."
+   ],
+   "look": [
+    "{look}",
+    "Elige un aspecto para tu inicio, o «{builder}»: ordena sus secciones y oculta lo que no necesitas.",
+    "Tu página, como te gusta."
+   ],
+   "calendar": [
+    "El calendario y tu día",
+    "El calendario Umm al-Qura con los días en que se recomienda ayunar y un recordatorio antes con su prueba, y tus cinco oraciones, tu plan de memorización y tu jatma, guardados solo en tu teléfono.",
+    "No te pierdas los días de mérito, y sé constante sin presión."
+   ],
+   "end": [
+    "Empieza tu día con «Muslim»",
+    "Esta fue una visita rápida. La aplicación tiene más: tasbih, alquibla, mezquitas cercanas y libros de credo, todo en {langs} idiomas.",
+    "Gratis, sin anuncios, sin cuenta."
+   ]
+  },
+  "listen_h": "Escucha el adhan",
+  "listen_p": "Las voces del adhan en la aplicación: {muezzins} almuédanos, cada uno con el inicio del adhan y, en Fajr, «⁨الصلاة خير من النوم⁩». Toca para oír un fragmento breve.",
+  "listen_credit": "La grabación de Doha es de dominio público; las de los almuédanos de las dos Mezquitas Sagradas se usan con permiso.",
+  "view_open": "Ver la tarjeta a pantalla completa",
+  "view_close": "Cerrar",
+  "view_prev": "Anterior",
+  "web_ad_not": "Solo en la aplicación instalada: el adhan con la voz de los almuédanos, los recordatorios de adhkar y ayuno, y los widgets.",
+  "play_small": "Descárgalo en el"
+ },
+ "bn": {
+  "feats": {
+   "muezzins": [
+    "মুয়াজ্জিনগণ",
+    "{muezzins}টি কণ্ঠ, আর ফজরে “⁨الصلاة خير من النوم⁩”"
+   ],
+   "meaning": [
+    "উচ্চারণ ও অর্থ",
+    "প্রতিটি যিকিরের নিচে, আপনার ভাষায়"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "প্রতিদিন একটি হাদীসে কুদসী, মান ও উৎসসহ"
+   ],
+   "library": [
+    "লাইব্রেরি",
+    "অ্যাপ যে {books}টি বই থেকে উদ্ধৃতি দেয়"
+   ],
+   "widgets": [
+    "উইজেট",
+    "পরবর্তী নামাজ, যিকির, আজকের আয়াত"
+   ],
+   "look": [
+    "{look}",
+    "আপনার হোমের রূপ বেছে নিন, অথবা “{builder}”"
+   ],
+   "times": [
+    "আজান ও সময়",
+    "প্রতিটি সময়, কখন শেষ হয়, আর তার উৎস"
+   ]
+  },
+  "steps": {
+   "home": [
+    "আপনার দিন এক পাতায়",
+    "মিহরাবে আকাশ আপনার সময়ের সাথে বদলায়, তাতে নামাজের সময়ের সাথে সূর্যের পথ আর কিবলা। নিচে পরবর্তী নামাজ, তার সময় কখন শেষ ও তার উৎস, আজকের হাদীসে কুদসী, আর দিনের পাঠ।",
+    "সবকিছু হোম থেকে এক স্পর্শ দূরে।"
+   ],
+   "ramadan": [
+    "এক পাতায় রমজান",
+    "ইফতার পর্যন্ত বাকি সময়, ইফতারের সময় যা বলা হয় তা সূত্রসহ, পুরো মাসের নামাজের সময়সূচি, আর একটি খতম, যার পৃষ্ঠাগুলো মাসের বাকি দিনগুলোতে ভাগ করা থাকে। «সাহরির অ্যালার্ম» ফজরের আজানের আগে বাজে, কতক্ষণ আগে তা আপনিই বেছে নেন, আর আপনি চালু না করা পর্যন্ত এটি বন্ধ থাকে।",
+    "প্রথম দেখাতেই জানতে পারেন ইফতারের আর কত বাকি।"
+   ],
+   "muezzins": [
+    "আপনার বেছে নেওয়া কণ্ঠে আজান",
+    "{muezzins} জন মুয়াজ্জিন: দোহা, আর মসজিদুল হারাম ও মসজিদে নববীর মুয়াজ্জিনগণ। প্রতিটি নামাজের নিজস্ব আওয়াজ, পূর্ণ আজান বা তার শুরু, আর ফজরে “⁨الصلاة خير من النوم⁩”।",
+    "বেছে নেওয়ার আগে প্রত্যেক মুয়াজ্জিনকে শুনুন।"
+   ],
+   "adhkar": [
+    "যিকির",
+    "সকাল-সন্ধ্যার যিকির তার পাঠ, মান ও উৎসসহ, আর প্রতিটি মুহূর্তের যিকির। প্রতিটির নিচে তার উচ্চারণ ও আপনার ভাষায় অর্থ।",
+    "প্রমাণিত যিকিরে আল্লাহকে স্মরণ করুন, আর যা বলছেন তা বুঝুন।"
+   ],
+   "library": [
+    "লাইব্রেরি",
+    "অ্যাপ যে {books}টি বই থেকে উদ্ধৃতি দেয়, প্রতিটি তার শিরোনাম, লেখক ও লিংকসহ; যেগুলোর পাঠ আমাদের কাছে আছে সেগুলো অ্যাপেই খোলে।",
+    "আপনি জানেন প্রতিটি পাঠ কোথা থেকে এসেছে।"
+   ],
+   "widgets": [
+    "আপনার স্ক্রিনে উইজেট",
+    "পরবর্তী নামাজ, আজকের সময়সূচি, তারিখ, আজকের আয়াত, আজকের হাদীস, তাসবিহ ও যিকির। আইফোনে আরও: সূর্যের পথ, রোজার দিনে ইফতার ও আজকের হাদীসে কুদসী, আর কিছু উইজেট লক স্ক্রিন ও ঘড়িতেও দেখা যায়।",
+    "অ্যাপ না খুলেই আপনার দিন হোম স্ক্রিনে।"
+   ],
+   "look": [
+    "{look}",
+    "আপনার হোমের একটি রূপ বেছে নিন, অথবা “{builder}”: অংশগুলো সাজান, যা দরকার নেই তা লুকান।",
+    "আপনার পাতা, আপনার পছন্দমতো।"
+   ],
+   "calendar": [
+    "ক্যালেন্ডার ও আপনার দিন",
+    "উম্মুল কুরা ক্যালেন্ডার, যেসব দিনে রোজা মুস্তাহাব সেগুলো চিহ্নিত, আগের দিন দলিলসহ মনে করিয়ে দেওয়া; আর আপনার পাঁচ ওয়াক্ত নামাজ, হিফজ পরিকল্পনা ও খতম, শুধু আপনার ফোনে।",
+    "ফজিলতের দিন ছুটবে না, ইবাদত থাকবে চাপহীন ও নিয়মিত।"
+   ],
+   "end": [
+    "“মুসলিম”-এর সাথে দিন শুরু করুন",
+    "এটি ছিল একটি সংক্ষিপ্ত ভ্রমণ। অ্যাপে আরও আছে: তাসবীহ, কিবলা, কাছের মসজিদ ও আকীদার বই, সবই {langs}টি ভাষায়।",
+    "বিনামূল্যে, বিজ্ঞাপন নেই, অ্যাকাউন্ট নেই।"
+   ]
+  },
+  "listen_h": "আজান শুনুন",
+  "listen_p": "অ্যাপে আজানের কণ্ঠ: {muezzins} জন মুয়াজ্জিন, প্রত্যেকের আজানের শুরু, আর ফজরে “⁨الصلاة خير من النوم⁩”। একটি ছোট অংশ শুনতে চাপুন।",
+  "listen_credit": "দোহার রেকর্ডিং পাবলিক ডোমেইনে; দুই পবিত্র মসজিদের মুয়াজ্জিনদের রেকর্ডিং অনুমতি নিয়ে ব্যবহৃত।",
+  "view_open": "কার্ডটি পূর্ণ স্ক্রিনে দেখুন",
+  "view_close": "বন্ধ করুন",
+  "view_prev": "আগের",
+  "web_ad_not": "শুধু ইনস্টল করা অ্যাপে: মুয়াজ্জিনদের কণ্ঠে আজান, যিকির ও রোজার রিমাইন্ডার, আর উইজেট।",
+  "play_small": "ডাউনলোড করুন"
+ },
+ "hi": {
+  "feats": {
+   "muezzins": [
+    "मुअज़्ज़िन",
+    "{muezzins} आवाज़ें, और फ़ज्र में “⁨الصلاة خير من النوم⁩”"
+   ],
+   "meaning": [
+    "उच्चारण और अर्थ",
+    "हर ज़िक्र के नीचे, आपकी भाषा में"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "हर दिन एक हदीस-ए-क़ुदसी, उसके दर्जे और स्रोत के साथ"
+   ],
+   "library": [
+    "लाइब्रेरी",
+    "ऐप जिन {books} किताबों से उद्धरण देता है"
+   ],
+   "widgets": [
+    "विजेट",
+    "अगली नमाज़, अज़कार, आज की आयत"
+   ],
+   "look": [
+    "{look}",
+    "अपने होम का रूप चुनें, या “{builder}”"
+   ],
+   "times": [
+    "अज़ान और समय",
+    "हर समय, कब ख़त्म होता है, और उसका स्रोत"
+   ]
+  },
+  "steps": {
+   "home": [
+    "आपका दिन एक पन्ने पर",
+    "मेहराब में आसमान आपके समय के साथ बदलता है, उसमें नमाज़ के समयों के साथ सूरज का रास्ता और क़िब्ला है। उसके नीचे अगली नमाज़, उसके ख़त्म होने का समय और स्रोत, आज की हदीस-ए-क़ुदसी, और दिन के पाठ।",
+    "सब कुछ होम से बस एक टैप दूर।"
+   ],
+   "ramadan": [
+    "एक पेज पर रमज़ान",
+    "इफ़्तार तक बाक़ी समय, इफ़्तार के समय जो कहा जाता है वह हवाले के साथ, पूरे महीने के नमाज़ के समय, और एक ख़त्म जिसके पन्ने महीने के बाक़ी दिनों में बँटे होते हैं। «सहरी का अलार्म» फ़ज्र की अज़ान से उतना पहले बजता है, जितना आप चुनें, और जब तक आप इसे चालू न करें, यह बंद रहता है।",
+    "पहली नज़र में पता चल जाता है कि इफ़्तार में कितना समय बाक़ी है।"
+   ],
+   "muezzins": [
+    "आपकी चुनी आवाज़ में अज़ान",
+    "{muezzins} मुअज़्ज़िन: दोहा, और मस्जिद-ए-हराम और मस्जिद-ए-नबवी के मुअज़्ज़िन। हर नमाज़ की अपनी आवाज़, पूरी अज़ान या उसकी शुरुआत, और फ़ज्र में “⁨الصلاة خير من النوم⁩”।",
+    "चुनने से पहले हर मुअज़्ज़िन को सुन लें।"
+   ],
+   "adhkar": [
+    "अज़कार",
+    "सुबह और शाम के अज़कार उनके पाठ, दर्जे और स्रोत के साथ, और हर मौक़े का ज़िक्र। हर एक के नीचे उसका उच्चारण और आपकी भाषा में अर्थ।",
+    "सही साबित ज़िक्र से अल्लाह को याद करें, और जो कहें उसे समझें।"
+   ],
+   "library": [
+    "लाइब्रेरी",
+    "ऐप जिन {books} किताबों से उद्धरण देता है, हर एक उसके शीर्षक, लेखक और लिंक के साथ; जिनका पाठ हमारे पास है वे ऐप में ही खुलती हैं।",
+    "आप जानते हैं हर पाठ कहाँ से आया।"
+   ],
+   "widgets": [
+    "आपकी स्क्रीन पर विजेट",
+    "अगली नमाज़, आज के समय, तारीख़, आज की आयत, आज की हदीस, तस्बीह और अज़कार। आईफ़ोन पर यह भी: सूर्य-पथ, रोज़े के दिनों में इफ़्तार और आज की हदीस-ए-क़ुदसी, और कुछ विजेट लॉक स्क्रीन और घड़ी पर भी दिखते हैं।",
+    "ऐप खोले बिना आपका दिन होम स्क्रीन पर।"
+   ],
+   "look": [
+    "{look}",
+    "अपने होम का एक रूप चुनें, या “{builder}”: उसके हिस्से सजाएँ और जो ज़रूरी न हो उसे छिपाएँ।",
+    "आपका पन्ना, जैसा आप चाहें।"
+   ],
+   "calendar": [
+    "कैलेंडर और आपका दिन",
+    "उम्मुल-क़ुरा कैलेंडर, जिन दिनों रोज़ा मुस्तहब है उनके साथ, और उनसे पहले दलील के साथ याद दिलाना; और आपकी पाँच नमाज़ें, हिफ़्ज़ की योजना और ख़त्म, सिर्फ़ आपके फ़ोन पर।",
+    "फ़ज़ीलत वाले दिन न छूटें, और इबादत बिना दबाव के नियमित रहे।"
+   ],
+   "end": [
+    "“मुस्लिम” के साथ अपना दिन शुरू करें",
+    "यह एक छोटा सा दौरा था। ऐप में और भी है: तस्बीह, क़िब्ला, पास की मस्जिदें और अक़ीदे की किताबें, सब {langs} भाषाओं में।",
+    "मुफ़्त, बिना विज्ञापन, बिना अकाउंट।"
+   ]
+  },
+  "listen_h": "अज़ान सुनें",
+  "listen_p": "ऐप में अज़ान की आवाज़ें: {muezzins} मुअज़्ज़िन, हर एक की अज़ान की शुरुआत, और फ़ज्र में “⁨الصلاة خير من النوم⁩”। छोटा हिस्सा सुनने के लिए दबाएँ।",
+  "listen_credit": "दोहा की रिकॉर्डिंग पब्लिक डोमेन में है; दोनों पवित्र मस्जिदों के मुअज़्ज़िनों की रिकॉर्डिंग अनुमति से इस्तेमाल की गई हैं।",
+  "view_open": "कार्ड पूरी स्क्रीन पर देखें",
+  "view_close": "बंद करें",
+  "view_prev": "पिछला",
+  "web_ad_not": "सिर्फ़ इंस्टॉल किए गए ऐप में: मुअज़्ज़िनों की आवाज़ में अज़ान, अज़कार और रोज़ों की याद, और विजेट।",
+  "play_small": "डाउनलोड करें"
+ },
+ "fa": {
+  "feats": {
+   "muezzins": [
+    "مؤذن‌ها",
+    "{muezzins} صدا، و در فجر «الصلاة خير من النوم»"
+   ],
+   "meaning": [
+    "تلفظ و معنا",
+    "زیر هر ذکر، به زبان تو"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "هر روز یک حدیث قدسی، با درجه و منبعش"
+   ],
+   "library": [
+    "کتابخانه",
+    "{books} کتابی که برنامه از آن‌ها نقل می‌کند"
+   ],
+   "widgets": [
+    "ویجت‌ها",
+    "نماز بعدی، اذکار، آیهٔ روز"
+   ],
+   "look": [
+    "{look}",
+    "شکل صفحهٔ اصلی‌ات را برگزین، یا «{builder}»"
+   ],
+   "times": [
+    "اذان و اوقات",
+    "هر وقت، پایانش، و منبعش"
+   ]
+  },
+  "steps": {
+   "home": [
+    "روزت در یک صفحه",
+    "آسمان در محراب با ساعتت همراه است و مسیر خورشید را با اوقات نماز و قبله نشان می‌دهد. زیر آن نماز بعدی با پایان وقت و منبعش، حدیث قدسی امروز و متن‌های روزت.",
+    "همه‌چیز یک لمس با صفحهٔ اصلی فاصله دارد."
+   ],
+   "ramadan": [
+    "رمضان در یک صفحه",
+    "زمان باقی‌مانده تا افطار، آنچه هنگام افطار گفته می‌شود همراه با منبع آن، اوقات نماز همهٔ ماه، و ختمی که صفحه‌هایش میان روزهای باقی‌ماندهٔ ماه تقسیم می‌شود. «هشدار سحری» پیش از اذان صبح، به اندازه‌ای که خودتان انتخاب کنید، زنگ می‌زند و تا آن را روشن نکنید خاموش است.",
+    "با یک نگاه می‌دانید تا افطار چقدر مانده است."
+   ],
+   "muezzins": [
+    "اذان با صدایی که برمی‌گزینی",
+    "{muezzins} مؤذن: دوحه، و مؤذنان مسجدالحرام و مسجد النبی. هر نماز صدای خودش را دارد، اذان کامل یا آغازش، و در فجر «الصلاة خير من النوم».",
+    "پیش از انتخاب، صدای هر مؤذن را بشنو."
+   ],
+   "adhkar": [
+    "اذکار",
+    "اذکار صبح و شام با متن، درجه و منبعشان، و ذکری برای هر موقعیت. زیر هر ذکر تلفظ آن و معنایش به زبان تو.",
+    "خدا را با آنچه ثابت است یاد کن، و آنچه می‌گویی را بفهم."
+   ],
+   "library": [
+    "کتابخانه",
+    "{books} کتابی که برنامه از آن‌ها نقل می‌کند، هر کدام با عنوان و نویسنده و پیوندش؛ آن‌هایی که متنشان نزد ماست در خود برنامه باز می‌شوند.",
+    "می‌دانی هر متن از کجا آمده است."
+   ],
+   "widgets": [
+    "ویجت روی صفحه‌ات",
+    "نماز بعدی، اوقات امروز، تاریخ، آیهٔ روز، حدیث روز، تسبیح و اذکار. در آیفون همچنین: مسیر خورشید، افطار در روزهای روزه و حدیث قدسی روز، و برخی ویجت‌ها روی صفحهٔ قفل و ساعت هم دیده می‌شوند.",
+    "روزت روی صفحهٔ اصلی، بی‌آنکه برنامه را باز کنی."
+   ],
+   "look": [
+    "{look}",
+    "شکلی برای صفحهٔ اصلی‌ات برگزین، یا «{builder}»: بخش‌هایش را بچین و آنچه لازم نداری پنهان کن.",
+    "صفحه‌ات، همان‌طور که دوست داری."
+   ],
+   "calendar": [
+    "تقویم و روزت",
+    "تقویم ام‌القری با روزهایی که روزه در آن‌ها مستحب است و یادآوری پیش از آن‌ها با دلیلش، و نمازهای پنج‌گانه، برنامهٔ حفظ و ختمت، فقط روی گوشی خودت.",
+    "روزهای فضیلت را از دست نمی‌دهی، و عبادتت بی‌فشار و منظم است."
+   ],
+   "end": [
+    "روزت را با «مسلم» آغاز کن",
+    "این گشتی کوتاه بود. در برنامه بیشتر هست: تسبیح، قبله، مسجدهای نزدیک و کتاب‌های عقیده، همه به {langs} زبان.",
+    "رایگان، بی‌تبلیغ، بی‌حساب کاربری."
+   ]
+  },
+  "listen_h": "اذان را بشنو",
+  "listen_p": "صداهای اذان در برنامه: {muezzins} مؤذن، هر کدام با آغاز اذان، و در فجر «الصلاة خير من النوم». برای شنیدن قطعه‌ای کوتاه لمس کن.",
+  "listen_credit": "ضبط دوحه در مالکیت عمومی است؛ ضبط‌های مؤذنان حرمین شریفین با اجازه به کار رفته‌اند.",
+  "view_open": "کارت را در تمام صفحه ببین",
+  "view_close": "بستن",
+  "view_prev": "قبلی",
+  "web_ad_not": "فقط در برنامهٔ نصب‌شده: اذان با صدای مؤذنان، یادآوری اذکار و روزه، و ویجت‌ها.",
+  "play_small": "دریافت از"
+ },
+ "ru": {
+  "feats": {
+   "muezzins": [
+    "Муэдзины",
+    "{muezzins} голосов, а на фаджр «⁨الصلاة خير من النوم⁩»"
+   ],
+   "meaning": [
+    "Произношение и смысл",
+    "Под каждым зикром, на вашем языке"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "Хадис кудси каждый день, с его степенью и источником"
+   ],
+   "library": [
+    "Библиотека",
+    "{books} книги, которые цитирует приложение"
+   ],
+   "widgets": [
+    "Виджеты",
+    "Следующая молитва, азкары, аят дня"
+   ],
+   "look": [
+    "{look}",
+    "Выберите вид главной или «{builder}»"
+   ],
+   "times": [
+    "Азан и время молитв",
+    "Каждое время, когда оно заканчивается, и его источник"
+   ]
+  },
+  "steps": {
+   "home": [
+    "Ваш день на одной странице",
+    "Небо в михрабе следует за вашим часом: путь солнца через времена молитв и кибла. Ниже — следующая молитва с окончанием её времени и источником, хадис кудси дня и тексты дня.",
+    "Всё в одном касании от главной."
+   ],
+   "ramadan": [
+    "Рамадан на одной странице",
+    "Время, оставшееся до ифтара; слова, которые говорят при ифтаре, со ссылкой на источник; время молитв на весь месяц и хатм, страницы которого распределены по оставшимся дням месяца. «Будильник сухура» звонит до азана фаджра за выбранное вами время и выключен, пока вы его не включите.",
+    "С первого взгляда видно, сколько осталось до ифтара."
+   ],
+   "muezzins": [
+    "Азан голосом, который вы выберете",
+    "{muezzins} муэдзинов: Доха и муэдзины Запретной мечети и Мечети Пророка. У каждой молитвы свой звук — полный азан или его начало, а на фаджр «⁨الصلاة خير من النوم⁩».",
+    "Послушайте каждого муэдзина, прежде чем выбрать."
+   ],
+   "adhkar": [
+    "Азкары",
+    "Утренние и вечерние азкары с текстом, степенью и источником, и зикр для каждого случая. Под каждым — произношение и смысл на вашем языке.",
+    "Поминайте Аллаха достоверным и понимайте, что говорите."
+   ],
+   "library": [
+    "Библиотека",
+    "{books} книги, которые цитирует приложение, каждая с названием, автором и ссылкой; те, чей текст у нас есть, открываются в самом приложении.",
+    "Вы знаете, откуда каждый текст."
+   ],
+   "widgets": [
+    "Виджеты на вашем экране",
+    "«Следующая молитва», «Время на сегодня», «Дата», «Аят дня», «Хадис дня», «Тасбих» и «Азкары». На iPhone ещё: «Путь солнца», «Ифтар» в дни поста и «Хадис кудси дня», а некоторые виджеты видны и на экране блокировки, и на часах.",
+    "Ваш день на главном экране, не открывая приложение."
+   ],
+   "look": [
+    "{look}",
+    "Выберите вид главной или «{builder}»: расставьте её разделы и скройте ненужное.",
+    "Ваша страница — такая, как вам нравится."
+   ],
+   "calendar": [
+    "Календарь и ваш день",
+    "Календарь Умм аль-Кура с днями, в которые желателен пост, и напоминанием накануне с доводом, а также ваши пять молитв, план заучивания и хатм — только на вашем телефоне.",
+    "Не пропустите достойные дни и сохраняйте постоянство без давления."
+   ],
+   "end": [
+    "Начните день с «Muslim»",
+    "Это был короткий обзор. В приложении есть больше: тасбих, кибла, ближайшие мечети и книги по вероубеждению, и всё это на {langs} языках.",
+    "Бесплатно, без рекламы, без аккаунта."
+   ]
+  },
+  "listen_h": "Послушайте азан",
+  "listen_p": "Голоса азана в приложении: {muezzins} муэдзинов, у каждого начало азана, а на фаджр «⁨الصلاة خير من النوم⁩». Нажмите, чтобы услышать короткий отрывок.",
+  "listen_credit": "Запись из Дохи находится в общественном достоянии; записи муэдзинов двух Священных мечетей используются с разрешения.",
+  "view_open": "Открыть карточку на весь экран",
+  "view_close": "Закрыть",
+  "view_prev": "Назад",
+  "web_ad_not": "Только в установленном приложении: азан голосами муэдзинов, напоминания об азкарах и посте и виджеты.",
+  "play_small": "Загрузите в"
+ },
+ "zh": {
+  "feats": {
+   "muezzins": [
+    "宣礼员",
+    "{muezzins}种声音，晨礼时有“⁨الصلاة خير من النوم⁩”"
+   ],
+   "meaning": [
+    "读音与含义",
+    "每条记念词下方，用你的语言"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "每天一段神圣圣训，附等级和出处"
+   ],
+   "library": [
+    "图书馆",
+    "应用引用的{books}本书"
+   ],
+   "widgets": [
+    "小组件",
+    "下一番礼拜、记念词、每日经文"
+   ],
+   "look": [
+    "{look}",
+    "选择主页的外观，或“{builder}”"
+   ],
+   "times": [
+    "宣礼与时间",
+    "每个时间、何时结束及其来源"
+   ]
+  },
+  "steps": {
+   "home": [
+    "一页尽览你的一天",
+    "米哈拉布中的天空随你的时辰变化，显示太阳经过各礼拜时间的轨迹和朝向。下方是下一番礼拜及其结束时间和来源、今日神圣圣训和当日经文。",
+    "一切都在主页一点即达。"
+   ],
+   "ramadan": [
+    "一页看懂莱麦丹月",
+    "距开斋的剩余时间、开斋时所说的话语及其出处、整个月的礼拜时间，以及把页数分配到本月剩余日子的通读全经计划。“封斋饭闹钟”在晨礼宣礼前响起，提前多久由您选择；在您开启之前，它保持关闭。",
+    "一眼就知道距开斋还有多久。"
+   ],
+   "muezzins": [
+    "用你选择的声音宣礼",
+    "{muezzins}位宣礼员：多哈，以及禁寺和先知寺的宣礼员。每番礼拜各有声音，完整宣礼或其开头，晨礼时有“⁨الصلاة خير من النوم⁩”。",
+    "选择之前先听听每位宣礼员。"
+   ],
+   "adhkar": [
+    "记念词",
+    "早晚记念词附原文、等级和出处，以及各种场合的记念词。每条下方有读音和你的语言的含义。",
+    "以确凿的内容记念安拉，并明白自己所念。"
+   ],
+   "library": [
+    "图书馆",
+    "应用引用的{books}本书，每本附书名、作者和链接；我们收有原文的书可在应用内打开。",
+    "你知道每段经文的出处。"
+   ],
+   "widgets": [
+    "屏幕上的小组件",
+    "下一番礼拜、今日时间、日期、每日经文、每日圣训、赞念和记念词。iPhone 上还有：太阳轨迹、斋戒日的开斋和每日神圣圣训，其中一些小组件还显示在锁定屏幕和手表上。",
+    "不打开应用，主屏幕上就有你的一天。"
+   ],
+   "look": [
+    "{look}",
+    "为主页选择一种外观，或“{builder}”：排列各部分，隐藏不需要的内容。",
+    "你的页面，随你所愿。"
+   ],
+   "calendar": [
+    "日历与你的一天",
+    "乌姆古拉历，标出可嘉斋戒的日子并在前一天附证据提醒；还有你的五番礼拜、背诵计划和通读，只保存在你的手机上。",
+    "不错过尊贵的日子，从容坚持功修。"
+   ],
+   "end": [
+    "与“Muslim”一起开始你的一天",
+    "这是一次简短的导览。应用里还有更多：念珠、朝向、附近清真寺和信仰书籍，全部支持{langs}种语言。",
+    "免费、无广告、无需账号。"
+   ]
+  },
+  "listen_h": "聆听宣礼",
+  "listen_p": "应用中的宣礼声音：{muezzins}位宣礼员，每位都有宣礼开头，晨礼时还有“⁨الصلاة خير من النوم⁩”。点按即可试听一小段。",
+  "listen_credit": "多哈录音属于公共领域；两座圣寺宣礼员的录音经许可使用。",
+  "view_open": "全屏查看卡片",
+  "view_close": "关闭",
+  "view_prev": "上一张",
+  "web_ad_not": "仅限已安装的应用：宣礼员声音的宣礼、记念词和斋戒提醒，以及小组件。",
+  "play_small": "下载于"
+ },
+ "sw": {
+  "feats": {
+   "muezzins": [
+    "Waadhini",
+    "Sauti {muezzins}, na Alfajiri “⁨الصلاة خير من النوم⁩”"
+   ],
+   "meaning": [
+    "Matamshi na maana",
+    "Chini ya kila dhikri, kwa lugha yako"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "Hadithi qudsi kila siku, na daraja na chanzo chake"
+   ],
+   "library": [
+    "Maktaba",
+    "Vitabu {books} ambavyo programu inanukuu"
+   ],
+   "widgets": [
+    "Wijeti",
+    "Swala inayofuata, adhkari, aya ya siku"
+   ],
+   "look": [
+    "{look}",
+    "Chagua sura ya ukurasa wako wa nyumbani, au “{builder}”"
+   ],
+   "times": [
+    "Adhana na nyakati",
+    "Kila wakati, unapoisha, na chanzo chake"
+   ]
+  },
+  "steps": {
+   "home": [
+    "Siku yako katika ukurasa mmoja",
+    "Anga ndani ya mihrabu hufuata saa yako, na njia ya jua kupitia nyakati za Swala na kibla. Chini yake, Swala inayofuata pamoja na mwisho wa wakati wake na chanzo chake, hadithi qudsi ya leo, na maandiko ya siku yako.",
+    "Kila kitu kiko mguso mmoja kutoka nyumbani."
+   ],
+   "ramadan": [
+    "Ramadhani katika ukurasa mmoja",
+    "Muda uliobaki hadi futari, yanayosemwa wakati wa kufuturu pamoja na rejea yake, nyakati za Swala za mwezi mzima, na khitma ambayo kurasa zake zinagawanywa kwa siku zilizobaki za mwezi. “Kengele ya daku” hulia kabla ya adhana ya Alfajiri, mapema kadiri unavyochagua, na imezimwa hadi uiwashe.",
+    "Kwa mtazamo mmoja unajua muda uliobaki hadi futari."
+   ],
+   "muezzins": [
+    "Adhana kwa sauti unayoichagua",
+    "Waadhini {muezzins}: Doha, na waadhini wa Msikiti Mtakatifu na Msikiti wa Mtume. Kila Swala na sauti yake, adhana kamili au mwanzo wake, na Alfajiri “⁨الصلاة خير من النوم⁩”.",
+    "Msikilize kila muadhini kabla ya kuchagua."
+   ],
+   "adhkar": [
+    "Adhkari",
+    "Adhkari za asubuhi na jioni pamoja na maandishi, daraja na chanzo chake, na dhikri kwa kila hali. Chini ya kila moja, matamshi yake na maana yake kwa lugha yako.",
+    "Mkumbuke Allah kwa yaliyo sahihi, na uelewe unachosema."
+   ],
+   "library": [
+    "Maktaba",
+    "Vitabu {books} ambavyo programu inanukuu, kila kimoja na jina, mwandishi na kiungo chake; vile tulivyo na maandishi yake hufunguka ndani ya programu.",
+    "Unajua kila maandiko yametoka wapi."
+   ],
+   "widgets": [
+    "Wijeti kwenye skrini yako",
+    "Swala inayofuata, Nyakati za leo, Tarehe, Aya ya siku, Hadithi ya siku, Tasbihi na Adhkari. Kwenye iPhone pia: Njia ya jua, Futari siku za funga na Hadithi Qudsi ya siku, na baadhi ya wijeti huonekana pia kwenye skrini iliyofungwa na kwenye saa.",
+    "Siku yako kwenye skrini ya nyumbani bila kufungua programu."
+   ],
+   "look": [
+    "{look}",
+    "Chagua sura ya ukurasa wako wa nyumbani, au “{builder}”: panga sehemu zake na ufiche usichohitaji.",
+    "Ukurasa wako, kama unavyopenda."
+   ],
+   "calendar": [
+    "Kalenda na siku yako",
+    "Kalenda ya Umm al-Qura yenye siku zinazopendekezwa kufunga na ukumbusho kabla yake pamoja na dalili, pamoja na Swala zako tano, mpango wa kuhifadhi na khitma yako, zikiwa kwenye simu yako tu.",
+    "Usikose siku bora, na ibada yako iwe ya kudumu bila shinikizo."
+   ],
+   "end": [
+    "Anza siku yako na “Muslim”",
+    "Hii ilikuwa ziara fupi. Programu ina zaidi: tasbihi, kibla, misikiti iliyo karibu na vitabu vya akida, vyote kwa lugha {langs}.",
+    "Bure, bila matangazo, bila akaunti."
+   ]
+  },
+  "listen_h": "Sikiliza adhana",
+  "listen_p": "Sauti za adhana kwenye programu: waadhini {muezzins}, kila mmoja na mwanzo wa adhana, na Alfajiri “⁨الصلاة خير من النوم⁩”. Gusa usikie kipande kifupi.",
+  "listen_credit": "Rekodi ya Doha iko katika uwanja wa umma; rekodi za waadhini wa Misikiti Miwili Mitakatifu zinatumika kwa ruhusa.",
+  "view_open": "Tazama kadi kwa skrini nzima",
+  "view_close": "Funga",
+  "view_prev": "Iliyotangulia",
+  "web_ad_not": "Katika programu iliyosakinishwa pekee: adhana kwa sauti za waadhini, vikumbusho vya adhkari na funga, na wijeti.",
+  "play_small": "Pakua kutoka"
+ },
+ "ha": {
+  "feats": {
+   "muezzins": [
+    "Ladanai",
+    "Muryoyi {muezzins}, kuma a Asuba “⁨الصلاة خير من النوم⁩”"
+   ],
+   "meaning": [
+    "Furuci da ma’ana",
+    "A ƙarƙashin kowane zikiri, da harshenka"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "Hadisi ƙudsi kowace rana, da darajarsa da tushensa"
+   ],
+   "library": [
+    "Ɗakin karatu",
+    "Littattafai {books} da manhajar ke ambato daga gare su"
+   ],
+   "widgets": [
+    "Widget",
+    "Sallah ta gaba, zikirai, ayar yini"
+   ],
+   "look": [
+    "{look}",
+    "Zaɓi siffar shafin gidanka, ko “{builder}”"
+   ],
+   "times": [
+    "Kiran sallah da lokuta",
+    "Kowane lokaci, yaushe yake ƙarewa, da tushensa"
+   ]
+  },
+  "steps": {
+   "home": [
+    "Ranarka a shafi ɗaya",
+    "Sama a cikin mihrabi tana bin lokacinka, da hanyar rana ta cikin lokutan sallah da alƙibla. A ƙarƙashinta, sallah mai zuwa da ƙarshen lokacinta da tushensa, hadisi ƙudsi na yau, da nassoshin ranarka.",
+    "Komai taɓawa ɗaya ce daga shafin gida."
+   ],
+   "ramadan": [
+    "Ramadan a shafi ɗaya",
+    "Lokacin da ya rage zuwa buɗa baki, abin da ake faɗa a lokacin buɗa baki tare da madogararsa, lokutan sallah na watan gaba ɗaya, da saukar Alƙur’ani wadda aka raba shafukanta a kan sauran kwanakin watan. “Ƙararrawar sahur” tana ƙara kafin kiran sallar Asuba, da tazarar da ka zaɓa, kuma a kashe take har sai ka kunna ta.",
+    "Daga kallo ɗaya za ka san saura nawa a yi buɗa baki."
+   ],
+   "muezzins": [
+    "Kiran sallah da muryar da ka zaɓa",
+    "Ladanai {muezzins}: Doha, da ladanan Masallacin Harami da Masallacin Annabi. Kowace sallah da muryarta, cikakken kiran sallah ko farkonsa, kuma a Asuba “⁨الصلاة خير من النوم⁩”.",
+    "Ka saurari kowane ladani kafin ka zaɓa."
+   ],
+   "adhkar": [
+    "Zikirai",
+    "Zikiran safe da yamma da nassinsu, darajarsu da tushensu, da zikiri ga kowane yanayi. A ƙarƙashin kowanne, furucinsa da ma’anarsa da harshenka.",
+    "Ka ambaci Allah da abin da ya tabbata, ka fahimci abin da kake faɗa."
+   ],
+   "library": [
+    "Ɗakin karatu",
+    "Littattafai {books} da manhajar ke ambato daga gare su, kowanne da sunansa, marubucinsa da mahaɗinsa; waɗanda muke da nassinsu suna buɗewa a cikin manhajar.",
+    "Ka san daga ina kowane nassi ya fito."
+   ],
+   "widgets": [
+    "Widget a allonka",
+    "Sallah ta gaba, Lokutan yau, Kwanan wata, Ayar yini, Hadisin yini, Tasbihi da Zikirai. A iPhone kuma: Hanyar rana, Buɗa baki a ranakun azumi da Hadisin Ƙudusi na yini, kuma wasu widget suna bayyana a allon kulle da agogo.",
+    "Ranarka a allon gida ba tare da buɗe manhajar ba."
+   ],
+   "look": [
+    "{look}",
+    "Zaɓi siffa ga shafin gidanka, ko “{builder}”: ka jera sassansa ka ɓoye abin da ba ka buƙata.",
+    "Shafinka, yadda kake so."
+   ],
+   "calendar": [
+    "Kalanda da ranarka",
+    "Kalandar Ummul Ƙura da ranakun da ake son yin azumi da tunatarwa kafin su tare da dalili, da sallolinka biyar, shirin haddarka da sauka, a wayarka kaɗai.",
+    "Kada ranakun falala su wuce ka, ibadarka ta dore ba tare da matsi ba."
+   ],
+   "end": [
+    "Fara ranarka da “Muslim”",
+    "Wannan ɗan gajeren rangadi ne. Manhajar tana da ƙari: tasbihi, alƙibla, masallatai na kusa da littattafan aƙida, duk cikin harsuna {langs}.",
+    "Kyauta, babu talla, babu asusu."
+   ]
+  },
+  "listen_h": "Saurari kiran sallah",
+  "listen_p": "Muryoyin kiran sallah a manhajar: ladanai {muezzins}, kowanne da farkon kiran sallah, kuma a Asuba “⁨الصلاة خير من النوم⁩”. Taɓa don jin ɗan gajeren yanki.",
+  "listen_credit": "Rikodin Doha na jama’a ne; rikodin ladanan Masallatai Biyu Masu Alfarma ana amfani da su da izini.",
+  "view_open": "Duba katin a cikakken allo",
+  "view_close": "Rufe",
+  "view_prev": "Na baya",
+  "web_ad_not": "A manhajar da aka saka kaɗai: kiran sallah da muryoyin ladanai, tunatarwar zikirai da azumi, da widget.",
+  "play_small": "Sauke daga"
+ },
+ "de": {
+  "feats": {
+   "muezzins": [
+    "Die Muezzine",
+    "{muezzins} Stimmen, und zum Fadschr „⁨الصلاة خير من النوم⁩“"
+   ],
+   "meaning": [
+    "Aussprache und Bedeutung",
+    "Unter jedem Dhikr, in deiner Sprache"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "Jeden Tag ein Hadith Qudsi, mit Grad und Quelle"
+   ],
+   "library": [
+    "Die Bibliothek",
+    "{books} Bücher, aus denen die App zitiert"
+   ],
+   "widgets": [
+    "Widgets",
+    "Nächstes Gebet, Adhkar, Vers des Tages"
+   ],
+   "look": [
+    "{look}",
+    "Wähle das Aussehen deiner Startseite oder „{builder}“"
+   ],
+   "times": [
+    "Adhan und Zeiten",
+    "Jede Zeit, wann sie endet, und ihre Quelle"
+   ]
+  },
+  "steps": {
+   "home": [
+    "Dein Tag auf einer Seite",
+    "Der Himmel im Mihrab folgt deiner Stunde, mit dem Lauf der Sonne durch die Gebetszeiten und der Qibla. Darunter das nächste Gebet mit dem Ende seiner Zeit und seiner Quelle, der Hadith Qudsi des Tages und die Texte deines Tages.",
+    "Alles ist nur einen Tipp von der Startseite entfernt."
+   ],
+   "ramadan": [
+    "Ramadan auf einer Seite",
+    "Die Zeit bis zum Iftar, die Worte, die beim Iftar gesprochen werden, mit Quellenangabe, die Gebetszeiten des ganzen Monats und eine Khatma, deren Seiten auf die restlichen Tage des Monats verteilt sind. Der „Suhur-Wecker“ klingelt vor dem Fadschr-Adhan, mit dem Vorlauf, den du wählst, und bleibt aus, bis du ihn einschaltest.",
+    "Auf den ersten Blick weißt du, wie lange es noch bis zum Iftar ist."
+   ],
+   "muezzins": [
+    "Der Adhan mit der Stimme deiner Wahl",
+    "{muezzins} Muezzine: Doha und die Muezzine der Heiligen Moschee und der Prophetenmoschee. Jedes Gebet mit seinem Klang, der vollständige Adhan oder sein Beginn, und zum Fadschr „⁨الصلاة خير من النوم⁩“.",
+    "Hör dir jeden Muezzin an, bevor du wählst."
+   ],
+   "adhkar": [
+    "Adhkar",
+    "Die Adhkar des Morgens und Abends mit Text, Grad und Quelle, und ein Dhikr für jeden Anlass. Unter jedem seine Aussprache und seine Bedeutung in deiner Sprache.",
+    "Gedenke Allahs mit dem, was authentisch ist, und verstehe, was du sagst."
+   ],
+   "library": [
+    "Die Bibliothek",
+    "{books} Bücher, aus denen die App zitiert, jedes mit Titel, Autor und Link; die, deren Text wir haben, öffnen sich in der App.",
+    "Du weißt, woher jeder Text stammt."
+   ],
+   "widgets": [
+    "Widgets auf deinem Bildschirm",
+    "Nächstes Gebet, Heutige Zeiten, Datum, Vers des Tages, Hadith des Tages, Tasbih und Adhkar. Auf dem iPhone außerdem: Sonnenbahn, Iftar an Fastentagen und Hadith Qudsi des Tages, und einige Widgets erscheinen auch auf dem Sperrbildschirm und auf der Uhr.",
+    "Dein Tag auf dem Home-Bildschirm, ohne die App zu öffnen."
+   ],
+   "look": [
+    "{look}",
+    "Wähle ein Aussehen für deine Startseite oder „{builder}“: ordne ihre Abschnitte und blende aus, was du nicht brauchst.",
+    "Deine Seite, so wie du sie magst."
+   ],
+   "calendar": [
+    "Kalender und dein Tag",
+    "Der Umm-al-Qura-Kalender mit den Tagen, an denen das Fasten empfohlen ist, und einer Erinnerung davor mit ihrem Beleg, dazu deine fünf Gebete, dein Hifz-Plan und deine Khatma, nur auf deinem Handy.",
+    "Verpasse keine vorzüglichen Tage und bleib beständig, ohne Druck."
+   ],
+   "end": [
+    "Beginne deinen Tag mit „Muslim“",
+    "Das war eine kurze Tour. Die App bietet mehr: Tasbih, Qibla, Moscheen in der Nähe und Bücher der Glaubenslehre, alles in {langs} Sprachen.",
+    "Kostenlos, ohne Werbung, ohne Konto."
+   ]
+  },
+  "listen_h": "Hör den Adhan",
+  "listen_p": "Die Stimmen des Adhan in der App: {muezzins} Muezzine, jeder mit dem Beginn des Adhan und zum Fadschr „⁨الصلاة خير من النوم⁩“. Tippe, um einen kurzen Ausschnitt zu hören.",
+  "listen_credit": "Die Aufnahme aus Doha ist gemeinfrei; die Aufnahmen der Muezzine der beiden Heiligen Moscheen werden mit Erlaubnis verwendet.",
+  "view_open": "Karte im Vollbild ansehen",
+  "view_close": "Schließen",
+  "view_prev": "Zurück",
+  "web_ad_not": "Nur in der installierten App: der Adhan mit den Stimmen der Muezzine, Erinnerungen an Adhkar und Fasten sowie Widgets.",
+  "play_small": "Laden im"
+ },
+ "ps": {
+  "feats": {
+   "muezzins": [
+    "مؤذنان",
+    "{muezzins} غږونه، او په سهار کې «الصلاة خير من النوم»"
+   ],
+   "meaning": [
+    "تلفظ او مانا",
+    "د هر ذکر لاندې، ستاسو په ژبه"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "هره ورځ یو قدسي حدیث، د درجې او سرچینې سره"
+   ],
+   "library": [
+    "کتابتون",
+    "{books} کتابونه چې اپ ترې نقل کوي"
+   ],
+   "widgets": [
+    "ویجټونه",
+    "راتلونکی لمونځ، اذکار، د ورځې آیت"
+   ],
+   "look": [
+    "{look}",
+    "د کور پاڼې بڼه وټاکئ، یا «{builder}»"
+   ],
+   "times": [
+    "اذان او وختونه",
+    "هر وخت، کله پای ته رسي، او سرچینه یې"
+   ]
+  },
+  "steps": {
+   "home": [
+    "ستاسو ورځ په یوه پاڼه",
+    "په محراب کې اسمان ستاسو له ساعت سره بدلېږي، د لمانځه له وختونو سره د لمر لاره او قبله پکې ده. لاندې یې راتلونکی لمونځ د وخت له پای او سرچینې سره، د نن قدسي حدیث، او د ورځې متنونه.",
+    "هر څه د کور پاڼې څخه یو لمس لرې دي."
+   ],
+   "ramadan": [
+    "رمضان په یوه پاڼه کې",
+    "تر روژه ماتي پاتې وخت، د روژه ماتي پر مهال ویل کېدونکي الفاظ له حوالې سره، د ټولې میاشتې د لمانځه وختونه، او یو ختم چې پاڼې یې د میاشتې پر پاتې ورځو وېشل کېږي. «د پېشمني الارم» د سهار له اذان دومره مخکې غږېږي څومره چې تاسو یې وټاکئ، او تر هغه بند وي چې تاسو یې چالان کړئ.",
+    "په لومړي نظر پوهېږئ چې روژه ماتي ته څومره وخت پاتې دی."
+   ],
+   "muezzins": [
+    "اذان په هغه غږ چې تاسو یې غوره کوئ",
+    "{muezzins} مؤذنان: دوحه، او د مسجد الحرام او مسجد النبوي مؤذنان. هر لمونځ خپل غږ لري، بشپړ اذان یا یې پیل، او په سهار کې «الصلاة خير من النوم».",
+    "د غوره کولو مخکې هر مؤذن واورئ."
+   ],
+   "adhkar": [
+    "اذکار",
+    "د سهار او ماښام اذکار د متن، درجې او سرچینې سره، او د هر حالت ذکر. د هر یوه لاندې یې تلفظ او ستاسو په ژبه مانا.",
+    "الله په ثابتو اذکارو یاد کړئ، او چې څه وایئ پوه یې شئ."
+   ],
+   "library": [
+    "کتابتون",
+    "{books} کتابونه چې اپ ترې نقل کوي، هر یو د سرلیک، لیکوال او لینک سره؛ چې متن یې زموږ سره دی په اپ کې پرانیستل کېږي.",
+    "تاسو پوهېږئ چې هر متن له کومه راغلی."
+   ],
+   "widgets": [
+    "ستاسو په پرده ویجټونه",
+    "راتلونکی لمونځ، د نن وختونه، نېټه، د ورځې آیت، د ورځې حدیث، تسبیح او اذکار. په آیفون کې سربېره: د لمر لار، د روژې په ورځو کې روژه ماتی او د ورځې قدسي حدیث، او ځینې ویجټونه د قلف په پاڼه او ساعت کې هم ښکاري.",
+    "ستاسو ورځ د کور په پرده، پرته له دې چې اپ پرانیزئ."
+   ],
+   "look": [
+    "{look}",
+    "د کور پاڼې لپاره یوه بڼه وټاکئ، یا «{builder}»: برخې یې ترتیب کړئ او چې نه یې غواړئ پټې یې کړئ.",
+    "ستاسو پاڼه، لکه څنګه چې یې خوښوئ."
+   ],
+   "calendar": [
+    "کلیز او ستاسو ورځ",
+    "د ام القرى کلیز د هغو ورځو سره چې روژه پکې مستحبه ده او مخکې یې د دلیل سره یادونه، او ستاسو پنځه لمونځونه، د حفظ پلان او ختم، یوازې ستاسو په تلیفون.",
+    "د فضیلت ورځې له لاسه نه ورکوئ، او عبادت مو پرته له فشار منظم وي."
+   ],
+   "end": [
+    "خپله ورځ له «مسلم» سره پیل کړئ",
+    "دا یو لنډ سفر و. په اپ کې نور هم شته: تسبیح، قبله، نږدې جوماتونه او د عقیدې کتابونه، ټول په {langs} ژبو.",
+    "وړیا، بې اعلانه، بې حسابه."
+   ]
+  },
+  "listen_h": "اذان واورئ",
+  "listen_p": "په اپ کې د اذان غږونه: {muezzins} مؤذنان، هر یو د اذان له پیل سره، او په سهار کې «الصلاة خير من النوم». د لنډې برخې اورېدو لپاره کېکاږئ.",
+  "listen_credit": "د دوحې ثبت په عامه ملکیت کې دی؛ د حرمینو د مؤذنانو ثبتونه په اجازه کارول شوي.",
+  "view_open": "کارت په بشپړه پرده وګورئ",
+  "view_close": "بندول",
+  "view_prev": "مخکینی",
+  "web_ad_not": "یوازې په نصب شوي اپ کې: د مؤذنانو په غږ اذان، د اذکارو او روژې یادونې، او ویجټونه.",
+  "play_small": "ترلاسه یې کړئ له"
+ },
+ "uz": {
+  "feats": {
+   "muezzins": [
+    "Муаззинлар",
+    "{muezzins} овоз, бомдодда эса «⁨الصلاة خير من النوم⁩»"
+   ],
+   "meaning": [
+    "Талаффуз ва маъно",
+    "Ҳар бир зикр остида, ўз тилингизда"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "Ҳар куни битта қудсий ҳадис, даражаси ва манбаи билан"
+   ],
+   "library": [
+    "Кутубхона",
+    "Илова иқтибос келтирадиган {books} та китоб"
+   ],
+   "widgets": [
+    "Виджетлар",
+    "Навбатдаги намоз, зикрлар, кун ояти"
+   ],
+   "look": [
+    "{look}",
+    "Бош саҳифа кўринишини танланг ёки «{builder}»"
+   ],
+   "times": [
+    "Азон ва вақтлар",
+    "Ҳар бир вақт, қачон тугаши ва манбаи"
+   ]
+  },
+  "steps": {
+   "home": [
+    "Кунингиз бир саҳифада",
+    "Меҳробдаги осмон соатингизга эргашади: намоз вақтлари орқали қуёш йўли ва қибла. Остида кейинги намоз вақтининг тугаши ва манбаи билан, бугунги қудсий ҳадис ва кун матнлари.",
+    "Ҳаммаси бош саҳифадан бир босиш узоқликда."
+   ],
+   "ramadan": [
+    "Рамазон бир саҳифада",
+    "Ифторгача қолган вақт, ифторда айтиладиган сўзлар манбаси билан, бутун ойнинг намоз вақтлари ва саҳифалари ойнинг қолган кунларига тақсимланадиган хатм. «Саҳарлик будильниги» бомдод азонидан ўзингиз танлаган вақт олдин жиринглайди ва сиз ёқмагунингизча ўчиқ туради.",
+    "Ифторгача қанча қолганини бир қарашда биласиз."
+   ],
+   "muezzins": [
+    "Азон сиз танлаган овозда",
+    "{muezzins} муаззин: Доҳа ҳамда Масжидул Ҳаром ва Масжиди Набавий муаззинлари. Ҳар намознинг ўз овози, тўлиқ азон ёки унинг боши, бомдодда эса «⁨الصلاة خير من النوم⁩».",
+    "Танлашдан олдин ҳар бир муаззинни тингланг."
+   ],
+   "adhkar": [
+    "Зикрлар",
+    "Эрталабки ва кечки зикрлар матни, даражаси ва манбаи билан, ҳар ҳолат учун зикр. Ҳар бирининг остида талаффузи ва ўз тилингиздаги маъноси.",
+    "Аллоҳни собит бўлган билан зикр қилинг ва айтаётганингизни тушунинг."
+   ],
+   "library": [
+    "Кутубхона",
+    "Илова иқтибос келтирадиган {books} та китоб, ҳар бири номи, муаллифи ва ҳаволаси билан; матни бизда борлари илованинг ўзида очилади.",
+    "Ҳар бир матн қаердан келганини биласиз."
+   ],
+   "widgets": [
+    "Экранингизда виджетлар",
+    "Навбатдаги намоз, Бугунги вақтлар, Сана, Кун ояти, Кун ҳадиси, Тасбеҳ ва Зикрлар. iPhone’да яна: Қуёш йўли, рўза кунларида Ифтор ва Кун қудсий ҳадиси; айрим виджетлар қулф экрани ва соатда ҳам кўринади.",
+    "Иловани очмасдан кунингиз бош экранда."
+   ],
+   "look": [
+    "{look}",
+    "Бош саҳифангиз учун кўриниш танланг ёки «{builder}»: бўлимларини тартибланг ва кераксизини яширинг.",
+    "Саҳифангиз, ўзингиз хоҳлагандек."
+   ],
+   "calendar": [
+    "Тақвим ва кунингиз",
+    "Рўза тутиш мустаҳаб бўлган кунлар ва улардан олдин далили билан эслатма бор Уммул Қуро тақвими, ҳамда беш вақт намозингиз, ҳифз режангиз ва хатмингиз, фақат телефонингизда.",
+    "Фазилатли кунларни ўтказиб юборманг, ибодатингиз босимсиз ва мунтазам бўлсин."
+   ],
+   "end": [
+    "Кунингизни «Muslim» билан бошланг",
+    "Бу қисқа танишув эди. Иловада бундан ҳам кўпи бор: тасбеҳ, қибла, яқин масжидлар ва ақида китоблари, барчаси {langs} тилда.",
+    "Бепул, рекламасиз, аккаунтсиз."
+   ]
+  },
+  "listen_h": "Азонни тингланг",
+  "listen_p": "Иловадаги азон овозлари: {muezzins} муаззин, ҳар бирида азон боши, бомдодда эса «⁨الصلاة خير من النوم⁩». Қисқа парчани эшитиш учун босинг.",
+  "listen_credit": "Доҳа ёзуви жамоат мулки; Ҳарамайн муаззинларининг ёзувлари рухсат билан фойдаланилади.",
+  "view_open": "Картани тўлиқ экранда кўриш",
+  "view_close": "Ёпиш",
+  "view_prev": "Олдинги",
+  "web_ad_not": "Фақат ўрнатилган иловада: муаззинлар овозида азон, зикр ва рўза эслатмалари ҳамда виджетлар.",
+  "play_small": "Юклаб олинг"
+ },
+ "bs": {
+  "feats": {
+   "muezzins": [
+    "Mujezini",
+    "{muezzins} glasova, a na sabahu „⁨الصلاة خير من النوم⁩“"
+   ],
+   "meaning": [
+    "Izgovor i značenje",
+    "Ispod svakog zikra, na tvom jeziku"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "Svaki dan jedan hadis kudsi, s ocjenom i izvorom"
+   ],
+   "library": [
+    "Biblioteka",
+    "{books} knjiga koje aplikacija citira"
+   ],
+   "widgets": [
+    "Widgeti",
+    "Sljedeći namaz, zikrovi, ajet dana"
+   ],
+   "look": [
+    "{look}",
+    "Odaberi izgled početne stranice ili „{builder}“"
+   ],
+   "times": [
+    "Ezan i vremena",
+    "Svako vrijeme, kad ističe i njegov izvor"
+   ]
+  },
+  "steps": {
+   "home": [
+    "Tvoj dan na jednoj stranici",
+    "Nebo u mihrabu prati tvoj sat, s putem sunca kroz namaska vremena i kiblom. Ispod je sljedeći namaz s krajem njegovog vremena i izvorom, hadis kudsi dana i tekstovi tvog dana.",
+    "Sve je na jedan dodir od početne."
+   ],
+   "ramadan": [
+    "Ramazan na jednoj stranici",
+    "Vrijeme preostalo do iftara, ono što se govori pri iftaru, s izvorom, namaska vremena za cijeli mjesec i hatma čije su stranice raspoređene na preostale dane mjeseca. „Alarm za sehur“ zvoni prije sabahskog ezana, onoliko ranije koliko odabereš, i isključen je dok ga ne uključiš.",
+    "Na prvi pogled znaš koliko je ostalo do iftara."
+   ],
+   "muezzins": [
+    "Ezan glasom koji odabereš",
+    "{muezzins} mujezina: Doha te mujezini Harem-šerifa i Poslanikove džamije. Svaki namaz svoj zvuk, cijeli ezan ili njegov početak, a na sabahu „⁨الصلاة خير من النوم⁩“.",
+    "Poslušaj svakog mujezina prije nego odabereš."
+   ],
+   "adhkar": [
+    "Zikrovi",
+    "Jutarnji i večernji zikrovi s tekstom, ocjenom i izvorom, i zikr za svaku priliku. Ispod svakog njegov izgovor i značenje na tvom jeziku.",
+    "Spominji Allaha onim što je vjerodostojno i razumij šta izgovaraš."
+   ],
+   "library": [
+    "Biblioteka",
+    "{books} knjiga koje aplikacija citira, svaka s naslovom, autorom i linkom; one čiji tekst imamo otvaraju se u aplikaciji.",
+    "Znaš odakle je svaki tekst."
+   ],
+   "widgets": [
+    "Widgeti na tvom ekranu",
+    "Sljedeći namaz, Današnja vremena, Datum, Ajet dana, Hadis dana, Tespih i Zikrovi. Na iPhoneu još: Putanja sunca, Iftar u danima posta i Hadis kudsi dana, a neki se widgeti prikazuju i na zaključanom ekranu i satu.",
+    "Tvoj dan na početnom ekranu, bez otvaranja aplikacije."
+   ],
+   "look": [
+    "{look}",
+    "Odaberi izgled svoje početne ili „{builder}“: poredaj njene dijelove i sakrij ono što ti ne treba.",
+    "Tvoja stranica, kako je voliš."
+   ],
+   "calendar": [
+    "Kalendar i tvoj dan",
+    "Ummul-Kura kalendar s danima u kojima je preporučen post i podsjetnikom prije njih s dokazom, te tvojih pet namaza, plan hifza i hatma, samo na tvom telefonu.",
+    "Ne propuštaj odabrane dane i budi ustrajan bez pritiska."
+   ],
+   "end": [
+    "Započni dan s „Muslim“",
+    "Ovo je bio kratki obilazak. Aplikacija ima više: tespih, kiblu, obližnje džamije i knjige akaida, sve na {langs} jezika.",
+    "Besplatno, bez reklama, bez računa."
+   ]
+  },
+  "listen_h": "Poslušaj ezan",
+  "listen_p": "Glasovi ezana u aplikaciji: {muezzins} mujezina, svaki s početkom ezana, a na sabahu „⁨الصلاة خير من النوم⁩“. Dodirni da čuješ kratki isječak.",
+  "listen_credit": "Snimak iz Dohe je u javnom vlasništvu; snimci mujezina dviju Časnih džamija koriste se uz dozvolu.",
+  "view_open": "Pogledaj karticu preko cijelog ekrana",
+  "view_close": "Zatvori",
+  "view_prev": "Prethodna",
+  "web_ad_not": "Samo u instaliranoj aplikaciji: ezan glasovima mujezina, podsjetnici za zikrove i post te widgeti.",
+  "play_small": "Preuzmi na"
+ },
+ "so": {
+  "feats": {
+   "muezzins": [
+    "Mu’addinnada",
+    "{muezzins} cod, Subaxdana “⁨الصلاة خير من النوم⁩”"
+   ],
+   "meaning": [
+    "Ku-dhawaaqa iyo macnaha",
+    "Dhikri kasta hoostiisa, luqaddaada"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "Xadiis qudsi maalin kasta, darajadiisa iyo ishiisa"
+   ],
+   "library": [
+    "Maktabadda",
+    "{books} buug oo app-ku ka soo xigtay"
+   ],
+   "widgets": [
+    "Widget-yada",
+    "Salaadda xigta, adkaarta, aayadda maalinta"
+   ],
+   "look": [
+    "{look}",
+    "Dooro muuqaalka bogga hore, ama “{builder}”"
+   ],
+   "times": [
+    "Aadaanka iyo waqtiyada",
+    "Waqti kasta, goorta uu dhammaado iyo ishiisa"
+   ]
+  },
+  "steps": {
+   "home": [
+    "Maalintaada hal bog",
+    "Cirka mixraabka wuxuu raacaa saacaddaada, socodka qorraxda ee waqtiyada salaadda iyo qiblada. Hoostiisa salaadda xigta oo leh dhammaadka waqtigeeda iyo isheeda, xadiiska qudsiga ah ee maanta, iyo qoraallada maalinta.",
+    "Wax walba hal taabasho ayay u jiraan bogga hore."
+   ],
+   "ramadan": [
+    "Ramadaan hal bog",
+    "Waqtiga ka haray afurka, waxa la yiraahdo marka la afurayo oo leh tixraaciisa, waqtiyada salaadda ee bisha oo dhan, iyo khatmo bogaggeeda loo qaybiyay maalmaha bisha ka haray. “Saacadda kicinta suxuurka” waxay dhawaaqdaa ka hor aadaanka Fajarka, inta aad doorato, wayna damsan tahay ilaa aad shido.",
+    "Hal jalleec baad ku ogaanaysaa inta ka hartay afurka."
+   ],
+   "muezzins": [
+    "Aadaanka codka aad doorato",
+    "{muezzins} mu’addin: Doha, iyo mu’addinnada Masjidka Xurmada leh iyo Masjidka Nabiga. Salaad kasta codkeeda, aadaanka oo dhan ama bilowgiisa, Subaxdana “⁨الصلاة خير من النوم⁩”.",
+    "Dhegeyso mu’addin kasta intaadan dooran."
+   ],
+   "adhkar": [
+    "Adkaarta",
+    "Adkaarta subaxa iyo fiidka oo leh qoraalkooda, darajadooda iyo ishooda, iyo dhikri xaalad kasta. Mid kasta hoostiisa ku-dhawaaqiisa iyo macnihiisa luqaddaada.",
+    "Alle ku xus waxa sugan, oo fahan waxaad leedahay."
+   ],
+   "library": [
+    "Maktabadda",
+    "{books} buug oo app-ku ka soo xigtay, mid kasta cinwaankiisa, qoraagiisa iyo xiriirkiisa; kuwa qoraalkoodu na hayo app-ka gudihiisa ayay ka furmaan.",
+    "Waad ogtahay meesha qoraal kasta ka yimid."
+   ],
+   "widgets": [
+    "Widget-yo shaashaddaada",
+    "Salaadda xigta, Waqtiyada maanta, Taariikhda, Aayadda maalinta, Xadiiska maalinta, Tasbiix iyo Adkaarta. iPhone-ka sidoo kale: Jidka qorraxda, Afurka maalmaha soonka iyo Xadiiska Qudsiga ee maalinta, qaar ka mid ah widget-yaduna waxay ka muuqdaan shaashadda quful iyo saacadda.",
+    "Maalintaada shaashadda hore adigoon furin app-ka."
+   ],
+   "look": [
+    "{look}",
+    "Dooro muuqaal bogga hore, ama “{builder}”: habee qaybihiisa oo qari waxaadan u baahnayn.",
+    "Boggaaga, sidaad jeceshahay."
+   ],
+   "calendar": [
+    "Kalandarka iyo maalintaada",
+    "Kalandarka Ummul Qura oo leh maalmaha la jecel yahay soonkooda iyo xusuusin ka hor iyadoo daliil leh, iyo shanta salaadood, qorshaha xifdiga iyo khatmigaaga, taleefankaaga oo keliya.",
+    "Ha seegin maalmaha fadliga leh, cibaadadaaduna ha joogto cadaadis la’aan."
+   ],
+   "end": [
+    "Maalintaada ku bilow “Muslim”",
+    "Tani waxay ahayd socdaal gaaban. App-ka wax badan ayaa ku jira: tasbiix, qibla, masaajidda u dhow iyo kutubta caqiidada, dhammaan {langs} luqadood.",
+    "Bilaash, xayeysiis la’aan, akoon la’aan."
+   ]
+  },
+  "listen_h": "Dhegeyso aadaanka",
+  "listen_p": "Codadka aadaanka ee app-ka: {muezzins} mu’addin, mid kasta bilowga aadaanka, Subaxdana “⁨الصلاة خير من النوم⁩”. Taabo si aad u maqasho qayb gaaban.",
+  "listen_credit": "Duubista Doha waa hanti guud; duubista mu’addinnada Labada Masjid ee Barakaysan waxaa loo isticmaalay ogolaansho.",
+  "view_open": "Kaarka ku arag shaashad buuxda",
+  "view_close": "Xir",
+  "view_prev": "Hore",
+  "web_ad_not": "App-ka la rakibay oo keliya: aadaanka codadka mu’addinnada, xusuusinta adkaarta iyo soonka, iyo widget-yada.",
+  "play_small": "Kala soo deg"
+ },
+ "am": {
+  "feats": {
+   "muezzins": [
+    "ሙአዚኖች",
+    "{muezzins} ድምፆች፣ በፈጅርም “⁨الصلاة خير من النوم⁩”"
+   ],
+   "meaning": [
+    "አነባበብና ትርጉም",
+    "ከእያንዳንዱ ዚክር ስር፣ በቋንቋዎ"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "በየቀኑ አንድ ሐዲሰ ቁድሲ፣ ከደረጃውና ምንጩ ጋር"
+   ],
+   "library": [
+    "ቤተ መጻሕፍት",
+    "መተግበሪያው የሚጠቅሳቸው {books} መጻሕፍት"
+   ],
+   "widgets": [
+    "ዊጀቶች",
+    "የሚቀጥለው ሶላት፣ አዝካር፣ የዕለቱ አንቀጽ"
+   ],
+   "look": [
+    "{look}",
+    "የመነሻ ገጽዎን ገጽታ ይምረጡ፣ ወይም “{builder}”"
+   ],
+   "times": [
+    "አዛንና ሰዓታት",
+    "እያንዳንዱ ሰዓት፣ መቼ እንደሚያልቅና ምንጩ"
+   ]
+  },
+  "steps": {
+   "home": [
+    "ቀንዎ በአንድ ገጽ",
+    "ሰማይ በሚሕራብ ውስጥ ሰዓትዎን ይከተላል፤ የፀሐይ ጉዞ በሶላት ሰዓታት በኩልና ቂብላ አለበት። ከስሩ ቀጣዩ ሶላት የሰዓቱ ማብቂያና ምንጩ፣ የዛሬው ሐዲሰ ቁድሲ፣ የቀኑ ጽሑፎችም።",
+    "ሁሉም ነገር ከመነሻ ገጹ አንድ ንክኪ ርቀት ላይ ነው።"
+   ],
+   "ramadan": [
+    "ረመዳን በአንድ ገጽ",
+    "እስከ ኢፍጣር የቀረው ጊዜ፣ በኢፍጣር ጊዜ የሚባለው ከነምንጩ፣ የወሩ ሙሉ የሶላት ሰዓታት፣ እና ገጾቹ በወሩ ቀሪ ቀናት የሚከፋፈሉ ኸትም። «የሱሑር ማንቂያ» ከፈጅር አዛን በፊት እርስዎ በሚመርጡት ያህል ቀድሞ ይደውላል፤ እርስዎ እስኪያበሩት ድረስም ጠፍቶ ይቆያል።",
+    "እስከ ኢፍጣር ምን ያህል እንደቀረ በመጀመሪያ እይታ ያውቃሉ።"
+   ],
+   "muezzins": [
+    "አዛን በመረጡት ድምፅ",
+    "{muezzins} ሙአዚኖች፦ ዶሐ፣ እንዲሁም የመስጂደል ሐራምና የነቢዩ መስጂድ ሙአዚኖች። ለእያንዳንዱ ሶላት የራሱ ድምፅ፣ ሙሉ አዛን ወይም መጀመሪያው፣ በፈጅርም “⁨الصلاة خير من النوم⁩”።",
+    "ከመምረጥዎ በፊት እያንዳንዱን ሙአዚን ያዳምጡ።"
+   ],
+   "adhkar": [
+    "አዝካር",
+    "የጠዋትና የማታ አዝካሮች ከጽሑፋቸው፣ ከደረጃቸውና ከምንጫቸው ጋር፣ ለእያንዳንዱ ሁኔታ ዚክር። ከእያንዳንዱ ስር አነባበቡና በቋንቋዎ ትርጉሙ።",
+    "አላህን በተረጋገጠው ያውሱ፣ የሚሉትንም ይረዱ።"
+   ],
+   "library": [
+    "ቤተ መጻሕፍት",
+    "መተግበሪያው የሚጠቅሳቸው {books} መጻሕፍት፣ እያንዳንዱ ከርዕሱ፣ ከደራሲውና ከአገናኙ ጋር፤ ጽሑፋቸው ያለን በመተግበሪያው ውስጥ ይከፈታሉ።",
+    "እያንዳንዱ ጽሑፍ ከየት እንደመጣ ያውቃሉ።"
+   ],
+   "widgets": [
+    "በማያዎ ላይ ዊጀቶች",
+    "የሚቀጥለው ሶላት፣ የዛሬ ሰዓታት፣ ቀን፣ የዕለቱ አንቀጽ፣ የዕለቱ ሐዲሥ፣ ተስቢሕና አዝካር። በአይፎን ላይ ደግሞ፦ የፀሐይ መንገድ፣ በጾም ቀናት ኢፍጣርና የዕለቱ ቁድሲ ሐዲሥ፤ አንዳንድ ዊጀቶች በመቆለፊያ ማያና በሰዓትም ይታያሉ።",
+    "መተግበሪያውን ሳይከፍቱ ቀንዎ በመነሻ ማያ ላይ።"
+   ],
+   "look": [
+    "{look}",
+    "ለመነሻ ገጽዎ ገጽታ ይምረጡ፣ ወይም “{builder}”፦ ክፍሎቹን ያደራጁ፣ የማያስፈልግዎትን ይደብቁ።",
+    "ገጽዎ፣ እንደወደዱት።"
+   ],
+   "calendar": [
+    "የቀን መቁጠሪያና ቀንዎ",
+    "መጾም የሚወደድባቸው ቀናት ያሉበትና ከነሱ በፊት በማስረጃ የሚያስታውስ የኡሙል ቁራ የቀን መቁጠሪያ፣ እንዲሁም አምስቱ ሶላቶችዎ፣ የሒፍዝ ዕቅድዎና ኸትምዎ፣ በስልክዎ ላይ ብቻ።",
+    "የትሩፋት ቀናት አያመልጡዎትም፣ ዒባዳዎም ያለ ጫና ቀጣይ ይሆናል።"
+   ],
+   "end": [
+    "ቀንዎን በ“Muslim” ይጀምሩ",
+    "ይህ አጭር ጉብኝት ነበር። መተግበሪያው ተጨማሪ አለው፦ ተስቢሕ፣ ቂብላ፣ በአቅራቢያ ያሉ መስጂዶችና የዐቂዳ መጻሕፍት፣ ሁሉም በ{langs} ቋንቋዎች።",
+    "ነፃ፣ ያለ ማስታወቂያ፣ ያለ መለያ።"
+   ]
+  },
+  "listen_h": "አዛኑን ያዳምጡ",
+  "listen_p": "በመተግበሪያው ያሉ የአዛን ድምፆች፦ {muezzins} ሙአዚኖች፣ እያንዳንዱ የአዛን መጀመሪያ፣ በፈጅርም “⁨الصلاة خير من النوم⁩”። አጭር ክፍል ለመስማት ይንኩ።",
+  "listen_credit": "የዶሐ ቅጂ የሕዝብ ንብረት ነው፤ የሁለቱ ቅዱስ መስጂዶች ሙአዚኖች ቅጂዎች በፈቃድ ጥቅም ላይ ውለዋል።",
+  "view_open": "ካርዱን በሙሉ ማያ ይመልከቱ",
+  "view_close": "ዝጋ",
+  "view_prev": "ቀዳሚ",
+  "web_ad_not": "በተጫነው መተግበሪያ ብቻ፦ በሙአዚኖች ድምፅ አዛን፣ የአዝካርና የጾም ማስታወሻዎች፣ እና ዊጀቶች።",
+  "play_small": "ያውርዱ ከ"
+ },
+ "yo": {
+  "feats": {
+   "muezzins": [
+    "Àwọn ládhaani",
+    "Ohùn {muezzins}, àti ní Àfẹ̀mọ́jú “⁨الصلاة خير من النوم⁩”"
+   ],
+   "meaning": [
+    "Ìpè ọ̀rọ̀ àti ìtumọ̀",
+    "Lábẹ́ gbogbo iranti, ní èdè rẹ"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "Hadith qudsi kan lójoojúmọ́, pẹ̀lú ipò àti orísun rẹ̀"
+   ],
+   "library": [
+    "Ilé-ìkàwé",
+    "Àwọn ìwé {books} tí áàpù ń fà ọ̀rọ̀ yọ láti inú wọn"
+   ],
+   "widgets": [
+    "Àwọn widget",
+    "Irun to kan, awọn iranti, aaya ti oni"
+   ],
+   "look": [
+    "{look}",
+    "Yan ìrísí ojú-ìwé ilé rẹ, tàbí “{builder}”"
+   ],
+   "times": [
+    "Ìpè irun àti àkókò",
+    "Àkókò kọ̀ọ̀kan, ìgbà tí ó parí, àti orísun rẹ̀"
+   ]
+  },
+  "steps": {
+   "home": [
+    "Ọjọ́ rẹ ní ojú-ìwé kan",
+    "Ojú ọ̀run nínú mihrab ń tẹ̀lé wákàtí rẹ, pẹ̀lú ipa ọ̀nà oòrùn láàrin àwọn àkókò irun àti qibla. Lábẹ́ rẹ̀, irun tó kàn pẹ̀lú ìparí àkókò rẹ̀ àti orísun rẹ̀, hadith qudsi ti òní, àti àwọn ọ̀rọ̀ ọjọ́ rẹ.",
+    "Gbogbo nǹkan jẹ́ ìfọwọ́kàn kan sí ojú-ìwé ilé."
+   ],
+   "ramadan": [
+    "Ramadan lórí ojú-ewé kan",
+    "Àkókò tó kù kí a ṣínu, ohun tí a máa ń sọ nígbà ìṣínu pẹ̀lú ìtọ́kasí rẹ̀, àwọn àkókò irun gbogbo oṣù náà, àti khatmah tí a pín àwọn ojú-ewé rẹ̀ sí àwọn ọjọ́ tó kù nínú oṣù. “Aago itaniji saari” máa ń dún ṣíwájú ìpè irun Alfajr, ní ìwọ̀n àkókò tí o bá yàn, ó sì wà ní pípa títí tí o fi máa tàn án.",
+    "Ní ìwò àkọ́kọ́, o máa mọ bí àkókò ìṣínu ṣe kù tó."
+   ],
+   "muezzins": [
+    "Ìpè irun pẹ̀lú ohùn tí o yàn",
+    "Ládhaani {muezzins}: Doha, àti àwọn ládhaani Mọ́sálááșí Mímọ́ àti Mọ́sálááșí Ànọ́bì. Irun kọ̀ọ̀kan ní ohùn tirẹ̀, ìpè irun pípé tàbí ìbẹ̀rẹ̀ rẹ̀, àti ní Àfẹ̀mọ́jú “⁨الصلاة خير من النوم⁩”.",
+    "Gbọ́ ládhaani kọ̀ọ̀kan kí o tó yàn."
+   ],
+   "adhkar": [
+    "Àwọn iranti",
+    "Àwọn iranti àárọ̀ àti ìrọ̀lẹ́ pẹ̀lú ọ̀rọ̀ wọn, ipò wọn àti orísun wọn, àti iranti fún gbogbo ipò. Lábẹ́ ọ̀kọ̀ọ̀kan, ìpè rẹ̀ àti ìtumọ̀ rẹ̀ ní èdè rẹ.",
+    "Rántí Allāh pẹ̀lú ohun tí ó fìdí múlẹ̀, kí o sì lóye ohun tí o ń sọ."
+   ],
+   "library": [
+    "Ilé-ìkàwé",
+    "Àwọn ìwé {books} tí áàpù ń fà ọ̀rọ̀ yọ láti inú wọn, ọ̀kọ̀ọ̀kan pẹ̀lú àkọlé, òǹkọ̀wé àti ìjápọ̀ rẹ̀; àwọn tí a ní ọ̀rọ̀ wọn ń ṣí nínú áàpù.",
+    "O mọ ibi tí gbogbo ọ̀rọ̀ ti wá."
+   ],
+   "widgets": [
+    "Àwọn widget lórí ojú-ìbojú rẹ",
+    "Irun to kan, Awọn akoko oni, Ọjọ, Aaya ti oni, Hadiisi ti oni, Tasbiih àti Awọn iranti. Lórí iPhone bákan náà: Ọ̀nà òòrùn, Ìṣínu ní àwọn ọjọ́ ààwẹ̀ àti Hadiisi Qudsi ti oni, àwọn widget kan sì tún máa ń hàn lórí ojú-ìbojú títìpa àti aago ọwọ́.",
+    "Ọjọ́ rẹ lórí ojú-ìbojú ilé láìṣí áàpù."
+   ],
+   "look": [
+    "{look}",
+    "Yan ìrísí kan fún ojú-ìwé ilé rẹ, tàbí “{builder}”: to àwọn apá rẹ̀ kí o sì fi ohun tí o kò nílò pamọ́.",
+    "Ojú-ìwé rẹ, bí o ṣe fẹ́."
+   ],
+   "calendar": [
+    "Kàlẹ́ńdà àti ọjọ́ rẹ",
+    "Kàlẹ́ńdà Umm al-Qura pẹ̀lú àwọn ọjọ́ tí a fẹ́ràn ààwẹ̀ àti ìránnilétí ṣáájú wọn pẹ̀lú ẹ̀rí, àti irun márùn-ún rẹ, ètò ìhá rẹ àti khatma rẹ, lórí fóònù rẹ nìkan.",
+    "O kò ní pàdánù àwọn ọjọ́ ọlá, ìjọsìn rẹ á sì dúró láìsí ìfúnpá."
+   ],
+   "end": [
+    "Bẹ̀rẹ̀ ọjọ́ rẹ pẹ̀lú “Muslim”",
+    "Ìrìn-àjò kúkúrú ni èyí. Áàpù ní púpọ̀ sí i: tasbih, qibla, àwọn mọ́sálááșí nítòsí àti àwọn ìwé àdìsọ́kàn, gbogbo rẹ̀ ní èdè {langs}.",
+    "Ọ̀fẹ́, kò sí ìpolówó, kò sí àkọọ́lẹ̀."
+   ]
+  },
+  "listen_h": "Gbọ́ ìpè irun",
+  "listen_p": "Àwọn ohùn ìpè irun nínú áàpù: ládhaani {muezzins}, ọ̀kọ̀ọ̀kan pẹ̀lú ìbẹ̀rẹ̀ ìpè irun, àti ní Àfẹ̀mọ́jú “⁨الصلاة خير من النوم⁩”. Tẹ̀ láti gbọ́ apá kúkúrú kan.",
+  "listen_credit": "Gbígbàsílẹ̀ Doha wà ní àgbègbè gbogbo ènìyàn; àwọn gbígbàsílẹ̀ ládhaani Mọ́sálááșí Mímọ́ Méjèèjì ni a lò pẹ̀lú ìyọ̀ǹda.",
+  "view_open": "Wo káàdì ní ojú-ìbojú kíkún",
+  "view_close": "Pa á dé",
+  "view_prev": "Ti tẹ́lẹ̀",
+  "web_ad_not": "Nínú áàpù tí a fi sórí ẹ̀rọ nìkan: ìpè irun pẹ̀lú ohùn àwọn ládhaani, ìránnilétí iranti àti ààwẹ̀, àti àwọn widget.",
+  "play_small": "Gbà á lórí"
+ },
+ "tl": {
+  "feats": {
+   "muezzins": [
+    "Ang mga muezzin",
+    "{muezzins} tinig, at sa Fajr “⁨الصلاة خير من النوم⁩”"
+   ],
+   "meaning": [
+    "Bigkas at kahulugan",
+    "Sa ilalim ng bawat dhikr, sa iyong wika"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "Isang hadith qudsi araw-araw, may grado at pinagmulan"
+   ],
+   "library": [
+    "Ang aklatan",
+    "{books} aklat na sinisipi ng app"
+   ],
+   "widgets": [
+    "Mga widget",
+    "Susunod na ṣalāh, adhkār, talata ng araw"
+   ],
+   "look": [
+    "{look}",
+    "Piliin ang anyo ng iyong home, o “{builder}”"
+   ],
+   "times": [
+    "Adhān at mga oras",
+    "Bawat oras, kung kailan natatapos, at ang pinagmulan nito"
+   ]
+  },
+  "steps": {
+   "home": [
+    "Ang araw mo sa iisang pahina",
+    "Ang langit sa mihrab ay sumusunod sa iyong oras, kasama ang landas ng araw sa mga oras ng ṣalāh at ang qiblah. Sa ilalim nito, ang susunod na ṣalāh kasama ang pagtatapos ng oras nito at pinagmulan, ang hadith qudsi ngayong araw, at ang mga teksto ng araw mo.",
+    "Lahat ay isang pindot lang mula sa home."
+   ],
+   "ramadan": [
+    "Ang Ramaḍān sa iisang pahina",
+    "Ang oras na natitira hanggang ifṭār, ang sinasabi sa ifṭār kasama ang sanggunian nito, ang mga oras ng ṣalāh sa buong buwan, at isang khatmah na hinati ang mga pahina sa natitirang mga araw ng buwan. Ang “Alarma sa suhoor” ay tumutunog bago ang adhān ng Fajr, kasing-aga ng pipiliin mo, at nakapatay hanggang buksan mo.",
+    "Sa unang tingin, alam mo kung gaano pa katagal bago ang ifṭār."
+   ],
+   "muezzins": [
+    "Ang adhān sa tinig na pipiliin mo",
+    "{muezzins} muezzin: Doha, at ang mga muezzin ng al-Masjid al-Ḥarām at ng Masjid ng Propeta. Bawat ṣalāh may sariling tunog, buong adhān o ang simula nito, at sa Fajr “⁨الصلاة خير من النوم⁩”.",
+    "Pakinggan ang bawat muezzin bago pumili."
+   ],
+   "adhkar": [
+    "Adhkār",
+    "Ang adhkār ng umaga at gabi kasama ang teksto, grado at pinagmulan, at isang dhikr para sa bawat sandali. Sa ilalim ng bawat isa, ang bigkas nito at kahulugan sa iyong wika.",
+    "Alalahanin si Allāh sa tunay, at unawain ang iyong sinasabi."
+   ],
+   "library": [
+    "Ang aklatan",
+    "{books} aklat na sinisipi ng app, bawat isa may pamagat, may-akda at link; ang mga hawak namin ang teksto ay bumubukas sa loob ng app.",
+    "Alam mo kung saan nagmula ang bawat teksto."
+   ],
+   "widgets": [
+    "Mga widget sa iyong screen",
+    "Susunod na ṣalāh, Mga oras ngayong araw, Petsa, Talata ng araw, Ḥadīth ng araw, Tasbīḥ at Adhkār. Sa iPhone mayroon ding: Landas ng araw sa langit, Ifṭār sa mga araw ng pag-aayuno at Ḥadīth Qudsī ng araw, at ang ilang widget ay nasa Lock Screen at sa relo rin.",
+    "Ang araw mo sa Home Screen nang hindi binubuksan ang app."
+   ],
+   "look": [
+    "{look}",
+    "Pumili ng anyo para sa iyong home, o “{builder}”: ayusin ang mga bahagi nito at itago ang hindi mo kailangan.",
+    "Ang pahina mo, ayon sa gusto mo."
+   ],
+   "calendar": [
+    "Kalendaryo at ang araw mo",
+    "Ang kalendaryong Umm al-Qura na may mga araw na mainam mag-ayuno at paalala bago ang mga ito kasama ang patunay, at ang iyong limang ṣalāh, plano sa ḥifẓ at khatm, nasa iyong telepono lamang.",
+    "Hindi mo makaliligtaan ang mga dakilang araw, at tuloy-tuloy ang pagsamba nang walang presyon."
+   ],
+   "end": [
+    "Simulan ang araw mo sa “Muslim”",
+    "Maikling paglilibot lang ito. Marami pa sa app: tasbīḥ, qiblah, mga kalapit na masjid at mga aklat ng ‘aqīdah, lahat sa {langs} wika.",
+    "Libre, walang ads, walang account."
+   ]
+  },
+  "listen_h": "Pakinggan ang adhān",
+  "listen_p": "Ang mga tinig ng adhān sa app: {muezzins} muezzin, bawat isa may simula ng adhān, at sa Fajr “⁨الصلاة خير من النوم⁩”. Pindutin para marinig ang maikling bahagi.",
+  "listen_credit": "Ang recording ng Doha ay nasa pampublikong domain; ang mga recording ng mga muezzin ng Dalawang Banal na Masjid ay ginagamit nang may pahintulot.",
+  "view_open": "Tingnan ang card nang full screen",
+  "view_close": "Isara",
+  "view_prev": "Nakaraan",
+  "web_ad_not": "Sa naka-install na app lamang: ang adhān sa tinig ng mga muezzin, mga paalala ng adhkār at pag-aayuno, at mga widget.",
+  "play_small": "I-download sa"
+ },
+ "ta": {
+  "feats": {
+   "muezzins": [
+    "முஅத்தின்கள்",
+    "{muezzins} குரல்கள், ஃபஜ்ரில் “⁨الصلاة خير من النوم⁩”"
+   ],
+   "meaning": [
+    "உச்சரிப்பும் பொருளும்",
+    "ஒவ்வொரு திக்ருக்கும் கீழே, உங்கள் மொழியில்"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "ஒவ்வொரு நாளும் ஒரு ஹதீஸ் குத்ஸீ, தரம் மற்றும் மூலத்துடன்"
+   ],
+   "library": [
+    "நூலகம்",
+    "செயலி மேற்கோள் காட்டும் {books} நூல்கள்"
+   ],
+   "widgets": [
+    "விட்ஜெட்கள்",
+    "அடுத்த தொழுகை, அத்கார், இன்றைய வசனம்"
+   ],
+   "look": [
+    "{look}",
+    "உங்கள் முகப்பின் தோற்றத்தைத் தேர்ந்தெடுங்கள், அல்லது “{builder}”"
+   ],
+   "times": [
+    "பாங்கும் நேரங்களும்",
+    "ஒவ்வொரு நேரமும், அது முடியும் நேரமும், அதன் மூலமும்"
+   ]
+  },
+  "steps": {
+   "home": [
+    "உங்கள் நாள் ஒரே பக்கத்தில்",
+    "மிஹ்ராபில் வானம் உங்கள் நேரத்தைப் பின்தொடர்கிறது; தொழுகை நேரங்களின் வழியே சூரியனின் பாதையும் கிப்லாவும் உள்ளன. அதன் கீழே அடுத்த தொழுகை, அதன் நேரம் முடிவதும் மூலமும், இன்றைய ஹதீஸ் குத்ஸீ, நாளின் உரைகள்.",
+    "அனைத்தும் முகப்பிலிருந்து ஒரு தொடுதல் தொலைவில்."
+   ],
+   "ramadan": [
+    "ஒரே பக்கத்தில் ரமளான்",
+    "இஃப்தார் வரை மீதமுள்ள நேரம், இஃப்தார் நேரத்தில் சொல்லப்படுவது அதன் ஆதாரத்துடன், மாதம் முழுவதற்கான தொழுகை நேரங்கள், மாதத்தின் மீதமுள்ள நாட்களுக்குப் பக்கங்கள் பிரிக்கப்படும் ஒரு கத்தம். «ஸஹர் அலாரம்» ஃபஜ்ர் பாங்குக்கு முன், நீங்கள் தேர்ந்தெடுக்கும் அளவு முன்னதாக ஒலிக்கும்; நீங்கள் இயக்கும் வரை அணைந்தே இருக்கும்.",
+    "இஃப்தாருக்கு இன்னும் எவ்வளவு நேரம் உள்ளது என்பதை முதல் பார்வையிலேயே அறிவீர்கள்."
+   ],
+   "muezzins": [
+    "நீங்கள் தேர்ந்தெடுக்கும் குரலில் பாங்கு",
+    "{muezzins} முஅத்தின்கள்: தோஹா, மஸ்ஜிதுல் ஹராம் மற்றும் நபிகளாரின் பள்ளிவாசலின் முஅத்தின்கள். ஒவ்வொரு தொழுகைக்கும் அதன் ஒலி, முழுப் பாங்கு அல்லது அதன் தொடக்கம், ஃபஜ்ரில் “⁨الصلاة خير من النوم⁩”.",
+    "தேர்ந்தெடுக்கும் முன் ஒவ்வொரு முஅத்தினையும் கேளுங்கள்."
+   ],
+   "adhkar": [
+    "அத்கார்",
+    "காலை, மாலை அத்கார் அவற்றின் உரை, தரம், மூலத்துடன், ஒவ்வொரு சூழலுக்கும் ஒரு திக்ர். ஒவ்வொன்றின் கீழும் அதன் உச்சரிப்பும் உங்கள் மொழியில் பொருளும்.",
+    "உறுதியானதைக் கொண்டு அல்லாஹ்வை நினைவுகூருங்கள், சொல்வதைப் புரிந்துகொள்ளுங்கள்."
+   ],
+   "library": [
+    "நூலகம்",
+    "செயலி மேற்கோள் காட்டும் {books} நூல்கள், ஒவ்வொன்றும் தலைப்பு, ஆசிரியர், இணைப்புடன்; எங்களிடம் உரை உள்ளவை செயலியிலேயே திறக்கும்.",
+    "ஒவ்வொரு உரையும் எங்கிருந்து வந்தது என்று உங்களுக்குத் தெரியும்."
+   ],
+   "widgets": [
+    "உங்கள் திரையில் விட்ஜெட்கள்",
+    "அடுத்த தொழுகை, இன்றைய நேரங்கள், தேதி, இன்றைய வசனம், இன்றைய ஹதீஸ், தஸ்பீஹ், அத்கார். ஐஃபோனில் கூடுதலாக: சூரியனின் பாதை, நோன்பு நாட்களில் இஃப்தார், இன்றைய ஹதீஸ் குத்ஸீ; சில விட்ஜெட்கள் பூட்டுத் திரையிலும் கடிகாரத்திலும் தோன்றும்.",
+    "செயலியைத் திறக்காமலே உங்கள் நாள் முகப்புத் திரையில்."
+   ],
+   "look": [
+    "{look}",
+    "உங்கள் முகப்புக்கு ஒரு தோற்றத்தைத் தேர்ந்தெடுங்கள், அல்லது “{builder}”: அதன் பகுதிகளை ஒழுங்குபடுத்தி, தேவையில்லாததை மறையுங்கள்.",
+    "உங்கள் பக்கம், நீங்கள் விரும்பியபடி."
+   ],
+   "calendar": [
+    "நாட்காட்டியும் உங்கள் நாளும்",
+    "நோன்பு விரும்பத்தக்க நாட்களுடனும் அவற்றுக்கு முன் ஆதாரத்துடன் நினைவூட்டலுடனும் உம்முல் குரா நாட்காட்டி, உங்கள் ஐந்து தொழுகைகள், மனனத் திட்டம், கத்ம் ஆகியவை உங்கள் தொலைபேசியில் மட்டும்.",
+    "சிறப்பான நாட்களைத் தவறவிடாதீர்கள், அழுத்தமின்றித் தொடருங்கள்."
+   ],
+   "end": [
+    "“Muslim” உடன் உங்கள் நாளைத் தொடங்குங்கள்",
+    "இது ஒரு சுருக்கமான சுற்றுலா. செயலியில் இன்னும் உள்ளது: தஸ்பீஹ், கிப்லா, அருகிலுள்ள பள்ளிவாசல்கள், அகீதா நூல்கள், அனைத்தும் {langs} மொழிகளில்.",
+    "இலவசம், விளம்பரம் இல்லை, கணக்கு இல்லை."
+   ]
+  },
+  "listen_h": "பாங்கைக் கேளுங்கள்",
+  "listen_p": "செயலியில் பாங்கின் குரல்கள்: {muezzins} முஅத்தின்கள், ஒவ்வொருவருக்கும் பாங்கின் தொடக்கம், ஃபஜ்ரில் “⁨الصلاة خير من النوم⁩”. சிறு பகுதியைக் கேட்கத் தொடுங்கள்.",
+  "listen_credit": "தோஹா பதிவு பொது உரிமையில் உள்ளது; இரு புனிதப் பள்ளிவாசல்களின் முஅத்தின்களின் பதிவுகள் அனுமதியுடன் பயன்படுத்தப்படுகின்றன.",
+  "view_open": "அட்டையை முழுத் திரையில் பாருங்கள்",
+  "view_close": "மூடு",
+  "view_prev": "முந்தையது",
+  "web_ad_not": "நிறுவிய செயலியில் மட்டும்: முஅத்தின்களின் குரலில் பாங்கு, அத்கார் மற்றும் நோன்பு நினைவூட்டல்கள், விட்ஜெட்கள்.",
+  "play_small": "பதிவிறக்குக"
+ },
+ "ml": {
+  "feats": {
+   "muezzins": [
+    "മുഅദ്ദിനുകൾ",
+    "{muezzins} ശബ്ദങ്ങൾ, സുബ്ഹിയിൽ “⁨الصلاة خير من النوم⁩”"
+   ],
+   "meaning": [
+    "ഉച്ചാരണവും അർഥവും",
+    "ഓരോ ദിക്റിനും താഴെ, നിങ്ങളുടെ ഭാഷയിൽ"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "ദിവസവും ഒരു ഹദീസ് ഖുദ്സി, അതിന്റെ പദവിയും ഉറവിടവും സഹിതം"
+   ],
+   "library": [
+    "ലൈബ്രറി",
+    "ആപ്പ് ഉദ്ധരിക്കുന്ന {books} ഗ്രന്ഥങ്ങൾ"
+   ],
+   "widgets": [
+    "വിജറ്റുകൾ",
+    "അടുത്ത നമസ്കാരം, അദ്കാർ, ഇന്നത്തെ ആയത്ത്"
+   ],
+   "look": [
+    "{look}",
+    "നിങ്ങളുടെ ഹോമിന്റെ രൂപം തിരഞ്ഞെടുക്കുക, അല്ലെങ്കിൽ “{builder}”"
+   ],
+   "times": [
+    "ബാങ്കും സമയങ്ങളും",
+    "ഓരോ സമയവും, അത് അവസാനിക്കുന്നതും, അതിന്റെ ഉറവിടവും"
+   ]
+  },
+  "steps": {
+   "home": [
+    "നിങ്ങളുടെ ദിവസം ഒറ്റ പേജിൽ",
+    "മിഹ്‌റാബിലെ ആകാശം നിങ്ങളുടെ സമയം പിന്തുടരുന്നു; നമസ്കാര സമയങ്ങളിലൂടെ സൂര്യന്റെ പാതയും ഖിബ്‌ലയും അതിലുണ്ട്. താഴെ അടുത്ത നമസ്കാരം, അതിന്റെ സമയം തീരുന്നതും ഉറവിടവും, ഇന്നത്തെ ഹദീസ് ഖുദ്സി, ദിവസത്തെ പാഠങ്ങൾ.",
+    "എല്ലാം ഹോമിൽ നിന്ന് ഒരു സ്പർശം അകലെ."
+   ],
+   "ramadan": [
+    "റമദാൻ ഒരൊറ്റ പേജിൽ",
+    "നോമ്പുതുറ വരെ ബാക്കിയുള്ള സമയം, നോമ്പ് തുറക്കുമ്പോൾ ചൊല്ലുന്നത് അതിന്റെ അവലംബത്തോടെ, മാസം മുഴുവനുമുള്ള നമസ്കാര സമയങ്ങൾ, മാസത്തിലെ ബാക്കി ദിവസങ്ങളിലേക്ക് പേജുകൾ വീതിക്കുന്ന ഒരു ഖത്മ്. «അത്താഴ അലാറം» സുബ്ഹ് ബാങ്കിന് മുമ്പ്, നിങ്ങൾ തിരഞ്ഞെടുക്കുന്നത്ര നേരത്തെ മുഴങ്ങുന്നു; നിങ്ങൾ ഓൺ ചെയ്യുന്നതുവരെ അത് ഓഫ് ആയിരിക്കും.",
+    "നോമ്പുതുറയ്ക്ക് ഇനി എത്ര സമയമുണ്ടെന്ന് ആദ്യ നോട്ടത്തിൽ അറിയാം."
+   ],
+   "muezzins": [
+    "നിങ്ങൾ തിരഞ്ഞെടുക്കുന്ന ശബ്ദത്തിൽ ബാങ്ക്",
+    "{muezzins} മുഅദ്ദിനുകൾ: ദോഹ, മസ്ജിദുൽ ഹറാമിലെയും മസ്ജിദുന്നബവിയിലെയും മുഅദ്ദിനുകൾ. ഓരോ നമസ്കാരത്തിനും അതിന്റെ ശബ്ദം, മുഴുവൻ ബാങ്ക് അല്ലെങ്കിൽ അതിന്റെ തുടക്കം, സുബ്ഹിയിൽ “⁨الصلاة خير من النوم⁩”.",
+    "തിരഞ്ഞെടുക്കും മുമ്പ് ഓരോ മുഅദ്ദിനെയും കേൾക്കുക."
+   ],
+   "adhkar": [
+    "അദ്കാർ",
+    "രാവിലെയും വൈകുന്നേരവുമുള്ള അദ്കാർ അവയുടെ പാഠം, പദവി, ഉറവിടം സഹിതം, ഓരോ സന്ദർഭത്തിനും ഒരു ദിക്ർ. ഓരോന്നിനും താഴെ അതിന്റെ ഉച്ചാരണവും നിങ്ങളുടെ ഭാഷയിലെ അർഥവും.",
+    "സ്ഥിരപ്പെട്ടതുകൊണ്ട് അല്ലാഹുവിനെ സ്മരിക്കുക, പറയുന്നത് മനസ്സിലാക്കുക."
+   ],
+   "library": [
+    "ലൈബ്രറി",
+    "ആപ്പ് ഉദ്ധരിക്കുന്ന {books} ഗ്രന്ഥങ്ങൾ, ഓരോന്നും തലക്കെട്ട്, രചയിതാവ്, ലിങ്ക് സഹിതം; പാഠം ഞങ്ങളുടെ പക്കലുള്ളവ ആപ്പിനുള്ളിൽ തുറക്കും.",
+    "ഓരോ പാഠവും എവിടെ നിന്ന് വന്നുവെന്ന് നിങ്ങൾക്ക് അറിയാം."
+   ],
+   "widgets": [
+    "നിങ്ങളുടെ സ്ക്രീനിൽ വിജറ്റുകൾ",
+    "അടുത്ത നമസ്കാരം, ഇന്നത്തെ സമയങ്ങൾ, തീയതി, ഇന്നത്തെ ആയത്ത്, ഇന്നത്തെ ഹദീസ്, തസ്ബീഹ്, അദ്കാർ. ഐഫോണിൽ കൂടാതെ: സൂര്യന്റെ പാത, നോമ്പുള്ള ദിവസങ്ങളിൽ നോമ്പുതുറ, ഇന്നത്തെ ഹദീസ് ഖുദ്സി; ചില വിജറ്റുകൾ ലോക്ക് സ്ക്രീനിലും വാച്ചിലും കാണാം.",
+    "ആപ്പ് തുറക്കാതെ തന്നെ നിങ്ങളുടെ ദിവസം ഹോം സ്ക്രീനിൽ."
+   ],
+   "look": [
+    "{look}",
+    "നിങ്ങളുടെ ഹോമിന് ഒരു രൂപം തിരഞ്ഞെടുക്കുക, അല്ലെങ്കിൽ “{builder}”: അതിന്റെ ഭാഗങ്ങൾ ക്രമീകരിച്ച് ആവശ്യമില്ലാത്തത് മറയ്ക്കുക.",
+    "നിങ്ങളുടെ പേജ്, നിങ്ങൾക്കിഷ്ടമുള്ളതുപോലെ."
+   ],
+   "calendar": [
+    "കലണ്ടറും നിങ്ങളുടെ ദിവസവും",
+    "നോമ്പ് അഭികാമ്യമായ ദിവസങ്ങളും അവയ്ക്ക് മുമ്പ് തെളിവോടുകൂടിയ ഓർമപ്പെടുത്തലുമുള്ള ഉമ്മുൽ ഖുറാ കലണ്ടർ, നിങ്ങളുടെ അഞ്ച് നമസ്കാരങ്ങൾ, ഹിഫ്ള് പദ്ധതി, ഖത്മ്, നിങ്ങളുടെ ഫോണിൽ മാത്രം.",
+    "ശ്രേഷ്ഠ ദിനങ്ങൾ നഷ്ടപ്പെടില്ല, സമ്മർദമില്ലാതെ സ്ഥിരത നിലനിർത്താം."
+   ],
+   "end": [
+    "“Muslim” കൊണ്ട് നിങ്ങളുടെ ദിവസം തുടങ്ങൂ",
+    "ഇതൊരു ചെറിയ പര്യടനമായിരുന്നു. ആപ്പിൽ ഇനിയുമുണ്ട്: തസ്ബീഹ്, ഖിബ്‌ല, അടുത്തുള്ള പള്ളികൾ, അഖീദ ഗ്രന്ഥങ്ങൾ, എല്ലാം {langs} ഭാഷകളിൽ.",
+    "സൗജന്യം, പരസ്യമില്ല, അക്കൗണ്ടില്ല."
+   ]
+  },
+  "listen_h": "ബാങ്ക് കേൾക്കൂ",
+  "listen_p": "ആപ്പിലെ ബാങ്കിന്റെ ശബ്ദങ്ങൾ: {muezzins} മുഅദ്ദിനുകൾ, ഓരോരുത്തർക്കും ബാങ്കിന്റെ തുടക്കം, സുബ്ഹിയിൽ “⁨الصلاة خير من النوم⁩”. ഒരു ചെറിയ ഭാഗം കേൾക്കാൻ സ്പർശിക്കുക.",
+  "listen_credit": "ദോഹയിലെ റെക്കോർഡിങ് പൊതുസഞ്ചയത്തിലാണ്; രണ്ട് വിശുദ്ധ പള്ളികളിലെ മുഅദ്ദിനുകളുടെ റെക്കോർഡിങ്ങുകൾ അനുമതിയോടെ ഉപയോഗിക്കുന്നു.",
+  "view_open": "കാർഡ് പൂർണ സ്ക്രീനിൽ കാണുക",
+  "view_close": "അടയ്ക്കുക",
+  "view_prev": "മുമ്പത്തേത്",
+  "web_ad_not": "ഇൻസ്റ്റാൾ ചെയ്ത ആപ്പിൽ മാത്രം: മുഅദ്ദിനുകളുടെ ശബ്ദത്തിൽ ബാങ്ക്, അദ്കാറിന്റെയും നോമ്പിന്റെയും ഓർമപ്പെടുത്തലുകൾ, വിജറ്റുകൾ.",
+  "play_small": "ഡൗൺലോഡ് ചെയ്യുക"
+ },
+ "ku": {
+  "feats": {
+   "muezzins": [
+    "بانگبێژەکان",
+    "{muezzins} دەنگ، و لە بەیانیدا «الصلاة خير من النوم»"
+   ],
+   "meaning": [
+    "خوێندنەوە و مانا",
+    "لە ژێر هەر زیکرێک، بە زمانی خۆت"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "هەموو ڕۆژێک فەرموودەیەکی قودسی، بە پلە و سەرچاوەکەیەوە"
+   ],
+   "library": [
+    "کتێبخانە",
+    "{books} کتێب کە ئەپەکە لێیانەوە دەگوازێتەوە"
+   ],
+   "widgets": [
+    "ویجێتەکان",
+    "نوێژی داهاتوو، زیکرەکان، ئایەتی ڕۆژ"
+   ],
+   "look": [
+    "{look}",
+    "شێوەی پەڕەی سەرەکی هەڵبژێرە، یان «{builder}»"
+   ],
+   "times": [
+    "بانگ و کاتەکان",
+    "هەر کاتێک، کەی کۆتایی دێت، و سەرچاوەکەی"
+   ]
+  },
+  "steps": {
+   "home": [
+    "ڕۆژەکەت لە یەک پەڕەدا",
+    "ئاسمان لە میحرابدا لەگەڵ کاتژمێرەکەت دەگۆڕێت، ڕێڕەوی خۆر بە کاتەکانی نوێژ و قیبلەی تێدایە. لە ژێریدا نوێژی داهاتوو بە کۆتایی کاتەکەی و سەرچاوەکەی، فەرموودەی قودسی ئەمڕۆ، و دەقەکانی ڕۆژەکەت.",
+    "هەموو شتێک یەک دەستلێدان لە پەڕەی سەرەکییەوە دوورە."
+   ],
+   "ramadan": [
+    "ڕەمەزان لە یەک لاپەڕەدا",
+    "کاتی ماوە بۆ بەربانگ، ئەوەی لە کاتی بەربانگدا دەوترێت لەگەڵ سەرچاوەکەی، کاتەکانی نوێژی هەموو مانگەکە، و خەتمێک کە لاپەڕەکانی بەسەر ڕۆژە ماوەکانی مانگدا دابەش دەکرێن. «ئاگادارکەرەوەی پارشێو» پێش بانگی بەیانی لێدەدات، بەو ماوەیەی خۆت هەڵیدەبژێریت، و کوژاوەیە تا خۆت دایدەگیرسێنیت.",
+    "بە یەک تەماشا دەزانیت چەندی ماوە بۆ بەربانگ."
+   ],
+   "muezzins": [
+    "بانگ بەو دەنگەی هەڵیدەبژێریت",
+    "{muezzins} بانگبێژ: دۆحە، و بانگبێژانی مزگەوتی حەرام و مزگەوتی پێغەمبەر. هەر نوێژێک دەنگی خۆی، بانگی تەواو یان سەرەتاکەی، و لە بەیانیدا «الصلاة خير من النوم».",
+    "پێش هەڵبژاردن گوێ لە هەر بانگبێژێک بگرە."
+   ],
+   "adhkar": [
+    "زیکرەکان",
+    "زیکرەکانی بەیانی و ئێوارە بە دەق و پلە و سەرچاوەیانەوە، و زیکرێک بۆ هەر بارێک. لە ژێر هەر یەکێکیاندا خوێندنەوەکەی و ماناکەی بە زمانی خۆت.",
+    "بەوەی چەسپاوە یادی خوا بکە، و لەوەی دەیڵێیت تێبگە."
+   ],
+   "library": [
+    "کتێبخانە",
+    "{books} کتێب کە ئەپەکە لێیانەوە دەگوازێتەوە، هەر یەکە بە ناونیشان و نووسەر و بەستەرەکەیەوە؛ ئەوانەی دەقەکەیان لای ئێمەیە لە ناو ئەپەکەدا دەکرێنەوە.",
+    "دەزانیت هەر دەقێک لە کوێوە هاتووە."
+   ],
+   "widgets": [
+    "ویجێت لەسەر شاشەکەت",
+    "نوێژی داهاتوو، کاتەکانی ئەمڕۆ، ڕێکەوت، ئایەتی ڕۆژ، فەرموودەی ڕۆژ، تەسبیح و زیکرەکان. لە ئایفۆن هەروەها: ڕێڕەوی خۆر، بەربانگ لە ڕۆژانی ڕۆژوودا و فەرموودەی قودسیی ڕۆژ، و هەندێک ویجێت لەسەر شاشەی قوفڵ و کاتژمێریش دەردەکەون.",
+    "ڕۆژەکەت لەسەر شاشەی سەرەکی بێ ئەوەی ئەپەکە بکەیتەوە."
+   ],
+   "look": [
+    "{look}",
+    "شێوەیەک بۆ پەڕەی سەرەکی هەڵبژێرە، یان «{builder}»: بەشەکانی ڕێک بخە و ئەوەی پێویستت نییە بیشارەوە.",
+    "پەڕەکەت، وەک خۆت حەزی لێدەکەیت."
+   ],
+   "calendar": [
+    "ڕۆژژمێر و ڕۆژەکەت",
+    "ڕۆژژمێری ئوم‌ئەلقورا بەو ڕۆژانەی ڕۆژوو تێیاندا سوننەتە و بیرخستنەوەیەک پێش ئەوان بە بەڵگەوە، و پێنج نوێژەکەت و پلانی لەبەرکردن و خەتمەکەت، تەنها لەسەر مۆبایلەکەت.",
+    "ڕۆژە بەفەزڵەکان لەدەست نادەیت، و پەرستنت بێ فشار بەردەوامە."
+   ],
+   "end": [
+    "ڕۆژەکەت بە «Muslim» دەست پێبکە",
+    "ئەمە گەشتێکی کورت بوو. ئەپەکە زیاتریشی تێدایە: تەسبیح، قیبلە، مزگەوتە نزیکەکان و کتێبەکانی بیروباوەڕ، هەمووی بە {langs} زمان.",
+    "بێبەرامبەر، بێ ڕیکلام، بێ هەژمار."
+   ]
+  },
+  "listen_h": "گوێ لە بانگ بگرە",
+  "listen_p": "دەنگەکانی بانگ لە ئەپەکەدا: {muezzins} بانگبێژ، هەر یەکە بە سەرەتای بانگ، و لە بەیانیدا «الصلاة خير من النوم». دەست لێبدە بۆ بیستنی پارچەیەکی کورت.",
+  "listen_credit": "تۆماری دۆحە موڵکی گشتییە؛ تۆمارەکانی بانگبێژانی هەردوو مزگەوتە پیرۆزەکە بە مۆڵەت بەکارهاتوون.",
+  "view_open": "کارتەکە بە پڕی شاشە ببینە",
+  "view_close": "داخستن",
+  "view_prev": "پێشوو",
+  "web_ad_not": "تەنها لە ئەپی دامەزراودا: بانگ بە دەنگی بانگبێژەکان، بیرخستنەوەی زیکر و ڕۆژوو، و ویجێتەکان.",
+  "play_small": "دایبگرە لە"
+ },
+ "th": {
+  "feats": {
+   "muezzins": [
+    "มุอัซซิน",
+    "{muezzins} เสียง และในซุบห์ “⁨الصلاة خير من النوم⁩”"
+   ],
+   "meaning": [
+    "การออกเสียงและความหมาย",
+    "ใต้ซิกร์ทุกบท เป็นภาษาของคุณ"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "หะดีษกุดซีวันละบท พร้อมระดับและแหล่งที่มา"
+   ],
+   "library": [
+    "ห้องสมุด",
+    "หนังสือ {books} เล่มที่แอปอ้างอิง"
+   ],
+   "widgets": [
+    "วิดเจ็ต",
+    "ละหมาดเวลาถัดไป อัซการ อายะฮ์ประจำวัน"
+   ],
+   "look": [
+    "{look}",
+    "เลือกรูปแบบหน้าหลัก หรือ “{builder}”"
+   ],
+   "times": [
+    "อะซานและเวลา",
+    "ทุกเวลา เวลาสิ้นสุด และแหล่งที่มา"
+   ]
+  },
+  "steps": {
+   "home": [
+    "วันของคุณในหน้าเดียว",
+    "ท้องฟ้าในมิห์รอบ เปลี่ยนตามชั่วโมงของคุณ พร้อมเส้นทางดวงอาทิตย์ผ่านเวลาละหมาดและกิบลัต ด้านล่างคือละหมาดถัดไปพร้อมเวลาสิ้นสุดและแหล่งที่มา หะดีษกุดซีของวันนี้ และบทอ่านประจำวัน",
+    "ทุกอย่างอยู่ห่างจากหน้าหลักเพียงแตะเดียว"
+   ],
+   "ramadan": [
+    "รอมฎอนในหน้าเดียว",
+    "เวลาที่เหลือจนถึงอิฟฏอร สิ่งที่กล่าวเมื่อละศีลอดพร้อมที่มา เวลาละหมาดตลอดทั้งเดือน และคอตัมที่แบ่งจำนวนหน้าตามวันที่เหลือของเดือน “นาฬิกาปลุกสุหูร” ปลุกก่อนอะซานซุบฮิ โดยคุณเลือกได้ว่าจะให้ก่อนนานเท่าใด และจะปิดอยู่จนกว่าคุณจะเปิด",
+    "มองครั้งเดียวก็รู้ว่าอีกนานเท่าใดจะถึงเวลาละศีลอด"
+   ],
+   "muezzins": [
+    "อะซานด้วยเสียงที่คุณเลือก",
+    "มุอัซซิน {muezzins} ท่าน: โดฮา และมุอัซซินแห่งมัสยิดอัลหะรอมและมัสยิดท่านนบี ละหมาดแต่ละเวลามีเสียงของตน อะซานเต็มหรือช่วงต้น และในซุบห์ “⁨الصلاة خير من النوم⁩”",
+    "ฟังมุอัซซินแต่ละท่านก่อนเลือก"
+   ],
+   "adhkar": [
+    "อัซการ",
+    "อัซการยามเช้าและเย็นพร้อมตัวบท ระดับ และแหล่งที่มา และซิกร์สำหรับทุกสถานการณ์ ใต้แต่ละบทมีการออกเสียงและความหมายเป็นภาษาของคุณ",
+    "รำลึกถึงอัลลอฮ์ด้วยสิ่งที่ถูกต้อง และเข้าใจสิ่งที่คุณกล่าว"
+   ],
+   "library": [
+    "ห้องสมุด",
+    "หนังสือ {books} เล่มที่แอปอ้างอิง แต่ละเล่มมีชื่อ ผู้แต่ง และลิงก์ เล่มที่เรามีตัวบทเปิดอ่านได้ในแอป",
+    "คุณรู้ว่าตัวบททุกบทมาจากไหน"
+   ],
+   "widgets": [
+    "วิดเจ็ตบนหน้าจอของคุณ",
+    "ละหมาดเวลาถัดไป เวลาละหมาดวันนี้ วันที่ อายะฮ์ประจำวัน หะดีษประจำวัน ตัสเบียะห์ และอัซการ บน iPhone ยังมี: เส้นทางดวงอาทิตย์ ละศีลอดในวันถือศีลอด และหะดีษกุดสีย์ประจำวัน โดยวิดเจ็ตบางรายการแสดงบนหน้าจอล็อกและนาฬิกาด้วย",
+    "วันของคุณบนหน้าจอโฮมโดยไม่ต้องเปิดแอป"
+   ],
+   "look": [
+    "{look}",
+    "เลือกรูปแบบให้หน้าหลัก หรือ “{builder}”: จัดเรียงส่วนต่าง ๆ และซ่อนสิ่งที่ไม่ต้องการ",
+    "หน้าของคุณ ในแบบที่คุณชอบ"
+   ],
+   "calendar": [
+    "ปฏิทินและวันของคุณ",
+    "ปฏิทินอุมมุลกุรอพร้อมวันที่ส่งเสริมให้ถือศีลอดและการเตือนก่อนหน้าพร้อมหลักฐาน รวมถึงละหมาดห้าเวลา แผนท่องจำ และการอ่านจบของคุณ เก็บไว้ในโทรศัพท์ของคุณเท่านั้น",
+    "ไม่พลาดวันอันประเสริฐ และสม่ำเสมอโดยไม่กดดัน"
+   ],
+   "end": [
+    "เริ่มวันของคุณกับ “Muslim”",
+    "นี่คือการชมโดยย่อ ในแอปยังมีอีก: ตัสบีห์ กิบลัต มัสยิดใกล้เคียง และหนังสือหลักศรัทธา ทั้งหมดใน {langs} ภาษา",
+    "ฟรี ไม่มีโฆษณา ไม่ต้องมีบัญชี"
+   ]
+  },
+  "listen_h": "ฟังอะซาน",
+  "listen_p": "เสียงอะซานในแอป: มุอัซซิน {muezzins} ท่าน แต่ละท่านมีช่วงต้นของอะซาน และในซุบห์ “⁨الصلاة خير من النوم⁩” แตะเพื่อฟังช่วงสั้น ๆ",
+  "listen_credit": "เสียงบันทึกจากโดฮาเป็นสาธารณสมบัติ เสียงบันทึกของมุอัซซินแห่งสองมัสยิดศักดิ์สิทธิ์ใช้โดยได้รับอนุญาต",
+  "view_open": "ดูการ์ดแบบเต็มจอ",
+  "view_close": "ปิด",
+  "view_prev": "ก่อนหน้า",
+  "web_ad_not": "เฉพาะในแอปที่ติดตั้ง: อะซานด้วยเสียงมุอัซซิน การเตือนอัซการและการถือศีลอด และวิดเจ็ต",
+  "play_small": "ดาวน์โหลดบน"
+ },
+ "vi": {
+  "feats": {
+   "muezzins": [
+    "Các muezzin",
+    "{muezzins} giọng, và giờ Fajr “⁨الصلاة خير من النوم⁩”"
+   ],
+   "meaning": [
+    "Cách đọc và ý nghĩa",
+    "Dưới mỗi lời dhikr, bằng ngôn ngữ của bạn"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "Mỗi ngày một hadith qudsi, kèm mức độ và nguồn"
+   ],
+   "library": [
+    "Thư viện",
+    "{books} cuốn sách ứng dụng trích dẫn"
+   ],
+   "widgets": [
+    "Tiện ích",
+    "Lễ nguyện Salah tiếp theo, azkar, câu Kinh trong ngày"
+   ],
+   "look": [
+    "{look}",
+    "Chọn giao diện trang chủ, hoặc “{builder}”"
+   ],
+   "times": [
+    "Azan và giờ lễ nguyện",
+    "Mỗi giờ, khi nào kết thúc, và nguồn của nó"
+   ]
+  },
+  "steps": {
+   "home": [
+    "Ngày của bạn trên một trang",
+    "Bầu trời trong mihrab theo giờ của bạn, với đường đi của mặt trời qua các giờ lễ nguyện và hướng qiblah. Bên dưới là lễ nguyện kế tiếp cùng giờ kết thúc và nguồn, hadith qudsi hôm nay và các bài đọc trong ngày.",
+    "Mọi thứ chỉ cách trang chủ một lần chạm."
+   ],
+   "ramadan": [
+    "Ramadan trên một trang",
+    "Thời gian còn lại đến Iftar, lời đọc khi xả chay kèm nguồn dẫn, giờ lễ nguyện của cả tháng, và một Khatm với số trang chia theo những ngày còn lại của tháng. “Báo thức suhoor” đổ chuông trước Adhan Fajr, sớm hơn bao lâu do bạn chọn, và tắt cho đến khi bạn bật.",
+    "Nhìn một lần là biết còn bao lâu đến giờ xả chay."
+   ],
+   "muezzins": [
+    "Azan bằng giọng bạn chọn",
+    "{muezzins} muezzin: Doha, và các muezzin của Masjid al-Haram và Masjid của Nhà Tiên Tri. Mỗi lễ nguyện một âm thanh, Azan đầy đủ hoặc phần mở đầu, và giờ Fajr “⁨الصلاة خير من النوم⁩”.",
+    "Hãy nghe từng muezzin trước khi chọn."
+   ],
+   "adhkar": [
+    "Azkar",
+    "Azkar buổi sáng và buổi tối với lời văn, mức độ và nguồn, cùng lời dhikr cho mọi hoàn cảnh. Dưới mỗi lời là cách đọc và ý nghĩa bằng ngôn ngữ của bạn.",
+    "Tưởng nhớ Allah bằng điều xác thực, và hiểu điều bạn nói."
+   ],
+   "library": [
+    "Thư viện",
+    "{books} cuốn sách ứng dụng trích dẫn, mỗi cuốn có tên, tác giả và liên kết; những cuốn chúng tôi có văn bản sẽ mở ngay trong ứng dụng.",
+    "Bạn biết mỗi văn bản đến từ đâu."
+   ],
+   "widgets": [
+    "Tiện ích trên màn hình",
+    "Lễ nguyện Salah tiếp theo, Giờ lễ nguyện hôm nay, Ngày, Câu Kinh trong ngày, Hadith trong ngày, Tasbih và Azkar. Trên iPhone còn có: Đường đi của mặt trời, Xả chay vào ngày nhịn chay và Hadith Qudsi trong ngày, một số tiện ích còn hiện trên màn hình khóa và đồng hồ.",
+    "Ngày của bạn trên màn hình chính mà không cần mở ứng dụng."
+   ],
+   "look": [
+    "{look}",
+    "Chọn một giao diện cho trang chủ, hoặc “{builder}”: sắp xếp các mục và ẩn những gì bạn không cần.",
+    "Trang của bạn, theo cách bạn thích."
+   ],
+   "calendar": [
+    "Lịch và ngày của bạn",
+    "Lịch Umm al-Qura với những ngày khuyến khích nhịn chay và lời nhắc trước đó kèm bằng chứng, cùng năm lễ nguyện, kế hoạch học thuộc và khatm của bạn, chỉ lưu trên điện thoại của bạn.",
+    "Không bỏ lỡ những ngày ân phúc, và đều đặn mà không áp lực."
+   ],
+   "end": [
+    "Bắt đầu ngày mới với “Muslim”",
+    "Đây là chuyến tham quan ngắn. Ứng dụng còn nhiều hơn: tasbih, qiblah, nhà thờ Hồi giáo gần đó và sách về đức tin, tất cả bằng {langs} ngôn ngữ.",
+    "Miễn phí, không quảng cáo, không cần tài khoản."
+   ]
+  },
+  "listen_h": "Nghe Azan",
+  "listen_p": "Các giọng Azan trong ứng dụng: {muezzins} muezzin, mỗi người có phần mở đầu Azan, và giờ Fajr “⁨الصلاة خير من النوم⁩”. Chạm để nghe một đoạn ngắn.",
+  "listen_credit": "Bản ghi âm Doha thuộc phạm vi công cộng; bản ghi âm của các muezzin Hai Thánh đường được dùng với sự cho phép.",
+  "view_open": "Xem thẻ toàn màn hình",
+  "view_close": "Đóng",
+  "view_prev": "Trước",
+  "web_ad_not": "Chỉ trong ứng dụng đã cài đặt: Azan bằng giọng các muezzin, lời nhắc azkar và nhịn chay, cùng tiện ích.",
+  "play_small": "Tải về trên"
+ },
+ "ja": {
+  "feats": {
+   "muezzins": [
+    "ムアッズィン",
+    "{muezzins}人の声、ファジュルには「⁨الصلاة خير من النوم⁩」"
+   ],
+   "meaning": [
+    "読み方と意味",
+    "すべてのズィクルの下に、あなたの言語で"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "毎日ひとつのハディース・クドスィー、等級と出典つき"
+   ],
+   "library": [
+    "ライブラリ",
+    "アプリが引用する{books}冊の本"
+   ],
+   "widgets": [
+    "ウィジェット",
+    "次の礼拝、ズィクル、今日のアーヤ"
+   ],
+   "look": [
+    "{look}",
+    "ホームの見た目を選ぶ、または「{builder}」"
+   ],
+   "times": [
+    "アザーンと時刻",
+    "各時刻、その終わりと出典"
+   ]
+  },
+  "steps": {
+   "home": [
+    "一日をひとつのページに",
+    "ミフラーブの空はあなたの時刻に合わせて変わり、礼拝時刻をたどる太陽の軌跡とキブラを示します。その下に次の礼拝とその終わりの時刻と出典、今日のハディース・クドスィー、そして一日のテキスト。",
+    "すべてがホームからワンタップ。"
+   ],
+   "ramadan": [
+    "ラマダーンを一つのページに",
+    "イフタールまでの残り時間、イフタールのときに唱える言葉とその出典、ひと月分の礼拝時刻、そして月の残りの日数にページを割り振るハトム。「スフールのアラーム」はファジュルのアザーンより、選んだ時間だけ前に鳴ります。オンにするまではオフのままです。",
+    "ひと目でイフタールまでの時間がわかります。"
+   ],
+   "muezzins": [
+    "あなたが選ぶ声でアザーンを",
+    "{muezzins}人のムアッズィン：ドーハ、そしてマスジド・ハラームと預言者のモスクのムアッズィン。礼拝ごとに音を選べ、完全なアザーンかその冒頭、ファジュルには「⁨الصلاة خير من النوم⁩」。",
+    "選ぶ前にそれぞれのムアッズィンを聞けます。"
+   ],
+   "adhkar": [
+    "ズィクル",
+    "朝と夕のズィクルを本文、等級、出典とともに、そしてあらゆる場面のズィクル。それぞれの下に読み方とあなたの言語での意味。",
+    "確かなものでアッラーを念じ、唱える言葉を理解しましょう。"
+   ],
+   "library": [
+    "ライブラリ",
+    "アプリが引用する{books}冊の本、それぞれ書名、著者、リンクつき。本文を収めているものはアプリ内で開けます。",
+    "どのテキストもどこから来たかがわかります。"
+   ],
+   "widgets": [
+    "画面にウィジェットを",
+    "次の礼拝、今日の時刻、日付、今日のアーヤ、今日のハディース、タスビーフ、ズィクル。iPhoneではさらに：太陽の軌道、断食の日のイフタール、今日のハディース・クドスィー。一部のウィジェットはロック画面や時計にも表示されます。",
+    "アプリを開かずに、ホーム画面であなたの一日を。"
+   ],
+   "look": [
+    "{look}",
+    "ホームの見た目を選ぶか「{builder}」：項目を並べ替え、不要なものを隠せます。",
+    "あなたのページを、好きなように。"
+   ],
+   "calendar": [
+    "カレンダーとあなたの一日",
+    "断食が推奨される日と、その前日に根拠つきで届くお知らせを載せたウンム・アル＝クラー暦。そしてあなたの五回の礼拝、暗記計画、ハトム。すべてあなたの電話の中だけに。",
+    "尊い日を逃さず、無理なく続けられます。"
+   ],
+   "end": [
+    "「Muslim」で一日を始めましょう",
+    "駆け足のツアーでした。アプリにはさらに、タスビーフ、キブラ、近くのモスク、信仰の書があり、すべて{langs}の言語で使えます。",
+    "無料、広告なし、アカウント不要。"
+   ]
+  },
+  "listen_h": "アザーンを聴く",
+  "listen_p": "アプリのアザーンの声：{muezzins}人のムアッズィン、それぞれアザーンの冒頭と、ファジュルには「⁨الصلاة خير من النوم⁩」。タップして短く試聴できます。",
+  "listen_credit": "ドーハの録音はパブリックドメインです。二聖モスクのムアッズィンの録音は許可を得て使用しています。",
+  "view_open": "カードを全画面で見る",
+  "view_close": "閉じる",
+  "view_prev": "前へ",
+  "web_ad_not": "インストールしたアプリだけで：ムアッズィンの声のアザーン、ズィクルと断食のリマインダー、ウィジェット。",
+  "play_small": "ダウンロード"
+ },
+ "pt": {
+  "feats": {
+   "muezzins": [
+    "Os muezins",
+    "{muezzins} vozes, e no Fajr «⁨الصلاة خير من النوم⁩»"
+   ],
+   "meaning": [
+    "Pronúncia e significado",
+    "Sob cada dhikr, na sua língua"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "Um hadith qudsi por dia, com o seu grau e fonte"
+   ],
+   "library": [
+    "A biblioteca",
+    "{books} livros que a aplicação cita"
+   ],
+   "widgets": [
+    "Widgets",
+    "Próxima oração, adhkar, versículo do dia"
+   ],
+   "look": [
+    "{look}",
+    "Escolha o aspeto do seu início, ou «{builder}»"
+   ],
+   "times": [
+    "Adhan e horários",
+    "Cada horário, quando termina e a sua fonte"
+   ]
+  },
+  "steps": {
+   "home": [
+    "O seu dia numa só página",
+    "O céu no mihrab acompanha a sua hora, com o percurso do sol pelos horários de oração e a qibla. Por baixo, a próxima oração com a hora em que termina e a sua fonte, o hadith qudsi do dia e os textos do seu dia.",
+    "Tudo a um toque do início."
+   ],
+   "ramadan": [
+    "O Ramadan numa só página",
+    "O tempo que falta para o iftar, o que se diz no iftar com a respetiva referência, os horários de oração de todo o mês e uma khatma com as páginas distribuídas pelos dias que restam do mês. O “Alarme do suhur” toca antes do adhan do Fajr, com a antecedência que escolher, e fica desativado até o ativar.",
+    "Num relance sabe quanto falta para o iftar."
+   ],
+   "muezzins": [
+    "O adhan na voz que escolher",
+    "{muezzins} muezins: Doha, e os muezins da Mesquita Sagrada e da Mesquita do Profeta. Cada oração com o seu som, o adhan completo ou o seu início, e no Fajr «⁨الصلاة خير من النوم⁩».",
+    "Ouça cada muezim antes de escolher."
+   ],
+   "adhkar": [
+    "Adhkar",
+    "Os adhkar da manhã e da tarde com o seu texto, grau e fonte, e um dhikr para cada momento. Sob cada um, a sua pronúncia e o seu significado na sua língua.",
+    "Lembre-se de Allah com o que é autêntico, e compreenda o que diz."
+   ],
+   "library": [
+    "A biblioteca",
+    "{books} livros que a aplicação cita, cada um com título, autor e ligação; os que temos em texto abrem-se dentro da aplicação.",
+    "Sabe de onde vem cada texto."
+   ],
+   "widgets": [
+    "Widgets no seu ecrã",
+    "Próxima oração, Horários de hoje, Data, Versículo do dia, Hadith do dia, Tasbih e Adhkar. No iPhone também: Trajetória do sol, Iftar nos dias de jejum e Hadith qudsi do dia, e alguns widgets aparecem também no ecrã bloqueado e no relógio.",
+    "O seu dia no ecrã principal, sem abrir a aplicação."
+   ],
+   "look": [
+    "{look}",
+    "Escolha um aspeto para o seu início, ou «{builder}»: ordene as suas secções e esconda o que não precisa.",
+    "A sua página, como gosta."
+   ],
+   "calendar": [
+    "O calendário e o seu dia",
+    "O calendário Umm al-Qura com os dias em que é recomendado jejuar e um lembrete antes deles com a sua prova, e as suas cinco orações, o seu plano de memorização e a sua khatma, guardados apenas no seu telemóvel.",
+    "Não perca os dias de mérito, e mantenha-se constante sem pressão."
+   ],
+   "end": [
+    "Comece o seu dia com «Muslim»",
+    "Esta foi uma visita rápida. A aplicação tem mais: tasbih, qibla, mesquitas próximas e livros de crença, tudo em {langs} línguas.",
+    "Gratuita, sem anúncios, sem conta."
+   ]
+  },
+  "listen_h": "Ouça o adhan",
+  "listen_p": "As vozes do adhan na aplicação: {muezzins} muezins, cada um com o início do adhan e, no Fajr, «⁨الصلاة خير من النوم⁩». Toque para ouvir um excerto curto.",
+  "listen_credit": "A gravação de Doha está no domínio público; as dos muezins das duas Mesquitas Sagradas são usadas com permissão.",
+  "view_open": "Ver o cartão em ecrã inteiro",
+  "view_close": "Fechar",
+  "view_prev": "Anterior",
+  "web_ad_not": "Só na aplicação instalada: o adhan na voz dos muezins, lembretes de adhkar e de jejum, e widgets.",
+  "play_small": "Baixar na"
+ },
+ "it": {
+  "feats": {
+   "muezzins": [
+    "I muezzin",
+    "{muezzins} voci, e al Fajr «⁨الصلاة خير من النوم⁩»"
+   ],
+   "meaning": [
+    "Pronuncia e significato",
+    "Sotto ogni dhikr, nella tua lingua"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "Un hadith qudsi ogni giorno, con il suo grado e la fonte"
+   ],
+   "library": [
+    "La biblioteca",
+    "{books} libri che l’app cita"
+   ],
+   "widgets": [
+    "Widget",
+    "Prossima preghiera, adhkar, versetto del giorno"
+   ],
+   "look": [
+    "{look}",
+    "Scegli l’aspetto della tua home, o «{builder}»"
+   ],
+   "times": [
+    "Adhan e orari",
+    "Ogni orario, quando termina e la sua fonte"
+   ]
+  },
+  "steps": {
+   "home": [
+    "La tua giornata in una pagina",
+    "Il cielo nel mihrab segue la tua ora, con il percorso del sole attraverso gli orari di preghiera e la qibla. Sotto, la prossima preghiera con l’ora in cui termina e la sua fonte, l’hadith qudsi del giorno e i testi della tua giornata.",
+    "Tutto a un tocco dalla home."
+   ],
+   "ramadan": [
+    "Il Ramadan in una sola pagina",
+    "Il tempo rimanente all’iftar, ciò che si dice all’iftar con il suo riferimento, gli orari di preghiera di tutto il mese e una khatma le cui pagine sono distribuite nei giorni che restano del mese. La «Sveglia del suhur» suona prima dell’adhan del Fajr, con l’anticipo che scegli, e resta spenta finché non la attivi.",
+    "Al primo sguardo sai quanto manca all’iftar."
+   ],
+   "muezzins": [
+    "L’adhan con la voce che scegli",
+    "{muezzins} muezzin: Doha, e i muezzin della Sacra Moschea e della Moschea del Profeta. Ogni preghiera il suo suono, l’adhan completo o il suo inizio, e al Fajr «⁨الصلاة خير من النوم⁩».",
+    "Ascolta ogni muezzin prima di scegliere."
+   ],
+   "adhkar": [
+    "Adhkar",
+    "Gli adhkar del mattino e della sera con testo, grado e fonte, e un dhikr per ogni momento. Sotto ognuno la sua pronuncia e il suo significato nella tua lingua.",
+    "Ricorda Allah con ciò che è autentico, e comprendi ciò che dici."
+   ],
+   "library": [
+    "La biblioteca",
+    "{books} libri che l’app cita, ognuno con titolo, autore e link; quelli di cui abbiamo il testo si aprono nell’app.",
+    "Sai da dove viene ogni testo."
+   ],
+   "widgets": [
+    "Widget sul tuo schermo",
+    "Prossima preghiera, Orari di oggi, Data, Versetto del giorno, Hadith del giorno, Tasbih e Adhkar. Su iPhone anche: Percorso del sole, Iftar nei giorni di digiuno e Hadith qudsi del giorno, e alcuni widget compaiono anche sulla schermata di blocco e sull’orologio.",
+    "La tua giornata sulla schermata Home, senza aprire l’app."
+   ],
+   "look": [
+    "{look}",
+    "Scegli un aspetto per la tua home, o «{builder}»: ordina le sue sezioni e nascondi ciò che non ti serve.",
+    "La tua pagina, come ti piace."
+   ],
+   "calendar": [
+    "Il calendario e la tua giornata",
+    "Il calendario Umm al-Qura con i giorni in cui è raccomandato digiunare e un promemoria prima con la sua prova, e le tue cinque preghiere, il piano di memorizzazione e la tua khatma, solo sul tuo telefono.",
+    "Non perdere i giorni di merito, e sii costante senza pressione."
+   ],
+   "end": [
+    "Inizia la giornata con «Muslim»",
+    "Questo è stato un breve giro. L’app offre di più: tasbih, qibla, moschee vicine e libri di credo, tutto in {langs} lingue.",
+    "Gratuita, senza pubblicità, senza account."
+   ]
+  },
+  "listen_h": "Ascolta l’adhan",
+  "listen_p": "Le voci dell’adhan nell’app: {muezzins} muezzin, ognuno con l’inizio dell’adhan e, al Fajr, «⁨الصلاة خير من النوم⁩». Tocca per ascoltare un breve estratto.",
+  "listen_credit": "La registrazione di Doha è di pubblico dominio; quelle dei muezzin delle due Sacre Moschee sono usate con permesso.",
+  "view_open": "Vedi la carta a schermo intero",
+  "view_close": "Chiudi",
+  "view_prev": "Precedente",
+  "web_ad_not": "Solo nell’app installata: l’adhan con la voce dei muezzin, i promemoria degli adhkar e del digiuno, e i widget.",
+  "play_small": "Scarica su"
+ },
+ "az": {
+  "feats": {
+   "muezzins": [
+    "Müəzzinlər",
+    "{muezzins} səs, sübhdə isə “⁨الصلاة خير من النوم⁩”"
+   ],
+   "meaning": [
+    "Tələffüz və məna",
+    "Hər zikrin altında, öz dilində"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "Hər gün bir qüdsi hədis, dərəcəsi və mənbəyi ilə"
+   ],
+   "library": [
+    "Kitabxana",
+    "Tətbiqin sitat gətirdiyi {books} kitab"
+   ],
+   "widgets": [
+    "Vidjetlər",
+    "Növbəti namaz, zikrlər, günün ayəsi"
+   ],
+   "look": [
+    "{look}",
+    "Ana səhifənin görünüşünü seç və ya “{builder}”"
+   ],
+   "times": [
+    "Azan və vaxtlar",
+    "Hər vaxt, nə vaxt bitdiyi və mənbəyi"
+   ]
+  },
+  "steps": {
+   "home": [
+    "Günün bir səhifədə",
+    "Mehrabdakı səma saatına uyğun dəyişir: namaz vaxtları boyunca günəşin yolu və qiblə. Altında növbəti namaz vaxtının bitməsi və mənbəyi ilə, bugünkü qüdsi hədis və günün mətnləri.",
+    "Hər şey ana səhifədən bir toxunuş uzaqdadır."
+   ],
+   "ramadan": [
+    "Ramazan bir səhifədə",
+    "İftara qalan vaxt, iftarda deyilən sözlər mənbəyi ilə birlikdə, bütün ayın namaz vaxtları və səhifələri ayın qalan günlərinə bölünən xətm. «Sahur zəngli saatı» sübh azanından, seçdiyin qədər əvvəl çalır və sən onu yandırana qədər sönülü qalır.",
+    "İftara nə qədər qaldığını ilk baxışdan bilirsən."
+   ],
+   "muezzins": [
+    "Azan seçdiyin səslə",
+    "{muezzins} müəzzin: Doha, Məscidül-Haram və Peyğəmbər məscidinin müəzzinləri. Hər namazın öz səsi, tam azan və ya başlanğıcı, sübhdə isə “⁨الصلاة خير من النوم⁩”.",
+    "Seçməzdən əvvəl hər müəzzini dinlə."
+   ],
+   "adhkar": [
+    "Zikrlər",
+    "Səhər və axşam zikrləri mətni, dərəcəsi və mənbəyi ilə, hər hal üçün bir zikr. Hər birinin altında tələffüzü və öz dilində mənası.",
+    "Allahı səhih olanla zikr et və dediyini anla."
+   ],
+   "library": [
+    "Kitabxana",
+    "Tətbiqin sitat gətirdiyi {books} kitab, hər biri adı, müəllifi və keçidi ilə; mətni bizdə olanlar tətbiqin içində açılır.",
+    "Hər mətnin haradan gəldiyini bilirsən."
+   ],
+   "widgets": [
+    "Ekranında vidjetlər",
+    "Növbəti namaz, Bugünkü vaxtlar, Tarix, Günün ayəsi, Günün hədisi, Təsbeh və Zikrlər. iPhone-da həmçinin: Günəşin yolu, oruc günlərində İftar və Günün qüdsi hədisi; bəzi vidjetlər kilid ekranında və saatda da görünür.",
+    "Tətbiqi açmadan günün ana ekranda."
+   ],
+   "look": [
+    "{look}",
+    "Ana səhifən üçün bir görünüş seç və ya “{builder}”: bölmələrini sırala, lazım olmayanı gizlət.",
+    "Səhifən, istədiyin kimi."
+   ],
+   "calendar": [
+    "Təqvim və günün",
+    "Oruc tutmaq müstəhəb olan günlər və onlardan əvvəl dəlili ilə xatırlatma olan Ümmül-Qura təqvimi, beş vaxt namazın, hifz planın və xətmin, yalnız telefonunda.",
+    "Fəzilətli günləri qaçırma, ibadətin təzyiqsiz və davamlı olsun."
+   ],
+   "end": [
+    "Gününə “Muslim” ilə başla",
+    "Bu qısa tur idi. Tətbiqdə daha çoxu var: təsbeh, qiblə, yaxın məscidlər və əqidə kitabları, hamısı {langs} dildə.",
+    "Pulsuz, reklamsız, hesabsız."
+   ]
+  },
+  "listen_h": "Azana qulaq as",
+  "listen_p": "Tətbiqdəki azan səsləri: {muezzins} müəzzin, hər birinin azan başlanğıcı, sübhdə isə “⁨الصلاة خير من النوم⁩”. Qısa hissəni dinləmək üçün toxun.",
+  "listen_credit": "Doha yazısı ictimai mülkiyyətdədir; Hərəmeyn müəzzinlərinin yazıları icazə ilə istifadə olunur.",
+  "view_open": "Kartı tam ekranda gör",
+  "view_close": "Bağla",
+  "view_prev": "Əvvəlki",
+  "web_ad_not": "Yalnız quraşdırılmış tətbiqdə: müəzzinlərin səsi ilə azan, zikr və oruc xatırlatmaları və vidjetlər.",
+  "play_small": "Yükləyin"
+ },
+ "kk": {
+  "feats": {
+   "muezzins": [
+    "Муәззиндер",
+    "{muezzins} дауыс, таң намазында «⁨الصلاة خير من النوم⁩»"
+   ],
+   "meaning": [
+    "Айтылуы мен мағынасы",
+    "Әр зікірдің астында, өз тіліңізде"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "Күн сайын бір құдси хадис, дәрежесі мен дереккөзімен"
+   ],
+   "library": [
+    "Кітапхана",
+    "Қолданба дәйексөз алатын {books} кітап"
+   ],
+   "widgets": [
+    "Виджеттер",
+    "Келесі намаз, зікірлер, күннің аяты"
+   ],
+   "look": [
+    "{look}",
+    "Басты беттің көрінісін таңдаңыз немесе «{builder}»"
+   ],
+   "times": [
+    "Азан және уақыттар",
+    "Әр уақыт, оның аяқталуы және дереккөзі"
+   ]
+  },
+  "steps": {
+   "home": [
+    "Күніңіз бір бетте",
+    "Михрабтағы аспан сағатыңызға ілеседі: намаз уақыттары арқылы күннің жолы және құбыла. Астында келесі намаз уақытының аяқталуы мен дереккөзімен, бүгінгі құдси хадис және күннің мәтіндері.",
+    "Бәрі басты беттен бір жанасу жерде."
+   ],
+   "ramadan": [
+    "Рамазан бір бетте",
+    "Ауызашарға дейін қалған уақыт, ауыз ашарда айтылатын сөздер дереккөзімен, бүкіл айдың намаз уақыттары және беттері айдың қалған күндеріне бөлінетін хатым. «Сәресі оятқышы» таң намазының азанынан өзіңіз таңдаған уақыт бұрын шырылдайды және оны өзіңіз қоспайынша өшірулі тұрады.",
+    "Ауызашарға қанша қалғанын бір қарағаннан білесіз."
+   ],
+   "muezzins": [
+    "Азан сіз таңдаған дауыспен",
+    "{muezzins} муәззин: Доха және әл-Харам мешіті мен Пайғамбар мешітінің муәззиндері. Әр намаздың өз дыбысы, толық азан немесе оның басы, таң намазында «⁨الصلاة خير من النوم⁩».",
+    "Таңдамас бұрын әр муәззинді тыңдаңыз."
+   ],
+   "adhkar": [
+    "Зікірлер",
+    "Таңғы және кешкі зікірлер мәтінімен, дәрежесімен және дереккөзімен, әр жағдайға бір зікір. Әрқайсысының астында айтылуы мен өз тіліңіздегі мағынасы.",
+    "Алланы сенімді нәрсемен еске алыңыз, айтқаныңызды түсініңіз."
+   ],
+   "library": [
+    "Кітапхана",
+    "Қолданба дәйексөз алатын {books} кітап, әрқайсысы атауымен, авторымен және сілтемесімен; мәтіні бізде барлары қолданбаның ішінде ашылады.",
+    "Әр мәтіннің қайдан келгенін білесіз."
+   ],
+   "widgets": [
+    "Экраныңыздағы виджеттер",
+    "Келесі намаз, бүгінгі уақыттар, күн-ай, күннің аяты, күннің хадисі, тәспі және зікірлер. iPhone-да тағы: күннің жолы, ораза күндеріндегі ауызашар және күннің құдси хадисі; кейбір виджеттер құлып экраны мен сағатта да көрінеді.",
+    "Қолданбаны ашпай-ақ күніңіз басты экранда."
+   ],
+   "look": [
+    "{look}",
+    "Басты бетке көрініс таңдаңыз немесе «{builder}»: бөлімдерін реттеп, қажетсізін жасырыңыз.",
+    "Бетіңіз, өзіңіз қалағандай."
+   ],
+   "calendar": [
+    "Күнтізбе және күніңіз",
+    "Ораза ұстау мұстахаб күндер мен олардың алдында дәлелімен еске салу бар Умм әл-Құра күнтізбесі, сондай-ақ бес уақыт намазыңыз, жаттау жоспарыңыз бен хатымыңыз, тек телефоныңызда.",
+    "Абзал күндерді жіберіп алмаңыз, ғибадатыңыз қысымсыз тұрақты болсын."
+   ],
+   "end": [
+    "Күніңізді «Muslim»-мен бастаңыз",
+    "Бұл қысқа танысу еді. Қолданбада одан да көп бар: тәспі, құбыла, жақын мешіттер және ақида кітаптары, бәрі {langs} тілде.",
+    "Тегін, жарнамасыз, аккаунтсыз."
+   ]
+  },
+  "listen_h": "Азанды тыңдаңыз",
+  "listen_p": "Қолданбадағы азан дауыстары: {muezzins} муәззин, әрқайсысының азан басы, таң намазында «⁨الصلاة خير من النوم⁩». Қысқа үзінді тыңдау үшін басыңыз.",
+  "listen_credit": "Доха жазбасы қоғамдық игілікте; екі қасиетті мешіттің муәззиндерінің жазбалары рұқсатпен қолданылады.",
+  "view_open": "Карточканы толық экранда көру",
+  "view_close": "Жабу",
+  "view_prev": "Алдыңғы",
+  "web_ad_not": "Тек орнатылған қолданбада: муәззиндердің дауысымен азан, зікір мен ораза еске салғыштары және виджеттер.",
+  "app": {
+   "listen": "Тыңдау",
+   "stop": "Тоқтату",
+   "opening": "Азанның басы",
+   "fajr": "Таң намазы: ⁨الصلاة خير من النوم⁩",
+   "mosques": {
+    "makkah": "Әл-Харам мешіті",
+    "madinah": "Пайғамбар мешіті"
+   },
+   "permission": "Екі қасиетті мешіттің муәззиндерінің жазбалары рұқсатпен қолданылады:",
+   "qudsi": "Күннің құдси хадисі",
+   "look": "Күніңіздің көрінісі",
+   "builder": "Бетіңізді безендіріңіз",
+   "names": {
+    "doha": "Доха"
+   },
+   "d": {
+    "madinah": "Пайғамбар мешіті",
+    "andalus": "Андалус",
+    "roshan": "Рошан",
+    "oasis": "Оазис",
+    "nastaliq": "Насталиқ",
+    "manuscript": "Қолжазба",
+    "tadhhib": "Тазхиб",
+    "goldleaf": "Алтын жапырақ",
+    "iznik": "Изник · Классикалық",
+    "zellige": "Зеллиж",
+    "mamluk": "Мәмлүк жұлдызы",
+    "kufic": "Куфи",
+    "mihrab": "Михраб",
+    "tashjir": "Ташжир",
+    "geometry": "Геометрия",
+    "night": "Түн",
+    "marble": "Мәрмәр",
+    "ruqaa": "Рұқға",
+    "paper": "Қағаз",
+    "desert": "Шөл",
+    "dawn": "Таң",
+    "simple": "Қарапайым",
+    "iznik2": "Изник"
+   }
+  },
+  "play_small": "Жүктеп алыңыз"
+ },
+ "kmr": {
+  "feats": {
+   "muezzins": [
+    "Bangdêr",
+    "{muezzins} deng, û di sibê de “⁨الصلاة خير من النوم⁩”"
+   ],
+   "meaning": [
+    "Bilêvkirin û wate",
+    "Di bin her zikrê de, bi zimanê te"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "Her roj hedîseke qudsî, bi pile û çavkaniya wê"
+   ],
+   "library": [
+    "Pirtûkxane",
+    "{books} pirtûkên ku sepan jê vediguhêze"
+   ],
+   "widgets": [
+    "Wîdget",
+    "Nimêja din, zikir, ayeta rojê"
+   ],
+   "look": [
+    "{look}",
+    "Xuyabûna rûpela sereke hilbijêre, an “{builder}”"
+   ],
+   "times": [
+    "Bang û dem",
+    "Her dem, kengê diqede û çavkaniya wê"
+   ]
+  },
+  "steps": {
+   "home": [
+    "Roja te li ser rûpelekê",
+    "Ezman di mihrabê de li gorî saeta te diguhere: rêya rojê di demên nimêjê re û qible. Li jêr nimêja din bi dawiya dema wê û çavkaniya wê, hedîsa qudsî ya îro û nivîsên rojê.",
+    "Her tişt bi destdanekê ji rûpela sereke ye."
+   ],
+   "ramadan": [
+    "Remezan li ser rûpelekê",
+    "Dema mayî heta fitarê, tiştê ku di fitarê de tê gotin bi çavkaniya xwe, demên nimêjê yên tevahiya mehê, û xetmek ku rûpelên wê li ser rojên mayî yên mehê têne parvekirin. “Alarma paşîvê” berî banga sibehê, bi qasî ku tu hildibijêrî, lêdide û heta ku tu venekî girtî dimîne.",
+    "Di nihêrîna pêşîn de dizanî çiqas maye heta fitarê."
+   ],
+   "muezzins": [
+    "Bang bi dengê ku tu hildibijêrî",
+    "{muezzins} bangdêr: Doha, û bangdêrên Mizgefta Heram û Mizgefta Pêxember. Her nimêj bi dengê xwe, banga tevahî an destpêka wê, û di sibê de “⁨الصلاة خير من النوم⁩”.",
+    "Berî ku hilbijêrî guh bide her bangdêrî."
+   ],
+   "adhkar": [
+    "Zikir",
+    "Zikirên sibê û êvarê bi nivîs, pile û çavkaniya wan, û zikirek ji bo her rewşê. Di bin her yekê de bilêvkirin û wateya wê bi zimanê te.",
+    "Bi ya rast bîranîna Xwedê bike, û tiştê dibêjî fêm bike."
+   ],
+   "library": [
+    "Pirtûkxane",
+    "{books} pirtûkên ku sepan jê vediguhêze, her yek bi sernav, nivîskar û girêdana xwe; yên ku nivîsa wan li cem me ye di nav sepanê de vedibin.",
+    "Tu dizanî her nivîs ji ku hatiye."
+   ],
+   "widgets": [
+    "Wîdget li ser ekrana te",
+    "Nimêja din, demên îro, dîrok, ayeta rojê, hedîsa rojê, tizbî û zikir. Li ser iPhone herwiha: rêya rojê, fitar di rojên rojiyê de û hedîsa qudsî ya rojê, û hin wîdget li ser ekrana kilîtkirî û li ser saetê jî xuya dibin.",
+    "Roja te li ser ekrana sereke bêyî vekirina sepanê."
+   ],
+   "look": [
+    "{look}",
+    "Ji bo rûpela sereke xuyabûnekê hilbijêre, an “{builder}”: beşên wê rêz bike û ya ku ne hewce ye veşêre.",
+    "Rûpela te, wek ku tu dixwazî."
+   ],
+   "calendar": [
+    "Salname û roja te",
+    "Salnameya Umm el-Qura bi rojên ku rojî tê de sunnet e û bîranînek berî wan bi delîlê, û pênc nimêjên te, plana hifzê û xetma te, tenê li ser telefona te.",
+    "Rojên bi fezîlet ji dest nede, û perestina te bê zext berdewam be."
+   ],
+   "end": [
+    "Roja xwe bi “Muslim” dest pê bike",
+    "Ev nasînek kurt bû. Di sepanê de hîn zêdetir heye: tesbîh, qible, mizgeftên nêzîk û pirtûkên eqîdeyê, hemû bi {langs} zimanan.",
+    "Belaş, bê reklam, bê hesab."
+   ]
+  },
+  "listen_h": "Guh bide bangê",
+  "listen_p": "Dengên bangê di sepanê de: {muezzins} bangdêr, her yek bi destpêka bangê, û di sibê de “⁨الصلاة خير من النوم⁩”. Ji bo bihîstina perçeyek kurt bitikîne.",
+  "listen_credit": "Tomara Dohayê di qada giştî de ye; tomarên bangdêrên du mizgeftên pîroz bi destûrê tên bikaranîn.",
+  "view_open": "Kartê di ekrana tijî de bibîne",
+  "view_close": "Bigire",
+  "view_prev": "Berê",
+  "web_ad_not": "Tenê di sepana sazkirî de: bang bi dengê bangdêran, bîrxistinên zikir û rojiyê, û wîdget.",
+  "app": {
+   "listen": "Guhdarî bike",
+   "stop": "Rawestîne",
+   "opening": "Destpêka bangê",
+   "fajr": "Sibe: ⁨الصلاة خير من النوم⁩",
+   "mosques": {
+    "makkah": "Mizgefta Heram",
+    "madinah": "Mizgefta Pêxember"
+   },
+   "permission": "Tomarên bangdêrên du mizgeftên pîroz bi destûrê tên bikaranîn:",
+   "qudsi": "Hedîsa qudsî ya rojê",
+   "look": "Xuyabûna roja te",
+   "builder": "Rûpela xwe dîzayn bike",
+   "names": {
+    "doha": "Doha"
+   },
+   "d": {
+    "madinah": "Mizgefta Pêxember",
+    "andalus": "Endulus",
+    "roshan": "Roşan",
+    "oasis": "Oaz",
+    "nastaliq": "Nesteliq",
+    "manuscript": "Destnivîs",
+    "tadhhib": "Tezhîb",
+    "goldleaf": "Pelê zêr",
+    "iznik": "Îznîk · Klasîk",
+    "zellige": "Zelîc",
+    "mamluk": "Stêra memlûkî",
+    "kufic": "Kûfî",
+    "mihrab": "Mihrab",
+    "tashjir": "Teşcîr",
+    "geometry": "Geometrî",
+    "night": "Şev",
+    "marble": "Mermer",
+    "ruqaa": "Riqa",
+    "paper": "Kaxez",
+    "desert": "Çol",
+    "dawn": "Berbang",
+    "simple": "Sade",
+    "iznik2": "Îznîk"
+   }
+  },
+  "play_small": "Daxe ji"
+ },
+ "ky": {
+  "feats": {
+   "muezzins": [
+    "Муэззиндер",
+    "{muezzins} үн, багымдатта «⁨الصلاة خير من النوم⁩»"
+   ],
+   "meaning": [
+    "Айтылышы жана мааниси",
+    "Ар бир зикирдин астында, өз тилиңизде"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "Күн сайын бир кудси хадис, даражасы жана булагы менен"
+   ],
+   "library": [
+    "Китепкана",
+    "Тиркеме цитата келтирген {books} китеп"
+   ],
+   "widgets": [
+    "Виджеттер",
+    "Кийинки намаз, зикирлер, күндүн аяты"
+   ],
+   "look": [
+    "{look}",
+    "Башкы беттин көрүнүшүн тандаңыз же «{builder}»"
+   ],
+   "times": [
+    "Азан жана убакыттар",
+    "Ар бир убакыт, качан бүтөрү жана булагы"
+   ]
+  },
+  "steps": {
+   "home": [
+    "Күнүңүз бир бетте",
+    "Мехрабдагы асман саатыңызга ылайык өзгөрөт: намаз убакыттары аркылуу күндүн жолу жана кыбыла. Астында кийинки намаз убактысынын бүтүшү жана булагы менен, бүгүнкү кудси хадис жана күндүн тексттери.",
+    "Баары башкы беттен бир тийүүдө."
+   ],
+   "ramadan": [
+    "Рамазан бир бетте",
+    "Ооз ачууга чейин калган убакыт, ооз ачканда айтыла турган сөздөр булагы менен, бүт айдын намаз убакыттары жана барактары айдын калган күндөрүнө бөлүнгөн хатм. «Сухур ойготкучу» багымдат азанынан өзүңүз тандаган убакытка эрте шыңгырайт жана аны өзүңүз күйгүзмөйүнчө өчүк турат.",
+    "Ооз ачууга канча калганын бир карап эле билесиз."
+   ],
+   "muezzins": [
+    "Азан сиз тандаган үн менен",
+    "{muezzins} муэззин: Доха жана Масжид аль-Харам менен Пайгамбар мечитинин муэззиндери. Ар бир намаздын өз үнү, толук азан же анын башы, багымдатта «⁨الصلاة خير من النوم⁩».",
+    "Тандоодон мурун ар бир муэззинди угуңуз."
+   ],
+   "adhkar": [
+    "Зикирлер",
+    "Эртең мененки жана кечки зикирлер тексти, даражасы жана булагы менен, ар бир абалга бир зикир. Ар биринин астында айтылышы жана өз тилиңиздеги мааниси.",
+    "Аллахты бекем нерсе менен эскериңиз, айтканыңызды түшүнүңүз."
+   ],
+   "library": [
+    "Китепкана",
+    "Тиркеме цитата келтирген {books} китеп, ар бири аталышы, автору жана шилтемеси менен; тексти бизде болгондору тиркеменин ичинде ачылат.",
+    "Ар бир тексттин кайдан келгенин билесиз."
+   ],
+   "widgets": [
+    "Экраныңыздагы виджеттер",
+    "Кийинки намаз, бүгүнкү убакыттар, дата, күндүн аяты, күндүн хадиси, тасбих жана зикирлер. iPhone’до дагы: күндүн жолу, орозо күндөрүндөгү ооз ачуу жана күндүн кудси хадиси; айрым виджеттер кулпу экранында жана саатта да көрүнөт.",
+    "Тиркемени ачпай эле күнүңүз башкы экранда."
+   ],
+   "look": [
+    "{look}",
+    "Башкы бетке көрүнүш тандаңыз же «{builder}»: бөлүмдөрүн иреттеп, кереги жогун жашырыңыз.",
+    "Барагыңыз, өзүңүз каалагандай."
+   ],
+   "calendar": [
+    "Календарь жана күнүңүз",
+    "Орозо кармоо мустахаб болгон күндөр жана алардын алдында далили менен эскертүү бар Умм аль-Кура календары, ошондой эле беш убак намазыңыз, жаттоо планыңыз жана хатмиңиз, телефонуңузда гана.",
+    "Артыкчылыктуу күндөрдү өткөрүп жибербеңиз, ибадатыңыз басымсыз туруктуу болсун."
+   ],
+   "end": [
+    "Күнүңүздү «Muslim» менен баштаңыз",
+    "Бул кыскача таанышуу болчу. Тиркемеде дагы көп бар: теспе, кыбыла, жакынкы мечиттер жана акыйда китептери, баары {langs} тилде.",
+    "Акысыз, жарнамасыз, аккаунтсуз."
+   ]
+  },
+  "listen_h": "Азанды угуңуз",
+  "listen_p": "Тиркемедеги азан үндөрү: {muezzins} муэззин, ар биринин азан башы, багымдатта «⁨الصلاة خير من النوم⁩». Кыска үзүндүнү угуу үчүн басыңыз.",
+  "listen_credit": "Доха жазуусу коомдук менчикте; эки ыйык мечиттин муэззиндеринин жазуулары уруксат менен колдонулат.",
+  "view_open": "Карточканы толук экранда көрүү",
+  "view_close": "Жабуу",
+  "view_prev": "Мурунку",
+  "web_ad_not": "Орнотулган тиркемеде гана: муэззиндердин үнү менен азан, зикир жана орозо эскертмелери жана виджеттер.",
+  "app": {
+   "listen": "Угуу",
+   "stop": "Токтотуу",
+   "opening": "Азандын башы",
+   "fajr": "Багымдат: ⁨الصلاة خير من النوم⁩",
+   "mosques": {
+    "makkah": "Масжид аль-Харам",
+    "madinah": "Пайгамбар мечити"
+   },
+   "permission": "Эки ыйык мечиттин муэззиндеринин жазуулары уруксат менен колдонулат:",
+   "qudsi": "Күндүн кудси хадиси",
+   "look": "Күнүңүздүн көрүнүшү",
+   "builder": "Барагыңызды жасаңыз",
+   "names": {
+    "doha": "Доха"
+   },
+   "d": {
+    "madinah": "Пайгамбар мечити",
+    "andalus": "Андалус",
+    "roshan": "Рошан",
+    "oasis": "Оазис",
+    "nastaliq": "Насталик",
+    "manuscript": "Кол жазма",
+    "tadhhib": "Тазхиб",
+    "goldleaf": "Алтын жалбырак",
+    "iznik": "Изник · Классикалык",
+    "zellige": "Зеллиж",
+    "mamluk": "Мамлүк жылдызы",
+    "kufic": "Куфи",
+    "mihrab": "Михраб",
+    "tashjir": "Ташжир",
+    "geometry": "Геометрия",
+    "night": "Түн",
+    "marble": "Мрамор",
+    "ruqaa": "Рукаа",
+    "paper": "Кагаз",
+    "desert": "Чөл",
+    "dawn": "Таң",
+    "simple": "Жөнөкөй",
+    "iznik2": "Изник"
+   }
+  },
+  "play_small": "Жүктөп алыңыз"
+ },
+ "sq": {
+  "feats": {
+   "muezzins": [
+    "Myezinët",
+    "{muezzins} zëra, dhe në sabah „⁨الصلاة خير من النوم⁩“"
+   ],
+   "meaning": [
+    "Shqiptimi dhe kuptimi",
+    "Nën çdo dhikër, në gjuhën tënde"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "Një hadith kudsij çdo ditë, me shkallën dhe burimin"
+   ],
+   "library": [
+    "Biblioteka",
+    "{books} libra që aplikacioni citon"
+   ],
+   "widgets": [
+    "Widget-et",
+    "Namazi i radhës, dhikret, ajeti i ditës"
+   ],
+   "look": [
+    "{look}",
+    "Zgjidh pamjen e faqes kryesore, ose „{builder}“"
+   ],
+   "times": [
+    "Ezani dhe kohët",
+    "Çdo kohë, kur mbaron dhe burimi i saj"
+   ]
+  },
+  "steps": {
+   "home": [
+    "Dita jote në një faqe",
+    "Qielli në mihrab ndjek orën tënde, me rrugën e diellit nëpër kohët e namazit dhe kiblën. Poshtë, namazi i radhës me fundin e kohës dhe burimin, hadithi kudsij i ditës dhe tekstet e ditës.",
+    "Gjithçka është një prekje larg nga faqja kryesore."
+   ],
+   "ramadan": [
+    "Ramazani në një faqe",
+    "Koha e mbetur deri në iftar, ajo që thuhet në iftar bashkë me burimin, kohët e namazit për gjithë muajin dhe një hatme, faqet e së cilës ndahen në ditët e mbetura të muajit. „Alarmi i syfyrit“ bie para ezanit të sabahut, aq më herët sa zgjedh ti, dhe qëndron i fikur derisa ta ndezësh.",
+    "Me një vështrim e di sa ka mbetur deri në iftar."
+   ],
+   "muezzins": [
+    "Ezani me zërin që zgjedh",
+    "{muezzins} myezinë: Doha, dhe myezinët e Xhamisë së Shenjtë dhe të Xhamisë së Profetit. Çdo namaz me zërin e vet, ezani i plotë ose fillimi i tij, dhe në sabah „⁨الصلاة خير من النوم⁩“.",
+    "Dëgjo çdo myezin para se të zgjedhësh."
+   ],
+   "adhkar": [
+    "Dhikret",
+    "Dhikret e mëngjesit dhe të mbrëmjes me tekstin, shkallën dhe burimin, dhe një dhikër për çdo rast. Nën secilin shqiptimi dhe kuptimi në gjuhën tënde.",
+    "Përmende Allahun me atë që është e vërtetuar, dhe kupto atë që thua."
+   ],
+   "library": [
+    "Biblioteka",
+    "{books} libra që aplikacioni citon, secili me titull, autor dhe lidhje; ata që tekstin e kemi hapen brenda aplikacionit.",
+    "E di nga vjen çdo tekst."
+   ],
+   "widgets": [
+    "Widget-e në ekranin tënd",
+    "Namazi i radhës, kohët e sotme, data, ajeti i ditës, hadithi i ditës, tesbihu dhe dhikret. Në iPhone edhe: rruga e diellit, iftari në ditët e agjërimit dhe hadithi kudsij i ditës, dhe disa widget-e shfaqen edhe në ekranin e kyçjes dhe në orë.",
+    "Dita jote në ekranin kryesor pa hapur aplikacionin."
+   ],
+   "look": [
+    "{look}",
+    "Zgjidh një pamje për faqen kryesore, ose „{builder}“: rendit pjesët e saj dhe fshih atë që s’të duhet.",
+    "Faqja jote, siç të pëlqen."
+   ],
+   "calendar": [
+    "Kalendari dhe dita jote",
+    "Kalendari Umm el-Kura me ditët kur agjërimi është i pëlqyer dhe një kujtesë para tyre me argumentin, dhe pesë namazet e tua, plani i hifzit dhe hatmja, vetëm në telefonin tënd.",
+    "Mos humb ditët e vlefshme, dhe qëndro i rregullt pa presion."
+   ],
+   "end": [
+    "Fillo ditën me „Muslim“",
+    "Kjo ishte një njohje e shkurtër. Në aplikacion ka edhe më shumë: tesbihu, kibla, xhamitë afër dhe librat e akides, të gjitha në {langs} gjuhë.",
+    "Falas, pa reklama, pa llogari."
+   ]
+  },
+  "listen_h": "Dëgjo ezanin",
+  "listen_p": "Zërat e ezanit në aplikacion: {muezzins} myezinë, secili me fillimin e ezanit, dhe në sabah „⁨الصلاة خير من النوم⁩“. Prek për të dëgjuar një pjesë të shkurtër.",
+  "listen_credit": "Incizimi i Dohës është në domenin publik; incizimet e myezinëve të dy xhamive të shenjta përdoren me leje.",
+  "view_open": "Shiko kartën në ekran të plotë",
+  "view_close": "Mbyll",
+  "view_prev": "E mëparshmja",
+  "web_ad_not": "Vetëm në aplikacionin e instaluar: ezani me zërat e myezinëve, kujtesat e dhikreve dhe të agjërimit, dhe widget-et.",
+  "app": {
+   "listen": "Dëgjo",
+   "stop": "Ndalo",
+   "opening": "Fillimi i ezanit",
+   "fajr": "Sabahu: ⁨الصلاة خير من النوم⁩",
+   "mosques": {
+    "makkah": "Xhamia e Shenjtë",
+    "madinah": "Xhamia e Profetit"
+   },
+   "permission": "Incizimet e myezinëve të dy xhamive të shenjta përdoren me leje:",
+   "qudsi": "Hadithi kudsij i ditës",
+   "look": "Pamja e ditës sate",
+   "builder": "Dizajno faqen tënde",
+   "names": {
+    "doha": "Doha"
+   },
+   "d": {
+    "madinah": "Xhamia e Pejgamberit",
+    "andalus": "Andaluzia",
+    "roshan": "Roshan",
+    "oasis": "Oaza",
+    "nastaliq": "Nastalik",
+    "manuscript": "Dorëshkrim",
+    "tadhhib": "Tezhib",
+    "goldleaf": "Fletë ari",
+    "iznik": "Iznik · Klasik",
+    "zellige": "Zelixh",
+    "mamluk": "Ylli mamluk",
+    "kufic": "Kufi",
+    "mihrab": "Mihrabi",
+    "tashjir": "Tashxhir",
+    "geometry": "Gjeometri",
+    "night": "Nata",
+    "marble": "Mermer",
+    "ruqaa": "Rika",
+    "paper": "Letër",
+    "desert": "Shkretëtira",
+    "dawn": "Agimi",
+    "simple": "E thjeshtë",
+    "iznik2": "Iznik"
+   }
+  },
+  "play_small": "Shkarko nga"
+ },
+ "tg": {
+  "feats": {
+   "muezzins": [
+    "Муаззинон",
+    "{muezzins} овоз, дар бомдод «⁨الصلاة خير من النوم⁩»"
+   ],
+   "meaning": [
+    "Талаффуз ва маъно",
+    "Зери ҳар зикр, ба забони шумо"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "Ҳар рӯз як ҳадиси қудсӣ, бо дараҷа ва манбааш"
+   ],
+   "library": [
+    "Китобхона",
+    "{books} китобе, ки барнома аз онҳо иқтибос меорад"
+   ],
+   "widgets": [
+    "Виҷетҳо",
+    "Намози навбатӣ, зикрҳо, ояти рӯз"
+   ],
+   "look": [
+    "{look}",
+    "Намуди саҳифаи асосиро интихоб кунед ё «{builder}»"
+   ],
+   "times": [
+    "Азон ва вақтҳо",
+    "Ҳар вақт, кай ба охир мерасад ва манбааш"
+   ]
+  },
+  "steps": {
+   "home": [
+    "Рӯзи шумо дар як саҳифа",
+    "Осмон дар меҳроб бо соати шумо ҳамроҳ аст: роҳи офтоб аз миёни вақтҳои намоз ва қибла. Дар зераш намози навбатӣ бо анҷоми вақт ва манбааш, ҳадиси қудсии имрӯз ва матнҳои рӯз.",
+    "Ҳама чиз як ламс аз саҳифаи асосӣ дур аст."
+   ],
+   "ramadan": [
+    "Рамазон дар як саҳифа",
+    "Вақти то ифтор монда, суханоне, ки ҳангоми ифтор гуфта мешаванд, бо манбаашон, вақтҳои намози тамоми моҳ ва хатме, ки саҳифаҳояш ба рӯзҳои боқимондаи моҳ тақсим мешаванд. «Соати зангдори саҳарӣ» пеш аз азони бомдод, ҳамон қадар пештар, ки шумо интихоб мекунед, занг мезанад ва то онро фурӯзон накунед, хомӯш мемонад.",
+    "Бо як нигоҳ медонед, ки то ифтор чӣ қадар мондааст."
+   ],
+   "muezzins": [
+    "Азон бо овозе, ки интихоб мекунед",
+    "{muezzins} муаззин: Доҳа ва муаззинони Масҷидулҳаром ва Масҷиди Паёмбар. Ҳар намоз овози худро дорад, азони пурра ё оғозаш, дар бомдод «⁨الصلاة خير من النوم⁩».",
+    "Пеш аз интихоб ҳар муаззинро гӯш кунед."
+   ],
+   "adhkar": [
+    "Зикрҳо",
+    "Зикрҳои субҳ ва шом бо матн, дараҷа ва манбаашон, ва зикре барои ҳар ҳол. Зери ҳар кадом талаффуз ва маънояш ба забони шумо.",
+    "Аллоҳро бо он чи собит аст ёд кунед ва гуфтаатонро фаҳмед."
+   ],
+   "library": [
+    "Китобхона",
+    "{books} китобе, ки барнома аз онҳо иқтибос меорад, ҳар яке бо ном, муаллиф ва пайванд; онҳое, ки матнашон назди мост, дар худи барнома кушода мешаванд.",
+    "Медонед, ки ҳар матн аз куҷо омадааст."
+   ],
+   "widgets": [
+    "Виҷетҳо дар экрани шумо",
+    "Намози навбатӣ, вақтҳои имрӯз, сана, ояти рӯз, ҳадиси рӯз, тасбеҳ ва зикрҳо. Дар iPhone боз: роҳи офтоб, ифтор дар рӯзҳои рӯза ва ҳадиси қудсии рӯз; баъзе виҷетҳо дар экрани қулф ва соат низ намоён мешаванд.",
+    "Рӯзи шумо дар экрани асосӣ бе кушодани барнома."
+   ],
+   "look": [
+    "{look}",
+    "Барои саҳифаи асосӣ намуде интихоб кунед ё «{builder}»: бахшҳояшро тартиб диҳед ва нолозимро пинҳон кунед.",
+    "Саҳифаи шумо, чунон ки мехоҳед."
+   ],
+   "calendar": [
+    "Тақвим ва рӯзи шумо",
+    "Тақвими Уммулқуро бо рӯзҳое, ки рӯза гирифтан дар онҳо мустаҳаб аст ва ёдрасӣ пеш аз онҳо бо далел, инчунин панҷ намози шумо, нақшаи ҳифз ва хатм, танҳо дар телефони шумо.",
+    "Рӯзҳои фазилатнокро аз даст надиҳед, ибодататон бе фишор пайваста бошад."
+   ],
+   "end": [
+    "Рӯзатонро бо «Muslim» оғоз кунед",
+    "Ин шиносоии кӯтоҳ буд. Дар барнома боз ҳам зиёдтар ҳаст: тасбеҳ, қибла, масҷидҳои наздик ва китобҳои ақида, ҳама ба {langs} забон.",
+    "Ройгон, бе реклама, бе ҳисоб."
+   ]
+  },
+  "listen_h": "Азонро гӯш кунед",
+  "listen_p": "Овозҳои азон дар барнома: {muezzins} муаззин, ҳар кадом бо оғози азон, дар бомдод «⁨الصلاة خير من النوم⁩». Барои шунидани пораи кӯтоҳ пахш кунед.",
+  "listen_credit": "Сабти Доҳа моликияти умумӣ аст; сабтҳои муаззинони ду масҷиди муқаддас бо иҷозат истифода мешаванд.",
+  "view_open": "Кортро дар экрани пурра бинед",
+  "view_close": "Пӯшидан",
+  "view_prev": "Қаблӣ",
+  "web_ad_not": "Танҳо дар барномаи насбшуда: азон бо овози муаззинон, ёдрасиҳои зикр ва рӯза ва виҷетҳо.",
+  "app": {
+   "listen": "Гӯш кардан",
+   "stop": "Қатъ",
+   "opening": "Оғози азон",
+   "fajr": "Бомдод: ⁨الصلاة خير من النوم⁩",
+   "mosques": {
+    "makkah": "Масҷидулҳаром",
+    "madinah": "Масҷиди Паёмбар"
+   },
+   "permission": "Сабтҳои муаззинони ду масҷиди муқаддас бо иҷозат истифода мешаванд:",
+   "qudsi": "Ҳадиси қудсии рӯз",
+   "look": "Намуди рӯзи шумо",
+   "builder": "Саҳифаи худро тарҳрезӣ кунед",
+   "names": {
+    "doha": "Доҳа"
+   },
+   "d": {
+    "madinah": "Масҷиди Набавӣ",
+    "andalus": "Андалус",
+    "roshan": "Рошан",
+    "oasis": "Воҳа",
+    "nastaliq": "Настаълиқ",
+    "manuscript": "Дастнавис",
+    "tadhhib": "Тазҳиб",
+    "goldleaf": "Варақи тилло",
+    "iznik": "Изник · Классикӣ",
+    "zellige": "Зеллиҷ",
+    "mamluk": "Ситораи мамлукӣ",
+    "kufic": "Куфӣ",
+    "mihrab": "Меҳроб",
+    "tashjir": "Ташҷир",
+    "geometry": "Ҳандаса",
+    "night": "Шаб",
+    "marble": "Мармар",
+    "ruqaa": "Руқъа",
+    "paper": "Коғаз",
+    "desert": "Биёбон",
+    "dawn": "Субҳ",
+    "simple": "Содда",
+    "iznik2": "Изник"
+   }
+  },
+  "play_small": "Боргирӣ аз"
+ },
+ "tk": {
+  "feats": {
+   "muezzins": [
+    "Müeddinler",
+    "{muezzins} ses, ertir namazynda “⁨الصلاة خير من النوم⁩”"
+   ],
+   "meaning": [
+    "Aýdylyşy we manysy",
+    "Her zikiriň aşagynda, öz diliňizde"
+   ],
+   "qudsi": [
+    "{qudsi}",
+    "Her gün bir kudsy hadys, derejesi we çeşmesi bilen"
+   ],
+   "library": [
+    "Kitaphana",
+    "Programmanyň sitata getirýän {books} kitaby"
+   ],
+   "widgets": [
+    "Widgetler",
+    "Indiki namaz, zikirler, günüň aýaty"
+   ],
+   "look": [
+    "{look}",
+    "Baş sahypanyň görnüşini saýlaň ýa-da “{builder}”"
+   ],
+   "times": [
+    "Azan we wagtlar",
+    "Her wagt, haçan gutarýandygy we çeşmesi"
+   ]
+  },
+  "steps": {
+   "home": [
+    "Günüňiz bir sahypada",
+    "Mihrapdaky asman sagadyňyza görä üýtgeýär: namaz wagtlarynyň üstünden günüň ýoly we kyble. Aşagynda indiki namaz wagtynyň gutarýan pursaty we çeşmesi bilen, şu günüň kudsy hadysy we günüň tekstleri.",
+    "Hemme zat baş sahypadan bir degme uzaklykda."
+   ],
+   "ramadan": [
+    "Remezan bir sahypada",
+    "Agzaçara çenli galan wagt, agzaçarda aýdylýan sözler çeşmesi bilen, tutuş aýyň namaz wagtlary we sahypalary aýyň galan günlerine paýlanýan hatym. “Säherlik jaňly sagady” ertir azanyndan öň, özüňiziň saýlan wagtyňyzça öň jyrlaýar we ony özüňiz açýançaňyz öçük durýar.",
+    "Agzaçara näçe wagt galanyny bir seredişde bilýärsiňiz."
+   ],
+   "muezzins": [
+    "Azan siziň saýlan sesiňiz bilen",
+    "{muezzins} müeddin: Doha, Mesjidi Haram we Pygamberiň metjidiniň müeddinleri. Her namazyň öz sesi, doly azan ýa-da onuň başy, ertir namazynda “⁨الصلاة خير من النوم⁩”.",
+    "Saýlamazdan öň her müeddini diňläň."
+   ],
+   "adhkar": [
+    "Zikirler",
+    "Ertirki we agşamky zikirler teksti, derejesi we çeşmesi bilen, her ýagdaý üçin bir zikir. Her biriniň aşagynda aýdylyşy we öz diliňizdäki manysy.",
+    "Allahy sahyh zat bilen ýatlaň we aýdýanyňyza düşüniň."
+   ],
+   "library": [
+    "Kitaphana",
+    "Programmanyň sitata getirýän {books} kitaby, her biri ady, awtory we baglanyşygy bilen; teksti bizde barlary programmanyň içinde açylýar.",
+    "Her tekstiň nireden gelendigini bilýärsiňiz."
+   ],
+   "widgets": [
+    "Ekranyňyzda widgetler",
+    "Indiki namaz, şu günki wagtlar, sene, günüň aýaty, günüň hadysy, tesbih we zikirler. iPhone-da ýene: günüň ýoly, oraza günlerinde agzaçar we günüň kudsy hadysy; käbir widgetler gulp ekranynda we sagatda hem görünýär.",
+    "Programmany açmazdan günüňiz baş ekranda."
+   ],
+   "look": [
+    "{look}",
+    "Baş sahypa üçin görnüş saýlaň ýa-da “{builder}”: bölümlerini tertipläň we geregi ýoguny gizläň.",
+    "Sahypaňyz, isleýşiňiz ýaly."
+   ],
+   "calendar": [
+    "Senenama we günüňiz",
+    "Oraza tutmak müstahap bolan günler we olardan öň delili bilen ýatlatma bar bolan Ummul-Kura senenamasy, şeýle hem bäş wagt namazyňyz, ýat tutmak meýilnamaňyz we hatmyňyz, diňe telefonyňyzda.",
+    "Fazyletli günleri sypdyrmaň, ybadatyňyz basyşsyz yzygiderli bolsun."
+   ],
+   "end": [
+    "Günüňizi “Muslim” bilen başlaň",
+    "Bu gysga tanyşlyk boldy. Programmada has köp zat bar: tesbih, kyble, ýakyn metjitler we akyda kitaplary, hemmesi {langs} dilde.",
+    "Mugt, mahabatsyz, hasapsyz."
+   ]
+  },
+  "listen_h": "Azany diňläň",
+  "listen_p": "Programmadaky azan sesleri: {muezzins} müeddin, her biriniň azan başy, ertir namazynda “⁨الصلاة خير من النوم⁩”. Gysga bölegi diňlemek üçin basyň.",
+  "listen_credit": "Doha ýazgysy jemgyýetçilik eýeçiliginde; iki mukaddes metjidiň müeddinleriniň ýazgylary rugsat bilen ulanylýar.",
+  "view_open": "Kartoçkany doly ekranda görmek",
+  "view_close": "Ýap",
+  "view_prev": "Öňki",
+  "web_ad_not": "Diňe gurlan programmada: müeddinleriň sesi bilen azan, zikir we oraza ýatlatmalary we widgetler.",
+  "app": {
+   "listen": "Diňle",
+   "stop": "Duruz",
+   "opening": "Azanyň başy",
+   "fajr": "Ertir: ⁨الصلاة خير من النوم⁩",
+   "mosques": {
+    "makkah": "Mesjidi Haram",
+    "madinah": "Pygamberiň metjidi"
+   },
+   "permission": "Iki mukaddes metjidiň müeddinleriniň ýazgylary rugsat bilen ulanylýar:",
+   "qudsi": "Günüň kudsy hadysy",
+   "look": "Günüňiziň görnüşi",
+   "builder": "Sahypaňyzy dizaýn ediň",
+   "names": {
+    "doha": "Doha"
+   },
+   "d": {
+    "madinah": "Pygamberiň metjidi",
+    "andalus": "Andalus",
+    "roshan": "Roşan",
+    "oasis": "Oazis",
+    "nastaliq": "Nastalik",
+    "manuscript": "Golýazma",
+    "tadhhib": "Tezhib",
+    "goldleaf": "Altyn ýaprak",
+    "iznik": "Iznik · Klassik",
+    "zellige": "Zellij",
+    "mamluk": "Memlük ýyldyzy",
+    "kufic": "Kufi",
+    "mihrab": "Mihrap",
+    "tashjir": "Taşjir",
+    "geometry": "Geometriýa",
+    "night": "Gije",
+    "marble": "Mermer",
+    "ruqaa": "Rukga",
+    "paper": "Kagyz",
+    "desert": "Çöl",
+    "dawn": "Daň",
+    "simple": "Ýönekeý",
+    "iznik2": "Iznik"
+   }
+  },
+  "play_small": "Ýükläp alyň"
+ }
+}

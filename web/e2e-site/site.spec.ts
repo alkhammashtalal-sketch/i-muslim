@@ -20,14 +20,18 @@ test.beforeEach(async ({ page }) => {
   await page.route(PASSAGE, (r) => r.fulfill({ json: fixture('passage-87-1.json'), headers: siteCors() }))
 })
 const SHOTS = process.env.SHOTS
+// The home pages (add-on 0072-add209's tour page, raised by add-on 0072-add277 into a page per language) have no «other
+// language» link but the language list; e2e-site/site277.spec.ts tests them. «/» follows the device's language, so the
+// Arabic home is opened as /?lang=ar.
 const PAGES = [
-  { path: '/', lang: 'ar', other: '/en/' },
+  { path: '/?lang=ar', lang: 'ar', other: null },
   { path: '/privacy', lang: 'ar', other: '/en/privacy' },
   { path: '/support', lang: 'ar', other: '/en/support' },
-  { path: '/en/', lang: 'en', other: '/' },
+  { path: '/en/', lang: 'en', other: null },
   { path: '/en/privacy', lang: 'en', other: '/privacy' },
   { path: '/en/support', lang: 'en', other: '/support' },
 ]
+const HOME = (p: string) => p === '/?lang=ar' || p === '/en/'
 const AR = { send: 'أرسل', sent: 'وصلت رسالتك، شكرًا لك.', failed: 'لم تصل الرسالة. تحقق من الاتصال وحاول مرة أخرى.', limited: 'وصلنا منك اليوم ما يكفي من الرسائل، شكرًا لك. يمكنك أن تكتب غدًا.' }
 const EN = { send: 'Send', sent: 'Your message arrived, thank you.' }
 
@@ -79,11 +83,13 @@ for (const p of PAGES) {
     // No horizontal scroll at phone width.
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
     // The other language's page is one tap away.
-    await page.locator('a.lang').click()
-    await expect(page).toHaveURL(new RegExp(`${p.other.replace(/\//g, '\\/')}$`))
+    if (p.other) {
+      await page.locator('a.lang').click()
+      await expect(page).toHaveURL(new RegExp(`${p.other.replace(/\//g, '\\/')}$`))
+    }
     if (SHOTS) {
       fs.mkdirSync(SHOTS, { recursive: true })
-      const name = p.path.replace(/^\/$/, '/home').replace(/\/$/, '/home').replace(/\//g, '-').replace(/^-/, '')
+      const name = p.path.replace(/\?lang=ar$/, 'home').replace(/\/$/, '/home').replace(/\//g, '-').replace(/^-/, '')
       for (const scheme of ['light'] as const) {
         await page.emulateMedia({ colorScheme: scheme })
         await page.goto(p.path)
@@ -92,22 +98,6 @@ for (const p of PAGES) {
       }
     }
   })
-}
-
-/** The store buttons of a home or download page: App Store first, a link; the Play Store after it, disabled «in testing»
- *  (its name «بلاي ستور» / «Play Store», add-on 0072-add179 §3). */
-async function expectStores(page: Page, lang: string) {
-  const stores = page.locator('[data-store]')
-  await expect(stores).toHaveCount(2)
-  await expect(stores.nth(0)).toHaveAttribute('data-store', 'app-store')
-  await expect(stores.nth(0)).toBeVisible()
-  await expect(stores.nth(0)).toHaveAttribute('href', 'https://apps.apple.com/app/id6822315551')
-  await expect(stores.nth(1)).toHaveAttribute('data-store', 'google-play')
-  await expect(stores.nth(1)).toBeVisible()
-  await expect(stores.nth(1)).toHaveAttribute('aria-disabled', 'true')
-  expect(await stores.nth(1).getAttribute('href')).toBeNull()
-  await expect(stores.nth(1)).toHaveText(lang === 'ar' ? 'بلاي ستور: قيد الاختبار' : 'Play Store: in testing')
-  await expect(page.locator('[data-web]')).toBeVisible()
 }
 
 type Run = { text: string; color: string; large: boolean; rects: { x: number; y: number; w: number; h: number }[] }
@@ -136,6 +126,9 @@ async function lowContrast(page: Page): Promise<string[]> {
       // The live name card is the app's card with the app's own stylesheet (name-card.css, imported whole); the app
       // measures every text of it against its declared ground, by day and night (web/e2e/v2-0072-names-luxury.spec.ts).
       if (el.closest('.live-name .nc')) continue
+      // The tour page (add209, add277): inside the phone are the app's own pictures and their status bar, measured in
+      // the app; «مسلم» in the header is the logotype (WCAG 1.4.3 exempts a logo's text).
+      if (el.closest('.screen, .mark')) continue
       const cs = getComputedStyle(el)
       if (cs.visibility === 'hidden' || cs.display === 'none') continue
       const range = document.createRange()
@@ -144,7 +137,10 @@ async function lowContrast(page: Page): Promise<string[]> {
       // disc's lapis ring, whose blue is the day's own ink; measured on its line box, as the app measures it
       // (web/e2e/v2-0071-sky.spec.ts T6, the element's box).
       const boxes = el.matches('.day-date .dc-day') ? [el.getBoundingClientRect()] : [...range.getClientRects()]
-      const rects = boxes.filter((r) => r.width > 1 && r.height > 1).map((r) => ({ x: r.left + scrollX, y: r.top + scrollY, w: r.width, h: r.height }))
+      // a text scrolled out of its box (the designs' strip) is not drawn there: only what its scroller shows is measured
+      let clip: DOMRect | null = null
+      for (let a = el.parentElement; a; a = a.parentElement) if (getComputedStyle(a).overflowX !== 'visible' && a !== document.body && a !== document.documentElement) { clip = a.getBoundingClientRect(); break }
+      const rects = boxes.filter((r) => r.width > 1 && r.height > 1 && (!clip || (r.left >= clip.left - 1 && r.right <= clip.right + 1))).map((r) => ({ x: r.left + scrollX, y: r.top + scrollY, w: r.width, h: r.height }))
       if (!rects.length) continue
       const size = parseFloat(cs.fontSize)
       const weight = parseInt(cs.fontWeight, 10)
@@ -208,7 +204,7 @@ for (const scheme of ['light', 'dark'] as const) {
   })
 }
 
-test('every link inside the site leads to a page; App Store a link, the Play Store disabled «in testing» until it exists', async ({ page, request, baseURL }) => {
+test('every link inside the site leads to a page; the App Store and the Play Store both links', async ({ page, request, baseURL }) => {
   const origin = new URL(baseURL!).origin
   for (const p of PAGES) {
     await page.goto(p.path)
@@ -222,39 +218,51 @@ test('every link inside the site leads to a page; App Store a link, the Play Sto
       const href = (await a.getAttribute('href'))!
       if (!href.startsWith(origin)) expect(await a.getAttribute('rel'), href).toContain('noreferrer')
     }
-    // Add-on 0072-add61 §3 and add-on 0072-add81 §2.2: on the two home pages the App Store button shows, with
-    // «افتح على الويب», and the Play Store shows disabled, with no link, «قيد الاختبار», until Android is published. The
-    // other pages carry no store button.
-    if (p.path === '/' || p.path === '/en/') await expectStores(page, p.lang)
-    else await expect(page.locator('[data-store]')).toHaveCount(0)
+    // Add-on 0072-add61 §3 and the update of 20 Dec: on the two home pages the App Store, the Play Store and «افتحه على
+    // الويب» are links. The other pages carry no store button.
+    if (HOME(p.path)) {
+      await expect(page.locator('a.store[href="https://apps.apple.com/app/id6822315551"]')).toBeVisible()
+      await expect(page.locator('a.store[data-web]')).toBeVisible()
+      // the Play Store beside it, a link (20 Dec): no «قيد الاختبار» mark, no disabled pill
+      await expect(page.locator('a.store[href="https://play.google.com/store/apps/details?id=com.alkhammashtalal.imuslim"]')).toBeVisible()
+      await expect(page.locator('.store.off, .playrow')).toHaveCount(0)
+    } else await expect(page.locator('[data-store]')).toHaveCount(0)
   }
   expect((await request.get('/nope')).status()).toBe(404)
   expect((await request.get('/_headers')).status()).toBe(404)
 })
 
-test('/get, the link of every QR code (add-on 0072-add81 §2): iPhone to the App Store, the download page elsewhere', async ({ browser, request, baseURL }) => {
-  const iphone = await request.get('/get', { headers: { 'user-agent': 'iPhone' }, maxRedirects: 0 })
-  expect([iphone.status(), iphone.headers().location]).toEqual([302, 'https://apps.apple.com/app/id6822315551'])
-  const android = await request.get('/get', { headers: { 'user-agent': 'Android' }, maxRedirects: 0 })
-  expect(android.status()).toBe(200)
-  expect(await android.text()).toContain('قيد الاختبار')
-  const origin = new URL(baseURL!).origin
-  for (const [ua, lang, other] of [
-    ['Mozilla/5.0 (Linux; Android 14; SM-S918B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.0.0 Mobile Safari/537.36', 'ar-SA', '/en/get'],
-    ['Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 Safari/537.36', 'en-US', '/get?lang=ar'],
-  ] as const) {
-    const ctx = await browser.newContext({ userAgent: ua, locale: lang, baseURL })
+test('/get and /app, the links of every QR code: a page for every device, and assets/route.js sends a phone to its store (20 Dec)', async ({ browser, baseURL, request }) => {
+  for (const path of ['/get', '/app']) {
+    for (const ua of ['iPhone', 'Android', 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7)', '']) {
+      const r = await request.get(path, { headers: ua ? { 'user-agent': ua } : {}, maxRedirects: 0 })
+      expect(r.status(), `${path} ${ua}`).toBe(200)
+    }
+    const stores: Record<string, string | null> = {
+      'Mozilla/5.0 (Linux; Android 14; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0 Mobile Safari/537.36': 'https://play.google.com/store/apps/details?id=com.alkhammashtalal.imuslim',
+      'Mozilla/5.0 (iPhone; CPU iPhone OS 18_6 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.6 Mobile/15E148 Safari/604.1': 'https://apps.apple.com/app/id6822315551',
+      'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0 Safari/537.36': null,
+    }
+    for (const [userAgent, store] of Object.entries(stores)) {
+      const ctx = await browser.newContext({ userAgent, baseURL, locale: 'ar-SA' })
+      const page = await ctx.newPage()
+      const left: string[] = []
+      await page.route(/^https:\/\/(play\.google\.com|apps\.apple\.com)\//, (r) => { left.push(r.request().url()); return r.fulfill({ status: 200, contentType: 'text/html', body: '<title>store</title>' }) })
+      await page.goto(path)
+      if (store) await expect.poll(() => left[0] ?? '', { message: `${path} ${userAgent}` }).toBe(store)
+      else {
+        await expect(page.locator('a[data-store="app-store"]')).toBeVisible()
+        await expect(page.locator('a[data-store="google-play"]')).toBeVisible()
+        expect(left).toEqual([])
+      }
+      await ctx.close()
+    }
+    // the same computer in Turkish: the home, which opens in its language with both stores on it, as /get did before 20 Dec
+    const ctx = await browser.newContext({ userAgent: Object.keys(stores)[2], baseURL, locale: 'tr-TR' })
     const page = await ctx.newPage()
-    const { requests, problems } = await watch(page)
-    expect((await page.goto('/get'))?.status()).toBe(200)
-    expect(await page.locator('html').getAttribute('lang')).toBe(lang.slice(0, 2))
-    await expectStores(page, lang.slice(0, 2))
-    expect(requests.map((r) => r.url()).filter((u) => !u.startsWith(origin) && !u.startsWith('data:'))).toEqual([])
-    expect(problems).toEqual([])
-    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
-    await page.locator('a.lang').click()
-    await expect(page).toHaveURL(`${origin}${other}`)
-    expect(await page.locator('html').getAttribute('lang')).toBe(lang.startsWith('ar') ? 'en' : 'ar')
+    await page.goto(path)
+    await expect(page.locator('html')).toHaveAttribute('lang', 'tr')
+    await expect(page.locator('a.store[href^="https://play.google.com/"]')).toBeVisible()
     await ctx.close()
   }
 })
@@ -318,107 +326,15 @@ test('support in English sends the same shape', async ({ page }) => {
   expect(bodies).toEqual([{ kind: 'support', note: 'Thank you for the app.' }])
 })
 
-test('the home pages: the QR code, the live B4 date card and the three screens from the app load from this site, nothing scrolls sideways', async ({ page }) => {
-  for (const p of ['/', '/en/']) {
-    await page.goto(p)
-    await expect(page.locator('.get img')).toBeVisible()
-    // The live card (add-on 0072-add89 §1): the approved painting at its own ratio, the Umm al-Qura date on the shamsa,
-    // the sky's four layers, and the occasion line under it.
-    const card = page.locator('.day-date')
-    await card.scrollIntoViewIfNeeded()
-    await expect(card.locator('.dc-day')).not.toBeEmpty()
-    await expect(card.locator('.dc-disc')).toBeVisible()
-    expect(await card.evaluate((el) => getComputedStyle(el).backgroundImage)).toMatch(/\/art\/card-date-B4\.webp/)
-    const box = (await card.boundingBox())!
-    expect(Math.abs(box.width / box.height - 1200 / 865)).toBeLessThan(0.01)
-    await expect(page.locator('.dc-occasion')).toHaveAttribute('href', /^https:\/\/i-muslim-next\.alkhammashtalal\.workers\.dev\/hadith\/\d+$/)
-    const shots = page.locator('ul.shots img')
-    await expect(shots).toHaveCount(3)
-    // The five feature sections, in add-on 0072-add93's order, each a real screen of the app.
-    await expect(page.locator('section.feature h2')).toHaveCount(7)
-    expect(await page.locator('section.feature h2').evaluateAll((hs) => hs.map((h) => h.id))).toEqual(['f-date', 'f-name', 'f-lesson', 'f-mushaf', 'f-adhkar', 'f-ask', 'f-times'])
-    await expect(page.locator('figure.feature-shot img')).toHaveCount(5)
-    for (const img of [...(await page.locator('figure.feature-shot img').all()), ...(await shots.all())]) {
-      await img.scrollIntoViewIfNeeded()
-      await expect.poll(() => img.evaluate((i) => (i as HTMLImageElement).complete && (i as HTMLImageElement).naturalWidth)).toBe(600)
-    }
-    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), p).toBe(true)
-  }
-})
-
-test.describe('the live date card in Riyadh', () => {
-  test.use({ timezoneId: 'Asia/Riyadh' })
-  test('its sky turns from Asr to Maghrib at the bound, with no location asked for (add-on 0072-add89 §1)', async ({ page, context }) => {
-    let asked = false
-    await page.exposeFunction('__asked', () => (asked = true))
-    await page.addInitScript(() => {
-      const geo = navigator.geolocation
-      if (geo) geo.getCurrentPosition = geo.watchPosition = (() => (window as unknown as { __asked: () => void }).__asked()) as never
-    })
-    // 2 November 2026: Maghrib in Riyadh at 17:13 by Umm al-Qura (worker/test/site-live-0072.test.ts).
-    await page.clock.install({ time: new Date('2026-11-02T17:12:00+03:00') })
-    await page.goto('/')
-    const card = page.locator('.day-date')
-    await expect(card).toHaveAttribute('data-sky', 'asr')
-    await expect(card.locator('.sky-l')).toHaveCount(4)
-    expect(await page.evaluate(() => document.documentElement.dataset.sky)).toBe('asr')
-    await expect(card.locator('.dc-day')).toHaveText('٢٢')
-    await expect(card).toHaveAttribute('aria-label', 'بطاقة التاريخ: الاثنين · ٢٢ جمادى الأولى ١٤٤٨ هـ · ٢ نوفمبر ٢٠٢٦')
-    await page.clock.fastForward(90_000)
-    await expect(card).toHaveAttribute('data-sky', 'maghrib')
-    await expect(card.locator('.sky-l:not(.is-leaving)')).toHaveCount(4)
-    expect(asked).toBe(false)
-    expect((await context.cookies()).length).toBe(0)
-  })
-})
-
-test('«هو الله»: the app’s card from its server, near the screen; nothing at all when the server fails (add-on 0072-add89 §2)', async ({ page }) => {
-  await page.goto('/')
-  const card = page.locator('.live-name .nc')
-  await page.locator('#f-date').scrollIntoViewIfNeeded()
-  await expect(card).toBeVisible()
-  await expect(card.locator('.nc-name')).toHaveText('الأعلى')
-  await expect(card).toHaveAttribute('aria-label', 'هو الله: الأعلى')
-  await expect(card.locator('.nc-line')).toContainText('١٢ من ٩٦')
-  // Letter for letter as the server sent it.
-  await expect(card.locator('[data-sec="evidence"] .nd-ayah')).toHaveText(`﴿${fixture('passage-87-1.json').text}﴾`)
-  await expect(card.locator('[data-sec="meaning"] .nc-sayer')).toHaveText('قال عبد الرحمن بن ناصر السعدي')
-  await expect(card.locator('.nc-more')).toHaveAttribute('href', 'https://i-muslim-next.alkhammashtalal.workers.dev/today/name/12')
-  // No duas on the site (add-on 0072-add80 §3 is the app's rule for them).
-  await expect(card.locator('[data-sec="dua"]')).toHaveCount(0)
-  await expect.poll(() => card.locator('.nc-stars').getAttribute('data-count')).not.toBe('0')
-
-  await page.unroute(NAMES)
-  await page.route(NAMES, (r) => r.fulfill({ status: 500, json: { ok: false }, headers: siteCors() }))
-  await page.goto('/en/')
-  await page.locator('#f-date').scrollIntoViewIfNeeded()
-  await expect(page.locator('.day-date .dc-day')).not.toBeEmpty()
-  await page.waitForTimeout(500)
-  await expect(page.locator('section[aria-labelledby="f-name"]')).toBeHidden()
-  await expect(page.locator('.live-name')).toBeEmpty()
-})
-
-test.describe('the home page under each of the six skies', () => {
-  test.use({ timezoneId: 'Asia/Riyadh' })
-  // The page's own sky follows the card's state (sky.css :root[data-sky]); every text over it stays AA in each.
-  for (const [state, t] of [['night', '03:30'], ['fajr', '05:00'], ['morning', '09:00'], ['dhuhr', '12:30'], ['asr', '16:00'], ['maghrib', '17:45']] as const) {
-    test(`${state}: every text is at least WCAG AA`, async ({ page }) => {
-      await page.clock.install({ time: new Date(`2026-11-02T${t}:00+03:00`) })
-      const bad: string[] = []
-      for (const p of ['/', '/en/']) {
-        await page.goto(p)
-        await expect(page.locator('.day-date')).toHaveAttribute('data-sky', state)
-        for (const b of await lowContrast(page)) bad.push(`${p} ${b}`)
-      }
-      expect(bad).toEqual([])
-    })
-  }
-})
+// The pre-add209 home page's tests (its live B4 date card, its «هو الله» card, its six skies, its three screens) went
+// with that page: since add-on 0072-add209 the home is the tour page, and none of those is on it (site/live is kept,
+// unit-tested by worker/test/site-live-0072.test.ts). The tour page's tests: e2e-site/site277.spec.ts.
 
 test('a device set to dark still gets the light page (no dark mode, add-on 0072-add64 §1)', async ({ page }) => {
   await page.emulateMedia({ colorScheme: 'dark' })
-  for (const p of ['/', '/en/', '/privacy', '/support']) {
+  for (const p of ['/?lang=ar', '/en/', '/privacy', '/support']) {
     await page.goto(p)
-    expect(await page.evaluate(() => getComputedStyle(document.body).backgroundColor), p).toBe('rgb(246, 244, 239)')
+    // the tour page's paper (#EDE4CE, tour.css), the other pages' ivory (site.css)
+    expect(await page.evaluate(() => getComputedStyle(document.body).backgroundColor), p).toBe(p.includes('privacy') || p.includes('support') ? 'rgb(246, 244, 239)' : 'rgb(237, 228, 206)')
   }
 })
