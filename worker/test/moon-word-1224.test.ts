@@ -191,14 +191,14 @@ describe('4. the thirtieth of Sha’ban, before Ramadan is announced', () => {
     // (its suhoor is Ramadan's: the alarm goes by the Kingdom's calendar at the month's beginning too, the coordinator, 25 December)
     expect(look(late, '2027-02-08', '2027-02-07')).toEqual({ tomorrow: { text: `غدًا الثلاثون من شعبان: ${SIGHTING}` }, widget: [`الثلاثون من شعبان: ${SIGHTING}`], notice: null, call: {}, suhoor: 'ramadan' })
   }, LONG)
-  it('Ramadan named by the server as the 8th: the 7th is the thirtieth without a doubt, and «لا يُصام» stands; the 29th always', async () => {
+  it('Ramadan named by the server as the 8th: the 7th is the thirtieth without a doubt, and what is fasted on it is said; the 29th always', async () => {
     const p = await phone()
     net.file = file({ months: { '1448-09': 0 } })
     await p.open('2027-02-06', '20:00')
-    expect(look(p, '2027-02-07', '2027-02-06').widget).toEqual(['الثلاثون من شعبان: لا يُصام'])
+    expect(look(p, '2027-02-07', '2027-02-06').widget).toEqual(['الثلاثون من شعبان: لا يُصام إلا لعادة أو قضاء أو نذر'])
     net.file = file()
     await p.open('2027-02-05', '15:00')
-    expect(look(p, '2027-02-06', '2027-02-05').widget).toEqual(['قبل رمضان بيومين: لا يُصام إلا لمن وافق صومًا اعتاده'])
+    expect(look(p, '2027-02-06', '2027-02-05').widget).toEqual(['قبل رمضان بيومين: لا يُصام إلا لعادة أو قضاء أو نذر'])
   }, LONG)
 })
 

@@ -1981,7 +1981,7 @@
   "before": "Kabla ya adhana ya Alfajiri",
   "next": "Italia {day} saa {time}; adhana ya Alfajiri ni saa {fajr}.",
   "other": "Siku nyingine za kufunga",
-  "otherNote": "Hailii katika siku ambazo kalenda inazionyesha kuwa hazifungwi.",
+  "otherNote": "Hailii katika Idi mbili wala siku za Tashriq.",
   "monThu": "Jumatatu na Alhamisi",
   "snoozeNote": "Kuahirisha ni dakika kumi, na hakuvuki kamwe adhana ya Alfajiri.",
   "gentle": "Sauti tulivu",
@@ -2008,6 +2008,7 @@
   "setHijri": "Tarehe ya Hijria",
   "todayAfter": "Leo baada ya marekebisho: {date}",
   "appliesTo": "Inatumika kwa kalenda, Ramadhani, kengele ya daku na wijeti.",
+  "appliesHere": "Inatumika kwa kalenda, Ramadhani na wijeti. Katika Ramadhani, kengele ya daku inafuata kalenda ya Saudi Arabia.",
   "globalNote": "Pamoja na marekebisho ya jumla baada ya tangazo la Mahakama Kuu: {n}"
  },
  "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
@@ -2071,7 +2072,7 @@
   "status.recSix": "kufunga siku sita zake kunapendekezwa",
   "status.recMore": "kufunga sana ndani yake kunapendekezwa",
   "status.not": "si siku ya kufunga",
-  "status.notHabit": "haifungwi, isipokuwa kwa ambaye funga yake ya kawaida inaangukia siku hiyo",
+  "status.notHabit": "ni funga ya mazoea, ya kulipa au ya nadhiri tu",
   "status.single": "kuifunga peke yake ni makruhu, isipokuwa pamoja na siku iliyo kabla au baada yake",
   "names.mon": "Jumatatu",
   "names.thu": "Alhamisi",
@@ -3726,7 +3727,9 @@
   "alarmSub": "Adhana ya Alfajiri saa {time}",
   "notifBody": "Adhana ya Alfajiri ni saa {time}, baada ya {d}.",
   "snooze": "Ahirisha",
-  "doubt": "Ikiwa Idi imetangazwa, usifunge leo. Kama sivyo, kamilisha siku thelathini."
+  "doubt": "Ikiwa Idi imetangazwa, usifunge leo. Kama sivyo, kamilisha siku thelathini.",
+  "thirtieth": "Ikiwa Ramadhani imetangazwa, leo ni siku yake ya kwanza. Kama sivyo, leo ni funga ya mazoea, ya kulipa au ya nadhiri tu.",
+  "before": "Leo ni funga ya mazoea, ya kulipa au ya nadhiri tu."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "Tayari tangu kufunguliwa mara ya kwanza",

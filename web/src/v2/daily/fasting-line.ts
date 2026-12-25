@@ -26,10 +26,11 @@ export function nameOf(d: FastDay, weekday: number): FastNameKey | null {
   return (d.reasons[0] as FastNameKey | undefined) ?? null
 }
 
-/** The status's words, or null (no mark; Ramadan's edges say the sighting line instead). */
+/** The status's words, or null (no mark; Ramadan's edges say the sighting line instead). The day or two before Ramadan and the
+ *  thirtieth of Sha'ban, once Ramadan is announced, have one ruling and one sentence (HadeethEnc 4508; the coordinator, 25 December). */
 export function statusOf(d: FastDay): FastStatusKey | null {
   if (d.kind === 'recommended') return d.reasons[0] === 'six_shawwal' ? 'recSix' : d.reasons[0] === 'muharram' || d.reasons[0] === 'shaban' ? 'recMore' : 'rec'
-  if (d.kind === 'not') return d.reasons.length === 1 && d.reasons[0] === 'before_ramadan' ? 'notHabit' : 'not'
+  if (d.kind === 'not') return d.reasons.every((r) => r === 'before_ramadan' || r === 'doubt') ? 'notHabit' : 'not'
   if (d.kind === 'single') return 'single'
   return null
 }

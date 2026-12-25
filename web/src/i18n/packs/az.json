@@ -1951,7 +1951,7 @@
   "before": "Sübh azanından əvvəl",
   "next": "{day} saat {time} çalacaq; sübh azanı saat {fajr}.",
   "other": "Digər oruc günləri",
-  "otherNote": "Təqvimin oruc tutulmayan gün kimi göstərdiyi günlərdə çalmır.",
+  "otherNote": "İki bayramda və təşriq günlərində çalmır.",
   "monThu": "Bazar ertəsi və cümə axşamı",
   "snoozeNote": "Təxirə salma on dəqiqədir və heç vaxt sübh azanını keçmir.",
   "gentle": "Sakit səs",
@@ -1978,6 +1978,7 @@
   "setHijri": "Hicri tarix",
   "todayAfter": "Tənzimləmədən sonra bu gün: {date}",
   "appliesTo": "Təqvimə, Ramazana, sahur zəngli saatına və vidcetlərə tətbiq olunur.",
+  "appliesHere": "Təqvimə, Ramazana və vidcetlərə tətbiq olunur. Ramazanda sahur zəngli saatı Səudiyyə Ərəbistanının təqviminə uyğun işləyir.",
   "globalNote": "Ali Məhkəmənin elanından sonrakı ümumi tənzimləmə ilə birlikdə: {n}"
  },
  "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
@@ -2041,7 +2042,7 @@
   "status.recSix": "onun altı gününü oruc tutmaq tövsiyə olunur",
   "status.recMore": "onda çox oruc tutmaq tövsiyə olunur",
   "status.not": "oruc günü deyil",
-  "status.notHabit": "oruc tutulmur, yalnız adət etdiyi orucu bu günə düşən şəxs istisnadır",
+  "status.notHabit": "yalnız adət edilmiş, qəza və ya nəzir orucu tutulur",
   "status.single": "onu tək oruc tutmaq məkruhdur, yalnız ondan əvvəl və ya sonra bir günlə birlikdə olar",
   "names.mon": "Bazar ertəsi",
   "names.thu": "Cümə axşamı",
@@ -3696,7 +3697,9 @@
   "alarmSub": "Sübh azanı saat {time}",
   "notifBody": "Sübh azanı saat {time}-dadır, {d} sonra.",
   "snooze": "Təxirə sal",
-  "doubt": "Bayram elan edilibsə, bu gün oruc tutmayın; yoxsa otuzu tamamlayın."
+  "doubt": "Bayram elan edilibsə, bu gün oruc tutmayın; yoxsa otuzu tamamlayın.",
+  "thirtieth": "Ramazan elan edilibsə, bu gün onun ilk günüdür; yoxsa yalnız adət edilmiş, qəza və ya nəzir orucu tutulur.",
+  "before": "Bu gün yalnız adət edilmiş, qəza və ya nəzir orucu tutulur."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "İlk açılışdan hazırdır",
