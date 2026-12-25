@@ -175,9 +175,9 @@ describe('the app: every date read and written by it', () => {
     const src = (await import('node:child_process')).execFileSync('git', ['grep', '-lE', '\\.courtLine([^A-Za-z]|$)', '--', 'web/src'], { cwd: ROOT, encoding: 'utf8' }).trim().split('\n').sort()
     expect(src).toEqual(['web/src/v2/daily/court-line.ts'])
   })
-  it('the home says it too: under the line the day before Ramadan or Arafah by the calendar and on the day itself; never under an Eid’s, which is announced', () => {
+  it('the home says it too: under the line in the days the announcement decides (home/occasions.ts byCalendar; occasions-word-1225.test.ts)', () => {
     const home = fs.readFileSync(path.join(ROOT, 'web/src/v2/home/mihrab/MihrabHome.tsx'), 'utf8')
-    expect(home).toMatch(/\{occ\.days <= 1 && SIGHTED\.has\(occ\.occasion\.key\) && !occ\.occasion\.key\.startsWith\('eid_'\) && \(\s*<p className="mh-occ-note" data-testid="mihrab-sighting">\s*\{courtLine\(lang\)\}/)
+    expect(home).toMatch(/\{byCalendar\(occ, eids\) && \(\s*<p className="mh-occ-note" data-testid="mihrab-sighting">\s*\{courtLine\(lang\)\}/)
   })
   it('the fast by its own day: from Maghrib to midnight tomorrow’s, after midnight and by day the day’s (item 13)', async () => {
     const { fastName } = await import('../../web/src/v2/daily/ramadan/RamadanPage')

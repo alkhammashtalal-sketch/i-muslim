@@ -55,9 +55,10 @@ const PREMIUM = {
   top: cloudInPainting().top / 2857,
   label: cloudInPainting().label / 2857,
 };
-/** Which welcome the build draws (the class on the page). */
+/** Which welcome the build draws (the class on the page): the premium one, or the flower arch (B8), whose disc is the
+ *  premium painting's to 0.2 px (design.ts DESIGNS.flower) and whose cloud is the premium cloud. */
 const premium = (page: Page) =>
-  page.locator(".wl").evaluate((el) => el.classList.contains("wl-premium"));
+  page.locator(".wl").evaluate((el) => el.classList.contains("wl-premium") || el.classList.contains("wl-flower"));
 const MOON = { x0: 0.239, x1: 0.327, y0: 0.153, y1: 0.203 };
 const SUN = { x0: 0.631, x1: 0.765, y0: 0.149, y1: 0.211 };
 
@@ -198,6 +199,8 @@ async function inkCentre(page: Page) {
     art.style.background = "none";
     for (const el of Array.from(art.children) as HTMLElement[])
       if (!el.classList.contains("wl-name")) el.style.visibility = "hidden";
+    // and what lies beside the painting (the flower arch's edge strip, its cap at the cutout)
+    for (const el of Array.from(wl.children) as HTMLElement[]) if (el !== art) el.style.visibility = "hidden";
     document.querySelector<HTMLElement>(".wl-name")!.style.color = "#000";
   });
   const n = (await page.locator(".wl-name").boundingBox())!;

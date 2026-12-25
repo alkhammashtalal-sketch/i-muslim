@@ -41,21 +41,21 @@ const px = (n: number) => `${n.toFixed(1)}px`
 
 /** One ornament: its picture and its light are seen together once the picture has come whole, and neither where it cannot (no
  *  connection on the web, a file gone with an old release): never a light in the air with no lamp (ornament/picture.ts). */
-function Hung({ h, i }: { h: Hang; i: number }) {
+function Hung({ h, i, src }: { h: Hang; i: number; src: string }) {
   const pic = usePicture()
   if (pic.gone) return null
   return (
     <span className={`oa-hang${pic.seen}`} data-art={h.art} data-at={h.at} data-side={h.side} style={{ left: px(h.x - h.w / 2), top: px(h.top), width: px(h.w), height: px(h.h), '--i': i, '--glow': px(h.w * 3) } as CSSProperties}>
       <i className="oa-glow" />
-      <img src={SRC[h.art]} alt="" width={Math.round(h.w)} height={Math.round(h.h)} loading="lazy" decoding="async" draggable={false} {...pic.on} />
+      <img src={src} alt="" width={Math.round(h.w)} height={Math.round(h.h)} loading="lazy" decoding="async" draggable={false} {...pic.on} />
     </span>
   )
 }
 
 /** `scene`: the box the ornaments are drawn in, `scale` how much it is scaled on the screen; `edge` its arch's upper edge
  *  and `pairs` where they hang (none: the home's places); `day` the local day, for the Eid's gold once a day; `foot` how
- *  far that gold may fall (`gold`: whether it falls here at all). */
-export default function Hangings({ art, scene, scale = 1, edge, pairs, day, foot = 560, night = false, gold: falls = true }: { art: OccasionArt; scene: RefObject<HTMLElement | null>; scale?: number; edge: (x: number) => number; pairs?: Pairs; day: string; foot?: number; night?: boolean; gold?: boolean }) {
+ *  far that gold may fall (`gold`: whether it falls here at all); `src` a scene's own picture of an ornament, of the same outline. */
+export default function Hangings({ art, scene, scale = 1, edge, pairs, src, day, foot = 560, night = false, gold: falls = true }: { art: OccasionArt; scene: RefObject<HTMLElement | null>; scale?: number; edge: (x: number) => number; pairs?: Pairs; src?: Partial<Record<ArtKey, string>>; day: string; foot?: number; night?: boolean; gold?: boolean }) {
   const root = useRef<HTMLDivElement>(null)
   const at = useMemo(() => pairs ?? homePairs(art.set, edge), [pairs, art.set, edge])
   const [hangs, setHangs] = useState<Hang[]>([])
@@ -114,7 +114,7 @@ export default function Hangings({ art, scene, scale = 1, edge, pairs, day, foot
   return (
     <div ref={root} className={`oa${still ? ' is-still' : ''}${night ? ' is-night' : ''}${art.lastTen ? ' is-last-ten' : ''}`} data-set={art.set} data-decor="" data-testid="occ-hangings" aria-hidden="true">
       {hangs.map((h, i) => (
-        <Hung key={`${h.art}-${h.side}`} h={h} i={i} />
+        <Hung key={`${h.art}-${h.side}`} h={h} i={i} src={src?.[h.art] ?? SRC[h.art]} />
       ))}
       {gold && !still && (
         <span className="oa-gold" onAnimationEnd={done} data-testid="occ-glitter">

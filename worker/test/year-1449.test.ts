@@ -75,7 +75,7 @@ describe('the occasions, by the clock of Riyadh', () => {
   }
   const at = (now: number) => activeKeys(occasionsAt({ now: new Date(now), timeZone: 'Asia/Riyadh', offset: 0, config: {}, times })).join('+')
 
-  it('Ramadan 1449 enters at its eve’s Maghrib and leaves at its last Maghrib, the last ten inside it, nothing else turns the app', () => {
+  it('Ramadan 1449 enters at its eve’s Maghrib and leaves at its last Maghrib, the last ten inside it, nothing else turns the app; and a month of twenty-nine ends at the next Fajr, nobody having said on that night that it is over', () => {
     const changes: string[] = []
     let before = at(FROM)
     for (const t of instants.slice(1)) {
@@ -93,11 +93,13 @@ describe('the occasions, by the clock of Riyadh', () => {
     }
     // the eve is Sha'ban's last day, and the leaving is on Ramadan's last (29 or 30, by the calendar of that year)
     const last = (month: number, year: number) => Math.max(...instants.map((t) => hijriOf(ymd(t))!).filter((h) => h.month === month && h.year === year).map((h) => h.day))
+    // (with no announcement at all, as here: engine.ts `doubtfulEve`, occasions-doubt-1225.test.ts)
+    const turn = (month: number, y: number) => (last(month, y) === 30 ? `30/${month}/${y} maghrib` : `1/${month + 1}/${y} fajr`)
     expect(changes).toEqual(
       [1448, 1449].flatMap((y) => [
-        `${last(8, y)}/8/${y} maghrib: - > ramadan`,
+        `${turn(8, y)}: - > ramadan`,
         `20/9/${y} maghrib: ramadan > ramadan+lastTen`,
-        `${last(9, y)}/9/${y} maghrib: ramadan+lastTen > -`,
+        `${turn(9, y)}: ramadan+lastTen > -`,
       ]),
     )
   })

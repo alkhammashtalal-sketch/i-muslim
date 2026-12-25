@@ -11,6 +11,7 @@ import { openToday } from '../../daily/Screen'
 import { sunanLine } from '../../daily/sunan'
 import { prayerState } from '../../daily/prayer-state'
 import { nowShortText } from '../../daily/prayer-now-text'
+import { useEidMorning } from '../../occasions-art/look'
 import { cardName } from '../yourday/names'
 import { roomTo, useFit } from '../mihrab/fit'
 import { KINDS } from '../mihrab/sunpath'
@@ -75,6 +76,8 @@ function Sky2NextOf({ lang, times, now, onCity, kaaba, kaabaLabel, occasion, fir
   const line = useDayLine()
   const place = line.place
   const state = useMemo(() => (place && line.today ? prayerState(place, now, line.prefs, line.today) : null), [place, now, line.prefs, line.today])
+  // no line on the wait, nor Dhuhr's sunnahs, on the morning of an Eid announced (occasions-art/look.ts)
+  const eidMorning = import.meta.env.VITE_OCC_LANTERNS === 'on' ? useEidMorning(state) : false // eslint-disable-line react-hooks/rules-of-hooks
   const title = cardName('nextPrayer', lang as never)
   if (!place || !state || !times)
     return (
@@ -116,11 +119,13 @@ function Sky2NextOf({ lang, times, now, onCity, kaaba, kaabaLabel, occasion, fir
               {tt.prayers[next]} {clockOf(times[next], lang, place.timeZone)}
             </Fit>
           </span>
-          {sunan && <span className="g2-sunan">{sunan.text}</span>}
+          {sunan && !eidMorning && <span className="g2-sunan">{sunan.text}</span>}
           {/* the prayer whose time is current, or the wait (add-on 0072-add271 §4) */}
-          <span className="g2-sunan" data-testid="home-prayer-now">
-            {nowShortText(state.now, lang as never, place.timeZone)}
-          </span>
+          {!eidMorning && (
+            <span className="g2-sunan" data-testid="home-prayer-now">
+              {nowShortText(state.now, lang as never, place.timeZone)}
+            </span>
+          )}
         </a>
         {kaaba && <div className="g2-kaaba">{kaaba}</div>}
       </section>

@@ -12,14 +12,24 @@
 // bypassed, the image hid the iPhone's launch jump (B7, 13 December 2026: the CSP refused AyahCloud's style="" write, so
 // the ayah stayed where it was measured, 3.5–7.3 px low). What is left out is hidden by a stylesheet of the page's own
 // origin (routed here), which the CSP allows, not by an inline <style>, which it refuses.
-//   node web/scripts/launch-image.mjs <https preview>   (WebKit wants https here: wr.sh dev --env next --local-protocol https)
+// B8, the flower arch (relay/w1/topics/welcome-flower-arch.md item 7; VITE_WELCOME_DESIGN=flower): two tops for one
+// launch image set, by the screen's scale (Assets.xcassets picks it): @3x the chain painting (every iPhone with an island
+// or a notch but the XR and the 11 is 3×; there the cutout hides the chain's top, and the page under it hangs the same
+// chain from it), @2x the rosette painting (the SE, every iPad, and the XR and the 11, whose notch hides the rosette).
+// `--top chain|rosette` draws that top (?wltop=, a browser's choice) and `--out` names the file; the chain's sprite is
+// left out of the check with the words (its pixels are the chain painting's own, not the base painting's).
+//   node web/scripts/launch-image.mjs <https preview> [--top chain|rosette] [--out <png>]
+//   (WebKit wants https here: wr.sh dev --env next --local-protocol https)
 import fs from 'node:fs'
 import path from 'node:path'
 import { webkit } from '@playwright/test'
 
 const BASE = process.argv[2]
 if (!BASE || /workers\.dev/.test(BASE)) throw new Error('launch-image: a preview of next, never the live link')
-const OUT = path.resolve(import.meta.dirname, '../ios/App/App/Assets.xcassets/LaunchWelcomeFull.imageset/launch-welcome@3x.png')
+const arg = (name) => { const i = process.argv.indexOf(name); return i > 0 ? process.argv[i + 1] : null }
+const TOP = arg('--top')
+if (TOP && !['chain', 'rosette'].includes(TOP)) throw new Error('launch-image: --top chain or rosette')
+const OUT = arg('--out') ? path.resolve(arg('--out')) : path.resolve(import.meta.dirname, '../ios/App/App/Assets.xcassets/LaunchWelcomeFull.imageset/launch-welcome@3x.png')
 
 const browser = await webkit.launch()
 const ctx = await browser.newContext({ viewport: { width: 1320, height: 2857 }, deviceScaleFactor: 1, serviceWorkers: 'block', ignoreHTTPSErrors: true })
@@ -28,11 +38,12 @@ const refused = []
 page.on('console', (m) => { if (/Refused to apply|Content Security Policy/.test(m.text())) refused.push(m.text()) })
 const HIDE = '.wl-ref, .wl-lang, .wl-start, .wl-isle { visibility: hidden !important; }'
 await page.route('**/__launch-image-hide.css', (r) => r.fulfill({ contentType: 'text/css', body: HIDE }))
-await page.goto(`${BASE}/?lang=ar`, { waitUntil: 'domcontentloaded' })
+await page.goto(`${BASE}/?lang=ar${TOP ? `&wltop=${TOP}` : ''}`, { waitUntil: 'domcontentloaded' })
 const csp = await page.locator('meta[http-equiv="Content-Security-Policy"]').getAttribute('content')
 if (!/style-src 'self'/.test(csp ?? '')) throw new Error('launch-image: draw it from build:native, its CSP in force')
 await page.addStyleTag({ url: `${BASE}/__launch-image-hide.css` })
 await page.locator('.wl-drawn').waitFor()
+if (TOP && (await page.locator('.wl').getAttribute('data-top')) !== TOP) throw new Error(`launch-image: the page did not draw the ${TOP} top (a flower build?)`)
 await page.evaluate(() => document.fonts.ready)
 await page.waitForTimeout(500)
 if (refused.length) throw new Error(`launch-image: the CSP refused the page's own styles: ${refused[0]}`)
@@ -52,7 +63,7 @@ const outside = await page.evaluate(async (data) => {
   }
   const a = pixels(await load(data))
   const b = pixels(await load(document.querySelector('.wl-paint').getAttribute('src')))
-  const boxes = [...document.querySelectorAll('.wl-name, .wl-mark, .wl-cloud-svg, .wl-ayah')].map((el) => {
+  const boxes = [...document.querySelectorAll('.wl-name, .wl-mark, .wl-cloud-svg, .wl-ayah, .wl-chain')].map((el) => {
     const r = el.getBoundingClientRect()
     const m = el.matches('.wl-name') ? parseFloat(getComputedStyle(el).fontSize) / 2 : 4
     return [r.left - m, r.top - m, r.right + m, r.bottom + m]

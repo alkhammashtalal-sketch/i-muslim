@@ -228,7 +228,8 @@ describe('5. the ten places that name an Eid or end Ramadan', () => {
   const page = (p: Phone) => {
     const { server, offset, eids } = p.knows()
     const opts = p.store.prayerOptions(p.store.loadPrayerPrefs(p.place as never))
-    const shown = p.occasions.wantedOccasions(server, new Date()).includes('ramadan')
+    p.occasions.resetOccasions()
+    const shown = p.occasions.shownRamadanDays()
     const s = p.ram.ramadanShownState(new Date(), p.place.timeZone, offset, shown, p.occasions.timesAt(p.place, opts), 'maghrib', eids)!
     const count = s.phase === 'ramadan' ? p.ram.countdownAt(p.place, new Date(), s.ramadan.days, opts) : null
     return [s.phase, s.ramadan.year, s.daysLeft ?? null, p.ram.cardShown(s), count?.kind ?? null]

@@ -654,10 +654,16 @@ describe('building and running the iOS app with no keychain and no window (reply
     // and the marks is the painting's own), 1320 × 2857 at 3×; since B7 (the cloud mended, first-screen-lock.json
     // «welcome-cloud-140») drawn with the app's CSP in force, the ayah where AyahCloud put it.
     const png = fs.readFileSync(path.join(WEB, 'ios/App/App/Assets.xcassets/LaunchWelcomeFull.imageset/launch-welcome@3x.png'))
-    expect(createHash('sha256').update(png).digest('hex')).toBe('833d72828fce1838ba079f2211528d456c8bc49618cf1791394f94135b190db5')
+    // since welcome-island-140 the flower arch's (first-screen-lock.json): the chain top at 3×, the rosette top at 2×
+    // (the SE, the XR and the 11), its edge strip behind the painting (design/welcome-flower/flip-launch.py)
+    expect(createHash('sha256').update(png).digest('hex')).toBe('8b035d1a0652eac23c514ee8b18aaa9f85b926c5eb6cfae55a8b1383d0e3d2ba')
     expect([png.readUInt32BE(16), png.readUInt32BE(20)]).toEqual([1320, 2857])
+    const png2 = fs.readFileSync(path.join(WEB, 'ios/App/App/Assets.xcassets/LaunchWelcomeFull.imageset/launch-welcome@2x.png'))
+    expect(createHash('sha256').update(png2).digest('hex')).toBe('e05a6b7b88aa5bb0c872ab02727673a0c907a811d091e1bc6276edb242429bb5')
+    expect([png2.readUInt32BE(16), png2.readUInt32BE(20)]).toEqual([1320, 2857])
     const set = JSON.parse(read('ios/App/App/Assets.xcassets/LaunchWelcomeFull.imageset/Contents.json')) as { images: { filename: string; scale: string }[] }
-    expect(set.images).toEqual([{ filename: 'launch-welcome@3x.png', idiom: 'universal', scale: '3x' }])
+    expect(set.images).toEqual([{ filename: 'launch-welcome@2x.png', idiom: 'universal', scale: '2x' }, { filename: 'launch-welcome@3x.png', idiom: 'universal', scale: '3x' }])
+    expect(sb).toMatch(/<imageView [^>]*contentMode="scaleToFill" image="LaunchWelcomeEdge"[^>]*id="Lw0-61-Edg"/)
     expect(read('scripts/launch-image.mjs')).toContain("'.wl-ref, .wl-lang, .wl-start, .wl-isle { visibility: hidden !important; }'")
     // under the app's own CSP (B7): never bypassed, the hiding stylesheet of the page's own origin, the ayah checked in place
     expect(read('scripts/launch-image.mjs')).not.toMatch(/bypassCSP/)
@@ -665,13 +671,16 @@ describe('building and running the iOS app with no keychain and no window (reply
     expect(read('scripts/launch-image.mjs')).toContain("if (!/style-src 'self'/.test(csp ?? '')) throw new Error('launch-image: draw it from build:native, its CSP in force')")
     // the page's own painting (welcome-premium by default, B5 kept: src/v2/welcome/design.ts), the cloud left out of the check
     expect(read('scripts/launch-image.mjs')).toContain("load(document.querySelector('.wl-paint').getAttribute('src'))")
-    expect(read('scripts/launch-image.mjs')).toContain("'.wl-name, .wl-mark, .wl-cloud-svg, .wl-ayah'")
+    // and the flower arch's chain sprite (B8: the chain painting's own pixels, not the base painting's)
+    expect(read('scripts/launch-image.mjs')).toContain("'.wl-name, .wl-mark, .wl-cloud-svg, .wl-ayah, .wl-chain'")
     const sky = JSON.parse(read('ios/App/App/Assets.xcassets/LaunchWelcomeSky.colorset/Contents.json')) as { colors: { color: { components: { red: string; green: string; blue: string } } }[] }
     expect(sky.colors.map((c) => [c.color.components.red, c.color.components.green, c.color.components.blue].map((x) => x.slice(2).toLowerCase()).join(''))).toEqual(['182c57'])
     // The page goes under it only once it is the same (Welcome.tsx): the painting an <img> decoded, the marks decoded, the
     // fonts named and loaded; and what changes with the language comes in after (welcome.css).
     const wl = read('src/v2/welcome/Welcome.tsx')
-    expect(wl).toContain('<img className="wl-paint" ref={paint} src={DESIGN.src} alt="" aria-hidden="true" decoding="sync"')
+    // (B8: the flower arch's painting by its top, once known: DESIGN.src elsewhere, as before)
+    expect(wl).toContain('{paintSrc && <img className="wl-paint" ref={paint} src={paintSrc} alt="" aria-hidden="true" decoding="sync"')
+    expect(wl).toContain("const paintSrc = FLOWER ? (top === 'chain' ? DESIGN.src : top === 'rosette' ? ROSETTE_SRC : null) : DESIGN.src")
     expect(read('src/v2/welcome/design.ts')).toContain("b5: { src: '/art/welcome-B5.webp'")
     expect(read('src/v2/welcome/design.ts')).toContain("premium: { src: '/art/welcome-premium.webp'")
     // add257 §1: B4 left the bundle; nothing in the app names it.

@@ -28,6 +28,7 @@ import { dayTimes, type Ymd } from '../../web/src/daily/prayer'
 import { ramadanShownState, ramadanState } from '../../web/src/v2/daily/ramadan/ramadan-model'
 import { suhoorAlerts, suhoorNative, suhoorReason, suhoorSlots, suhoorSlotsByGlobal, SUHOOR_DEFAULTS } from '../../web/src/native/suhoor'
 import { toNotification } from '../../web/src/native/notify'
+import { monthNumber } from '../../shared/hijri-months'
 
 const ROOT = path.resolve(__dirname, '../..')
 const TZ = 'Asia/Riyadh'
@@ -121,7 +122,7 @@ describe('the switch hour (ينتظر المراجع الشرعي, occasions.md 
     expect(src).toContain('occasions.md §5 question 1')
   })
 
-  it('Ramadan begins at the eve’s Maghrib and ends at its last Maghrib; the last ten at the Maghrib of the 20th', () => {
+  it('Ramadan begins at the eve’s Maghrib and ends at its last Maghrib once that is said, or at the next Fajr; the last ten at the Maghrib of the 20th', () => {
     const eve = '2027-02-07'
     expect(keysAt(new Date(maghribOf(eve) - 60_000))).toEqual([])
     expect(keysAt(new Date(maghribOf(eve)))).toEqual(['ramadan'])
@@ -129,8 +130,14 @@ describe('the switch hour (ينتظر المراجع الشرعي, occasions.md 
     expect(keysAt(new Date(maghribOf('2027-02-27') - 60_000))).toEqual(['ramadan'])
     expect(keysAt(new Date(maghribOf('2027-02-27') + 60_000))).toEqual(['ramadan', 'lastTen'])
     expect(keysAt(new Date(maghribOf('2027-03-08') - 60_000))).toEqual(['ramadan', 'lastTen'])
-    // the last day's Maghrib: Ramadan is over, and Eid stays off (ordinary)
-    expect(keysAt(new Date(maghribOf('2027-03-08') + 60_000))).toEqual([])
+    // the twenty-ninth's Maghrib: nobody knows yet that it was the last (occasions-doubt-1225.test.ts); once Shawwal is said Ramadan
+    // is over, or at the next day's Fajr by the calendar, and Eid stays off (ordinary)
+    const last = new Date(maghribOf('2027-03-08') + 60_000)
+    expect(keysAt(last)).toEqual(['ramadan', 'lastTen'])
+    expect(activeKeys(occasionsAt({ now: last, timeZone: TZ, offset: 0, config: {}, times, named: [monthNumber(1448, 10)] }))).toEqual([])
+    const fajr = fajrOf('2027-03-09')
+    expect(keysAt(new Date(fajr - 60_000))).toEqual(['ramadan', 'lastTen'])
+    expect(keysAt(new Date(fajr))).toEqual([])
     expect(keysAt(at('2027-03-09', 9))).toEqual([])
     expect(keysAt(at('2027-03-12', 9))).toEqual([])
   })

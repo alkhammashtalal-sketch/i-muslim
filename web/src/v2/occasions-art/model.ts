@@ -136,11 +136,20 @@ export function homePairs(set: ArtSet, edge: (x: number) => number): Pairs {
   return { inner: of(SETS[set].inner, HOME_AT.inner), outer: of(SETS[set].outer, HOME_AT.outer) }
 }
 
+/** The day the moon is drawn for while Ramadan is shown: the day of the month. On its first night the civil day is still Sha'ban's
+ *  last (the look comes at the eve's Maghrib): the new moon's first, never the old one's end. On a thirtieth that the calendar
+ *  alone counts as Shawwal's first, the thirtieth. */
+export const moonDayOf = (h: { day: number; month: number } | null | undefined): number | undefined => (!h ? undefined : h.month < 9 ? 1 : h.month > 9 ? 30 : h.day)
+
+/** The least of the disc drawn lit. By the numbers the crescent of the month's first night is a tenth of a point at its widest and
+ *  the second's one point, on a disc of 41: the disc stood dark and empty. With this it is two points, a thin crescent. */
+export const LEAST_LIT = 0.05
+
 /** The moon as it is on a Hijri day (the first quarter about the 7th, full about the 15th): its lit part as a path. The
  *  right side is lit while it waxes, the left while it wanes, as it is seen from the north. */
 export function moonPath(day: number, cx: number, cy: number, r: number): string {
   const p = (day - 0.5) / 29.53
-  const lit = (1 - Math.cos(2 * Math.PI * p)) / 2
+  const lit = Math.max(LEAST_LIT, moonLit(day))
   const wane = p > 0.5
   const w = (r * Math.abs(1 - 2 * lit)).toFixed(2)
   const f = (n: number) => n.toFixed(2)

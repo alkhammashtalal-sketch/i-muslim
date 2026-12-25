@@ -13,6 +13,7 @@ import { openToday } from '../../daily/Screen'
 import { sunanLine } from '../../daily/sunan'
 import { prayerState } from '../../daily/prayer-state'
 import { nowShortText } from '../../daily/prayer-now-text'
+import { useEidMorning } from '../../occasions-art/look'
 import { cardName } from '../yourday/names'
 import { roomTo, useFit } from '../mihrab/fit'
 import { KINDS, type SkyKey } from '../mihrab/sunpath'
@@ -41,6 +42,8 @@ export function Sky3Next({ lang, times, now, onCity, kaaba, kaabaLabel, occasion
   const line = useDayLine()
   const place = line.place
   const state = useMemo(() => (place && line.today ? prayerState(place, now, line.prefs, line.today) : null), [place, now, line.prefs, line.today])
+  // no line on the wait, nor Dhuhr's sunnahs, on the morning of an Eid announced (occasions-art/look.ts)
+  const eidMorning = import.meta.env.VITE_OCC_LANTERNS === 'on' ? useEidMorning(state) : false // eslint-disable-line react-hooks/rules-of-hooks
   const title = cardName('nextPrayer', lang as never)
   const clock = (
     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#7a5a24" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
@@ -79,11 +82,13 @@ export function Sky3Next({ lang, times, now, onCity, kaaba, kaabaLabel, occasion
                 </Fit>
               </span> <span className="g3-next-in mh-next-in">{when}</span>
             </span>
-            {sunan && <span className="g3-sunan">{sunan.text}</span>}
+            {sunan && !eidMorning && <span className="g3-sunan">{sunan.text}</span>}
             {/* the prayer whose time is current, or the wait (add-on 0072-add271 §4) */}
-            <span className="g3-sunan" data-testid="home-prayer-now">
-              {nowShortText(state.now, lang as never, place.timeZone)}
-            </span>
+            {!eidMorning && (
+              <span className="g3-sunan" data-testid="home-prayer-now">
+                {nowShortText(state.now, lang as never, place.timeZone)}
+              </span>
+            )}
           </a>
           {kaaba && (
             <div className="g3-kaaba">

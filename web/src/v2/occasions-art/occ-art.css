@@ -182,6 +182,63 @@
   }
 }
 
+/* ---- on the welcome page (WelcomeOccasion.tsx): laid out at 440 and scaled with the painting, under the ayah's cloud; seen, and its lights
+ * begun, once the page is drawn (welcome.css .wl-drawn), so the launch screen goes to the page it is */
+.wl-occ {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform-origin: 0 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 200ms ease-out;
+}
+.wl-drawn .wl-occ {
+  opacity: 1;
+}
+.wl:not(.wl-drawn) .wl-occ * {
+  animation-play-state: paused;
+}
+/* over the painting's lapis a pale light turns to grey: amber here, and near the lamp. A star has no flame: its light goes no
+ * further than itself. */
+.wl-occ .oa-glow {
+  background: radial-gradient(circle closest-side, rgba(255, 190, 84, 0.95), rgba(255, 172, 62, 0.62) 42%, rgba(250, 156, 46, 0.26) 62%, rgba(240, 140, 30, 0) 86%);
+  transform: scale(0.77);
+}
+.wl-occ[data-set^='eid'] .oa-glow {
+  transform: scale(0.33);
+}
+/* the right one is the left one turned: the lit pane of each toward the middle */
+.wl-occ .oa-hang[data-side='right'] img {
+  transform: scaleX(-1);
+}
+.oa-lit {
+  position: absolute;
+  display: block;
+  max-width: none;
+  animation: oa-dawn 0.9s 0.1s ease-out backwards;
+}
+.oa-lit.is-coming {
+  visibility: hidden;
+  animation-play-state: paused;
+}
+@keyframes oa-dawn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wl-occ {
+    transition: none;
+  }
+  .oa-lit {
+    animation: none;
+  }
+}
+
 /* ---- in the premium pages' painted head, beside an Eid's title (PremiumStars.tsx): the chain comes out of the sky, and the stars
  * go with the painting as the head shrinks by the scroll */
 .ph > .oa {

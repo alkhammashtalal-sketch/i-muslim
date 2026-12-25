@@ -21,7 +21,10 @@ export function bleedOf(left: number, right: number, vw: number, panel?: Box | n
     if (panel.left >= right) r = panel.left - right
     else if (panel.right <= left) l = left - panel.right
   }
-  const b = { l: Math.max(0, Math.round(l)), r: Math.max(0, Math.round(r)) }
+  // down, never up: at an odd width (a phone unfolded, 673) each gap is a half px over, and two of them rounded up made the home a px
+  // wider than the screen, so it moved sideways under a finger
+  const px = (n: number) => Math.max(0, Math.floor(n + 0.01))
+  const b = { l: px(l), r: px(r) }
   return b.l + b.r >= 1 ? b : null
 }
 

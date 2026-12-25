@@ -15,6 +15,7 @@ import { openToday } from '../../daily/Screen'
 import { sunanLine } from '../../daily/sunan'
 import { prayerState } from '../../daily/prayer-state'
 import { nowShortText } from '../../daily/prayer-now-text'
+import { useEidMorning } from '../../occasions-art/look'
 import { cardName } from '../yourday/names'
 import type { CardId } from '../yourday/model'
 import type { YourDaySkin } from '../sections/context'
@@ -120,6 +121,8 @@ export function Codex1Next({ lang, times, now, onCity }: { lang: string; times: 
   const line = useDayLine()
   const place = line.place
   const state = useMemo(() => (place && line.today ? prayerState(place, now, line.prefs, line.today) : null), [place, now, line.prefs, line.today])
+  // no line on the wait, nor Dhuhr's sunnahs, on the morning of an Eid announced (occasions-art/look.ts)
+  const eidMorning = import.meta.env.VITE_OCC_LANTERNS === 'on' ? useEidMorning(state) : false // eslint-disable-line react-hooks/rules-of-hooks
   const title = cardName('nextPrayer', lang as never)
   if (!place || !state || !times)
     return (
@@ -143,11 +146,13 @@ export function Codex1Next({ lang, times, now, onCity }: { lang: string; times: 
       <a className="cx1-next-main mh-next-main" href="/today/times" onClick={(e) => (e.preventDefault(), openToday('/today/times'))}>
         <span className="cx1-next-name mh-next-name">{tt.prayers[next]}</span> <span className="cx1-next-in mh-next-in">{when}</span>
       </a>
-      {sunan && <p className="cx1-sunan">{sunan.text}</p>}
+      {sunan && !eidMorning && <p className="cx1-sunan">{sunan.text}</p>}
       {/* the prayer whose time is current, or the wait (add-on 0072-add271 §4) */}
-      <p className="cx1-sunan" data-testid="home-prayer-now">
-        {nowShortText(state.now, lang as never, place.timeZone)}
-      </p>
+      {!eidMorning && (
+        <p className="cx1-sunan" data-testid="home-prayer-now">
+          {nowShortText(state.now, lang as never, place.timeZone)}
+        </p>
+      )}
       <div className="cx1-table" data-testid="mihrab-table">
         {/* order B in every language: Fajr on the left, Isha the last on the right */}
         <div className="cx1-cells mh-cells" dir="ltr">

@@ -14,11 +14,25 @@
   --gold-dark: #795d24;
   --border: var(--rmh-hair);
   position: relative;
-  /* the page's ground up to the screen's top and down to its foot (the column's safe-area padding, app.css) */
-  margin: calc(-1 * env(safe-area-inset-top)) 0 calc(-1 * env(safe-area-inset-bottom));
-  padding-top: env(safe-area-inset-top);
-  background: #f4efe3 radial-gradient(120% 340px at 50% 0, #efe1c6, rgba(244, 239, 227, 0)) no-repeat;
+  /* down to the screen's foot (the column's safe-area padding, app.css; the room after the last line is .dt-main's); its top is the
+   * status area's foot, where the page melts (soft-top.ts) */
+  margin-bottom: calc(-1 * env(safe-area-inset-bottom));
   color: var(--rmh-ink);
+}
+/* The page's ground, behind its scroller: the shell's column whole, the phone's insets too, so the status area is one with the page
+ * and never changes as it moves (CLAUDE.md §8, 16 Dec, 4), and under the app's offline line. app.css makes every child of .column
+ * position: relative and z-index 1 (0,5,0), so its place is said with more weight, as the daily light's (times-light.css). */
+:root .column > .rmh-ground.rmh-ground[data-light][aria-hidden] {
+  position: absolute;
+  z-index: 0;
+}
+.rmh-ground {
+  inset: 0;
+  pointer-events: none;
+  background: #f4efe3 radial-gradient(120% 340px at 50% 0, #efe1c6, rgba(244, 239, 227, 0)) no-repeat;
+}
+.rmh-ground[data-light='night'] {
+  background: #0d1a33 radial-gradient(120% 420px at 50% 0, #1a2d57, rgba(13, 26, 51, 0)) no-repeat;
 }
 .rmh[data-light='night'] {
   --rmh-ink: #f4ecda;
@@ -33,7 +47,6 @@
   --primary: #f0e6d0;
   --on-primary: #14213d;
   --link: #e2c27c;
-  background: #0d1a33 radial-gradient(120% 420px at 50% 0, #1a2d57, rgba(13, 26, 51, 0)) no-repeat;
 }
 .rmh .dt-head {
   position: relative;

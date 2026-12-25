@@ -10,6 +10,7 @@ import { useDayLine } from './day-clock'
 import { usePlaceName } from './place'
 import { prayerState } from './prayer-state'
 import { nowShortText } from './prayer-now-text'
+import { useEidMorning } from '../occasions-art/look'
 import { openToday } from './Screen'
 import { TODAY } from './strings-today'
 import { mawaqifShown } from './mawaqif/mawaqif-shown'
@@ -46,6 +47,8 @@ export function NextPrayerLine() {
   const { now, place, prefs, today } = useDayLine()
   const placeName = usePlaceName(place)
   const state = useMemo(() => (place && today ? prayerState(place, now, prefs, today) : null), [place, now, prefs, today])
+  // no word of the wait on the morning of an Eid announced (occasions-art/look.ts)
+  const eidMorning = import.meta.env.VITE_OCC_LANTERNS === 'on' ? useEidMorning(state) : false // eslint-disable-line react-hooks/rules-of-hooks
   if (!place || !state)
     return (
       <a className="dt-nextline" href={TODAY_PATHS.times} onClick={go(TODAY_PATHS.times)}>
@@ -61,7 +64,7 @@ export function NextPrayerLine() {
   const at = timeOf(state.next.at, lang, place.timeZone)
   const when = fill(s.inDuration, { d: duration(state.next.at.getTime() - now.getTime(), lang, s) })
   // The prayer whose time is current, or the wait (add-on 0072-add271 §4), in the sub-line before the place.
-  const nowText = nowShortText(state.now, lang, place.timeZone)
+  const nowText = eidMorning ? null : nowShortText(state.now, lang, place.timeZone)
   const sub = countsApart([when, nowText, placeName].filter(Boolean).join(' · '), lang)
   return (
     <a

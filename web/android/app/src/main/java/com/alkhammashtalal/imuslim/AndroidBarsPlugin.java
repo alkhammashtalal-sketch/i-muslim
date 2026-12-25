@@ -1,7 +1,14 @@
 package com.alkhammashtalal.imuslim;
 
 import android.content.res.Configuration;
+import android.graphics.Rect;
 import android.graphics.drawable.GradientDrawable;
+import android.os.Build;
+import android.view.DisplayCutout;
+import android.view.View;
+import android.view.WindowInsets;
+import com.getcapacitor.JSArray;
+import com.getcapacitor.JSObject;
 import com.getcapacitor.Plugin;
 import com.getcapacitor.PluginCall;
 import com.getcapacitor.PluginMethod;
@@ -14,6 +21,8 @@ import com.getcapacitor.util.WebColor;
  * here the top colour above the middle and the bottom colour below it. With a newer web view the page covers them.
  * Capacitor's SystemBars puts the theme's background back at every style change and configuration change, so the last
  * colours are set again after a configuration change.
+ * And the display's cutouts (B8, relay/w1/topics/welcome-flower-arch.md item 3): the welcome page hangs its lantern's
+ * chain from a punch hole in the middle of the top edge, and shows the rosette painting otherwise.
  */
 @CapacitorPlugin(name = "AndroidBars")
 public class AndroidBarsPlugin extends Plugin {
@@ -36,6 +45,42 @@ public class AndroidBarsPlugin extends Plugin {
             .executeOnMainThread(() -> {
                 apply();
                 call.resolve();
+            });
+    }
+
+    /**
+     * The DisplayCutout's bounding rects (Android 9+), in the web view's CSS px (the window's px over the density, less the
+     * web view's own place in the window: an older web view is kept between the bars), with the web view's size. Read from
+     * the window's insets, which keep the cutout when the status bar is hidden. Empty where there is none.
+     */
+    @PluginMethod
+    public void cutout(PluginCall call) {
+        getBridge()
+            .executeOnMainThread(() -> {
+                View web = getBridge().getWebView();
+                float d = web.getResources().getDisplayMetrics().density;
+                int[] at = new int[2];
+                web.getLocationInWindow(at);
+                JSArray rects = new JSArray();
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
+                    WindowInsets insets = web.getRootWindowInsets();
+                    DisplayCutout cut = insets == null ? null : insets.getDisplayCutout();
+                    if (cut != null) {
+                        for (Rect b : cut.getBoundingRects()) {
+                            JSObject r = new JSObject();
+                            r.put("x", (b.left - at[0]) / d);
+                            r.put("y", (b.top - at[1]) / d);
+                            r.put("w", b.width() / d);
+                            r.put("h", b.height() / d);
+                            rects.put(r);
+                        }
+                    }
+                }
+                JSObject out = new JSObject();
+                out.put("rects", rects);
+                out.put("width", web.getWidth() / d);
+                out.put("height", web.getHeight() / d);
+                call.resolve(out);
             });
     }
 

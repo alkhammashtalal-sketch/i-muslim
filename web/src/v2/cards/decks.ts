@@ -24,6 +24,7 @@ import { salafAttribution, salafSource, type SalafCard } from '../daily/salaf/sa
 import { isWeak, type Hadith, type HadithPair } from '../hadith/api'
 import { HADITH } from '../hadith/strings'
 import { HOME } from '../home/strings'
+import { FOOTNOTE_MARK, withoutMarks } from '../../quran/footnote-marks'
 import { contentDir } from '../lang/served'
 import { anyMachine, lineBeside, type Method2File } from '../method2/m2-model'
 import type { Block, Deck, Dir, Meaning, Section } from './model'
@@ -58,18 +59,12 @@ export function meaningOf(p: Pick<Quote, 'meaning' | 'text_en'>, lang: string): 
     // translation; else taken off the card, the footnotes staying in the reader (add-on 0072-add115 §3).
     const notes = p.meaning.footnotes?.trim()
     const marked = FOOTNOTE_MARK.test(p.meaning.text)
-    const text = marked && !notes ? p.meaning.text.replace(FOOTNOTE_BEFORE_STOP, '').replace(FOOTNOTE_MARKS, '') : p.meaning.text
+    const text = marked && !notes ? withoutMarks(p.meaning.text) : p.meaning.text
     return { text, lang: p.meaning.lang, dir: dirOf(p.meaning.lang), by: p.meaning.translator, ...(marked && notes ? { footnotes: notes } : {}) }
   }
   if (p.text_en) return { text: p.text_en, lang: 'en', dir: 'ltr', by: 'Sahih International' }
   return null
 }
-
-/** A translation's footnote mark, «[1]», and every one of them with the space before it. */
-const FOOTNOTE_MARK = /\[\d+\]/
-const FOOTNOTE_MARKS = /\s*\[\d+\]/g
-/** A mark before a comma or a stop, with the spaces about it: «چاہے[1] ،» becomes «چاہے،». */
-const FOOTNOTE_BEFORE_STOP = /\s*\[\d+\]\s*(?=[،,.۔])/g
 
 /** The footnotes of an ayah's meaning, when it has them: their text as the source gives it, under «حواشي الترجمة», by
  *  its translator (add-on 0072-add115 §3). */

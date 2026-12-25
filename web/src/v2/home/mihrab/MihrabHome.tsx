@@ -14,14 +14,14 @@ import { useDayLine } from '../../daily/day-clock'
 import { PlaceSheet, usePlace, usePlaceName } from '../../daily/place'
 import { TODAY } from '../../daily/strings-today'
 import { courtLine } from '../../daily/court-line'
-import { duration, fill } from '../../daily/format'
+import { duration, fill, timeOf } from '../../daily/format'
 import { openToday } from '../../daily/Screen'
 import { sunanLine } from '../../daily/sunan'
 import { prayerState } from '../../daily/prayer-state'
 import { nowShortText } from '../../daily/prayer-now-text'
 import { useEids } from '../../../occasions/eid-store'
 import { countSepOf } from '../../../i18n/digits'
-import { cardHijri, occasionWhen, saidInBand, SIGHTED } from '../occasions'
+import { byCalendar, cardHijri, occasionWhen, saidInBand } from '../occasions'
 import { HOME } from '../strings'
 import { hadithPath, navigate } from '../../../quran/route'
 import { skyWeatherOf, weatherNow, type WeatherNow } from '../sky/weather'
@@ -54,8 +54,8 @@ import { whenOnline } from '../../../lazy-screens'
 import { useInk } from '../../use-ink'
 import type { InkAxes } from '../../ink-centre'
 import { hijriParts } from '../../../daily/hijri'
-import { useOccasionArt } from '../../occasions-art/look'
-import { edgeAt } from '../../occasions-art/model'
+import { useEidMorning, useOccasionArt } from '../../occasions-art/look'
+import { edgeAt, moonDayOf } from '../../occasions-art/model'
 import { occBand, occGap, useHomeOccasion, type HomeOccasion } from '../../occasions-art/home-occasion'
 import { HEAD_INK, OCC_INK } from '../../ink-frames-rules8'
 import GEO from './geometry.gen.json'
@@ -208,6 +208,9 @@ function NextPrayer({ lang, times, now, place, onCity, occ, after, onFoot, lined
   const tt = TODAY[lang as keyof typeof TODAY] ?? TODAY.en
   const line = useDayLine()
   const state = useMemo(() => (place && line.today ? prayerState(place, now, line.prefs, line.today) : null), [place, now, line.prefs, line.today])
+  // the morning of an Eid announced, from sunrise to Dhuhr: neither «لا صلاة مفروضة الآن», when the Eid's own prayer is
+  // prayed, nor Dhuhr's sunnahs, with «مظهر المناسبات» off too; with it on, his guidance ﷺ on the day stands there (OccasionHead.tsx)
+  const eidMorning = import.meta.env.VITE_OCC_LANTERNS === 'on' ? useEidMorning(state) : false // eslint-disable-line react-hooks/rules-of-hooks
   // an occasion's name or its countdown in the band (occasions-art/home-occasion.tsx); the next prayer stays under it
   const title = import.meta.env.VITE_OCC_LANTERNS === 'on' && occ ? occ.title : cardName('nextPrayer', lang as never)
   // under the belt while an occasion is shown, the air the screen leaves above the app's bar (occ-air.ts; until it has
@@ -225,16 +228,16 @@ function NextPrayer({ lang, times, now, place, onCity, occ, after, onFoot, lined
   const next = state.next.name as PrayerKey
   const when = fill(tt.inDuration, { d: duration(state.next.at.getTime() - now.getTime(), lang as never, tt) })
   const sunan = sunanLine(next, lang as never, false)
-  // the morning of an Eid announced, from sunrise to Dhuhr: neither «لا صلاة مفروضة الآن», when the Eid's own prayer is
-  // prayed, nor Dhuhr's sunnahs; his guidance ﷺ on the day stands there (OccasionHead.tsx)
-  const eidMorning = import.meta.env.VITE_OCC_LANTERNS === 'on' && !!occ?.eid && !state.now.current && next === 'dhuhr'
+  // under an occasion's count that runs to this same prayer (iftar at Maghrib, the end of suhoor at Fajr), its hour: the wait is the
+  // count's own, a line above
+  const under = import.meta.env.VITE_OCC_LANTERNS === 'on' && occ?.at === state.next.at.getTime() ? timeOf(state.next.at, lang as never, place.timeZone) : when
   return (
     <section className="mh-sec mh-next" style={st} aria-labelledby="mh-next-h" data-testid="mihrab-next">
       {/* `lined`: under the next occasion's line; on a short screen the band is as low as an occasion's (foot.ts) */}
       <TitleBand title={title} id="mh-next-h" tight={import.meta.env.VITE_OCC_LANTERNS === 'on' && occ ? occBand(occ, lang) : lined && window.innerHeight < SHORT ? BAND_SHORT : 0} aired={import.meta.env.VITE_OCC_LANTERNS === 'on' && !!occ} />
       {import.meta.env.VITE_OCC_LANTERNS === 'on' && OccasionHead && occ ? (
         <Suspense fallback={headRoom}>
-          <OccasionHead o={occ} lang={lang as never} next={{ prayer: tt.prayers[next], when }} onOpen={openToday} onFoot={onFoot} />
+          <OccasionHead o={occ} lang={lang as never} next={{ prayer: tt.prayers[next], when: under }} onOpen={openToday} onFoot={onFoot} />
         </Suspense>
       ) : (
         <a className="mh-next-main" href="/today/times" onClick={(e) => (e.preventDefault(), openToday('/today/times'))}>
@@ -703,9 +706,9 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
           {s.occ.names[occ.occasion.key]} {occasionWhen(occ.days, s.occ, lang)}
         </span>
       </a>
-      {/* the day before Ramadan or Arafah by the calendar, and its first: that the announcement decides, as on the day's card
-          (DayCard.tsx). An Eid's line is the announcement itself. */}
-      {occ.days <= 1 && SIGHTED.has(occ.occasion.key) && !occ.occasion.key.startsWith('eid_') && (
+      {/* the day before Ramadan or Arafah by the calendar, and its first, and the last days of the count to an Eid nobody has announced:
+          that the announcement decides, as on the day's card (DayCard.tsx). An Eid announced is the announcement itself. */}
+      {byCalendar(occ, eids) && (
         <p className="mh-occ-note" data-testid="mihrab-sighting">
           {courtLine(lang)}
         </p>
@@ -724,7 +727,7 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
   const archKind = S.hero.slice(7) as ArchKind
   const archEdge = useMemo(() => (import.meta.env.VITE_OCC_LANTERNS === 'on' && S.hero.startsWith('mihrab-') ? edgeAt(archLine(archKind)) : null), [S.hero, archKind])
   const artOn = import.meta.env.VITE_OCC_LANTERNS === 'on' && !preview ? art : null
-  const heroOcc = useMemo<HeroOccasion | undefined>(() => (artOn ? { eid: artOn.set !== 'ramadan', moonDay: artOn.set === 'ramadan' ? hijriParts(now, offset)?.day : undefined } : undefined), [artOn?.set, now, offset]) // eslint-disable-line react-hooks/exhaustive-deps
+  const heroOcc = useMemo<HeroOccasion | undefined>(() => (artOn ? { eid: artOn.set !== 'ramadan', moonDay: artOn.set === 'ramadan' ? moonDayOf(hijriParts(now, offset)) : undefined } : undefined), [artOn?.set, now, offset]) // eslint-disable-line react-hooks/exhaustive-deps
   const localDay = import.meta.env.VITE_OCC_LANTERNS === 'on' ? Object.values(ymdIn(now, where.timeZone)).join('-') : ''
   const artSet = artOn?.set
   const artTen = !!artOn?.lastTen
