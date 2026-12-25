@@ -32,6 +32,10 @@ on:
         description: 'the Android versions, as a JSON list'
         type: string
         default: '["34", "35", "36", "37.0"]'
+      gpus:
+        description: 'the emulator’s drawing modes to try, in order (empty: cloud.sh’s own)'
+        type: string
+        default: ''
 permissions:
   contents: read
 jobs:
@@ -81,6 +85,7 @@ jobs:
       APK: ${{ github.workspace }}/apk/app.apk
       RELEASE_FLAGS: ${{ inputs.flags || 'premium' }}
       CHECK: ${{ inputs.check || 'back' }}
+      GPUS: ${{ inputs.gpus }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
