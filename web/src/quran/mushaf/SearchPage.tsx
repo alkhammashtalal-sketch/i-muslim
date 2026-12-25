@@ -1,12 +1,13 @@
 import { lazy, useEffect, useMemo, useState } from 'react'
 import { useI18n } from '../../i18n'
+import { countSepOf } from '../../i18n/digits'
 import { fmt, numFmt } from '../format'
 import { navigate, mushafPagePath } from '../route'
 import { addMushafFont, loadMushaf, mushafFamily, mushafInfo, type MushafData } from '../uthmani'
 import { IcSearch } from '../../v2/reading/icons'
 import { PageHead } from '../../v2/reading/ui'
 import { useSuras } from '../../v2/reading/useSuraNames'
-import { InStyle, useApart } from '../../v2/in-style'
+import { InStyle } from '../../v2/in-style'
 import { ROOTS } from './root-strings'
 import { loadRoots, rootLabel, type RootsData } from './roots'
 import { searchRoot, searchWords, setLit, type Hit } from './search'
@@ -20,7 +21,7 @@ import { MORE, MUSHAF } from './strings'
 // differently (some words with no root here); a build with the corpus's file names the corpus, as add144 §2 built it.
 
 // The page in «حبر» (theme/reader/SearchInk.tsx), in a build with VITE_THEME_INK=on only; in any other it is null
-// (v2/in-style.tsx), and a result's place is parted by the dot as before (in-style.tsx useApart).
+// (v2/in-style.tsx).
 const SearchInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../theme/reader/SearchInk')) : null
 
 const CORPUS_SITE = 'https://corpus.quran.com'
@@ -42,7 +43,6 @@ export function SearchPage() {
   const s = MUSHAF[lang]
   const r = ROOTS[lang]
   const num = numFmt(lang)
-  const apart = import.meta.env.VITE_THEME_INK === 'on' ? useApart() : null
   const [tab, setTab] = useState<'word' | 'root'>('word')
   const [q, setQ] = useState('')
   const [data, setData] = useState<MushafData | null>(null)
@@ -73,13 +73,7 @@ export function SearchPage() {
         return (
           <li key={`${h.sura}:${h.aya}`}>
             <button type="button" className="ms-result" onClick={() => open(h)}>
-              {apart ? (
-                <span className="small">{apart(`${lang === 'ar' ? `سورة ${name(h.sura)}` : fmt(s.headerLabel, { name: name(h.sura) })} · ${num(h.aya)} · ${fmt(s.pageN, { n: num(h.page) })}`)}</span>
-              ) : (
-                <span className="small">
-                  {lang === 'ar' ? `سورة ${name(h.sura)}` : fmt(s.headerLabel, { name: name(h.sura) })} · {num(h.aya)} · {fmt(s.pageN, { n: num(h.page) })}
-                </span>
-              )}
+              <span className="small">{[lang === 'ar' ? `سورة ${name(h.sura)}` : fmt(s.headerLabel, { name: name(h.sura) }), num(h.aya), fmt(s.pageN, { n: num(h.page) })].join(countSepOf(lang))}</span>
               <span className="ms-ayah" lang="ar" dir="rtl" style={{ fontFamily: `'${mushafFamily('hafs')}'` }} aria-hidden="true">
                 {a.words.map((w, i) => (
                   <span key={i}>

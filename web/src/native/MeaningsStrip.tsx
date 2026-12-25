@@ -5,6 +5,7 @@
 // «Save» and «Not now»; «Not now» holds until the app is opened again. Mounted by NativeDevice, inside the app only.
 import { useEffect, useState } from 'react'
 import { useI18n } from '../i18n'
+import { countSepOf } from '../i18n/digits'
 import { nativeName } from '../v2/lang/served'
 import type { Offline, MeaningsStatus } from './offline'
 import { sizeLabel } from './offline-data'
@@ -50,7 +51,7 @@ export function MeaningsStrip({ offline, content }: { offline: Offline; content:
         <bdi lang={st.lang}>{nativeName(st.lang)}</bdi>
         {size && (
           <>
-            {' · '}
+            {countSepOf(lang)}
             <bdi>{size}</bdi>
           </>
         )}

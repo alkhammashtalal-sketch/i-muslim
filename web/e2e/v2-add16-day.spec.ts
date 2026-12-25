@@ -122,7 +122,7 @@ test.describe('the ayah of the day (reply 0031-add16 §1)', () => {
     await expect(ayah).toHaveAttribute('data-ayah', DAILY.ayat[i].id)
     // The text is the Complex's (or D1's where its file is not served), verbatim (the ayah-end mark after it is ornament).
     expect(await ayah.textContent()).toContain(passage.text.split(' ').slice(0, 4).join(' '))
-    await expect(card.locator('.dc-ref')).toHaveText('البقرة · ٣٢ · مدنية')
+    await expect(card.locator('.dc-ref')).toHaveText('البقرة، ٣٢، مدنية')
     // «التفسير», and the one listen button under the ayah (add-on 0072-add14); nothing from mp3quran before a press.
     await expect(card.locator('.dc-pill')).toHaveText('التفسير')
     await expect(card.locator('.hear-btn')).toHaveText(['استمع'])

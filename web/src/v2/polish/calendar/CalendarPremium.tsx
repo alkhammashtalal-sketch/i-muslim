@@ -42,7 +42,7 @@ import { Medal, PremiumPage } from '../empty/PremiumPage'
 import { isWhite, slideOf, upcoming, type Upcoming } from './cal-premium-model'
 import { DaySheet } from './DaySheet'
 import { FastRemindSheet, FastRemindTile } from './FastRemindSheet'
-import { DayExtras, EventSheet, FastsSheet, MineTiles, MyEventsSheet } from './MyCalendar'
+import { DayExtras, EventSheet, FastsSheet, MineTiles, MyEventsSheet, ramadanOn } from './MyCalendar'
 import { addEvent, dayKey, deleteEvent, eventsOnDay, loadMyEvents, loadMyFasts, nextOccurrence, saveMyEvents, saveMyFasts, updateEvent, ymdOfDate, type MyEvent, type MyEvents, type MyFasts } from '../../../native/my-calendar'
 import { MY_CALENDAR_TEXT } from '../../../native/my-calendar-strings'
 import { loadSuhoorPrefs, saveSuhoorPrefs } from '../../../native/suhoor'
@@ -384,7 +384,7 @@ export default function CalendarPremium({ v }: { v: CalendarView }) {
               today={today}
               fast={sheetDay.fast}
               word={dayWord(civilOf(sheetDay.date), offset, eids, civilOf(today))}
-              inRamadan={hijriParts(sheetDay.date, offset)?.month === 9}
+              inRamadan={ramadanOn(sheetDay.date, offset, eids)}
               intended={intended.includes(keyOf(sheetDay.date))}
               fasts={myFasts}
               dayEvents={eventsOnDay(mine, ymdOfDate(sheetDay.date), offset)}

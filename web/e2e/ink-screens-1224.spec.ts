@@ -152,9 +152,9 @@ const SCREENS = [
   { key: 'planday', route: '/today/wird', on: '.pli .pli-days', store: PLAN },
   { key: 'five', route: '/today/wirdfive', on: '.fvi .ik-framed', store: PLAN },
 ] as const
-/** The sixth batch's, whose ornate drawing is its base's letter for letter: its own lines not yet through the council's items 2 and 12
- *  (the parting of two numbers, a source's digits), which «حبر»'s drawing of them is held to. */
-const ORNATE_AS_BASE: readonly string[] = ['hadith', 'weak', 'forty', 'qudsi', 'salaf', 'names', 'name', 'find', 'plan', 'planday', 'five']
+/** A name's page in «مزخرف» draws the approved card's own star between a line's parts (add-on 0072-add23 §4.4, a comma to a screen
+ *  reader; v2-0072-names-add23.spec.ts): in «حبر», and on every other page in both looks, the comma. */
+const ORNATE_STAR: readonly string[] = ['name']
 type Screen = {
   key: string
   route: string
@@ -1078,7 +1078,7 @@ test('20. in the languages of the Arabic letter no «·» beside a number, which
   // Arabic in both looks; Urdu and Persian, whose lines come from the same words, in «حبر»
   for (const [lang, style] of [['ar', 'ink'], ['ar', 'ornate'], ['ur', 'ink'], ['fa', 'ink']] as const)
     for (const x of shown) {
-      if (style === 'ornate' && ORNATE_AS_BASE.includes(x.key)) continue
+      if (style === 'ornate' && ORNATE_STAR.includes(x.key)) continue
       await open(page, x, { style, lang })
       for (const l of await parted(page)) bad.push(`${x.key} ${lang} ${style}: ${l}`)
     }
@@ -1198,7 +1198,6 @@ test('26. item 12: in Arabic a source’s and a hadith’s number in Arabic digi
   const bad: string[] = []
   for (const style of ['ink', 'ornate'] as const)
     for (const x of shown) {
-      if (style === 'ornate' && ORNATE_AS_BASE.includes(x.key)) continue
       await open(page, x, { style })
       for (const d of await page.locator('details:not([open]) > summary').all()) await d.click({ timeout: 1500 }).catch(() => undefined)
       await page.waitForTimeout(200)

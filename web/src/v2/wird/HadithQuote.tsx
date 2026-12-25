@@ -6,7 +6,6 @@ import { navigate, hadithPath } from '../../quran/route'
 import { contentDir } from '../lang/served'
 import { fill, num } from '../daily/format'
 import { IcBook, IcCheckBadge, IcChevron } from '../daily/icons'
-import { useApart } from '../in-style'
 import { trFor, type Quote } from './hadiths'
 import { sahihLine } from './sahih'
 
@@ -15,7 +14,6 @@ import { WIRD_PLAN } from './strings-plan'
 export function HadithQuote({ q, text, testId }: { q: Quote; text?: string; testId?: string }) {
   const { lang } = useI18n()
   const W = WIRD_PLAN[lang]
-  const apart = import.meta.env.VITE_THEME_INK === 'on' ? useApart() : null
   const t = trFor(q.tr, lang)
   const shown = text ?? q.text
   const sahih = sahihLine(q, lang)
@@ -47,7 +45,7 @@ export function HadithQuote({ q, text, testId }: { q: Quote; text?: string; test
             {t.tr.grade} · {t.tr.attribution}
           </span>
         )}
-        {sahih && <span className="dt-muted">{apart ? apart(sahih) : sahih}</span>}
+        {sahih && <span className="dt-muted">{sahih}</span>}
       </figcaption>
       <a
         className="dt-source"

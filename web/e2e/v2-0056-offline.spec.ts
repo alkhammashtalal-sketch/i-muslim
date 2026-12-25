@@ -50,7 +50,7 @@ test.describe('(أ) a downloaded recitation', () => {
     await page.goto('/quran/112?lang=ar')
     const options = await openOptions(page)
     const dl = options.getByTestId('sura-download')
-    await expect(dl).toContainText('تنزيل (')
+    await expect(dl).toContainText('نزّل (')
     await dl.click()
     await expect(options.getByTestId('sura-downloaded')).toHaveText(t.downloaded)
     if (SHOTS) await options.screenshot({ path: path.join(SHOTS, 'sura-downloaded-ar.png') })

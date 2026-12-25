@@ -3,6 +3,7 @@ import { worldLang } from '../../../shared/world-langs'
 import type { AbstainResponse, AnswerResponse, Cite, FatwaQuote, Quote, ReferralResponse, Sentence } from '../../../shared/api'
 import { ALIFTA_URL, USE_MOCK } from '../api/client'
 import { digitsIn, LANGS, levelLabel, numberLocale, useI18n } from '../i18n'
+import { countSepOf } from '../i18n/digits'
 import { IconExternal, IconLock } from './Icons'
 import { DisputedBadge, DisputedQuotes } from '../trust/DisputedBadge'
 import { ExplainBox } from '../trust/ExplainBox'
@@ -396,7 +397,7 @@ export function AnswerCard({ res, question, anchor, onFullText, onReport, onHowF
                   {t.tafsirFrom}:{' '}
                   {res.tafsir.map((x, i) => (
                     <span key={`${i}-${x.ref}`}>
-                      {i > 0 && ' · '}
+                      {i > 0 && countSepOf(lang)}
                       <a href={x.url} target="_blank" rel="noopener noreferrer">
                         {displayRef(x.ref, lang)}
                       </a>

@@ -8,6 +8,13 @@
 //         (goal-budget.ts isBell) stays, unchanged, whatever its day;
 //     (b) a new alert of the next CALENDAR_DAYS takes, nearest first, the place of the plan's farthest alert that is not
 //         an adhan's, never a bell's;
+//     (b2) but the suhoor of a day intended, which came to nobody whose bells fill the 64 by themselves (the coordinator, 25 Dec):
+//         with no place free it takes the farthest adhan's, when that one is BELL_GIVES_DAYS or more from now; one place for a
+//         day intended, BELL_GIVES_MAX in all; never a nearer adhan's, nor another alert's (the sunrise's among them) while such an
+//         adhan is there. That adhan is of the plan's last: the app plans again at every open, so it is back once the day has
+//         passed, days before it is due. Where the plan has no adhan that far (the adhan of the week and the iqama fill the 64),
+//         (b) as for the others. The suhoor of Ramadan, of a Monday, a Thursday or a white day is none of this: it is the plan's
+//         own (goal-budget.ts);
 //     (c) never more than 64.
 //   The same arbiter as B18's (v2/polish/mosques/leave-plan.ts planWithLeave), so the three can share one later.
 import { addDays, alertId, DAY_SLOTS, IOS_PENDING_LIMIT, planAlerts, type PlanInput, type PlannedAlert } from './bells'
@@ -20,6 +27,9 @@ import type { SuhoorAlert } from './suhoor'
 
 /** The new alerts are planned this many days ahead (an occasion's «a week before» reminder included). */
 export const CALENDAR_DAYS = 8
+/** The adhan that gives its place to the suhoor of a day intended: this many days from now at least, and this many in all. */
+export const BELL_GIVES_DAYS = 7
+export const BELL_GIVES_MAX = 3
 const DAY_MS = 86_400_000
 const byTime = (a: { at: number; id: number }, b: { at: number; id: number }) => a.at - b.at || a.id - b.id
 
@@ -63,14 +73,25 @@ export function calendarAlerts(input: PlanInput, cal: CalendarInput): PlannedAle
 
 /** Never given up for a new alert: every adhan alert (goal-budget.ts isBell) and «منبّه السحور» of the plan before. */
 const kept = (a: PlannedAlert) => isBell(a.kind) || a.kind === 'suhoor'
-/** The arbiter: every adhan and suhoor alert of `base` stays; the new alerts of the window, nearest first, then `base`'s
- *  others by time, until `limit` (never under the kept alerts' own number). With no new alert, `base` unchanged. */
+/** (b2) The adhans of `base` that give their places to the suhoor of the days intended (`nights`, nearest first), the farthest first, and
+ *  the nights that have a place so: a free one, or theirs. */
+function givePlaces(base: readonly PlannedAlert[], nights: readonly PlannedAlert[], cap: number, now: number): { gone: Set<PlannedAlert>; placed: PlannedAlert[] } {
+  const free = Math.max(0, cap - base.length)
+  const need = Math.min(Math.max(0, nights.length - free), BELL_GIVES_MAX)
+  const far = base.filter((a) => isBell(a.kind) && a.kind !== 'sunrise' && a.at >= now + BELL_GIVES_DAYS * DAY_MS).sort((a, b) => byTime(b, a))
+  const gone = new Set(far.slice(0, need))
+  return { gone, placed: nights.slice(0, free + gone.size) }
+}
+/** The arbiter: every adhan and suhoor alert of `base` stays, but for the farthest adhans of (b2); the new alerts of the window,
+ *  nearest first, then `base`'s others by time, until `limit` (never under the kept alerts' own number). With no new alert,
+ *  `base` unchanged. */
 export function arbitrate(base: readonly PlannedAlert[], extra: readonly PlannedAlert[], now: number, limit = IOS_PENDING_LIMIT, windowDays = CALENDAR_DAYS): PlannedAlert[] {
   const end = now + windowDays * DAY_MS
   const fresh = extra.filter((a) => a.at > now && a.at <= end)
   if (!fresh.length) return [...base]
   const cap = Math.max(0, Math.min(limit, IOS_PENDING_LIMIT))
-  const adhan = base.filter(kept)
+  const { gone, placed } = givePlaces(base, fresh.filter((a) => a.kind === 'suhoor'), cap, now)
+  const adhan = [...base.filter((a) => kept(a) && !gone.has(a)), ...placed]
   const taken = new Set<PlannedAlert>(adhan)
   const ids = new Set(adhan.map((a) => a.id))
   for (const tier of [fresh, base.filter((a) => !kept(a))])

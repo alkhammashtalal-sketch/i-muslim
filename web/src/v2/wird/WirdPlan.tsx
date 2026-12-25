@@ -119,7 +119,9 @@ function Setup() {
             <select value={sn} onChange={(e) => setSn(Number(e.target.value))} data-testid="sura-select">
               {Array.from({ length: 114 }, (_, i) => i + 1).map((s) => (
                 <option key={s} value={s}>
-                  {n(s)} · {suras?.find((x) => x.n === s)?.name ?? ''}
+                  {n(s)}
+                  {countSepOf(lang)}
+                  {suras?.find((x) => x.n === s)?.name ?? ''}
                 </option>
               ))}
             </select>

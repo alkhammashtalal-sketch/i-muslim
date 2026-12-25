@@ -4,7 +4,9 @@
 import type { MouseEvent } from 'react'
 import type { Lang } from '../../../../../../shared/api'
 import { isNative } from '../../../../native/platform'
+import { digitsIn } from '../../../../i18n/digits'
 import { hadithPath, navigate } from '../../../../quran/route'
+import { sepOf } from '../../../daily/arabic-marks'
 import { SUPPORT_EMAIL } from '../../../pending/pending-model'
 import { PENDING_TR } from '../../../pending/strings'
 import { fill } from '../strings'
@@ -41,7 +43,8 @@ function Line({ x, lang, view }: { x: HeritageItem; lang: Lang; view: ReturnType
         <bdi>{pagesText(x.pages, lang)}</bdi>
         {x.leaves.map((leaf, k) => (
           <span key={leaf}>
-            {' · '}
+            {/* a page's number before each link, and in Arabic digits the comma after it (arabic-marks.ts sepOf) */}
+            {sepOf(pagesText(x.pages, lang))}
             <a className="sh-link" href={scanPage(src, leaf)} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer">
               {s.page}
               {x.leaves.length > 1 ? ` ${pagesText([x.pages[k]], lang).replace(/^\D+/, '')}` : ''}
@@ -61,6 +64,7 @@ export function StarHeritage({ hip, lang }: { hip: number; lang: Lang }) {
   const ar = lang === 'ar'
   const kinds = [...new Set(items.map((x) => x.kind))]
   const h = HERITAGE.hadith
+  const anwaRef = fill(s.hadithRef, { attribution: hadithField(h.attribution, lang, view), grade: hadithField(h.grade, lang, view), id: ar ? digitsIn(String(h.id), 'ar') : h.id })
   const pt = view.pending ? (PENDING_TR[lang] ?? PENDING_TR.en) : null
   const mail = pt ? `mailto:${SUPPORT_EMAIL}?subject=${encodeURIComponent(heritageMailSubject(lang, hip))}&body=${encodeURIComponent(`${pt.mailBody}\n\n`)}` : ''
   const onMail = (e: MouseEvent<HTMLAnchorElement>) => {
@@ -93,8 +97,8 @@ export function StarHeritage({ hip, lang }: { hip: number; lang: Lang }) {
           <h4 className="sh-kind-title">{s.anwaTitle}</h4>
           <Texts x={h} view={view} />
           <p className="sh-src">
-            <bdi>{fill(s.hadithRef, { attribution: hadithField(h.attribution, lang, view), grade: hadithField(h.grade, lang, view), id: h.id })}</bdi>
-            {' · '}
+            <bdi>{anwaRef}</bdi>
+            {sepOf(anwaRef)}
             <a className="sh-link" href={hadithPath(h.id)} onClick={(e) => (e.preventDefault(), navigate(hadithPath(h.id)))} data-testid="star-heritage-hadith">
               {s.openHadith}
             </a>

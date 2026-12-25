@@ -100,7 +100,7 @@ test('a level C with the texts and several fatwas: «من النصوص في ال
   const f = card.locator('.ref-fatwa')
   await expect(f).toHaveCount(2)
   await expect(f.nth(0).locator('.ref-fatwa-name')).toHaveText('عنوان الفتوى 2 (للاختبار)')
-  await expect(f.nth(0).locator('.ref')).toContainText('9002')
+  await expect(f.nth(0).locator('.ref')).toContainText('٩٠٠٢')
   await expect(f.nth(1).locator('.ref-fatwa-name')).toHaveText('عنوان الفتوى 3 (للاختبار)')
   // folded until «اقرأ المزيد», the text whole
   await f.nth(0).getByRole('button', { name: 'اقرأ المزيد' }).click()
