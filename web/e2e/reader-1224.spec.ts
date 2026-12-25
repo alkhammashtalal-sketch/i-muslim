@@ -265,6 +265,35 @@ async function skyPainted(page: Page) {
     })
     .toBeGreaterThan(60)
 }
+/** How far inside the margin each line of the sura's first page begins, by its ink, of those on the screen clear of the
+ *  player: a line that is justified begins at the margin itself (up to 2 px of that is the letter's own shape). */
+async function lineStarts(page: Page) {
+  const p = page.locator('.mushaf-text').first()
+  const { x, y, width, height: whole } = (await p.boundingBox())!
+  const line = await p.evaluate((el) => parseFloat(getComputedStyle(el).lineHeight))
+  const height = line * Math.min(Math.round(whole / line), Math.floor((page.viewportSize()!.height - 110 - y) / line))
+  const b = (await page.screenshot({ clip: { x: 0, y, width: page.viewportSize()!.width, height }, animations: 'disabled' })).toString('base64')
+  return page.evaluate(
+    async ([b, margin, height, line]) => {
+      const im = new Image()
+      im.src = `data:image/png;base64,${b}`
+      await im.decode()
+      const g = Object.assign(document.createElement('canvas'), { width: im.width, height: im.height }).getContext('2d')!
+      g.drawImage(im, 0, 0)
+      const k = im.height / height
+      const out: number[] = []
+      for (let top = 0; top + line <= height + 1; top += line) {
+        const h = Math.round((line - 12) * k)
+        const d = g.getImageData(0, Math.round((top + 6) * k), im.width, h).data
+        let right = 0
+        for (let i = 0; i < d.length; i += 4) if (0.299 * d[i] + 0.587 * d[i + 1] + 0.114 * d[i + 2] < 110) right = Math.max(right, (i / 4) % im.width)
+        out.push(+(margin - (right + 1) / k).toFixed(1))
+      }
+      return out
+    },
+    [b, x + width, height, line] as const,
+  )
+}
 /** Read down 300 and then 800 px, the ground behind the clock is as it was at rest. */
 async function stillTop(page: Page, what: string) {
   const rest = await strip(page)
@@ -872,6 +901,22 @@ test.describe('in WebKit, the iPhone’s engine', () => {
         if (lang === 'en') await skyPainted(page)
         await shot(page, `wk-open-${name}-${lang}-${lang === 'en' ? 'night' : 'day'}`)
       }
+  })
+  inWebKit('every line of the page begins at its margin, those with an ayah’s end in them too; so does each of another riwaya', async (page) => {
+    for (const size of [SIZES.mini, [390, 844], SIZES.max] as const) {
+      await open(page, '/quran/2', { size })
+      const starts = await lineStarts(page)
+      expect(starts.length, `${size[0]}`).toBeGreaterThanOrEqual(5)
+      expect(Math.max(...starts), `${size[0]}: ${starts.join(' ')}`).toBeLessThanOrEqual(2.5)
+      await openRow(page, 'qiraat')
+      await page.getByTestId('qiraa-warsh').click()
+      await expect(page.locator('.mushaf[data-mushaf=warsh]')).toBeVisible()
+      await expect(page.locator('dialog[open]')).toHaveCount(0)
+      await page.evaluate(() => document.fonts.ready.then(() => undefined))
+      const other = await lineStarts(page)
+      expect(other.length, `${size[0]}, Warsh`).toBeGreaterThanOrEqual(5)
+      expect(Math.max(...other), `${size[0]}, Warsh: ${other.join(' ')}`).toBeLessThanOrEqual(2.5)
+    }
   })
   inWebKit('the ground behind the clock never changes, day and night; the bars away and back', async (page) => {
     for (const at of [NOON, NIGHT]) {
