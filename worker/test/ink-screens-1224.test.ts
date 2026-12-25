@@ -811,10 +811,10 @@ describe('5. the style sheets', () => {
         for (const [, v] of decl) if (/inset 0 0 0 1px var\(--hair\)|^1px solid var\(--hair\)$/.test(v) && !decl.some(([k]) => /^border-(top|bottom|block|inline)/.test(k)) && !still.some((x) => sel.includes(x))) bad.push(`${f} ${sel}`)
     expect(bad).toEqual([])
   })
-  it('what is off is in the quiet grey alone: the switches and the bell; what is on, and every other edge, is not (the second list, item 6)', () => {
+  it('what is off is in the quiet grey alone: the switches, the bell and the beads still to come; what is on, and every other edge, is not (the second list, item 6; the council’s third round, 10)', () => {
     const off = [...SHEETS, 'web/src/theme/ink-components.css', ...['goals/goals', 'ward/ward', 'newmuslim/newmuslim', 'tasbih/tasbih', 'calendar/calendar', 'library/library', 'lessons/lessons'].map((x) => `web/src/theme/${x}-ink.css`)]
     const uses = [...new Set(off)].flatMap((f) => rules(read(f)).filter(({ decl }) => decl.some(([, v]) => v.includes('var(--off)'))).map(({ sel }) => sel.replace(":root[data-style='ink']:not([data-ink-home]) ", '')))
-    expect([...new Set(uses)].sort()).toEqual(['.gi .wd-switch::before', '.ik-page.aq .aq-reply .ak-sw::before', '.switch::before', '.ti-bell'])
+    expect([...new Set(uses)].sort()).toEqual(['.gi .wd-switch::before', '.ik-page.aq .aq-reply .ak-sw::before', '.sb-dots .sb-dot', '.switch::before', '.ti-bell'])
   })
   // item 11: one time stood four times on the times' screen; the last line keeps its first words, a sentence in every language
   it('«وقت الظهر قائم» is what stands before the dash, in every language, with the prayer and no time', () => {

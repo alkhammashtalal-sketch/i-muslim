@@ -945,7 +945,7 @@ const setCount = async (page: Page, n: number, limit: number) => {
   await page.waitForTimeout(250)
 }
 const TASBIH = SCREENS.find((x) => x.key === 'tasbih')!
-test('17. the tasbih’s number: in the middle of its dial by its letters, inside the inner circle and clear of «من ٣٣», at every length', async ({ page }) => {
+test('17. the tasbih’s number: in the middle of its dial by its letters, inside the inner circle and clear of «من ٣٣», at every length; the lone «٠» a number and no button; «بعد الصلاة» whole over the bar', async ({ page }) => {
   test.skip(!!ONLY.length && !ONLY.includes('tasbih'), 'not the tasbih')
   const bad: string[] = []
   for (const lang of ['ar', 'en'])
@@ -985,7 +985,7 @@ test('17. the tasbih’s number: in the middle of its dial by its letters, insid
             const of = document.querySelector('.sb-of')
             const d = document.querySelector('.sb-dial')!.getBoundingClientRect()
             const o = of && ((of.getBoundingClientRect().top + 4 - d.top) * k - box.b) / k
-            return { x: ((box.l + box.r) / 2 - mx) / k, y: ((box.t + box.b) / 2 - my) / k, far: Math.max(...[box.l, box.r].flatMap((a) => [box.t, box.b].map((b) => Math.hypot(a - mx, b - my)))) / inner, gap: o ?? 99 }
+            return { w: (box.r - box.l) / k, h: (box.b - box.t) / k, x: ((box.l + box.r) / 2 - mx) / k, y: ((box.t + box.b) / 2 - my) / k, far: Math.max(...[box.l, box.r].flatMap((a) => [box.t, box.b].map((b) => Math.hypot(a - mx, b - my)))) / inner, gap: o ?? 99 }
           },
           [a.toString('base64'), b.toString('base64')],
         )
@@ -993,6 +993,18 @@ test('17. the tasbih’s number: in the middle of its dial by its letters, insid
         if (Math.abs(r.x) > 1.5 || Math.abs(r.y) > 1.5) bad.push(`${at}: ${r.x.toFixed(1)}, ${r.y.toFixed(1)} from the middle`)
         if (r.far > 1) bad.push(`${at}: past the inner circle, ${r.far.toFixed(2)}`)
         if (r.gap < 1) bad.push(`${at}: ${r.gap.toFixed(1)} from the words under it`)
+        // «٠» alone, on the board's size: 14 to 16 points of ink (31 read as a button that stops: the council's third round, 9)
+        if (lang === 'ar' && w === 390 && n === 0 && (Math.max(r.w, r.h) > 16.5 || Math.min(r.w, r.h) < 13.5)) bad.push(`${at}: ${r.w} × ${r.h}`)
+      }
+      // 10: 12 from the line to «ابدأ» and 12 to its circles, and the four with their names over the floating bar
+      if (w === 390) {
+        await setCount(page, 0, 33)
+        const row = await page.evaluate(() => {
+          const at = (q: string) => document.querySelector(q)!.getBoundingClientRect()
+          const last = Math.max(...[...document.querySelectorAll('.is-mini .sb-sw')].map((e) => e.getBoundingClientRect().bottom))
+          return { over: at('.sb-after-row .ik-btn').top - at('.sb-after').top, under: at('.is-mini .sb-sc').top - at('.sb-after-row .ik-btn').bottom, clear: at('.v2-nav').top - last }
+        })
+        if (row.over < 12 || row.under < 12 || (lang === 'ar' && row.clear < 8)) bad.push(`${lang}: «بعد الصلاة» ${JSON.stringify(row)}`)
       }
     }
   expect(bad).toEqual([])
