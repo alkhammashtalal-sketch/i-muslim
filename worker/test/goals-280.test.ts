@@ -230,12 +230,18 @@ describe('one budget with the prayers (64 on the iPhone)', () => {
           if (b.alerts.length < IOS_PENDING_LIMIT || b.goals.length === 0) expect(kept.has(p.id)).toBe(true)
         }
         for (const g of b.goals) expect(g.at).toBeLessThanOrEqual(NOW.getTime() + GOAL_DAYS * DAY)
-        // when there is room after what comes first (the week's bells and linked adhkar, the settings' other alerts of
-        // the goals' days), the goals get all of it
+        // the room after what comes first (the week's bells and linked adhkar) goes to the goals and the settings' other
+        // alerts of the goals' days together, the nearest first whichever it is: neither ever pushes the other out whole
+        // (until prayers-first-1225 the goals came after the others: with everything on and a full week of bells, none)
         const gEnd = NOW.getTime() + GOAL_DAYS * DAY
-        const first = base.filter((a) => ((isBell(a.kind) || a.kind === 'adhkarMorning' || a.kind === 'adhkarEvening') && a.at <= floor) || a.at <= gEnd).length
-        const near = goals.filter((g) => g.at <= gEnd).length
-        expect(b.goals.length).toBe(Math.min(near, Math.max(0, IOS_PENDING_LIMIT - first)))
+        const early = (a: { kind: string; at: number }) => (isBell(a.kind) || a.kind === 'adhkarMorning' || a.kind === 'adhkarEvening') && a.at <= floor
+        const first = base.filter(early).length
+        const near = goals.filter((g) => g.at <= gEnd)
+        const shared = [...base.filter((a) => !early(a) && a.at <= gEnd), ...near].sort((x, y) => x.at - y.at || x.id - y.id).slice(0, IOS_PENDING_LIMIT - first)
+        const goalIds = new Set(near.map((g) => g.id))
+        expect(b.goals.map((g) => g.id)).toEqual(shared.filter((a) => goalIds.has(a.id)).map((a) => a.id))
+        expect(b.goals.length, 'a goal reminder is never left without a place').toBeGreaterThan(0)
+        for (const a of shared) expect(kept.has(a.id)).toBe(true)
         expect(b.alerts.map((a) => a.at)).toEqual([...b.alerts.map((a) => a.at)].sort((x, y) => x - y))
       })
     }

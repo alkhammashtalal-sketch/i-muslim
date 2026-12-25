@@ -116,12 +116,22 @@ describe('the prayers of seven days first', () => {
     expect(ids(p)).toEqual(ids(nearest(i, 1000)))
   })
 
-  it('with the goals’ reminders in the same 64: every prayer of the seven days still there, and the goals get the room left after the linked adhkar', () => {
-    const i = input('riyadh', MOMENTS[0], SIX, REST)
+  it.each(cases)('%s, %s: with the goals’ reminders in the same 64, every prayer of the seven days still there, and neither the goals nor the other reminders are left out whole', (city, m) => {
+    const i = input(city, m, SIX, REST)
     const now = i.now.getTime()
-    const goals = Array.from({ length: 60 }, (_, k) => ({ id: 900_000 + k, at: now + (k + 1) * 3_600_000, kind: 'goal' }))
-    const b = budgetPlan(planAlerts(i), goals as never, now)
-    expect(b.alerts.length).toBeLessThanOrEqual(IOS_PENDING_LIMIT)
-    expect(bellsOf(b.base, i)).toEqual(week(i))
+    // one an hour (more than any person's), and one a day at an hour of its own
+    for (const goals of [Array.from({ length: 60 }, (_, k) => ({ id: 900_000 + k, at: now + (k + 1) * 3_600_000, kind: 'goal' })), Array.from({ length: 14 }, (_, k) => ({ id: 900_000 + k, at: now + 5_400_000 + k * DAY, kind: 'goal' }))]) {
+      const b = budgetPlan(planAlerts(i), goals as never, now)
+      expect(b.alerts).toHaveLength(IOS_PENDING_LIMIT)
+      expect(bellsOf(b.base, i)).toEqual(week(i))
+      // one horizon for both: none left out, a goal or another reminder, that is nearer than one taken
+      const other = (a: { kind: string }) => !isBell(a.kind) && !a.kind.startsWith('adhkar')
+      const taken = [...b.goals, ...b.base.filter(other)]
+      const last = Math.max(...taken.map((a) => a.at))
+      expect(last - now).toBeGreaterThan(DAY / 3)
+      expect(ids(b.goals)).toEqual(goals.filter((g) => g.at <= last).map((g) => g.id))
+      expect(ids(b.base.filter(other))).toEqual(ids(planAlerts(i).filter((a) => other(a) && a.at <= last)))
+      expect(b.goals.length).toBeGreaterThan(0)
+    }
   })
 })
