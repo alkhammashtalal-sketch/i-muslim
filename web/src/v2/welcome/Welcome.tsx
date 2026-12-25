@@ -21,7 +21,12 @@
 // painting (welcome-premium, the medallion smaller and lower, no ring), and the ayah in a gilded cloud under the moon and
 // the sun drawn live (./AyahCloud.tsx), «سورة الرعد» under it; the buttons and the marks as they were. B5 is kept whole,
 // chosen by VITE_WELCOME_DESIGN=b5 (./design.ts).
-import { useEffect, useLayoutEffect, useRef, useState } from 'react'
+// B8 «القوس من الورد» (relay/w1/topics/welcome-flower-arch.md; Talal 13 December 16:34–17:03), chosen by
+// VITE_WELCOME_DESIGN=flower until reviewed: the arch of flowers painting, its top by what sits in the middle of the
+// screen's top edge (./flower.ts): under an island, a notch or a punch hole the lantern's chain hangs from it with a gold
+// cap, edge to edge; elsewhere the rosette painting, the status bar hidden on this page. The cloud in the medallion's
+// cream with «مسلم»'s ink. The buttons, the marks, «مسلم» and the cloud's places as in the premium welcome.
+import { lazy, Suspense, useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from 'react'
 import { useI18n } from '../../i18n'
 import type { Lang } from '../../../../shared/api'
 import { launchReady } from '../../native/launch'
@@ -31,9 +36,13 @@ import { shortNativeName } from '../lang/served'
 import { worldLang } from '../../../../shared/world-langs'
 import { WELCOME } from './strings'
 import { RING_AYAH } from './ring-ayah'
-import { islandOf, IslandOrnament } from './island'
+import { islandOf, IslandOrnament, type Rect } from './island'
 import { DESIGNS, WELCOME_DESIGN } from './design'
-import { AyahCloud } from './AyahCloud'
+import { drawnInkY } from './ink'
+import { CAP, CHAIN, CHAIN_SIDE, CHAIN_X, CREAM_SRC, EDGE_SRC, ROSETTE_SRC, SHADE, SKY_SRC, capPath, centreHole, chainClip, cutoutOf, flowerTop, frameOf, notchOf, notchSkyOf, skyOf, type Cutout, type FlowerTop } from './flower'
+import { IslandFrame, SkyPatch } from './island-frame'
+import { AyahCloud, creamDrawn } from './AyahCloud'
+import { useOccasionArt } from '../occasions-art/look'
 import { AYAH_END } from './cloud'
 import { arabicDigits, fmt, numFmt } from '../../quran/format'
 import './welcome.css'
@@ -59,7 +68,7 @@ export function ringRef(lang: Lang, t: { ayahSheetTitle: string }): string {
 /** Its box on a screen of vw × vh, inside the safe area (0072-add3: nothing over the arch's top, the home indicator not
  *  over the marks): that whole area within 2% of the shape, else whole at its height (or width), centred in it. Around
  *  it, the painting's own lapis edge (welcome.css). Never cut, never stretched more. */
-export function artBox(vw: number, vh: number, safe: Insets = NO_INSETS) {
+export function artBox(vw: number, vh: number, safe: Insets = NO_INSETS, top = false) {
   const w = vw - safe.left - safe.right
   const h = vh - safe.top - safe.bottom
   const r = w / h
@@ -69,8 +78,17 @@ export function artBox(vw: number, vh: number, safe: Insets = NO_INSETS) {
     return { left: safe.left + (w - width) / 2, top: safe.top, width, height: h }
   }
   const height = w / ART_RATIO
-  return { left: safe.left, top: safe.top + (h - height) / 2, width: w, height }
+  // `top`: the flower arch on a screen taller than it (a Pixel 7's 412 × 915) hangs from the safe area's top, so the
+  // screen's top is the painting's own sky, never a band with an edge under the status area (CLAUDE.md §8 «حتى لا
+  // يتكرر» 4); what is left is below it, on the page's ground (welcome.css), with the navigation bar's inset
+  return { left: safe.left, top: top ? safe.top : safe.top + (h - height) / 2, width: w, height }
 }
+
+/** What is kept under the flower arch of Android's navigation bar: the meadow below the two marks goes on behind the bar, their foot (95.4%
+ *  of the painting) three points above it at the least, its own buttons some 14 further down. Counted whole, a bar of three buttons left the
+ *  painting four to six points short of each side of most screens of 19.5:9 and 20:9, and the river stopped before the edge. `vh`: the
+ *  screen's height; `bottom`: the bar's inset. */
+export const barUnder = (vh: number, bottom: number) => Math.max(0, vh - (vh - bottom - 3) / 0.954)
 
 const IcGlobe = () => (
   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true" focusable="false">
@@ -82,6 +100,15 @@ const IcGlobe = () => (
 /** The design drawn (./design.ts): its painting, and its disc's centre measured from its pixels (0049 أ). */
 const DESIGN = DESIGNS[WELCOME_DESIGN]
 const PREMIUM = WELCOME_DESIGN === 'premium'
+/** B8, the flower arch: the premium welcome's places and cloud, its own painting and top (./flower.ts). */
+const FLOWER = WELCOME_DESIGN === 'flower'
+/** The welcomes with the gilded cloud of the ayah (premium, and the flower arch after it). */
+const CLOUDED = PREMIUM || FLOWER
+/** «المناسبات» on this page (islamic-art-1224.md, approved 24 December 12:03): two lanterns under the cloud and the crescent lit in
+ *  Ramadan, two stars and the sun on an Eid announced; the page itself as it is. Nothing without the switch, read lazily with it. */
+const WelcomeOccasion = import.meta.env.VITE_OCC_LANTERNS === 'on' && CLOUDED ? lazy(() => import('../occasions-art/WelcomeOccasion')) : null
+/** In a browser, ?wltop=chain|rosette chooses the flower arch's top (the launch image and the tests); never in the app. */
+const askedTop = () => (isNative() ? null : new URLSearchParams(window.location.search).get('wltop'))
 const DISC = DESIGN.disc
 /** The label under the cloud (the spec: «سورة الرعد»), in Arabic; in every other language the reference as before. */
 export function cloudLabel(lang: Lang, t: { ayahSheetTitle: string }): string {
@@ -117,52 +144,11 @@ function inkOf(el: HTMLElement) {
 /** The middle of Talal's two marks, of the painting's height (welcome.css .wl-mark: from 89%, 6.4% high; their own ink
  *  is centred in that box, measured from the app's shots). */
 const MARKS_MID = 0.89 + 0.064 / 2
-/** Where the drawn ink of a one-line word falls in the page, top to bottom (CLAUDE.md §8: by the letters, not the line
- *  box). Its baseline from its line's rect (the font's content area, ascent over descent, as ink-centre.ts textInk); its
- *  letters' rows read from a canvas as drawn, four times finer, so a hamza, a dot or a vowel mark counts as it is seen
- *  (the canvas's actualBoundingBox* leaves some marks out). */
-function drawnInkY(node: Text): { top: number; bottom: number } | null {
-  const el = node.parentElement
-  const words = node.textContent?.trim()
-  if (!el || !words) return null
-  const range = document.createRange()
-  range.selectNodeContents(node)
-  const r = range.getBoundingClientRect()
-  const g = document.createElement('canvas').getContext('2d', { willReadFrequently: true })
-  if (!g || r.height < 1) return null
-  const cs = getComputedStyle(el)
-  const font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`
-  g.font = font
-  const m = g.measureText(words)
-  const fa = m.fontBoundingBoxAscent
-  const fd = m.fontBoundingBoxDescent
-  const size = parseFloat(cs.fontSize)
-  if (!(fa > 0) || !(size > 0)) return null
-  const S = 4
-  const c = g.canvas
-  c.width = Math.ceil((m.width + 2 * size) * S)
-  c.height = Math.ceil(4 * size * S)
-  const y0 = 2.5 * size
-  g.setTransform(S, 0, 0, S, 0, 0)
-  g.font = font
-  g.direction = 'ltr'
-  g.textAlign = 'left'
-  g.textBaseline = 'alphabetic'
-  g.fillStyle = '#000'
-  g.fillText(words, size, y0)
-  const d = g.getImageData(0, 0, c.width, c.height).data
-  const row = (y: number) => {
-    for (let x = 0, o = y * c.width * 4 + 3; x < c.width; x++, o += 4) if (d[o] > 40) return true
-    return false
-  }
-  let top = 0
-  while (top < c.height && !row(top)) top++
-  let bottom = c.height
-  while (bottom > top && !row(bottom - 1)) bottom--
-  if (bottom <= top) return null
-  const base = r.top + (r.height * fa) / (fa + fd)
-  return { top: base + top / S - y0, bottom: base + bottom / S - y0 }
-}
+/** The flower arch (B8): beside the painting, where the screen is wider than it, each of its rows goes on in its own
+ *  edge colour (./flower.ts EDGE_SRC: the lapis, the river, the meadow), over the painting's rows only; the painting
+ *  over it, not stretched. Through the CSSOM (CSP style-src 'self'), not welcome.css: the first screen's style sheet
+ *  stays inside its budget (worker/test/budget-0072-add160.test.ts). */
+const S_EDGE: CSSProperties = { position: 'absolute', left: 0, right: 0, backgroundImage: `url(${EDGE_SRC})`, backgroundSize: '100% 100%', backgroundRepeat: 'no-repeat', pointerEvents: 'none' }
 
 export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?: 'first' | 'brief'; onStart: () => void; onLanguage: () => void; onDone?: () => void }) {
   const brief = mode === 'brief'
@@ -173,11 +159,25 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
   const pillLang = world ? (worldLang(world)?.tag ?? world) : content
   const w = WELCOME[lang]
   const ref = ringRef(lang, t)
-  const label = PREMIUM ? cloudLabel(lang, t) : ref
+  const label = CLOUDED ? cloudLabel(lang, t) : ref
   const start = useRef<HTMLButtonElement>(null)
-  const [box, setBox] = useState(() => artBox(window.innerWidth, window.innerHeight))
+  const occasion = import.meta.env.VITE_OCC_LANTERNS === 'on' ? useOccasionArt() : null // eslint-disable-line react-hooks/rules-of-hooks
+  const scene = useRef<HTMLDivElement>(null)
+  const [box, setBox] = useState(() => artBox(window.innerWidth, window.innerHeight, NO_INSETS, FLOWER))
   // The screen and its top inset, for the edge-to-edge page and the island's rim (add257 §3, §4).
   const [screen, setScreen] = useState({ w: window.innerWidth, h: window.innerHeight, top: 0 })
+  // B8: the flower arch's top (null until known: on Android the cutout comes from the system a moment after load, and
+  // the painting is not drawn before, so it never changes under the reader's eyes) and the punch hole Android reports.
+  const [top, setTop] = useState<FlowerTop | null>(null)
+  const hole = useRef<{ known: boolean; rect: Rect | null }>({ known: !isAndroid(), rect: null })
+  const refit = useRef<() => void>(() => undefined)
+  // the painting chosen, for the launch screen's wait (the <img> is not there before its top is known)
+  const chosen = useRef<{ promise: Promise<string>; resolve: (src: string) => void } | null>(null)
+  if (!chosen.current) {
+    let resolve: (src: string) => void = () => undefined
+    const promise = new Promise<string>((r) => (resolve = r))
+    chosen.current = { promise, resolve }
+  }
   // The safe area, read from a box set by env(safe-area-inset-*) (welcome.css .wl-safe) and again whenever it changes:
   // the insets change as the status bar is hidden below, with no resize of the window.
   const safe = useRef<HTMLDivElement>(null)
@@ -203,12 +203,23 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
       // edge, the island or the notch over its top frieze; the SE, the iPad, Android and the web inside the safe area.
       const edge = edgeToEdge(isNative() && !isAndroid(), insets.top)
       setScreen((x) => (x.w === vw && x.h === vh && x.top === insets.top ? x : { w: vw, h: vh, top: insets.top }))
+      // B8: the flower arch's top; on Android the painting from the screen's top edge too, whatever sits there (a punch hole
+      // in the middle, the chain hung from it, or one at a corner, over the rosette): the status bar is hidden on this page,
+      // yet the system's top inset still counts the hole, and kept it left a flat band over the painting with an edge
+      // under it (CLAUDE.md §8 «حتى لا يتكرر» 4). The navigation bar's inset kept below.
+      let android = false
+      if (FLOWER && hole.current.known) {
+        const ft = flowerTop({ ios: isNative() && !isAndroid(), android: isAndroid(), safeTop: insets.top, hole: hole.current.rect, asked: askedTop() })
+        android = isAndroid()
+        setTop(ft)
+      }
       setBox((b) => {
-        const n = edge ? artBox(vw, vh) : artBox(vw, vh, insets)
+        const n = edge ? artBox(vw, vh, NO_INSETS, FLOWER) : android ? artBox(vw, vh, { ...insets, top: 0, bottom: barUnder(vh, insets.bottom) }, FLOWER) : artBox(vw, vh, insets, FLOWER)
         return n.left === b.left && n.top === b.top && n.width === b.width && n.height === b.height ? b : n
       })
     }
     fit()
+    refit.current = fit
     window.addEventListener('resize', fit)
     const seen = typeof ResizeObserver === 'function' ? new ResizeObserver(fit) : null
     if (safe.current) seen?.observe(safe.current)
@@ -217,6 +228,24 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
       seen?.disconnect()
     }
   }, [])
+  // B8 on Android: the system's cutouts, once, then the top chosen (./flower.ts centreHole).
+  useEffect(() => {
+    if (!FLOWER || !isAndroid()) return
+    let alive = true
+    void import('../../native/android/bars').then(async (b) => {
+      const c = await b.androidCutouts()
+      if (!alive) return
+      hole.current = { known: true, rect: centreHole(c.rects, c.width, c.height) }
+      refit.current()
+    })
+    return () => {
+      alive = false
+    }
+  }, [])
+  const paintSrc = FLOWER ? (top === 'chain' ? DESIGN.src : top === 'rosette' ? ROSETTE_SRC : null) : DESIGN.src
+  useEffect(() => {
+    if (paintSrc) chosen.current!.resolve(paintSrc)
+  }, [paintSrc])
   // No focus is set on «ابدأ» at load (0055 ب): WebKit draws a focus-visible ring for a programmatic focus before any
   // touch, which framed the word. A keyboard reaches it by Tab, and only then is the ring drawn.
   // «مسلم» by its ink (0049 أ): the centre of the word's drawn letters, the meem's tail with them, on the disc's centre.
@@ -257,14 +286,19 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
     const f = document.fonts
     const font = (spec: string, text: string) => f?.load(spec, text).catch(() => undefined)
     const ready = Promise.all([
-      paint.current?.decode().catch(() => undefined),
+      // the painting (the flower arch's once its top is known), and the flower arch's chain, cream and edge with it
+      // (the page's own <img>, decoded as the premium welcome's is: a separate Image of the same file left the iPhone
+      // drawing the page for 2 s without its painting after the launch screen went, B8's first simulator run)
+      FLOWER
+        ? chosen.current!.promise.then(() => Promise.all([paint.current?.decode().catch(() => undefined), decoded(CHAIN.src), decoded(CREAM_SRC), Promise.race([creamDrawn, new Promise((r) => setTimeout(r, 1500))]), decoded(EDGE_SRC), decoded(SKY_SRC)]))
+        : paint.current?.decode().catch(() => undefined),
       decoded('/brand/logo-i.png'),
       decoded('/brand/logo-palm.png'),
       font(`700 50px ${TEXT_FONT}`, 'مسلم'),
       font(`600 11px 'IBM Plex Sans Arabic'`, ref),
-      // the cloud's ayah, its end and the label under it (premium)
-      PREMIUM && font(`700 20px ${TEXT_FONT}`, RING_AYAH.text),
-      PREMIUM && font(`400 20px ${TEXT_FONT}`, `${AYAH_END} ${label}`),
+      // the cloud's ayah, its end and the label under it (premium, flower)
+      CLOUDED && font(`700 20px ${TEXT_FONT}`, RING_AYAH.text),
+      CLOUDED && font(`400 20px ${TEXT_FONT}`, `${AYAH_END} ${label}`),
       !brief && font(`700 26px ${TEXT_FONT}`, w.start),
       !brief && font(`500 15px 'IBM Plex Sans Arabic'`, pillName),
     ]).then(() => f?.ready)
@@ -383,7 +417,8 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
   useClockOver('night', OVER.welcome)
   useEffect(() => {
     if (!isNative()) return
-    const ios = !isAndroid()
+    // B8: on Android the flower arch hides the status bar on this page too (the rosette's clock, as on the iPhone)
+    const ios = !isAndroid() || FLOWER
     let done = false
     void import('@capacitor/status-bar').then(({ StatusBar, Animation }) => {
       if (done) return
@@ -400,20 +435,38 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
   const u = box.width / 440
   // The island's rim (add257 §4): the Dynamic Island phones of the table alone, never a guessed one.
   const island = isNative() && !isAndroid() ? islandOf(screen.w, screen.h, screen.top) : null
+  // B8: the cutout the flower arch's chain hangs from (null: none measured, the chain whole to the top edge)
+  const cut: Cutout | null = FLOWER && top === 'chain' ? cutoutOf({ ios: isNative() && !isAndroid(), island, notch: isNative() && !isAndroid() ? notchOf(screen.w, screen.h, screen.top) : null, hole: hole.current.rect }) : null
+  // The island's setting (./flower.ts, welcome-island.md): the gold frame round a measured island; the clear sky round
+  // it, round a measured notch and round Android's hole; nothing more anywhere else.
+  const frame = cut?.kind === 'island' && cut.rect ? frameOf(cut.rect) : null
+  const skyCut = FLOWER && top === 'chain' ? (cut?.rect ?? (isNative() && !isAndroid() ? notchSkyOf(screen.w, screen.h, screen.top) : null)) : null
+  const sky = skyCut ? skyOf(skyCut, box.top) : null
   return (
     <div
-      className={`wl${PREMIUM ? ' wl-premium' : ''}${brief ? ' wl-brief' : ''}${drawn ? ' wl-drawn' : ''}${leaving ? ' wl-leaving' : ''}`}
+      className={`wl${CLOUDED ? ' wl-premium' : ''}${FLOWER ? ' wl-flower' : ''}${brief ? ' wl-brief' : ''}${drawn ? ' wl-drawn' : ''}${leaving ? ' wl-leaving' : ''}`}
       role="dialog"
       aria-modal="true"
       aria-label={w.label}
       data-testid="welcome"
       data-mode={mode}
+      data-design={WELCOME_DESIGN}
+      data-top={FLOWER ? (top ?? undefined) : undefined}
       onPointerDown={brief ? leave : undefined}
       onTransitionEnd={(e) => e.target === e.currentTarget && leaving && finish()}
     >
       <div className="wl-safe" ref={safe} aria-hidden="true" />
-      <div className="wl-art" dir="ltr" style={{ left: box.left, top: box.top, width: box.width, height: box.height, ['--u' as string]: `${u}px` }}>
-        <img className="wl-paint" ref={paint} src={DESIGN.src} alt="" aria-hidden="true" decoding="sync" draggable={false} />
+      {/* only where the painting leaves room beside it: never under the painting while a slow phone decodes it */}
+      {FLOWER && box.left >= 0.5 && <div className="wl-edge" aria-hidden="true" data-testid="welcome-flower-edge" style={{ ...S_EDGE, top: box.top, height: box.height }} />}
+      <div className="wl-art" ref={scene} dir="ltr" style={{ left: box.left, top: box.top, width: box.width, height: box.height, ['--u' as string]: `${u}px` }}>
+        {paintSrc && <img className="wl-paint" ref={paint} src={paintSrc} alt="" aria-hidden="true" decoding="sync" draggable={false} />}
+        {sky && <SkyPatch sky={sky} box={box} />}
+        {FLOWER && top === 'chain' && <FlowerChain clip={chainClip(cut, box.top, box.height)} side={sky ? CHAIN_SIDE : 0} />}
+        {import.meta.env.VITE_OCC_LANTERNS === 'on' && WelcomeOccasion && occasion && (
+          <Suspense fallback={null}>
+            <WelcomeOccasion art={occasion} scene={scene} u={u} height={box.height} />
+          </Suspense>
+        )}
         {!brief && (
         <button
           type="button"
@@ -436,13 +489,13 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
             interface's language, and not the ayah's words: CLAUDE.md §11 («ممنوع أي تلاوة آلية لنص القرآن أبدًا»)
             governs, the coordinator's decision pending Talal's answer to decision 379 (the order asked for the ayah). The
             premium welcome names its cloud so instead (AyahCloud's role="img" and aria-label, cloudA11y), once. */}
-        {!PREMIUM && (
+        {!CLOUDED && (
           <p className="wl-sr" lang={lang} data-testid="welcome-ayah-ref">
             {ref}
           </p>
         )}
-        {PREMIUM ? (
-          <AyahCloud u={u} fonts={fonts} label={label} labelLang={lang} labelRef={refEl} labelFit={fitRef} a11y={cloudA11y(lang, t)} />
+        {CLOUDED ? (
+          <AyahCloud u={u} fonts={fonts} label={label} labelLang={lang} labelRef={refEl} labelFit={fitRef} a11y={cloudA11y(lang, t)} look={FLOWER ? 'flower' : 'premium'} />
         ) : (
           <p className="wl-ref" lang={lang} ref={refEl} aria-hidden="true" data-testid="welcome-ref" style={{ ['--fit' as string]: String(fitRef) }}>
             {ref}
@@ -456,7 +509,100 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
         )}
         <span className="wl-mark wl-mark-palm" role="img" aria-label={t.logoPalm} />
       </div>
-      {island && <IslandOrnament island={island} w={screen.w} h={screen.h} />}
+      {FLOWER && paintSrc && screen.h - box.top - box.height >= 0.5 && <FlowerFoot src={paintSrc} box={box} h={screen.h - box.top - box.height} />}
+      {island && !FLOWER && <IslandOrnament island={island} w={screen.w} h={screen.h} />}
+      {frame ? <IslandFrame frame={frame} w={screen.w} h={screen.h} /> : cut?.rect && <FlowerCap cut={cut} x={box.left + (CHAIN_X / 1320) * box.width} w={screen.w} h={screen.h} />}
     </div>
   )
 }
+
+/** Under the flower arch, on a screen taller than it (most Android phones, 20:9: some 20 points and more): its meadow goes on to the
+ *  screen's foot, where it ended in a straight line over the page's lapis (CLAUDE.md §8 «حتى لا يتكرر» 4). The painting's own last strip
+ *  of grass, under the marks, laid again under itself, turned left for right and then back, so that no tuft stands over its twin; each
+ *  comes in over FOOT_FADE. The same picture, so nothing more is read or decoded. */
+const FOOT_STRIP = 0.0617
+const FOOT_FADE = 18
+function FlowerFoot({ src, box, h }: { src: string; box: { left: number; top: number; width: number; height: number }; h: number }) {
+  const strip = FOOT_STRIP * box.height
+  const step = strip - FOOT_FADE
+  const mask = `linear-gradient(180deg, rgba(0, 0, 0, 0) 0, rgb(0, 0, 0) ${FOOT_FADE}px)`
+  return (
+    <div className="wl-foot" aria-hidden="true" data-testid="welcome-flower-foot" style={{ position: 'absolute', left: 0, right: 0, top: box.top + box.height - FOOT_FADE, height: h + FOOT_FADE, overflow: 'hidden', pointerEvents: 'none' }}>
+      {/* beside a painting narrower than the screen, the edge strip's last rows go on as they do beside it */}
+      {box.left >= 0.5 && <div style={{ ...S_EDGE, top: FOOT_FADE, height: box.height, transform: 'scaleY(-1)' }} />}
+      {Array.from({ length: Math.ceil(h / step) }, (_, i) => (
+        <div key={i} style={{ position: 'absolute', left: box.left, width: box.width, top: i * step, height: strip, overflow: 'hidden', WebkitMaskImage: mask, maskImage: mask, transform: i % 2 ? undefined : 'scaleX(-1)' }}>
+          <img src={src} alt="" draggable={false} style={{ position: 'absolute', left: 0, bottom: 0, width: box.width, height: box.height, maxWidth: 'none' }} />
+        </div>
+      ))}
+    </div>
+  )
+}
+
+/** B8: the chain painting's own chain (./flower.ts CHAIN), in the painting's box, hidden down to `clip` px from its top
+ *  (just under the cutout's foot), so below it the page is the chain painting to the pixel; `side` of its columns hidden on
+ *  each side where the clear sky lies under it (./flower.ts CHAIN_SIDE). */
+function FlowerChain({ clip, side }: { clip: number; side: number }) {
+  return (
+    <img
+      className="wl-chain"
+      src={CHAIN.src}
+      alt=""
+      aria-hidden="true"
+      draggable={false}
+      data-testid="welcome-chain"
+      data-clip={clip.toFixed(2)}
+      style={{
+        position: 'absolute',
+        left: `${(CHAIN.x / 1320) * 100}%`,
+        top: `${(CHAIN.y / 2857) * 100}%`,
+        width: `${(CHAIN.w / 1320) * 100}%`,
+        height: `${(CHAIN.h / 2857) * 100}%`,
+        clipPath: `inset(${clip.toFixed(2)}px ${(side / CHAIN.w) * 100}% 0)`,
+        pointerEvents: 'none',
+      }}
+    />
+  )
+}
+
+/** B8: the gold cap at the cutout's foot on the chain's axis `x`, and round an island or a punch hole a soft darkening
+ *  above and beside it, none under it (mock-island.png); in the screen's own points, nothing to touch. It comes in with
+ *  the pill and «ابدأ» (welcome.css .wl-isle), not in the launch screen. */
+function FlowerCap({ cut, x, w, h }: { cut: Cutout; x: number; w: number; h: number }) {
+  const r = cut.rect!
+  const foot = r.y + r.h
+  const shade = cut.kind !== 'notch'
+  return (
+    <svg className="wl-isle wl-cap" width={w} height={h} viewBox={`0 0 ${w} ${h}`} aria-hidden="true" focusable="false" data-testid="welcome-flower-cap" data-kind={cut.kind}>
+      <defs>
+        <linearGradient id="wl-cap-g" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stopColor="#fff0c4" />
+          <stop offset=".5" stopColor="#f0d58f" />
+          <stop offset="1" stopColor="#8f6a26" />
+        </linearGradient>
+        {shade && (
+          <>
+            <filter id="wl-cap-blur" x="-50%" y="-200%" width="200%" height="500%">
+              <feGaussianBlur stdDeviation={SHADE.blur} />
+            </filter>
+            <linearGradient id="wl-cap-fade" gradientUnits="userSpaceOnUse" x1="0" y1={r.y + r.h / 2} x2="0" y2={foot}>
+              <stop offset="0" stopColor="#fff" />
+              <stop offset="1" stopColor="#000" />
+            </linearGradient>
+            <mask id="wl-cap-mask" maskUnits="userSpaceOnUse" x="0" y="0" width={w} height={h}>
+              <rect x="0" y="0" width={w} height={h} fill="url(#wl-cap-fade)" />
+            </mask>
+          </>
+        )}
+      </defs>
+      {shade && (
+        <g mask="url(#wl-cap-mask)">
+          <rect x={r.x} y={r.y} width={r.w} height={r.h} rx={Math.min(r.h, r.w) / 2} fill="#000" opacity={SHADE.opacity} filter="url(#wl-cap-blur)" />
+        </g>
+      )}
+      <circle cx={x} cy={foot + CAP.ringY} r={CAP.ring} fill="none" stroke="url(#wl-cap-g)" strokeWidth={CAP.stroke} />
+      <path d={capPath(x, foot)} fill="url(#wl-cap-g)" />
+    </svg>
+  )
+}
+
