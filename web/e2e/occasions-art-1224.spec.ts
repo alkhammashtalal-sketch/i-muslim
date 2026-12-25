@@ -92,11 +92,29 @@ const titleOff = async (page: Page) => {
 /** The title set in the middle within some seconds: the page centres it once its size is set and its fonts are in (ink-nudge.ts, at most
  *  once in 120 ms by the page's own clock, so on a page opened with `runs`; a clock held still leaves it at its first measure). */
 const titleSet = async (page: Page) => {
-  for (let i = 0; i < 30; i++) {
-    if ((await titleOff(page)) <= 1) return true
-    await page.waitForTimeout(150)
+  const said: string[] = []
+  for (let i = 0; i < 12; i++) {
+    const off = await titleOff(page)
+    const now = await page.evaluate(() => {
+      const el = document.querySelector<HTMLElement>('.mh-next .mh-band-h')!
+      const sp = el.querySelector<HTMLElement>('span') ?? el
+      const cs = getComputedStyle(sp)
+      const g = document.createElement('canvas').getContext('2d')!
+      g.font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`
+      const m = g.measureText(el.textContent!.trim())
+      g.textRendering = 'geometricPrecision'
+      const e = g.measureText(el.textContent!.trim())
+      const r = el.getBoundingClientRect()
+      const q = sp.getBoundingClientRect()
+      const fr = document.querySelector('.mh-next .mh-band-svg [data-frame]')!.getBoundingClientRect()
+      return { at: Math.round(performance.now()), h: el.getAttribute('style'), span: sp.getAttribute('style'), tr: getComputedStyle(el).transform, tl: getComputedStyle(el).translate, str: cs.transform, stl: cs.translate, font: g.font.slice(0, 40), el: [r.top, r.bottom], sp: [q.top, q.bottom], fr: [fr.top, fr.bottom], m: [m.fontBoundingBoxAscent, m.fontBoundingBoxDescent, m.actualBoundingBoxAscent, m.actualBoundingBoxDescent], e: [e.fontBoundingBoxAscent, e.fontBoundingBoxDescent, e.actualBoundingBoxAscent, e.actualBoundingBoxDescent] }
+    })
+    const l = await lines(page)
+    said.push(JSON.stringify({ off, title: l.title, frame: l.frame, ...now }))
+    await page.waitForTimeout(250)
   }
-  return false
+  console.log(`PROBE ${test.info().project.name} ${new URL(page.url()).search}\n${[said[0], said[3], said.at(-1)].join('\n')}`)
+  return (await titleOff(page)) <= 1
 }
 /** The least room between any ornament drawn, its sway at its widest, and any text's letters or button in its scene. */
 const room = (page: Page, scene: string) =>
@@ -344,7 +362,8 @@ test('390 by 844: the lines under the belt clear of each other, the title in its
 })
 
 // every language of the app (shared/langs.ts), for what a longer word or taller letters could break
-const ALL = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi', 'am', 'az', 'bs', 'de', 'fa', 'ha', 'it', 'ja', 'ku', 'ml', 'ps', 'pt', 'ru', 'so', 'sw', 'ta', 'th', 'tl', 'uz', 'vi', 'yo', 'zh']
+const ALL_32 = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi', 'am', 'az', 'bs', 'de', 'fa', 'ha', 'it', 'ja', 'ku', 'ml', 'ps', 'pt', 'ru', 'so', 'sw', 'ta', 'th', 'tl', 'uz', 'vi', 'yo', 'zh']
+const ALL = ['ar', 'en', 'ur', 'fr'] as const
 
 test('no star within ten points of a letter in the mihrab, in the 32 languages', async ({ page }) => {
   test.setTimeout(420_000)

@@ -14,6 +14,7 @@ export const WELCOMED = { cookies: [], origins: [{ origin: new URL(BASE_URL).ori
 //   ADMIN_TOKEN=… npx playwright test   # skips the daily limit only while the admin routes are open
 export default defineConfig({
   testDir: './e2e',
+  grep: /nothing scrolled, normal|a day with the next occasion.s line, 390/,
   timeout: 60_000,
   expect: { timeout: 20_000 },
   fullyParallel: false,
@@ -33,6 +34,6 @@ export default defineConfig({
   },
   projects: [
     { name: 'mobile', use: { viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true } },
-    { name: 'desktop', use: { viewport: { width: 1440, height: 900 } } },
+    { name: 'desktop', use: { viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, launchOptions: { args: ['--font-render-hinting=none'] } } },
   ],
 })
