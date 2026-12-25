@@ -6,7 +6,7 @@
 // opened and its recitation started by a touch. For a notification's tap: `open <link> [#hash]`, the app standing open on a
 // page; `at <the page wanted> <what> [what must be in view]`, the page the tap opened; `welcome <what>`, the welcome page
 // shown, as at every launch by the icon (CLAUDE.md §8). `walk <language>`: every page of the app, one after another.
-// `bars`: the page's place between the phone's bars, whatever is done to them.
+// `bars`: the page's place between the phone's bars, whatever is done to them. `typing`: what is drawn while a person types.
 // Node alone (24: fetch and WebSocket are built in); nothing to install.
 import { execFileSync } from 'node:child_process'
 import fs from 'node:fs'
@@ -514,7 +514,77 @@ async function bars() {
   quiet(() => sh('cmd uimode night no'))
 }
 
+// ---- what is drawn while a person types
+/** On 25 December 2026 Android 16's emulator (its web view is Chrome 133) drew a band of the home twice with the keyboard up, in
+ *  Arabic and in English, in three drawing modes: one of the web view's own tiles showed what the tile above it shows, 350
+ *  pixels apart. The pictures of this round tell whose it is: a plain page of numbered lines in the same web view (the web
+ *  view's, or the phone's); the home, and the home without one kind of style at a time (ours); and beside each the page's own
+ *  picture over the debugging port (`-own`: the window's alone where that one is right). To be looked at. */
+async function typing() {
+  const pic = async (name) => {
+    shot(`typing-${name}`)
+    const own = await cdp('Page.captureScreenshot', { format: 'png' }).catch((e) => say(`   ${name}: no picture of its own (${e.message})`))
+    if (own && own.data) fs.writeFileSync(path.join(OUT, `typing-${name}-own.png`), Buffer.from(own.data, 'base64'))
+  }
+  const BOX = `[...document.querySelectorAll('textarea')].find((e) => e.getClientRects().length)`
+  const STYLE = (css) => `(() => { const s = document.createElement('style'); s.textContent = ${JSON.stringify(css)}; document.head.appendChild(s) })()`
+  const PLAIN = `(() => {
+    document.querySelectorAll('link[rel=stylesheet],style').forEach((e) => e.remove())
+    document.documentElement.removeAttribute('style'); document.body.removeAttribute('style')
+    const line = (n) => '<p style="margin:0;height:40px;line-height:40px;padding:0 16px;font:700 22px/40px sans-serif;background:' + (n % 2 ? '#fff' : '#dce6f5') + '">line ' + n + '</p>'
+    let html = ''
+    for (let n = 1; n <= 80; n++) html += n === 24 ? '<textarea style="display:block;box-sizing:border-box;width:100%;height:80px;font-size:18px"></textarea>' : line(n)
+    document.body.innerHTML = html
+  })()`
+  const ROUNDS = [
+    ['plain', PLAIN],
+    ['home', ''],
+    ['home-no-mask', STYLE('*,*::before,*::after{-webkit-mask-image:none!important;mask-image:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;filter:none!important;mix-blend-mode:normal!important;isolation:auto!important}')],
+    ['home-still', STYLE('*,*::before,*::after{animation:none!important;transition:none!important;will-change:auto!important}')],
+    ['home-no-bar', STYLE('.v2-nav,.mh-ground{display:none!important}')],
+    ['home-no-hero', STYLE('.mh-hero{display:none!important}')],
+    ['home-again', ''],
+  ]
+  for (const [name, dress] of ROUNDS) {
+    try {
+      seed({ lang: 'en', content: 'en' })
+      await start()
+      await go('/ask')
+      await until('the question’s box', BOX)
+      await sleep(1500)
+      if (dress) (await js(dress), await sleep(1500))
+      const rest = await js('innerHeight')
+      await press('the box', BOX)
+      await sleep(3500)
+      await pic(name)
+      say(`   ${name}: ${rest} high at rest, ${await js('innerHeight')} with the keyboard, scrolled ${await js('Math.round(scrollY)')} of ${await js('document.documentElement.scrollHeight')}`)
+      if (name !== 'home' && name !== 'plain') continue
+      // does it stay: the page moved by a finger, the keyboard sent away, and brought back
+      const swipe = async (dy) => {
+        const x = 200
+        await cdp('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x, y: 300 }] })
+        for (let i = 1; i <= 8; i++) (await cdp('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [{ x, y: 300 + (dy * i) / 8 }] }), await sleep(30))
+        await cdp('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] })
+        await sleep(2500)
+      }
+      await swipe(120)
+      await pic(`${name}-moved`)
+      if (/mInputShown=true/.test(quiet(() => sh('dumpsys input_method')))) await back()
+      await sleep(3000)
+      await pic(`${name}-closed`)
+    } catch (e) {
+      bad++
+      quiet(() => shot(`typing-${name}-stopped`))
+      say(`FAIL ${name}: stopped, ${e.message.split('\n')[0]}`)
+    }
+  }
+}
+
 const what = process.argv[2]
+if (what === 'typing') {
+  await typing()
+  process.exit(bad ? 1 : 0)
+}
 if (what === 'bars') {
   await bars()
   process.exit(bad ? 1 : 0)
@@ -586,7 +656,7 @@ if (what === 'welcome') {
   say(`${ok ? 'PASS' : 'FAIL'} ${name}: ${JSON.stringify(got)}${ok ? '' : ` (wanted the welcome page at /; in front: ${front()})`}`)
   process.exit(ok ? 0 : 1)
 }
-if (what !== 'back') (console.error('page.mjs back | seed | listen | open | at | welcome | walk | bars'), process.exit(2))
+if (what !== 'back') (console.error('page.mjs back | seed | listen | open | at | welcome | walk | bars | typing'), process.exit(2))
 await backButton()
 say(bad ? `${bad} not as wanted` : 'all as wanted')
 process.exit(bad ? 1 : 0)
