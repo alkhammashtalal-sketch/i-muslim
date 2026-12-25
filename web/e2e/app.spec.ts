@@ -37,7 +37,7 @@ async function ask(page: Page, q: string) {
   // The question button: «اسأل الآن» on the home page (second version), «أرسل» in a conversation.
   await page.locator('button.send').click()
   // «اسأل»'s two lines (add-on 0071-add4 §2): the search, then the texts in review when the question waits its turn.
-  await expect(page.getByRole('status').filter({ hasText: /نبحث في المصادر الموثوقة|نراجع النصوص المطابقة/ }).first()).toBeVisible()
+  await expect(page.getByRole('status').filter({ hasText: /أبحث في المصادر الموثوقة|أراجع النصوص المطابقة/ }).first()).toBeVisible()
 }
 
 /** The «/*» block of public/_headers, lower-cased names: what Workers Static Assets sends with every static file. */
