@@ -1,6 +1,6 @@
 // «سنة بلا تحديث» (relay/w1/topics/final-review-1224.md أ2): the app as it ships, with no update, from 24 December 2026
 // to a week past the end of 1449 (30 May 2028), every day of it. Ramadan 1448 and the whole of 1449 are entered and
-// left, the two Eids are named and never dressed (they stay off in this build), and nothing chosen by the day runs out:
+// left, no Eid is named until the server says it (and none is dressed: they stay off in this build), and nothing chosen by the day runs out:
 // the ayah, the hadith, the qudsi hadith, the saying, the name, the ayah's occasion, in every language that offers it.
 import fs from 'node:fs'
 import path from 'node:path'
@@ -11,6 +11,7 @@ import { hijriParts } from '../../web/src/daily/hijri'
 import { dayTimes, type LatLng, type Ymd } from '../../web/src/daily/prayer'
 import { nameOfRiyadhDay } from '../../web/src/native/reminders'
 import { ASBAB_AYAT, nameCardOfDay } from '../../web/src/native/story-notif'
+import type { Eids } from '../../web/src/occasions/eid-rule'
 import { activeKeys, FORBIDDEN, occasionsAt } from '../../web/src/occasions/engine'
 import { DAILY_AYAT, dailyAyah } from '../../web/src/v2/home/daily-ayah'
 import { nextOccasion } from '../../web/src/v2/home/occasions'
@@ -101,22 +102,41 @@ describe('the occasions, by the clock of Riyadh', () => {
     )
   })
 
-  it('the two Eids are named on the home’s line on their day, and the unmarked days never', () => {
+  /** The home's line on every noon of 1449, by what is known of the two Eids: the Hijri days each occasion was «today» on,
+   *  and the Eids it called «tomorrow». */
+  const lineOf = (eids?: Eids) => {
     const today: Record<string, string[]> = {}
+    const tomorrow: string[] = []
     const marked = new Set(calendar.not_marked.days.map((d) => `${d.month}-${d.day}`))
     expect(FORBIDDEN.every((f) => marked.has(`${f.month}-${f.day}`))).toBe(true)
     for (const t of year1449) {
       const d = ymd(t)
-      const o = nextOccasion(new Date(d.y, d.m - 1, d.d, 12), (x) => hijriParts(new Date(Date.UTC(x.getFullYear(), x.getMonth(), x.getDate(), 12)), 0, 'UTC'))
+      const o = nextOccasion(new Date(d.y, d.m - 1, d.d, 12), (x) => hijriParts(new Date(Date.UTC(x.getFullYear(), x.getMonth(), x.getDate(), 12)), 0, 'UTC'), undefined, eids)
       expect(o, iso(t)).not.toBeNull() // the line always has a next one
       const h = hijriOf(d)!
       if (o!.days === 0) {
         expect(marked.has(`${h.month}-${h.day}`), iso(t)).toBe(false)
         ;(today[o!.occasion.key] ??= []).push(`${h.month}-${h.day}`)
       }
+      if (o!.days === 1 && o!.occasion.key.startsWith('eid')) tomorrow.push(`${o!.occasion.key} ${h.month}-${h.day}`)
     }
-    expect(today.eid_fitr).toEqual(['10-1'])
-    expect(today.eid_adha).toEqual(['12-10'])
+    return { today, tomorrow }
+  }
+
+  it('a phone nobody told of an Eid says «today» or «tomorrow» of none, the whole year (occasions/eid-rule.ts); the unmarked days never', () => {
+    const { today, tomorrow } = lineOf()
+    expect([today.eid_fitr, today.eid_adha, tomorrow]).toEqual([undefined, undefined, []])
+    expect(today.arafah).toEqual(['12-9'])
+    expect(today.ramadan).toEqual(['9-1'])
+  })
+
+  it('told by the server, each Eid is «today» on its own day and no other, and «tomorrow» on its eve', () => {
+    const on = (month: number, day: number) => ymd(year1449.find((t) => ((h) => h.month === month && h.day === day)(hijriOf(ymd(t))!))!)
+    const last = Math.max(...year1449.map((t) => hijriOf(ymd(t))!).filter((h) => h.month === 9).map((h) => h.day))
+    const { today, tomorrow } = lineOf({ fitr: on(10, 1), adha: on(12, 10) })
+    expect([today.eid_fitr, today.eid_adha]).toEqual([['10-1'], ['12-10']])
+    // the Adha's eve is Arafah, which is «today» itself
+    expect(tomorrow).toEqual([`eid_fitr 9-${last}`])
     expect(today.arafah).toEqual(['12-9'])
     expect(today.ramadan).toEqual(['9-1'])
   })
