@@ -4,7 +4,12 @@
 // there if it cannot. Decoration only: hidden from readers, no touch, gone in forced colours.
 import { useLayoutEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react'
 import { createPortal } from 'react-dom'
-import { Divider, Headpiece, Ring, Star, TextFrame } from '../../v2/ornament'
+import { afterFonts } from '../../v2/ink-centre'
+import { Headpiece, Ring, Star, TextFrame } from '../../v2/ornament'
+import { usePicture } from '../../v2/ornament/picture'
+import dividerArt from './art/divider-five.webp'
+import { isShort } from './lines'
+import './frame-2x.css'
 
 /** (أ) The rose headpiece, right under the page's head, with the opening words in its clear middle; what is longer goes on
  *  under it. The words of a page that writes several lines there stand in a box of their own, `ik-opening`: a block of even
@@ -18,20 +23,44 @@ export const InkHeadpiece = ({ children }: { children: ReactNode }) => (
   </div>
 )
 
-/** (ب) The divider under a list page's title. */
-export const InkDivider = () => (
-  <div className="ik-divider" aria-hidden="true">
-    <Divider />
-  </div>
-)
+/** (ب) The divider under a list page's title, in the kit's own cut of it: the four flowers beside its rosette have five petals, as the others at
+ *  the ends of its branches. The picture's own had six, and white and pointed by night they read as six-pointed stars
+ *  (scripts/art/divider-cuts.py; the council's third round, item 32). As v2/ornament/Divider.tsx in all else. */
+export function InkDivider() {
+  const pic = usePicture()
+  return (
+    <div className="ik-divider" aria-hidden="true">
+      {!pic.gone && <img className={`ilm ilm-divider${pic.seen}`} src={dividerArt} width={228} height={49} alt="" decoding="async" draggable={false} {...pic.on} />}
+    </div>
+  )
+}
 
-/** (ج) The manuscript's frame round a sacred text; `small` for a short one in a narrow place. It grows with its text. */
-export const InkFrame = ({ children, small = false }: { children: ReactNode; small?: boolean }) => (
-  <div className={`ik-frame${small ? ' is-small' : ''}`}>
-    <TextFrame small={small} />
-    <div className="ik-frame-in">{children}</div>
-  </div>
-)
+/** (ج) The manuscript's frame round a sacred text, as tall as its text: the small one round two lines or fewer (as they are laid out,
+ *  before the page is painted), or as `small` says. */
+export function InkFrame({ children, small }: { children: ReactNode; small?: boolean }) {
+  const box = useRef<HTMLDivElement>(null)
+  const [short, setShort] = useState(false)
+  useLayoutEffect(() => {
+    const el = box.current
+    if (!el || small !== undefined) return
+    const look = () => {
+      const was = el.classList.contains('is-small')
+      setShort(isShort(el, (on) => el.classList.toggle('is-small', on || was)))
+    }
+    look()
+    // (its words too: their lines change with their face or the letters' size where the frame's own height does not)
+    const ro = new ResizeObserver(look)
+    for (const x of [el, ...(el.lastElementChild?.children ?? [])]) ro.observe(x)
+    return () => ro.disconnect()
+  })
+  const is = small ?? short
+  return (
+    <div ref={box} className={`ik-frame${is ? ' is-small' : ''}`}>
+      <TextFrame small={is} />
+      <div className="ik-frame-in">{children}</div>
+    </div>
+  )
+}
 
 /** (هـ) The small star before a section's name. */
 export const InkMark = () => (
@@ -63,32 +92,60 @@ export const InkRing = ({ children, size }: { children: ReactNode; size?: string
  *  outside. The frame has a place of its own in the text's box (a span React does not know, put back if the text is written
  *  again), and the text's room is written in kit.css (`.ik-framed`), before the page is painted, so its words stand where
  *  they are with or without the picture. `full`: the page's one text, in the frame and the room of <InkFrame>, not the small
- *  one of a list's. `root`: a box that is another's to draw (a sheet's body), looked under as it stands, with nothing round it. */
+ *  one of a list's, unless it takes two lines or fewer. `root`: a box that is another's to draw (a sheet's body), looked under as it
+ *  stands, with nothing round it, its room its own. */
 export function InkFramed({ of, full = false, className, root: given, children }: { of: string; full?: boolean; className?: string; root?: HTMLElement; children?: ReactNode }) {
   const root = useRef<HTMLDivElement>(null)
-  const [places, setPlaces] = useState<Element[]>([])
+  const [places, setPlaces] = useState<{ at: Element; small: boolean }[]>([])
   useLayoutEffect(() => {
     const el = given ?? root.current
     if (!el) return
+    // the texts measured, and what each said: again only when it says another thing, or its room or its face has changed
+    const known = new Map<Element, { says: string | null; short: boolean }>()
+    const shortOf = (b: Element) => {
+      const was = known.get(b)
+      if (was?.says === b.textContent) return was.short
+      const short = isShort(b, (on) => b.classList.toggle('is-full', !on))
+      known.set(b, { says: b.textContent, short })
+      if (!was) ro.observe(b)
+      return short
+    }
     const look = () => {
       const now = [...el.querySelectorAll(of)].map((b) => {
         // (also where the page writes the text's class again, as a hadith covered and shown: given back, and only when gone)
-        for (const c of full ? ['ik-framed', 'is-full'] : ['ik-framed']) if (!b.classList.contains(c)) b.classList.add(c)
-        const had = [...b.children].find((c) => c.classList.contains('ik-framed-art'))
-        if (had) return had
-        const place = document.createElement('span')
-        place.className = 'ik-framed-art'
-        b.prepend(place)
-        return place
+        if (!b.classList.contains('ik-framed')) b.classList.add('ik-framed')
+        let at = [...b.children].find((c) => c.classList.contains('ik-framed-art'))
+        if (!at) {
+          at = document.createElement('span')
+          at.className = 'ik-framed-art'
+          b.prepend(at)
+        }
+        const small = !full || (!given && shortOf(b))
+        if (b.classList.contains('is-full') === small) b.classList.toggle('is-full', !small)
+        return { at, small }
       })
-      setPlaces((was) => (was.length === now.length && was.every((b, i) => b === now[i]) ? was : now))
+      // (what this wrote itself is not a change to answer)
+      mo.takeRecords()
+      setPlaces((was) => (was.length === now.length && was.every((b, i) => b.at === now[i].at && b.small === now[i].small) ? was : now))
     }
-    look()
+    const again = () => {
+      if (!alive) return
+      for (const x of known.values()) x.says = null
+      look()
+    }
+    let alive = true
     const mo = new MutationObserver(look)
+    const ro = new ResizeObserver(again)
     mo.observe(el, { childList: true, subtree: true, attributes: true, attributeFilter: ['class'] })
-    return () => mo.disconnect()
+    look()
+    if (full && !given) afterFonts(again)
+    return () => {
+      alive = false
+      mo.disconnect()
+      ro.disconnect()
+    }
   }, [of, full, given])
-  const frames = places.map((b, i) => createPortal(<TextFrame small={!full} />, b, String(i)))
+  const frames = places.map((b, i) => createPortal(<TextFrame small={b.small} />, b.at, String(i)))
   if (given) return <>{frames}</>
   return (
     <div ref={root} className={className}>

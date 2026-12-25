@@ -14,7 +14,7 @@
 //     the suhoor's alarm and the fasting's adhkar; «ختمة رمضان»;
 //   3 the month's times between suhoor and iftar with the fast's length, or all of them; the note, «أرسل جدول رمضان», and the
 //     line on the announcement; then the fatwa on the end of suhoor.
-import { lazy, Suspense, useEffect, useRef, useState, type ReactNode } from 'react'
+import { lazy, Suspense, useEffect, useState, type ReactNode } from 'react'
 import { langMeta, useI18n } from '../../i18n'
 import { countSepOf } from '../../i18n/digits'
 import { fill, gregorianText, num, plural, timeOf, unparted } from '../../v2/daily/format'
@@ -54,7 +54,6 @@ const civilNoon = (d: { y: number; m: number; d: number }) => new Date(Date.UTC(
 
 export default function RamadanInk({ v }: { v: RamadanView }) {
   const { lang } = useI18n()
-  const page = useRef<HTMLDivElement>(null)
   const { state } = v
   const court = (
     <p className="ri-court" data-testid="ramadan-court">
@@ -62,7 +61,7 @@ export default function RamadanInk({ v }: { v: RamadanView }) {
     </p>
   )
   return (
-    <InkPage title={RAMADAN[lang].title} testId="ramadan-ink" className="ri ai as" frames={RAMADAN_FRAMES} pageRef={page}>
+    <InkPage title={RAMADAN[lang].title} testId="ramadan-ink" className="ri ai as" frames={RAMADAN_FRAMES}>
       {!state ? (
         <p className="ri-none">{RAMADAN[lang].noCalendar}</p>
       ) : (
@@ -92,7 +91,7 @@ export default function RamadanInk({ v }: { v: RamadanView }) {
           <InkMarks of="#rm-fatwa-h" className="ri-fatwa">
             <Fatwa11916 lang={lang} />
           </InkMarks>
-          <BoxFrames root={page} of=".ri-words .mq-box" />
+          <BoxFrames of=".ri-words .mq-box" />
         </>
       )}
       {v.sheets}

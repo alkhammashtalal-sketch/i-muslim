@@ -29,6 +29,10 @@ import './wird.css'
 // (v2/in-style.tsx).
 const FortyInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../theme/hadith/FortyInk')) : null
 
+/** A takhrij of several lines («رواه إماما المحدثين أبو عبد الله محمد بن إسماعيل…»): in «حبر» it is seen when its hadith is open alone
+ *  (forty-ink.css; the council of 25 December 2026, item 35), its grade and its two numbers always. */
+const lineOf = (takhrij: string) => (takhrij.length > 80 ? 'dt-muted is-long' : 'dt-muted')
+
 function Item({ h, book }: { h: FortyItem; book: FortyFile | null }) {
   const { lang } = useI18n()
   const P = WIRD_PLAN[lang]
@@ -57,11 +61,11 @@ function Item({ h, book }: { h: FortyItem; book: FortyFile | null }) {
             <IcCheckBadge />
             {h.grade}
           </span>
-          <span className="dt-muted" lang="ar" dir="rtl">
+          <span className={lineOf(h.attribution)} lang="ar" dir="rtl">
             {h.attribution}
           </span>
           {t && t.tr.grade !== h.grade && (
-            <span className="dt-muted" lang={t.lang} dir={contentDir(t.lang)}>
+            <span className={lineOf(t.tr.attribution)} lang={t.lang} dir={contentDir(t.lang)}>
               {t.tr.grade} · {t.tr.attribution}
             </span>
           )}

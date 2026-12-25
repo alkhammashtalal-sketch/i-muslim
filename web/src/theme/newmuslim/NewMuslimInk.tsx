@@ -449,8 +449,7 @@ export function StepText({ id, lang, tr }: { id: string; lang: Lang; tr: LangTex
     const ref = lang === 'ar' ? `${a.sura_name}: ${num(a.aya, lang)}` : `${num(a.sura, lang)}:${num(a.aya, lang)}`
     return (
       <figure className="ni-text" data-text={id}>
-        {/* a short ayah in the small frame, so its words are not lost in it */}
-        <InkFrame small={a.text.length < 60}>
+        <InkFrame>
           <blockquote className="ni-ayah" lang="ar" dir="rtl" data-testid="nm-ayah">
             <HafsAyah sura={a.sura} aya={a.aya} text={a.text} />
           </blockquote>

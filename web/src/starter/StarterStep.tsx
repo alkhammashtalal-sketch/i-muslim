@@ -11,7 +11,7 @@ import { IconChevronEnd, IconOpenBook } from '../v2/answer/icons'
 import { ANSWER } from '../v2/answer/strings'
 import { openToday, Screen } from '../v2/daily/Screen'
 import { InStyle } from '../v2/in-style'
-import { markRead, setDone, STEPS, useProgress } from './progress'
+import { markRead, setDone, STEPS, useProgress, wayTo } from './progress'
 import { getStories, type StoriesResponse, type Story } from './stories'
 import { StarterLessonCard } from '../lessons/StarterLessonCard'
 import '../v2/answer/answer.css'
@@ -214,12 +214,12 @@ export function StarterStep({ id, onAsk }: { id: string; onAsk: (q: string) => v
           {prev && (
             <a className="ss-prev" href={starterPath(prev.id)} onClick={(e) => (e.preventDefault(), openToday(starterPath(prev.id)))} rel="prev" data-testid="starter-prev">
               <IconChevronStart />
-              <span>{fmt(t.starterPrev, { title: prev.title[lang] ?? prev.title.ar })}</span>
+              <span>{fmt(t.starterPrev, { title: wayTo(prev, lang) })}</span>
             </a>
           )}
           {next ? (
             <a className="ss-next" href={starterPath(next.id)} onClick={(e) => (e.preventDefault(), openToday(starterPath(next.id)))} rel="next" data-testid="starter-next">
-              <span>{fmt(t.starterNext, { title: next.title[lang] ?? next.title.ar })}</span>
+              <span>{fmt(t.starterNext, { title: wayTo(next, lang) })}</span>
               <IconChevronEnd />
             </a>
           ) : (

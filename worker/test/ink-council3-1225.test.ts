@@ -7,7 +7,9 @@
 //   ز the way back from a reply; the answer's ayah with the reader's marker, its reference said once; no mark left hanging at a line's end; a
 //     version written one way wherever it is; the openings of «عن التطبيق» and «المصادر»;
 //   ح (its digits in markazi-digits-1225.test.ts) the headings in three sizes; a framed hadith in one type wherever it is, a weak one's and an
-//     ayah's their own; what stands in a circle in its middle by its ink; the room between a name and what is under it; the stars' line.
+//     ayah's their own; what stands in a circle in its middle by its ink; the room between a name and what is under it; the stars' line;
+//   ط the small frame round two lines or fewer, wherever a frame is, and its rules on a screen of two pixels a point; no flower of six petals
+//     beside the divider's rosette; a filled button as wide as its column; the words the council wrote; the long takhrij with its hadith open.
 // The look itself is web/e2e/ink-screens-1224.spec.ts (37: the words by their ink).
 import fs from 'node:fs'
 import path from 'node:path'
@@ -295,5 +297,102 @@ describe('ح. the type, the middles, the room', () => {
     const disc = read('web/src/theme/mosques/MosquesInk.tsx')
     expect(disc).toContain('<g mask={names ? `url(#${open})` : undefined}>')
     expect(has('web/src/theme/kit/kit.css', ".ik-page:not([data-light='night']) .ik-star:not(.is-now) > .ilm-star-art", 'stroke')).toBe('var(--edge)')
+  })
+})
+
+describe('ط. the small frame, the divider, the wide button, the words', () => {
+  it('a frame says by itself whether its words take two lines: the kit’s two, the adhkar’s own; no page guesses by the letters', async () => {
+    const { isShort, linesIn } = await import('../../web/src/theme/kit/lines')
+    // the letters' boxes as an engine gives them: [top, bottom] of each piece of text, in lines 42 apart
+    const el = (pieces: [number, number][][]) => {
+      const nodes = pieces.map((rects) => ({ textContent: 'نص', rects }))
+      return { nodes } as unknown as Element
+    }
+    vi.stubGlobal('NodeFilter', { SHOW_TEXT: 4 })
+    Object.assign(globalThis.document, {
+      createTreeWalker: (e: { nodes: unknown[] }) => {
+        let i = 0
+        return { nextNode: () => e.nodes[i++] ?? null }
+      },
+      createRange: () => {
+        let at: { rects: [number, number][] }
+        return { selectNodeContents: (n: typeof at) => (at = n), getClientRects: () => at.rects.map(([top, bottom]) => ({ top, bottom, width: 90, height: bottom - top })) }
+      },
+    })
+    const line = (k: number): [number, number] => [k * 42, k * 42 + 38]
+    expect(linesIn(el([[line(0)]]))).toBe(1)
+    expect(linesIn(el([[line(0), line(1)]]))).toBe(2)
+    // an ayah and its number in another face, half a point lower, and a word apart in the same line: still its lines
+    expect(linesIn(el([[line(0), line(1)], [[51, 74]], [line(1)]]))).toBe(2)
+    expect(linesIn(el([[line(0), line(1), line(2)]]))).toBe(3)
+    const asked: boolean[] = []
+    expect(isShort(el([[line(0), line(1)]]), (small) => asked.push(small))).toBe(true)
+    // measured in the small frame's room, and given back
+    expect(asked).toEqual([true, false])
+    expect(isShort(el([[line(0), line(1), line(2)]]), () => undefined)).toBe(false)
+    expect(isShort(el([]), () => undefined), 'no words yet').toBe(false)
+
+    const pages = sheets('web/src/theme').map((f) => path.dirname(f))
+    const tsx = [...new Set(pages)].flatMap((d) => fs.readdirSync(path.join(ROOT, d)).filter((f) => f.endsWith('.tsx')).map((f) => `${d}/${f}`))
+    expect(tsx.length).toBeGreaterThan(40)
+    for (const f of tsx) expect(read(f), f).not.toMatch(/<InkFrame small=\{[^}]*\.length/)
+    for (const f of ['web/src/theme/salaf/SalafInk.tsx', 'web/src/theme/ward/WardInk.tsx', 'web/src/theme/newmuslim/NewMuslimInk.tsx', 'web/src/theme/adhkar/FocusInk.tsx']) expect(read(f), f).toContain('<InkFrame>')
+    for (const f of ['adhkar/SituationInk.tsx', 'adhkar/FocusInk.tsx', 'ramadan/RamadanInk.tsx']) expect(read(`web/src/theme/${f}`), f).toMatch(/<BoxFrames of="/)
+    expect(has('web/src/theme/adhkar/adhkar-ink.css', '.as .mq-card .mq-box[data-short]', 'min-height')).toBe('150px')
+    expect(has('web/src/theme/kit/kit.css', '.ik-frame.is-small .ik-frame-in', 'min-height')).toBe('150px')
+  })
+  it('the small frame’s rules on two pixels a point are the corner’s own rows, each a mean of those round it; in a lesson’s frame too', () => {
+    const css = read('web/src/theme/kit/frame-2x.css')
+    expect(css).toContain('@media (-webkit-max-device-pixel-ratio: 2.49), (max-resolution: 2.49dppx) {')
+    // as many rows as the picture's own stops, and no row as bright as its brightest, which lit up by night
+    const own = /--h: ([^;]+);/.exec(read('web/src/v2/ornament/ornament.css'))![1]
+    const hex = Math.max(...[...own.matchAll(/#(..)(..)(..) /g)].map((m) => [1, 2, 3].reduce((n, i) => n + parseInt(m[i], 16), 0)))
+    for (const side of ['h', 'v']) {
+      const stops = [...new RegExp(`--${side}: ([^;]+);`).exec(css)![1].matchAll(/rgba?\((\d+), (\d+), (\d+)(?:, ([\d.]+))?\) calc\(([\d.]+) \* var\(--u\)\)/g)].map((m) => m.slice(1).map((x) => Number(x ?? 1)))
+      expect(stops.length, side).toBeGreaterThan(15)
+      expect(stops.map((x) => x[4]), side).toEqual(stops.map((x) => x[4]).sort((x, y) => x - y))
+      for (const [r, g, b, a] of stops) expect((r + g + b) * a, side).toBeLessThan(hex * 0.9)
+    }
+    expect(css).not.toMatch(/gradient|url\(/)
+    for (const f of ['web/src/theme/kit/art.tsx', 'web/src/theme/adhkar/BoxFrames.tsx']) expect(read(f), f).toMatch(/import '(\.|\.\.\/kit)\/frame-2x\.css'/)
+    expect(read('web/src/theme/lessons/frame-shadow.css')).toContain("@import '../kit/frame-2x.css';")
+  })
+  it('the divider in «حبر» is its own cut, five petals to a flower, in the size and the place it had; the ornate look keeps the picture', () => {
+    const art = read('web/src/theme/kit/art.tsx')
+    expect(art).toContain("import dividerArt from './art/divider-five.webp'")
+    expect(art).toContain('src={dividerArt} width={228} height={49}')
+    expect(art).not.toMatch(/\bDivider\b[^A-Za-z]*(,|\})[^\n]*from '\.\.\/\.\.\/v2\/ornament'/)
+    expect(read('web/src/v2/ornament/Divider.tsx')).toContain("import art from './art/divider.webp'")
+    const webp = fs.readFileSync(path.join(ROOT, 'web/src/theme/kit/art/divider-five.webp'))
+    expect([webp.toString('latin1', 0, 4), webp.toString('latin1', 8, 12)]).toEqual(['RIFF', 'WEBP'])
+    expect([webp.readUIntLE(24, 3) + 1, webp.readUIntLE(27, 3) + 1], '690 × 148: 3 pixels a point').toEqual([690, 148])
+    for (const f of ['docs/COMPONENTS.csv', 'docs/AI_USE.md']) expect(read(f), f).toContain('divider-five.webp')
+    // offline with the art kit's (vite.config.ts)
+    expect(read('web/vite.config.ts')).toContain("'assets/divider-*.webp'")
+  })
+  it('a filled button is as wide as its column; in the lesson’s foot, beside the step’s number, as its words', () => {
+    const kit = 'web/src/theme/kit/kit.css'
+    expect([has(kit, '.ik-btn:not(.is-line)', 'width'), has(kit, '.ik-btn:not(.is-line)', 'box-sizing')]).toEqual(['100%', 'border-box'])
+    expect(has('web/src/theme/lessons/lessons-ink.css', '.li-foot .ik-btn.li-next', 'width')).toBe('auto')
+    // Friday's and the reminders': the page's own button, no kit's
+    expect(has('web/src/theme/occasions/occasions-ink.css', '.oi .reminder-go .tool-btn', 'width')).toBe('100%')
+  })
+  it('the words as the council wrote them, in Arabic alone', async () => {
+    const [{ VERIFY }, { DISPLAY }, { REMINDER_TEXT }, { STEPS, wayTo }] = await Promise.all([import('../../web/src/verify/strings'), import('../../web/src/v2/reading/display-strings'), import('../../web/src/native/reminder-strings'), import('../../web/src/starter/progress')])
+    const { fmt } = await import('../../web/src/quran/format')
+    expect(fmt(VERIFY.ar.tally, { pass: '٩', fail: '١', manual: '٢', n: '١٢' })).toBe('نجحت ٩، ورسبت ١، وحكم الفريق في ٢، من ١٢')
+    expect(DISPLAY.ar.fontHint).toBe('يغيّر خط «آيات» وورقة الآية. أما «صفحة» فبخط مصحفها.')
+    expect([REMINDER_TEXT.ar.openCalendar, REMINDER_TEXT.en.openCalendar]).toEqual(['افتح التقويم', 'Calendar'])
+    expect(STEPS.map((s) => wayTo(s, 'ar'))).toEqual(STEPS.map((s) => (s.id === 'allah' ? 'من هو الله؟' : s.title.ar)))
+    expect(STEPS.map((s) => wayTo(s, 'en'))).toEqual(STEPS.map((s) => s.title.en))
+    expect(read('web/src/starter/StarterStep.tsx').match(/title: wayTo\((prev|next), lang\)/g)).toEqual(['title: wayTo(prev, lang)', 'title: wayTo(next, lang)'])
+  })
+  it('of the forty, one takhrij is of several lines: «حبر» shows it with its hadith open, and its grade and numbers always', async () => {
+    const { forty } = JSON.parse(read('web/src/v2/wird/forty.json')) as { forty: { n: number; attribution: string }[] }
+    expect(forty.filter((h) => h.attribution.length > 80).map((h) => h.n)).toEqual([1])
+    const src = read('web/src/v2/wird/Forty.tsx')
+    expect(src).toContain("const lineOf = (takhrij: string) => (takhrij.length > 80 ? 'dt-muted is-long' : 'dt-muted')")
+    expect(src).toContain('{sahih && <span className="dt-muted">{sahih}</span>}')
+    expect(has('web/src/theme/hadith/forty-ink.css', ".fti .wd-forty-head[aria-expanded='false'] .is-long", 'display')).toBe('none')
   })
 })

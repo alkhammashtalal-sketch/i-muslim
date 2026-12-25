@@ -1,0 +1,13 @@
+/* The small frame's two rules between its corners on a screen of two pixels a point (iPhone SE, 11, XR; the laptops): there its corner's
+ * picture is drawn a pixel for 2.3 of its own, each a mean of them, while the rule's stops (v2/ornament/ornament.css: the picture's own rows, one
+ * by one) were read one in three, so by night the inner line lit up at once 64 points from either side (the council's third round over «حبر»,
+ * item 31). The same rows, each the mean of the 2.75 round it: the step is a third of what it was; on three pixels a point there is none.
+ * Read with the kit (art.tsx), and in a lesson's own frame (lessons/frame-shadow.css). */
+@media (-webkit-max-device-pixel-ratio: 2.49), (max-resolution: 2.49dppx) {
+  .ik-frame > .ilm-frame-art.is-small > .ilm-rule,
+  .ik-framed > .ik-framed-art > .ilm-frame-art.is-small > .ilm-rule,
+  [data-short] > .ilm-frame-art.is-small > .ilm-rule {
+    --h: rgba(181, 116, 88, 0.35) calc(2.3 * var(--u)), rgba(210, 152, 108, 0.7) calc(6.8 * var(--u)), rgba(222, 171, 114, 0.97) calc(11.4 * var(--u)), rgba(229, 185, 115, 0.98) calc(15.9 * var(--u)), rgba(230, 186, 117, 0.98) calc(20.5 * var(--u)), rgba(228, 176, 120, 0.97) calc(25 * var(--u)), rgba(212, 153, 111, 0.74) calc(29.5 * var(--u)), rgba(184, 116, 90, 0.39) calc(34.1 * var(--u)), rgba(82, 6, 0, 0.08) calc(38.6 * var(--u)), rgba(80, 12, 10, 0) calc(43.2 * var(--u)), rgba(170, 86, 89, 0) calc(65.9 * var(--u)), rgba(124, 45, 26, 0.13) calc(70.5 * var(--u)), rgba(197, 128, 102, 0.46) calc(75 * var(--u)), rgba(221, 156, 124, 0.79) calc(79.5 * var(--u)), rgba(230, 169, 134, 0.96) calc(84.1 * var(--u)), rgba(206, 148, 115, 0.74) calc(88.6 * var(--u)), rgba(170, 111, 85, 0.4) calc(93.2 * var(--u)), rgba(63, 2, 0, 0.09) calc(97.7 * var(--u)), rgba(63, 2, 0, 0) calc(102.3 * var(--u)), rgba(63, 2, 0, 0) calc(106.8 * var(--u));
+    --v: rgba(191, 133, 89, 0.54) calc(2.3 * var(--u)), rgba(194, 139, 88, 0.86) calc(6.8 * var(--u)), rgba(201, 148, 89, 0.96) calc(11.4 * var(--u)), rgba(195, 144, 78, 0.96) calc(15.9 * var(--u)), rgba(203, 150, 87, 0.96) calc(20.5 * var(--u)), rgba(190, 133, 84, 0.84) calc(25 * var(--u)), rgba(179, 117, 81, 0.52) calc(29.5 * var(--u)), rgba(123, 54, 41, 0.19) calc(34.1 * var(--u)), rgba(164, 92, 89, 0) calc(38.6 * var(--u)), rgba(164, 92, 89, 0) calc(61.4 * var(--u)), rgba(33, 3, 1, 0.05) calc(65.9 * var(--u)), rgba(132, 94, 66, 0.34) calc(70.5 * var(--u)), rgba(167, 124, 86, 0.68) calc(75 * var(--u)), rgba(188, 142, 99, 0.95) calc(79.5 * var(--u)), rgba(186, 137, 89, 0.84) calc(84.1 * var(--u)), rgba(170, 121, 72, 0.52) calc(88.6 * var(--u)), rgba(119, 73, 20, 0.19) calc(93.2 * var(--u)), rgba(194, 166, 115, 0) calc(97.7 * var(--u)), rgba(194, 166, 115, 0) calc(102.3 * var(--u));
+  }
+}

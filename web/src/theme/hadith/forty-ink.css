@@ -74,6 +74,10 @@
   gap: 0 12px;
   line-height: 1.7;
 }
+/* a takhrij of several lines, with its hadith open alone (Forty.tsx) */
+.fti .wd-forty-head[aria-expanded='false'] .is-long {
+  display: none;
+}
 .fti .dt-grade {
   min-height: 0;
   padding: 0;

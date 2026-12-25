@@ -368,6 +368,15 @@
   background: transparent;
   box-shadow: none;
 }
+/* two lines or fewer: the small frame's (BoxFrames.tsx) */
+.as .mq-card .mq-box[data-short],
+.as .mq-card .dhikr-quran[data-short],
+.as .mq-card .dhikr-suras[data-short],
+.af .af-card .dhikr-quran[data-short],
+.af .af-card .dhikr-suras[data-short] {
+  min-height: 150px;
+  padding: 30px 22px 26px;
+}
 /* two long suras to open in the reader: side by side, in the frame's middle */
 .as .mq-card .dhikr-suras,
 .af .af-card .dhikr-suras {

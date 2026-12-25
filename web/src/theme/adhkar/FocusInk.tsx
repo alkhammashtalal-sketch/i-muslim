@@ -229,7 +229,7 @@ function Drawn({ v, p, onPart, onHome }: { v: FocusView; p: FocusProps; onPart: 
           </article>
         )
       )}
-      <BoxFrames root={v.root} of=".af-card :is(.dhikr-quran, .dhikr-suras)" />
+      <BoxFrames of=".af-card :is(.dhikr-quran, .dhikr-suras)" />
       {h && (
         <FocusSheet open={v.sheet} onClose={() => v.setSheet(false)} label={f.more} returnTo={v.moreRef}>
           <SheetBody h={h} part={p.part} notes={p.notes} />

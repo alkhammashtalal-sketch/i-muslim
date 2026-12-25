@@ -63,7 +63,7 @@ const REMINDER_TEXT_BASE: Record<BaseLang, ReminderText> = {
     openKahf: 'اقرأ سورة الكهف',
     wholeHadith: 'الحديث كاملًا',
     openName: 'صفحة الاسم',
-    openCalendar: 'التقويم',
+    openCalendar: 'افتح التقويم',
   },
   en: {
     friday: 'Friday reminder',

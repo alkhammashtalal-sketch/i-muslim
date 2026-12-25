@@ -482,6 +482,13 @@
   line-height: 1.4;
   cursor: pointer;
 }
+/* the filled one is as wide as its column on every page (the council's third round, 33: 95 to 135 in one, 338 in another); where it
+ * shares a row with other controls the row says how wide */
+.ik-btn:not(.is-line) {
+  display: flex;
+  box-sizing: border-box;
+  width: 100%;
+}
 .ik-btn.is-line {
   min-height: 42px;
   padding: 6px 18px;

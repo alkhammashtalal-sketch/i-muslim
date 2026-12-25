@@ -1008,6 +1008,10 @@
   font-size: 1.0625rem;
   white-space: nowrap;
 }
+/* (filled, and in a row with the step's number: its words' own width) */
+.li-foot .ik-btn.li-next {
+  width: auto;
+}
 .li-foot .li-prev {
   padding-inline: 18px;
   color: var(--muted);

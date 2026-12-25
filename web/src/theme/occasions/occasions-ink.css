@@ -87,7 +87,7 @@
   position: absolute;
   inset: -4px 0;
 }
-/* the way on: the page's one filled button, and what goes with it under it */
+/* the way on: the page's one filled button, as wide as the column, and what goes with it under it */
 .oi .reminder-go {
   flex-direction: column;
   align-items: center;
@@ -96,6 +96,8 @@
 }
 .oi .reminder-go .tool-btn {
   position: relative;
+  box-sizing: border-box;
+  width: 100%;
   min-height: 50px;
   padding: 8px 28px;
   border: 0;

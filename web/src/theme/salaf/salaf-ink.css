@@ -29,6 +29,10 @@
   font-weight: 600;
   line-height: 1.55;
 }
+/* (three lines stand in 185, as on the board; two or fewer in the kit's small one) */
+.sli-say .ik-frame:not(.is-small) > .ik-frame-in {
+  min-height: 185px;
+}
 .sli-gloss {
   font-weight: 400;
   color: var(--muted);

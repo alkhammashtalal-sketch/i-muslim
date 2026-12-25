@@ -183,7 +183,7 @@ function Hadiths() {
     <div className="wi-hadiths" data-testid="khatma-hadiths">
       {PENDING.khatma.map((x) => (
         <figure key={x.source} className="wi-hadith" data-source={x.source}>
-          <InkFrame small={x.text.length < 60}>
+          <InkFrame>
             <blockquote className="wi-hadith-t" lang="ar" dir="rtl">
               {adab(x.text)}
             </blockquote>
