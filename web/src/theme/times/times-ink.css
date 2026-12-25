@@ -196,9 +196,10 @@
 }
 /* 44 to the finger; the bell's drawing at the row's own end, as the board */
 .ti-ic {
-  display: grid;
+  display: flex;
   flex: none;
-  place-items: center;
+  align-items: center;
+  justify-content: center;
   width: 44px;
   height: 44px;
   padding: 0;

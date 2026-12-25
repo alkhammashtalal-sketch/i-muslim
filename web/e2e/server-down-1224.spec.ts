@@ -27,6 +27,13 @@ const down = (a: NetAnswer, asked: string[]) => (u: URL) => {
 }
 /** The app's own copy of an answer, and whether the page shows a run of its words (spaces aside: words may be buttons). */
 const copy = <T,>(rel: string) => JSON.parse(fs.readFileSync(path.join(DIST, 'offline', rel), 'utf8')) as T
+/** A sura as the reader writes it: the Complex's own words where the build has its file (outside git), else the app's copy. */
+const sura = (n: number) => {
+  const own = path.join(DIST, 'uthmani/hafs.json')
+  if (!fs.existsSync(own)) return copy<{ ayat: { text: string }[] }>(`sura/${n}.json`).ayat.map((x) => x.text)
+  const suras = (JSON.parse(fs.readFileSync(own, 'utf8')) as { suras: { sura: number; ayat: { words: string[] }[] }[] }).suras
+  return suras.find((s) => s.sura === n)!.ayat.map((x) => x.words.join(' '))
+}
 const runs = (text: string) => {
   const w = text.split(/\s+/).filter(Boolean)
   return w.length <= 4 ? [w.join('')] : w.slice(0, -4).map((_, i) => w.slice(i, i + 5).join(''))
@@ -64,7 +71,7 @@ for (const [how, answer] of Object.entries(DOWN)) {
       ['/today/adhkar?part=morning', () => shows(page, () => copy<{ items: { text: string }[] }>('adhkar/301.ar.json').items.map((x) => x.text), 3)],
       ['/today/tasbih', () => expect(main).toContainText('سُبْحَانَ اللهِ', soon)],
       ['/today/names', () => expect(main).toContainText('الأحد', soon)],
-      ['/quran/112', () => shows(page, () => copy<{ ayat: { text: string }[] }>('sura/112.json').ayat.map((x) => x.text), 4)],
+      ['/quran/112', () => shows(page, () => sura(112), 4)],
       ['/quran/2/255', () => expect(page.getByRole('dialog').getByRole('button', { name: /الميسر/ }).first()).toBeAttached(soon)],
       ['/quran/page/50', () => expect(page.getByTestId('mushaf-reader')).toBeVisible(soon)],
       ['/hadith/65351', () => expect(page.locator('.hd-page p[lang="ar"]').first()).toBeVisible(soon)],

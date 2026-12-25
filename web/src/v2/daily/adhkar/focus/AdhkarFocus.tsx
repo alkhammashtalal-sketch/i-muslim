@@ -22,6 +22,7 @@ import { flushSync } from 'react-dom'
 import { useI18n } from '../../../../i18n'
 import { langDir } from '../../../../../../shared/langs'
 import { IconChevronBack } from '../../../../components/Icons'
+import { OVER, useClockOver } from '../../../../native/status-bar'
 import { navigate } from '../../../../quran/route'
 import { Failed, Loading, TrSourceLine, useTools } from '../../ToolParts'
 import { trSource, withMethod2 } from '../../tr-source'
@@ -169,6 +170,8 @@ export default function AdhkarFocus({ part, items, error, onRetry, opened, say, 
   const rtl = langDir(lang) === 'rtl'
   // «ضوء الوقت» (CLAUDE.md §8): the widget's state now, the night where there is none
   const light = lightOf(useDaySky().state)
+  // the phone's clock over the page's own light: it covers the app's header
+  useClockOver(light === 'night' ? 'night' : 'paper', OVER.layer)
   const [place, setPlace] = useState<PartPlace>(() => loadPlace(part))
   const [at, setAt] = useState<number | null>(() => (items ? startAt(items, loadPlace(part), opened) : null))
   const [counts, setCounts] = useState<Record<string, number>>(loadCounts)

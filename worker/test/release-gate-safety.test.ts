@@ -143,6 +143,20 @@ describe('the sensitive areas', () => {
       expect(isSensitive(f), f).toBe(false)
   })
 
+  it('the suhoor alarm, the calls to a fast and the one rule on the Eids they ring by are in it, by their real paths (review of the moon, 25 December, finding 10)', () => {
+    const repo = path.resolve(import.meta.dirname, '../..')
+    const under = (dir: string, want: RegExp) => fs.readdirSync(path.join(repo, dir)).filter((f) => want.test(f)).map((f) => `${dir}/${f}`)
+    const files = [
+      ...under('web/src/native', /^(suhoor.*\.ts|SuhoorSettings\.tsx|calendar-plan\.ts|fasting-moon\.ts)$/).filter((f) => !f.endsWith('-strings.ts')),
+      ...under('web/src/occasions', /^eid-/),
+      ...under('web/ios/App/App', /^Suhoor/),
+      ...under('web/android/app/src/main/java/com/alkhammashtalal/imuslim/suhoor', /\.java$/),
+    ]
+    expect(files.length).toBeGreaterThanOrEqual(16)
+    for (const f of files) expect(isSensitive(f), f).toBe(true)
+    expect(isSensitive('web/src/native/suhoor-strings.ts')).toBe(false)
+  })
+
   it('the first-run defaults, the permission journey and the khatma reminder\'s default are in it, by their real paths (review of defaults-140, C4)', () => {
     const repo = path.resolve(import.meta.dirname, '../..')
     const files = ['first-run-defaults.ts', 'defaults-boot.ts', 'ward-default.ts', ...fs.readdirSync(path.join(repo, 'web/src/native')).filter((f) => /^permission-journey.*\.ts$/.test(f))]

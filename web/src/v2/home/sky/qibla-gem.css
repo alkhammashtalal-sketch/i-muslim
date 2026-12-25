@@ -105,8 +105,9 @@
   cursor: pointer;
 }
 .sf-qgem-close {
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: 44px;
   height: 44px;
   border: 0;

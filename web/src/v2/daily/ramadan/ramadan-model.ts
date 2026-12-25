@@ -6,7 +6,7 @@
 // no card. Pure functions: worker/test/ramadan-0072.test.ts.
 import { hijriParts } from '../../../daily/hijri'
 import { dayTimes, ymdIn, type LatLng, type PrayerOptions, type Ymd } from '../../../daily/prayer'
-import { NO_EIDS, ramadanMayGoOn, type Eids } from '../../../occasions/eid-rule'
+import { NO_EIDS, ramadanMayGoOn, thirtieth, type Eids } from '../../../occasions/eid-rule'
 import { governingDay, type DayTimes, type SwitchAt } from '../../../occasions/engine'
 
 const DAY = 86_400_000
@@ -84,7 +84,8 @@ export function ramadanState(today: Ymd, offset = 0): RamadanState | null {
  *  countdown); still shown after the last Maghrib (a reading open): the last day as it was; shown off by the server: 'off'.
  *  From the Maghrib of the calendar's twenty-ninth, with no Eid announced (`eids`, occasions/eid-rule.ts): 'off' too. The last
  *  iftar is not said to be the last by a calculation: no countdown to the next Ramadan, and none to an iftar nobody may be
- *  fasting for, until the Eid or the month's thirty is announced. */
+ *  fasting for, until the Eid or the month's thirty is announced. In a calendar of thirty days as well: its thirtieth may be the
+ *  Eid all the same, so «ليلة ٣٠ من رمضان» is not said before the announcement (eid-rule.ts `thirtieth`). */
 export function ramadanShownState(now: Date, timeZone: string, offset: number, shown: boolean, times: DayTimes | null, switchAt: SwitchAt = 'maghrib', eids: Eids = NO_EIDS): RamadanState | null {
   const today = ymdIn(now, timeZone)
   const day = governingDay(now, timeZone, switchAt, times)
@@ -93,6 +94,10 @@ export function ramadanShownState(now: Date, timeZone: string, offset: number, s
   if (!civil || !gov) return civil ?? gov
   const inGov = gov.phase === 'ramadan'
   const inCivil = civil.phase === 'ramadan'
+  for (const d of [day, today]) {
+    const last = hijriOf(d, offset)?.month === 9 && thirtieth(d, offset, eids) === 'doubt' && ramadanState(addDays(d, -1), offset)
+    if (last && last.phase === 'ramadan') return { ...last, today, phase: 'off', dayN: undefined }
+  }
   if (shown && (inGov || inCivil)) return inGov ? gov : civil
   for (const d of [day, today]) {
     const h = ramadanMayGoOn(d, offset, eids) && hijriOf(d, offset)

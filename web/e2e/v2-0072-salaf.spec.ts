@@ -2,6 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import data from '../../data/salaf-daily.json' with { type: 'json' }
+import { digitsIn } from '../src/i18n/digits'
 import { openCard } from './helpers/yourday-open'
 
 // «من أقوال السلف» on the home page (reply 0072 item 11; add-on 0072-add4): one card a day by the Riyadh date, under
@@ -82,8 +83,9 @@ async function checkCard(page: Page, c: Card) {
   await expect(card.locator('.sl-topic')).toHaveText(c.topic)
   await expect(card.locator('.sl-text')).toHaveText(c.text)
   await expect(card.locator('.sl-sayer')).toHaveText(`${c.attribution === 'yurwa' ? 'يُروى عن' : 'قال'} ${c.sayer}`)
-  // The book with its author, then the volume and page (add-on 0072-add7 §3.4), then the link.
-  await expect(card.locator('.sl-source')).toHaveText(`«${c.book_title}» ${c.author_by}، ${c.vol_page.replace(' - ', '، ')}`)
+  // The book with its author, then the volume and page (add-on 0072-add7 §3.4), then the link; the numbers in Arabic digits, as in
+  // every source on an Arabic page (the council of 24 December 2026, item 12).
+  await expect(card.locator('.sl-source')).toHaveText(digitsIn(`«${c.book_title}» ${c.author_by}، ${c.vol_page.replace(' - ', '، ')}`, 'ar'))
   const link = card.locator('.sl-ref').first().locator('a.sl-link')
   await expect(link).toHaveAttribute('href', c.url)
   await expect(link).toHaveAttribute('target', '_blank')
@@ -118,7 +120,7 @@ for (const width of [390, 320]) {
     await open(page, 'ar', width, 0)
     const c = cardOf(32)
     await checkCard(page, c)
-    await expect(page.getByTestId('salaf-day').locator('.sl-source')).toHaveText('«الزهد» للإمام أحمد بن حنبل، ص165')
+    await expect(page.getByTestId('salaf-day').locator('.sl-source')).toHaveText('«الزهد» للإمام أحمد بن حنبل، ص١٦٥')
     await expect(page.getByTestId('salaf-day').locator('.sl-sayer')).toHaveText('قال عوف بن مالك')
     // its proofs (Sahih Muslim, «تقريب التهذيب») are outside the fixed sources: in the data, not linked on the card until
     // Talal decides (CLAUDE.md §2); the card reads «قال», the chain established

@@ -23,6 +23,7 @@ import data from '../../../../../data/tasbih-after-prayer.json'
 import { langMeta } from '../../../i18n'
 import { buzz as feel, canBuzz as canVibrate } from '../../../native/haptics'
 import { platform } from '../../../native/platform'
+import { OVER, useClockOver } from '../../../native/status-bar'
 import { TasbihLockSession } from '../../../native/TasbihLockSession'
 import { deviceStorage } from '../../../storage/device'
 import { getToolHadith, type ToolHadith } from '../../daily/api'
@@ -491,6 +492,7 @@ type FocusProps = {
  *  that keeps the keyboard's focus inside and closes with Escape. By night the lapis of the board (final-3-focus), by
  *  day the paper, each with its time light (CLAUDE.md §8, add-on 0072-add283). */
 function Focus(p: FocusProps) {
+  useClockOver(p.light === 'night' ? 'night' : 'paper', OVER.layer)
   const ref = useRef<HTMLDivElement>(null)
   useInk(ref)
   // the dialog itself takes the focus (no ring drawn round the medallion after a finger's tap); Tab reaches the

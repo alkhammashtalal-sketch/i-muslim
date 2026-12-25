@@ -5,10 +5,12 @@
 //   - an older web view gets the page between the bars instead (Capacitor pads around it), so the bars show the window's
 //     background, which AndroidBarsPlugin.java sets: the welcome page's sky on that page, elsewhere the sky's first
 //     colour at the top (tokens.css --sky) and the paper at the bottom (--bg), as the pages themselves are.
-// The bars' icons follow: light over the welcome page's painting, dark elsewhere (the status bar's by Welcome.tsx, as on
-// the iPhone; the navigation bar's here). The iPhone app and the browser never call this.
+// The bars' icons follow: light over the dark (the welcome page's painting, the night, lapis), dark over the paper; the status
+// bar's by the clock's one owner (native/status-bar.ts), as on the iPhone, which calls this for the navigation bar's and
+// for the two colours. The iPhone app and the browser never call this.
 import { registerPlugin, SystemBars, SystemBarsStyle, SystemBarType } from '@capacitor/core'
 import { isAndroid } from '../platform'
+import type { Ends, Ground } from '../status-bar'
 
 /** web/android …/values/colors.xml launch_welcome_sky, the first stop of --sky, and --bg (tokens.css). */
 export const WELCOME_SKY = '#182C57'
@@ -17,11 +19,15 @@ export const PAPER = '#F6F4EF'
 
 const AndroidBars = registerPlugin<{ setBehind(o: { top: string; bottom: string }): Promise<void> }>('AndroidBars')
 
-/** The bars for the welcome page (`welcome`) or the rest of the app (`app`); nothing outside the Android app. */
-export async function androidBars(page: 'welcome' | 'app'): Promise<void> {
+/** The bars for what is at the screen's top and at its foot: each its own colour where the page gives it (the home's lapis),
+ *  else the night's or the paper's; nothing outside the Android app. */
+export async function androidBars({ ground, foot = ground, top, bottom }: Ends & { ground: Ground }): Promise<void> {
   if (!isAndroid()) return
-  const welcome = page === 'welcome'
-  // The style first: Capacitor's SystemBars.setStyle puts the theme's window background back (SystemBars.java).
-  await SystemBars.setStyle({ style: welcome ? SystemBarsStyle.Dark : SystemBarsStyle.Light, bar: SystemBarType.NavigationBar }).catch(() => undefined)
-  await AndroidBars.setBehind(welcome ? { top: WELCOME_SKY, bottom: WELCOME_SKY } : { top: SKY_TOP, bottom: PAPER }).catch(() => undefined)
+  // The styles first: Capacitor's SystemBars.setStyle puts the theme's window background back (SystemBars.java). The status
+  // bar's with the navigation bar's, though its owner has told StatusBar: at every change of the configuration (the phone
+  // turned, its dark theme come at sunset, the screen split) SystemBars puts back the last style IT was told, after
+  // StatusBar's own; that was the theme's at the launch, and the clock was black on the lapis until the page's top changed.
+  const icons = (g: Ground, bar: SystemBarType) => SystemBars.setStyle({ style: g === 'night' ? SystemBarsStyle.Dark : SystemBarsStyle.Light, bar }).catch(() => undefined)
+  await Promise.all([icons(ground, SystemBarType.StatusBar), icons(foot, SystemBarType.NavigationBar)])
+  await AndroidBars.setBehind({ top: top ?? (ground === 'night' ? WELCOME_SKY : SKY_TOP), bottom: bottom ?? (foot === 'night' ? WELCOME_SKY : PAPER) }).catch(() => undefined)
 }

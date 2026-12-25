@@ -263,6 +263,39 @@ case "ramadanOff":
     out(["onCount": onCount, "parsed": parsed, "offDays": offCount, "third": dayKey(2), "afterOlder": afterOlder, "afterUntimed": afterUntimed,
          "afterNewer": afterNewer, "pageOff": pageOff, "drop": drop, "keep": keep])
 
+case "eidItem":
+    // before iOS 26 the suhoor is a notification: the one of a day announced as an Eid, read with the app closed, goes
+    typealias C = SuhoorPlanCore
+    let at = 1_804_555_500_000.0                               // 9 March 2027, 04:25 in Riyadh
+    func item(_ id: String, _ days: Double, _ kind: String = "suhoor", ramadan: Bool? = true) -> C.MoonItem { C.MoonItem(id: id, at: at + days * DAY, kind: kind, globals: [0], ramadan: ramadan) }
+    func left(_ i: C.MoonItem, _ e: C.Eids, _ zone: String? = "Asia/Riyadh") -> Int { C.moonItem(i, e, zone: zone).globals.count }
+    let fitr = C.Eids(fitr: "2027-03-09"), full = C.Eids(fitr: "2027-03-10"), adha = C.Eids(adha: "2027-05-16")
+    // the plan: the Eid's own goes, the day before stays, a call to fast that evening is not the suhoor's
+    let list = C.Moon(items: [item("28", -1), item("29", 0), item("30", 1), item("call", 0, "fastMonThu", ramadan: nil)])
+    let pending = list.items.map { C.MoonPending(id: $0.id, at: $0.at, kind: $0.kind) }
+    func removed(_ e: C.Eids) -> [String] {
+        C.moonPlan(C.Moon(items: list.items.map { C.moonItem($0, e, zone: "Asia/Riyadh") }), pending: pending, global: 0, readAt: at - 9 * 3_600_000, ramadanOn: true, now: at - 9 * 3_600_000, keep: ["suhoor"]).remove
+    }
+    out(["announced": left(item("a", 0), fitr), "completed": left(item("a", 0), full), "none": left(item("a", 0), C.Eids()),
+         // the day is the place's own: that moment is still the 8th in Honolulu
+         "honolulu": left(item("a", 0), fitr, "Pacific/Honolulu"), "honoluluEid": left(item("a", 0), C.Eids(fitr: "2027-03-08"), "Pacific/Honolulu"),
+         "ownFast": left(item("a", 1, ramadan: nil), fitr), "stillRamadan": left(item("a", 1), fitr),
+         "adha": (67...72).map { left(item("a", Double($0), ramadan: nil), adha) }, "other": left(item("a", 0, "fastMonThu", ramadan: nil), fitr),
+         "plan": removed(fitr), "planFull": removed(full), "planNone": removed(C.Eids())])
+
+case "eidMidnight":
+    // where Fajr comes soon after midnight a suhoor 90 minutes before it rings the evening before: it is of the next day's
+    // fast, which its id names. The Adha of 2027, in Vienna, 23:58
+    typealias C = SuhoorPlanCore
+    let e = C.Eids(adha: "2027-05-16")
+    func evening(_ day: Int, _ id: String) -> Int {
+        let at = ISO8601DateFormatter().date(from: "2027-05-\(day)T21:58:00Z")!.timeIntervalSince1970 * 1000
+        return C.moonItem(C.MoonItem(id: id, at: at, kind: "suhoor", globals: [0], ramadan: nil), e, zone: "Europe/Vienna").globals.count
+    }
+    // the ids of the suhoors of 15 to 20 May 2027 (the page's: bells.ts alertId), each rung the evening before
+    let ids = CommandLine.arguments[2].split(separator: ",").map(String.init)
+    out(["left": zip(14...19, ids).map { evening($0, $1) }, "sameDay": evening(19, ids[4]), "noNumber": evening(19, "a")])
+
 case "justRang":
     // occasions-148 (fake-clock run 2, inv 7): a suhoor that rang under two minutes ago still keeps a goal away
     let s = SuhoorPlanCore.Saved(on: true, sound: "default", title: "", stop: "", snooze: "", channel: "", slots: slots(1))

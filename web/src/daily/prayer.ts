@@ -3,14 +3,19 @@
 // recommended high-latitude rule, and the nearest-day polar resolution. In Ramadan Umm al-Qura's Isha is 120 minutes
 // after Maghrib: adhan does not add it, so we add 30 minutes (adhan's own docs; SPA: «ساعتان بين المغرب والعشاء في
 // رمضان»). Dhuhr is adhan's solar transit (the zawal) rounded to the nearest minute: up to 30 s before the zawal.
-import { CalculationMethod, Coordinates, HighLatitudeRule, Madhab, PolarCircleResolution, PrayerTimes, SunnahTimes } from 'adhan'
+// Past 44° three of adhan's times are held against the sun itself (prayer-edge.ts): its one step fails where the sun only
+// just reaches an angle.
+import { CalculationMethod, Coordinates, HighLatitudeRule, Madhab, PolarCircleResolution, type PrayerTimes } from 'adhan'
 import { hijriParts } from './hijri'
+import { edgeTimes } from './prayer-edge'
 import { prayerNow } from './prayer-window'
 
 export const METHODS = ['UmmAlQura', 'MuslimWorldLeague', 'Egyptian', 'Karachi', 'Dubai', 'Kuwait', 'Qatar', 'Singapore', 'Turkey', 'Tehran', 'NorthAmerica', 'MoonsightingCommittee'] as const
 export type Method = (typeof METHODS)[number]
 export type AsrSchool = 'shafi' | 'hanafi'
 export type LatLng = { lat: number; lng: number }
+/** A place with its clock, where it is known: near the date line the civil day is the clock's (askedDate). */
+export type PlaceAt = LatLng & { timeZone?: string }
 export type Ymd = { y: number; m: number; d: number }
 
 export type PrayerOptions = {
@@ -32,7 +37,7 @@ export type DayTimes = {
   /** Suhoor ends at Fajr; iftar is at Maghrib. */
   suhoorEnd: Date
   iftar: Date
-  /** From SunnahTimes: the middle of the night and the start of its last third (for tahajjud). */
+  /** As adhan's SunnahTimes: the middle of the night and the start of its last third (for tahajjud), Maghrib to Fajr. */
   midnight: Date
   lastThird: Date
   method: Method
@@ -66,7 +71,19 @@ export function methodParams(method: Method, asrSchool: AsrSchool, at?: LatLng) 
   return params
 }
 
-export function dayObject(at: LatLng, day: Ymd, opts: PrayerOptions = {}): DayObject {
+/** The date the library is asked for, so that its noon falls on `day` at the place. The library goes by the longitude's day;
+ *  in Samoa, Tonga, the Line Islands of Kiribati and the eastern tip of Chukotka the clock is a day ahead of that (what it
+ *  gave for today was tomorrow's, and the app said «Fajr» all day). Only past 150° can the two differ. */
+function askedDate(at: PlaceAt, day: Ymd): Date {
+  let k = 0
+  if (at.timeZone && Math.abs(at.lng) > 150) {
+    const noon = ymdIn(new Date(Date.UTC(day.y, day.m - 1, day.d, 12) - at.lng * 240_000), at.timeZone)
+    k = (Date.UTC(day.y, day.m - 1, day.d) - Date.UTC(noon.y, noon.m - 1, noon.d)) / DAY_MS
+  }
+  return new Date(day.y, day.m - 1, day.d + k)
+}
+
+export function dayObject(at: PlaceAt, day: Ymd, opts: PrayerOptions = {}): DayObject {
   const method: Method = opts.method ?? 'UmmAlQura'
   const asrSchool: AsrSchool = opts.asr ?? 'shafi'
   const coords = new Coordinates(at.lat, at.lng)
@@ -75,19 +92,26 @@ export function dayObject(at: LatLng, day: Ymd, opts: PrayerOptions = {}): DayOb
   const ramadanIsha = ramadanIshaApplies(method) && inRamadan
   for (const k of ORDER) params.adjustments[k] = opts.adjust?.[k] ?? 0
   if (ramadanIsha) params.adjustments.isha += 30
-  const date = new Date(day.y, day.m - 1, day.d)
-  return { pt: new PrayerTimes(coords, date, params), method, asrSchool, ramadanIsha }
+  return { pt: edgeTimes(coords, askedDate(at, day), params), method, asrSchool, ramadanIsha }
 }
 
 /** Times for one civil day at one place. adhan reads the date from the Date's local fields, so it gets a local
  *  midnight carrying the place's (y, m, d); the results are absolute instants, shown in the place's time zone. */
-export function dayTimes(at: LatLng, day: Ymd, opts: PrayerOptions = {}): DayTimes {
+export function dayTimes(at: PlaceAt, day: Ymd, opts: PrayerOptions = {}): DayTimes {
   return timesOf(dayObject(at, day, opts))
+}
+
+/** So many seconds after Maghrib, to the nearest minute as adhan rounds. */
+function intoNight(maghrib: Date, seconds: number): Date {
+  const t = new Date(maghrib.getTime() + seconds * 1000)
+  const s = t.getUTCSeconds()
+  return new Date(t.getTime() + (s >= 30 ? 60 - s : -s) * 1000)
 }
 
 /** The day's times from adhan's object. */
 export function timesOf({ pt: t, method, asrSchool, ramadanIsha }: DayObject): DayTimes {
-  const s = new SunnahTimes(t)
+  const next = edgeTimes(t.coordinates, new Date(t.date.getFullYear(), t.date.getMonth(), t.date.getDate() + 1), t.calculationParameters).fajr
+  const night = (next.getTime() - t.maghrib.getTime()) / 1000
   return {
     fajr: t.fajr,
     sunrise: t.sunrise,
@@ -97,24 +121,26 @@ export function timesOf({ pt: t, method, asrSchool, ramadanIsha }: DayObject): D
     isha: t.isha,
     suhoorEnd: t.fajr,
     iftar: t.maghrib,
-    midnight: s.middleOfTheNight,
-    lastThird: s.lastThirdOfTheNight,
+    midnight: intoNight(t.maghrib, night / 2),
+    lastThird: intoNight(t.maghrib, night * (2 / 3)),
     method,
     asrSchool,
     ramadanIsha,
   }
 }
 
-/** Ramadan by the Umm al-Qura calendar at noon UTC of that civil day; false when the calendar is unavailable. */
+/** Ramadan by the Umm al-Qura calendar at noon UTC of that civil day, read in UTC (in the phone's own zone it is the next
+ *  day from UTC+12 on); false when the calendar is unavailable. */
 export function isRamadan(day: Ymd): boolean {
-  const h = hijriParts(new Date(Date.UTC(day.y, day.m - 1, day.d, 12)))
+  const h = hijriParts(new Date(Date.UTC(day.y, day.m - 1, day.d, 12)), 0, 'UTC')
   return h?.month === 9
 }
 
 /** The next of the five prayers (sunrise excluded) after `now`, looking into tomorrow after Isha: from the one source of
  *  the prayer state (add-on 0072-add271 §1, prayer-window.ts), with the days either side of today's noon at the place
  *  (the old look-ahead of 36 hours skipped to the day after tomorrow after an early Isha). */
-export function nextPrayer(at: LatLng, now: Date, timeZone: string, opts: PrayerOptions = {}): { name: 'fajr' | 'dhuhr' | 'asr' | 'maghrib' | 'isha'; at: Date } {
+export function nextPrayer(place: LatLng, now: Date, timeZone: string, opts: PrayerOptions = {}): { name: 'fajr' | 'dhuhr' | 'asr' | 'maghrib' | 'isha'; at: Date } {
+  const at = { ...place, timeZone }
   const today = dayTimes(at, ymdIn(now, timeZone), opts)
   const noon = today.dhuhr.getTime()
   const yesterday = dayTimes(at, ymdIn(new Date(noon - DAY_MS), timeZone), opts)

@@ -81,7 +81,8 @@ test('the Quran: a sura, the ayah sheet with al-Muyassar, a mushaf page; the rec
 test('the library: the aqeedah books and a book’s chapters from the app', async ({ context, page }) => {
   await nativeApp(context, page, { lang: 'fr' })
   await open(page, '/books?lang=fr')
-  await expect(page.locator('.sura-row')).toHaveCount(4)
+  // the four the app has whole, each with its «Lire» (the page lists every book the app quotes since 1 December, 1b5ea90a7)
+  for (const id of ['usul', 'shurut', 'qawaid-arba', 'tawhid']) await expect(page.locator(`[data-book="${id}"]`).getByTestId('library-read')).toBeAttached()
   await open(page, '/book/usul?lang=fr')
   await expect(page.locator('.book-title')).toBeVisible()
   await noAlert(page)

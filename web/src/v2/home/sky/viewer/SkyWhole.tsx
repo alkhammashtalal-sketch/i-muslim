@@ -8,9 +8,12 @@ import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } fr
 import { createPortal } from 'react-dom'
 import type { Lang } from '../../../../../../shared/api'
 import { langMeta } from '../../../../i18n'
+import { CLOCK_LINE, safeTop } from '../../../../native/safe-top'
+import { OVER, useClockOver, type Ground } from '../../../../native/status-bar'
 import { gregorianText, num as fnum, timeOf } from '../../../daily/format'
 import { openToday } from '../../../daily/Screen'
 import { SOURCES_PATH } from '../../../sources/place'
+import { groundAt, lightsOf } from '../clock-ground'
 import { bodies, lstDeg, planets, precessor } from '../engine/astro'
 import type { Catalog } from '../engine/draw'
 import { loadDeep, loadFull, loadMilkyWay, type FullBundle } from '../engine/load'
@@ -73,6 +76,9 @@ export default function SkyWhole({ lang, where, placeName, hijriOffset, onClose 
   const pl = useMemo(() => planets(at, where), [at, where])
   const day = dayness(b.sun.alt)
   const isDay = day > 0.5
+  // the phone's clock: by day in the ink that reads on the sky as it is drawn at the screen's top, wherever it was turned to
+  const [dayTop, setDayTop] = useState<Ground>('paper')
+  useClockOver(isDay ? dayTop : 'night', OVER.layer)
 
   useEffect(() => {
     const on = () => setSize({ w: innerWidth, h: innerHeight })
@@ -89,8 +95,8 @@ export default function SkyWhole({ lang, where, placeName, hijriOffset, onClose 
   const hits = useRef<Hits | null>(null)
   const raf = useRef(0)
   const movingRef = useRef(false)
-  const live = useRef({ data, mw, deep, b, pl, at, size })
-  live.current = { data, mw, deep, b, pl, at, size }
+  const live = useRef({ data, mw, deep, b, pl, at, size, isDay })
+  live.current = { data, mw, deep, b, pl, at, size, isDay }
   const avoid = () => {
     const r = root.current
     if (!r) return []
@@ -132,6 +138,7 @@ export default function SkyWhole({ lang, where, placeName, hijriOffset, onClose 
       r.dataset.labelText = h.labels.map((l) => l.id.split('\u0000')[1]).join('|')
       r.dataset.sunAlt = L.b.sun.alt.toFixed(1)
     }
+    if (L.isDay && !movingRef.current) setDayTop(groundAt(lightsOf([{ canvas: c }], [], w, 72), safeTop() * CLOCK_LINE) ?? 'paper')
   }, [east, where, lang, t])
   const schedule = useCallback(() => {
     if (!raf.current) raf.current = requestAnimationFrame(paint)

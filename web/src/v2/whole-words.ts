@@ -13,6 +13,7 @@
 // Before the paint, and again when the page's width or the text's size changes, the fonts arrive, or the page's content
 // changes; a text that only ticks (a countdown) is looked at alone.
 import { useLayoutEffect, type RefObject } from 'react'
+import { inRem } from '../text-size'
 import { fitHint } from './fit-hint'
 import { longestWord } from './longest-word'
 
@@ -45,6 +46,8 @@ export function linesOf(boxes: ArrayLike<Boxed>): number {
 const px = (el: Element) => parseFloat(getComputedStyle(el).fontSize) || 16
 /** The text's size against the phone's usual one (src/text-size.ts, and «كبير» in the settings). */
 const scaleNow = () => px(document.documentElement) / 16
+/** An element's letters drawn at `size` px, as `px` reads them. */
+const draw = (el: HTMLElement, size: number, scale: number) => void (el.style.fontSize = inRem(size, 16 * scale))
 /** A box's width for its text. */
 const roomOf = (el: HTMLElement) => {
   const st = getComputedStyle(el)
@@ -150,7 +153,7 @@ function put(root: HTMLElement, kind: string, size: number, scale: number, own: 
     const to = Math.max(size, leastOf(was, scale))
     if (to > now[i] - 0.2) return
     own.set(el, was)
-    el.style.fontSize = `${to}px`
+    draw(el, to, scale)
     moved = true
   })
   return moved
@@ -195,7 +198,7 @@ function fitCart(el: HTMLElement, scale: number) {
   const least = leastOf(own, scale)
   let size = Math.max(least, Math.min(own, (own * room) / longestWord(el)))
   const set = () => {
-    if (size < own) el.style.fontSize = `${Math.floor(size * 4) / 4}px`
+    if (size < own) draw(el, Math.floor(size * 4) / 4, scale)
     return linesOf(range.getClientRects())
   }
   let lines = set()
@@ -230,7 +233,7 @@ function fitBar(bar: HTMLElement, scale: number) {
   const all = wide.reduce((a, w) => a + w, 0)
   if (!all) return
   const own = words.map(px)
-  words.forEach((el, i) => (el.style.fontSize = `${Math.max(leastOf(own[i], scale), Math.floor(own[i] * (1 - over / all) * 4) / 4)}px`))
+  words.forEach((el, i) => draw(el, Math.max(leastOf(own[i], scale), Math.floor(own[i] * (1 - over / all) * 4) / 4), scale))
 }
 
 export function keepWords(root: HTMLElement): () => void {

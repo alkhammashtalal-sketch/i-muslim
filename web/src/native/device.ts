@@ -380,7 +380,7 @@ export function onAlertTap(go: (path: string) => void) {
     if (typeof url === 'string' && url.startsWith('/')) {
       const server = lastServerHijri()
       const tz = savedPlace()?.timeZone ?? Intl.DateTimeFormat().resolvedOptions().timeZone
-      go(tapUrl(url, extra?.kind, ymdIn(new Date(), tz), totalOffset(loadHijriOffset(), server.offset), server.occasions))
+      go(tapUrl(url, extra?.kind, ymdIn(new Date(), tz), totalOffset(loadHijriOffset(), server.offset), server.occasions, knownEids(server)))
     }
     // «الأذان كاملًا» where no alarm rings it (add-on 0072-add248 §2.2): the tap plays it inside the app (adhan-try.ts).
     if (platform() === 'ios') {

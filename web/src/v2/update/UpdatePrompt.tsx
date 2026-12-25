@@ -13,6 +13,7 @@ import { lightOf, type Light } from '../home/wcard/wcard-model'
 import { useDaySky } from '../daily/day-clock'
 import { paperLightLayers } from '../daily/names/paper-light'
 import { useInk } from '../use-ink'
+import { OVER, useClockOver } from '../../native/status-bar'
 import { checkUpdate, markLater, markShown, openStore } from '../../native/update-check'
 import { notesFor, type AppVersionReply } from '../../native/update-rules'
 import { UPDATE_TEXT } from './update-strings'
@@ -45,6 +46,9 @@ export function UpdateScreen({ shown, lang, light: shotLight, onLater, onUpdate 
   const sky = useDaySky()
   const light = shotLight ?? lightOf(sky.state)
   const night = light === 'night'
+  // the phone's clock over the medallion's lapis; by day dark once the page has moved past it to the paper
+  const [past, setPast] = useState(false)
+  useClockOver(past && !night ? 'paper' : 'night', OVER.layer, night ? 'night' : 'paper')
   const ink = useInk(false, INK_FRAMES as never)
   // the dialog itself takes the focus (VoiceOver starts at its title), not the button, so no ring is drawn on it
   const page = useRef<HTMLDivElement | null>(null)
@@ -71,6 +75,10 @@ export function UpdateScreen({ shown, lang, light: shotLight, onLater, onUpdate 
       data-kind={shown.kind}
       tabIndex={-1}
       ref={root}
+      onScroll={(e) => {
+        const page = e.currentTarget
+        setPast(page.scrollTop > (page.firstElementChild as HTMLElement).offsetHeight - 34)
+      }}
     >
       <div className="up-medal" aria-hidden="true">
         <img className="up-medal-art" src="/art/medallion.png" alt="" />

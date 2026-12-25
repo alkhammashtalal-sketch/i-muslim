@@ -3,6 +3,7 @@
 // longer fit the bar's room (a long language at the largest text size), all three shrink together to the one size that
 // fits; a label is never cut and never wraps. Pure in its arithmetic (fitSize, tested in
 // worker/test/home-wcard-0072-add220.test.ts); fitBar measures the bar as it stands.
+import { inRem } from '../../text-size'
 
 /** The shared label size, in px, that brings the labels' total width `need` (at `size`) within `room`: `size` itself
  *  when they fit, else `size × room / need` rounded down to a quarter pixel, never under `min`. */
@@ -36,7 +37,7 @@ export function fitBar(nav: HTMLElement) {
   }, gap * Math.max(0, items.length - 1))
   const next = fitSize(size, need - fixed, room - fixed)
   nav.dataset[FIT] = String(next)
-  for (const a of items) a.style.setProperty('font-size', `${next}px`)
+  for (const a of items) a.style.setProperty('font-size', inRem(next))
   // Still too wide at the least size (Tamil or Amharic on a 320 px screen): the labels wrap inside the bar rather than
   // run off the screen, as the text-in-frame rule has it (add-on 0072-add255 §5: shrink, then wrap; never cut)
   if (((need - fixed) * next) / size > room - fixed + 0.5) nav.dataset.wrap = ''

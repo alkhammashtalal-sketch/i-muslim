@@ -4,6 +4,7 @@ import type { Quote } from '../../../../shared/api'
 import { useI18n } from '../../i18n'
 import { fmt, numFmt } from '../format'
 import { AyahSheet, type WordStart } from '../AyahSheet'
+import { OVER, useClockOver } from '../../native/status-bar'
 import { navigate, mushafPagePath, quranPath } from '../route'
 import { loadPrefs, savePrefs } from '../prefs'
 import { useSuras } from '../../v2/reading/useSuraNames'
@@ -33,7 +34,6 @@ import { IndopakPage } from './IndopakPage'
 import { WORD } from '../word-strings'
 import { usePageTurn } from '../../paging/usePageTurn'
 import { useInkNight } from '../../v2/in-style'
-import { useInkClock } from '../../v2/ink-parts'
 import './mushaf.css'
 import './spread.css'
 
@@ -61,8 +61,8 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
   // in «حبر» the first of the papers is the style's own, and its night's by night; one the reader chose stays, and the clock with it
   // eslint-disable-next-line react-hooks/rules-of-hooks -- the condition is the build's constant, the same on every render
   const inkNight = import.meta.env.VITE_THEME_INK === 'on' ? useInkNight() : undefined
-  // eslint-disable-next-line react-hooks/rules-of-hooks -- as above
-  if (import.meta.env.VITE_THEME_INK === 'on') useInkClock(prefs.paper === 'night' || (inkNight && prefs.paper === 'cream') ? 'night' : 'paper')
+  // the phone's clock over the paper the reader chose: the page covers the app's own chrome
+  useClockOver(prefs.paper === 'night' || (inkNight && prefs.paper === 'cream') ? 'night' : 'paper', OVER.layer)
   // The Indo-Pak mushaf (add-on 0072-add147 §4): its own 610 pages. The route and «last page» stay in the Madinah
   // numbering (the page of the ayah at the top), so links, bookmarks and the other prints are unchanged.
   const ip = prefs.edition === 'indopak'

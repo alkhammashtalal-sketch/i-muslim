@@ -402,13 +402,14 @@ export function Framed({ className, testId, cardSkin, children }: { className: s
 }
 
 /** The status bar's area while the page moves (talal-1216 §2, in place of add263 §2's veil): the look's own ground at
- *  the scroll's place, its foot faded (status-ground.ts). Draws nothing itself. */
-function StatusGround() {
+ *  the scroll's place, its foot faded, and the clock's ink over it (status-ground.ts); again when the grounds change
+ *  (`of`: the look's, and the hour's sky). Draws nothing itself. */
+function StatusGround({ of }: { of: string }) {
   const ref = useRef<HTMLSpanElement>(null)
   useEffect(() => {
     const page = ref.current?.closest<HTMLElement>('.mh-page')
     return page ? watchStatusGround(page) : undefined
-  }, [])
+  }, [of])
   return <span ref={ref} hidden />
 }
 
@@ -803,7 +804,7 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
   return (
     <div className={`mh-page${S.base === 'paper' ? ' is-paper' : ''}${S.footer === 'footer-colophon' || footPart ? ' has-colophon' : ''}${S.base === 'sky-page' ? ' is-skyall' : S.base.startsWith('sky-page') ? ' is-skyall2' : ''}${ready ? '' : ' is-loading'}`} dir={dir} data-look={def.id} data-hero={S.hero} data-base={def.base} data-skins={Object.values(S).join(' ')} data-testid="mihrab-home" data-occ={import.meta.env.VITE_OCC_LANTERNS === 'on' && occNow ? '' : undefined} data-line={lined ? '' : undefined} style={{ ['--s' as string]: s430, ...(heroPart?.kind === 'hero' && heroPart.rulesTop ? { ['--mh-rules-top' as string]: `${heroPart.rulesTop}px` } : {}), ...(cut ? { ['--mh-cut' as string]: cut, ['--mh-rules-top' as string]: `${635 - cut}px` } : {}), ...(import.meta.env.VITE_OCC_LANTERNS === 'on' && occNow ? { ['--occ-gap' as string]: occGap(occNow, lang) } : {}) } as CSSProperties}>
       {home && basePart?.kind === 'base' && <basePart.C sky={sky} />}
-      {home && !preview && <StatusGround />}
+      {home && !preview && <StatusGround of={`${S.base} ${S.hero} ${sky}`} />}
       {home && (
         <>
           <Sec k="hero">

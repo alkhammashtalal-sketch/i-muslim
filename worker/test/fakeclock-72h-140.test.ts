@@ -977,7 +977,7 @@ class World {
   }
   async background() {
     if (!this.ios) return
-    await this.ios.call({ op: 'refresh', reason: 'background', ...(S.noNetwork ? {} : { global: S.serverGlobal }), ramadanOn: (S.serverOccasions as { ramadan?: { on?: boolean } } | undefined)?.ramadan?.on !== false })
+    await this.ios.call({ op: 'refresh', reason: 'background', ...(S.noNetwork ? {} : { global: S.serverGlobal, answer: JSON.stringify({ offset: S.serverGlobal, occasions: S.serverOccasions }) }), ramadanOn: (S.serverOccasions as { ramadan?: { on?: boolean } } | undefined)?.ramadan?.on !== false })
   }
   async setServer(g: number) {
     S.serverGlobal = g

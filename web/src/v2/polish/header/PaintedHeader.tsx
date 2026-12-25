@@ -16,6 +16,7 @@ import { IconChevronBack } from '../../../components/Icons'
 import { TimeLayer } from '../../daily/names/time-layers-lazy'
 import type { Light } from '../../home/wcard/wcard-model'
 import { reduced } from '../../motion/tokens'
+import { OVER, useClockOver } from '../../../native/status-bar'
 import { canvas, textInk, union, type Box } from '../../ink-centre'
 import { longestWord } from '../../longest-word'
 import { BAR, bigHeight, FOOT, SMALL, titleCentre } from './header-geometry'
@@ -40,6 +41,8 @@ type Props = {
 
 export function PaintedHeader({ title, titleLang, pill, icon, lead, onBack, backLabel, light, rtl }: Props) {
   const ref = useRef<HTMLElement>(null)
+  // its sky is lapis by day too, and stays at the top as the page moves: the phone's clock in the paper's colour over it
+  useClockOver('night', OVER.page, light === 'night' ? 'night' : 'paper')
   useLayoutEffect(() => {
     const el = ref.current
     if (!el) return

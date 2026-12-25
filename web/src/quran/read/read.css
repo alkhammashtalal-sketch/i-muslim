@@ -154,8 +154,9 @@
   gap: 8px;
 }
 .rdr-btn {
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   flex: none;
   width: 44px;
   height: 44px;
@@ -240,8 +241,9 @@
   box-shadow: 0 6px 18px rgba(3, 8, 28, 0.35);
 }
 .rdr-play {
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   flex: none;
   width: 44px;
   height: 44px;

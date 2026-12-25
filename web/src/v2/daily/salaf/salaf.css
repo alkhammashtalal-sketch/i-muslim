@@ -58,6 +58,11 @@
   line-height: 1.6;
   color: var(--muted);
 }
+/* The book in «المكتبة»: as tall a target as the page's beside it (an inline box's padding takes no room in the line). */
+.sl-ref > a.book-link:not(.sr-foot-btn):not(.text-link) {
+  padding-top: 13px;
+  padding-bottom: 13px;
+}
 /* The Shamela page: a 44 px target in the line. */
 .sl-link {
   display: inline-flex;

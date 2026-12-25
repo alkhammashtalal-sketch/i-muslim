@@ -190,7 +190,7 @@ describe('«تلقائي حسب البلد»: method, Asr and minutes by country
     const { planAlerts } = await import('../../web/src/native/bells')
     const place = { lat: -6.215, lng: 106.845, timeZone: 'Asia/Jakarta' }
     const r = resolvePrayer(AUTO, { ...place, source: 'gps' })
-    const input = { place, bells: ['fajr', 'sunrise'], ward: false, method: r.method, asr: r.asr, lang: 'ar', now: new Date('2026-10-22T12:00:00Z'), limit: 2 }
+    const input = { place, bells: ['fajr', 'sunrise'], ward: false, method: r.method, asr: r.asr, lang: 'ar', now: new Date('2026-10-22T12:00:00Z'), days: 2 }
     const [plain, withMinutes] = [planAlerts(input), planAlerts({ ...input, adjust: r.adjust })]
     expect(withMinutes.map((a) => a.kind)).toEqual(['fajr', 'sunrise'])
     expect((withMinutes[0].at - plain[0].at) / 60_000).toBe(2)

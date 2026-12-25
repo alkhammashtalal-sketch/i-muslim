@@ -1,6 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Locator, type Page } from '@playwright/test'
+import { digitsIn } from '../src/i18n/digits'
 import { DATA, namesRoute, shown } from './names-stub'
 import { workerRoutes } from './helpers/worker-data'
 
@@ -224,13 +225,14 @@ test.describe('«أسماء الله», one page', () => {
     // The Sheikh's words on the well-known list, kept.
     await page.getByTestId('why-not-famous').click()
     await expect(page.getByTestId('why-quote')).toContainText('والحديث المروي عنه تعيينها ضعيف')
-    // The appendix (four since add-on 0072-add157 §1), under the file's heading, each with its note in Arabic.
+    // The appendix (four since add-on 0072-add157 §1), under the file's heading, each with its note in Arabic; an ayah's number in
+    // Arabic digits (the council of 24 December 2026, item 12).
     const app = page.getByTestId('names-appendix')
     await expect(app.locator('h2')).toHaveText('أسماء مضافة أو مختلف في عدّها')
     await expect(app.locator('li')).toHaveCount(DATA.appendix.length)
     expect(await app.locator('li .nm-name').allTextContents()).toEqual(DATA.appendix.map((a) => a.name))
-    for (const [i, a] of DATA.appendix.entries()) await expect(app.locator('li').nth(i).locator('.nm-note')).toContainText(shown(a.note))
-    await expect(app.locator('a.nd-cite[data-cite="quran:22:54"]')).toHaveText('الحج: 54')
+    for (const [i, a] of DATA.appendix.entries()) await expect(app.locator('li').nth(i).locator('.nm-note')).toContainText(digitsIn(shown(a.note), 'ar'))
+    await expect(app.locator('a.nd-cite[data-cite="quran:22:54"]')).toHaveText('الحج: ٥٤')
     await shootScreen(page, page.locator('main.tool'), 'names-ar-390.png')
     // The search: the order's rows and the appendix alike.
     await page.getByRole('searchbox').fill('الرحمن')

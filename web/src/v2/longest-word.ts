@@ -2,6 +2,8 @@
 // lines (CLAUDE.md §8 «لا تلاصق ولا قص»; the council's point 6, the phone's largest text). Read where the text's own
 // lines do not break words (overflow-wrap: normal): a word wider than its box then runs past it and is measured whole. A
 // script written without spaces (Japanese, Chinese) wraps between its letters as always, and is never wider than its box.
+import { inRem } from '../text-size'
+
 export function longestWord(el: Element): number {
   const range = document.createRange()
   const texts = document.createTreeWalker(el, NodeFilter.SHOW_TEXT)
@@ -25,7 +27,7 @@ export function wholeWords(el: HTMLElement): () => void {
     el.style.removeProperty('font-size')
     const wide = longestWord(el)
     const own = parseFloat(getComputedStyle(el).fontSize)
-    if (el.clientWidth && wide > el.clientWidth + 0.5) el.style.fontSize = `${Math.floor((own * el.clientWidth * 4) / wide) / 4}px`
+    if (el.clientWidth && wide > el.clientWidth + 0.5) el.style.fontSize = inRem(Math.floor((own * el.clientWidth * 4) / wide) / 4)
   }
   fit()
   void document.fonts?.ready.then(fit)

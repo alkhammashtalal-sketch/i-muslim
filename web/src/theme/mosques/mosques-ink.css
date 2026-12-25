@@ -510,8 +510,9 @@
 }
 .mo-dot {
   position: absolute;
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: 44px;
   height: 44px;
   margin: -22px 0 0 -22px;

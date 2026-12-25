@@ -6,7 +6,7 @@ import { Arch, cartoucheD, crescentD, kaabaPolys, starPts } from '../../web/src/
 import { BOX, KINDS, U_ANCHOR, U_START, alt, labelsOf, nextOf, pathOf, phaseOf, prayerU, skyOf, sunOf, uOf, xy, type Times } from '../../web/src/v2/home/mihrab/sunpath'
 import { arrowAngle, kaabaStateOf } from '../../web/src/v2/home/mihrab/kaaba-state'
 import { createGem, type GemReading, type GemState } from '../../web/src/v2/home/sky/qibla-gem'
-import { fitOf, FIT_MIN } from '../../web/src/v2/home/mihrab/fit'
+import { fitOf, FIT_MIN, wordFit } from '../../web/src/v2/home/mihrab/fit'
 import { mihrabText, MIHRAB_KEYS } from '../../web/src/v2/home/mihrab/strings'
 import SO_PACK from '../../web/src/i18n/packs/so.json'
 import { registerPack } from '../../web/src/i18n/pack-core'
@@ -175,6 +175,14 @@ describe('the text-in-frame rule (§5)', () => {
     const f = fitOf(200, 100)
     expect(f.scale).toBe(FIT_MIN)
     expect(f.wrap).toBe(true)
+  })
+  it('a wrapped text whose longest word is still wider than its frame is as large as the frame holds it («20 minutes» at 200 % on a phone of 320)', () => {
+    // measured: 271 px at 85 % in 240
+    expect(wordFit(FIT_MIN, 271, 240)).toBe(0.752)
+    expect((271 / FIT_MIN) * wordFit(FIT_MIN, 271, 240)).toBeLessThanOrEqual(240)
+    // inside its frame already, or with no room measured yet: as it was
+    expect(wordFit(FIT_MIN, 240, 240)).toBe(FIT_MIN)
+    expect(wordFit(FIT_MIN, 271, 0)).toBe(FIT_MIN)
   })
 })
 

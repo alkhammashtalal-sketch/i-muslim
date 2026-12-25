@@ -25,7 +25,8 @@ import { MonthEntryRow } from './month/month-lazy'
 import { PlaceSheet, usePlace, usePlaceName } from './place'
 import { adhanManifest, fullAdhanPath, stopAdhan, toggleAdhan, useAdhan } from './adhan-player'
 import { ADHAN_CREDIT, ALERT_TEXT } from '../../native/alert-strings'
-import { isAndroid, isNative, platform } from '../../native/platform'
+import { isNative, platform } from '../../native/platform'
+import { useClockOver } from '../../native/status-bar'
 import { isPrayer, loadAdhanPrefs, muezzinFor, type Muezzin } from '../../native/adhan-prefs'
 import { usable } from '../../native/alert-sounds'
 import { shortId } from '../../native/adhan-sound'
@@ -160,16 +161,9 @@ export function PrayerTimes() {
   // the page does not tell a time it does not know, so no night at noon
   const sky = useDaySky().state
   const light = sky ? lightOf(sky) : 'dhuhr'
-  // by night the iPhone's clock and battery in the paper's colour over the lapis, as the journey's page (Journey.tsx);
-  // dark again after. Not in the premium design, which draws its own head
-  const overNight = !TimesPremium && light === 'night'
-  useEffect(() => {
-    if (!isNative() || isAndroid() || !overNight) return
-    void import('@capacitor/status-bar').then(({ StatusBar, Style }) => StatusBar.setStyle({ style: Style.Dark })).catch(() => undefined)
-    return () => {
-      void import('@capacitor/status-bar').then(({ StatusBar, Style }) => StatusBar.setStyle({ style: Style.Light })).catch(() => undefined)
-    }
-  }, [overNight])
+  // by night the phone's clock and battery in the paper's colour over the lapis, as the journey's page (Journey.tsx).
+  // Not in the premium design, whose head speaks for itself
+  useClockOver(!TimesPremium && light === 'night' ? 'night' : null)
   // Bells (part E): on the web only when the server answers with a key and this browser can receive push; in the app
   // always (local notifications, reply 0033 §ب3).
   const [bells, setBells] = useState(false)

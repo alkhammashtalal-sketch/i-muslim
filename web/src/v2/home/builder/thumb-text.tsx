@@ -71,7 +71,7 @@ export function useThumbWords(lang: string): { words: Partial<Record<Slot, strin
     const L = lang as Lang
     const tt = TODAY[L] ?? TODAY.en
     const times = line.today ?? dayTimes(where, ymdIn(now, where.timeZone))
-    const { disc: hijri, occasion: occ } = cardHijri(lang, now, offset, eids)
+    const { disc: hijri, occasion: occ, unsaid } = cardHijri(lang, now, offset, eids)
     const s = HOME[L] ?? HOME.en
     const w: Partial<Record<Slot, string>> = {
       lang: shortNativeName(lang),
@@ -84,7 +84,7 @@ export function useThumbWords(lang: string): { words: Partial<Record<Slot, strin
       w.hday = hijri.day
       w.hmonth = `${hijri.month} ${hijri.year.replace(/(\S)هـ$/, '$1 هـ')}`
     }
-    if (occ) w.occ = `✦ ${s.occ.names[occ.occasion.key]} ${occasionWhen(occ.days, s.occ, L)}`
+    if (occ && !unsaid) w.occ = `✦ ${s.occ.names[occ.occasion.key]} ${occasionWhen(occ.days, s.occ, L)}`
     const names = tt.prayers as Record<string, string>
     for (const k of KINDS) w[`arc:${k}`] = `${names[k]} ${clockOf(times[k], lang, where.timeZone)}`
     const state = place && line.today ? prayerState(place, now, line.prefs, line.today) : null

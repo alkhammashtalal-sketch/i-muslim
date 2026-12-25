@@ -37,7 +37,9 @@ export const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', nam
 export type Refused = string[]
 
 /** What a test's own network answers. `cors` false: with no CORS header, as whatever answers in our server's place
- *  (Cloudflare's own error pages carry none). `silent`: taken and never answered. */
+ *  (Cloudflare's own error pages carry none): the web view gives such an answer to no page of another origin, its fetch
+ *  fails. Failed here too, since Playwright writes the header by itself into every answer it stands in for. `silent`: taken
+ *  and never answered. */
 export type NetAnswer = { status?: number; body: string | Buffer; type?: string; cors?: false; silent?: true }
 
 /**
@@ -128,7 +130,8 @@ export async function nativeApp(
     if (online && o.net) {
       const a = o.net(url)
       if (a?.silent) return
-      if (a) return r.fulfill({ status: a.status ?? 200, contentType: a.type ?? 'application/json', headers: a.cors === false ? {} : { 'access-control-allow-origin': '*' }, body: a.body })
+      if (a?.cors === false) return r.abort('failed')
+      if (a) return r.fulfill({ status: a.status ?? 200, contentType: a.type ?? 'application/json', headers: { 'access-control-allow-origin': '*' }, body: a.body })
     }
     if (!online) refused.push(`${url.host}${url.pathname}`)
     return r.abort('internetdisconnected')

@@ -33,6 +33,7 @@ import type { Lang } from '../../../../../shared/api'
 import { WorldSettings } from '../../../anylang/WorldSettings'
 import { worldLang } from '../../../../../shared/world-langs'
 import { isNative } from '../../../native/platform'
+import { OVER, useClockOver } from '../../../native/status-bar'
 import { AlertSettings } from '../../../native/AlertSettings'
 import { AppIconSettings } from '../../../native/AppIconSettings'
 import { FajrAlarmSettings } from '../../../native/FajrAlarmSettings'
@@ -240,6 +241,9 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
   const dress = useSkin()
   const shown = useRef(false)
   const skin = dress === undefined && shown.current ? null : dress
+  // the phone's clock over the painted head, by day too, whatever page is under this one («حبر» speaks for its own,
+  // theme/ink-runtime.ts); only while it is open: once opened it is kept (App.tsx OnceOpened), and closed it is over nothing
+  useClockOver(open && skin === null ? 'night' : null, OVER.layer, light === 'night' ? 'night' : 'paper')
   const ready = skin !== undefined
   // in «حبر» what scrolls is the page's main, under its head; the place is kept as the style changes, the card just pressed
   // still under the finger

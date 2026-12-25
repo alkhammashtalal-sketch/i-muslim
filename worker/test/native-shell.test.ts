@@ -500,7 +500,9 @@ describe('the app identity and the iOS and Android projects (reply 0033 §ب1, �
     expect(bars).toContain(`export const PAPER = '${bg}'`)
     expect(bars).toContain(`export const SKY_TOP = '${tokens.match(/--sky:\s*linear-gradient\(\s*180deg\s*,\s*(#[0-9a-f]{6})/i)![1].toUpperCase()}'`)
     expect(bars).toContain("export const WELCOME_SKY = '#182C57'")
-    expect(read('src/v2/welcome/Welcome.tsx')).toContain("if (isAndroid()) void import('../../native/android/bars')")
+    // the welcome page says its own to the clock's one owner, which tells the bars (clock-1225.test.ts)
+    expect(read('src/v2/welcome/Welcome.tsx')).toContain("useClockOver('night', OVER.welcome)")
+    expect(read('src/native/status-bar.ts')).toContain("if (platform() === 'android') void import('./android/bars').then((b) => b.androidBars({ ground, foot, top, bottom }))")
   })
 
   it('Android back button (reply 0066): a sheet closes first, then the page before; the home page goes to the background', () => {

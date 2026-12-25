@@ -39,7 +39,7 @@ describe('layout fixes found in the languages beyond the first three', () => {
     expect(a).toMatch(/white-space: nowrap;/)
     expect(a).toMatch(/padding: 0 14px;/)
     expect(css).not.toContain('[data-tight]')
-    expect(read('src/v2/nav/bar-fit.ts')).toContain("a.style.setProperty('font-size', `${next}px`)")
+    expect(read('src/v2/nav/bar-fit.ts')).toContain("a.style.setProperty('font-size', inRem(next))")
   })
   it('a meaning and the starter’s stories line break a word longer than the line (Malayalam at «كبير» on 320)', () => {
     expect(rule(read('src/styles/app.css'), '.translation')).toMatch(/overflow-wrap: break-word;/)

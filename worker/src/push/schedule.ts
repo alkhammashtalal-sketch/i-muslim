@@ -37,7 +37,8 @@ export function nextBell(sub: SubPrefs, now: Date): { at: number; kind: Kind } |
   let best: { at: number; kind: Kind } | null = null
   for (const offset of [0, 1]) {
     const day = ymdIn(new Date(now.getTime() + offset * DAY), sub.tz)
-    const t = dayTimes({ lat: sub.cell_lat, lng: sub.cell_lng }, day, opts)
+    // (with its zone: near the date line the civil day is the clock's, prayer.ts askedDate)
+    const t = dayTimes({ lat: sub.cell_lat, lng: sub.cell_lng, timeZone: sub.tz }, day, opts)
     for (const b of BELLS) if (enabled.has(b) && t[b].getTime() > now.getTime() && (!best || t[b].getTime() < best.at)) best = { at: t[b].getTime(), kind: b }
     // The daily portion: «كل يوم بعد العشاء» (board WardAfter) = Isha + 30 minutes; or a fixed local time HH:MM.
     const w = sub.ward === 'after_isha' ? t.isha.getTime() + AFTER_ISHA_MS : sub.ward && /^\d{2}:\d{2}$/.test(sub.ward) ? localInstant(day, sub.ward, sub.tz).getTime() : null

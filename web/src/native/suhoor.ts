@@ -98,10 +98,9 @@ export type SuhoorReason = 'ramadan' | 'monThu' | 'white' | 'intended'
 /** Whether a day's suhoor is Ramadan's, for this alarm alone, and whether the Eid may yet be that day (`doubt`: the alarm's line
  *  then says both, suhoor-strings.ts `doubt`).
  *  Everything else that calls to a fast is silent on a day the Eid may fall on (eid-rule.ts); Ramadan's own suhoor is not.
- *  Shawwal begins by its announcement and by no calendar: «وأفطروا لرؤيته» (HadeethEnc 65492, agreed upon), and when its
- *  beginning is in doubt Ramadan is completed to thirty days and that day is not left unfasted (IslamQA 405523,
- *  islamqa.info/ar/answers/405523). Who leaned on this alarm the whole month is not left asleep on a day of the
- *  obligation because the word has not reached the phone. So where the server announces for the person (`kingdom`):
+ *  Shawwal begins by its announcement and by no calendar: «وأفطروا لرؤيته» (HadeethEnc 65492, agreed upon), so while nobody
+ *  has announced it the day after the twenty-ninth may be Ramadan's thirtieth. Who leaned on this alarm the whole month is
+ *  not left asleep on a day of the obligation because the word has not reached the phone. So where the server announces for the person (`kingdom`):
  *    - the month begins by the Kingdom's calendar too, not by the person's own «±» (the coordinator, 25 December): at −1 nobody
  *      misses the suhoor of its first day, and at +1 nobody is woken for it on the thirtieth of Sha'ban;
  *    - the thirtieth day from the month's first by the Kingdom's calendar rings until an Eid is announced for it, whether the
@@ -109,13 +108,16 @@ export type SuhoorReason = 'ramadan' | 'monThu' | 'white' | 'intended'
  *      here, and with the app closed on the native sides (SuhoorPlanCore.swift, SuhoorRules.java `offByEid`);
  *    - no day after the thirtieth ever rings: that one is the Eid without a doubt;
  *    - the server's word that the month is thirty (Shawwal named, worker/src/hijri-file.ts) leaves no doubt to say.
- *  Elsewhere the person's own calendar, as before, its thirtieth always in doubt here: the Kingdom's word is not theirs. */
-function ramadanFast(day: Ymd, w: DayWord, eids: Eids): { fast: boolean; doubt: boolean } {
+ *  Elsewhere the person's own calendar (`offset`), and its thirtieth in the same way, whether it calls that day «٣٠ رمضان» or
+ *  «١ شوال»: the Kingdom's word is not theirs, so no word of their Eid reaches the phone, and it is always in doubt here.
+ *  (`eids` not given at all: the calendar alone.) */
+function ramadanFast(day: Ymd, w: DayWord, offset: number, eids: Eids | undefined): { fast: boolean; doubt: boolean } {
   const mine = w.h.month === 9
   if (w.announced) return { fast: mine, doubt: false }
-  if (eids.kingdom === undefined) return { fast: mine, doubt: mine && w.h.day === 30 }
-  const n = ramadanDay(day, eids.kingdom)
+  if (!eids) return { fast: mine, doubt: mine && w.h.day === 30 }
+  const n = ramadanDay(day, eids.kingdom ?? offset)
   if (n < 1 || n > 30) return { fast: false, doubt: false }
+  if (eids.kingdom === undefined) return { fast: true, doubt: n === 30 }
   // (before its thirtieth, a day the person's «±» already gives to Shawwal is still Ramadan's)
   const over = w.h.month === 10
   const k = hijriOfDay(day, eids.kingdom)
@@ -134,7 +136,7 @@ function ramadanFast(day: Ymd, w: DayWord, eids: Eids): { fast: boolean; doubt: 
  *  Mondays and Thursdays and meets one, and adds what is made up or vowed. Those are the days the person chose here, so they are not
  *  left asleep on one with nothing said, whether Ramadan is announced or not yet; it rings for nobody else (the coordinator, 25
  *  December). The calendar and the reminders go on calling nobody to them (v2/daily/fasting-model.ts, reminders.ts). */
-export function suhoorReason(day: Ymd, offset: number, prefs: Pick<SuhoorPrefs, 'monThu' | 'white'> & Partial<Pick<SuhoorPrefs, 'on' | 'days'>>, occasions?: OccasionConfig, eids: Eids = NO_EIDS): SuhoorReason | null {
+export function suhoorReason(day: Ymd, offset: number, prefs: Pick<SuhoorPrefs, 'monThu' | 'white'> & Partial<Pick<SuhoorPrefs, 'on' | 'days'>>, occasions?: OccasionConfig, eids?: Eids): SuhoorReason | null {
   const w = dayWord(day, offset, eids)
   if (!w) return null
   const h = w.h
@@ -143,7 +145,7 @@ export function suhoorReason(day: Ymd, offset: number, prefs: Pick<SuhoorPrefs, 
   // (the rule keeps a day that may be the first of Ramadan clear of every call, `maybeRamadan`: a fast of the person's own is none)
   const fasted = (!w.noFast || w.maybeRamadan) && !w.unsure
   if (prefs.on === false) return intended && fasted ? 'intended' : null
-  if (occasionOn('ramadan', occasions) && ramadanFast(day, w, eids).fast) return 'ramadan'
+  if (occasionOn('ramadan', occasions) && ramadanFast(day, w, offset, eids).fast) return 'ramadan'
   if (!prefs.monThu && !prefs.white && !intended) return null
   if (!fasted) return null
   if (prefs.white && h.day >= 13 && h.day <= 15) return 'white'
@@ -205,7 +207,7 @@ function settledEnd(key: string, offset: number, eids: Eids): 'past' | 'told' | 
   if (n > 30) return 'past'
   if (eids.kingdom === undefined) return 'doubt'
   const w = dayWord(day, eids.kingdom, eids)
-  return !w || hijriOfDay(day, eids.kingdom)?.month !== 9 ? null : ramadanFast(day, w, eids).doubt ? 'doubt' : 'told'
+  return !w || hijriOfDay(day, eids.kingdom)?.month !== 9 ? null : ramadanFast(day, w, eids.kingdom, eids).doubt ? 'doubt' : 'told'
 }
 
 export const ymdKey = (d: Ymd) => `${d.y}-${String(d.m).padStart(2, '0')}-${String(d.d).padStart(2, '0')}`
@@ -249,7 +251,7 @@ export function suhoorSlots(i: SuhoorInput): SuhoorSlot[] {
     if (at <= now + SUHOOR_LEAD_MS) continue
     const w = reason === 'ramadan' ? dayWord(day, i.offset, i.eids) : null
     const eve = reason === 'intended' ? eveOf(day, i.offset, i.eids ?? NO_EIDS) : undefined
-    out.push({ day: ymdKey(day), at, fajr, reason, ...(w && ramadanFast(day, w, i.eids ?? NO_EIDS).doubt ? { doubt: true as const } : {}), ...(eve ? { eve } : {}) })
+    out.push({ day: ymdKey(day), at, fajr, reason, ...(w && ramadanFast(day, w, i.offset, i.eids).doubt ? { doubt: true as const } : {}), ...(eve ? { eve } : {}) })
   }
   return out
 }

@@ -4,6 +4,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import type { Lang } from '../../../../../shared/api'
+import { OVER, useClockOver } from '../../../native/status-bar'
 import { bodies, lstDeg, precessor, type LatLng, type SkyTime } from './engine/astro'
 import { clipPath, drawLines, drawMilkyWay, drawMoon, drawStars, type Catalog, type Hit, type View } from './engine/draw'
 import type { SkyBundle } from './engine/load'
@@ -24,6 +25,7 @@ type Props = { data: SkyBundle; deep: Catalog | null; time: SkyTime; place: LatL
 export default function SkyViewer({ data, deep, time, place, lang, offset, onClose }: Props) {
   const t = SKY_TEXT[lang] ?? SKY_TEXT.ar
   const L = LOOKS[SKY_DIRECTION][time]
+  useClockOver(L.ink === 'light' ? 'night' : 'paper', OVER.layer)
   const cv = useRef<HTMLCanvasElement>(null)
   const pad = useRef<HTMLDivElement>(null)
   const inner = useRef<HTMLDivElement>(null)
