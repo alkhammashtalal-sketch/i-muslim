@@ -226,7 +226,7 @@ export function seasonHadithLines(reason: FastReason, lang: string, m2: Method2F
 /** The fasting calendar's evening notice (add-on 0072-add156 §2): with a fasting reminder on, the evening before a day
  *  not fasted that the reminder would have named (a Monday or Thursday, the 13th to the 15th) or before either Eid, a
  *  line in place of the reminder: «غدًا عيد الفطر: لا يُصام» (once announced), «غدًا من أيام التشريق: لا يُصام», «غدًا قبل رمضان بيوم:
- *  لا يُصام إلا لمن وافق صومًا اعتاده», with «بحسب التقويم، والعبرة بإعلان الرؤية» under the Eids and the days before
+ *  لا يُصام إلا لعادة أو قضاء أو نذر», with «بحسب التقويم، والعبرة بإعلان الرؤية» under the Eids and the days before
  *  Ramadan. Its evidence is the calendar's (a tap opens it); no hadith in the notice (the reminders carry the three
  *  approved alone, web/scripts/reminders-dist-check.mjs). Null when tomorrow is not such a day. */
 export function fastNotice(day: Ymd, offset: number, on: Pick<ExtraReminders, 'fastBid' | 'fastMonThu'>, lang: string, eids: Eids = NO_EIDS): { kind: ReminderKind; lines: string[] } | null {

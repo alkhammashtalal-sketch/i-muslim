@@ -2058,7 +2058,7 @@
   "status.recSix": "pohvalno je postiti šest dana ovog mjeseca",
   "status.recMore": "pohvalno je mnogo postiti u ovom mjesecu",
   "status.not": "tog dana se ne posti",
-  "status.notHabit": "tog dana se ne posti, osim onome kome se poklopi s postom koji redovno posti",
+  "status.notHabit": "tog dana se posti samo iz navike, radi naknade ili zavjeta",
   "status.single": "pokuđeno je postiti samo taj dan, osim s danom prije ili poslije njega",
   "names.mon": "ponedjeljak",
   "names.thu": "četvrtak",

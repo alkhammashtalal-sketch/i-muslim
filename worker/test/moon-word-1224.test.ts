@@ -198,7 +198,7 @@ describe('4. the thirtieth of Sha’ban, before Ramadan is announced', () => {
     expect(look(p, '2027-02-07', '2027-02-06').widget).toEqual(['الثلاثون من شعبان: لا يُصام'])
     net.file = file()
     await p.open('2027-02-05', '15:00')
-    expect(look(p, '2027-02-06', '2027-02-05').widget).toEqual(['قبل رمضان بيومين: لا يُصام إلا لمن وافق صومًا اعتاده'])
+    expect(look(p, '2027-02-06', '2027-02-05').widget).toEqual(['قبل رمضان بيومين: لا يُصام إلا لعادة أو قضاء أو نذر'])
   }, LONG)
 })
 
