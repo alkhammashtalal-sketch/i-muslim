@@ -1751,7 +1751,7 @@ const OCC_SCENARIOS: Sc[] = OSES.flatMap((os) => [
   occScenario('O2', os, 'The first day, the announcement a day early: offset 0 → +1 at hour 10 (Ramadan from the Maghrib of 6 Feb)', { t0: riyadh(2027, 2, 5, 20), hours: 72, events: [{ m: at(10), name: 'server offset +1', run: (w) => w.setServer(1) }] }),
   occScenario('O3', os, 'The first day, the announcement a day late: offset 0 → −1 at hour 20 (Ramadan from the Maghrib of 8 Feb)', { t0: riyadh(2027, 2, 6, 20), hours: 72, events: [{ m: at(20), name: 'server offset −1', run: (w) => w.setServer(-1) }] }),
   occScenario('O4', os, 'The last ten: the Maghrib of 27 Feb (the night of the 21st), a reading open across it', { t0: riyadh(2027, 2, 26, 20), hours: 72, setup: readingAcross('2027-02-27') }),
-  occScenario('O5', os, 'The last day (8 Mar), Eid (9 Mar, off: ordinary) and after, a reading open across the last Maghrib', { t0: riyadh(2027, 3, 7, 20), hours: 96, setup: readingAcross('2027-03-08') }),
+  occScenario('O5', os, 'The 29th (8 Mar), the night nobody has said (Ramadan’s look stays), 9 Mar (ordinary) and after, a reading open across the Maghrib', { t0: riyadh(2027, 3, 7, 20), hours: 96, setup: readingAcross('2027-03-08') }),
   // occasions-148 review: the kill switch reaches the native alarms by their own background read, the app never opened
   occScenario('O8', os, 'The kill switch with the app closed: «ramadan» off at 20:30 on 15 Feb, no open after it', {
     t0: riyadh(2027, 2, 15, 20),
@@ -2189,20 +2189,37 @@ function quietAt(w: World, t: number): boolean {
   return false
 }
 
+/** The bells of a civil day (YYYY-MM-DD) at a place, by the person's own way of reckoning them. */
+function bellsOn(w: World, place: NonNullable<ReturnType<World['placeIn']>>, day: string) {
+  const pp = w.page.store.loadPrayerPrefs(place)
+  const [y, m, d] = day.split('-').map(Number)
+  return w.page.prayer.dayTimes(place, { y, m, d }, { method: pp.method, asr: pp.asr, adjust: pp.adjust })
+}
+
 /** What the announced date says at `t` (the oracle, not the engine): after the place's Maghrib the next civil day's Umm
- *  al-Qura date under the server's offset in force; Ramadan while its kill switch is not off, the last ten from its 21st. */
+ *  al-Qura date under the server's offset in force; Ramadan while its kill switch is not off, the last ten from its 21st.
+ *  But on the night after a month's twenty-ninth, to that day's Fajr, nobody has said yet whose night it is: the day just
+ *  ended still says it, till an Eid is announced (the coordinator, 24 December 23:42, and islamic-art-1224.md «الدخول
+ *  والخروج: بإعلان الخادم لا بالحساب»; the engine's rule since 21ba6d3c0. The evening of 8 March 2027 was «ordinary» here
+ *  before it). */
 function truthAt(w: World, t: number): string[] {
   const place = w.placeIn(t)
+  // the number in force over Umm al-Qura alone (the page's own calendar has it in its month already, daily/hijri.ts)
+  const hijriOf = (day: string) => {
+    const [y, m, d] = day.split('-').map(Number)
+    return w.page.hijri.byComputation(() => w.page.hijri.hijriParts(new Date(Date.UTC(y, m - 1, d, 12)), w.globalIn(t), 'UTC'))
+  }
+  const cfg = w.occIn(t)
   let gov = ymdOf(t)
   if (place) {
-    const pp = w.page.store.loadPrayerPrefs(place)
-    const [y, m, d] = gov.split('-').map(Number)
-    if (t >= w.page.prayer.dayTimes(place, { y, m, d }, { method: pp.method, asr: pp.asr, adjust: pp.adjust }).maghrib.getTime()) gov = ymdOf(t + 24 * HOUR)
+    const bells = bellsOn(w, place, gov)
+    let ended: string | null = null
+    if (t >= bells.maghrib.getTime()) [ended, gov] = [gov, ymdOf(t + 24 * HOUR)]
+    else if (t < bells.fajr.getTime()) ended = ymdOf(t - 24 * HOUR)
+    const said = [cfg.eidFitr, cfg.eidAdha].some((x) => x?.on === true && !!(x as { date?: string }).date)
+    if (ended && !said && hijriOf(ended)?.day === 29 && hijriOf(gov)?.day === 1) gov = ended
   }
-  const [y, m, d] = gov.split('-').map(Number)
-  // the number in force over Umm al-Qura alone (the page's own calendar has it in its month already, daily/hijri.ts)
-  const h = w.page.hijri.byComputation(() => w.page.hijri.hijriParts(new Date(Date.UTC(y, m - 1, d, 12)), w.globalIn(t), 'UTC'))
-  const cfg = w.occIn(t)
+  const h = hijriOf(gov)
   const out: string[] = []
   if (h?.month === 9 && cfg.ramadan?.on !== false) {
     out.push('ramadan')
@@ -2285,10 +2302,13 @@ async function perScenario(w: World, r: Result): Promise<Check[]> {
       },
       O5: () => {
         const rd = w.marks.reading
-        const eid = w.occLog.filter((e) => ymdOf(e.t) === '2027-03-09' || e.t > rd.to)
+        const dawn = bellsOn(w, w.placeIn(rd.to)!, '2027-03-09').fajr.getTime()
+        const night = w.occLog.filter((e) => e.t >= rd.to && e.t < dawn)
+        // from the first look of the 9th that may change anything (O1 holds each of them)
+        const day = w.occLog.slice(w.occLog.findIndex((e) => e.t >= dawn && !e.quiet && (e.trigger !== 'resume' || e.atRest)))
         // nobody announced the Eid: the suhoor goes to the thirtieth, in doubt, and no farther (the coordinator, 24 December;
-        // native/suhoor.ts ramadanFast)
-        return { name: 'the suhoor to the thirtieth and none after; ordinary from the reading’s close after the last Maghrib, on Eid and after', pass: !days.some((d) => d >= '2027-03-10') && ring('2027-03-09') && eid.every((e) => e.after.length === 0) && ring('2027-03-08'), detail: `suhoor days ${days.join(', ')}; at the reading's close ${stamp(rd.to)}: ${w.occLog.find((e) => e.t === rd.to)?.after.join(',') || 'none'}` }
+        // native/suhoor.ts ramadanFast); the look stays Ramadan's through the night nobody has said, and is ordinary from its Fajr
+        return { name: 'the suhoor to the thirtieth and none after; Ramadan’s look through the night after the 29th, nobody having said it, and ordinary from the Fajr of 9 March', pass: !days.some((d) => d >= '2027-03-10') && ring('2027-03-09') && ring('2027-03-08') && night.length > 0 && night.every((e) => e.after.join(',') === 'ramadan,lastTen') && day.length > 0 && day[0].t >= dawn && day.every((e) => e.after.length === 0), detail: `suhoor days ${days.join(', ')}; at the reading's close ${stamp(rd.to)}: ${w.occLog.find((e) => e.t === rd.to)?.after.join(',') || 'none'}` }
       },
       O6: () => ({ name: 'Ramadan of 30: suhoor on 9 Mar (the 30th), none on 10 Mar (Eid)', pass: ring('2027-03-09') && !ring('2027-03-10'), detail: `suhoor days ${days.join(', ')}` }),
       O8: () => {
