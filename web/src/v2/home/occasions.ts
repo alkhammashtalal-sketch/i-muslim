@@ -41,6 +41,16 @@ type HDay = { day: number; month: number }
  *  line under the date card, a countdown by the calendar, carries the calendar's line «… والعبرة … بإعلان …» under it. */
 export const SIGHTED: ReadonlySet<OccasionKey> = new Set<OccasionKey>(['ramadan', 'eid_fitr', 'arafah', 'eid_adha'])
 
+/** Whether an occasion's count goes by the calendar alone while the announcement decides its day, near enough for a day to matter: Ramadan
+ *  and Arafah the day before and on the day; an Eid not announced to the person, whose count stops two days before it, on its last two.
+ *  The line that says so then stands under it (daily/court-line.ts). An Eid announced is the announcement itself. */
+export function byCalendar(occ: { occasion: { key: OccasionKey }; days: number } | null, eids: Eids = NO_EIDS): boolean {
+  if (!occ || !SIGHTED.has(occ.occasion.key)) return false
+  if (occ.occasion.key === 'eid_fitr') return !eids.fitr && occ.days <= 3
+  if (occ.occasion.key === 'eid_adha') return !eids.adha && occ.days <= 3
+  return occ.days <= 1
+}
+
 /** Whether the home's band already names this very occasion: an Eid on its own day (`eid`, what the band shows). Its line is not
  *  said again under the prayers' table. By night, when the band is the next prayer's, the line stands; and in Ramadan, whose band
  *  is the countdown, it names the occasion after. */

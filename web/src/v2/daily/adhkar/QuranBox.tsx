@@ -10,6 +10,7 @@ import { AyahEnd } from '../../../quran/AyahEnd'
 import { AyahNumber } from '../../../quran/AyahNumber'
 import type { WordStart } from '../../../quran/AyahSheet'
 import { getSura } from '../../../quran/api'
+import { withoutMarks } from '../../../quran/footnote-marks'
 import { arabicDigits, fmt, numFmt } from '../../../quran/format'
 import { useLongPress, wordAtPoint } from '../../../quran/longpress'
 import { useSuras } from '../../reading/useSuraNames'
@@ -204,7 +205,7 @@ function AyatSay({ id, ranges }: { id: string; ranges: QuranRange[] }) {
           )}
           {r.meaning && (
             <p className="txt" lang={r.mlang} dir={contentDir(r.mlang)} data-testid="dhikr-meaning">
-              {r.meaning}
+              {withoutMarks(r.meaning)}
             </p>
           )}
         </div>

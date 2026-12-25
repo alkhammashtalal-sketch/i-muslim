@@ -110,6 +110,14 @@ const mayBe = (h: HijriDay, off: readonly number[]) => (h.month === 10 && h.day 
 /** Whether a day may be the first of Ramadan, no word of the month having come. */
 const mayBegin = (h: Dated, eids: Eids) => h.month === 8 && h.day === 30 && !(h.year !== undefined && eids.kingdom !== undefined && eids.named?.includes(monthNumber(h.year, 9)))
 
+/** Whether a day is the first of Ramadan by the calendar alone, as far as this phone knows: the server names the month on the evening it is
+ *  announced (docs/OCCASIONS-SERVER-FILE.md), and neither that name nor a read since the month's first midnight in Riyadh is here. Until
+ *  then nothing of the app turns to Ramadan for its first night (engine.ts `awaited`); its first day does, by the calendar. */
+export function ramadanAwaited(day: Ymd, offset: number, eids: Eids): boolean {
+  const h = raw(day, offset)
+  return h?.month === 9 && h.day === 1 && !told(day, h, eids)
+}
+
 /** The rule, from the calendar's date of a day (`h`, after the offsets). `read`: the civil day its words are read on (by
  *  default the day itself, the strictest: a widget's day, an entry of the phone's calendar). */
 export function dayWordOf(day: Ymd, h: HijriDay | null, eids: Eids = NO_EIDS, read: Ymd = day): DayWord | null {

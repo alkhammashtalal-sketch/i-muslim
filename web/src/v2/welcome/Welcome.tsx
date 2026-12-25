@@ -26,7 +26,7 @@
 // screen's top edge (./flower.ts): under an island, a notch or a punch hole the lantern's chain hangs from it with a gold
 // cap, edge to edge; elsewhere the rosette painting, the status bar hidden on this page. The cloud in the medallion's
 // cream with «مسلم»'s ink. The buttons, the marks, «مسلم» and the cloud's places as in the premium welcome.
-import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from 'react'
+import { lazy, Suspense, useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from 'react'
 import { useI18n } from '../../i18n'
 import type { Lang } from '../../../../shared/api'
 import { launchReady } from '../../native/launch'
@@ -42,6 +42,7 @@ import { drawnInkY } from './ink'
 import { CAP, CHAIN, CHAIN_SIDE, CHAIN_X, CREAM_SRC, EDGE_SRC, ROSETTE_SRC, SHADE, SKY_SRC, capPath, centreHole, chainClip, cutoutOf, flowerTop, frameOf, notchOf, notchSkyOf, skyOf, type Cutout, type FlowerTop } from './flower'
 import { IslandFrame, SkyPatch } from './island-frame'
 import { AyahCloud, creamDrawn } from './AyahCloud'
+import { useOccasionArt } from '../occasions-art/look'
 import { AYAH_END } from './cloud'
 import { arabicDigits, fmt, numFmt } from '../../quran/format'
 import './welcome.css'
@@ -97,6 +98,9 @@ const PREMIUM = WELCOME_DESIGN === 'premium'
 const FLOWER = WELCOME_DESIGN === 'flower'
 /** The welcomes with the gilded cloud of the ayah (premium, and the flower arch after it). */
 const CLOUDED = PREMIUM || FLOWER
+/** «المناسبات» on this page (islamic-art-1224.md, approved 24 December 12:03): two lanterns under the cloud and the crescent lit in
+ *  Ramadan, two stars and the sun on an Eid announced; the page itself as it is. Nothing without the switch, read lazily with it. */
+const WelcomeOccasion = import.meta.env.VITE_OCC_LANTERNS === 'on' && CLOUDED ? lazy(() => import('../occasions-art/WelcomeOccasion')) : null
 /** In a browser, ?wltop=chain|rosette chooses the flower arch's top (the launch image and the tests); never in the app. */
 const askedTop = () => (isNative() ? null : new URLSearchParams(window.location.search).get('wltop'))
 const DISC = DESIGN.disc
@@ -151,6 +155,8 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
   const ref = ringRef(lang, t)
   const label = CLOUDED ? cloudLabel(lang, t) : ref
   const start = useRef<HTMLButtonElement>(null)
+  const occasion = import.meta.env.VITE_OCC_LANTERNS === 'on' ? useOccasionArt() : null // eslint-disable-line react-hooks/rules-of-hooks
+  const scene = useRef<HTMLDivElement>(null)
   const [box, setBox] = useState(() => artBox(window.innerWidth, window.innerHeight, NO_INSETS, FLOWER))
   // The screen and its top inset, for the edge-to-edge page and the island's rim (add257 §3, §4).
   const [screen, setScreen] = useState({ w: window.innerWidth, h: window.innerHeight, top: 0 })
@@ -446,10 +452,16 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
       <div className="wl-safe" ref={safe} aria-hidden="true" />
       {/* only where the painting leaves room beside it: never under the painting while a slow phone decodes it */}
       {FLOWER && box.left >= 0.5 && <div className="wl-edge" aria-hidden="true" data-testid="welcome-flower-edge" style={{ ...S_EDGE, top: box.top, height: box.height }} />}
-      <div className="wl-art" dir="ltr" style={{ left: box.left, top: box.top, width: box.width, height: box.height, ['--u' as string]: `${u}px` }}>
+      {FLOWER && paintSrc && screen.h - box.top - box.height >= 0.5 && <FlowerFoot src={paintSrc} box={box} h={screen.h - box.top - box.height} />}
+      <div className="wl-art" ref={scene} dir="ltr" style={{ left: box.left, top: box.top, width: box.width, height: box.height, ['--u' as string]: `${u}px` }}>
         {paintSrc && <img className="wl-paint" ref={paint} src={paintSrc} alt="" aria-hidden="true" decoding="sync" draggable={false} />}
         {sky && <SkyPatch sky={sky} box={box} />}
         {FLOWER && top === 'chain' && <FlowerChain clip={chainClip(cut, box.top, box.height)} side={sky ? CHAIN_SIDE : 0} />}
+        {import.meta.env.VITE_OCC_LANTERNS === 'on' && WelcomeOccasion && occasion && (
+          <Suspense fallback={null}>
+            <WelcomeOccasion art={occasion} scene={scene} u={u} />
+          </Suspense>
+        )}
         {!brief && (
         <button
           type="button"
@@ -494,6 +506,21 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
       </div>
       {island && !FLOWER && <IslandOrnament island={island} w={screen.w} h={screen.h} />}
       {frame ? <IslandFrame frame={frame} w={screen.w} h={screen.h} /> : cut?.rect && <FlowerCap cut={cut} x={box.left + (CHAIN_X / 1320) * box.width} w={screen.w} h={screen.h} />}
+    </div>
+  )
+}
+
+/** Under the flower arch, on a screen taller than it (most Android phones, 20:9: some 20 points, and the navigation bar's inset): its
+ *  meadow goes on to the screen's foot, the painting's own last rows turned over, and the edge strip's beside it. It ended there in a
+ *  straight line over the page's lapis (CLAUDE.md §8 «حتى لا يتكرر» 4). The same picture, so nothing more is read or decoded. */
+function FlowerFoot({ src, box, h }: { src: string; box: { left: number; top: number; width: number; height: number }; h: number }) {
+  const over: CSSProperties = { position: 'absolute', top: 0, height: box.height, transform: 'scaleY(-1)' }
+  return (
+    <div className="wl-foot" aria-hidden="true" data-testid="welcome-flower-foot" style={{ position: 'absolute', left: 0, right: 0, top: box.top + box.height, height: h, overflow: 'hidden', pointerEvents: 'none' }}>
+      {box.left >= 0.5 && <div style={{ ...S_EDGE, ...over }} />}
+      <img src={src} alt="" draggable={false} style={{ ...over, left: box.left, width: box.width, maxWidth: 'none' }} />
+      {/* and into the meadow's own green (its last rows' mean) before the first tuft of grass turned over is seen */}
+      <div style={{ position: 'absolute', inset: 0, backgroundImage: 'linear-gradient(180deg, rgba(69, 84, 48, 0) 0, rgba(69, 84, 48, 0.92) 18px, rgb(69, 84, 48) 34px)' }} />
     </div>
   )
 }

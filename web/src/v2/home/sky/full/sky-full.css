@@ -514,7 +514,9 @@
   font-size: 2.125rem;
 }
 /* the occasion named once: in the sky's pill, not again under the ask card (decision 265 (أ) §5) */
-:root[data-look-occ] .dc-occasion {
+:root[data-look-occ] .dc-occasion,
+/* and the line under it with it, but in the days it matters (home/occasions.ts byCalendar) */
+:root[data-look-occ] .dc-occ-note:not([data-near]) {
   display: none;
 }
 /* the header's wordmark over a dark or a light sky */

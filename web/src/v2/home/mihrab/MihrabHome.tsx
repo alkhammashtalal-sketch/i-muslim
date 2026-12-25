@@ -21,7 +21,7 @@ import { prayerState } from '../../daily/prayer-state'
 import { nowShortText } from '../../daily/prayer-now-text'
 import { useEids } from '../../../occasions/eid-store'
 import { countSepOf } from '../../../i18n/digits'
-import { cardHijri, occasionWhen, saidInBand, SIGHTED } from '../occasions'
+import { byCalendar, cardHijri, occasionWhen, saidInBand } from '../occasions'
 import { HOME } from '../strings'
 import { hadithPath, navigate } from '../../../quran/route'
 import { skyWeatherOf, weatherNow, type WeatherNow } from '../sky/weather'
@@ -706,9 +706,9 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
           {s.occ.names[occ.occasion.key]} {occasionWhen(occ.days, s.occ, lang)}
         </span>
       </a>
-      {/* the day before Ramadan or Arafah by the calendar, and its first: that the announcement decides, as on the day's card
-          (DayCard.tsx). An Eid's line is the announcement itself. */}
-      {occ.days <= 1 && SIGHTED.has(occ.occasion.key) && !occ.occasion.key.startsWith('eid_') && (
+      {/* the day before Ramadan or Arafah by the calendar, and its first, and the last days of the count to an Eid nobody has announced:
+          that the announcement decides, as on the day's card (DayCard.tsx). An Eid announced is the announcement itself. */}
+      {byCalendar(occ, eids) && (
         <p className="mh-occ-note" data-testid="mihrab-sighting">
           {courtLine(lang)}
         </p>

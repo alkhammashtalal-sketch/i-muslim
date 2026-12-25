@@ -90,7 +90,9 @@
 }
 :root[data-home-look='mihrab'] .day-date,
 :root[data-home-look='mihrab'] .dd-under,
-:root[data-home-look='mihrab'] .dc-occasion {
+:root[data-home-look='mihrab'] .dc-occasion,
+/* with its count, which this home says in its hero, the line under it as well (MihrabHome.tsx) */
+:root[data-home-look='mihrab'] .dc-occ-note {
   display: none;
 }
 

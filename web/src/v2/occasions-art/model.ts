@@ -11,12 +11,13 @@ export type ArtKey = 'lamp2' | 'lamp3' | 'fitr1' | 'fitr2' | 'adha1' | 'adha2'
 export type OccasionArt = { set: ArtSet; lastTen: boolean }
 
 /** The set the occasions shown now give, or null (no occasion with an identity, or «مظهر المناسبات» off). The other
- *  seasons (the ten of Dhul-Hijjah, Arafah, the Tashreeq days, Ashura) have no ornament: content and reminders only. */
-export function artOf(keys: readonly OccasionKey[], look: boolean): OccasionArt | null {
+ *  seasons (the ten of Dhul-Hijjah, Arafah, the Tashreeq days, Ashura) have no ornament: content and reminders only.
+ *  `lingers`: the thirtieth nobody has called yet (occasion-store.ts ramadanLingers), whose lanterns still hang. */
+export function artOf(keys: readonly OccasionKey[], look: boolean, lingers = false): OccasionArt | null {
   if (!look) return null
   if (keys.includes('eidFitr')) return { set: 'eidFitr', lastTen: false }
   if (keys.includes('eidAdha')) return { set: 'eidAdha', lastTen: false }
-  if (keys.includes('ramadan')) return { set: 'ramadan', lastTen: keys.includes('lastTen') }
+  if (keys.includes('ramadan') || lingers) return { set: 'ramadan', lastTen: lingers || keys.includes('lastTen') }
   return null
 }
 

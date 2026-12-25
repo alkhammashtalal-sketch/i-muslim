@@ -182,6 +182,54 @@
   }
 }
 
+/* ---- on the welcome page (WelcomeOccasion.tsx): laid out at 440 and scaled with the painting, under the ayah's cloud; seen, and its lights
+ * begun, once the page is drawn (welcome.css .wl-drawn), so the launch screen goes to the page it is */
+.wl-occ {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform-origin: 0 0;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 200ms ease-out;
+}
+.wl-drawn .wl-occ {
+  opacity: 1;
+}
+.wl:not(.wl-drawn) .wl-occ * {
+  animation-play-state: paused;
+}
+/* a star is wider than a lantern, and its light by its width: here it stays round the star, off the roses beside it */
+.wl-occ[data-set^='eid'] .oa-glow {
+  transform: scale(0.58);
+}
+.oa-lit {
+  position: absolute;
+  display: block;
+  max-width: none;
+  animation: oa-dawn 0.9s 0.1s ease-out backwards;
+}
+.oa-lit.is-coming {
+  visibility: hidden;
+  animation-play-state: paused;
+}
+@keyframes oa-dawn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wl-occ {
+    transition: none;
+  }
+  .oa-lit {
+    animation: none;
+  }
+}
+
 /* ---- in the premium pages' painted head, beside an Eid's title (PremiumStars.tsx): the chain comes out of the sky, and the stars
  * go with the painting as the head shrinks by the scroll */
 .ph > .oa {
