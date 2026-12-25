@@ -127,7 +127,8 @@ test('in Ramadan (3 Ramadan, 10 February 2027, 10:00): the day, the countdown to
   await expect(c).toContainText('٧ ساعات و٤٤ دقيقة')
   const today = page.locator('[data-testid=ramadan-table] tbody tr[aria-current=date]')
   await expect(today).toHaveCount(1)
-  await expect(today.locator('th')).toHaveText('٣')
+  // its number; where the table is wider than the phone the date stands under it (daily/ramadan/narrow.ts)
+  expect(await today.locator('th').evaluate((e) => e.firstChild?.textContent)).toBe('٣')
   // No Lock Screen button in the browser.
   await expect(page.locator('[data-testid=ramadan-lock]')).toHaveCount(0)
 })

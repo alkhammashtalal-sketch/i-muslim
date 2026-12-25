@@ -291,7 +291,8 @@
 .rmh-seg {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 4px;
+  /* eight points between two things that are pressed (CLAUDE.md §8) */
+  gap: 8px;
   margin: 12px 0 6px;
   padding: 3px;
   border: 1px solid var(--rmh-hair);
