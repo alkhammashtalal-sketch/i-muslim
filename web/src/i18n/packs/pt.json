@@ -2090,7 +2090,7 @@
   "before": "Antes do adhan do Fajr",
   "next": "Toca {day} às {time}; o adhan do Fajr é às {fajr}.",
   "other": "Outros dias de jejum",
-  "otherNote": "Não toca nos dias que o calendário marca como sem jejum.",
+  "otherNote": "Não toca nos dois Eids nem nos dias de Tashriq.",
   "monThu": "Segunda e quinta-feira",
   "snoozeNote": "O adiamento é de dez minutos, nunca além do adhan do Fajr.",
   "gentle": "Um som suave",

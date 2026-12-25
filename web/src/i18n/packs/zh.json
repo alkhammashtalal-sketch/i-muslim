@@ -1896,7 +1896,7 @@
   "before": "晨礼宣礼前",
   "next": "{day}{time}响铃；晨礼宣礼为{fajr}。",
   "other": "其他斋戒日",
-  "otherNote": "日历标为不封斋的日子不响铃。",
+  "otherNote": "开斋节、宰牲节和晒肉日不响铃。",
   "monThu": "星期一和星期四",
   "snoozeNote": "稍后提醒为十分钟，绝不超过晨礼宣礼。",
   "gentle": "柔和的声音",

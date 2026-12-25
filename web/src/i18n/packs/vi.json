@@ -2032,7 +2032,7 @@
   "before": "Trước adhan Fajr",
   "next": "Đổ chuông {day} lúc {time}; adhan Fajr lúc {fajr}.",
   "other": "Các ngày nhịn chay khác",
-  "otherNote": "Không đổ chuông vào những ngày lịch đánh dấu là không nhịn chay.",
+  "otherNote": "Không đổ chuông vào hai ngày Eid và những ngày Tashriq.",
   "monThu": "Thứ Hai và thứ Năm",
   "snoozeNote": "Báo lại sau mười phút, không bao giờ quá adhan Fajr.",
   "gentle": "Âm thanh dịu nhẹ",

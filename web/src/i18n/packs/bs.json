@@ -1964,7 +1964,7 @@
   "before": "Prije sabah-ezana",
   "next": "Zvoni {day} u {time}; sabah-ezan je u {fajr}.",
   "other": "Drugi dani posta",
-  "otherNote": "Ne zvoni u danima koje kalendar označava kao dane bez posta.",
+  "otherNote": "Ne zvoni na dva bajrama ni u dane tešrika.",
   "monThu": "Ponedjeljak i četvrtak",
   "snoozeNote": "Odgoda je deset minuta i nikada ne prelazi sabah-ezan.",
   "gentle": "Blag zvuk",

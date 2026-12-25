@@ -2049,7 +2049,7 @@
   "before": "Vor dem Fadschr-Adhan",
   "next": "Klingelt {day} um {time}; der Fadschr-Adhan ist um {fajr}.",
   "other": "Andere Fastentage",
-  "otherNote": "Er klingelt nicht an Tagen, die der Kalender als Tage ohne Fasten kennzeichnet.",
+  "otherNote": "Er klingelt weder an den beiden Festen noch an den Taschriq-Tagen.",
   "monThu": "Montag und Donnerstag",
   "snoozeNote": "Das Schlummern dauert zehn Minuten und reicht nie über den Fadschr-Adhan hinaus.",
   "gentle": "Ein sanfter Ton",

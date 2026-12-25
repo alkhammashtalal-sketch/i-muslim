@@ -2081,7 +2081,7 @@
   "before": "Prima dell’adhan del Fajr",
   "next": "Suona {day} alle {time}; l’adhan del Fajr è alle {fajr}.",
   "other": "Altri giorni di digiuno",
-  "otherNote": "Non suona nei giorni che il calendario segna come non di digiuno.",
+  "otherNote": "Non suona nei due Eid né nei giorni del Tashriq.",
   "monThu": "Lunedì e giovedì",
   "snoozeNote": "Il rinvio è di dieci minuti, mai oltre l’adhan del Fajr.",
   "gentle": "Un suono delicato",

@@ -1943,7 +1943,7 @@
   "before": "Sübh azanından əvvəl",
   "next": "{day} saat {time} çalacaq; sübh azanı saat {fajr}.",
   "other": "Digər oruc günləri",
-  "otherNote": "Təqvimin oruc tutulmayan gün kimi göstərdiyi günlərdə çalmır.",
+  "otherNote": "İki bayramda və təşriq günlərində çalmır.",
   "monThu": "Bazar ertəsi və cümə axşamı",
   "snoozeNote": "Təxirə salma on dəqiqədir və heç vaxt sübh azanını keçmir.",
   "gentle": "Sakit səs",
