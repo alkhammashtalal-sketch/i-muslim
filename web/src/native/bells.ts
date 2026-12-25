@@ -6,7 +6,8 @@
 // iOS keeps at most 64 pending notifications per app (it silently drops the rest), so the plan is the next 64 at most:
 // with all six bells and the reminder that is nine days, with one bell two months (PLAN_DAYS caps it). The morning and
 // evening adhkar reminders (add-on 0072-add18 §2) and the optional reminders (add-on 0072-add30 §5, reminders.ts) share
-// the same 64. The prayers come first: every bell of PRAYER_FLOOR_DAYS days ahead, then the nearest of everything else.
+// the same 64. The prayers come first: the five of PRAYER_FLOOR_DAYS days ahead, then the adhkar and the sunrise's bell of
+// LINKED_FLOOR_DAYS days, then the nearest of everything else.
 // The app plans again at every launch and every return to the foreground (web/src/native/NativeDevice.tsx), so the
 // window keeps moving while the app is used. This file is pure (no Capacitor): worker/test/native-device.test.ts.
 import { dayTimes, type AsrSchool, type LatLng, type Method, type PrayerOptions, type Ymd, ymdIn } from '../daily/prayer'
@@ -71,13 +72,21 @@ export const adhkarMinutes = (n: unknown, fallback = 15) => (ADHKAR_MINUTES as r
 
 /** iOS: «an app can have only the last 64 scheduled local notifications» (UNUserNotificationCenter). */
 export const IOS_PENDING_LIMIT = 64
-/** Every prayer bell of this many days ahead is in the plan, whatever else is on; the rest of the 64 goes to the nearest
- *  of the others. It was the nearest 64 of everything: with every reminder on, up to twenty a day, a phone not opened for
- *  four days lost its adhan with them (the fake clock's scenario 3, note N3; DELIVERY-1.4 row 1.18). Up to nine alerts a
- *  day the two rules choose the same 64. */
+/** The five prayers of this many days ahead are in the plan, whatever else is on (add-on 0072-add280 §4: «الصلاة أولًا
+ *  دائمًا»); then LINKED_FLOOR_DAYS days of what is linked to the legal time; the rest of the 64 goes to the nearest of the
+ *  others. It was the nearest 64 of everything: with every reminder on, up to twenty a day, a phone not opened for four
+ *  days lost its adhan with them (the fake clock's scenario 3, note N3; DELIVERY-1.4 row 1.18). Up to nine alerts a day the
+ *  two rules choose the same 64. */
 export const PRAYER_FLOOR_DAYS = 7
+/** Then what is linked to the legal time («ثم الأذكار المرتبطة، ثم تذكيرات الأهداف»): the morning and the evening adhkar,
+ *  and the sunrise's bell, which is no prayer. As many days as the goals are planned for (goal-budget.ts GOAL_DAYS): all
+ *  seven would leave everything else half a day. */
+export const LINKED_FLOOR_DAYS = 3
 const PRAYER_BELLS: ReadonlySet<string> = new Set(['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'] satisfies BellKind[])
 export const isBell = (kind: string) => PRAYER_BELLS.has(kind)
+/** One of the five prayers' own bells. */
+export const isFive = (kind: string) => isBell(kind) && kind !== 'sunrise'
+export const isLinked = (kind: string) => kind === 'adhkarMorning' || kind === 'adhkarEvening' || kind === 'sunrise'
 /** However few alerts are on, plan no further than this many days ahead. */
 export const PLAN_DAYS = 60
 /** The reminder after Isha (board WardAfter, reply 0031-add16 §7): the same 30 minutes as the Worker. */
@@ -142,8 +151,8 @@ export function occasionWords(lang: string, id: keyof (typeof OCCASION_TEXT)['ar
   return { name: TODAY[L].events[calendar], line: OCCASION_TEXT[L].line[id] }
 }
 
-/** The next alerts after `now`, at most `limit` (64): the prayers of PRAYER_FLOOR_DAYS days, then the nearest of the
- *  rest; in time order. */
+/** The next alerts after `now`, at most `limit` (64): the prayers of PRAYER_FLOOR_DAYS days, then what is linked to the
+ *  legal time of LINKED_FLOOR_DAYS days, then the nearest of the rest; in time order. */
 export function planAlerts(input: PlanInput): PlannedAlert[] {
   const limit = Math.max(0, Math.min(input.limit ?? IOS_PENDING_LIMIT, IOS_PENDING_LIMIT))
   const days = Math.max(1, Math.min(input.days ?? PLAN_DAYS, PLAN_DAYS))
@@ -166,6 +175,9 @@ export function planAlerts(input: PlanInput): PlannedAlert[] {
   if ((!on.size && !ex && !occ && !story) || !limit) return []
   const now = input.now.getTime()
   const out: PlannedAlert[] = []
+  // The days to plan before the limit may end it: the ranks' own (the cut below) and one more, since a prayer of the civil
+  // day after them still comes within them where the phone's clock is not the place's (a traveller's, left on home's time).
+  const floor = 1 + (input.bells.some(isFive) ? PRAYER_FLOOR_DAYS : [...on].some(isLinked) ? LINKED_FLOOR_DAYS : -1)
   // From yesterday (an Isha + 30 minutes may fall after midnight) until the limit is passed by whole days.
   const today = ymdIn(input.now, input.place.timeZone)
   for (let k = -1; k < days; k++) {
@@ -232,13 +244,13 @@ export function planAlerts(input: PlanInput): PlannedAlert[] {
       }
     }
     // Every alert of a later day comes after all of this one's (a day is a day later), so once the limit is reached
-    // with a whole day planned, and the prayers' own days are, nothing later can enter the plan.
-    if (out.length >= limit && (k >= PRAYER_FLOOR_DAYS || !input.bells.some(isBell))) break
+    // with a whole day planned, and the ranks' own days are, nothing later can enter the plan.
+    if (out.length >= limit && k >= floor) break
   }
   const byTime = (a: PlannedAlert, b: PlannedAlert) => a.at - b.at
   out.sort(byTime)
   if (out.length <= limit) return out
-  const own = (a: PlannedAlert) => isBell(a.kind) && a.at <= now + PRAYER_FLOOR_DAYS * DAY_MS
-  const prayers = out.filter(own).slice(0, limit)
-  return [...prayers, ...out.filter((a) => !own(a)).slice(0, limit - prayers.length)].sort(byTime)
+  const within = (a: PlannedAlert, d: number) => a.at <= now + d * DAY_MS
+  const rank = (a: PlannedAlert) => (isFive(a.kind) && within(a, PRAYER_FLOOR_DAYS) ? 0 : isLinked(a.kind) && within(a, LINKED_FLOOR_DAYS) ? 1 : 2)
+  return [0, 1, 2].flatMap((r) => out.filter((a) => rank(a) === r)).slice(0, limit).sort(byTime)
 }

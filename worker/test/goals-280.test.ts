@@ -226,9 +226,7 @@ describe('one budget with the prayers (64 on the iPhone)', () => {
         const floor = NOW.getTime() + PRAYER_FLOOR_DAYS * DAY
         for (const p of base.filter((a) => isBell(a.kind) && a.at <= floor)) expect(kept.has(p.id), `${p.kind} ${new Date(p.at).toISOString()}`).toBe(true)
         // the settings' adhkar of the same days come before the goals too
-        for (const p of base.filter((a) => (a.kind === 'adhkarMorning' || a.kind === 'adhkarEvening') && a.at <= floor)) {
-          if (b.alerts.length < IOS_PENDING_LIMIT || b.goals.length === 0) expect(kept.has(p.id)).toBe(true)
-        }
+        for (const p of base.filter((a) => (a.kind === 'adhkarMorning' || a.kind === 'adhkarEvening') && a.at <= floor)) expect(kept.has(p.id), `${p.kind} ${new Date(p.at).toISOString()}`).toBe(true)
         for (const g of b.goals) expect(g.at).toBeLessThanOrEqual(NOW.getTime() + GOAL_DAYS * DAY)
         // the room after what comes first (the week's bells and linked adhkar) goes to the goals and the settings' other
         // alerts of the goals' days together, the nearest first whichever it is: neither ever pushes the other out whole

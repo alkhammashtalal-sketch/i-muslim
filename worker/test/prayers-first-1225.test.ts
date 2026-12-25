@@ -1,13 +1,15 @@
 // prayers-first-1225 (DELIVERY-1.4 row 1.18; the fake clock's scenario 3, note N3): the 64 alerts iOS keeps are chosen
-// with the prayers of the next seven days first, then the nearest of everything else (web/src/native/bells.ts planAlerts).
+// with the prayers of the next seven days first, then three days of what is linked to the legal time (the two adhkar and the
+// sunrise's bell; add-on 0072-add280 §4: «ثم الأذكار المرتبطة»), then the nearest of everything else (web/src/native/bells.ts
+// planAlerts).
 // Before, they were the nearest 64 of everything: with every reminder on (up to twenty a day) the adhan was planned for
 // little more than three days, so a phone not opened for four lost its adhan with the reminders.
 import { describe, expect, it, vi } from 'vitest'
 
 vi.stubGlobal('localStorage', { getItem: () => null, setItem: () => undefined, removeItem: () => undefined })
 
-const { planAlerts, isBell, IOS_PENDING_LIMIT, PRAYER_FLOOR_DAYS } = await import('../../web/src/native/bells')
-const { budgetPlan } = await import('../../web/src/native/goal-budget')
+const { planAlerts, isBell, isFive, isLinked, IOS_PENDING_LIMIT, LINKED_FLOOR_DAYS, PRAYER_FLOOR_DAYS } = await import('../../web/src/native/bells')
+const { budgetPlan, GOAL_DAYS } = await import('../../web/src/native/goal-budget')
 const { dayTimes, ymdIn } = await import('../../web/src/daily/prayer')
 const { addDays } = await import('../../web/src/native/add-days')
 type Input = Parameters<typeof planAlerts>[0]
@@ -48,23 +50,37 @@ function nearest(i: Input, n = IOS_PENDING_LIMIT): Alert[] {
   ]
   return parts.flatMap((p) => planAlerts(p)).sort((a, b) => a.at - b.at || a.id - b.id).slice(0, n)
 }
-/** Every bell of the seven days, from the prayer engine itself. */
-function week(i: Input): string[] {
+/** What must be there of the days of one rank, from the prayer engine itself: `at` gives a day's own. */
+function engine(i: Input, days: number, at: (t: Record<string, Date>) => [string, number][]): string[] {
   const now = i.now.getTime()
   const out: string[] = []
-  for (let k = -1; k <= PRAYER_FLOOR_DAYS + 1; k++) {
+  for (let k = -1; k <= days + 1; k++) {
     const t = dayTimes(i.place, addDays(ymdIn(i.now, i.place.timeZone), k), { method: i.method, asr: i.asr }) as unknown as Record<string, Date>
-    for (const b of i.bells) if (t[b].getTime() > now && t[b].getTime() <= now + PRAYER_FLOOR_DAYS * DAY) out.push(`${b} ${t[b].getTime()}`)
+    for (const [kind, x] of at(t)) if (x > now && x <= now + days * DAY) out.push(`${kind} ${x}`)
   }
   return out.sort()
 }
-const bellsOf = (p: readonly Alert[], i: Input) => p.filter((a) => isBell(a.kind) && a.at <= i.now.getTime() + PRAYER_FLOOR_DAYS * DAY).map((a) => `${a.kind} ${a.at}`).sort()
+/** Every prayer of the seven days. */
+const week = (i: Input) => engine(i, PRAYER_FLOOR_DAYS, (t) => i.bells.filter(isFive).map((b) => [b, t[b].getTime()]))
+/** The adhkar and the sunrise's bell of the three days. */
+const linkedDays = (i: Input) =>
+  engine(i, LINKED_FLOOR_DAYS, (t) => [...(i.bells.includes('sunrise') ? [['sunrise', t.sunrise.getTime()] as [string, number]] : []), ['adhkarMorning', t.sunrise.getTime() + 15 * 60_000], ['adhkarEvening', t.asr.getTime() + 15 * 60_000]])
+const ofRank = (p: readonly Alert[], i: Input, kind: (k: string) => boolean, days: number) => p.filter((a) => kind(a.kind) && a.at <= i.now.getTime() + days * DAY).map((a) => `${a.kind} ${a.at}`).sort()
+const bellsOf = (p: readonly Alert[], i: Input) => ofRank(p, i, isFive, PRAYER_FLOOR_DAYS)
+const linkedOf = (p: readonly Alert[], i: Input) => ofRank(p, i, isLinked, LINKED_FLOOR_DAYS)
 const ids = (p: readonly { id: number }[]) => p.map((a) => a.id)
 
 const cases = (Object.keys(CITIES) as (keyof typeof CITIES)[]).flatMap((c) => MOMENTS.map((m) => [c, m] as const))
 
 describe('the prayers of seven days first', () => {
-  it.each(cases)('%s, %s: every reminder on, every bell of the seven days is in the 64; the rest is the nearest of the others', (city, now) => {
+  it('the five of seven days; what is linked to the legal time for as many days as the goals', () => {
+    expect(PRAYER_FLOOR_DAYS).toBe(7)
+    expect(LINKED_FLOOR_DAYS).toBe(GOAL_DAYS)
+    expect(SIX.filter(isFive)).toEqual(FIVE)
+    expect(['sunrise', 'adhkarMorning', 'adhkarEvening', 'iqFajr', 'ward', 'fajr'].filter(isLinked)).toEqual(['sunrise', 'adhkarMorning', 'adhkarEvening'])
+  })
+
+  it.each(cases)('%s, %s: every reminder on, every prayer of the seven days is in the 64, then the adhkar and the sunrise of three; the rest is the nearest of the others', (city, now) => {
     for (const bells of [FIVE, SIX]) {
       const i = input(city, now, bells, REST)
       const p = planAlerts(i)
@@ -72,15 +88,31 @@ describe('the prayers of seven days first', () => {
       expect(new Set(ids(p)).size).toBe(p.length)
       for (let k = 1; k < p.length; k++) expect(p[k].at).toBeGreaterThanOrEqual(p[k - 1].at)
       expect(p.every((a) => a.at > i.now.getTime())).toBe(true)
-      expect(week(i).length).toBeGreaterThanOrEqual(bells.length * 7 - bells.length)
+      expect(week(i).length).toBeGreaterThanOrEqual(5 * 7 - 1)
       expect(bellsOf(p, i)).toEqual(week(i))
+      expect(linkedDays(i).length).toBeGreaterThanOrEqual((bells.length - 3) * 3 - 1)
+      expect(linkedOf(p, i)).toEqual(linkedDays(i))
       // the reason of the change: the nearest 64 of everything left some of them out
       expect(bellsOf(nearest(i), i).length).toBeLessThan(week(i).length)
       // the others: none left out that is nearer than one taken
-      const others = p.filter((a) => !isBell(a.kind))
-      const all = nearest({ ...i, bells: [] }, 1000)
+      const first = (a: Alert) => (isFive(a.kind) && a.at <= i.now.getTime() + PRAYER_FLOOR_DAYS * DAY) || (isLinked(a.kind) && a.at <= i.now.getTime() + LINKED_FLOOR_DAYS * DAY)
+      const others = p.filter((a) => !first(a))
+      const all = nearest(i, 1000).filter((a) => !first(a))
       expect(ids(others)).toEqual(ids(all.slice(0, others.length)))
-      expect(others.length).toBe(IOS_PENDING_LIMIT - week(i).length)
+      expect(others.length).toBe(IOS_PENDING_LIMIT - week(i).length - linkedDays(i).length)
+      // and a whole day of them at the least: who opens the app every day misses nothing
+      expect(others[others.length - 1].at - i.now.getTime()).toBeGreaterThan(DAY)
+    }
+  })
+
+  it('a traveller’s phone left on the clock of home (Auckland, the clock of Los Angeles): the prayers of the seven days, all of them', () => {
+    const place = { lat: -36.8485, lng: 174.7633, timeZone: 'America/Los_Angeles' }
+    for (let h = 0; h < 24; h++) {
+      const i = { ...input('riyadh', MOMENTS[0], SIX, REST), place, now: new Date(Date.parse(MOMENTS[0]) + h * 3_600_000) }
+      const p = planAlerts(i)
+      expect(p).toHaveLength(IOS_PENDING_LIMIT)
+      expect(bellsOf(p, i)).toEqual(week(i))
+      expect(linkedOf(p, i)).toEqual(linkedDays(i))
     }
   })
 
@@ -124,6 +156,7 @@ describe('the prayers of seven days first', () => {
       const b = budgetPlan(planAlerts(i), goals as never, now)
       expect(b.alerts).toHaveLength(IOS_PENDING_LIMIT)
       expect(bellsOf(b.base, i)).toEqual(week(i))
+      expect(linkedOf(b.base, i)).toEqual(linkedDays(i))
       // one horizon for both: none left out, a goal or another reminder, that is nearer than one taken
       const other = (a: { kind: string }) => !isBell(a.kind) && !a.kind.startsWith('adhkar')
       const taken = [...b.goals, ...b.base.filter(other)]
