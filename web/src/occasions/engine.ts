@@ -28,9 +28,6 @@
 //     ينتظر المراجع الشرعي: occasions.md §5 question 1 (Maghrib, midnight or Fajr; and Eid's identity on its eve or its
 //     morning). Until his answer: Maghrib for an occasion that begins with a night (Ramadan, the last ten), Fajr for
 //     the others.
-//   - Ramadan's first night waits for its announcement (islamic-art-1224.md «الدخول والخروج: بإعلان الخادم لا بالحساب»; the review of
-//     25 December, finding 7): the server names the month that evening, whatever the calendar said, and where its word has not reached
-//     the phone the month begins with the day's Fajr, by the calendar (`awaited`).
 //   - A switch never interrupts a reading or a prayer: occasion-store.ts applies a new state only at a launch, or at a
 //     return or a screen change outside the prayers' quiet windows, the rule «يتوفر إصدار جديد» keeps
 //     (native/update-rules.ts: `atRest` and `quietWindows`).
@@ -247,10 +244,6 @@ export type OccasionContext = {
   /** The phone's own time zone, when it is not the saved place's: the person is away from that place, perhaps where the
    *  day is one of fasting (eidNow). */
   phoneZone?: string
-  /** Whether a day is the first of Ramadan by the calendar alone, not announced yet as far as this phone knows (eid-rule.ts
-   *  `ramadanAwaited`): Ramadan then begins with that day's Fajr and not with its eve's Maghrib, an hour or two before anyone has
-   *  said that it is Ramadan. Absent: not judged. */
-  awaited?: (day: Ymd) => boolean
 }
 
 /** Whether it is the Eid now, by the server's announcement alone (the rules at the head of this file): on, with its day;
@@ -275,8 +268,7 @@ export function occasionsAt(c: OccasionContext): OccasionState[] {
       const now = eidNow(o.key, c)
       return { key: o.key, type: o.type, active: now, inDays: now, on: occasionOn(o.key, c.config), hijri: null, day: ymdIn(c.now, c.timeZone) }
     }
-    const eve = governingDay(c.now, c.timeZone, switchAtOf(o.key, c.config), c.times)
-    const day = o.key === 'ramadan' && c.awaited?.(eve) ? governingDay(c.now, c.timeZone, 'fajr', c.times) : eve
+    const day = governingDay(c.now, c.timeZone, switchAtOf(o.key, c.config), c.times)
     const hijri = announcedHijri(day, hijriOfDay(day, c.offset), eids)
     const inDays = !!hijri && inSpan(hijri, o)
     const on = occasionOn(o.key, c.config)

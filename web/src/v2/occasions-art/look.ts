@@ -3,7 +3,7 @@
 // holds it). And what the pages draw now: the occasions the engine shows (occasions/occasion-store.ts: the server's
 // announcement and switch, never under a reading or a prayer) through that switch.
 import { useSyncExternalStore } from 'react'
-import { useOccasions, useRamadanLingers } from '../../occasions/occasion-store'
+import { useOccasions } from '../../occasions/occasion-store'
 import { deviceStorage } from '../../storage/device'
 import { artOf, type OccasionArt } from './model'
 
@@ -35,7 +35,7 @@ export const useOccasionLook = () => useSyncExternalStore(subscribe, occasionLoo
 
 /** The occasion's layer for the pages that have one, or null: the ordinary page. */
 export function useOccasionArt(): OccasionArt | null {
-  return artOf(useOccasions(), useOccasionLook(), useRamadanLingers())
+  return artOf(useOccasions(), useOccasionLook())
 }
 /** An Eid announced, on its day, whatever «مظهر المناسبات» says: that switch turns the ornaments off, not the day. For what the home
  *  does not say on that morning (MihrabHome.tsx). */
