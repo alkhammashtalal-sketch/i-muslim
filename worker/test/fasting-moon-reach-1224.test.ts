@@ -27,12 +27,12 @@ afterAll(() => {
 })
 type Sent = { notifications: { title: string; body: string; extra: { at: number } }[]; moon?: MoonNative }
 /** One open of the page on an iPhone before iOS 26 (device.ts ctxOf, then reschedule): what the native side is given. `eids`: as
- *  the app knows them for a person of the Kingdom (none given: nothing known). */
-async function open(now: number, o: { place?: typeof RIYADH; suhoor?: boolean; extra?: Record<string, boolean>; global: number; eids?: object }) {
+ *  the app knows them for a person of the Kingdom (none given: nothing known). `choice`: the suhoor alarm's other days. */
+async function open(now: number, o: { place?: typeof RIYADH; suhoor?: boolean; choice?: object; extra?: Record<string, boolean>; global: number; eids?: object }) {
   vi.setSystemTime(now)
   const place = o.place ?? RIYADH
   const offset = totalOffset(0, o.global)
-  const prefs = normalizeSuhoor({ on: !!o.suhoor } as never)
+  const prefs = normalizeSuhoor({ on: !!o.suhoor, ...o.choice } as never)
   const side = await suhoorSide(
     { place, method: 'UmmAlQura' as never, asr: 'standard' as never, adjust: undefined, offset, server: { user: 0, global: o.global, hijriUrl: 'https://api.test/api/config/hijri', globalAt: now, occasions: undefined }, eids: o.eids, lang: 'ar', platform: 'ios', stop: 'إيقاف', idOf: (d: Parameters<typeof alertId>[0]) => alertId(d, 'suhoor') } as never,
     { load: () => prefs, now: () => new Date(now), used: () => true, markUsed: () => undefined, available: async () => ({ supported: false, auth: 'denied' }), configure: async () => undefined } as never,
@@ -71,6 +71,27 @@ describe('the same for a person of the Kingdom, who is not left asleep on it (oc
     // the Eid announced: gone
     const eid = await open(riyadh(2027, 3, 8, 20), { suhoor: true, global: 0, eids: { fitr: { y: 2027, m: 3, d: 9 }, adha: null, at: riyadh(2027, 3, 8, 20), kingdom: 0 } })
     expect([...eid.notifications.map((n) => n.extra.at), ...(eid.moon?.items ?? []).map((i) => i.at)].filter(that)).toEqual([])
+  })
+})
+describe('the suhoor of the thirtieth of Sha’ban, for who fasts it by habit or intended it (HadeethEnc 4508; native/suhoor.ts suhoorReason)', () => {
+  it('Thursday 27 January 2028: planned the day before, and no number the phone reads at night takes it away; for who chose nothing only an announcement brings it', async () => {
+    const now = riyadh(2028, 1, 26)
+    const eids = { fitr: null, adha: null, at: now, kingdom: 0 }
+    const that = (t: number) => show(t).startsWith('2028-01-27')
+    const day = async (choice: object, extra?: Record<string, boolean>) => {
+      const x = await open(now, { suhoor: true, choice, global: 0, eids, ...(extra ? { extra } : {}) })
+      return [
+        x.notifications.filter((n) => that(n.extra.at) && n.title === 'السحور').length,
+        // what the phone's own read may take away or bring (SuhoorPlanCore.swift moonPlan): the numbers each is right under
+        (x.moon?.items ?? []).filter((i) => i.kind === 'suhoor' && that(i.at)).map((i) => i.globals.join()),
+      ]
+    }
+    expect(await day({ monThu: true })).toEqual([1, []])
+    expect(await day({ days: ['2028-01-27'] })).toEqual([1, []])
+    expect(await day({ on: false, days: ['2028-01-27'] })).toEqual([1, []])
+    // the same with the reminders on, where the calendar's own planner places a day intended (calendar-plan.ts)
+    expect(await day({ days: ['2028-01-27'] }, { fastMonThu: true })).toEqual([1, []])
+    expect(await day({})).toEqual([0, ['1,2']])
   })
 })
 describe('east of Riyadh', () => {

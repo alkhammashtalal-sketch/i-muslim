@@ -137,6 +137,15 @@ describe('the Android guards', () => {
     expect(s).toContain('long near = first > 0 && !exact(ctx) && mayWake(ctx) ? SuhoorRules.nearAt(now, first) : -1;')
     expect(r).toContain('if (intent.getLongExtra("at", 0) > System.currentTimeMillis() + SuhoorRules.LEAD_MS) SuhoorStore.rearm(ctx);')
   })
+  it('its line is whole when the notification is opened, by both ways of ringing: the thirtieth’s says what to do either way, and is not cut at one line', () => {
+    const n = code(`${PKG}/suhoor/SuhoorNote.java`)
+    const base = n.slice(n.indexOf('static NotificationCompat.Builder base('), n.indexOf('private static String channel('))
+    expect(base).toContain('.setContentText(sub)')
+    expect(base).toContain('.setStyle(new NotificationCompat.BigTextStyle().bigText(sub))')
+    // and nothing puts another style in its place
+    expect(n.match(/\.setStyle\(/g)).toHaveLength(1)
+    expect(code(`${PKG}/suhoor/SuhoorService.java`)).not.toContain('.setStyle(')
+  })
   it('never rung late: an alarm arriving at or after Fajr rings nothing; a restart re-arms without ringing', () => {
     const r = code(`${PKG}/suhoor/SuhoorReceiver.java`)
     expect(r).toContain('if (fajr > 0 && System.currentTimeMillis() >= fajr) return;')

@@ -3,7 +3,10 @@
 //   1. Ramadan completed to thirty: from 19:00 of that evening every phone knows the thirtieth, the published versions among
 //      them (one number, read at any hour of the night, and never again), and nobody hears of the Eid before its hour;
 //   2. «منبّه السحور» on the thirtieth: it rings while no Eid is announced for it, its line saying what to do either way, on the
-//      page and on Android's own rules (javac); never on a thirty-first; gone once the Eid is announced;
+//      page and by the phones' own rules (Android's by javac, the iPhone's where there is a Swift compiler); never on a
+//      thirty-first; gone once the Eid is announced. 2b: on the first of Ramadan by the Kingdom's calendar for whoever its
+//      announcements are, whatever their own «±». 2c: on the thirtieth of Sha'ban for who fasts it by habit or intended it, and
+//      for nobody else (HadeethEnc 4508);
 //   3. outside the Kingdom's zones no fast is called to on the calendar's fourteenth of Dhul-Hijjah;
 //   4. an Arafah nobody has vouched for is named, and not called to;
 //   5. «غدًا عيد الفطر» is never said on the Eid itself.
@@ -93,7 +96,7 @@ async function phone(where: Place = 'riyadh', user = 0) {
     store.forgetGlobalOffset()
     await store.loadServerHijri()
   }
-  return { ...M, open, says: () => says(M) }
+  return { ...M, open, says: (prefs?: object) => says(M, prefs) }
 }
 type Phone = Omit<Awaited<ReturnType<typeof phone>>, 'open' | 'says'>
 const iso = (d: Ymd) => `${d.y}-${String(d.m).padStart(2, '0')}-${String(d.d).padStart(2, '0')}`
@@ -104,8 +107,8 @@ const plus = (d: Ymd, k: number): Ymd => {
 const DOUBT = 'إن أُعلن العيد فلا صيام اليوم، وإلا فأكمل الثلاثين'
 const PREFS = { on: true, minutes: 45, monThu: true, white: true, sound: 'default', days: [] } as const
 
-/** What the app shows and plans now, by the functions its screens and planners call. */
-function says(m: Phone) {
+/** What the app shows and plans now, by the functions its screens and planners call. `prefs`: the suhoor alarm's choice. */
+function says(m: Phone, prefs: object = PREFS) {
   const now = new Date()
   const server = m.store.lastServerHijri()
   const eids = m.eidStore.knownEids(server)
@@ -121,7 +124,7 @@ function says(m: Phone) {
   const extra = { ...m.rem.EXTRA_DEFAULTS, fastBid: true, fastMonThu: true, fastArafah: true, fastShawwal: true, fastDhulHijjah: true }
   const input = { place: m.place, bells: [], ward: false, method: opts.method, asr: opts.asr, adjust: opts.adjust, lang: 'ar', now, hijriOffset: offset, eids, eidLate: m.late.eidLateNow(eids, m.place.timeZone, now), extra, occasions: { on: true, off: [] }, days: 5 }
   const local = (t: number) => m.prayer.ymdIn(new Date(t), m.place.timeZone)
-  const plan = { place: m.place, method: opts.method, asr: opts.asr, adjust: opts.adjust, prefs: PREFS as never, now, days: 5, occasions: server.occasions, eids }
+  const plan = { place: m.place, method: opts.method, asr: opts.asr, adjust: opts.adjust, prefs: prefs as never, now, days: 5, occasions: server.occasions, eids }
   const slots = m.suhoor.suhoorSlots({ ...plan, offset })
   return {
     /** The number an older version read, and all that the native alarms know of the calendar. */
@@ -138,11 +141,11 @@ function says(m: Phone) {
     alerts: m.plan.planWithCalendar(input as never, { intended: [] }).map((a) => `${iso(local(a.at)).slice(5)} ${a.body.split('\n')[0]}`),
     /** The suhoor's days, «?» on one in doubt. */
     suhoor: slots.map((s) => `${s.day.slice(5)} ${s.reason}${s.doubt ? '?' : ''}`),
-    notes: m.suhoor.suhoorAlerts(slots, PREFS as never, 'ar', m.place.timeZone, () => 1).map((a) => a.body),
+    notes: m.suhoor.suhoorAlerts(slots, prefs as never, 'ar', m.place.timeZone, () => 1).map((a) => a.body),
     widgets: [0, 1, 2].map((k) => m.widget.occasionOf('ar', new Date(today.y, today.m - 1, today.d + k, 12), offset, eids).occasion ?? null),
     list: m.more.fastingDays(Array.from({ length: 7 }, (_, k) => ({ date: iso(plus(today, k)), start: 0 })), offset, 'ar', server.at, 31, eids).map((x) => `${x.date.slice(5)} ${x.name}: ${x.status}`),
     /** What the native sides were handed (suhoor-device.ts). */
-    native: m.suhoor.suhoorNative(m.suhoor.suhoorSlotsByGlobal({ ...plan, user }), PREFS as never, 'ar', m.place.timeZone, 'إيقاف', { global: server.offset, globalAt: server.at, eids }),
+    native: m.suhoor.suhoorNative(m.suhoor.suhoorSlotsByGlobal({ ...plan, user }), prefs as never, 'ar', m.place.timeZone, 'إيقاف', { global: server.offset, globalAt: server.at, eids }),
   }
 }
 type Said = ReturnType<typeof says>
@@ -154,28 +157,49 @@ const calls = (s: Said, day: string) => [
 ]
 const eidWords = (s: Said) => [...(s.line?.startsWith('eid_') && Number(s.line.split(' ')[1]) <= 1 ? [s.line] : []), ...s.occasions.filter((k) => k.startsWith('eid')), ...[s.today, s.tomorrow, ...s.alerts, ...s.widgets.filter((w) => w && /اليوم|غدًا/.test(w))].filter((x) => x && /عيد/.test(x))]
 
-// ———————————————————————————————————————— Android's own rules, on what the page handed over
-const javac = (() => {
+// ———————————————————————————————————————— the phones' own rules, on what the page handed over
+const has = (cmd: string, ...args: string[]) => {
   try {
-    execFileSync('javac', ['-version'], { stdio: 'ignore' })
+    execFileSync(cmd, args, { stdio: 'ignore' })
     return true
   } catch {
     return false
   }
-})()
-let classes = ''
+}
+const javac = has('javac', '-version')
+const swiftc = has('xcrun', '--find', 'swiftc')
+let built = ''
 beforeAll(() => {
   if (!javac) return
-  classes = fs.mkdtempSync(path.join(os.tmpdir(), 'eid-doubt-'))
-  execFileSync('javac', ['-d', classes, path.join(ROOT, 'web/android/app/src/main/java/com/alkhammashtalal/imuslim/suhoor/SuhoorRules.java'), path.join(import.meta.dirname, 'java/EidDoubtMain.java')], { stdio: 'ignore' })
-}, 180_000)
-afterAll(() => void (classes && fs.rmSync(classes, { recursive: true, force: true })))
-/** The alarms set with the app closed since `n` was handed over: by what the page read, or by the server's answer the phone reads now. */
+  built = fs.mkdtempSync(path.join(os.tmpdir(), 'eid-doubt-'))
+  execFileSync('javac', ['-d', built, path.join(ROOT, 'web/android/app/src/main/java/com/alkhammashtalal/imuslim/suhoor/SuhoorRules.java'), path.join(import.meta.dirname, 'java/EidDoubtMain.java')], { stdio: 'ignore' })
+  if (!swiftc) return
+  fs.mkdirSync(path.join(built, 'main'))
+  fs.copyFileSync(path.join(import.meta.dirname, 'swift/eid-doubt-main.swift'), path.join(built, 'main/main.swift'))
+  execFileSync('xcrun', ['swiftc', '-o', path.join(built, 'iphone'), path.join(ROOT, 'web/ios/App/App/SuhoorPlanCore.swift'), path.join(built, 'main/main.swift')], { stdio: 'pipe' })
+}, 600_000)
+afterAll(() => void (built && fs.rmSync(built, { recursive: true, force: true })))
+/** The alarms set with the app closed since `n` was handed over: by what the page read, or by the server's answer the phone reads now.
+ *  Android's rules (javac), and where there is a Swift compiler the iPhone's, which must say the same. */
 function closed(n: Said['native'], read: boolean, zones: string[] = ['Asia/Riyadh', 'Asia/Riyadh']): string[] {
+  if (!n.on) return []
   const body = read ? hijriFileAt(net.file, Date.now()) : '-'
   const rows = n.slots.map((s) => [s.day, s.at, s.fajr, (s.globals ?? []).join(';'), s.ramadan ? 'r' : '-', s.sub].join('\t'))
-  const out = execFileSync('java', ['-cp', classes, 'EidDoubtMain', ...zones], { input: [Date.now(), body.replaceAll('\n', ' '), n.global ?? 0, `${n.eids?.fitr ?? '-'} ${n.eids?.adha ?? '-'}`, ...rows].join('\n'), encoding: 'utf8' })
-  return out.trim().split('\n').filter(Boolean).map((x) => { const [day, sub] = x.split('\t'); return `${day.slice(5)}${sub === DOUBT ? '?' : ''}` })
+  const input = [Date.now(), body.replaceAll('\n', ' '), n.global ?? 0, `${n.eids?.fitr ?? '-'} ${n.eids?.adha ?? '-'}`, ...rows].join('\n')
+  const days = (cmd: string, args: string[]) =>
+    execFileSync(cmd, args, { input, encoding: 'utf8' }).trim().split('\n').filter(Boolean).map((x) => { const [day, sub] = x.split('\t'); return `${day.slice(5)}${sub === DOUBT ? '?' : ''}` })
+  const android = days('java', ['-cp', built, 'EidDoubtMain', ...zones])
+  if (swiftc) expect(days(path.join(built, 'iphone'), zones), 'the iPhone’s rules').toEqual(android)
+  return android
+}
+
+/** The days the widget counts to iftar on (native/widget-iftar.ts), of these, by what the phone knows now and the alarm's choice. */
+async function counts(p: Phone, days: string[], prefs: object): Promise<string[]> {
+  const { widgetIftar } = await import('../../web/src/native/widget-iftar')
+  const server = p.store.lastServerHijri()
+  const built = days.map((date) => ({ date, weekday: '', gregorianShort: date, times: [{ key: 'fajr', at: Date.parse(`${date}T05:30:00+03:00`), text: '' }, { key: 'maghrib', at: Date.parse(`${date}T18:10:00+03:00`), text: '' }] }))
+  const w = widgetIftar(built, p.hijri.totalOffset(p.store.loadHijriOffset(), server.offset), prefs as never, 'ar', { occasions: server.occasions, at: server.at, eids: p.eidStore.knownEids(server) })
+  return w.days.filter((d) => d.fast).map((d) => d.date.slice(5))
 }
 
 /** The published 1.3.4 and 1.3.5, all they do with the file: one number, added to every day before Umm al-Qura is read
@@ -423,6 +447,147 @@ describe('2. «منبّه السحور» on the thirtieth', () => {
       expect(t.length, l).toBeLessThanOrEqual(['ja', 'zh'].includes(l) ? 36 : 84)
     }
   })
+})
+
+/** Up to a day, of the lists by day («02-08 ramadan», «02-08»). */
+const upTo = (day: string) => (x: string) => x.slice(0, 5) <= day
+describe('2b. «منبّه السحور» on the first of Ramadan: in the Kingdom by its calendar, as on the last, whatever the person’s own «±» (the coordinator, 25 December)', () => {
+  it('1448, from −2 to +2: the 8th of February rings for Ramadan, and the 7th does not; the app open, and closed since', async () => {
+    for (const user of [-2, -1, 0, 1, 2]) {
+      const p = await phone('riyadh', user)
+      at('2027-02-06', '15:00')
+      await p.open()
+      const s = p.says()
+      expect([user, s.suhoor.filter(upTo('02-09'))]).toEqual([user, ['02-08 ramadan', '02-09 ramadan']])
+      if (javac) {
+        expect([user, closed(s.native, false).filter(upTo('02-09'))]).toEqual([user, ['02-08', '02-09']])
+        at('2027-02-06', '22:07')
+        expect([user, closed(s.native, true).filter(upTo('02-09'))]).toEqual([user, ['02-08', '02-09']])
+      }
+      // the evening before: the settings name that ring, and its line is the Fajr's alone
+      at('2027-02-07', '21:00')
+      await p.open()
+      kept.set('muslim.suhoor.v1', JSON.stringify(PREFS))
+      expect([user, iso(p.state.suhoorNextNow(p.suhoor.loadSuhoorPrefs())!.day)]).toEqual([user, '2027-02-08'])
+      expect(p.says().notes[0]).toMatch(/^أذان الفجر .+، بعد ٤٥ دقيقة\.$/)
+    }
+  }, LONG)
+  it('announced off the calendar’s day, read at night with the app closed: the day announced, for every one of them', async () => {
+    for (const user of [-2, -1, 0, 1, 2]) {
+      // 1448 from the 7th, a day early
+      let p = await phone('riyadh', user)
+      net.file = file()
+      at('2027-02-05', '15:00')
+      await p.open()
+      let n = p.says().native
+      net.file = file({ months: { '1448-09': 1 } })
+      at('2027-02-06', '22:07')
+      if (javac) expect([user, closed(n, true).filter(upTo('02-08'))]).toEqual([user, ['02-07', '02-08']])
+      await p.open()
+      expect([user, p.says().suhoor.filter(upTo('02-08'))]).toEqual([user, ['02-07 ramadan', '02-08 ramadan']])
+      // 1451, Sha'ban completed to thirty: the calendar's first, 5 January 2030, is its thirtieth
+      p = await phone('riyadh', user)
+      net.file = file()
+      at('2030-01-03', '15:00')
+      await p.open()
+      n = p.says().native
+      net.file = file({ months: { '1451-09': -1 } })
+      at('2030-01-04', '22:07')
+      if (javac) expect([user, closed(n, true).filter(upTo('01-07'))]).toEqual([user, ['01-06', '01-07']])
+      await p.open()
+      expect([user, p.says().suhoor.filter(upTo('01-07'))]).toEqual([user, ['01-06 ramadan', '01-07 ramadan']])
+    }
+  }, LONG)
+  it('elsewhere by the person’s own «±», as before', async () => {
+    for (const [user, first] of [[-1, '02-09'], [0, '02-08'], [1, '02-07']] as const) {
+      const p = await phone('karachi', user)
+      at('2027-02-06', '15:00')
+      await p.open()
+      const s = p.says({ ...PREFS, monThu: false })
+      expect([user, s.suhoor[0]]).toEqual([user, `${first} ramadan`])
+      if (javac) expect([user, closed(s.native, false, ['Asia/Karachi', 'Asia/Karachi'])[0]]).toEqual([user, first])
+    }
+  }, LONG)
+  it('the widget’s count to iftar takes its days from the alarm’s: it runs on the 8th at −1, and at +1 it names the 8th and does not run on the 7th', async () => {
+    for (const user of [-1, 0, 1]) {
+      const p = await phone('riyadh', user)
+      at('2027-02-06', '15:00')
+      await p.open()
+      expect([user, await counts(p, ['2027-02-07', '2027-02-08'], { on: false, monThu: false, white: false })]).toEqual([user, ['02-08']])
+    }
+  }, LONG)
+})
+
+// «لا تقدّموا رمضان بصوم يوم ولا يومين، إلا رجل كان يصوم صومًا فليصمه» (HadeethEnc 4508, agreed upon). Its explanation there names who fasts
+// Mondays and Thursdays and meets one of the two days, and adds what is made up or vowed. Whoever chose those days, or that very day, is
+// not left asleep on it with nothing said; nobody else is woken (the coordinator, 25 December: 76d312d23 had silenced it for all).
+describe('2c. «منبّه السحور» on the thirtieth of Sha’ban: «إلا رجل كان يصوم صومًا فليصمه» (HadeethEnc 4508)', () => {
+  const NONE = { on: true, minutes: 45, monThu: false, white: false, sound: 'default', days: [] as string[] }
+  const EVERY = ([[-1, '−1'], [0, '0'], [1, '+1']] as const).flatMap(([user, own]) => [{ user, own, typed: undefined, month: 'not announced yet' }, { user, own, typed: 0, month: 'announced' }])
+  /** The two days, the thirtieth and the first of Ramadan, as the alarm has them: on the page, and by Android's rules with the app
+   *  closed since, offline and by the answer read that night; and the widget's count. */
+  async function days(o: { year: number; day: string; user: number; typed?: number; prefs: typeof NONE; where?: Place }) {
+    const [y, m, d] = o.day.split('-').map(Number)
+    const [eve, first] = [iso(plus({ y, m, d }, -1)), iso(plus({ y, m, d }, 1))]
+    const p = await phone(o.where, o.user)
+    net.file = file(o.typed === undefined ? {} : { months: { [`${o.year}-09`]: o.typed } })
+    at(eve, '20:00')
+    await p.open()
+    const s = p.says(o.prefs)
+    const [until, zone] = [upTo(first.slice(5)), PLACES[o.where ?? 'riyadh'].timeZone]
+    const out = { page: s.suhoor.filter(until), offline: null as string[] | null, read: null as string[] | null, iftar: await counts(p, [o.day, first], o.prefs) }
+    if (javac) {
+      out.offline = closed(s.native, false, [zone, zone]).filter(until)
+      at(eve, '22:07')
+      out.read = closed(s.native, true, [zone, zone]).filter(until)
+    }
+    return out
+  }
+  const both = (day: string, why: string, first: string, ramadan = true) => {
+    const list = [day, ...(ramadan ? [first] : [])]
+    return { page: [`${day} ${why}`, ...(ramadan ? [`${first} ramadan`] : [])], offline: javac ? list : null, read: javac ? list : null, iftar: [day, first] }
+  }
+  it.each(EVERY)('1449, a Thursday, 27 January 2028, Mondays and Thursdays chosen: it rings («±» $own, Ramadan $month)', async (c) => {
+    expect(await days({ year: 1449, day: '2028-01-27', user: c.user, typed: c.typed, prefs: { ...NONE, monThu: true } })).toEqual(both('01-27', 'monThu', '01-28'))
+  }, LONG)
+  it.each(EVERY)('1450, a Monday, 15 January 2029, Mondays and Thursdays chosen: it rings («±» $own, Ramadan $month)', async (c) => {
+    expect(await days({ year: 1450, day: '2029-01-15', user: c.user, typed: c.typed, prefs: { ...NONE, monThu: true } })).toEqual(both('01-15', 'monThu', '01-16'))
+  }, LONG)
+  it.each(EVERY)('1448, a Sunday, 7 February 2027, intended, the alarm’s own switch on: it rings («±» $own, Ramadan $month)', async (c) => {
+    expect(await days({ year: 1448, day: '2027-02-07', user: c.user, typed: c.typed, prefs: { ...NONE, days: ['2027-02-07'] } })).toEqual(both('02-07', 'intended', '02-08'))
+  }, LONG)
+  it.each(EVERY)('1448, intended, the alarm’s own switch off: that day rings, and it alone («±» $own, Ramadan $month)', async (c) => {
+    expect(await days({ year: 1448, day: '2027-02-07', user: c.user, typed: c.typed, prefs: { ...NONE, on: false, days: ['2027-02-07'] } })).toEqual(both('02-07', 'intended', '02-08', false))
+  }, LONG)
+  it('two days before Ramadan too, as the hadith says: Thursday 3 January 2030, the 28th of a Sha’ban of twenty-nine', async () => {
+    for (const user of [-1, 0, 1]) {
+      const p = await phone('riyadh', user)
+      at('2030-01-02', '20:00')
+      await p.open()
+      const s = p.says({ ...NONE, monThu: true })
+      expect([user, s.suhoor.filter(upTo('01-05'))]).toEqual([user, ['01-03 monThu', '01-05 ramadan']])
+      if (javac) expect([user, closed(s.native, false).filter(upTo('01-05'))]).toEqual([user, ['01-03', '01-05']])
+    }
+  }, LONG)
+  it('elsewhere by the person’s own calendar, the same: Karachi, 27 January 2028', async () => {
+    expect(await days({ year: 1449, day: '2028-01-27', user: 0, where: 'karachi', prefs: { ...NONE, monThu: true } })).toEqual(both('01-27', 'monThu', '01-28'))
+  }, LONG)
+  it.each([-1, 0, 1])('nothing chosen: nothing rings, nor does the widget count, in 1448, 1449 and 1450 (their «±» %i)', async (user) => {
+    for (const [year, day, first] of [[1448, '2027-02-07', '02-08'], [1449, '2028-01-27', '01-28'], [1450, '2029-01-15', '01-16']] as const)
+      for (const typed of [undefined, 0]) {
+        const only = [first]
+        expect([year, typed, await days({ year, day, user, typed, prefs: NONE })]).toEqual([year, typed, { page: [`${first} ramadan`], offline: javac ? only : null, read: javac ? only : null, iftar: only }])
+        // the white days alone chosen are no choice of that day either
+        expect((await days({ year, day, user, typed, prefs: { ...NONE, white: true } })).page).toEqual([`${first} ramadan`])
+      }
+  }, LONG)
+  it('announced as the first of Ramadan, 27 January 2028: Ramadan’s, for whoever chose Thursdays and whoever chose nothing', async () => {
+    for (const user of [-1, 0, 1])
+      for (const monThu of [true, false]) {
+        const s = await days({ year: 1449, day: '2028-01-27', user, typed: 1, prefs: { ...NONE, monThu } })
+        expect([user, monThu, s]).toEqual([user, monThu, { page: ['01-27 ramadan', '01-28 ramadan'], offline: javac ? ['01-27', '01-28'] : null, read: javac ? ['01-27', '01-28'] : null, iftar: ['01-27', '01-28'] }])
+      }
+  }, LONG)
 })
 
 describe('3. outside the Kingdom’s zones: the calendar’s fourteenth of Dhul-Hijjah may be of Tashreeq', () => {
