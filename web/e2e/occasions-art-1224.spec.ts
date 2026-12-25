@@ -207,8 +207,11 @@ test('the Ramadan page, whichever is built: its two lanterns clear of its texts;
         await open(page, when, `/today/ramadan?lang=${lang}`)
         await page.waitForSelector('[data-testid=ramadan-countdown]')
         await page.evaluate(() => document.fonts.ready)
-        await page.waitForTimeout(500)
         const scene = await ramadanScene(page)
+        // (the premium card's lanterns come in a part of their own, after the page: none yet after half a second on a busy machine,
+        // run 51772769136)
+        await expect(page.locator(`${scene} [data-testid=occ-hangings]`)).toBeAttached({ timeout: 20_000 })
+        await page.waitForTimeout(500)
         const r = await room(page, scene)
         seen.push(`${p[0]} ${lang} ${when} ${scene}: ${r.n}, ${r.least === Infinity ? '-' : r.least.toFixed(1)}`)
         expect(r.least, `${p[0]} ${lang} ${when} ${JSON.stringify(r)}`).toBeGreaterThanOrEqual(8)
