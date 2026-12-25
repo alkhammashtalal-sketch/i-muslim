@@ -434,7 +434,12 @@ async function bars() {
       seed({ lang, content: lang })
       await start()
       let s = await state()
+      const first = s.h
+      // (its rest: on Android 10 one opening of four was read while the launch gave the top bar its room, 867 then 843)
+      await sleep(2000)
+      s = await state()
       const own = s.h
+      if (first !== own) say(`   ${name}: ${first} high as it opened, ${own} two seconds later`)
       const under = s.h >= s.screen - 4
       const clear = under ? s.safe >= 20 : s.h <= s.screen - 40
       if (!clear) bad++
@@ -480,7 +485,7 @@ async function bars() {
       await sleep(3000)
       await same(`the keyboard come (${typing.h}) and gone`, true)
       // (the box left, for with it held the phone brings its keyboard back with the app)
-      await js('(document.activeElement?.blur(), 1)')
+      await js('(document.activeElement && document.activeElement.blur(), 1)')
       await sleep(500)
       sh('input keyevent 3')
       await sleep(2500)
@@ -499,7 +504,7 @@ async function bars() {
       sh(`am start -W -n ${ID}/.MainActivity`)
       for (const [n, wait] of [[1, 1000], [2, 3000], [3, 5000]]) (await sleep(wait), shot(`typing-${lang}-back-${n}`))
       await attach()
-      await js('(document.activeElement?.blur(), 1)')
+      await js('(document.activeElement && document.activeElement.blur(), 1)')
     } catch (e) {
       bad++
       quiet(() => shot(`bars-${lang}-stopped`))
