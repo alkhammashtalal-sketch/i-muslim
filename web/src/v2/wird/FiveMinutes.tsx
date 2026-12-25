@@ -4,6 +4,7 @@
 import { lazy, useMemo } from 'react'
 import { useI18n } from '../../i18n'
 import { mushafPagePath, navigate, quranPath } from '../../quran/route'
+import { openPlace } from '../../quran/read/open-place'
 import { duePages } from '../../quran/mushaf/hifz-keys'
 import { Screen } from '../daily/Screen'
 import { InStyle } from '../in-style'
@@ -43,7 +44,7 @@ export function FiveMinutes() {
   const reviewPage = due[0] ?? (held ? pageOf(...held.from) : null)
   const steps = [
     reviewPage && { time: P.aboutTwo, title: fill(P.stepReview, { n: num(reviewPage, lang) }), go: () => navigate(mushafPagePath(reviewPage)) },
-    held && { time: P.aboutTwo, title: P.stepHold, go: () => navigate(quranPath(held.from[0], held.from[1])) },
+    held && { time: P.aboutTwo, title: P.stepHold, go: () => openPlace(lang, ...held.from) },
     held && { time: P.aboutOne, title: P.stepListen, go: () => navigate(quranPath(held.from[0], held.from[1])) },
   ].filter(Boolean) as { time: string; title: string; go: () => void }[]
   const page = (

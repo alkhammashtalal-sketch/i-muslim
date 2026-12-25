@@ -2,7 +2,8 @@ import { lazy, useEffect, useId, useState, type FormEvent } from 'react'
 import { useI18n } from '../../i18n'
 import { getAyah } from '../../quran/api'
 import { arabicDigits, fmt, numFmt } from '../../quran/format'
-import { navigate, quranPath } from '../../quran/route'
+import { navigate } from '../../quran/route'
+import { openPlace } from '../../quran/read/open-place'
 import { IcBook } from './icons'
 import { firstWords, pageOf, portions } from './meta'
 import { savedPlace } from '../../daily/location'
@@ -165,7 +166,7 @@ export function Ward() {
         {today ? (
           <>
             {import.meta.env.VITE_ART_KIT === 'on' ? <ArtHeadpiece>{portion}</ArtHeadpiece> : portion}
-            <button type="button" className="rd-primary" onClick={() => navigate(quranPath(today.from[0], today.from[1]))}>
+            <button type="button" className="rd-primary" onClick={() => openPlace(lang, ...today.from)}>
               <IcBook />
               {r.wardStart}
             </button>
@@ -295,7 +296,7 @@ export function Ward() {
   const v: WardView = {
     back: () => navigate('/quran'),
     today: today ? { name: fmt(r[portionTitle], { n: num(done + 1) }), range: fmt(r.wardFromTo, { from: label(today.from), to: label(today.to) }), perPrayer, first: first?.key === key ? first : null } : null,
-    start: () => today && navigate(quranPath(today.from[0], today.from[1])),
+    start: () => today && openPlace(lang, ...today.from),
     finish: () => {
       change({ done: done + 1 })
       reviewMoment('ward')

@@ -7,6 +7,7 @@ import { useEffect, useState, type MouseEvent } from 'react'
 import { useI18n } from '../../i18n'
 import { countSepOf } from '../../i18n/digits'
 import { arabicDigits, fmt, numFmt } from '../../quran/format'
+import { openPlace } from '../../quran/read/open-place'
 import { navigate, quranPath } from '../../quran/route'
 import * as S from '../../v2/polish/ask/ask-store'
 import { ASK_PREMIUM_TEXT } from '../../v2/polish/ask/strings-ask-premium'
@@ -56,10 +57,11 @@ export default function SavedInk() {
   useWholeShell()
   const name = (n: number) => isolate(suras?.find((x) => x.n === n)?.name ?? num(n))
   const now = Date.now()
-  const to = (path: string) => (e: MouseEvent) => {
+  const to = (path: string | (() => void)) => (e: MouseEvent) => {
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return
     e.preventDefault()
-    navigate(path)
+    if (typeof path === 'string') navigate(path)
+    else path()
   }
   const answer = (k: S.Kept, remove: boolean) => (
     <InkRow
@@ -95,7 +97,7 @@ export default function SavedInk() {
           <section className="svi-list" aria-label={listName(r.tabBookmarks)}>
             {bookmarks.map((b) => (
               <div key={`${b.sura}:${b.aya}`} className="ik-row has-end">
-                <a className="ik-row-go" href={quranPath(b.sura, b.aya)} onClick={to(quranPath(b.sura, b.aya))}>
+                <a className="ik-row-go" href={quranPath(b.sura, b.aya)} onClick={to(() => openPlace(lang, b.sura, b.aya))}>
                   <span className="ik-row-text">
                     <span className="ik-row-t">{[name(b.sura), num(b.aya), fmt(r.page, { n: num(pageOf(b.sura, b.aya)) })].join(countSepOf(lang))}</span>
                     <First x={b} />

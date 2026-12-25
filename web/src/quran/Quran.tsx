@@ -1,7 +1,8 @@
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { Quote, SuraResponse } from '../../../shared/api'
 import { AyahSheet, type WordStart } from './AyahSheet'
-import { loadPrefs, savePrefs } from './prefs'
+import { loadPrefs, readMode, savePrefs } from './prefs'
+import { placeAsked } from './read/open-place'
 import { lastPlace, rememberPlace } from './read/places'
 import { QuranIndex } from './QuranIndex'
 import { isCurrentPath, navigate, quranPath, useRoute } from './route'
@@ -67,7 +68,7 @@ export function Quran({ sura, aya, onAsk, onReport }: Props) {
   const ipView = useIndopakPackage()
   const ready = ip ? (indopak().loaded() ? ipView.status === 'ready' : undefined) : edReady
   const { lang } = useI18n()
-  const pageMode = (loadPrefs().mode ?? (lang === 'ar' ? 'mushaf' : 'ayah')) === 'mushaf'
+  const pageMode = readMode(lang) === 'mushaf'
 
   // A route change we did not cause (deep link, back/forward, index search) scrolls to and opens the ayah.
   useEffect(() => {
@@ -112,7 +113,7 @@ export function Quran({ sura, aya, onAsk, onReport }: Props) {
   if (!sura) {
     if (mushafPage) {
       // The print cannot be drawn here: the page's sura in the reader as before.
-      return <SuraFromPage page={mushafPage} />
+      return <SuraFromPage key={mushafPage} page={mushafPage} />
     }
     if (page === 'search') return <SearchPage />
     if (page === 'hifz') return <HifzPlan />
@@ -195,13 +196,15 @@ export function Quran({ sura, aya, onAsk, onReport }: Props) {
   )
 }
 
-/** /quran/page/N where no print can be drawn: the sura of that page in SuraView, its first ayah at the top, as a place left is opened. A
- *  page was asked for («ابدأ المراجعة» of the wird, a memorised page), so no ayah's panel stands over it, as a link to an ayah has. */
+/** /quran/page/N where no print can be drawn: the sura of that page in SuraView, its first ayah at the top (or the ayah on it that
+ *  read/open-place.ts asked for), as a place left is opened. A page was asked for («ابدأ المراجعة» of the wird, a memorised page), so no
+ *  ayah's panel stands over it, as a link to an ayah has. */
 function SuraFromPage({ page }: { page: number }) {
+  // (read as it is drawn: the address, and the entry with it, is replaced just below)
+  const [[s, a]] = useState(() => placeAsked(page) ?? PAGES[page - 1] ?? [1, 1])
   useEffect(() => {
-    const [s, a] = PAGES[page - 1] ?? [1, 1]
     rememberPlace(s, a, false)
     navigate(quranPath(s), { replace: true })
-  }, [page])
+  }, [s, a])
   return null
 }
