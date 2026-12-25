@@ -142,7 +142,7 @@ for (const lang of ['ar', 'en'] as const)
     let pages: boolean | null = false
     let cdn = 0
     await page.route('https://verses.quran.foundation/**', (r) => (cdn++, r.abort()))
-    await page.route('**/api/**', (r) => r.fulfill({ status: 404, json: { ok: false, error: 'not_found' } }))
+    await page.route((u) => u.pathname.startsWith('/api/'), (r) => r.fulfill({ status: 404, json: { ok: false, error: 'not_found' } }))
     // al-Fatiha from the repository's samples (or the rows here), so the reader and its «…» are up
     await workerRoutes(page, ['sura'], { samples: true })
     await page.route(/\/api\/qf\/extras$/, (r) => (pages === null ? r.abort('internetdisconnected') : r.fulfill({ json: { reciters: true, pages, sync: true } })))
