@@ -10,6 +10,9 @@ import { carriedCheck, isAdhanAlert, isSensitive, run } from '../../scripts/rele
 // build 44 only if the adhan and alerts paths are byte-identical between the two. On a temporary git repository.
 const SCRIPT = path.resolve(import.meta.dirname, '../../scripts/release-gate.mjs')
 let dir = ''
+// A git variable of the shell's own (GIT_DIR, GIT_WORK_TREE, GIT_INDEX_FILE) would turn every command here, the gate's
+// too, to that repository.
+for (const k of Object.keys(process.env)) if (k.startsWith('GIT_')) delete process.env[k]
 const g = (...a: string[]) => execFileSync('git', a, { cwd: dir, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim()
 const commit = (files: Record<string, string | null>, msg: string) => {
   for (const [f, s] of Object.entries(files)) {
