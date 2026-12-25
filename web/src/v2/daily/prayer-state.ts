@@ -45,8 +45,9 @@ export function prayerState(place: Place, now: Date, choices: PrayerChoices, kno
   const tomorrow = dayTimes(place, ymdIn(new Date(noon.getTime() + DAY), place.timeZone), opts)
   const cur = prayerNow(yesterday, today, tomorrow, now)
   const next: { name: Five; at: Date } = { name: cur.next, at: cur.nextAt }
-  const i = FIVE.indexOf(next.name)
-  const prev: { name: Five; at: Date } =
-    next.name === 'fajr' ? { name: 'isha', at: next.at.getTime() === tomorrow.fajr.getTime() ? today.isha : yesterday.isha } : { name: FIVE[i - 1], at: today[FIVE[i - 1]] }
+  // the last of the three days' before it: after midnight the next may still be yesterday's Maghrib or Isha
+  // (no Array.at here: the home stands on this line, and iOS 15.0 to 15.3 has none)
+  const before = [yesterday, today, tomorrow].flatMap((d) => FIVE.map((name) => ({ name, at: d[name] }))).filter((x) => x.at < next.at)
+  const prev = before[before.length - 1]
   return { today, next, prev, now: cur }
 }
