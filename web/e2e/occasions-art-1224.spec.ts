@@ -89,6 +89,15 @@ const titleOff = async (page: Page) => {
   const { title, frame } = await lines(page)
   return Math.max(Math.abs(title[0] + title[1] - frame[0] - frame[1]) / 2, title[0] < frame[0] || title[1] > frame[1] ? 99 : 0)
 }
+/** The title set in the middle within some seconds: the page centres it once its size is set and its fonts are in (ink-nudge.ts, at most
+ *  once in 120 ms by the page's own clock, so on a page opened with `runs`; a clock held still leaves it at its first measure). */
+const titleSet = async (page: Page) => {
+  for (let i = 0; i < 30; i++) {
+    if ((await titleOff(page)) <= 1) return true
+    await page.waitForTimeout(150)
+  }
+  return false
+}
 /** The least room between any ornament drawn, its sway at its widest, and any text's letters or button in its scene. */
 const room = (page: Page, scene: string) =>
   page.evaluate(
@@ -391,7 +400,7 @@ for (const [when, what] of [['night', 'the count under its name over the app’s
     await phone(page, [375, 667, 20])
     const low: string[] = []
     for (const lang of ALL) {
-      await open(page, when, `/?lang=${lang}`)
+      await open(page, when, `/?lang=${lang}`, { runs: when === 'normal' })
       await page.waitForSelector(when === 'normal' ? '[data-testid=mihrab-occasion]' : '[data-testid=occ-big]')
       await page.evaluate(() => document.fonts.ready)
       await page.waitForTimeout(500)
@@ -403,7 +412,7 @@ for (const [when, what] of [['night', 'the count under its name over the app’s
       // the count's or the greeting's letters, or the band under the line, over the bar; the prayers' names over the belt
       const last = when === 'normal' ? y.band : (await lines(page)).big[1]
       if (last > y.bar + 0.5) low.push(`${lang} ${Math.round(last - y.bar)}`)
-      if (when === 'normal' && (await titleOff(page)) > 1) low.push(`${lang}: the title off its cartouche’s middle`)
+      if (when === 'normal' && !(await titleSet(page))) low.push(`${lang}: the title off its cartouche’s middle`)
       expect(y.label, `${lang} ${JSON.stringify(y)}`).toBeLessThanOrEqual(y.belt)
       expect(y.wide, lang).toBe(false)
     }
@@ -416,7 +425,7 @@ test('a day with the next occasion’s line, 390 by 844: it stands in the hint�
   const out: string[] = []
   for (const lang of ALL)
     for (const when of ['normal', 'dark'] as const) {
-      await open(page, when, `/?lang=${lang}`)
+      await open(page, when, `/?lang=${lang}`, { runs: true })
       await page.waitForSelector('[data-testid=mihrab-occasion]')
       await page.evaluate(() => document.fonts.ready)
       await page.waitForTimeout(400)
@@ -442,7 +451,7 @@ test('a day with the next occasion’s line, 390 by 844: it stands in the hint�
       expect(Math.abs(y.pill[0] - y.medal - 8), at).toBeLessThanOrEqual(1)
       expect(Math.abs(y.band - y.pill[1] - 8), at).toBeLessThanOrEqual(0.6)
       if (y.next > y.bar - 7.2) out.push(`${lang} ${when} ${Math.round(y.next - y.bar + 8)}`)
-      if ((await titleOff(page)) > 1) out.push(`${lang} ${when}: the title off its cartouche’s middle`)
+      if (!(await titleSet(page))) out.push(`${lang} ${when}: the title off its cartouche’s middle`)
     }
   expect(out).toEqual([])
 })
