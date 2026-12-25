@@ -9,6 +9,7 @@ import { INTERFACE_LANGS } from '../../shared/langs'
 import { STYLES } from '../../web/src/v2/cards/model'
 import { MUEZZINS } from '../../web/src/native/adhan-prefs'
 import { SUHOOR_TEXT } from '../../web/src/native/suhoor-strings'
+import { SKY_TEXT } from '../../web/src/v2/home/sky/strings'
 // @ts-expect-error a plain ES module without types
 import { askLine, build, SITE } from '../../site/scripts/site-build.mjs'
 // @ts-expect-error a plain ES module without types
@@ -160,6 +161,19 @@ describe('site-build (add-on 0072-add277 §1.6, ج11, ج12)', async () => {
     expect(shown(askLine(ar, false))).not.toContain('وإجاباتك المحفوظة في «اسأل»')
     expect(shown(askLine(ar, true))).toContain('وإجاباتك المحفوظة في «اسأل»')
     expect(() => askLine('<ul></ul>', false)).toThrow()
+  })
+
+  it('the privacy policy names the looks the app has: every look asks for the weather of a saved place, «السماء» and «النجوم» for its dust too', () => {
+    // «الأصلي» and «السماء المرسومة» were taken out of the app (Talal, 16 December 2026; look.ts RETIRED_LOOKS): the page
+    // went on naming the first as the way to ask for no weather
+    const GONE = { ar: ['الأصلي', 'السماء المرسومة'], en: ['Original', 'The drawn sky'], ur: ['اصل', 'تصویری آسمان'], id: ['Asli', 'Langit lukisan'], ms: ['Asal', 'Langit lukisan'], tr: ['Orijinal', 'Çizilmiş gökyüzü'], fr: ['Original', 'Le ciel dessiné'], es: ['Original', 'El cielo dibujado'], bn: ['মূল', 'আঁকা আকাশ'], hi: ['मूल', 'चित्रित आकाश'] }
+    for (const [l, gone] of Object.entries(GONE)) {
+      const html = fs.readFileSync(path.join(PUBLIC, l === 'ar' ? 'privacy.html' : `${l}/privacy.html`), 'utf8')
+      const quoted = [...html.matchAll(/«[\s\u00a0\u202f]*([^»]*?)[\s\u00a0\u202f]*»/g)].map((m) => m[1])
+      const { sky, viewer } = SKY_TEXT[l as 'ar'].names
+      expect(quoted, l).toEqual(expect.arrayContaining([sky, viewer]))
+      for (const g of gone) expect(quoted, `${l}: ${g}`).not.toContain(g)
+    }
   })
 
   it('each language’s page: its own address, preview and texts; the 32 in the sitemap', () => {
