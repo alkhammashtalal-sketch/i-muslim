@@ -116,6 +116,8 @@ describe('the gate’s two runs (web/scripts/gate-specs.mjs)', () => {
     expect(lists.premium).toContain('e2e/adhkar-focus-140.spec.ts')
     expect(lists.store).toContain('e2e/ink-webkit-140.spec.ts')
     expect(lists.premium).not.toContain('e2e/ink-webkit-140.spec.ts')
+    // the occasions' look over the pages of each build
+    for (const l of [lists.store, lists.premium]) expect(l).toContain('e2e/occasions-art-1224.spec.ts')
     // any other that says «the default build only» in a skip is in both runs
     for (const f of all) if (/test\.skip\([A-Z_0-9]+, '[^']*default build/.test(read(`web/${f}`))) expect(lists.store, f).toContain(f)
   })

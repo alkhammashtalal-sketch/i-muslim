@@ -33,7 +33,7 @@ import { placeNameIn } from '../v2/daily/place'
 import { totalOffset } from '../daily/hijri'
 import { lastServerHijri, loadHijriOffset, loadPrayerPrefs, loadServerHijri, prayerOptions } from '../v2/daily/store'
 import { knownEids } from '../occasions/eid-store'
-import { civilOf, dayWord, NO_EIDS, type Eids } from '../occasions/eid-rule'
+import { civilOf, dayWord, mayBeFirst, NO_EIDS, type Eids } from '../occasions/eid-rule'
 import { TODAY } from '../v2/daily/strings-today'
 import { getAdhkar, getToolHadith } from '../v2/daily/api'
 import { ADHKAR_SPLIT, countKey, loadCounts, MORNING_EVENING, partItems, type AdhkarPart as ListPart } from '../v2/daily/adhkar/adhkar-model'
@@ -425,6 +425,8 @@ export function occasionOf(lang: Lang, noon: Date, offset: number, eids: Eids = 
     // Arafah by the calendar alone, the server's word of the month not come when the file was written: a widget has no room for
     // the line that the announcement decides, so it is not named, today, tomorrow or in some days (occasions/eid-rule.ts `unsure`)
     if (occ?.occasion.key === 'arafah' && dayWord(addDays(civilOf(noon), occ.days), offset, eids)?.unsure) return {}
+    // nor Ramadan on a first of it nobody has spoken of (`mayBeFirst`): a widget's day begins at midnight, and the day at its Fajr
+    if (occ?.occasion.key === 'ramadan' && occ.days === 0 && mayBeFirst(civilOf(noon), offset, eids)) return {}
     const s = (HOME[lang] ?? HOME.en).occ
     return occ ? { occasion: joinOf(s.names[occ.occasion.key], occasionWhen(occ.days, s, lang)) } : {}
   } catch {

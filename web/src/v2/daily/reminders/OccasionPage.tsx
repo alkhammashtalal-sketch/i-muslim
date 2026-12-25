@@ -4,7 +4,7 @@
 // translation in the reader's language where it has one, the grade and the takhrij as written, the language row's
 // beside them, and the source line whose sheet holds the link (ToolParts HadithBlock). Where the fasting calendar quotes
 // a part of the same hadith (data/fasting-days.json), that part is marked, the text unchanged. Then the calendar.
-import { lazy, Suspense, useCallback, useEffect, useState } from 'react'
+import { lazy, Suspense, useEffect, useState } from 'react'
 import type { Lang } from '../../../../../shared/api'
 import { useI18n } from '../../../i18n'
 import { REMINDER_TEXT } from '../../../native/reminder-strings'
@@ -36,34 +36,48 @@ const quoteOf = (o: Pick<Occasion, 'fast'>, id: string) => {
 export const untranslated = (lang: Lang, content: string, h: Pick<ToolHadith, 'translation'>): string | null =>
   lang === 'ar' || content === 'ar' || h.translation ? null : VIRTUE_TEXT[lang].noApprovedText
 
+/** How long the reader looks at the Arabic alone while the explanation is on its way: a little past the app's own limit on a line, eight
+ *  seconds, after which it answers from its copy (native/offline.ts), so there the note never shows for a moment before it. */
+const MEANING_WAIT_MS = 10_000
+
 export function OneHadith({ o, id, title }: { o: Pick<Occasion, 'fast'>; id: string; title: string }) {
   const { lang, content } = useI18n()
   const [h, setH] = useState<ToolHadith | 'loading' | 'error'>('loading')
-  // our reviewed «معناه», its explanation translated and marked, as under the day's hadith (home/DayCard.tsx): undefined while it is read
-  const [meaning, setMeaning] = useState<SharhFile | null>()
-  const load = useCallback(() => {
+  const [again, setAgain] = useState(0)
+  // our reviewed «معناه», its explanation translated and marked, as under the day's hadith (home/DayCard.tsx): undefined while it is
+  // read, and kept with the hadith and the language it was asked for, so another language's never stands here
+  const [got, setGot] = useState<{ key: string; file: SharhFile | null } | null>(null)
+  const key = `${content}/${id}`
+  const meaning = got?.key === key ? got.file : undefined
+  useEffect(() => {
+    // an answer that comes after the language has changed is not this page's
+    let here = true
     setH('loading')
-    getToolHadith(id, content).then((v) => setH({ ...v, highlights: quoteOf(o, id) }), () => setH('error'))
-  }, [id, content, o])
-  useEffect(load, [load])
+    getToolHadith(id, content).then((v) => here && setH({ ...v, highlights: quoteOf(o, id) }), () => here && setH('error'))
+    return () => {
+      here = false
+    }
+  }, [id, content, o, again])
   const bare = typeof h === 'object' && !!untranslated(lang, content, h)
   useEffect(() => {
     if (!bare) return
     let here = true
-    setMeaning(undefined)
-    void getSharhM2(id, content).then((f) => here && setMeaning(f))
+    // no answer yet on a slow line: that there is no translation is said meanwhile, and the explanation takes its place when it comes
+    const late = setTimeout(() => setGot((g) => (g?.key === key ? g : { key, file: null })), MEANING_WAIT_MS)
+    void getSharhM2(id, content).then((file) => here && setGot({ key, file }))
     return () => {
       here = false
+      clearTimeout(late)
     }
-  }, [bare, id, content])
+  }, [bare, id, content, key])
   if (h === 'loading') return <Loading />
-  if (h === 'error') return <Failed onRetry={load} />
+  if (h === 'error') return <Failed onRetry={() => setAgain((n) => n + 1)} />
   const none = untranslated(lang, content, h)
   return (
     <div className="occ-hadith" data-testid={`occasion-hadith-${id}`}>
       <OwnTitle h={h} />
       <HadithBlock h={h} trGrade>
-        {none && meaning?.rows.sharh && <SharhM2 file={meaning} row={meaning.rows.sharh} field="sharh" withSource={false} />}
+        {none && meaning?.rows.sharh && <SharhM2 file={meaning} row={meaning.rows.sharh} field="sharh" named withSource />}
         {none && meaning !== undefined && !meaning?.rows.sharh && (
           <p className="tool-note" data-testid="occasion-untranslated">
             {none}

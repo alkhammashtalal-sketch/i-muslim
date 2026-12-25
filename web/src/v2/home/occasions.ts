@@ -12,12 +12,17 @@
 // from the twenty-ninth of Ramadan in a calendar of thirty days, whose thirtieth may be the Eid (`fitrWaits`): «بعد يومين»
 // would deny it. Nor is any other occasion counted to while the Fitr waits: «الأيام البيض بعد ١٣ يومًا», said on the twenty-ninth,
 // tells that Shawwal begins tomorrow. In the line's place stands that the announcement decides (cardHijri `unsaid`).
+// Ramadan the same (`ramadanWaits`): on the twenty-ninth of Sha'ban, and until the next day's Fajr, whether the calendar calls that
+// day «٣٠ شعبان» or «١ رمضان», until the month is said.
 import type { Lang } from '../../../../shared/api'
 import calendar from '../../../../data/calendar-events.json'
 import data from '../../../../data/occasions.json'
 import { EVENTS } from '../daily/calendar-model'
 import { hijriParts } from '../../daily/hijri'
-import { civilOf, dayWordOf, NO_EIDS, thirtieth, type Eids } from '../../occasions/eid-rule'
+import { savedPlace } from '../../daily/location'
+import { dayTimes, ymdIn } from '../../daily/prayer'
+import { loadPrayerPrefs, prayerOptions } from '../daily/store'
+import { civilOf, dayWordOf, mayBeFirst, NO_EIDS, thirtieth, type Eids } from '../../occasions/eid-rule'
 import { plural } from '../daily/format'
 import { hijriDisc } from './hijri-disc'
 import type { OccasionStrings } from './strings'
@@ -89,17 +94,27 @@ export function nextOccasion(today: Date, hijriOf: (d: Date) => HDay | null, hor
   return null
 }
 
+/** Whether the Fajr of the day has come at the saved place: from it the calendar names a day nobody has spoken of, as the look does
+ *  (occasions/engine.ts doubtfulEve). With no place there is no Fajr, and the civil day begins the day there too. */
+function dawned(now: Date): boolean {
+  const p = savedPlace()
+  return !p || !(now.getTime() < dayTimes(p, ymdIn(now, p.timeZone), prayerOptions(loadPrayerPrefs(p))).fajr.getTime())
+}
+
 /** The date card's Hijri date and its occasion line, from one offset (add-on 0071-add15 §3: the disc applies the same
  *  offset as the line, the user's and the global one), so the two never name different days. `unsaid`: the calendar writes
- *  «١ شوال» or «١٠ ذو الحجة» and nobody announced an Eid, or today or tomorrow is a thirtieth of Ramadan nobody has spoken of; so in
- *  the line's place stands that the announcement decides (daily/court-line.ts), and neither the date nor a count is taken for the
- *  Eid's word. */
+ *  «١ شوال» or «١٠ ذو الحجة» and nobody announced an Eid, or today or tomorrow is a thirtieth of Ramadan nobody has spoken of, or
+ *  Ramadan may begin tomorrow, or with this day's Fajr, and nobody has said (then no occasion at all, so no reader of this counts to
+ *  one); so in the line's place stands that the announcement decides (daily/court-line.ts), and neither the date nor a count is taken
+ *  for its word. */
 export function cardHijri(lang: string, now: Date, offset: number, eids: Eids = NO_EIDS) {
   const of = (d: Date) => hijriParts(d, offset)
   const noon = new Date(now.getFullYear(), now.getMonth(), now.getDate(), 12)
+  const [today, tomorrow] = [0, 1].map((k) => civilOf(new Date(now.getFullYear(), now.getMonth(), now.getDate() + k, 12)))
   // today or tomorrow a thirtieth nobody has spoken of: it may be the Fitr
-  const fitrWaits = [0, 1].some((k) => thirtieth(civilOf(new Date(now.getFullYear(), now.getMonth(), now.getDate() + k, 12)), offset, eids) === 'doubt')
-  return { disc: hijriDisc(lang, now, undefined, offset), occasion: nextOccasion(now, of, undefined, eids, fitrWaits), unsaid: fitrWaits || !!dayWordOf(civilOf(now), of(noon), eids)?.hidden }
+  const fitrWaits = [today, tomorrow].some((d) => thirtieth(d, offset, eids) === 'doubt')
+  const ramadanWaits = mayBeFirst(tomorrow, offset, eids) || (mayBeFirst(today, offset, eids) && !dawned(now))
+  return { disc: hijriDisc(lang, now, undefined, offset), occasion: ramadanWaits ? null : nextOccasion(now, of, undefined, eids, fitrWaits), unsaid: fitrWaits || ramadanWaits || !!dayWordOf(today, of(noon), eids)?.hidden }
 }
 
 /** How far it is, in the words the line uses: today, tomorrow, in n days (under a month), in about n months. */

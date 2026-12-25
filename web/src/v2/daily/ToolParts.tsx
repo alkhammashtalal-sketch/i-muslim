@@ -102,7 +102,7 @@ export function HadithTitle({ h, id }: { h: ToolHadith; id?: string }) {
   if (!title) return null
   const l = tr ? tr.lang : 'ar'
   return (
-    <h2 id={id} className="tool-title" lang={l} dir={l === 'ar' || l === 'ur' ? 'rtl' : 'ltr'}>
+    <h2 id={id} className="tool-title" lang={l} dir={contentDir(l)}>
       {title}
     </h2>
   )
@@ -146,7 +146,7 @@ export function HadithBlock({ h, children, trGrade = false }: { h: ToolHadith; c
         </p>
       </div>
       {tr && (
-        <p className="tool-tr" lang={tr.lang} dir={tr.lang === 'ur' ? 'rtl' : 'ltr'}>
+        <p className="tool-tr" lang={tr.lang} dir={contentDir(tr.lang)}>
           <span className="lbl">{s.translationLabel}</span>
           {tr.text}
         </p>
@@ -166,7 +166,8 @@ export function HadithBlock({ h, children, trGrade = false }: { h: ToolHadith; c
       </div>
       {trGrade && <TrSourceLine tr={withMethod2(h, trSource(h, tr), m2, content)} tier={h.tier} />}
       {children}
-      <SourceLine name={s.hadithSource} detail={fill(s.hadithNo, { n: num(Number(h.id)) })} href={hadeethEncUrl(h.id, lang)}>
+      {/* the page of the row shown: the Encyclopedia has no page of a hadith in a language it has no row of it in (404) */}
+      <SourceLine name={s.hadithSource} detail={fill(s.hadithNo, { n: num(Number(h.id)) })} href={hadeethEncUrl(h.id, tr ? tr.lang : 'ar')}>
         <p className="small">{h.version ? `${s.hadithSource} · ${h.version}` : s.hadithSource}</p>
       </SourceLine>
     </>

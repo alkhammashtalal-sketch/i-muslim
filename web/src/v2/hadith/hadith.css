@@ -478,6 +478,10 @@
   padding-top: 10px;
   border-top: 1px dashed var(--hairline);
 }
+/* its name, where the page above it has none (SharhM2 `named`) */
+.hd-m2 > .hd-part-sub {
+  margin-top: 0;
+}
 .hd-m2-badges {
   display: flex;
   flex-wrap: wrap;

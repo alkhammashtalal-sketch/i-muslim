@@ -6,7 +6,7 @@
 // no card. Pure functions: worker/test/ramadan-0072.test.ts.
 import { hijriParts } from '../../../daily/hijri'
 import { dayTimes, ymdIn, type LatLng, type PrayerOptions, type Ymd } from '../../../daily/prayer'
-import { NO_EIDS, ramadanMayGoOn, thirtieth, type Eids } from '../../../occasions/eid-rule'
+import { mayBeFirst, NO_EIDS, ramadanMayGoOn, thirtieth, type Eids } from '../../../occasions/eid-rule'
 import { governingDay, type DayTimes, type SwitchAt } from '../../../occasions/engine'
 
 const DAY = 86_400_000
@@ -16,7 +16,7 @@ export const LIVE_MAX_MS = 8 * 3600_000
 export type Hijri = { day: number; month: number; year: number }
 /** 'off': in the month's days by the date, but the occasions engine does not show Ramadan (the server's kill switch,
  *  or the switch still waiting for the reading to end): no day, no countdown, no home card. The same while nobody has said
- *  whether a day is Ramadan's thirtieth or the Eid (ramadanShownState). */
+ *  whether a day is Ramadan's thirtieth or the Eid, or its first (`waits`, whose card stays) (ramadanShownState). */
 export type Phase = 'before' | 'shaban' | 'ramadan' | 'off'
 
 /** A civil day `n` days after `d`. */
@@ -66,6 +66,9 @@ export type RamadanState = {
   dayN?: number
   /** Before Ramadan: whole days until its first day. */
   daysLeft?: number
+  /** 'off' on the night after the twenty-ninth of Sha'ban, nobody having said whether Ramadan begins with it: no days left and no
+   *  first day, only the month's name and that the announcement decides. */
+  waits?: true
 }
 
 /** Where the year is for the page and the home's card: Sha'ban (the countdown), Ramadan, or before both. */
@@ -85,7 +88,9 @@ export function ramadanState(today: Ymd, offset = 0): RamadanState | null {
  *  From the Maghrib of the calendar's twenty-ninth, with no Eid announced (`eids`, occasions/eid-rule.ts): 'off' too. The last
  *  iftar is not said to be the last by a calculation: no countdown to the next Ramadan, and none to an iftar nobody may be
  *  fasting for, until the Eid or the month's thirty is announced. In a calendar of thirty days as well: its thirtieth may be the
- *  Eid all the same, so «ليلة ٣٠ من رمضان» is not said before the announcement (eid-rule.ts `thirtieth`). */
+ *  Eid all the same, so «ليلة ٣٠ من رمضان» is not said before the announcement (eid-rule.ts `thirtieth`).
+ *  And on the night after Sha'ban's twenty-ninth, until the month is said or the next day's Fajr, as the look waits
+ *  (engine.ts doubtfulEve): 'off', with `waits`. */
 export function ramadanShownState(now: Date, timeZone: string, offset: number, shown: boolean, times: DayTimes | null, switchAt: SwitchAt = 'maghrib', eids: Eids = NO_EIDS): RamadanState | null {
   const today = ymdIn(now, timeZone)
   const day = governingDay(now, timeZone, switchAt, times)
@@ -99,6 +104,7 @@ export function ramadanShownState(now: Date, timeZone: string, offset: number, s
     if (last && last.phase === 'ramadan') return { ...last, today, phase: 'off', dayN: undefined }
   }
   if (shown && (inGov || inCivil)) return inGov ? gov : civil
+  if (eveOfDoubt(now, today, offset, times, eids)) return { ...civil, phase: 'off', dayN: undefined, daysLeft: undefined, waits: true }
   for (const d of [day, today]) {
     const h = ramadanMayGoOn(d, offset, eids) && hijriOf(d, offset)
     const last = h && ramadanState(addDays(d, -h.day), offset)
@@ -110,8 +116,17 @@ export function ramadanShownState(now: Date, timeZone: string, offset: number, s
   return { ...gov, phase: 'off', dayN: undefined }
 }
 
+/** The night, Maghrib to Fajr, of a day that may be Ramadan's first with nobody having said (eid-rule.ts mayBeFirst). Without a
+ *  place there is no Maghrib, so no night of it: the civil day, as before. */
+function eveOfDoubt(now: Date, today: Ymd, offset: number, times: DayTimes | null, eids: Eids): boolean {
+  const t = times?.(today)
+  if (!t || !Number.isFinite(t.fajr) || !Number.isFinite(t.maghrib)) return false
+  if (now.getTime() < t.fajr) return mayBeFirst(today, offset, eids)
+  return now.getTime() >= t.maghrib && mayBeFirst(addDays(today, 1), offset, eids)
+}
+
 /** The home's card shows from 1 Sha'ban to the last day of Ramadan. */
-export const cardShown = (s: RamadanState | null) => s?.phase === 'shaban' || s?.phase === 'ramadan'
+export const cardShown = (s: RamadanState | null) => s?.phase === 'shaban' || s?.phase === 'ramadan' || !!s?.waits
 
 export type TableRow = {
   n: number
