@@ -193,7 +193,8 @@ async function backButton() {
   await scene('the Quran', async () => {
     await start()
     await press('«المكتبة» in the bar', `document.querySelector('.v2-nav a[href="/quran"]')`)
-    await press('the sura in the list', `document.querySelector('a.sura-row[href$="/quran/36"]')`)
+    // by its link alone: «حبر», the premium build's own style, draws the list's rows with other names (theme/library/IndexInk.tsx)
+    await press('the sura in the list', `[...document.querySelectorAll('a[href$="/quran/36"]')].find((e) => e.getClientRects().length)`)
     await until('the sura', `document.querySelector('button.ayah-num')`, 60_000)
     await tap('button.ayah-num')
     await until('the ayah’s sheet', `document.querySelector('dialog[open]')`)
