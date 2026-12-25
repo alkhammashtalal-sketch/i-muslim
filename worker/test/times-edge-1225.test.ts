@@ -166,7 +166,7 @@ describe('two years of every day, by each country’s own method and three other
 
 describe('in the south the angle decides on every night the sun reaches it, a seventh of the night on the others (the coordinator, 25 December 2026, items 9 and 25)', () => {
   // The library asks for a seventh of the night above 48° north alone. With the middle of the night, on the nights the sun does not reach
-  // Isha's angle, their Isha came after the Fajr that follows it, on 58 to 89 nights of two years. The seventh is for those nights. On the
+  // Isha's angle, their Isha came with the Fajr that follows it or after it, on 69 to 96 nights of two years. The seventh is for those nights. On the
   // others a prayer is at its own sign: a seventh there held Fajr back, which is the end of suhoor, by 25 to 107 minutes in Ramadan 1448.
   const SOUTH: [string, LatLng, string, string][] = [
     ['Ushuaia', { lat: -54.8108, lng: -68.3159 }, 'AR', 'America/Argentina/Ushuaia'],
@@ -266,6 +266,27 @@ describe('in the south the angle decides on every night the sun reaches it, a se
       'Punta Arenas': ['isha 2027-01-21 151', 'fajr 2027-01-26 -160', 'fajr 2027-11-17 152', 'isha 2027-11-20 -142'],
       'Río Gallegos': ['isha 2027-01-13 158', 'fajr 2027-01-20 -147', 'fajr 2027-11-24 156', 'isha 2027-11-28 -146'],
     })
+  })
+  it('and from 48° on, not in the four towns alone: Puerto San Julián, 49.3° south, whose sun misses eighteen degrees for four weeks', () => {
+    const at = { lat: -49.306, lng: -67.726 }
+    const { method } = autoRule({ country: 'AR' })
+    const found: string[] = []
+    let was: Six | null = null
+    for (let u = Date.UTC(2026, 11, 1); u < Date.UTC(2027, 11, 1); u += DAY) {
+      const [t, say] = [ours(at, dayOf(u), method), new Date(u).toISOString().slice(0, 10)]
+      if (was && Math.abs(t.fajr.getTime() - was.fajr.getTime() - DAY) > 35 * MIN) found.push(`fajr ${say}`)
+      expect(Math.abs(height(at, t.isha) + 17), `${say} Isha`).toBeLessThan(0.1)
+      if (lowest(at, t.dhuhr.getTime(), -1) < -18.02) expect(Math.abs(height(at, t.fajr) + 18), `${say} Fajr`).toBeLessThan(0.1)
+      was = t
+    }
+    expect(found).toEqual(['fajr 2026-12-08', 'fajr 2027-01-05'])
+  })
+  it('but the Moonsighting Committee’s times there are its season’s own minutes: the library’s, to the bit, on every day of two years', () => {
+    for (const [name, at] of SOUTH)
+      for (let u = Date.UTC(2027, 0, 1); u < Date.UTC(2029, 0, 1); u += DAY) {
+        const [t, lib] = [ours(at, dayOf(u), 'MoonsightingCommittee'), library(at, dayOf(u), 'MoonsightingCommittee') as unknown as Six]
+        for (const k of ['fajr', 'isha'] as const) expect(t[k].getTime(), `${name} ${k} ${new Date(u).toISOString().slice(0, 10)}`).toBe(lib[k].getTime())
+      }
   })
   it.each([
     [SOUTH[0], ['23:10', '03:57'], ['01:34', '01:33']],
