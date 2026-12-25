@@ -370,6 +370,33 @@ async function barsWhole(page: Page, what: string) {
   expect(await broken(page, '.rdr-title, .rdr-who'), what).toEqual([])
 }
 const twice = (page: Page) => page.evaluate(() => void (document.documentElement.style.fontSize = '200%')).then(() => page.waitForTimeout(400))
+/** Another page as the recitation's end, a widget or an alert opens it: the address changes, the page is not loaded again. */
+const fromOutside = (page: Page, url: string) =>
+  page.evaluate((u) => {
+    history.pushState(null, '', u)
+    window.dispatchEvent(new PopStateEvent('popstate'))
+  }, url)
+/** The ayah's panel opened from its marker with the keyboard and closed by its «×», then by Escape: the marker has the focus again;
+ *  and no ring is drawn on it for a finger. */
+async function focusComesBack(page: Page) {
+  await open(page, '/quran/2')
+  const marker = page.locator('#a-3 .ayah-num')
+  for (const by of ['×', 'Escape'] as const) {
+    await marker.focus()
+    await page.keyboard.press('Enter')
+    const sheet = page.locator('dialog.sheet[open]')
+    await expect(sheet).toBeVisible()
+    if (by === '×') await sheet.locator('.sheet-head .icon-btn').click()
+    else await page.keyboard.press('Escape')
+    await expect(sheet).toHaveCount(0)
+    await expect(marker, by).toBeFocused()
+  }
+  await page.evaluate(() => (document.activeElement as HTMLElement | null)?.blur())
+  await marker.click()
+  await page.locator('dialog.sheet[open] .sheet-head .icon-btn').click()
+  await expect(page.locator('dialog.sheet[open]')).toHaveCount(0)
+  expect(await marker.evaluate((e) => getComputedStyle(e).outlineStyle), 'no ring after a press').toBe('none')
+}
 
 test.describe('the top bar', () => {
   test('the sura, and the juz and page of the ayah at the top, following the scroll; the app’s own header and bar are not here', async ({ page }) => {
@@ -884,6 +911,67 @@ test.describe('the look', () => {
 
 // The iPhone draws with WebKit: its masks, its container rules, its measure of the letters. The same checks once more in
 // it, whatever project runs the file (as update-prompt-ink-144.spec.ts does).
+test.describe('from one sura to another, and away (the independent review of 25 December)', () => {
+  test('a sura opened straight from another: at its own place, never at the other’s ayah', async ({ page }) => {
+    await open(page, '/quran/2/142')
+    await closeSheet(page)
+    await fromOutside(page, '/quran/3?lang=ar')
+    await expect(top(page).locator('h1')).toHaveText('آل عمران')
+    await page.waitForTimeout(500)
+    expect(await scrollTop(page)).toBe(0)
+    await expect(line(page)).toHaveText('من الآية ١')
+  })
+  test('the page changed from outside while the sura is read, on a slow phone: its place is kept', async ({ page }) => {
+    await open(page, '/quran/2')
+    const cdp = await page.context().newCDPSession(page)
+    await cdp.send('Emulation.setCPUThrottlingRate', { rate: 6 })
+    await readOn(page, 6000)
+    await page.waitForTimeout(1800)
+    const kept = (await stored(page, 'imuslim.reader.v1')).last.aya as number
+    expect(kept).toBeGreaterThan(10)
+    await fromOutside(page, '/today/times?lang=ar')
+    await page.waitForTimeout(1500)
+    expect((await stored(page, 'imuslim.reader.v1')).last).toEqual({ sura: 2, aya: kept })
+  })
+  test('the recitation goes on to the next sura: a page where another is read stays, its own follows', async ({ page }) => {
+    await open(page, '/quran/18')
+    await page.evaluate(() => window.dispatchEvent(new CustomEvent('recitation-next-sura', { detail: { sura: 2 } })))
+    await page.waitForTimeout(300)
+    expect(new URL(page.url()).pathname).toBe('/quran/18')
+    await page.evaluate(() => window.dispatchEvent(new CustomEvent('recitation-next-sura', { detail: { sura: 19 } })))
+    await expect(top(page).locator('h1')).toHaveText('مريم')
+  })
+  // what WebView 74 and iOS 15.0–15.3 do not read is taken away: the container's rules and `anywhere`
+  test('a long name beside the buttons at the largest text: broken inside, never under them', async ({ page }) => {
+    await open(page, '/quran/2', { lang: 'en', size: [360, 640] })
+    await twice(page)
+    await page.evaluate(() => {
+      const sheet = new CSSStyleSheet()
+      sheet.replaceSync('.rdr-foot{container:none!important}.rdr-who{overflow-wrap:normal!important}')
+      document.adoptedStyleSheets = [...document.adoptedStyleSheets, sheet]
+    })
+    const out = await page.locator('.rdr-who').evaluate((el) => {
+      const box = el.getBoundingClientRect()
+      const r = document.createRange()
+      r.selectNodeContents(el)
+      return [...r.getClientRects()].filter((x) => x.width > 0 && (x.left < box.left - 1 || x.right > box.right + 1)).length
+    })
+    expect(out).toBe(0)
+  })
+  test('the focus after the ayah’s panel is closed: on the ayah it was opened from', async ({ page }) => focusComesBack(page))
+  test('the phone turned while a sura is read: the same ayah at the top (Android; the iPhone does not turn)', async ({ page }) => {
+    await open(page, '/quran/2', { size: [390, 844] })
+    await readOn(page, 6000)
+    const was = (await firstUnder(page))!.aya
+    await page.setViewportSize({ width: 844, height: 390 })
+    await page.waitForTimeout(800)
+    expect(Math.abs((await firstUnder(page))!.aya - was)).toBeLessThanOrEqual(1)
+    await page.setViewportSize({ width: 390, height: 844 })
+    await page.waitForTimeout(800)
+    expect(Math.abs((await firstUnder(page))!.aya - was)).toBeLessThanOrEqual(1)
+  })
+})
+
 test.describe('in WebKit, the iPhone’s engine', () => {
   test.skip(!fs.existsSync(webkit.executablePath()), 'Playwright’s WebKit is not installed here (npx playwright install webkit)')
   test.setTimeout(240_000)
@@ -922,6 +1010,7 @@ test.describe('in WebKit, the iPhone’s engine', () => {
       }
   })
   inWebKit('every line of the page begins at its margin, those with an ayah’s end in them too; so does each of another riwaya', linesAtTheMargin)
+  inWebKit('the focus after the ayah’s panel is closed: on the ayah it was opened from', focusComesBack)
   inWebKit('a line that opens with «۞» begins at its margin too, on the page coloured by the tajweed', async (page) => {
     // the colours' file is made outside git: one letter of each ayah coloured here, and never the first of its line
     const a = Object.fromEntries(Array.from({ length: 286 }, (_, i) => [i + 1, [[1, 1, 2, 0]]]))

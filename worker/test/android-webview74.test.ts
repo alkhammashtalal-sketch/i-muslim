@@ -33,6 +33,12 @@ describe('the Android build for WebView 74, apart from the iPhone build', () => 
     expect(sh).toContain(`grep -q '<meta name="muslim-build" content="android-chrome74" />' "$INDEX"`)
     expect(sh).toContain('npm run build:native:android && npm run cap:sync:android')
   })
+  it('no `inset` in a style written on an element: Chrome 74 has no such property, and the CSS pass reads style sheets only', () => {
+    const files = (fs.readdirSync(path.join(WEB, 'src'), { recursive: true }) as string[]).filter((f) => f.endsWith('.tsx'))
+    expect(files.length).toBeGreaterThan(200)
+    // the reading's ground was one (App.tsx #reading-ground): no box, so by night cream letters on the paper (1.09 to 1)
+    expect(files.filter((f) => /[{,]\s*inset\s*:/.test(read(`src/${f}`)))).toEqual([])
+  })
   it('the new build dependency is in the components register', () => {
     expect(fs.readFileSync(path.join(ROOT, 'docs/COMPONENTS.csv'), 'utf8')).toMatch(/^library,@vitejs\/plugin-legacy 8\.2\.3 .*,MIT$/m)
   })
@@ -74,6 +80,10 @@ describe('android-css74.ts', () => {
     expect(css74('.t{aspect-ratio:3/4;height:38vh}')).toBe('.t{--ar74:0.75 width;aspect-ratio:3/4;height:38vh}')
     expect(css74('@media (width>=1px){.f{display:flex;gap:4px}}')).toBe('@media (width>=1px){.f{--gap74:1;display:flex;gap:4px}}')
     expect(css74('.a{color:red;gap:normal}')).toBe('.a{color:red;gap:normal}')
+    // `anywhere` is Chrome 80's: a plain value before it, and none where the rule has its own
+    expect(css74('.w{overflow-wrap:anywhere}')).toBe('.w{overflow-wrap:break-word;overflow-wrap:anywhere}')
+    expect(css74('.w{overflow-wrap:anywhere!important}')).toBe('.w{overflow-wrap:break-word!important;overflow-wrap:anywhere!important}')
+    for (const same of ['.w{word-break:break-word;overflow-wrap:anywhere}', '.w{overflow-wrap:break-word;overflow-wrap:anywhere}', '.w{overflow-wrap:normal}']) expect(css74(same)).toBe(same)
     expect(UA74.startsWith(GATE)).toBe(true)
   })
   // add-on 0072-add141 §1: an inset of calc(… env(…)) was cut at the spaces inside its brackets, which left one open in

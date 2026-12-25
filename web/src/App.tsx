@@ -744,7 +744,7 @@ export default function App() {
         <div className="column">
           <OrnamentDefs />
           {/* The sky behind the header (V2): tall on the home page, short elsewhere; the reading's own ground. */}
-          {inReading ? <div id="reading-ground" style={{ position: 'absolute', inset: 0, zIndex: 0, pointerEvents: 'none' }} aria-hidden="true" /> : <div className={`v2-sky${view === 'chat' && !inLibrary && !inVerify && !inToday && !inHadith && !inLang && !inStarter && route.view !== 'tools' && turns.length === 0 ? '' : ' is-short'}`} aria-hidden="true" />}
+          {inReading ? <div id="reading-ground" style={{ position: 'absolute', top: 0, right: 0, bottom: 0, left: 0, zIndex: 0, pointerEvents: 'none' }} aria-hidden="true" /> : <div className={`v2-sky${view === 'chat' && !inLibrary && !inVerify && !inToday && !inHadith && !inLang && !inStarter && route.view !== 'tools' && turns.length === 0 ? '' : ' is-short'}`} aria-hidden="true" />}
           {/* the daily tools draw their own one header row with the language and the settings (design-audit-1 G1 #6) */}
           {!inReading && !inToday && !inLang && !inStarter && !premiumWords && !premiumAdhkar && !premiumTasbih && !premiumLibrary && !premiumReciters && !premiumAsk && !(import.meta.env.VITE_POLISH_G1 === 'on' && view === 'chat' && route.view === 'tools') && (
           <header className="topbar v2">

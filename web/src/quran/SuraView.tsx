@@ -424,12 +424,16 @@ export function SuraView({ sura, selected, scrollTo, last = 1, onOpen, onLoaded,
             </div>
           ) : (
             <>
-              <p className="section-label ayah-list-label">
-                {t.englishMeaning}
-                <span className="badge" lang="en" dir="ltr">
-                  Sahih International
-                </span>
-              </p>
+              {/* only over ayat whose English is shown: a meaning in the reader's language has its translator's line, and in
+                  the Arabic interface there is none under the ayat */}
+              {s.ayat.some((a) => a.text_en && !a.meaning) && (
+                <p className="section-label ayah-list-label">
+                  {t.englishMeaning}
+                  <span className="badge" lang="en" dir="ltr">
+                    Sahih International
+                  </span>
+                </p>
+              )}
               {meaningSource}
               {/* the transliteration's source where it is shown (add-on 0072-add130 §1.2) */}
               {translitOn && <p className="small meaning-credit" data-testid="translit-source">{MORE[lang].translitSource}</p>}

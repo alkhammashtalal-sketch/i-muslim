@@ -29,6 +29,27 @@ describe('the strings', () => {
       expect(MUSHAF[l].listen, l).toBe(RECITATION[l].listen)
     }
   })
+  // Every view gives the name as the language's own «Surah 2» (SuraView, MushafReader, QuranBox), and in Arabic the sura's
+  // name alone. In eight languages the sentence said the word again, «Vers 5 der Sure Sure 2», at every ayah's end.
+  it('the 32 languages: the word for a sura once in an ayah\'s name', async () => {
+    const { STRINGS } = await import('../../web/src/i18n')
+    const { registerPack } = await import('../../web/src/i18n/pack-core')
+    const { BASE_LANGS, PACK_LANGS } = await import('../../shared/langs')
+    for (const l of PACK_LANGS) registerPack(l, JSON.parse(read(`web/src/i18n/packs/${l}.json`)))
+    const all = [...BASE_LANGS, ...PACK_LANGS]
+    expect(all).toHaveLength(32)
+    for (const l of all) {
+      const sura = STRINGS[l].suraNum
+      const name = l === 'ar' ? 'البقرة' : fill(sura, { n: '2' })
+      // the language's own word for a sura, by its first three letters: «Sure», «Сура», «அத்தியாயம்»
+      const word = sura.replace('{n}', ' ').match(/[\p{L}\p{M}]+/gu)!.reduce((a, b) => (b.length >= a.length ? b : a))
+      const stem = [...word.toLowerCase()].slice(0, 3).join('')
+      for (const k of ['ayahName', 'ayahLabel'] as const) {
+        const said = fill(WORD[l][k], { n: '5', name })
+        expect(said.toLowerCase().split(stem).length - 1, `${l}: ${said}`).toBe(1)
+      }
+    }
+  })
   it('no Latin letter inside the Arabic or the Urdu (CLAUDE.md §8)', () => {
     for (const l of ['ar', 'ur'] as const) for (const k of ['listenHint', 'ayahName'] as const) expect(/[A-Za-z]/.test(WORD[l][k].replace(/\{\w+\}/g, '')), `${l}.${k}`).toBe(false)
   })

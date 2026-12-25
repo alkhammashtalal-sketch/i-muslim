@@ -50,7 +50,9 @@ export function Quran({ sura, aya, onAsk, onReport }: Props) {
   const [openAya, setOpenAya] = useState<number | null>(null)
   // A long press on a word in the reading (add-on 0072-add66 §3): its ayah sheet with the word's sheet over it.
   const [wordStart, setWordStart] = useState<WordStart | null>(null)
-  const [scrollTo, setScrollTo] = useState<number | undefined>(aya)
+  // The ayah an outside link opened, with its sura: a sura opened straight from another (the recitation going on to the
+  // next, a sura found in the phone's search) is not given the other's ayah on its first drawing.
+  const [link, setLink] = useState({ sura, aya })
   const internal = useRef(false)
   const route = useRoute()
   const page = route.view === 'quran' ? route.page : undefined
@@ -73,7 +75,7 @@ export function Quran({ sura, aya, onAsk, onReport }: Props) {
       internal.current = false
       return
     }
-    setScrollTo(aya)
+    setLink((l) => (l.sura === sura && l.aya === aya ? l : { sura, aya }))
     setOpenAya(aya ?? null)
   }, [sura, aya])
 
@@ -162,7 +164,7 @@ export function Quran({ sura, aya, onAsk, onReport }: Props) {
         key={sura}
         sura={sura}
         selected={openAya ?? undefined}
-        scrollTo={scrollTo}
+        scrollTo={link.sura === sura ? link.aya : aya}
         last={place}
         onOpen={(a) => select(a)}
         onLoaded={loaded}

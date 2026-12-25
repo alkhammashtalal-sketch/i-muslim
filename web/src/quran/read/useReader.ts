@@ -116,8 +116,11 @@ export function useReadingPlace({ sura, ayat, shown, drawn, tracked, link, last,
     [bars, own, track],
   )
 
-  // The scrolling column's own events: the bars, the ayah at the top, the place at rest; a tap on the paper.
-  useEffect(() => {
+  // The scrolling column's own events: the bars, the ayah at the top, the place at rest; a tap on the paper. A layout
+  // effect, so that they are taken off in the very drawing that takes the ayat off the page: when an alert, a widget or
+  // the recitation changes the page, React's later clean-up can come after a frame, and that frame's scroll (the column
+  // is short again) was read as the reader's and wrote the sura's place as its start.
+  useLayoutEffect(() => {
     const el = column()
     if (!el) return
     let frame = 0
@@ -296,12 +299,16 @@ export function usePlayer({ sura, ayat, live }: { sura: number; ayat: { aya: num
   useEffect(() => {
     if (has && (online || here)) prime(sura).catch(() => undefined)
   }, [has, online, here, sura, reciter.read])
-  // When a whole sura ends and goes on to the next («بعد السورة»), the page follows it.
+  // When a whole sura ends and goes on to the next («بعد السورة»), its own page follows it; a reader who went on to another
+  // sura while listening is left where they read.
   useEffect(() => {
-    const go = (e: Event) => navigate(quranPath((e as CustomEvent<{ sura: number }>).detail.sura))
+    const go = (e: Event) => {
+      const next = (e as CustomEvent<{ sura: number }>).detail.sura
+      if (next === sura + 1) navigate(quranPath(next))
+    }
     window.addEventListener('recitation-next-sura', go)
     return () => window.removeEventListener('recitation-next-sura', go)
-  }, [])
+  }, [sura])
   const p = playerState({ sura, ayat: ayat.length, top: aya, has, whole: wholeOnly(sura), offline: !online && !here, rec })
   const text = {
     from: () => fmt(s.fromAyah, { n: num(p.at) }),
