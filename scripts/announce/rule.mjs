@@ -46,6 +46,39 @@ export function announcement(which, now) {
   return null
 }
 
+// The other countries an Eid of the same day is also announced for (QUEUE 25 Dec 2026 09:20 item 2), by the names of their time zones,
+// as the phones and the app's own list of cities write them.
+const ZONE = /^[A-Z][a-z]+(?:\/[A-Z][a-z]+(?:[_-][A-Z]?[a-z]+)*){1,2}$/
+/** Whether it is the name of a place's time zone that Intl knows («Asia/Kuwait»); not an offset or a clock of no place. */
+export function knownZone(z) {
+  if (typeof z !== 'string' || !ZONE.test(z) || z.startsWith('Etc/')) return false
+  try {
+    return !!new Intl.DateTimeFormat('en', { timeZone: z })
+  } catch {
+    return false
+  }
+}
+/** The places whose zone has two names: a city's row has the first, some phones answer with the second. Whoever is told is known by both. */
+const TWO_NAMES = [['Asia/Kolkata', 'Asia/Calcutta'], ['Asia/Yangon', 'Asia/Rangoon'], ['Asia/Kathmandu', 'Asia/Katmandu'], ['Asia/Ho_Chi_Minh', 'Asia/Saigon'], ['Europe/Kyiv', 'Europe/Kiev'], ['Africa/Asmara', 'Africa/Asmera']]
+export const namesOf = (z) => TWO_NAMES.find((pair) => pair.includes(z)) ?? [z]
+
+const REGION = new Intl.DisplayNames('ar', { type: 'region' })
+const LETTERS = [...'ABCDEFGHIJKLMNOPQRSTUVWXYZ']
+/** Every country's zones, by its two letters, as Intl has them. */
+const COUNTRIES = LETTERS.flatMap((a) => LETTERS.map((b) => a + b)).flatMap((cc) => {
+  const l = new Intl.Locale(`und-${cc}`)
+  const zones = l.getTimeZones?.() ?? l.timeZones ?? []
+  const name = REGION.of(cc)
+  return zones.length && name && name !== cc && cc !== 'IL' ? [{ name, zones }] : []
+})
+const countryOf = (z) => COUNTRIES.find((c) => namesOf(z).some((n) => c.zones.includes(n)))
+/** A zone in the words the person reads, its country beside it; and the zones of the same countries that were left out. */
+export const zoneText = (z) => (countryOf(z) ? `${z} (${countryOf(z).name})` : z)
+export const leftOut = (zones) => {
+  const all = new Set(zones.flatMap(namesOf))
+  return [...new Set(zones.map(countryOf).filter(Boolean))].map((c) => ({ name: c.name, zones: c.zones.filter((z) => !all.has(z)) })).filter((c) => c.zones.length)
+}
+
 const TEXT = (date) => new Intl.DateTimeFormat('ar-u-ca-gregory-nu-latn', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(at(date)))
 export const dateText = TEXT
 

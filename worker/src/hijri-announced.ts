@@ -4,10 +4,12 @@
 //   { "1448-09-01": "2027-02-08" }   the first of Ramadan: `months` names that month, 0 or −1
 //   { "1448-10-01": "2027-03-09" }   the Fitr: `eidFitr` on, on that day, for the Kingdom's zone
 //   { "1448-12-10": "2027-05-16" }   the Adha: `eidAdha` the same
+//   { "1448-10-01": { "date": "2027-03-09", "zones": ["Asia/Kuwait"] } }   an Eid other countries announced for the same day
+//                                    too: for the Kingdom's zone and theirs
 // It is the later word: over what the file says of the same month or Eid. Everything else in the file stands. A line that is not
 // one of the calendar's two days (shared/hijri-announced.ts), or a value that is no JSON, changes nothing. What is taken is said
 // back in the file as `announced`, for the tool that reads the live file after writing; the app does not read it.
-import { announcedOf } from '../../shared/hijri-announced'
+import { announcedOf, announcedZones } from '../../shared/hijri-announced'
 import { monthKey } from '../../shared/hijri-months'
 
 const isObject = (x: unknown): x is Record<string, unknown> => !!x && typeof x === 'object' && !Array.isArray(x)
@@ -30,16 +32,20 @@ export function withAnnounced(text: string, value: string | undefined): string {
   const occasions = isObject(file.occasions) ? { ...file.occasions } : {}
   // by year, so the latest Eid is the one that stands
   for (const name of Object.keys(said).sort()) {
-    const a = announcedOf(name, said[name])
+    const one = said[name]
+    const date = isObject(one) ? one.date : one
+    const a = announcedOf(name, date)
     if (!a) continue
-    announced[name] = said[name]
+    // (Ramadan is a month of the calendar, for everyone who reads it: no countries)
+    const zones = isObject(one) && a.what !== 'ramadan' ? announcedZones(one.zones) : []
+    announced[name] = zones.length ? { date, zones } : date
     if (a.what === 'ramadan') {
       months[monthKey(a.month)] = a.late ? -a.late : 0
       continue
     }
     // the Eid's day names its month by itself (hijri-file.ts)
     delete months[monthKey(a.month)]
-    occasions[a.what === 'fitr' ? 'eidFitr' : 'eidAdha'] = { on: true, date: said[name], zones: ['Asia/Riyadh'] }
+    occasions[a.what === 'fitr' ? 'eidFitr' : 'eidAdha'] = { on: true, date, zones: ['Asia/Riyadh', ...zones] }
   }
   return Object.keys(announced).length ? JSON.stringify({ ...file, months, occasions, announced }) : text
 }

@@ -3,46 +3,52 @@
 //
 //   node scripts/announce.mjs <ramadan|fitr|adha> <YYYY-MM-DD>      the day announced: 1 Ramadan, 1 Shawwal, 10 Dhul Hijjah
 //   node scripts/announce.mjs <ramadan|fitr|adha> <YYYY-MM-DD> --show    all of it but the writing, on any day
+//   node scripts/announce.mjs <fitr|adha> <the Kingdom's day> --zones Asia/Kuwait,Asia/Qatar    other countries whose own
+//                    authority announced the same day, added to the Kingdom's announcement once that is written
 //   node scripts/announce.mjs undo <ramadan|fitr|adha>              takes the announcement back
 //   --env v11        the test server in place of the app's (i-muslim-next)
 //   --confirm <date> the confirmation given beforehand (.github/workflows/announce.yml), in place of the question
 //
-// In order: the date's rule (announce/rule.mjs), the live file, what the app will say in Riyadh and in Karachi (the app's own
-// functions, announce/say.ts), the date typed again, the writing, and the live file read until it says the same. What is
+// In order: the date's rule (announce/rule.mjs), the live file, what the app will say in Riyadh, in the first of the countries
+// added and in Karachi (the app's own functions, announce/say.ts), the date typed again, the writing, and the live file read until it says the same. What is
 // written is one value of the Worker, HIJRI_ANNOUNCED, through the guard scripts/wr.sh: no code and no other file is
 // deployed, and the value is taken back as quickly. The server lays it over its own file (worker/src/app-files.ts).
 import { spawnSync } from 'node:child_process'
 import path from 'node:path'
 import process from 'node:process'
 import readline from 'node:readline/promises'
-import { announcement, check, dateText, WHICH } from './announce/rule.mjs'
+import { announcement, check, dateText, knownZone, leftOut, namesOf, WHICH, zoneText } from './announce/rule.mjs'
 
 const ROOT = path.resolve(import.meta.dirname, '..')
 export const SERVERS = { next: 'https://i-muslim-next.alkhammashtalal.workers.dev', v11: 'https://i-muslim-v11.alkhammashtalal.workers.dev' }
 export const SECRET = 'HIJRI_ANNOUNCED'
-const USAGE = 'node scripts/announce.mjs <ramadan|fitr|adha> <YYYY-MM-DD> [--show]، أو undo <ramadan|fitr|adha>'
+const USAGE = 'node scripts/announce.mjs <ramadan|fitr|adha> <YYYY-MM-DD> [--zones Asia/Kuwait,Asia/Qatar] [--show]، أو undo <ramadan|fitr|adha>'
 
 /** The arguments: the words, and the options with a value or without; null for an option it does not know. */
 export function args(list) {
-  const o = { words: [], env: 'next', show: false, confirm: null }
+  const o = { words: [], env: 'next', show: false, confirm: null, zones: null }
   for (let i = 0; i < list.length; i++) {
     const a = list[i]
     if (a === '--show') o.show = true
     else if (a === '--env') o.env = list[++i] ?? ''
     else if (a === '--confirm') o.confirm = list[++i] ?? ''
+    else if (a === '--zones') o.zones = (list[++i] ?? '').split(/[,،\s]+/).filter(Boolean)
     else if (a.startsWith('-')) return null
     else o.words.push(a)
   }
   return o
 }
 
-/** The announcements the server holds, with this one added or taken out: the day announced for each Hijri day. */
-export function changed(live, key, date) {
+/** The announcements the server holds, with this one added or taken out: for each Hijri day the day announced, or with the other
+ *  countries it is announced for, { date, zones }. */
+export function changed(live, key, said) {
   const next = { ...live }
-  if (date) next[key] = date
+  if (said) next[key] = said
   else delete next[key]
   return Object.fromEntries(Object.entries(next).sort(([a], [b]) => (a < b ? -1 : 1)))
 }
+const dayOf = (said) => (typeof said === 'string' ? said : (said?.date ?? null))
+const zonesOf = (said) => (Array.isArray(said?.zones) ? said.zones : [])
 const same = (a, b) => JSON.stringify(changed(a, '', null)) === JSON.stringify(changed(b, '', null))
 
 /** The whole of it. `d`: the clock and what reaches outside (the live file, the app's words, the question, the writing),
@@ -53,9 +59,12 @@ export async function run(list, d) {
   const url = o && SERVERS[o.env]
   const undo = o?.words[0] === 'undo'
   const which = undo ? o.words[1] : o?.words[0]
-  if (!url || !WHICH[which] || o.words.length !== 2) return stop(USAGE, 2)
+  if (!url || !WHICH[which] || o.words.length !== 2 || (o.zones && (undo || !o.zones.length))) return stop(USAGE, 2)
   const date = undo ? null : o.words[1]
   const { ar } = WHICH[which]
+  if (o.zones && which === 'ramadan') return stop('البلدان للعيدين وحدهما: رمضان يُكتب شهرًا في تقويم المملكة.')
+  const strange = (o.zones ?? []).filter((z) => !knownZone(z))
+  if (strange.length) return stop(`لا أعرف هذا التوقيت: ${strange.join('، ')}. يُكتب بحروفه هكذا: Asia/Kuwait`)
   const rule = undo ? { ok: true, of: announcement(which, d.now) } : check(which, date, d.now)
   if (!rule.ok && !(rule.early && o.show)) return stop(rule.why)
   const { of } = rule
@@ -69,14 +78,24 @@ export async function run(list, d) {
   const before = file?.announced
   if (!before || typeof before !== 'object') return stop('الخادم الحي لا يعرف الإعلان بعد: يُنشر خادم 1.4.0 أولًا. لم أكتب شيئًا.')
   if (undo && !before[of.key]) return stop(`لا إعلان مكتوب لـ${ar}.`)
-  const after = changed(before, of.key, date)
-  const want = date ?? before[of.key]
+  const [held, others] = [dayOf(before[of.key]), zonesOf(before[of.key])]
+  // the countries are added to the Kingdom's announcement of the same day; shown alone, as if that were written
+  if (o.zones && !held && !o.show) return stop(`إعلان المملكة لم يُكتب بعد. يُكتب أولًا: node scripts/announce.mjs ${which} ${date}`)
+  if (o.zones && held && held !== date) return stop(`المكتوب على الخادم إعلان المملكة ليوم ${dateText(held)}، ولا تُضاف بلدان ليوم غيره. والمكتوب هنا ${dateText(date)}.`)
+  // the same day again says nothing new of the countries; another day is the Kingdom's alone, and theirs were of the day before it
+  const zones = held === date ? [...new Set([...others, ...(o.zones ?? []).flatMap(namesOf)])].filter((z) => z !== 'Asia/Riyadh') : (o.zones ?? []).flatMap(namesOf).filter((z) => z !== 'Asia/Riyadh')
+  const after = changed(before, of.key, date && (zones.length ? { date, zones } : date))
+  const want = date ?? held
+  const places = (list) => (list.length ? `، ومعها ${list.map(zoneText).join('، ')}` : '')
   d.print(`${ar} ${of.key.slice(0, 4)}`)
   d.print(`  في التقويم: ${dateText(of.calendar)}`)
-  d.print(`  على الخادم الآن: ${before[of.key] ? dateText(before[of.key]) : 'لا إعلان'}`)
-  d.print(`  بعد الكتابة: ${date ? dateText(date) : 'لا إعلان'}\n`)
+  d.print(`  على الخادم الآن: ${held ? dateText(held) + places(others) : 'لا إعلان'}`)
+  d.print(`  بعد الكتابة: ${date ? dateText(date) + places(zones) : 'لا إعلان'}`)
+  if (date && held && held !== date && others.length) d.print('  البلدان المكتوبة كانت لليوم السابق، فتُزال معه.')
+  for (const c of o.zones ? leftOut(zones) : []) d.print(`  تنبيه: ${c.name} لها توقيتات أخرى لم تُكتب: ${c.zones.join('، ')}`)
+  d.print('')
   try {
-    d.print(await d.say({ which, evening: of.evening, date: want, announced: after }))
+    d.print(await d.say({ which, evening: of.evening, date: want, announced: after, zone: o.zones?.find((z) => z !== 'Asia/Riyadh') }))
   } catch (e) {
     return stop(`لم أستطع عرض ما سيقوله التطبيق، فلم أكتب شيئًا.\n${e.message}`)
   }
@@ -93,7 +112,7 @@ export async function run(list, d) {
     await d.wait(i ? 5_000 : 2_000)
     const f = await d.live(url).catch(() => null)
     if (!f?.announced || !same(f.announced, after)) continue
-    d.print(`✓ الملف الحي يقول: ${ar} ${date ? dateText(date) : 'بلا إعلان'}. ويصل التطبيق خلال خمس دقائق من فتحه.`)
+    d.print(`✓ الملف الحي يقول: ${ar} ${date ? dateText(date) + places(zones) : 'بلا إعلان'}. ويصل التطبيق خلال خمس دقائق من فتحه.`)
     if (date) d.print(`للتراجع: ${back}`)
     return 0
   }
@@ -110,8 +129,9 @@ const real = {
     if (!r.ok) throw new Error(`أجاب ${r.status}`)
     return r.json()
   },
-  /** What the app says with these announcements on the server, in Riyadh and in Karachi: each by its own clock. */
-  say({ which, evening, date, announced }) {
+  /** What the app says with these announcements on the server, in Riyadh, in the first country added and in Karachi: each by its own
+   *  clock. */
+  say({ which, evening, date, announced, zone }) {
     const at = (TZ) => {
       const r = spawnSync(path.join(ROOT, 'worker/node_modules/.bin/vite-node'), [path.join(ROOT, 'scripts/announce/say.ts')], {
         cwd: path.join(ROOT, 'worker'),
@@ -122,7 +142,7 @@ const real = {
       if (r.status !== 0) throw new Error((r.stderr || r.error?.message || '').trim().split('\n').slice(0, 4).join('\n'))
       return r.stdout.trimEnd()
     }
-    return ['Asia/Riyadh', 'Asia/Karachi'].map(at).join('\n')
+    return [...new Set(['Asia/Riyadh', ...(zone ? [zone] : []), 'Asia/Karachi'])].map(at).join('\n')
   },
   async ask(question) {
     if (!process.stdin.isTTY) return null

@@ -1,5 +1,6 @@
 // The Supreme Court's three announcements as the app's server keeps them (QUEUE 24 Dec 2026 23:42 item 8): the civil day of
-// 1 Ramadan, of 1 Shawwal and of 10 Dhul-Hijjah under their Hijri names, { "1448-10-01": "2027-03-09" }. scripts/announce.mjs
+// 1 Ramadan, of 1 Shawwal and of 10 Dhul-Hijjah under their Hijri names, { "1448-10-01": "2027-03-09" }; for an Eid that other
+// countries announced for the same day too, { "1448-10-01": { "date": "2027-03-09", "zones": ["Asia/Kuwait"] } }. scripts/announce.mjs
 // writes them, in the evening they are made, as one value of the Worker (HIJRI_ANNOUNCED); worker/src/hijri-announced.ts lays
 // them over the deployed file. Which day may be written for each is judged here as in the tool (scripts/announce/rule.mjs; the
 // two are held together by worker/test/announce-1224.test.ts): the calendar's day or the day after it. A value of any other day,
@@ -25,4 +26,19 @@ export function announcedOf(name: string, date: unknown): { what: Announced; mon
   if (first === null) return null
   const late = n - (first + Number(k[2].slice(3)) - 1)
   return late >= 0 && late <= LATE_MAX ? { what: WHAT[k[2]], month, late } : null
+}
+
+/** The other countries of an announcement, by their zones' names as the phones write them: «Asia/Kuwait», known to Intl; anything else
+ *  is nobody's (scripts/announce/rule.mjs `knownZone`, held together by the same test). */
+const ZONE = /^[A-Z][a-z]+(?:\/[A-Z][a-z]+(?:[_-][A-Z]?[a-z]+)*){1,2}$/
+export function announcedZones(zones: unknown): string[] {
+  const known = (z: unknown): z is string => {
+    if (typeof z !== 'string' || !ZONE.test(z) || z.startsWith('Etc/') || z === 'Asia/Riyadh') return false
+    try {
+      return !!new Intl.DateTimeFormat('en', { timeZone: z })
+    } catch {
+      return false
+    }
+  }
+  return Array.isArray(zones) ? [...new Set(zones.filter(known))] : []
 }

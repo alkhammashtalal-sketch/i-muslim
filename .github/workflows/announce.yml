@@ -24,6 +24,10 @@ on:
         description: 'the same date again to write it; empty: shown only'
         type: string
         default: ''
+      zones:
+        description: 'an Eid other countries announced for the same day: their time zones (Asia/Kuwait,Asia/Qatar); empty: the Kingdom alone'
+        type: string
+        default: ''
 permissions:
   contents: read
 concurrency:
@@ -49,6 +53,7 @@ jobs:
           WHICH: ${{ inputs.which }}
           DATE: ${{ inputs.date }}
           AGAIN: ${{ inputs.again }}
+          ZONES: ${{ inputs.zones }}
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_ANNOUNCE_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           WRANGLER_SEND_METRICS: 'false'
@@ -61,5 +66,6 @@ jobs:
             "undo "*) set -- undo "${WHICH#undo }" ;;
             *) set -- "$WHICH" "$DATE" ;;
           esac
+          if [ -n "$ZONES" ]; then set -- "$@" --zones "$ZONES"; fi
           if [ -n "$AGAIN" ]; then set -- "$@" --confirm "$AGAIN"; else set -- "$@" --show; fi
           node scripts/announce.mjs "$@"

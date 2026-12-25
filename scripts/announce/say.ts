@@ -9,14 +9,18 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { withAnnounced } from '../../worker/src/hijri-announced'
 import { hijriFileAt } from '../../worker/src/hijri-file'
+// @ts-expect-error a plain script, no types
+import { knownZone, zoneText } from './rule.mjs'
 
-type What = { which: 'ramadan' | 'fitr' | 'adha'; evening: string; date: string; announced: Record<string, string> }
+type What = { which: 'ramadan' | 'fitr' | 'adha'; evening: string; date: string; announced: Record<string, string | { date: string; zones: string[] }> }
 const PLACES: Record<string, { name: string; lat: number; lng: number; timeZone: string; country: string; source: string }> = {
   'Asia/Riyadh': { name: 'الرياض', lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh', country: 'SA', source: 'city' },
   'Asia/Karachi': { name: 'كراتشي', lat: 24.8607, lng: 67.0011, timeZone: 'Asia/Karachi', country: 'PK', source: 'city' },
 }
-const place = PLACES[process.env.TZ ?? '']
-if (!place) throw new Error(`say.ts: TZ is one of ${Object.keys(PLACES).join(', ')}`)
+const zone = process.env.TZ ?? ''
+if (!knownZone(zone)) throw new Error(`say.ts: TZ is a place's time zone, not «${zone}»`)
+// another country by its zone's name: what is said here is by the calendar and the announcement, where no spot on the map is asked for
+const place = PLACES[zone] ?? { name: zoneText(zone), lat: 0, lng: 0, timeZone: zone, country: '', source: 'city' }
 const { which, evening, date, announced } = JSON.parse(fs.readFileSync(0, 'utf8')) as What
 const FILE = withAnnounced(fs.readFileSync(path.resolve(import.meta.dirname, '../../web/public/config/hijri.json'), 'utf8'), JSON.stringify(announced))
 
