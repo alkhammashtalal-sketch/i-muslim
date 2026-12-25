@@ -396,7 +396,8 @@
   min-height: 64px;
   margin: 0;
   padding: 18px 0 0;
-  padding-inline-start: 22px;
+  /* (22, less the two points the buttons' gap took: the words keep their room) */
+  padding-inline-start: 20px;
   align-self: center;
   border: 0;
   border-radius: 999px;
@@ -441,7 +442,7 @@
 .g2-ask .voice {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
 }
 .g2-ask .voice-toggle,
 .g2-ask .voice-mic > button {

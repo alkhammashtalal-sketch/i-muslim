@@ -11,6 +11,7 @@
 //   BASE_URL=http://localhost:<port> [ASK286_SHOTS=<dir>] npx playwright test e2e/ask-286.spec.ts --project mobile
 import fs from 'node:fs'
 import { expect, test, type Locator, type Page } from '@playwright/test'
+import { INTERFACE_LANGS } from '../../shared/langs'
 import { SUGGESTIONS } from '../src/config/suggestions'
 import { HOME } from '../src/v2/home/strings'
 import { pastWelcome } from './past-welcome'
@@ -218,6 +219,72 @@ for (const lang of ['ar', 'en', 'ur', 'fr'] as L[])
       // a typed question runs in its own direction; the empty box keeps the page's
       if (n) expect(dir).toBe(lang === 'ar' || lang === 'ur' ? 'rtl' : 'ltr')
     })
+
+/** The box as it was before 25 December: 4 points between the buttons, the frame's sides and the field's start wider. */
+const BEFORE = `
+  .mh-ask { padding-inline: clamp(14px, 5vw, 22px) !important }
+  .mh-ask .ask-card .ask-actions, .mh-ask .ask-card .voice { gap: 4px !important }
+  .mh-ask .ask-card textarea#q { padding-inline-start: 16px !important }
+  .mh-ask .ask-card form.is-stacked textarea#q { padding-inline-end: 16px !important }`
+
+// The coordinator, 25 December, item 27: 8 points between the three buttons (CLAUDE.md §8), «كلمات السؤال لا تُقص في أي لغة على 360،
+// ولا يزيد ارتفاع الصندوق سطرًا على 390». What the gaps take comes from the frame's sides and the field's start, not from the words:
+// their room is what it was, so on no phone, in no language and with no font does a line break that did not.
+for (const width of [360, 390])
+  test(`§3 the buttons 8 points apart, the words whole and the box no taller for it, ${width}, in the 32 languages`, async ({ page, browserName }) => {
+    test.setTimeout(420_000)
+    await page.setViewportSize({ width, height: 844 })
+    await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)|^https?:\/\/[^/]+\/api\//, (r) => r.abort())
+    await pastWelcome(page)
+    const read = () =>
+      page.locator('.mh-ask form').evaluate((f) => {
+        const el = f.querySelector('textarea')!
+        const cs = getComputedStyle(el)
+        const g = document.createElement('canvas').getContext('2d')!
+        g.font = cs.font
+        const words = el.placeholder.split(/\s+/).map((w) => g.measureText(w).width)
+        const line = g.measureText(el.placeholder).width
+        // the placeholder as the box holds it: as a value for a moment (a placeholder does not count in scrollHeight)
+        const [was, h] = [el.value, el.clientHeight]
+        el.value = el.placeholder
+        const need = el.scrollHeight
+        el.value = was
+        const b = [...f.querySelectorAll('.voice-toggle, .mic-btn, .ask-now.send')].filter((x) => x.getClientRects().length).map((x) => x.getBoundingClientRect()).sort((x, y) => x.left - y.left)
+        return {
+          words: Math.max(...words),
+          line,
+          room: el.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight),
+          cut: need - h,
+          stacked: f.classList.contains('is-stacked'),
+          tall: f.getBoundingClientRect().height,
+          gaps: b.slice(1).map((x, i) => +(x.left - b[i].right).toFixed(2)),
+        }
+      })
+    const out: string[] = []
+    const seen: string[] = []
+    for (const lang of INTERFACE_LANGS) {
+      await page.goto(`/?lang=${lang}`)
+      await boxOf(page)
+      await page.waitForTimeout(200)
+      const now = await read()
+      const style = await page.addStyleTag({ content: BEFORE })
+      await page.waitForTimeout(200)
+      const then = await read()
+      await style.evaluate((e) => (e as HTMLElement).remove())
+      seen.push(`${lang} ${now.line.toFixed(1)}/${now.room.toFixed(1)}${now.stacked ? ' stacked' : ''}`)
+      const at = `${lang} ${JSON.stringify({ now, then })}`
+      // (the three of them, where the browser can record)
+      if (browserName === 'chromium') expect(now.gaps.length, at).toBe(2)
+      if (now.gaps.some((x) => x < 7.99)) out.push(`${lang}: the buttons ${now.gaps.join(' and ')} apart`)
+      if (now.words > now.room + 0.5) out.push(`${lang}: a word of ${now.words.toFixed(1)} in ${now.room.toFixed(1)}`)
+      if (now.cut > 1) out.push(`${lang}: ${now.cut} points of the words out of the box`)
+      if (now.stacked !== then.stacked || now.tall > then.tall + 0.5) out.push(`${lang}: the box ${then.tall} → ${now.tall}${now.stacked && !then.stacked ? ', the buttons under the words' : ''}`)
+      // (the comparison is with the box as it was, not with itself)
+      expect(then.gaps[0], at).toBeCloseTo(4, 1)
+    }
+    console.log('ROOM', width, seen.join(', '))
+    expect(out).toEqual([])
+  })
 
 test('§3 an English question in the Arabic box runs from the left', async ({ page }) => {
   await open(page, 'ar')

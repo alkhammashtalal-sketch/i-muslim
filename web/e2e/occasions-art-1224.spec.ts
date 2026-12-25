@@ -452,8 +452,14 @@ const belt = (page: Page) =>
       const base = (b: DOMRect) => b.top + (b.height * m.fontBoundingBoxAscent) / (m.fontBoundingBoxAscent + m.fontBoundingBoxDescent)
       return [base(r[0]) - m.actualBoundingBoxAscent, base(r.at(-1)!) + m.actualBoundingBoxDescent]
     }
-    const pill = box('[data-testid=mihrab-occasion]')
-    return { next: Math.max(ink('.mh-next-name')![1], ink('.mh-next-in')![1]), bar: box('.v2-nav').top, hint: ink('[data-testid=mihrab-kaaba-label]'), medal: box('.mh-medal-svg').bottom, pill: [pill.top, pill.bottom], band: [box('.mh-next .mh-band-svg > rect').top, box('.mh-next .mh-band-svg > rect').bottom], table: box('[data-testid=mihrab-table]').bottom, wide: document.documentElement.scrollWidth > innerWidth }
+    const line = document.querySelector('[data-testid=mihrab-occasion]')!
+    const pill = line.getBoundingClientRect()
+    // what answers a finger 22 points over the line's middle and under it (its first and last pixel of the 44)
+    const touch = [-22, 21].every((d) => {
+      const at = document.elementFromPoint(pill.left + pill.width / 2, pill.top + pill.height / 2 + d)
+      return !!at && (at === line || line.contains(at))
+    })
+    return { touch, next: Math.max(ink('.mh-next-name')![1], ink('.mh-next-in')![1]), bar: box('.v2-nav').top, hint: ink('[data-testid=mihrab-kaaba-label]'), medal: box('.mh-medal-svg').bottom, pill: [pill.top, pill.bottom], band: [box('.mh-next .mh-band-svg > rect').top, box('.mh-next .mh-band-svg > rect').bottom], table: box('[data-testid=mihrab-table]').bottom, wide: document.documentElement.scrollWidth > innerWidth }
   })
 
 test('an occasion’s own day, 390 by 844: its line stands in the place of the medallion’s hint, and the next prayer’s line by 720, eight points over the app’s bar, in the 32 languages', async ({ page }) => {
@@ -506,6 +512,8 @@ for (const [w, h, top, bottom, langs, both] of [
         if (!low) {
           under.push(`${lang} ${when}`)
           if (y.pill[0] - y.hint![1] < 3.5 || Math.abs(y.band[0] - y.pill[1] - 8) > 0.6) out.push(`${lang} ${when}: the line between the hint and the band ${at}`)
+          // (it is 34 points high as drawn; under the table it is in v2-0072-visual-audit.spec.ts)
+          if (!y.touch) out.push(`${lang} ${when}: the line under 44 points for the finger`)
         } else {
           if (y.pill[0] - y.table < 8) out.push(`${lang} ${when}: the line by the table`)
           if (y.band[0] - y.hint![1] < 4.5) out.push(`${lang} ${when}: the hint by the band ${at}`)

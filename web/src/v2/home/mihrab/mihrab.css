@@ -739,7 +739,8 @@
 .mh-ask {
   position: relative;
   margin: 50px clamp(18px, 9.3vw, 40px) 0;
-  padding: 22px clamp(14px, 5vw, 22px) 20px;
+  /* (the sides two points less than they were, and the field's start four: the 8 the buttons' gaps took, so the words keep their room) */
+  padding: 22px clamp(12px, calc(5vw - 2px), 20px) 20px;
   border: 1.5px solid #b8913f;
   outline: 1px solid rgba(167, 127, 51, 0.45);
   outline-offset: 4px;
@@ -845,7 +846,7 @@
   min-height: 54px;
   margin: 0;
   padding: 14px 4px 14px 0;
-  padding-inline-start: 16px;
+  padding-inline-start: 12px;
   border: 0;
   border-radius: 999px;
   background: transparent;
@@ -858,15 +859,15 @@
   position: relative;
   z-index: 1;
 }
-/* the 16 px at the capsule's round end and the 4 px by the buttons stay where they are when a question typed in the other
+/* the 12 px at the capsule's round end and the 4 px by the buttons stay where they are when a question typed in the other
  * direction turns the field (AskCard.tsx dir="auto", add-on 0072-add286 §3): an English line in the Arabic box does not
  * run into the round end */
 [dir='rtl'] .mh-ask textarea {
   padding-left: 4px;
-  padding-right: 16px;
+  padding-right: 12px;
 }
 [dir='ltr'] .mh-ask textarea {
-  padding-left: 16px;
+  padding-left: 12px;
   padding-right: 4px;
 }
 /* the field draws nothing (the capsule is the form's ::before), so it clips nothing either: its pill radius rounded a
@@ -916,7 +917,7 @@
   align-self: center;
   display: flex;
   align-items: center;
-  gap: 4px;
+  gap: 8px;
   margin: 0;
   /* the send's circle concentric with the capsule's round end (add-on 0072-add286 §3): 7 px from its edge as from its
    * top and bottom (54 − 40 = 2 × 7); 5 px put the arrow too far to the edge */
@@ -927,7 +928,7 @@
 .mh-ask .voice {
   display: inline-flex;
   align-items: center;
-  gap: 4px;
+  gap: 8px;
 }
 .mh-ask .voice-toggle,
 .mh-ask .voice-mic > button {
@@ -966,8 +967,8 @@
 }
 .mh-ask .ask-actions,
 .mh-ask .voice {
-  /* 4 px (was 6): the room beside them a one-line question needs */
-  gap: 4px;
+  /* 8 px (was 4): no two buttons nearer (CLAUDE.md §8; the coordinator, 25 December, item 27) */
+  gap: 8px;
 }
 .mh-ask .voice-toggle,
 .mh-ask .mic-btn,
@@ -1007,8 +1008,8 @@
   grid-row: 2 / span 2;
 }
 .mh-ask form.is-stacked textarea {
-  padding-left: 16px;
-  padding-right: 16px;
+  padding-left: 12px;
+  padding-right: 12px;
 }
 .mh-ask form.is-stacked .ask-actions {
   grid-column: 1;
@@ -1500,7 +1501,8 @@
 .mh-page .ask-card .voice-toggle::after,
 .mh-page .ask-card .ask-now.send::after,
 .mh-page .sc-arrange::after,
-.mh-page .wc-link::after {
+.mh-page .wc-link::after,
+.mh-page .mh-occ::after {
   content: '';
   position: absolute;
   left: 50%;
@@ -1517,7 +1519,8 @@
 .mh-page .ask-card .voice-toggle,
 .mh-page .ask-card .ask-now.send,
 .mh-page .sc-arrange,
-.mh-page .wc-link {
+.mh-page .wc-link,
+.mh-page .mh-occ {
   position: relative;
 }
 /* An open card's header in this skin is its count line alone (31 px at 390): its hit area runs 44 pt tall, over the
