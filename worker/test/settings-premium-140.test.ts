@@ -292,7 +292,7 @@ describe('on: every row of SettingsSheet is in the premium page', () => {
     const src = read('web/src/v2/polish/settings/SettingsPremium.tsx')
     expect(src).toMatch(/<Sheet open=\{lookOpen\} onClose=\{\(\) => setLookOpen\(false\)\} title=\{sky\.section\}>\n\s*<LookSettings\n/)
     expect(src).toMatch(/onClick=\{\(\) => openLook\(\)\} data-testid="sp-look-all"/)
-    expect(execFileSync('git', ['diff', '--stat', BASE, '--', 'web/src/native/AppIconSettings.tsx', 'web/src/native/FajrAlarmSettings.tsx', 'web/src/storage', ':!web/src/storage/erase.ts', 'web/src/trust', ':!web/src/trust/DisputedBadge.tsx', 'web/src/v2/answer', ':!web/src/v2/answer/HadithBox.tsx', ':!web/src/v2/answer/Clarify.tsx', ':!web/src/v2/answer/ReplyAyah.tsx', ':!web/src/v2/answer/TafsirBox.tsx', 'web/src/anylang', ':!web/src/anylang/ready-ui/ko.json', ':!web/src/anylang/WorldSettings.tsx', ':!web/src/anylang/DraftMtNote.tsx', ':!web/src/anylang/anylang.css', ...WORDS.map((f) => `:!${f}`)], { cwd: ROOT, encoding: 'utf8' })).toBe('')
+    expect(execFileSync('git', ['diff', '--stat', BASE, '--', 'web/src/native/AppIconSettings.tsx', 'web/src/native/FajrAlarmSettings.tsx', 'web/src/storage', ':!web/src/storage/erase.ts', 'web/src/trust', ':!web/src/trust/DisputedBadge.tsx', 'web/src/v2/answer', ':!web/src/v2/answer/answer.css', ':!web/src/v2/answer/HadithBox.tsx', ':!web/src/v2/answer/Clarify.tsx', ':!web/src/v2/answer/ReplyAyah.tsx', ':!web/src/v2/answer/TafsirBox.tsx', 'web/src/anylang', ':!web/src/anylang/ready-ui/ko.json', ':!web/src/anylang/WorldSettings.tsx', ':!web/src/anylang/DraftMtNote.tsx', ':!web/src/anylang/anylang.css', ...WORDS.map((f) => `:!${f}`)], { cwd: ROOT, encoding: 'utf8' })).toBe('')
     for (const f of WORDS) expect(beforeArList(f, read(f)), f).toBe(execFileSync('git', ['show', `${BASE}:${f}`], { cwd: ROOT, encoding: 'utf8' }))
     // DisputedBadge.tsx and Clarify.tsx differ by the ayah in «حبر»'s own letters alone (24 December 2026, ReplyAyah.tsx), folding to the base without it
     const folded = read('web/src/trust/DisputedBadge.tsx')
@@ -303,6 +303,10 @@ describe('on: every row of SettingsSheet is in the premium page', () => {
       .replace("import { ReplyAyah } from './ReplyAyah'\n", '')
       .replace(/ {8}\) : import\.meta\.env\.VITE_THEME_INK === 'on' \? \(\n {10}<ReplyAyah id=\{q\.id\} text=\{q\.text\} \/>\n/, '')
     expect(near).toBe(execFileSync('git', ['show', `${BASE}:web/src/v2/answer/Clarify.tsx`], { cwd: ROOT, encoding: 'utf8' }))
+    // answer.css differs by the row of the sources' buttons alone: 8 points between two of them (CLAUDE.md §8), taken from their sides, and
+    // each 44 wide at the least (25 December 2026)
+    const row = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/v2/answer/answer.css'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[+-](?![+-])\s*(?!\/\*)\S/.test(l))
+    expect(row).toEqual(['-  gap: 6px;', '+  gap: 8px;', '-  padding: 0 12px;', '+  padding: 0 11px;', '+  min-width: 44px;', '+  justify-content: center;'])
     // DraftMtNote.tsx differs by the size of its words alone: 13 px in the language picker too (24 December 2026)
     const draft = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/anylang/DraftMtNote.tsx'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[+-](?![+-])/.test(l) && !/^[+-]\s*\/\//.test(l))
     expect(draft.map((l) => l.replace(/ = .*$/, '').replace(/\s+/g, ' '))).toEqual(['- const style', '+ const style'])

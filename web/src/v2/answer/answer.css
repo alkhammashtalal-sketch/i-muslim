@@ -280,7 +280,10 @@
   align-items: center;
   gap: 6px;
   min-height: 44px;
-  padding: 0 12px;
+  /* 11 px, 12 while the row's gaps were 6 (CLAUDE.md §8: 8 between two buttons): the four stand on one row where they did */
+  padding: 0 11px;
+  min-width: 44px;
+  justify-content: center;
   border-radius: 999px;
   background: var(--card);
   color: var(--text);
