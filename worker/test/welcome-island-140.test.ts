@@ -13,7 +13,7 @@ import { DEFAULT_DESIGN, DESIGNS } from '../../web/src/v2/welcome/design'
 import { ISLANDS } from '../../web/src/v2/welcome/island'
 import { CAP, CHAIN, CHAIN_SIDE, FRAME, NOTCHES, SKY, SKY_SRC, chainClip, cutoutOf, frameOf, notchSkyOf, skyOf } from '../../web/src/v2/welcome/flower'
 import { IslandFrame, SkyPatch } from '../../web/src/v2/welcome/island-frame'
-import { artBox } from '../../web/src/v2/welcome/Welcome'
+import { ART_RATIO, artBox, barUnder } from '../../web/src/v2/welcome/Welcome'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const read = (p: string) => fs.readFileSync(path.join(ROOT, p), 'utf8')
@@ -196,7 +196,20 @@ describe('items 5 and 6: the frame stays; the rest unchanged', () => {
     expect(artBox(375, 667, none, true)).toEqual(artBox(375, 667, none))
     const src = fs.readFileSync(path.join(__dirname, '../../web/src/v2/welcome/Welcome.tsx'), 'utf8')
     expect(src).toContain('artBox(window.innerWidth, window.innerHeight, NO_INSETS, FLOWER)')
-    expect(src).toContain("artBox(vw, vh, NO_INSETS, FLOWER) : android ? artBox(vw, vh, { ...insets, top: 0 }, FLOWER) : artBox(vw, vh, insets, FLOWER)")
+    expect(src).toContain("artBox(vw, vh, NO_INSETS, FLOWER) : android ? artBox(vw, vh, { ...insets, top: 0, bottom: barUnder(vh, insets.bottom) }, FLOWER) : artBox(vw, vh, insets, FLOWER)")
+    // the meadow goes on under a bar of three buttons: the painting as wide as the screen there (the river to both edges), the two
+    // marks' foot (95.4% of it) three points and more above the bar
+    const phones = [[412, 915], [360, 800], [384, 854], [393, 873], [411, 914], [360, 780], [384, 832], [393, 851], [412, 892], [320, 640]] as const
+    for (const [w, h] of phones)
+      for (const bar of [0, 16, 24, 48]) {
+        const b = artBox(w, h, { top: 0, right: 0, left: 0, bottom: barUnder(h, bar) }, true)
+        expect(b.top, `${w} × ${h}, ${bar}`).toBe(0)
+        expect(h - bar - 0.954 * b.height, `${w} × ${h}, ${bar}`).toBeGreaterThanOrEqual(2.99)
+        if (h >= (w / ART_RATIO) * 0.999) expect(b.width, `${w} × ${h}, ${bar}`).toBe(w)
+        // and never stretched past the 2% it is allowed
+        expect(Math.abs(b.width / b.height / ART_RATIO - 1), `${w} × ${h}, ${bar}`).toBeLessThanOrEqual(0.0201)
+      }
+    expect(barUnder(915, 0)).toBe(0)
     // Android whatever its cutout: a hole at a corner is counted in the top inset too, with the status bar hidden
     expect(src).toContain('        android = isAndroid()\n')
   })

@@ -79,9 +79,38 @@ describe('the welcome page (WelcomeOccasion.tsx)', () => {
         const half = (ART[p.art].w * h) / ART[p.art].h / 2 + Math.sin((SWAY_DEG * Math.PI) / 180) * h
         const away = Math.abs(p.x[i] - ring.x) - half
         expect(away, set).toBeGreaterThan(ring.r + 8)
-        if (set !== 'ramadan') expect(i ? 440 - (p.x[i] + half) : p.x[i] - half, set).toBeGreaterThan(44)
+        if (set === 'ramadan') continue
+        expect(i ? 440 - (p.x[i] + half) : p.x[i] - half, set).toBeGreaterThan(44)
+        // a star's middle by the medallion's, and still it covers neither of the painting's own two beside it (their rays to x 57, from 379)
+        const still = (ART[p.art].w * h) / ART[p.art].h / 2
+        expect(Math.abs(p.top[i] + 0.7536 * h - ring.y), set).toBeLessThan(1)
+        expect(i ? 379 - (p.x[i] + still) : p.x[i] - still - 57, set).toBeGreaterThan(0)
       }
     }
+  })
+  it('where the painting is drawn a little off its own shape (2% at the most), the layer goes with it and the rings stay on the cloud', async () => {
+    const W = await import('../../web/src/v2/occasions-art/WelcomeOccasion')
+    // 412 × 892 with a bar of three buttons: 412 × 881.5, 1.1% under its shape. The cloud is laid by the painting's height and keeps its own
+    // size, so its rim at x is where it was from the cloud's middle; the ring's top, drawn at k, comes to it
+    for (const k of [0.98, 1, 1.02])
+      for (const set of ['ramadan', 'eidFitr'] as const) {
+        const p = W.welcomePairs(set, k).inner!
+        const middle = (0.26524 * 2857) / 3
+        for (const i of [0, 1] as const) expect((p.top[i] + 1) * k - (middle * k + (W.rimAt(p.x[i]) - middle)), `${set} ${k}`).toBeCloseTo(0, 1)
+      }
+    const s = read('web/src/v2/occasions-art/WelcomeOccasion.tsx')
+    expect(s).toContain('transform: `scale(${u}, ${u * k})`')
+    expect(read('web/src/v2/welcome/Welcome.tsx')).toContain('<WelcomeOccasion art={occasion} scene={scene} u={u} height={box.height} />')
+  })
+  it('the stars here are the home’s own in outline, their colours alone moved; the right lantern the left one turned', async () => {
+    const { ART } = await import('../../web/src/v2/occasions-art/model')
+    expect(png('wl-fitr.webp')).toEqual([ART.fitr1.w, ART.fitr1.h])
+    expect(png('wl-adha.webp')).toEqual([ART.adha1.w, ART.adha1.h])
+    expect(read('web/src/v2/occasions-art/WelcomeOccasion.tsx')).toContain('src={HERE}')
+    const css = read('web/src/v2/occasions-art/occ-art.css')
+    expect(css).toMatch(/\.wl-occ \.oa-hang\[data-side='right'\] img \{\n  transform: scaleX\(-1\);/)
+    // the home's right lantern as it was approved
+    expect(css).not.toMatch(/(^|\n)\.oa-hang\[data-side='right'\]/)
   })
   it('each light lies over the painting’s own drawing, at its scale', async () => {
     const { LIGHTS } = await import('../../web/src/v2/occasions-art/WelcomeOccasion')

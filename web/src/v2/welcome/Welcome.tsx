@@ -84,6 +84,12 @@ export function artBox(vw: number, vh: number, safe: Insets = NO_INSETS, top = f
   return { left: safe.left, top: top ? safe.top : safe.top + (h - height) / 2, width: w, height }
 }
 
+/** What is kept under the flower arch of Android's navigation bar: the meadow below the two marks goes on behind the bar, their foot (95.4%
+ *  of the painting) three points above it at the least, its own buttons some 14 further down. Counted whole, a bar of three buttons left the
+ *  painting four to six points short of each side of most screens of 19.5:9 and 20:9, and the river stopped before the edge. `vh`: the
+ *  screen's height; `bottom`: the bar's inset. */
+export const barUnder = (vh: number, bottom: number) => Math.max(0, vh - (vh - bottom - 3) / 0.954)
+
 const IcGlobe = () => (
   <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true" focusable="false">
     <circle cx="12" cy="12" r="9" />
@@ -208,7 +214,7 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
         setTop(ft)
       }
       setBox((b) => {
-        const n = edge ? artBox(vw, vh, NO_INSETS, FLOWER) : android ? artBox(vw, vh, { ...insets, top: 0 }, FLOWER) : artBox(vw, vh, insets, FLOWER)
+        const n = edge ? artBox(vw, vh, NO_INSETS, FLOWER) : android ? artBox(vw, vh, { ...insets, top: 0, bottom: barUnder(vh, insets.bottom) }, FLOWER) : artBox(vw, vh, insets, FLOWER)
         return n.left === b.left && n.top === b.top && n.width === b.width && n.height === b.height ? b : n
       })
     }
@@ -452,14 +458,13 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
       <div className="wl-safe" ref={safe} aria-hidden="true" />
       {/* only where the painting leaves room beside it: never under the painting while a slow phone decodes it */}
       {FLOWER && box.left >= 0.5 && <div className="wl-edge" aria-hidden="true" data-testid="welcome-flower-edge" style={{ ...S_EDGE, top: box.top, height: box.height }} />}
-      {FLOWER && paintSrc && screen.h - box.top - box.height >= 0.5 && <FlowerFoot src={paintSrc} box={box} h={screen.h - box.top - box.height} />}
       <div className="wl-art" ref={scene} dir="ltr" style={{ left: box.left, top: box.top, width: box.width, height: box.height, ['--u' as string]: `${u}px` }}>
         {paintSrc && <img className="wl-paint" ref={paint} src={paintSrc} alt="" aria-hidden="true" decoding="sync" draggable={false} />}
         {sky && <SkyPatch sky={sky} box={box} />}
         {FLOWER && top === 'chain' && <FlowerChain clip={chainClip(cut, box.top, box.height)} side={sky ? CHAIN_SIDE : 0} />}
         {import.meta.env.VITE_OCC_LANTERNS === 'on' && WelcomeOccasion && occasion && (
           <Suspense fallback={null}>
-            <WelcomeOccasion art={occasion} scene={scene} u={u} />
+            <WelcomeOccasion art={occasion} scene={scene} u={u} height={box.height} />
           </Suspense>
         )}
         {!brief && (
@@ -504,23 +509,32 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
         )}
         <span className="wl-mark wl-mark-palm" role="img" aria-label={t.logoPalm} />
       </div>
+      {FLOWER && paintSrc && screen.h - box.top - box.height >= 0.5 && <FlowerFoot src={paintSrc} box={box} h={screen.h - box.top - box.height} />}
       {island && !FLOWER && <IslandOrnament island={island} w={screen.w} h={screen.h} />}
       {frame ? <IslandFrame frame={frame} w={screen.w} h={screen.h} /> : cut?.rect && <FlowerCap cut={cut} x={box.left + (CHAIN_X / 1320) * box.width} w={screen.w} h={screen.h} />}
     </div>
   )
 }
 
-/** Under the flower arch, on a screen taller than it (most Android phones, 20:9: some 20 points, and the navigation bar's inset): its
- *  meadow goes on to the screen's foot, the painting's own last rows turned over, and the edge strip's beside it. It ended there in a
- *  straight line over the page's lapis (CLAUDE.md §8 «حتى لا يتكرر» 4). The same picture, so nothing more is read or decoded. */
+/** Under the flower arch, on a screen taller than it (most Android phones, 20:9: some 20 points and more): its meadow goes on to the
+ *  screen's foot, where it ended in a straight line over the page's lapis (CLAUDE.md §8 «حتى لا يتكرر» 4). The painting's own last strip
+ *  of grass, under the marks, laid again under itself, turned left for right and then back, so that no tuft stands over its twin; each
+ *  comes in over FOOT_FADE. The same picture, so nothing more is read or decoded. */
+const FOOT_STRIP = 0.0617
+const FOOT_FADE = 18
 function FlowerFoot({ src, box, h }: { src: string; box: { left: number; top: number; width: number; height: number }; h: number }) {
-  const over: CSSProperties = { position: 'absolute', top: 0, height: box.height, transform: 'scaleY(-1)' }
+  const strip = FOOT_STRIP * box.height
+  const step = strip - FOOT_FADE
+  const mask = `linear-gradient(180deg, rgba(0, 0, 0, 0) 0, rgb(0, 0, 0) ${FOOT_FADE}px)`
   return (
-    <div className="wl-foot" aria-hidden="true" data-testid="welcome-flower-foot" style={{ position: 'absolute', left: 0, right: 0, top: box.top + box.height, height: h, overflow: 'hidden', pointerEvents: 'none' }}>
-      {box.left >= 0.5 && <div style={{ ...S_EDGE, ...over }} />}
-      <img src={src} alt="" draggable={false} style={{ ...over, left: box.left, width: box.width, maxWidth: 'none' }} />
-      {/* and into the meadow's own green (its last rows' mean) before the first tuft of grass turned over is seen */}
-      <div style={{ position: 'absolute', inset: 0, backgroundImage: 'linear-gradient(180deg, rgba(69, 84, 48, 0) 0, rgba(69, 84, 48, 0.92) 18px, rgb(69, 84, 48) 34px)' }} />
+    <div className="wl-foot" aria-hidden="true" data-testid="welcome-flower-foot" style={{ position: 'absolute', left: 0, right: 0, top: box.top + box.height - FOOT_FADE, height: h + FOOT_FADE, overflow: 'hidden', pointerEvents: 'none' }}>
+      {/* beside a painting narrower than the screen, the edge strip's last rows go on as they do beside it */}
+      {box.left >= 0.5 && <div style={{ ...S_EDGE, top: FOOT_FADE, height: box.height, transform: 'scaleY(-1)' }} />}
+      {Array.from({ length: Math.ceil(h / step) }, (_, i) => (
+        <div key={i} style={{ position: 'absolute', left: box.left, width: box.width, top: i * step, height: strip, overflow: 'hidden', WebkitMaskImage: mask, maskImage: mask, transform: i % 2 ? undefined : 'scaleX(-1)' }}>
+          <img src={src} alt="" draggable={false} style={{ position: 'absolute', left: 0, bottom: 0, width: box.width, height: box.height, maxWidth: 'none' }} />
+        </div>
+      ))}
     </div>
   )
 }

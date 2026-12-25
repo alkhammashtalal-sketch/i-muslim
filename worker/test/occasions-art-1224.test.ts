@@ -121,8 +121,8 @@ describe('no ornament nearer than 8 points to a text (the rule 4 of islamic-art-
       expect(b.toString('ascii', 12, 16)).toBe('VP8X')
       expect([b.readUIntLE(24, 3) + 1, b.readUIntLE(27, 3) + 1]).toEqual([a.w, a.h])
     }
-    // and the welcome page's two lights, the painting's own crescent and sun (occasions-word-1225.test.ts)
-    expect(fs.readdirSync(path.join(DIR, 'art')).sort()).toEqual(['adha1.webp', 'adha2.webp', 'fitr1.webp', 'fitr2.webp', 'lamp2.webp', 'lamp3.webp', 'wl-moon.webp', 'wl-sun.webp'])
+    // and the welcome page's: the painting's own crescent and sun lit, the stars in its colours (occasions-word-1225.test.ts)
+    expect(fs.readdirSync(path.join(DIR, 'art')).sort()).toEqual(['adha1.webp', 'adha2.webp', 'fitr1.webp', 'fitr2.webp', 'lamp2.webp', 'lamp3.webp', 'wl-adha.webp', 'wl-fitr.webp', 'wl-moon.webp', 'wl-sun.webp'])
   })
 })
 

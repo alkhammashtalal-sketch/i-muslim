@@ -273,7 +273,7 @@ describe('the ornaments’ records (docs/COMPONENTS.csv)', () => {
     const csv = read('docs/COMPONENTS.csv').split('\n')
     const dir = 'web/src/v2/occasions-art/art'
     const files = fs.readdirSync(path.join(ROOT, dir)).filter((f) => /\.(webp|png|jpe?g|avif)$/.test(f))
-    expect(files).toHaveLength(8)
+    expect(files).toHaveLength(10)
     for (const f of files) {
       const b = fs.readFileSync(path.join(ROOT, dir, f))
       const row = csv.filter((r) => r.includes(`${dir}/${f}`))

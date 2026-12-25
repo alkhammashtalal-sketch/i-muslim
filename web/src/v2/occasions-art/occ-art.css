@@ -199,9 +199,18 @@
 .wl:not(.wl-drawn) .wl-occ * {
   animation-play-state: paused;
 }
-/* a star is wider than a lantern, and its light by its width: here it stays round the star, off the roses beside it */
+/* over the painting's lapis a pale light turns to grey: amber here, and near the lamp. A star has no flame: its light goes no
+ * further than itself. */
+.wl-occ .oa-glow {
+  background: radial-gradient(circle closest-side, rgba(255, 190, 84, 0.95), rgba(255, 172, 62, 0.62) 42%, rgba(250, 156, 46, 0.26) 62%, rgba(240, 140, 30, 0) 86%);
+  transform: scale(0.77);
+}
 .wl-occ[data-set^='eid'] .oa-glow {
-  transform: scale(0.58);
+  transform: scale(0.33);
+}
+/* the right one is the left one turned: the lit pane of each toward the middle */
+.wl-occ .oa-hang[data-side='right'] img {
+  transform: scaleX(-1);
 }
 .oa-lit {
   position: absolute;
