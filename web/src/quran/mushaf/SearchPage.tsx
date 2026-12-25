@@ -2,7 +2,8 @@ import { lazy, useEffect, useMemo, useState } from 'react'
 import { useI18n } from '../../i18n'
 import { countSepOf } from '../../i18n/digits'
 import { fmt, numFmt } from '../format'
-import { navigate, mushafPagePath } from '../route'
+import { navigate, mushafPagePath, quranPath } from '../route'
+import { pagesHere } from './pages-here'
 import { addMushafFont, loadMushaf, mushafFamily, mushafInfo, type MushafData } from '../uthmani'
 import { IcSearch } from '../../v2/reading/icons'
 import { PageHead } from '../../v2/reading/ui'
@@ -58,9 +59,11 @@ export function SearchPage() {
   const res = useMemo(() => (data && tab === 'word' ? searchWords(data, q, { limit: 200 }) : null), [data, q, tab])
   const rootRes = useMemo(() => (data && tab === 'root' && roots && roots !== 'missing' ? searchRoot(data, roots, q, { limit: 200 }) : null), [data, roots, q, tab])
   const name = (n: number) => suras?.find((x) => x.n === n)?.name ?? num(n)
+  // On its page with the word lit, where a print is drawn here; in the text, at its own ayah (before 25 December the page's
+  // address led there to the first ayah of the page, whatever word had been found).
   const open = (h: Hit) => {
     setLit(h.page, [h])
-    navigate(mushafPagePath(h.page))
+    navigate(pagesHere() ? mushafPagePath(h.page) : quranPath(h.sura, h.aya))
   }
   const rootsHere = roots !== null && roots !== 'missing'
   // The corpus is in the data only when its file was there at build time (scripts/ingest/roots-build.mjs).
