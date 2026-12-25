@@ -310,13 +310,14 @@ const toTop = (page: Page) => page.evaluate(() => document.querySelectorAll('.dt
  *  «هو الله» are where every page of «حبر» has them, on the home and in the settings); and all of it joined. */
 const words = (page: Page, but = 'none') =>
   page.evaluate((but) => {
-    // (a number's digits and what parts two of them may be «حبر»'s own, tests 20 and 26: here they are read alike)
+    // (a number's digits and what parts two of them may be «حبر»'s own, tests 20 and 26: here they are read alike; and a comma that ends a
+    // run, as where the words of a name are kept on one line, v2/hadith/adab.tsx, is the comma it is in the whole)
     const flat = (s: string) =>
       s
         .replace(/[٠-٩]/g, (d) => String(d.charCodeAt(0) - 0x660))
         .replace(/[۰-۹]/g, (d) => String(d.charCodeAt(0) - 0x6f0))
         .replace(/[\s\u00a0\u202f]+/g, ' ')
-        .replace(/ [·✦] |، /g, ' · ')
+        .replace(/ [·✦] |، ?/g, ' · ')
         .trim()
     const runs: string[] = []
     const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT)
@@ -361,7 +362,7 @@ test('1. every text and name of «مزخرف» is in «حبر», on every screen
 /** Every text's contrast with the ground painted under it: the page shot with its letters clear, and under each word's own
  *  box the middle of that ground's lightness (a hairline or a star crossing it is not the ground). */
 async function contrasts(page: Page) {
-  const tag = await page.addStyleTag({ content: '* { color: transparent !important; -webkit-text-fill-color: transparent !important; text-shadow: none !important }' })
+  const tag = await page.addStyleTag({ content: '* { color: transparent !important; -webkit-text-fill-color: transparent !important; text-shadow: none !important } svg text, svg tspan { fill: transparent !important }' })
   const ground = (await page.screenshot({ animations: 'disabled', caret: 'hide' })).toString('base64')
   await tag.evaluate((e) => e.remove())
   return page.evaluate(async (src) => {
@@ -402,11 +403,12 @@ async function contrasts(page: Page) {
       const under = px[px.length >> 1]
       let alpha = 1
       for (let e: Element | null = p; e; e = e.parentElement) alpha *= Number(getComputedStyle(e).opacity)
-      const m = (s.color.match(/[\d.]+/g) ?? []).map(Number)
+      // (a word of a drawing, as the qibla's dial, has its colour in its fill)
+      const m = ((p instanceof SVGElement ? s.fill : s.color).match(/[\d.]+/g) ?? []).map(Number)
       alpha *= m[3] ?? 1
       const ink = [0, 1, 2].map((i) => m[i] * alpha + under[i] * (1 - alpha))
       const [a, b] = [lum(ink), lum(under)].sort((u, v) => v - u)
-      out.push({ text: `${p.tagName.toLowerCase()}.${String(p.className).split(' ')[0]} «${n.textContent.trim().slice(0, 24)}»`, ratio: (a + 0.05) / (b + 0.05) })
+      out.push({ text: `${p.tagName.toLowerCase()}.${(p.getAttribute('class') ?? '').split(' ')[0]} «${n.textContent.trim().slice(0, 24)}»`, ratio: (a + 0.05) / (b + 0.05) })
     }
     return out
   }, ground)

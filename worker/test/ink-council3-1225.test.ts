@@ -285,6 +285,33 @@ describe('ح. the type, the middles, the room', () => {
       }
     expect(read('web/src/theme/calendar/CalendarInk.tsx')).toContain("!kind && !single && 'is-bare'")
   })
+  it('where the canvas gives whole pixels «حبر» reads the words at ten times the size; where it gives a pixel’s parts, and in «مزخرف», once', async () => {
+    const { finer } = await import('../../web/src/v2/ink-centre')
+    const font = "normal 600 14px 'IBM Plex Sans', system-ui"
+    const asked: string[] = []
+    const g = {
+      font,
+      // «33» in Plex: 9.8 over its line and a fifth of a pixel under it
+      measureText() {
+        asked.push(this.font)
+        return { actualBoundingBoxAscent: 98, actualBoundingBoxDescent: 2, actualBoundingBoxLeft: -6, actualBoundingBoxRight: 163 }
+      },
+    }
+    const m = (up: number, down: number) => ({ actualBoundingBoxAscent: up, actualBoundingBoxDescent: down }) as TextMetrics
+    const read = (x: TextMetrics) => {
+      const k = { ascent: 10, descent: 1, left: 0, right: 17 }
+      finer(k, g as never, '33', font, '14px', x)
+      return k
+    }
+    const once = { ascent: 10, descent: 1, left: 0, right: 17 }
+    expect(read(m(10, 1))).toEqual({ ascent: 9.8, descent: 0.2, left: -0.6, right: 16.3 })
+    expect([asked, g.font]).toEqual([["normal 600 140px 'IBM Plex Sans', system-ui"], font])
+    expect(read(m(9.8, 0.17))).toEqual(once)
+    root.dataset.style = 'ornate'
+    expect(read(m(10, 1))).toEqual(once)
+    root.dataset.style = 'ink'
+    expect(asked).toHaveLength(1)
+  })
   it('a name and what is under it stand apart; the disc’s lines open where a mosque’s name is; the stars’ line is an edge by day', () => {
     for (const [f, sel] of [
       ['mosques/mosques-ink.css', '.mo .ik-row-t + .ik-row-s'],
