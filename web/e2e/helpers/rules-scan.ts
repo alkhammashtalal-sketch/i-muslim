@@ -4,7 +4,7 @@ import type { Page } from '@playwright/test'
 // spacing-talal1216.spec.ts, where its four findings are told), and «لا كرت داخل كرت», the gap of two controls, no letter-spacing on
 // Arabic and no Latin in an Arabic line (measure, written for ink-rules-140.spec.ts).
 //   e2e/spacing-talal1216.spec.ts, e2e/ink-rules-140.spec.ts, e2e/rules-screens-1225.spec.ts
-export type Finding = { kind: 'near' | 'clip' | 'ink' | 'edge'; at: number; detail: string }
+export type Finding = { kind: 'near' | 'clip' | 'ink' | 'edge'; at: number; detail: string; box?: number[] }
 
 /** The page's own ornament and its whole-width bands (as overlap-0072-add263's DECOR). */
 export const DECOR = ['[data-decor]', '[data-full-bleed]', '[class*="glow"]', '[class*="backdrop"]', '.mh-hero', '.mh-bandrow', '.mh-orn', '.mh-orn-band', '.mh-colophon', '.v2-sky', '.v2-nav', '.topbar', 'header', '.footer-marks', '.sheet-backdrop', 'canvas', '[class*="hero"]', '.sky-full'].join(',')
@@ -13,7 +13,8 @@ export const DECOR = ['[data-decor]', '[data-full-bleed]', '[class*="glow"]', '[
 export function scan(o: { at: number; decor: string; top: number; bottom: number; asks: string[]; within?: string }) {
   const W = innerWidth
   const H = innerHeight
-  const out: { kind: string; at: number; detail: string }[] = []
+  const out: { kind: string; at: number; detail: string; box?: number[] }[] = []
+  const both = (...rs: { left: number; top: number; right: number; bottom: number }[]) => [Math.min(...rs.map((r) => r.left)), Math.min(...rs.map((r) => r.top)), Math.max(...rs.map((r) => r.right)), Math.max(...rs.map((r) => r.bottom))].map((n) => Math.round(n))
   const name = (e: Element) => {
     const c = typeof (e as HTMLElement).className === 'string' ? (e as HTMLElement).className.trim().split(/\s+/).slice(0, 2).join('.') : ''
     const t = e.getAttribute('data-testid') ?? e.getAttribute('data-card')
@@ -107,7 +108,7 @@ export function scan(o: { at: number; decor: string; top: number; bottom: number
       if (a.f !== b.f || a.e.contains(b.e) || b.e.contains(a.e) || passing(a, b)) continue
       const words = rows(a.e, b.e) ? [inkOf(a.e, true), inkOf(b.e, true)] : null
       const g = words ? (words[0] && words[1] ? gap(words[0], words[1]) : null) : gap(a.r, b.r)
-      if (g !== null && g < 8) out.push({ kind: 'near', at: o.at, detail: `${name(a.e)} and ${name(b.e)} ${g.toFixed(1)} px apart` })
+      if (g !== null && g < 8) out.push({ kind: 'near', at: o.at, detail: `${name(a.e)} and ${name(b.e)} ${g.toFixed(1)} px apart`, box: both(a.r, b.r) })
     }
   // near: texts of different blocks (a card, a section, a button: one block's own lines are its typography)
   const UNIT = `[data-card], .yd-frame, .wc, .mh-card, section, form, header, nav, footer, li, label, ${CONTROL}`
@@ -130,7 +131,7 @@ export function scan(o: { at: number; decor: string; top: number; bottom: number
       // the points of one list are one block, as a paragraph's lines are
       if (a.unit?.tagName === 'LI' && b.unit?.tagName === 'LI' && a.unit.parentElement === b.unit.parentElement && !painted(a.unit) && !painted(b.unit)) continue
       const g = gap(a.r, b.r)
-      if (g !== null && g < 8) out.push({ kind: 'near', at: o.at, detail: `«${a.el.textContent!.trim().slice(0, 16)}» and «${b.el.textContent!.trim().slice(0, 16)}» (${name(a.el)} / ${name(b.el)}) ${g.toFixed(1)} px apart` })
+      if (g !== null && g < 8) out.push({ kind: 'near', at: o.at, detail: `«${a.el.textContent!.trim().slice(0, 16)}» and «${b.el.textContent!.trim().slice(0, 16)}» (${name(a.el)} / ${name(b.el)}) ${g.toFixed(1)} px apart`, box: both(a.r, b.r) })
     }
 
   // clip: texts, buttons and pictures cut by an ancestor that clips
@@ -157,11 +158,11 @@ export function scan(o: { at: number; decor: string; top: number; bottom: number
     const c = cutBy(t.el, t.r)
     if (!c) continue
     seen.add(t.el)
-    out.push({ kind: 'clip', at: o.at, detail: `«${t.el.textContent!.trim().slice(0, 16)}» (${name(t.el)}) cut ${c.past.toFixed(1)} px by ${name(c.x)}` })
+    out.push({ kind: 'clip', at: o.at, detail: `«${t.el.textContent!.trim().slice(0, 16)}» (${name(t.el)}) cut ${c.past.toFixed(1)} px by ${name(c.x)}`, box: both(t.r) })
   }
   for (const c of controls) {
     const k = cutBy(c.e, c.e.getBoundingClientRect())
-    if (k) out.push({ kind: 'clip', at: o.at, detail: `${name(c.e)} cut ${k.past.toFixed(1)} px by ${name(k.x)}` })
+    if (k) out.push({ kind: 'clip', at: o.at, detail: `${name(c.e)} cut ${k.past.toFixed(1)} px by ${name(k.x)}`, box: both(c.r) })
   }
   // what a button paints inside it (a card's fold mark, §6.1): its painted parts, each whole
   for (const c of controls)
