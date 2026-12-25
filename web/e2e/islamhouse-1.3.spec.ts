@@ -152,7 +152,8 @@ for (const lang of ['fa', 'tr', 'zh', 'ja'])
     const keys = Object.keys(book.rows)
     await quiet(page)
     // the morning and evening lists: each row of the book under its box, and nothing credited to the book that is not its
-    // own (a dhikr it lacks may show HadeethEnc's or another book's meaning since add-on 0072-add266, with its own credit)
+    // own (a dhikr it lacks may show HadeethEnc's or another book's meaning since add-on 0072-add266, with its own credit: one of
+    // the three publishers say-model.ts reads)
     for (const part of ['morning', 'evening'] as const) {
       await page.goto(`/today/adhkar?lang=${lang}&part=${part}`)
       await expect(page.locator('.tool-card').first()).toBeVisible()
@@ -160,7 +161,7 @@ for (const lang of ['fa', 'tr', 'zh', 'ja'])
       for (const m of await page.locator('.dhikr-hisn[data-testid^="hisn-"]').all()) {
         const k = (await m.getAttribute('data-testid'))!.slice('hisn-'.length)
         if (await m.locator(`[data-testid="hisn-credit"][href="${book.source.url}"]`).count()) expect(book.rows[k], `${k}: credited to the book`).toBeTruthy()
-        else if (await m.getByTestId('dhikr-meaning').count()) await expect(m.getByTestId('hisn-credit').first()).toHaveAttribute('href', /^https:\/\//)
+        else if (await m.getByTestId('dhikr-meaning').count()) await expect(m.getByTestId('hisn-credit').first()).toHaveAttribute('href', /^https:\/\/(?:islamhouse|hadeethenc|binwahaf)\.com\//)
       }
       await noSideScroll(page)
       await shot(page, `hisn-${lang}-${part}`)

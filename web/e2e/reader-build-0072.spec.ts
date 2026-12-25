@@ -1,7 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
-import { fontsHere, installPrints, routeCdn, routeSync } from './helpers/packages'
+import { fontsHere, installPrints, pageWords, routeCdn, routeSync } from './helpers/packages'
 import { closeSheet, openOptions, openRow } from './helpers/reader-options'
 // The options of the text reader are the rows of «…» since its new screen (approved by Talal 24 December, reader-1224):
 // what was pressed before the first ayah is opened from there; what each sheet holds is checked as before.
@@ -331,13 +331,11 @@ test('a page font whose bytes are not that page\'s (another page\'s font): the C
 })
 
 test('an ayah-end row whose number is not its ayah\'s: the page falls back to the Complex\'s text', async ({ page }) => {
-  await page.route(/\/api\/qf\/page\/76(\?|$)/, async (r) => {
-    const res = await r.fetch()
-    const j = (await res.json()) as { words: { t: string; a: number; u: string | null; q: string | null }[] }
-    const end = j.words.find((w) => w.t === 'end')!
-    end.u = end.q = end.q === '٧' ? '٨' : '٧'
-    await r.fulfill({ response: res, json: j })
-  })
+  // (the page's own words, as routeSync gives them, but for the first of its numbers)
+  const words = pageWords('v2', 76)
+  const end = words.find((w) => w.t === 'end')!
+  end.u = end.q = end.q === '٧' ? '٨' : '٧'
+  await page.route(/\/api\/qf\/page\/76(\?|$)/, (r) => r.fulfill({ json: { page: 76, words, font: 'v2', source: { name: 'Quran Foundation', url: 'https://quran.foundation' } } }))
   await page.goto('/quran/page/76')
   await expect(page.locator('.mp-fallback')).toBeVisible({ timeout: 30_000 })
   await expect(page.locator('.mp .mw')).toHaveCount(0)

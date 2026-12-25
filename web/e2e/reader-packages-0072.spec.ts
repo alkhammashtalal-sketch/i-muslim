@@ -28,8 +28,10 @@ async function openSheet(page: Page, lang = 'ar') {
 const keptFiles = (page: Page) =>
   page.evaluate(async () => (typeof caches === 'undefined' ? 0 : (await (await caches.open('mushaf-packages')).keys()).length))
 
+// (the prints are offered while our server's pages are on: routeSync; off, no download is, which qf-compliance-140.spec.ts holds)
 test('«المصاحف» from the text view: three prints, nothing on the device, each size written before it downloads', async ({ page }) => {
   await routeCdn(page)
+  await routeSync(page, 'off')
   await openSheet(page)
   const s = sheet(page)
   for (const [k, size] of [['v4', '٥٣٫٦'], ['v2', '٩٧٫٨'], ['v1', '٤٨٫٠']] as const) {
@@ -45,6 +47,7 @@ test('«المصاحف» from the text view: three prints, nothing on the device
 
 test('the English sheet', async ({ page }) => {
   await routeCdn(page)
+  await routeSync(page, 'off')
   await openSheet(page, 'en')
   await expect(sheet(page).getByTestId('download-v4')).toHaveText('Download (53.6 MB)')
   await shot(page, 'sheet-en')
@@ -178,6 +181,7 @@ test('where colour fonts or their palettes are not drawn, the 1439 print is not 
     CSS.supports = ((a: string, b?: string) => (String(a).startsWith('font-palette') ? false : b === undefined ? real(a) : real(a, b))) as typeof CSS.supports
   })
   await routeCdn(page)
+  await routeSync(page, 'off')
   await openSheet(page)
   await expect(sheet(page).getByTestId('print-v4')).toHaveCount(0)
   await expect(sheet(page).getByTestId('print-v2')).toBeVisible()

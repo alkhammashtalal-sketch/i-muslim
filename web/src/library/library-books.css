@@ -70,9 +70,11 @@
 /* every edition 44 px to the finger (docs/V2_UI_SPEC.md: every button 44; a link was touched on its line alone, 24 px), by an
  * invisible box centred on it as the home's controls have (add-on 0072-add252 §3.3); nothing drawn changes. Where the
  * reader's language has several (two or three, of two books), and in the list of the other languages, the lines stand 44
- * apart (their 23.8 and 21), so no two boxes meet. */
+ * apart (their 23.8 and 21; at another size of the text what is left of 44.2 after the line, and no less than 8), so no
+ * two boxes meet. */
 .lib-mine.is-many {
   row-gap: 21px;
+  row-gap: max(8px, calc(44.2px - 1.7em));
 }
 .lib-mine a,
 .lib-others a {
@@ -125,6 +127,7 @@
  * one to the next as above: they were 2.8 px apart, the line's leading alone */
 .lib-others li + li {
   margin-top: 21px;
+  margin-top: max(8px, calc(44.2px - 1.7em));
 }
 .lib-n {
   color: var(--muted);
