@@ -135,6 +135,9 @@ test.describe('1 equality with the classic screen', () => {
         const at = '2027-02-20T12:00:00Z'
         await open(page, OLD, '/today/ramadan', lang, at, city)
         await page.getByTestId('ramadan-table').waitFor({ timeout: 60_000 })
+        // (it opens on Fajr, Maghrib and Isha since 25 December; the whole table is «كل المواقيت»)
+        await page.getByTestId('ramadan-view-all').click()
+        await expect(page.getByTestId('ramadan-table')).toHaveAttribute('data-view', 'all')
         const oldR = await page.locator('[data-testid="ramadan-table"] tbody tr').evaluateAll((rows) => rows.map((r) => [...r.querySelectorAll('td')].slice(1).map((c) => (c as HTMLElement).innerText)))
         await open(page, BASE, '/today/ramadan', lang, at, city)
         await page.getByTestId('ramadan-view-all').click()

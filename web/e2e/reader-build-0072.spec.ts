@@ -18,7 +18,8 @@ import { closeSheet, openOptions, openRow } from './helpers/reader-options'
 // reader-packages-0072.spec.ts has the packages' own tests.
 const PUB = path.resolve(import.meta.dirname, '../public')
 test.skip(!fontsHere, 'needs the page fonts and the Complex materials (node scripts/qf/mushaf-assets.mjs) and the Uthmanic layer')
-test.use({ serviceWorkers: 'block' })
+// One page at a time, on both projects: a wide screen shows the two that face each other (mushaf-spread-0072-add174.spec.ts)
+test.use({ serviceWorkers: 'block', viewport: { width: 390, height: 844 } })
 const SHOTS = process.env.SHOTS
 
 const prefs = (page: Page, p: Record<string, unknown>) => page.addInitScript((v) => localStorage.setItem('imuslim.reader.v1', JSON.stringify(v)), { edition: 'v4', ...p })

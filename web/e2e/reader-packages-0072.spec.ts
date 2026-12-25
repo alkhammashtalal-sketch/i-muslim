@@ -214,6 +214,8 @@ test('«نص المصحف بلا صفحات» in the 1422 glyphs is a choice: of
 })
 
 test('«المعلّم»: al-Husary\'s Muallim follows the page\'s ayat as timed, and a note on him opens the app\'s own report form', async ({ page }) => {
+  // one page, on both projects: on a wide screen the recitation begins with the page that faces it
+  await page.setViewportSize({ width: 390, height: 844 })
   test.setTimeout(180_000)
   await routeCdn(page)
   await routeSync(page, 'off')
