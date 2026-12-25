@@ -14,7 +14,8 @@
 //     bar; the framed words centred by their ink;
 //   5 «مزخرف» as it was: with OLD_URL (the same server on the commit before), the same DOM and the same pixels;
 //   6–16 the review of the first screens; 17 the tasbih's number in the middle of its dial at every length; 18 a press counted
-//     once, and where it should be; 34 the Quran's words on the lines, of the size and in the place that they have in «مزخرف».
+//     once, and where it should be; 34 the Quran's words on the lines, of the size and in the place that they have in «مزخرف»; 35 a
+//     passage's own address.
 // The rest of §8 (a card in a card, 8 points between controls, letter-spacing, Latin) is ink-rules-140.spec.ts's.
 // The letters of the reading mode, dhikr by dhikr in every language, are worker/test/ink-screens-1224.test.ts's.
 //   cd web && VITE_THEME_INK=on VITE_ADHKAR_FOCUS=1 VITE_POLISH_TIMES=on VITE_POLISH_EMPTY=on … npx vite --port <p>
@@ -325,7 +326,7 @@ const words = (page: Page, but = 'none') =>
       if (!p || p.closest('script, style, noscript, .v2-nav, .column > .topbar, .polish-head > .ph-end') || p.closest(but)) continue
       all += n.textContent
       const s = flat(n.textContent ?? '')
-      if (s && !/^[·✦|–—✕-]$/.test(s)) runs.push(s)
+      if (s && !/^[·،,✦|–—✕-]$/.test(s)) runs.push(s)
     }
     const names = [...document.body.querySelectorAll('[aria-label]')].filter((e) => !e.closest('.v2-nav, .column > .topbar, .polish-head > .ph-end') && !e.closest(but)).map((e) => flat(e.getAttribute('aria-label')!)).filter(Boolean)
     return { runs, names, all: `${flat(all)} \u0001 ${names.join(' \u0001 ')}` }
@@ -334,11 +335,11 @@ const words = (page: Page, but = 'none') =>
 /** What the council of 24 Dec 2026 put elsewhere in «حبر» (its second list), by the ornate page's own elements: the plan's pause and its
  *  new start, at the end of its days (item 21; test 29), a month with no day fasted (11), a situation's dots, «١ من ١٢» in
  *  their place (14; test 28); and the app's own name over each reply, which the board of the answer has not (answer.png). And the
- *  hours in Ramadan's table, there without «ص/م», which their columns say (compared one by one in ink-b6b-1224.test.ts); the time now's
- *  end, in its row and not in the line under them again (11; test 25); how a dhikr is counted, said there of «تمّ», the one filled
- *  button (its first list, item 3; test 21); and the small numbers of the qibla's dial, of which «حبر» leaves out the one under the mark
- *  (ink-b6b-1224.test.ts holds the others). */
-const ELSEWHERE = '.qd text[font-size="11"], [data-testid="prayer-now-line"], #fx-hint, [data-testid="nm-plan-pause"], [data-testid="nm-plan-restart"], [data-testid="cp-fasted-count"], .mq-dots, .ak-who, [data-testid="ramadan-table"] [data-k]'
+ *  hours in Ramadan's table, there without «ص/م», which their columns say (compared one by one in ink-b6b-1224.test.ts); the
+ *  sentence of the time now with its end in its row, there «حتى ٢:٤٧» in the row and the sentence under them (11; test 25); how a
+ *  dhikr is counted, said there of «تمّ», the one filled button (its first list, item 3; test 21); and the small numbers of the qibla's
+ *  dial, of which «حبر» leaves out the one under the mark (ink-b6b-1224.test.ts holds the others). */
+const ELSEWHERE = '.qd text[font-size="11"], [data-testid="tp-row-line"], #fx-hint, [data-testid="nm-plan-pause"], [data-testid="nm-plan-restart"], [data-testid="cp-fasted-count"], .mq-dots, .ak-who, [data-testid="ramadan-table"] [data-k]'
 test('1. every text and name of «مزخرف» is in «حبر», on every screen, in four languages, by day and by night', async ({ page }) => {
   const bad: string[] = []
   let said = 0
@@ -1562,4 +1563,20 @@ test('34. the Quran’s words in «حبر»: on the lines, of the face, of the s
       n += was.flatMap((b) => b.words).length
     }
   expect(n, 'the Quran’s words compared').toBeGreaterThan(300)
+})
+test('35. a passage’s own address opens its book at it, in both looks, and where the page of «حبر» comes after the book', async ({ page }) => {
+  await page.route(/\/BookInk[.-]/, async (r) => {
+    await new Promise((f) => setTimeout(f, 1500))
+    await r.continue()
+  })
+  for (const style of ['ornate', 'ink'] as const) {
+    await open(page, { key: 'passage', route: '/book/usul/aqeedah:usul:005', on: '.bki .segment' }, { style })
+    await expect(page.locator('dialog[open]')).toBeVisible()
+    const at = await page.locator('[id="s-aqeedah:usul:005"]').evaluate((e) => {
+      const r = e.getBoundingClientRect()
+      return [r.top, r.bottom, innerHeight / 2]
+    })
+    expect(at[0], `${style}: ${at}`).toBeLessThan(at[2])
+    expect(at[1], `${style}: ${at}`).toBeGreaterThan(at[2])
+  }
 })
