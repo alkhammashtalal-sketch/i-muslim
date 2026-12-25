@@ -255,6 +255,18 @@ describe('the wiping of the head (al-Ma’ida 6, hadith 3444), in both looks', (
       })
       // «حبر» draws the hair on the head's own surface (ink-figure.js); the companion's own look has it as a part
       expect(hair, look).toBe(look === 'ink' ? 0 : 1)
+      // and the crown is closed: over the feet he bends his head, and it is seen from above
+      const { j } = w.measure() as Built, down = new THREE.Vector3(0, -1, 0).applyQuaternion(j.headQ), ray = new THREE.Raycaster(), parts: THREE.Mesh[] = []
+      w.scene.updateMatrixWorld(true)
+      w.scene.traverseVisible((o: THREE.Object3D) => ((o as THREE.Mesh).isMesh && (o as THREE.Mesh).material !== undefined && parts.push(o as THREE.Mesh)))
+      let open = 0
+      for (let x = -4; x <= 4; x++)
+        for (let z = -4; z <= 4; z++) {
+          ray.set(new THREE.Vector3(x * 0.0011 + 0.0002, 0.15, z * 0.0011 + 0.0003).applyQuaternion(j.headQ).add(j.head), down)
+          const hit = ray.intersectObjects(parts, false)[0]
+          if (!hit || hit.distance > 0.06) open++
+        }
+      expect(open, `${look}: the crown`).toBe(0)
     }
   })
 

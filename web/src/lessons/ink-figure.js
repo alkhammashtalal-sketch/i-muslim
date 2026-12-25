@@ -526,7 +526,7 @@ export function inkFigure(fig, opts = {}) {
   // under the cap no more of the head than its rim needs, as inside the robe no more of the legs than its hem: a surface that
   // is hidden, where it stands edge on to the view, can show through in a point
   for (let r = 0; r < skull.rows; r++) {
-    const f = lerp(-88, bare ? 88 : 38, r / (skull.rows - 1)) * (Math.PI / 180), sy = Math.sin(f), cr = Math.cos(f), dn = Math.max(0, -sy)
+    const f = lerp(-88, wipes ? 90 : bare ? 88 : 38, r / (skull.rows - 1)) * (Math.PI / 180), sy = Math.sin(f), cr = Math.cos(f), dn = Math.max(0, -sy)
     const X = HEAD.x * (1 - 0.26 * dn ** 1.3), ZF = HEAD.z * (1 - 0.15 * dn ** 1.3), ZB = HEAD.back * (1 - 0.24 * dn), chin = HEAD.chin * dn * dn
     for (let k = 0; k <= skull.cols; k++) {
       const a = (k / skull.cols) * TAU, sa = Math.sin(a)
@@ -536,6 +536,7 @@ export function inkFigure(fig, opts = {}) {
     }
   }
   headS.normals(skull)
+  if (wipes) for (let k = 0; k <= skull.cols; k++) headS.nor.set([0, 1, 0], (skull.off + (skull.rows - 1) * skull.w + k) * 3) // the crown closed: he bends over his feet, and it is seen from above
   ears.forEach((g, n) => {
     const s = n ? 1 : -1
     const Q = new THREE.Matrix4().makeRotationFromEuler(new THREE.Euler(-10 * (Math.PI / 180), -s * 20 * (Math.PI / 180), 0, 'YXZ'))
