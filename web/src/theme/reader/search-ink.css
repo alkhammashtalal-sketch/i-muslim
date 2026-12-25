@@ -26,10 +26,11 @@
 .sqi p.small:empty {
   display: none;
 }
+/* a link inside its line: 44 to the finger, and the lines as they are */
 .sqi p.small a {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
+  display: inline-block;
+  margin: -12px 0;
+  padding: 12px 0;
   color: inherit;
   text-decoration: underline;
   text-decoration-color: var(--edge);

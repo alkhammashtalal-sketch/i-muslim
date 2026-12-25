@@ -93,7 +93,12 @@
   text-wrap: pretty;
   color: var(--text);
 }
+/* (inside the saying's own line: 44 to the finger, and the lines as they are) */
 .sli-explain a {
+  display: inline-block;
+  min-height: 0;
+  margin: -12px 0;
+  padding: 12px 0;
   font-family: var(--font-ui);
   font-size: 0.8125rem;
   color: var(--muted);

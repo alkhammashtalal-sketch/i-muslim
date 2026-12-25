@@ -6,7 +6,8 @@
 //   3 «رياض الصالحين»: a chapter and a hadith from their first word, the index where it was left (where the build has the book);
 //   4 «خطتي»: from its setting to its day, the day memorised and not, a pause and its end, its sheets; one filled button in each;
 //   5 «محفوظاتي»: a row opens, its «✕» only removes; each tab its own;
-//   6 a hadith's question in «حبر»: a wrong answer, the right one, the next, and folded when done.
+//   6 a hadith's question in «حبر»: a wrong answer, the right one, the next, and folded when done, the head where it stands;
+//   7 «الأربعون»: a hadith covered and shown keeps its frame round it.
 //   cd web && VITE_THEME_INK=on VITE_ADHKAR_FOCUS=1 VITE_POLISH_…=on npx vite --port <p>
 //   BASE_URL=http://127.0.0.1:<p> npx playwright test e2e/ink-b6a-1224.spec.ts --project=mobile
 import fs from 'node:fs'
@@ -209,7 +210,11 @@ test('6. a hadith’s question: a wrong answer beside the right one, the next, a
   const me = rows.find((r) => r.id === '4560')!
   const others = rows.filter((r) => r.id !== me.id).slice(0, 3)
   const questions = me.hints.slice(0, 2).map((h, i) => ({ n: i + 1, answer: 1, options: [others[0], me, others[1], others[2]].map((o) => ({ text: o === me ? h : o.hints[0], id: o.id, title: o.title })) }))
+  // the iPhone's own insets: the page takes both, and nothing that holds it may move by them
+  const cdp = await page.context().newCDPSession(page)
+  await cdp.send('Emulation.setSafeAreaInsetsOverride' as never, { insets: { top: 47, bottom: 34, left: 0, right: 0 } } as never)
   await open(page, '/hadith/4560', { quiz: { id: me.id, lang: 'ar', questions } })
+  const head = () => page.locator('.ik-head').evaluate((e) => Math.round(e.getBoundingClientRect().top))
   const quiz = page.locator('#hd-quiz')
   await quiz.waitFor()
   const seen = () => quiz.locator('button, a').evaluateAll((all) => all.filter((e) => e.checkVisibility()).map((e) => ({ t: e.textContent!.trim().slice(0, 30), h: e.getBoundingClientRect().height })).filter((e) => e.h < 43.5))
@@ -222,10 +227,34 @@ test('6. a hadith’s question: a wrong answer beside the right one, the next, a
   expect(await seen()).toEqual([])
   expect((await filled(page)).length).toBeLessThanOrEqual(1)
   await quiz.locator('.hd-quiz-primary').click()
+  expect(await head()).toBe(0)
   await quiz.locator('.hd-opt-btn').nth(1).click()
   await quiz.locator('.hd-quiz-primary').click()
   await expect(quiz.locator('.hd-opt.is-wrong')).toHaveCount(0)
   await quiz.locator('.hd-quiz-primary').click()
   await expect(quiz).toHaveClass(/is-folded/)
   expect(await filled(page)).toHaveLength(0)
+  expect(await head()).toBe(0)
+})
+
+test('7. «الأربعون»: a hadith covered and shown keeps its frame round it', async ({ page }) => {
+  await open(page, '/today/forty')
+  const row = page.locator('.wd-forty-item').first()
+  await row.locator('.wd-forty-head').click()
+  const text = row.locator('.wd-hadith-text')
+  // the picture of the frame no larger than its text's box, and the text's room inside it
+  const round = () =>
+    text.evaluate((e) => {
+      const a = e.querySelector('.ik-framed-art')!.firstElementChild!.getBoundingClientRect()
+      const b = e.getBoundingClientRect()
+      return [a.width - b.width, a.height - b.height].map(Math.round).concat(parseFloat(getComputedStyle(e).paddingTop))
+    })
+  const was = await round()
+  expect(was[2]).toBeGreaterThan(20)
+  await row.locator('.wd-btn-row > .dt-btn').first().click()
+  await expect(text).toHaveClass(/is-hidden/)
+  expect(await round()).toEqual(was)
+  await row.locator('.wd-btn-row > .dt-btn').first().click()
+  await expect(text).not.toHaveClass(/is-hidden/)
+  expect(await round()).toEqual(was)
 })
