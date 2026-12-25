@@ -38,6 +38,8 @@ class Page {
   answer = false
   /** What covers the page and is no <dialog>, the last on top: its own Esc closes it (the sky, the builder, the focus). */
   over: { name: string; keys: string[]; back?: string; arrow?: () => void }[] = []
+  /** «يتوفر إصدار جديد» over all of it: its «لاحقًا», or none where the update must be taken. */
+  update: { later?: () => void } | null = null
   get url() {
     return this.stack[this.i]
   }
@@ -123,6 +125,7 @@ beforeEach(() => {
           : [],
     querySelector: (sel: string) => {
       if (sel === '.wl') return page.welcome ? {} : null
+      if (sel === '.up-page') return page.update && { querySelector: (q: string) => (q === '.up-later' && page.update?.later ? { click: page.update.later } : null) }
       // the shell's mark, in both designs of «اسأل»: the premium header has no «new-chat» button of App.tsx's
       if (sel === '.shell[data-answer]') return page.answer ? {} : null
       return null
@@ -217,14 +220,26 @@ describe('Android back button (Testers Community report, 10 Dec)', () => {
     expect(src).toContain('className="bd-back" onClick={() => (step === 0 || step === total ? onClose() : setStep(step - 1))}')
   })
 
-  it('«يتوفر إصدار جديد» over the home page: the button is its «لاحقًا»; the update that must be taken has none, and the app goes to the background', () => {
+  it('«يتوفر إصدار جديد»: the button is its «لاحقًا», whatever stands open under it', () => {
     let later = 0
-    page.over = [{ name: 'update', keys: [], back: '.up-later', arrow: () => ((later += 1), (page.over = [])) }]
+    page.over = [{ name: 'sky', keys: [] }]
+    page.update = { later: () => ((later += 1), (page.update = null)) }
     page.back()
-    expect([later, page.over.length, cap.minimized]).toEqual([1, 0, 0])
-    // the mandatory kind carries no mark: the home page's own rule
+    expect([later, page.over.length, cap.minimized]).toEqual([1, 1, 0])
     page.back()
-    expect([later, cap.minimized]).toEqual([1, 1])
+    expect([page.over.length, cap.minimized]).toEqual([0, 0])
+    page.back()
+    expect(cap.minimized).toBe(1)
+  })
+
+  it('the update that must be taken: the app goes to the background on whatever page it stands, and nothing under it moves', () => {
+    page.push('/ask')
+    page.answer = true
+    page.over = [{ name: 'sky', keys: [] }]
+    page.update = {}
+    page.back()
+    page.back()
+    expect([cap.minimized, page.url, page.answer, page.over.length, page.over[0].keys.length]).toEqual([2, '/ask', true, 1, 0])
   })
 
   it('a sheet opened over the builder closes before it', () => {
@@ -248,11 +263,11 @@ describe('Android back button (Testers Community report, 10 Dec)', () => {
         ;(/data-back/.test(m[0]) ? marked : unmarked).push(path.basename(f, '.tsx'))
       }
     }
-    // the new version's page has no Esc: its mark names its «لاحقًا», which the button presses
-    expect([...new Set(marked)].sort()).toEqual(['Builder', 'SkyCard', 'SkyViewer', 'SkyWhole', 'TafsirBox', 'TasbihInk', 'TasbihPremium', 'UpdatePrompt'])
-    // the builder's own two questions are inside it, and its Esc answers them; the rest are left as the welcome is
-    expect([...new Set(unmarked)].sort()).toEqual(['Builder', 'Journey', 'JourneyInk', 'Welcome'])
-    for (const f of new Set(marked)) if (f !== 'UpdatePrompt') expect(fs.readFileSync(path.join(src, files.find((x) => x.endsWith(`/${f}.tsx`))!), 'utf8'), f).toContain("'Escape'")
+    expect([...new Set(marked)].sort()).toEqual(['Builder', 'SkyCard', 'SkyViewer', 'SkyWhole', 'TafsirBox', 'TasbihInk', 'TasbihPremium'])
+    // the builder's own two questions are inside it, and its Esc answers them; the new version's page is asked for before every
+    // mark; the rest are left as the welcome is
+    expect([...new Set(unmarked)].sort()).toEqual(['Builder', 'Journey', 'JourneyInk', 'UpdatePrompt', 'Welcome'])
+    for (const f of new Set(marked)) expect(fs.readFileSync(path.join(src, files.find((x) => x.endsWith(`/${f}.tsx`))!), 'utf8'), f).toContain("'Escape'")
   })
 
   it('a sub-page goes back to the page it was opened from', () => {

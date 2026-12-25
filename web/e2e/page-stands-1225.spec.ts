@@ -49,6 +49,28 @@ for (const lang of ['ar', 'en'] as const)
     await walk(page, lang, `page-stands-${lang}`)
   })
 
+test('a file that a release took away is a fault of ours, and Back from the card is the page before it', async ({ page }, info) => {
+  test.skip(info.project.name !== 'mobile', 'one project: the size is set here')
+  // the server's answer for a file it no longer has: the app's own page (worker/wrangler.jsonc, single-page-application)
+  await page.route(/\/assets\/Books-[^/]+\.js$/, (r) => r.fulfill({ status: 200, contentType: 'text/html; charset=utf-8', body: '<!doctype html><title>muslim</title>' }))
+  await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
+  await page.goto('/today/tasbih?lang=ar')
+  const before = page.locator('main h1, main h2').first()
+  await expect(before).toContainText(/\S/, { timeout: 30_000 })
+  const words = await before.innerText()
+  // the app's own way to the library, in the same document
+  await page.evaluate(() => {
+    history.pushState(null, '', '/books')
+    dispatchEvent(new PopStateEvent('popstate'))
+  })
+  const card = page.getByTestId('page-stands')
+  await expect(card.getByRole('alert')).toContainText('حدث خطأ من جهتنا', { timeout: 30_000 })
+  await page.goBack()
+  await expect(card).toHaveCount(0)
+  await expect(page).toHaveURL(/\/today\/tasbih/)
+  await expect(before).toHaveText(words)
+})
+
 test('and in WebKit, the iPhone’s engine', async ({}, info) => {
   test.skip(info.project.name !== 'mobile', 'one project')
   test.skip(process.platform === 'linux', 'Playwright’s WebKit is the Mac’s here')
