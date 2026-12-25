@@ -136,6 +136,10 @@
 :root[data-style='ink'][data-ik-foot] .polish-fade {
   visibility: hidden;
 }
+/* a page whose foot is the raised paper (words/WordsInk.tsx): the fade is of that paper, which goes on under the bar */
+:root[data-style='ink'][data-ik-raised] .polish-fade {
+  --bg: var(--raised);
+}
 @media (max-width: 340px) {
   .ik-page {
     --ik-side: 18px;

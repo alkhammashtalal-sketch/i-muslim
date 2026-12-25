@@ -1,0 +1,177 @@
+/* «اختبر حفظك» in «حبر» (SelfTestInk.tsx): its first page as its board has it, and the test's own elements (v2/wird/wird.css, daily/
+ * today.css) dressed under `.sti`, read with this page alone. */
+
+/* ---------- Before anything is memorised ---------- */
+.sti-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 24px 0 28px;
+  text-align: center;
+}
+.sti-rahl {
+  display: grid;
+  place-items: center;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px var(--gold);
+  color: var(--gold-dark);
+}
+.sti-h {
+  margin: 16px 0 6px;
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1.3;
+  text-wrap: balance;
+}
+[dir='ltr'] .sti-h {
+  font-size: 1.5rem;
+  line-height: 1.35;
+}
+.sti-lead {
+  max-width: 21rem;
+  margin: 0;
+  font-size: 0.875rem;
+  line-height: 1.75;
+  color: var(--muted);
+  text-wrap: balance;
+}
+.sti-steps {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.sti-n {
+  width: 32px;
+  height: 32px;
+  font-size: 0.875rem;
+  color: var(--gold-dark);
+}
+.sti-wide {
+  width: 100%;
+  margin-top: 26px;
+}
+.sti-wide + .sti-wide {
+  min-height: 50px;
+  margin-top: 12px;
+  border-radius: 25px;
+  font-size: 1rem;
+}
+.sti .ik-priv {
+  margin-top: 18px;
+}
+/* the surahs: their numbers in the text gold; the list moves by itself between its two hairlines, so «أضفها» is always at hand */
+.sti-picks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 8px;
+  max-height: 52vh;
+  margin: 0;
+  padding: 14px 0;
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+  overflow-y: auto;
+  list-style: none;
+}
+.sti-picks + .sti-wide {
+  margin-top: 0;
+}
+.sti-pick-n {
+  color: var(--gold-dark);
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------- The test ---------- */
+.sti .wd-screen {
+  gap: 0;
+}
+.sti .dt-intro {
+  margin: 0;
+  text-align: center;
+  text-wrap: balance;
+  font-size: 0.875rem;
+  line-height: 1.75;
+  color: var(--muted);
+}
+.sti .wd-card {
+  gap: 0;
+  margin-top: 14px;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.sti .wd-ayah-box {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+.sti .dt-row-sub {
+  text-align: center;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.sti .wd-ayah-box > .dt-row-sub {
+  font-weight: 500;
+  color: var(--gold-dark);
+}
+.sti .wd-card > .wd-q {
+  margin: 20px 0 16px;
+  text-align: center;
+  text-wrap: balance;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+[dir='ltr'] .sti .wd-card > .wd-q {
+  font-size: 1.125rem;
+  line-height: 1.5;
+}
+.sti .dt-btn {
+  position: relative;
+  border: 0;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  color: var(--text);
+}
+.sti .dt-btn-primary {
+  background: var(--text);
+  box-shadow: none;
+  color: var(--bg);
+}
+.sti .wd-btn-row {
+  gap: 10px;
+  margin: 20px 0 0;
+}
+.sti .wd-btn-row > .dt-btn {
+  flex: 1 1 auto;
+}
+.sti .wd-card > .dt-btn-wide {
+  margin-top: 12px;
+}
+.sti .wd-card > .wd-q + .dt-btn-wide {
+  margin-top: 0;
+}
+.sti .wd-card > [role='status'] {
+  margin: 16px 0 4px;
+}
+.sti .dt-note {
+  margin: 22px 0 0;
+  text-align: center;
+  text-wrap: balance;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+}
+@media (forced-colors: active) {
+  .sti-rahl,
+  .sti .dt-btn {
+    border: 1px solid ButtonText;
+  }
+}

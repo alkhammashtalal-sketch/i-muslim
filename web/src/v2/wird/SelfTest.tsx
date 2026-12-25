@@ -8,6 +8,7 @@ import { getAyah } from '../../quran/api'
 import { plan as hifzPlan, reviewAgain } from '../../quran/mushaf/hifz-store'
 import { Screen } from '../daily/Screen'
 import { num } from '../daily/format'
+import { InStyle } from '../in-style'
 import { PAGES, pageOf, SURA_AYAT } from '../reading/meta'
 import { isolate, useSuras } from '../reading/useSuraNames'
 import { next, type Pos } from './model'
@@ -40,6 +41,8 @@ type Ayah = { pos: Pos; text: string } | null
 // Before anything is memorised, the premium design (relay/w1/topics/empty-screens-premium.md B9 item 3), in a build with
 // VITE_POLISH_EMPTY=on only (polish/empty/SelfTestEmpty.tsx); off, the branch is dead code and not in the build.
 const Empty = import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => import('../polish/empty/SelfTestEmpty')) : null
+// Both in «حبر» (theme/selftest/SelfTestInk.tsx), in a build with VITE_THEME_INK=on only; in any other it is null (v2/in-style.tsx).
+const SelfTestInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../theme/selftest/SelfTestInk')) : null
 /** The memorised pages now (the review cards, due and later). */
 const pagesNow = () => {
   const p = hifzPlan()
@@ -87,13 +90,15 @@ export function SelfTest() {
   }, [pos, load])
   const nxt = pos ? next(pos) : null
   const lastOfSura = !!pos && pos[1] === SURA_AYAT[pos[0]]
-  if (import.meta.env.VITE_POLISH_EMPTY === 'on' && Empty && !pos)
-    return (
+  if (import.meta.env.VITE_POLISH_EMPTY === 'on' && Empty && !pos) {
+    const empty = (
       <Suspense fallback={null}>
         <Empty onAdded={() => setPos(pick(pagesNow()))} />
       </Suspense>
     )
-  return (
+    return SelfTestInk ? <InStyle ink={<SelfTestInk title={WIRD[lang].rowTest} onAdded={() => setPos(pick(pagesNow()))} />} ornate={empty} /> : empty
+  }
+  const page = (
     <Screen title={WIRD[lang].rowTest}>
       <div className="wd-screen" data-testid="self-test">
         {!pos ? (
@@ -152,4 +157,5 @@ export function SelfTest() {
       </div>
     </Screen>
   )
+  return SelfTestInk ? <InStyle ink={<SelfTestInk title={WIRD[lang].rowTest}>{page.props.children}</SelfTestInk>} ornate={page} /> : page
 }
