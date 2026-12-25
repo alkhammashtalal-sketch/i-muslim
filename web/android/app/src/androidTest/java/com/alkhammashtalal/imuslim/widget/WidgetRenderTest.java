@@ -71,6 +71,7 @@ public class WidgetRenderTest {
             // The widget list's pictures, at their own proportions (res/drawable*-nodpi/widget_preview_*.webp).
             save(p, "next", d, t, 170, 170, 0, "preview-next-" + lang);
             save(p, "tasbih", d, t, 170, 170, 0, "preview-tasbih-" + lang);
+            save(p, "date", d, t, 170, 170, 0, "preview-date-" + lang);
             save(p, "times", d, t, 364, 382, 0, "preview-times-" + lang);
             save(p, "mawaqif", d, t, 364, 382, 0, "preview-mawaqif-" + lang);
             save(p, "nameSmall", d, t, 170, 216, 0, "preview-name_small-" + lang);
@@ -78,7 +79,7 @@ public class WidgetRenderTest {
             save(p, "nameLarge", d, t, 364, 457, 0, "preview-name_large-" + lang);
             save(p, "salafMedium", d, t, 364, 221, 0, "preview-salaf_medium-" + lang);
             save(p, "salafLarge", d, t, 364, 457, 0, "preview-salaf_large-" + lang);
-            // The name's small widget in every light of the day, with its «٥ من ٩٦» and without it (of = ""), for the
+            // The name's small widget in every light of the day, with its «٥ من ٩٩» and without it (of = ""), for the
             // contrast under the line.
             File blankFile = new File(in, "sample-" + lang + "-2-blank.json");
             JSONObject blank = blankFile.exists() ? load(blankFile) : null;

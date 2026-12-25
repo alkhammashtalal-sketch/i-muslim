@@ -7,7 +7,7 @@ import { fontsHere, installPrints, routeCdn, routeSync } from './helpers/package
 // The screen reader in the reader (add-on 0072-add150 §3). No machine voice reads the Quran (CLAUDE.md §11): the words
 // stay hidden from it in every view; each ayah's end says its number and its sura; and a line only screen readers read
 // points to «استمع», the human recitation, with no change on the screen. Runs on the vite dev server with the API
-// proxied to next (the suras' text and the pages' words), web lock 2:
+// proxied to next (the suras' text; the pages' words are helpers/packages.ts's), web lock 2:
 //   VITE_API_PROXY=https://i-muslim-next.alkhammashtalal.workers.dev npx vite --port 5241 --strictPort
 //   BASE_URL=http://localhost:5241 npx playwright test e2e/reader-listen-hint-0072-add150.spec.ts --project mobile
 test.use({ serviceWorkers: 'block' })

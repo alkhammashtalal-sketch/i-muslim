@@ -150,7 +150,7 @@ export function About() {
                 <span key={u}>
                   {n > 0 && ' · '}
                   {/* An address has no spaces: it breaks anywhere, or it is wider than the phone and the page moves sideways. */}
-                  <a className="text-link" style={{ overflowWrap: 'anywhere' }} href={u} target="_blank" rel="noopener noreferrer">
+                  <a className="text-link" style={{ overflowWrap: 'anywhere', wordBreak: 'break-word' }} href={u} target="_blank" rel="noopener noreferrer">
                     {u.replace('https://', '')}
                   </a>
                 </span>

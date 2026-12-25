@@ -4,6 +4,7 @@
 import { Directory, Encoding, Filesystem } from '@capacitor/filesystem'
 import { API_BASE } from '../api/base'
 import { ML } from '../quran/api'
+import { fromAppCopy } from './app-copy'
 import { createOffline, type Kv, type Offline } from './offline'
 import { isAndroid, isNative } from './platform'
 import { installAndroidHijri } from './android/hijri'
@@ -64,7 +65,8 @@ if (isNative() && API_BASE && typeof window !== 'undefined') {
       const text = await r.text()
       try {
         JSON.parse(text)
-        return text
+        // a reviewed translation is carried with its words once (./app-copy.ts)
+        return fromAppCopy(rel, text)
       } catch {
         return null
       }

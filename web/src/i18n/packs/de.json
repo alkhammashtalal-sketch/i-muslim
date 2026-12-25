@@ -1059,11 +1059,11 @@
   "tajweedBy": "Tajwid-Farben: QUL (Quranic Universal Library)",
   "meaningBy": "Wortbedeutungen: QuranWBW, über QUL",
   "meaningByQf": "Wortbedeutungen:",
-  "ayahLabel": "Vers {n} der Sure {name}, doppelt tippen für den Tafsir",
+  "ayahLabel": "{name}, Vers {n}, doppelt tippen für den Tafsir",
   "switchLabel": "Farbiges Tajwid",
   "switchHint": "Färbt „Seite“ im Hafs-Mushaf und den Vers in seinem Blatt nach den Regeln des Tajwid. Ist es aus, hat der Text keine Farben.",
   "keyTitle": "Farbschlüssel",
-  "ayahName": "Vers {n} der Sure {name}",
+  "ayahName": "{name}, Vers {n}",
   "listenHint": "Um die Rezitation mit der Stimme eines Rezitators zu hören, nutzen Sie die Taste „{listen}“."
  },
  "web/src/v2/daily/strings-today.ts#TODAY": {
@@ -1290,7 +1290,7 @@
   "adds": "Die Methode fügt feste Minuten hinzu: {list}",
   "listSep": ", ",
   "seasonal": "Bei dieser Methode folgen Fadschr und Ischa den Jahreszeiten",
-  "highLat": "Weit im Norden erreicht die Sonne diesen Winkel im Sommer womöglich nicht; dann werden Fadschr und Ischa aus einem Teil der Nacht geschätzt",
+  "highLat": "Weit vom Äquator entfernt erreicht die Sonne diesen Winkel im Sommer womöglich nicht; dann werden Fadschr und Ischa aus einem Teil der Nacht geschätzt",
   "whyTitle": "Warum kann der Zeitplan Ihrer Moschee abweichen?",
   "whyBody": "Eine Moschee kann einer anderen Methode oder einem anderen Winkel folgen, vorsichtshalber einige Minuten hinzufügen oder die Zeit der Iqama statt des Adhan angeben.",
   "cityAsk": "Sie scheinen in einer anderen Stadt zu sein. Sollen die Gebetszeiten aktualisiert werden?",
@@ -2094,7 +2094,7 @@
   "next": "Nächstes Fasten"
  },
  "web/src/v2/daily/shortcuts/strings-shortcuts.ts#SHORTCUTS": {
-  "wuduLesson": "Gebetswaschung",
+  "wuduLesson": "Gebets\u00adwaschung",
   "quran": "Quran",
   "ask": "Fragen",
   "arrange": "Anordnen",

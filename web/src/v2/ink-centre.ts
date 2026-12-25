@@ -443,10 +443,16 @@ export function svgInk(svg: SVGSVGElement): Box | null {
   }
 }
 
+let reads: boolean | undefined
+/** Whether this engine's canvas tells where a font's line stands (fontBoundingBox*: Chrome 87 and Safari 11.1 on). Android 10's own web
+ *  view (Chrome 74) does not, so no words can be measured there, and nothing is moved: moved by its icon alone, a button's words
+ *  stood against its edge («العربية» beside its globe, in the bar of every page). */
+export const readsInk = (g: CanvasRenderingContext2D): boolean => (reads ??= g.measureText('x').fontBoundingBoxAscent > 0)
+
 /** The ink of everything shown in the frame: its texts and its icons. */
 export function inkBox(frame: HTMLElement): Box | null {
   const g = canvas()
-  if (!g) return null
+  if (!g || !readsInk(g)) return null
   let box: Box | null = null
   const walk = document.createTreeWalker(frame, NodeFilter.SHOW_TEXT)
   for (let n = walk.nextNode(); n; n = walk.nextNode()) {

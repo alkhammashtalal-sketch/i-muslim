@@ -7,7 +7,7 @@ import { adhkarOut, hadithPair, HAVE_ROWS, workerRoutes } from './helpers/worker
 // it is under the Arabic, which stays, credited with the book, its translator or publisher and IslamHouse, linking the
 // book's page:
 //   - «حصن المسلم» under the adhkar's boxes and «أذكار المواقف» in Persian, Turkish, Chinese and Japanese, and every one
-//     of the 20 Hindi rows read by OCR (decision 134);
+//     of the 34 Hindi rows read by OCR (decision 134; 20 then, 34 since the two engines of add-on 0072-add269);
 //   - an-Nawawi's Forty in Russian, Thai, Persian and Turkish: the book's line breaks kept, gone with «أخفِ النص»;
 //   - Riyad al-Salihin on the hadith page in Turkish, English and Persian, only where HadeethEnc has no translation, its
 //     honorifics written out as words (the Persian book's symbol font read as the words it draws);
@@ -50,14 +50,15 @@ async function noSideScroll(page: Page) {
 }
 
 /** The meaning block: its text the book's row as it is, in the book's language, marked a human translation, and the
- *  credit linking the book's page with the translator or publisher and IslamHouse; inside its card, nothing cut. */
+ *  credit linking the book's page with the translator or publisher and IslamHouse, once (beside it, since add-on
+ *  0072-add264, the credit of the edition the reading is from, where it is another); inside its card, nothing cut. */
 async function isTheBook(m: Locator, book: Book, text: string, credit: string) {
   const txt = m.locator('.txt')
   await expect(txt).toHaveText(text)
   await expect(txt).toHaveAttribute('lang', book.lang)
   await expect(m.locator('[data-human]')).toBeVisible()
-  const a = m.getByTestId(credit)
-  await expect(a).toHaveAttribute('href', book.source.url)
+  const a = m.locator(`[data-testid="${credit}"][href="${book.source.url}"]`)
+  await expect(a).toHaveCount(1)
   await expect(a).toHaveAttribute('target', '_blank')
   await expect(a).toContainText('IslamHouse')
   if (book.source.by) await expect(a).toContainText(book.source.by)
@@ -150,14 +151,17 @@ for (const lang of ['fa', 'tr', 'zh', 'ja'])
     const book = HISN(lang)
     const keys = Object.keys(book.rows)
     await quiet(page)
-    // the morning and evening lists: each row of the book under its box, and nothing shown that is not the book's
+    // the morning and evening lists: each row of the book under its box, and nothing credited to the book that is not its
+    // own (a dhikr it lacks may show HadeethEnc's or another book's meaning since add-on 0072-add266, with its own credit: one of
+    // the three publishers say-model.ts reads)
     for (const part of ['morning', 'evening'] as const) {
       await page.goto(`/today/adhkar?lang=${lang}&part=${part}`)
       await expect(page.locator('.tool-card').first()).toBeVisible()
       for (const k of keys.filter((x) => x.startsWith(`${part}:`))) await partRow(page, book, k)
-      for (const m of await page.locator('.dhikr-hisn').all()) {
+      for (const m of await page.locator('.dhikr-hisn[data-testid^="hisn-"]').all()) {
         const k = (await m.getAttribute('data-testid'))!.slice('hisn-'.length)
-        expect(book.rows[k], k).toBeTruthy()
+        if (await m.locator(`[data-testid="hisn-credit"][href="${book.source.url}"]`).count()) expect(book.rows[k], `${k}: credited to the book`).toBeTruthy()
+        else if (await m.getByTestId('dhikr-meaning').count()) await expect(m.getByTestId('hisn-credit').first()).toHaveAttribute('href', /^https:\/\/(?:islamhouse|hadeethenc|binwahaf)\.com\//)
       }
       await noSideScroll(page)
       await shot(page, `hisn-${lang}-${part}`)
@@ -182,11 +186,11 @@ for (const lang of ['fa', 'tr', 'zh', 'ja'])
     await shot(page, `hisn-${lang}-${mq[0].replace(':', '-')}`)
   })
 
-test('hi: the 20 rows read by OCR: each under its box where the app shows the box, none where it waits for review', async ({ page }) => {
+test('hi: the 34 rows read by OCR: each under its box where the app shows the box, none where it waits for review', async ({ page }) => {
   test.setTimeout(300_000)
   const book = HISN('hi')
   const keys = Object.keys(book.rows)
-  expect(keys).toHaveLength(20)
+  expect(keys).toHaveLength(34)
   await quiet(page)
   let shown = 0
   for (const part of ['morning', 'evening'] as const) {
@@ -199,11 +203,11 @@ test('hi: the 20 rows read by OCR: each under its box where the app shows the bo
   for (const id of keys.filter((x) => !x.includes(':'))) if (await categoryRow(page, book, id)) shown++
   else waiting.push(id)
   await shot(page, 'hisn-hi-category')
-  // 19 Nov 2026: the two lists' 3 and «أذكار المواقف»'s 8 on screen; the 9 of the other categories behind highlights
-  // proposed in 0031-add17 and not yet reviewed (they show once reviewed, with no change here)
-  test.info().annotations.push({ type: 'hi', description: `${shown} of 20 on screen; waiting for their highlight's review: ${waiting.join(', ') || 'none'}` })
-  expect(shown + waiting.length).toBe(20)
-  expect(shown).toBeGreaterThanOrEqual(11)
+  // the rows of the two lists and of «أذكار المواقف» are all on screen; one of another category may stand behind a
+  // highlight proposed in 0031-add17 and not yet reviewed (it shows once reviewed, with no change here)
+  test.info().annotations.push({ type: 'hi', description: `${shown} of ${keys.length} on screen; waiting for their highlight's review: ${waiting.join(', ') || 'none'}` })
+  expect(shown + waiting.length).toBe(keys.length)
+  expect(shown).toBeGreaterThanOrEqual(keys.filter((x) => x.includes(':')).length)
 })
 
 // The Forty ------------------------------------------------------------------------------------------------------------

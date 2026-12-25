@@ -9,6 +9,9 @@ import { branchStateOk, hashesIn, isDone, run, SAFEGUARDS, tables } from '../../
 // add-on 0072-add287 §3: the merge check before every build (scripts/release-gate.mjs), on a temporary git repository.
 const SCRIPT = path.resolve(import.meta.dirname, '../../scripts/release-gate.mjs')
 let dir = ''
+// A git variable of the shell's own (GIT_DIR, GIT_WORK_TREE, GIT_INDEX_FILE) would turn every command here, the gate's
+// too, to that repository.
+for (const k of Object.keys(process.env)) if (k.startsWith('GIT_')) delete process.env[k]
 const g = (...a: string[]) => execFileSync('git', a, { cwd: dir, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim()
 const write = (f: string, s: string) => {
   fs.mkdirSync(path.dirname(path.join(dir, f)), { recursive: true })

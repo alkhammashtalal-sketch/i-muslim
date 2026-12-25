@@ -104,11 +104,11 @@ export function isCurrentPath(path: string) {
 
 export const EVENT = 'imuslim:navigate'
 
-/** pushState (or replaceState) and tell useRoute listeners. Keeps ?lang/?theme overrides. */
-export function navigate(path: string, { replace = false } = {}) {
+/** pushState (or replaceState) and tell useRoute listeners. Keeps ?lang/?theme overrides. `state` goes with the history's entry. */
+export function navigate(path: string, { replace = false, state = null as unknown } = {}) {
   const url = path + location.search
-  if (replace) history.replaceState(null, '', url)
-  else history.pushState(null, '', url)
+  if (replace) history.replaceState(state, '', url)
+  else history.pushState(state, '', url)
   window.dispatchEvent(new Event(EVENT))
 }
 

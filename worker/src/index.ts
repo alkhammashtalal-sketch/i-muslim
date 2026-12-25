@@ -57,6 +57,8 @@ export interface Env {
   LLM_MODEL?: string
   LLM_MODEL_PRICE?: string
   REVIEW_MODEL?: string
+  /** The Supreme Court's announcements, written in their evening by scripts/announce.mjs (src/hijri-announced.ts). */
+  HIJRI_ANNOUNCED?: string
   EXPLAIN_MODE?: string
   IP_SALT?: string
   MUKHTASAR_PUBLIC?: string

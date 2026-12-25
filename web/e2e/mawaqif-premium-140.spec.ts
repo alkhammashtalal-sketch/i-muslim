@@ -19,6 +19,7 @@ import { inkCentred, type Ink } from './helpers/ink'
 import { adhkarOut, HAVE_ROWS, workerRoutes } from './helpers/worker-data'
 import { MQ_PREMIUM_TEXT } from '../src/v2/polish/mawaqif/strings-mawaqif-premium'
 import { TOOLS } from '../src/v2/daily/strings-tools'
+import { ORNATE } from '../playwright.config'
 // the model's groups and sections as written in mawaqif-premium.ts (the unit test holds the model to them; the model itself
 // reads data/mawaqif.json, which Playwright's loader cannot import)
 const MQ_GROUPS = [
@@ -32,7 +33,7 @@ const DUAS_CATS = ['465', '313', '302', '307', '308'] as const
 
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never the live link')
 test.beforeEach(({}, info) => test.skip(info.project.name !== 'mobile', 'phone widths: the mobile project'))
-test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', bypassCSP: true })
+test.use({ storageState: ORNATE, serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', bypassCSP: true })
 test.setTimeout(300_000)
 
 const SHOTS = process.env.SHOTS ?? ''

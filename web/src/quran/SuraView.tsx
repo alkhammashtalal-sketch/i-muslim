@@ -8,7 +8,7 @@ import { fmt, numFmt } from './format'
 import { Divider, Mkp, SuraHead } from '../components/Ornaments'
 import { AyahEnd } from './AyahEnd'
 import { AyahNumber } from './AyahNumber'
-import { loadPrefs, savePrefs, type ReadMode } from './prefs'
+import { loadPrefs, readMode, savePrefs, type ReadMode } from './prefs'
 import { ReaderLink } from './QuranIndex'
 import { litAyah, useReciter, useRecitation, useRecitationHighlight } from './recitation'
 import { isSajda } from '../v2/reading/meta'
@@ -25,9 +25,8 @@ import type { WordStart } from './AyahSheet'
 import { AyahWords } from './AyahWords'
 import { useSuraTajweed, useTajweedColors } from './tajweed'
 import { WORD } from './word-strings'
-import { getMushafPrefs, setEdition, useMushafPrefs } from './mushaf/editions'
-import { knownReady } from './mushaf/pages'
-import { indopak } from './mushaf/indopak'
+import { setEdition, useMushafPrefs } from './mushaf/editions'
+import { pagesHere } from './mushaf/pages-here'
 import { mushafPagePath, navigate } from './route'
 import { pageOf } from '../v2/reading/meta'
 import { useTranslit } from './mushaf/translit'
@@ -128,7 +127,7 @@ type ReadingSheet = null | 'options' | 'reciter' | 'mode' | 'display' | 'player'
 export function SuraView({ sura, selected, scrollTo, last = 1, onOpen, onLoaded, onWordLong }: Props) {
   const { t, lang, content } = useI18n()
   const num = numFmt(lang)
-  const [mode, setMode] = useState<ReadMode>(() => loadPrefs().mode ?? (lang === 'ar' ? 'mushaf' : 'ayah'))
+  const [mode, setMode] = useState<ReadMode>(() => readMode(lang))
   const [data, setData] = useState<{ key: string; s: SuraResponse | null } | 'error' | null>(null)
   const [attempt, setAttempt] = useState(0)
   const [sheet, setSheet] = useState<ReadingSheet>(null)
@@ -225,8 +224,7 @@ export function SuraView({ sura, selected, scrollTo, last = 1, onOpen, onLoaded,
     setMode(m)
     savePrefs({ mode: m })
     // «صفحة» with a print chosen that can be drawn here: the new reader's page (add-on 0072-add129), at this ayah.
-    const ed = getMushafPrefs().edition
-    if (m === 'mushaf' && ed !== 'text' && (ed === 'indopak' ? indopak().view().status === 'ready' : knownReady(ed))) navigate(mushafPagePath(pageOf(sura, place.live.get().aya)))
+    if (m === 'mushaf' && pagesHere()) navigate(mushafPagePath(pageOf(sura, place.live.get().aya)))
   }
   // Transliteration under each ayah in «آية» (add-on 0072-add130 §1.2): Quran Foundation's line through our server,
   // shown as it comes, off by default.
@@ -424,12 +422,16 @@ export function SuraView({ sura, selected, scrollTo, last = 1, onOpen, onLoaded,
             </div>
           ) : (
             <>
-              <p className="section-label ayah-list-label">
-                {t.englishMeaning}
-                <span className="badge" lang="en" dir="ltr">
-                  Sahih International
-                </span>
-              </p>
+              {/* only over ayat whose English is shown: a meaning in the reader's language has its translator's line, and in
+                  the Arabic interface there is none under the ayat */}
+              {s.ayat.some((a) => a.text_en && !a.meaning) && (
+                <p className="section-label ayah-list-label">
+                  {t.englishMeaning}
+                  <span className="badge" lang="en" dir="ltr">
+                    Sahih International
+                  </span>
+                </p>
+              )}
               {meaningSource}
               {/* the transliteration's source where it is shown (add-on 0072-add130 §1.2) */}
               {translitOn && <p className="small meaning-credit" data-testid="translit-source">{MORE[lang].translitSource}</p>}

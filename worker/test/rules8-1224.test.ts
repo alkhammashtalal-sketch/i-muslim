@@ -1,8 +1,10 @@
 import fs from 'node:fs'
+import { createRequire } from 'node:module'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { latinParts } from '../../web/src/v2/sources/latin-runs'
 import { BAND_INK, BAR_INK, DAILY_INK, HEAD_INK, LIB_INK, OCC_INK, QURAN_INK, SOURCES_INK } from '../../web/src/v2/ink-frames-rules8'
+import { css74 } from '../../web/android-css74'
 import data from '../../data/sources.json'
 import library from '../../data/library.json'
 
@@ -186,10 +188,24 @@ describe('the library’s links at least 8 pt apart', () => {
   it('the editions’ lines and the reader’s own editions', () => {
     const css = read('web/src/library/library-books.css')
     // and 44 px from one edition to the next, each touched on 44 (docs/V2_UI_SPEC.md; the review of gate-rest-1225)
-    expect(css).toMatch(/\.lib-others li \+ li \{\s*margin-top: 20px;/)
-    expect(css).toMatch(/\.lib-mine\.is-many \{\s*row-gap: 20px;/)
+    // (21, not 20: the line is 23.8 px, and at 43.8 from one to the next the second's box took the last of the first's 44)
+    // (and at every size of the text: the line is 1.7 of the letters in both lists)
+    expect(css).toMatch(/\.lib-others li \+ li \{\s*margin-top: 21px;\s*margin-top: max\(8px, calc\(44\.2px - 1\.7em\)\);/)
+    expect(css).toMatch(/\.lib-mine\.is-many \{\s*row-gap: 21px;\s*\}/)
+    expect(css).toMatch(/@supports \(row-gap: max\(1px, 2px\)\) \{\s*\.lib-mine\.is-many \{\s*row-gap: max\(8px, calc\(44\.2px - 1\.7em\)\);/)
+    for (const list of ['lib-mine', 'lib-others']) expect(css).toMatch(new RegExp(`\\.${list} \\{[^}]*font-size: 0\\.875rem;\\s*line-height: 1\\.7;`))
     expect(css).toMatch(/\.lib-mine a::after,\s*\.lib-others a::after \{[^}]*min-height: 44px;/)
     expect(read('web/src/library/Library.tsx')).toContain("mine.length > 1 ? ' is-many' : ''")
     expect(css).toMatch(/\.lib-mine \{[^}]*gap: 6px 8px;/)
+  })
+  it('… and 21 px in the Android app’s own file, as Android 10’s web view reads it (Chrome 74: no max(), and nothing in an @supports it does not pass)', () => {
+    // the build's two steps: the minifier, then android-css74.ts
+    const { transform } = createRequire(path.resolve(__dirname, '../../web/package.json'))('lightningcss') as { transform: (o: object) => { code: Uint8Array } }
+    const { code } = transform({ filename: 'library-books.css', code: Buffer.from(read('web/src/library/library-books.css')), minify: true, targets: { chrome: 74 << 16 } })
+    const css = css74(new TextDecoder().decode(code)).replace(/@supports \([^{]*max\([^{]*\{(?:[^{}]*\{[^{}]*\})*\}/g, '')
+    /** The last of a rule's own values that it reads. */
+    const reads = (rule: string, what: string) => [...css.matchAll(new RegExp(`(?:^|\\})${rule}\\{([^}]*)\\}`, 'g'))].flatMap((m) => m[1].split(';').filter((d) => d.startsWith(`${what}:`) && !/\b(?:max|min|clamp)\(/.test(d))).at(-1)
+    expect(reads('\\.lib-mine\\.is-many', 'row-gap')).toBe('row-gap:21px')
+    expect(reads('\\.lib-others li\\+li', 'margin-top')).toBe('margin-top:21px')
   })
 })

@@ -14,6 +14,7 @@ import { TAJWEED_META } from '../../lessons/tajweed/info'
 import { TAJWEED_LESSONS } from '../../lessons/tajweed-flag'
 import { arabicDigits, fmt, numFmt } from '../../quran/format'
 import type { QuranIndexView } from '../../quran/QuranIndex'
+import { openPlace } from '../../quran/read/open-place'
 import { navigate, quranPath } from '../../quran/route'
 import { openToday } from '../../v2/daily/Screen'
 import { DISPLAY } from '../../v2/reading/display-strings'
@@ -63,7 +64,7 @@ function Index({ v }: { v: QuranIndexView }) {
         <InkList testId="lbi-last" style={{ marginTop: 18 }}>
           <InkRow
             href={quranPath(last.sura, last.aya)}
-            onClick={() => navigate(quranPath(last.sura, last.aya))}
+            onClick={() => openPlace(lang, last.sura, last.aya)}
             lead={
               <span className="lbi-lead">
                 <IcBook size={22} />

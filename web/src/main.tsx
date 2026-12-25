@@ -12,6 +12,7 @@ import App from './App.tsx'
 import { loadPack } from './i18n/pack-load'
 import { isNative } from './native/platform'
 import { watchKeyboardViewport } from './components/keyboard-viewport'
+import { PageStands } from './components/PageStands'
 import { initialLang, initialWorld } from './settings'
 import { activateWorld } from './anylang/overlay'
 import { loadReadyUi, readyUi } from './anylang/ready-ui'
@@ -45,7 +46,9 @@ watchKeyboardViewport()
 const start = () =>
   createRoot(document.getElementById('root')!).render(
     <StrictMode>
-      <App />
+      <PageStands>
+        <App />
+      </PageStands>
     </StrictMode>,
   )
 // The iOS simulator's approval shots of the date card's sky, in test builds only (VITE_SKY_TEST=1; sky-test.ts); with

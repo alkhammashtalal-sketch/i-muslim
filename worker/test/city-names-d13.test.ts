@@ -1,9 +1,10 @@
-import crypto from 'node:crypto'
 import fs from 'node:fs'
 import path from 'node:path'
 import { afterAll, beforeAll, describe, expect, it, vi } from 'vitest'
 // @ts-expect-error: a plain .mjs script
-import { build, chooseNames, GEO_CODES, inScript, OURS } from '../../scripts/daily/city-names.mjs'
+import { build, chooseNames, GEO_CODES, inScript, listId, OURS } from '../../scripts/daily/city-names.mjs'
+// @ts-expect-error: a plain .mjs script
+import { ARABIC } from '../../scripts/daily/city-names-ar.mjs'
 import { searchCities, type CityRow } from '../../web/src/daily/location'
 import { cityName, CITY_NAME_LANGS, loadCityNames, loadCities, nearestCity } from '../../web/src/v2/daily/place'
 import type { Lang } from '../../shared/api'
@@ -15,7 +16,7 @@ const ROOT = path.resolve(import.meta.dirname, '../..')
 const GEO = path.join(ROOT, 'web/public/geo')
 const citiesBuf = fs.readFileSync(path.join(GEO, 'cities.json'))
 const rows = JSON.parse(citiesBuf.toString('utf8')).rows as [string, string | 0, number, number, string, number][]
-const of = crypto.createHash('sha256').update(citiesBuf).digest('hex').slice(0, 12)
+const of = listId(rows) as string
 type NamesFile = { of: string; count: number; names: Record<string, string> }
 const file = (l: string) => JSON.parse(fs.readFileSync(path.join(GEO, 'names', `${l}.json`), 'utf8')) as NamesFile
 
@@ -27,7 +28,17 @@ describe('the files', () => {
     expect(files).not.toContain('ar')
     expect(files).not.toContain('en')
   })
-  it('each built from this list (its hash and count), its names in the language\'s letters and not the list\'s own', () => {
+  it('the Arabic names of ours are in the list, each of its own row', () => {
+    let n = 0
+    for (const [country, names] of Object.entries(ARABIC as Record<string, Record<string, string>>))
+      for (const [name, ar] of Object.entries(names)) {
+        const mine = rows.filter((r) => r[0] === name && r[4] === country)
+        expect(mine.map((r) => r[1]), `${name} ${country}`).toEqual(mine.map(() => ar))
+        n += mine.length
+      }
+    expect(n).toBeGreaterThanOrEqual(3)
+  })
+  it('each built from this list (its rows and count), its names in the language\'s letters and not the list\'s own', () => {
     for (const l of CITY_NAME_LANGS) {
       const f = file(l)
       expect(f.of, l).toBe(of)

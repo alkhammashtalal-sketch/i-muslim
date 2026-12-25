@@ -16,10 +16,11 @@ import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { overlaps, paintedOn, type Rect } from '../src/v2/polish/header/header-geometry'
 import { workerRoutes } from './helpers/worker-data'
+import { ORNATE } from '../playwright.config'
 
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never the live link')
 test.beforeEach(({}, info) => test.skip(info.project.name !== 'mobile', 'phone widths: the mobile project'))
-test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh' })
+test.use({ storageState: ORNATE, serviceWorkers: 'block', timezoneId: 'Asia/Riyadh' })
 test.setTimeout(180_000)
 
 const SHOTS = process.env.SHOTS ?? ''

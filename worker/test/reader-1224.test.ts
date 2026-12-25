@@ -150,6 +150,21 @@ describe('the ayat are the same', () => {
   it.each(CASES.filter((c) => c[3] === 'mushaf'))('%s, while its mushaf’s file is not here: the reading text, the same', (...c) => {
     expect(same(c, words(c[1]), null)).toContain('أُخْرَى ۖ')
   })
+  it('«Sahih International» heads the ayat only where its English is under them', () => {
+    const drawn = (lang: Lang, ayat: object[]) => {
+      store.clear()
+      savePrefs({ mode: 'ayah' })
+      vi.stubGlobal('__SURA', { key: `2|${lang !== 'ar'}|${lang}`, s: { ...words(2), ayat } })
+      return render(lang, h(After, { sura: 2, onOpen: () => undefined }))
+    }
+    const en = words(2).ayat
+    const own = en.map((a) => ({ ...a, meaning: 'معنی' }))
+    expect(drawn('en', en)).toContain('Sahih International')
+    expect(drawn('ur', own)).toContain('معنی')
+    expect(drawn('ur', own)).not.toContain('Sahih International')
+    expect(drawn('ur', [...own.slice(1), en[0]])).toContain('Sahih International') // an ayah that has none in Urdu shows it
+    expect(drawn('ar', en.map(({ text_en: _, ...a }) => a))).not.toContain('Sahih International')
+  })
   // the page coloured by the tajweed: a colour on a letter of the first word and on two of the second, of every ayah
   const COLOURED = CASES.filter((c) => c[3] === 'mushaf' && c[4] === 'hafs')
   const spansOf = (ayat: { aya: number }[]) => Object.fromEntries(ayat.map((a) => [a.aya, [[0, 0, 1, 0], [1, 0, 2, 1]]]))
@@ -564,6 +579,11 @@ describe('the look holds to the rules', () => {
       expect(Number(clear)).toBeGreaterThanOrEqual(3)
       expect(Number(whole)).toBeLessThanOrEqual(rest)
     }
+  })
+  it('a word longer than its room breaks inside, in the engines that do not know `anywhere` too (WebView 74, iOS 15.0–15.3)', () => {
+    const rules = css.match(/[^{}]+\{[^{}]*overflow-wrap: anywhere;[^{}]*\}/g) ?? []
+    expect(rules.length).toBeGreaterThan(0)
+    for (const r of rules) expect(r).toMatch(/word-break: break-word;/)
   })
   it('a page coloured by the tajweed stays on the paper by night', () => {
     expect(read('web/src/quran/SuraView.tsx')).toContain("const light = sky === 'night' && uthHafs && colors ? 'dhuhr' : sky")

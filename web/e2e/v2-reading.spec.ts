@@ -35,6 +35,17 @@ async function pageCheck(page: Page, scope = 'body') {
   expect(r.tiny, 'targets under 44 px').toEqual([])
 }
 
+/** The sura's text with that ayah's first line at the top of the reading, and no ayah's panel over it: how a place asked for opens (a
+ *  portion, a quarter, a bookmark: web/src/quran/read/open-place.ts). */
+async function opensAt(page: Page, sura: number, aya: number) {
+  await expect(page).toHaveURL(new RegExp(`/quran/${sura}(\\?|$)`))
+  const line = page.locator(`#a-${aya}`)
+  await expect(line).toBeVisible()
+  await expect.poll(() => line.evaluate((el) => Math.round(el.getClientRects()[0].top)), `${sura}:${aya} at the top`).toBeLessThan(220)
+  expect(await line.evaluate((el) => Math.round(el.getClientRects()[0].top)), `${sura}:${aya} not under the bar`).toBeGreaterThan(40)
+  await expect(page.locator('dialog[open]')).toHaveCount(0)
+}
+
 test.describe('reading additions (0032 C)', () => {
   test.use({ serviceWorkers: 'block' })
   test.beforeEach(async ({ page }) => {
@@ -57,8 +68,8 @@ test.describe('reading additions (0032 C)', () => {
     expect(p.text.startsWith(shown)).toBe(true)
     await expect(rows.nth(1)).toContainText('صفحة ٥')
     await rows.nth(1).click()
-    await expect(page).toHaveURL(/\/quran\/2\/26/)
-    await pageCheck(page, 'dialog.sheet[open]')
+    await opensAt(page, 2, 26)
+    await pageCheck(page)
   })
 
   test('C1 «continue where you stopped» with its page', async ({ page }) => {
@@ -91,7 +102,7 @@ test.describe('reading additions (0032 C)', () => {
     await expect(page.locator('.rd-privacy')).toHaveText('علاماتك وملاحظاتك محفوظة على جهازك، ولا تصلنا.')
     await pageCheck(page)
     await page.locator('.rd-saved-row a').click()
-    await expect(page).toHaveURL(/\/quran\/2\/255/)
+    await opensAt(page, 2, 255)
     expect(sent.join(' ')).not.toContain('bookmark')
   })
 
@@ -154,6 +165,11 @@ test.describe('reading additions (0032 C)', () => {
     await page.getByRole('button', { name: 'أتممت ورد اليوم' }).click()
     await expect(page.locator('.rd-ward-big')).toHaveText('الجزء ٢')
     await expect(page.getByRole('progressbar')).toHaveAttribute('aria-valuenow', '1')
+    // «ابدأ ورد اليوم»: the text at the portion's first ayah, with nothing over it (the coordinator, 25 December, item 16)
+    await page.getByRole('button', { name: 'ابدأ ورد اليوم' }).click()
+    await opensAt(page, 2, 142)
+    await page.goBack()
+    await expect(page.locator('.rd-ward-big')).toHaveText('الجزء ٢')
     // The seven-day plan is written out and marked suggested, «سبعة أيام مقترحة» (add-on 0072-add154 §2: «واقتراح السبع
     // ظاهر»; web/src/v2/wird/strings.ts khatmaSeven), no longer the digit chip «٧ أيام».
     await page.getByRole('button', { name: /^سبعة أيام/ }).click()

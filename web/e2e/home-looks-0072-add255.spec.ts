@@ -156,9 +156,12 @@ test.describe('«مظهر يومك»: the mihrab’s shape and the header’s or
     for (const id of ['codex1', 'sky1', 'sky2', 'sky3']) {
       const b = page.getByTestId(`home-look-${id}`)
       await expect(b).toBeVisible()
-      // drawn live from its skins (thumbs255, add256 §4): never a picture of text
-      await expect(b.locator('img')).toHaveCount(0)
+      // never a picture of text: its ground is one picture with no word in it, shipped in the app, and its words are set over it live
+      // (Talal 16 Dec §1; builder/Thumbs.tsx pictureOf)
       await expect(b.locator('.bd-thumb')).toHaveCount(1)
+      await expect(b.locator('img')).toHaveCount(1)
+      await expect(b.locator('img.bd-thumb-img')).toHaveAttribute('src', new RegExp(`^/looks/${id}-rtl-(?:day|night)\\.webp$`))
+      await expect(b.locator('.bd-thumb-words')).toContainText('الرياض')
     }
     // the sub-options show only under the default look
     await page.getByTestId('home-look-codex1').click()
