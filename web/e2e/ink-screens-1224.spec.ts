@@ -448,7 +448,7 @@ const narrow = (page: Page, safe: number) =>
     const out: string[] = []
     if (document.documentElement.scrollWidth > innerWidth) out.push(`the page is ${document.documentElement.scrollWidth} wide`)
     const main = document.querySelector('.ik-page')!
-    const boxes: { p: Element; r: DOMRect; s: string }[] = []
+    const boxes: { n: Node; p: Element; r: DOMRect; s: string }[] = []
     const walk = document.createTreeWalker(main, NodeFilter.SHOW_TEXT)
     for (let n = walk.nextNode(); n; n = walk.nextNode()) {
       const p = n.parentElement
@@ -471,7 +471,7 @@ const narrow = (page: Page, safe: number) =>
         if (r.width < 2 || r.top > fold - 2) continue
         if (!moves && (r.left < -0.5 || r.right > innerWidth + 0.5)) out.push(`past the edge: «${s}»`)
         if (r.top < safe - 1 && r.bottom > 0 && p.closest('.ik-head')) out.push(`under the clock: «${s}»`)
-        boxes.push({ p, r, s })
+        boxes.push({ n, p, r, s })
       }
       // (a weekday's cell holds its short name unseen too, for the calendar's own measure: only the name shown is judged)
       const wide = p.querySelector(':scope > .cp-wd-measure') ? range.getBoundingClientRect().width : p.scrollWidth
@@ -483,6 +483,8 @@ const narrow = (page: Page, safe: number) =>
       for (let j = i + 1; j < boxes.length; j++) {
         const [a, b] = [boxes[i], boxes[j]]
         if (b.r.top > a.r.bottom || a.r.top > b.r.bottom) continue
+        // (the last line of a folded text, which the engine gives twice: as it was, and with its «…»)
+        if (a.n === b.n && a.r.top === b.r.top) continue
         const w = Math.min(a.r.right, b.r.right) - Math.max(a.r.left, b.r.left)
         const h = Math.min(a.r.bottom, b.r.bottom) - Math.max(a.r.top, b.r.top)
         // the head stands over the scroller, whose words are out of sight there
