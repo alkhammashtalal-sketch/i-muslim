@@ -283,6 +283,19 @@ case "eidItem":
          "adha": (67...72).map { left(item("a", Double($0), ramadan: nil), adha) }, "other": left(item("a", 0, "fastMonThu", ramadan: nil), fitr),
          "plan": removed(fitr), "planFull": removed(full), "planNone": removed(C.Eids())])
 
+case "eidMidnight":
+    // where Fajr comes soon after midnight a suhoor 90 minutes before it rings the evening before: it is of the next day's
+    // fast, which its id names. The Adha of 2027, in Vienna, 23:58
+    typealias C = SuhoorPlanCore
+    let e = C.Eids(adha: "2027-05-16")
+    func evening(_ day: Int, _ id: String) -> Int {
+        let at = ISO8601DateFormatter().date(from: "2027-05-\(day)T21:58:00Z")!.timeIntervalSince1970 * 1000
+        return C.moonItem(C.MoonItem(id: id, at: at, kind: "suhoor", globals: [0], ramadan: nil), e, zone: "Europe/Vienna").globals.count
+    }
+    // the ids of the suhoors of 15 to 20 May 2027 (the page's: bells.ts alertId), each rung the evening before
+    let ids = CommandLine.arguments[2].split(separator: ",").map(String.init)
+    out(["left": zip(14...19, ids).map { evening($0, $1) }, "sameDay": evening(19, ids[4]), "noNumber": evening(19, "a")])
+
 case "justRang":
     // occasions-148 (fake-clock run 2, inv 7): a suhoor that rang under two minutes ago still keeps a goal away
     let s = SuhoorPlanCore.Saved(on: true, sound: "default", title: "", stop: "", snooze: "", channel: "", slots: slots(1))

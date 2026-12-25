@@ -312,13 +312,16 @@ enum SuhoorPlanCore {
     /// The refresh asked for this long before the next one, never sooner than half an hour from now.
     static let moonBeforeMs: Double = 3 * 3_600_000
     static func moonRefreshAt(_ m: Moon?, now: Double) -> Double? { moonNext(m, now: now).map { Swift.max($0 - moonBeforeMs, now + 1_800_000) } }
-    /// Before iOS 26: a suhoor's notification on a day announced as an Eid (offByEid) is right under no number.
+    /// Before iOS 26: a suhoor's notification on a day announced as an Eid (offByEid) is right under no number. The day is the
+    /// place's at that moment, but for one that rings before midnight (a Fajr soon after it, 90 minutes before): that one is
+    /// of the next day's fast, which its id names (web/src/native/bells.ts alertId: the day's number, DAY_SLOTS of them each).
     static func moonItem(_ i: MoonItem, _ e: Eids, zone: String?) -> MoonItem {
         guard i.kind == "suhoor" else { return i }
         var cal = Calendar(identifier: .gregorian)
         cal.timeZone = zone.flatMap { TimeZone(identifier: $0) } ?? .current
         let d = cal.dateComponents([.year, .month, .day], from: Date(timeIntervalSince1970: i.at / 1000))
-        let day = String(format: "%04d-%02d-%02d", d.year!, d.month!, d.day!)
+        var day = String(format: "%04d-%02d-%02d", d.year!, d.month!, d.day!)
+        if let n = Int(i.id), n > 0, let next = addDays(day, 1), addDays("1970-01-01", (n - 1) / 32) == next { day = next }
         guard offByEid(Slot(day: day, at: i.at, fajr: i.at, sub: "", ramadan: i.ramadan), e) else { return i }
         var off = i
         off.globals = []

@@ -8,6 +8,7 @@ import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
 import { beforeAll, describe, expect, it } from 'vitest'
+import { alertId, DAY_SLOTS } from '../../web/src/native/bells'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const APP = 'web/ios/App/App'
@@ -111,6 +112,18 @@ describe('the server’s offset and the alarm stopped', () => {
       planFull: ['30'],
       planNone: [],
     })
+  })
+  it.skipIf(!swiftc)('a suhoor that rings before midnight is of the next day’s fast: the Eid’s own goes, the first after Tashreeq stays', () => {
+    const ids = [15, 16, 17, 18, 19, 20].map((d) => alertId({ y: 2027, m: 5, d }, 'suhoor'))
+    expect(JSON.parse(execFileSync(bin, ['eidMidnight', ids.join()], { encoding: 'utf8' }))).toEqual({
+      // the fasts of 15 May, the Adha and Tashreeq (16 to 19), and 20 May
+      left: [1, 0, 0, 0, 0, 1],
+      // one that rings on its own day, and one whose id is no number: the moment's day
+      sameDay: 0,
+      noNumber: 0,
+    })
+    expect(DAY_SLOTS).toBe(32)
+    expect(read(`${APP}/SuhoorPlanCore.swift`)).toContain('(n - 1) / 32)')
   })
   it('the background’s step asks it for every notification it holds', () => {
     const now = code(`${APP}/AlertPlan.swift`).split('static func moonNow(')[1].split('static func moon(')[0]
