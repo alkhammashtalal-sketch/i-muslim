@@ -5,6 +5,7 @@
 import { totalOffset } from '../../daily/hijri'
 import { savedPlace } from '../../daily/location'
 import { ymdIn } from '../../daily/prayer'
+import { knownEids } from '../../occasions/eid-store'
 import { lastServerHijri, loadHijriOffset } from '../../v2/daily/store'
 import { tapUrl } from '../iftar-tap'
 
@@ -14,5 +15,5 @@ export function adhanTap(path: string, now = new Date()): string | null {
   if (!m) return null
   const server = lastServerHijri()
   const tz = savedPlace()?.timeZone ?? Intl.DateTimeFormat().resolvedOptions().timeZone
-  return tapUrl(m[1], m[2], ymdIn(now, tz), totalOffset(loadHijriOffset(), server.offset), server.occasions)
+  return tapUrl(m[1], m[2], ymdIn(now, tz), totalOffset(loadHijriOffset(), server.offset), server.occasions, knownEids(server))
 }
