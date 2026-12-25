@@ -5,6 +5,7 @@ import { fakeRecitation } from './helpers/fake-recitation'
 import { inkCentred } from './helpers/ink'
 import { chooseMode, closeSheet, openOptions, openRow } from './helpers/reader-options'
 import { HAVE_ROWS, suraOut, workerRoutes } from './helpers/worker-data'
+import WORDS from '../src/i18n/ar'
 import { RECITATION } from '../src/quran/recitation-strings'
 
 // The Quran reading screen (approved by Talal 24 December 2026, final-review-1224/reader-ink; the table of the old
@@ -605,7 +606,7 @@ test.describe('«…»', () => {
     await expect(page.locator('.ayah-list')).toBeVisible()
     await expect(line(page)).toHaveText(from)
     const sheet = await openOptions(page)
-    await expect(sheet.getByTestId('open-mode').locator('.rdr-row-value')).toHaveText('آيات')
+    await expect(sheet.getByTestId('open-mode').locator('.rdr-row-value')).toHaveText(WORDS.modeAyah) // as the app has it: «آية آية» since the names were made one
     const sw = sheet.getByTestId('translit-toggle')
     await expect(sw).not.toBeChecked()
     await sw.check()
