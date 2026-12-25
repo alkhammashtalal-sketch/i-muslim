@@ -13,7 +13,9 @@
 // 3. Nothing else ships by the reminders: none of the hadiths behind the days not reminded, 10603 (the two Eids) and
 //    65519 (Tashreeq), which the review saw as evidence and which are not shown. What the reminders put in the build is
 //    data/reminders.json and their own words (web/src/native/reminder-strings.ts): neither names another hadith nor
-//    holds those two's words (diacritics set aside), and the offline copy has no file of theirs. The build as a whole
+//    holds those two's words (diacritics set aside), and the offline copy has no file of theirs, unless one of the two
+//    Eids' pages shows that hadith (web/src/native/occasions.ts EID_PAGES, the council's decision of 24 December 2026,
+//    from the two Sahihs: 65519 on the Adha's), which is read with no network too. The build as a whole
 //    is not searched for those words: the calendar's «أيام التشريق» carries 65519's words as its own reviewed evidence
 //    (data/calendar-events.json), and the web build bundles it in the same chunk as the reminders.
 import crypto from 'node:crypto'
@@ -119,7 +121,10 @@ const hadithDir = path.join(dist, 'offline/hadith')
 if (fs.existsSync(hadithDir)) {
   const have = new Set(fs.readdirSync(hadithDir).map((f) => f.split('.')[0]))
   for (const [k, [id]] of Object.entries(APPROVED)) if (!have.has(id)) fail.push(`dist/offline/hadith: no ${id} (${k}) in the app's copy`)
-  for (const id of Object.keys(NOT_SHIPPED)) if (have.has(id)) fail.push(`dist/offline/hadith: ${id} is in the app's copy`)
+  const eidPages = fs.readFileSync(path.join(web, 'src/native/occasions.ts'), 'utf8').match(/export const EID_PAGES[\s\S]*?\n\}\n/)?.[0] ?? ''
+  const onEids = new Set([...eidPages.matchAll(/id: '(\d+)'/g)].map((m) => m[1]))
+  if (!onEids.size) fail.push('web/src/native/occasions.ts: the Eids’ pages (EID_PAGES) are not found')
+  for (const id of Object.keys(NOT_SHIPPED)) if (have.has(id) && !onEids.has(id)) fail.push(`dist/offline/hadith: ${id} is in the app's copy`)
 }
 
 if (fail.length) {
