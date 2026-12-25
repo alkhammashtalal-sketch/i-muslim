@@ -153,7 +153,8 @@ function Mihrab({ v }: { v: RamadanView }) {
         : state.phase === 'off'
           ? ['', fill(R.yearTitle, { y: num(state.ramadan.year, lang) })]
           : [fill(R.yearTitle, { y: num(state.ramadan.year, lang) }), fill(R.untilRamadan, { d: daysText(state.daysLeft ?? 0, lang) })]
-  const lamps = state.phase === 'ramadan' && art?.set === 'ramadan'
+  // ('off' too: the night that waits for the announcement keeps its lanterns; turned off by the server, there is no `art`)
+  const lamps = (state.phase === 'ramadan' || state.phase === 'off') && art?.set === 'ramadan'
   return (
     <div ref={box} className="rmh-arch" style={{ '--k': k, height: `${(h * k).toFixed(1)}px` } as CSSProperties} data-testid="ramadan-mihrab">
       <svg className="rmh-svg" viewBox={`0 0 ${W} ${h}`} aria-hidden="true" focusable="false">

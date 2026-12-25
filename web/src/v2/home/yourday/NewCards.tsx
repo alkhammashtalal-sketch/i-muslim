@@ -16,7 +16,7 @@ import { useHijriOffset } from '../../daily/hijri-offset'
 import { useEids } from '../../../occasions/eid-store'
 import { IcCalendar, IcClock, IcQibla } from '../../daily/icons'
 import { usePlaceName } from '../../daily/place'
-import { prayerState } from '../../daily/prayer-state'
+import { prayerState, useNow } from '../../daily/prayer-state'
 import { nowShortText } from '../../daily/prayer-now-text'
 import { useEidMorning } from '../../occasions-art/look'
 import { IcDrop, IcMihrab } from '../../daily/shortcuts/icons'
@@ -92,7 +92,9 @@ export function FastingCard() {
   const H = HOME_CARDS[lang]
   const large = useLarge()
   const offset = useHijriOffset()
-  const [now] = useState(() => new Date())
+  // the minute clock, not the first drawing's: a home kept in the phone's memory from one day to the next would call to
+  // the fast of a «غدًا» that has passed (Arafah's, on the day whose morrow is the Adha)
+  const now = useNow(60_000)
   const tomorrow = useMemo(() => new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1, 12), [now])
   const eids = useEids()
   const line = useMemo(() => tomorrowLine(fastDayLocal(tomorrow, offset, eids, now), tomorrow.getDay(), lang), [tomorrow, offset, lang, eids, now])

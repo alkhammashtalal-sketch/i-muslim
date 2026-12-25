@@ -17,7 +17,7 @@ import { courtLine } from '../court-line'
 import { daysText, RAMADAN_PATH } from './days-text'
 import { cardShown, ramadanShownState } from './ramadan-model'
 import { useEids } from '../../../occasions/eid-store'
-import { switchHour, timesAt, useOccasion, useOccasionOffset } from '../../../occasions/occasion-store'
+import { switchHour, timesAt, useOccasionOffset, useRamadanDays } from '../../../occasions/occasion-store'
 import { RAMADAN } from './strings-ramadan'
 import { CompactCard, isCompact, SealMoon, useCardView } from '../../home/yourday/Card'
 import './ramadan.css'
@@ -34,7 +34,7 @@ export function RamadanCard() {
   const today = ymdIn(now, tz)
   const key = `${today.y}-${today.m}-${today.d}`
   // occasions-148: Ramadan as the occasions engine shows it (its kill switch, its Maghrib, never under a reading)
-  const shown = useOccasion('ramadan')
+  const shown = useRamadanDays()
   const eids = useEids()
   const minute = Math.floor(now.getTime() / 60_000)
   const state = useMemo(() => ramadanShownState(now, tz, offset, shown, timesAt(place, place ? prayerOptions(loadPrayerPrefs(place)) : null), switchHour('ramadan'), eids), [key, offset, shown, eids, minute]) // eslint-disable-line

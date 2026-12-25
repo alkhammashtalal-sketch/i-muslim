@@ -107,6 +107,13 @@ describe('the moon of Ramadan', () => {
 
 describe('an Eid’s morning with «مظهر المناسبات» off', () => {
   const RIYADH = { lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }
+  // the phone's own zone is asked too (an Eid is announced for a zone): a machine in another one is a traveller's
+  const ZONE = process.env.TZ
+  beforeEach(() => void (process.env.TZ = 'Asia/Riyadh'))
+  afterEach(() => {
+    if (ZONE === undefined) delete process.env.TZ
+    else process.env.TZ = ZONE
+  })
   /** What the home's hook gives at a moment, with the server's file as announced. */
   const eidDay = async (iso: string, eidFitr: object | undefined, look: boolean) => {
     vi.resetModules()

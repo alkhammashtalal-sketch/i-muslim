@@ -74,12 +74,13 @@ jobs:
         with: { node-version: '24' }
       - run: cd web && npm ci && npx tsc -b
       - run: cd worker && npm ci && npm run typecheck && npx vitest run
-  # Shards of up to 350 minutes (GitHub's limit is 6 hours a job): a spec file stays in one shard, and the
-  # lessons' specs take some 8 minutes a language, so shards 1 and 4 ran past 90 (run 46186222488) and 180 minutes
-  # (run 46267668948). Sixteen since 24 Dec: two of the eight still ran to the limit (run 50798036129). 16 + 2 jobs stay
-  # under the Free plan's 20 concurrent jobs. Playwright's own split put the phone's tests in the first eight and the
-  # desktop's, skipped by most specs, in the last eight: the first ran past three hours while the last ended in minutes
-  # (run 51572378105). So the phone's take fourteen shards and the desktop's two.
+  # Jobs of up to 350 minutes (GitHub's limit is 6 hours a job). Playwright's own split put the phone's tests in the first
+  # half and the desktop's, skipped by most specs, in the last (run 51572378105), so each has its own jobs; and it gives
+  # each job as many tests as the next, though one language's lessons take 7 minutes and most tests a second: the lessons,
+  # the visual audit and the overlap sweep each fell whole into one job, which ran for hours after the rest had ended
+  # (runs 51688866356 and 51711298813; never read, for they never ended). Since 25 December those three have their own
+  # jobs, split by test (LONG in web/scripts/gate-specs.mjs): 8 for the phone's other specs, 2 for the desktop's, 9 for
+  # them. The Free plan runs 20 jobs at once.
   playwright:
     if: ${{ inputs.only != 'units' }}
     runs-on: ubuntu-latest
@@ -94,7 +95,7 @@ jobs:
       fail-fast: false
       matrix:
         # the premium run has some twenty specs, its own (web/scripts/gate-specs.mjs)
-        shard: ${{ fromJSON(inputs.only && '[1]' || inputs.flags == 'premium' && '[1, 2, 3, 4]' || '[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]') }}
+        shard: ${{ fromJSON(inputs.only && '[1]' || inputs.flags == 'premium' && '[1, 2, 3, 4]' || '[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]') }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with: { ref: '${{ inputs.ref || github.sha }}' }
@@ -106,7 +107,7 @@ jobs:
       - name: Specs on vite with the v11 server
         run: |
           cd web
-          DEVS=$(node scripts/gate-specs.mjs dev $RELEASE_FLAGS)
+          DEVS=$(node scripts/gate-specs.mjs dev $RELEASE_FLAGS ${{ matrix.shard }} ${{ strategy.job-total }})
           # an empty list would run every file there is
           if [ -z "$DEVS" ]; then echo "no spec of this kind in this run"; exit 0; fi
           PART=$(node scripts/gate-specs.mjs shard $RELEASE_FLAGS ${{ matrix.shard }} ${{ strategy.job-total }})
@@ -115,7 +116,7 @@ jobs:
       - name: Specs on vite preview of the build
         run: |
           cd web
-          PREV=$(node scripts/gate-specs.mjs preview $RELEASE_FLAGS)
+          PREV=$(node scripts/gate-specs.mjs preview $RELEASE_FLAGS ${{ matrix.shard }} ${{ strategy.job-total }})
           if [ -z "$PREV" ]; then echo "no spec of this kind in this run"; exit 0; fi
           PART=$(node scripts/gate-specs.mjs shard $RELEASE_FLAGS ${{ matrix.shard }} ${{ strategy.job-total }})
           npm run build
