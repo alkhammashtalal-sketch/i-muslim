@@ -3,12 +3,12 @@
 // player at the foot, the options' sheet and «عن هذه الطبعة والتلاوة». The state and the words are useReader.ts's and
 // model.ts's: another look draws the same over them. The bars stand in App.tsx's places before and after the page's
 // column, so they are first and last for a screen reader and the keyboard, and the column alone fades under them.
-import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
+import { useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 import { createPortal } from 'react-dom'
 import { Sheet } from '../../components/Sheet'
 import { IconChevronBack } from '../../components/Icons'
 import { langMeta, useI18n } from '../../i18n'
-import { clockOver } from '../../native/status-bar'
+import { useClockOver } from '../../native/status-bar'
 import { useDaySky } from '../../v2/daily/day-clock'
 import { TimeLayer } from '../../v2/daily/names/time-layers-lazy'
 import { lightOf } from '../../v2/home/wcard/wcard-model'
@@ -60,19 +60,8 @@ export function ReadingGround({ light }: { light: ReadingLight }) {
   const { lang } = useI18n()
   const slot = useSlot('reading-ground')
   const night = light === 'night'
-  // the phone's clock in the paper's colour over the night's sky
-  useEffect(() => {
-    if (!night) return
-    clockOver('night')
-    // the welcome over it, as it goes, draws the clock for the paper (Welcome.tsx): once more after it
-    const shell = document.querySelector('.shell')
-    const after = new MutationObserver(() => clockOver('night'))
-    if (shell) after.observe(shell, { attributeFilter: ['inert'] })
-    return () => {
-      after.disconnect()
-      clockOver('paper')
-    }
-  }, [night])
+  // the phone's clock in the paper's colour over the night's sky, and over the paper dark
+  useClockOver(night ? 'night' : 'paper')
   if (!slot) return null
   return createPortal(
     <div className="rdr-ground" data-light={light}>

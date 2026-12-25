@@ -14,7 +14,7 @@ import { lazy, useEffect, useId, useMemo, useRef, useState, type ReactElement } 
 import { JOURNEY_TEXT } from '../../native/journey-strings'
 import { checkPerm, featuresNow, journeyView, laterJourney, probeDevice, startJourney, type JourneyChoice } from '../../native/permission-journey-device'
 import { stepsFor, type Device, type Perm, type PermState } from '../../native/permission-journey'
-import { isAndroid, isNative } from '../../native/platform'
+import { ClockOver, OVER } from '../../native/status-bar'
 import type { JourneyRow } from '../../native/first-run-defaults'
 import { useDaySky } from '../daily/day-clock'
 import { lightOf } from '../home/wcard/wcard-model'
@@ -63,14 +63,6 @@ export function JourneyPage({ lang, onDone, device }: { lang: string; onDone: ()
   const num = numFmt(lang as Lang)
   const rtl = langDir(lang) === 'rtl'
   const light = lightOf(useDaySky().state)
-  // by night the iPhone's clock and battery in the paper's colour over the sky, as on the welcome; dark again after
-  useEffect(() => {
-    if (!isNative() || isAndroid() || light !== 'night') return
-    void import('@capacitor/status-bar').then(({ StatusBar, Style }) => StatusBar.setStyle({ style: Style.Dark })).catch(() => undefined)
-    return () => {
-      void import('@capacitor/status-bar').then(({ StatusBar, Style }) => StatusBar.setStyle({ style: Style.Light })).catch(() => undefined)
-    }
-  }, [light])
   // the view and the steps for the phone this screen is drawn for, never a later answer (C-c)
   const view = useMemo(() => journeyView(device), [device])
   const upgrade = view.kind === 'upgrade'
@@ -130,6 +122,8 @@ export function JourneyPage({ lang, onDone, device }: { lang: string; onDone: ()
 
   const page = (
     <div className="jr" role="dialog" aria-modal="true" aria-labelledby={`${ids}-t`} dir={rtl ? 'rtl' : 'ltr'} lang={lang} data-light={light} data-testid="journey" data-kind={view.kind}>
+      {/* the phone's clock over the page's own light, the home under it whatever it is */}
+      <ClockOver ground={light === 'night' ? 'night' : 'paper'} rank={OVER.layer} />
       <TimeLayer part="paper" light={light} rtl={rtl} sticky ground />
       {light === 'night' && <TimeLayer part="stars" />}
       <div className="jr-in">

@@ -8,6 +8,7 @@ import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState } fr
 import { createPortal } from 'react-dom'
 import type { Lang } from '../../../../../../shared/api'
 import { langMeta } from '../../../../i18n'
+import { OVER, useClockOver } from '../../../../native/status-bar'
 import { gregorianText, num as fnum, timeOf } from '../../../daily/format'
 import { openToday } from '../../../daily/Screen'
 import { SOURCES_PATH } from '../../../sources/place'
@@ -73,6 +74,7 @@ export default function SkyWhole({ lang, where, placeName, hijriOffset, onClose 
   const pl = useMemo(() => planets(at, where), [at, where])
   const day = dayness(b.sun.alt)
   const isDay = day > 0.5
+  useClockOver(isDay ? 'paper' : 'night', OVER.layer)
 
   useEffect(() => {
     const on = () => setSize({ w: innerWidth, h: innerHeight })

@@ -18,6 +18,7 @@
 import { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties } from 'react'
 import { createPortal } from 'react-dom'
 import { langMeta, numberLocale, useI18n } from '../../../../i18n'
+import { clockOver } from '../../../../native/status-bar'
 import { qiblaBearing } from '../../../../daily/qibla'
 import { useHijriOffset } from '../../../daily/hijri-offset'
 import { useDayLine, useDaySky } from '../../../daily/day-clock'
@@ -223,6 +224,22 @@ export default function SkyFull({ qibla, viewer = false }: { qibla: QiblaStyle; 
     setCapHost((section.current?.closest('.column') as HTMLElement | null) ?? null)
   }, [])
   const back = useRef<HTMLDivElement>(null)
+  // the phone's clock: in the header's ink over the sky, and over the cap once it is in, as the header's own words
+  // (sky-full.css [data-look-capped])
+  const clock = useRef<ReturnType<typeof clockOver> | null>(null)
+  const inks = useRef({ sky: ink, night })
+  const sayClock = useCallback((capped: boolean) => {
+    const { sky, night } = inks.current
+    clock.current?.to((capped ? night : sky === 'light') ? 'night' : 'paper')
+  }, [])
+  useEffect(() => {
+    const c = (clock.current = clockOver('night'))
+    return c.drop
+  }, [])
+  useEffect(() => {
+    inks.current = { sky: ink, night }
+    sayClock('lookCapped' in document.documentElement.dataset)
+  }, [ink, night, sayClock])
   const cap = useRef<HTMLDivElement>(null)
   const above = useRef<HTMLDivElement>(null)
   useEffect(() => {
@@ -258,6 +275,7 @@ export default function SkyFull({ qibla, viewer = false }: { qibla: QiblaStyle; 
         capped = c >= 0.5
         if (capped) root.dataset.lookCapped = ''
         else delete root.dataset.lookCapped
+        sayClock(capped)
       }
     }
     const on = () => (raf ||= requestAnimationFrame(apply))

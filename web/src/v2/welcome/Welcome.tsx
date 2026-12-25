@@ -26,6 +26,7 @@ import { useI18n } from '../../i18n'
 import type { Lang } from '../../../../shared/api'
 import { launchReady } from '../../native/launch'
 import { isAndroid, isNative } from '../../native/platform'
+import { OVER, useClockOver } from '../../native/status-bar'
 import { shortNativeName } from '../lang/served'
 import { worldLang } from '../../../../shared/world-langs'
 import { WELCOME } from './strings'
@@ -376,27 +377,23 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
     el.style.setProperty('--fit', before)
     setFitRef(need > room ? Math.max(0.6, (room - 2) / need) : 1)
   }, [box.width, lang, fonts, label])
-  // Light status-bar text over the sky on this page only (add2 §4), with the official plugin; dark again after. On the
-  // iPhone the status bar is hidden on this page alone (0072-add3: the clock and the battery sat on the gold ornament),
-  // and shown again as the page goes.
+  // Light status-bar text over the sky while this page is up (add2 §4), whatever is under it, and Android's bars with it
+  // (reply 0066). On the iPhone the status bar is hidden on this page alone (0072-add3: the clock and the battery sat on
+  // the gold ornament), and shown again as the page goes.
+  useClockOver('night', OVER.welcome)
   useEffect(() => {
     if (!isNative()) return
     const ios = !isAndroid()
     let done = false
-    void import('@capacitor/status-bar').then(({ StatusBar, Style, Animation }) => {
+    void import('@capacitor/status-bar').then(({ StatusBar, Animation }) => {
       if (done) return
-      void StatusBar.setStyle({ style: Style.Dark }).catch(() => undefined)
       if (ios) void StatusBar.hide({ animation: Animation.None }).catch(() => undefined)
     })
-    // The Android app's bars besides (reply 0066): their colour where the page lies between them, and the navigation buttons.
-    if (isAndroid()) void import('../../native/android/bars').then((b) => (done ? undefined : b.androidBars('welcome')))
     return () => {
       done = true
-      void import('@capacitor/status-bar').then(({ StatusBar, Style }) => {
-        void StatusBar.setStyle({ style: Style.Light }).catch(() => undefined)
+      void import('@capacitor/status-bar').then(({ StatusBar }) => {
         if (ios) void StatusBar.show().catch(() => undefined)
       })
-      if (isAndroid()) void import('../../native/android/bars').then((b) => b.androidBars('app'))
     }
   }, [])
   // Sizes are the board's at 440 wide, in proportion to the painting's width.

@@ -10,6 +10,7 @@
 // - The map (improvement 9): pinch, move, double tap, a tap for the star's or the Moon's card, the whole sky.
 import { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode, type RefObject } from 'react'
 import { useI18n } from '../../../i18n'
+import { useClockOver } from '../../../native/status-bar'
 import { qiblaBearing } from '../../../daily/qibla'
 import { useHijriOffset } from '../../daily/hijri-offset'
 import { useDayLine, useDaySky } from '../../daily/day-clock'
@@ -262,6 +263,8 @@ export default function SkyTop({ instrument, qibla = QIBLA_DEFAULT }: { instrume
       document.removeEventListener('visibilitychange', vis)
     }
   }, [])
+  // the phone's clock over it, in the header's ink (the sky behind the header stays as the page moves)
+  useClockOver(L.ink === 'light' ? 'night' : 'paper')
   // the page's sky behind everything, and the header's ink, while the home shows this look
   useEffect(() => {
     const root = document.documentElement
