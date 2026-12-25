@@ -2,8 +2,10 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Locator, type Page } from '@playwright/test'
 import { check } from './fit-check'
+import { asPhone, type Phone, type Rec } from './helpers/as-phone'
 import { inkCentred } from './helpers/ink'
 import { openSettings, pinLook } from './helpers/look'
+import { framesInside, tightControls } from './helpers/look-rules'
 import { pastWelcome } from './past-welcome'
 import { RAMADAN_PARTS } from '../src/v2/daily/ramadan/parts/strings'
 import { SUHOOR_TEXT } from '../src/native/suhoor-strings'
@@ -48,37 +50,6 @@ const shot = async (page: Page, name: string, full = true) => {
   await page.screenshot({ path: path.join(SHOTS, `${name}.png`), fullPage: full, animations: 'disabled' })
 }
 
-type Rec = { plugin: string; method: string; options: Record<string, unknown> }
-/** What the phone answers, read at each call from window.__phone, so a case can change it: the person back from the
- *  phone's settings (back). `alarm`: AlarmKit's word on iOS 26 and «Alarms & reminders» on Android (`inexact` without it);
- *  `supported` false: an iPhone before iOS 26. */
-type Phone = { os: 'ios' | 'android'; supported: boolean; alarm: 'authorized' | 'denied' | 'notDetermined' | 'inexact'; notifications: 'granted' | 'denied' }
-/** The app's bridge stood in for (as v2-0072-ramadan.spec.ts). */
-async function asPhone(page: Page, o: Partial<Phone> = {}) {
-  await page.addInitScript((phone) => {
-    const w = window as unknown as Record<string, unknown>
-    const calls: Rec[] = []
-    w.__calls = calls
-    w.__phone = phone
-    w.CapacitorCustomPlatform = { name: phone.os }
-    const method = { name: '*', rtype: 'promise' }
-    w.Capacitor = {
-      PluginHeaders: { find: () => ({ name: '*', methods: { find: () => method } }) },
-      nativePromise: async (plugin: string, m: string, options: Record<string, unknown>) => {
-        calls.push({ plugin, method: m, options })
-        if (plugin === 'SuhoorAlarm' && m === 'available') return { supported: phone.supported, auth: phone.alarm }
-        if (plugin === 'SuhoorAlarm') return { ok: phone.alarm === 'authorized', scheduled: 3 }
-        if (plugin === 'AdhanService' && m === 'status') return { exact: phone.alarm === 'authorized', sdk: 36 }
-        if (plugin === 'LocalNotifications' && /Permissions$/.test(m)) return { display: phone.notifications }
-        if (plugin === 'LocalNotifications' && m === 'getPending') return { notifications: [] }
-        if (plugin === 'LocalNotifications' && m === 'listChannels') return { channels: [] }
-        if (m === 'addListener') return 'cb'
-        return {}
-      },
-      nativeCallback: () => 'cb',
-    }
-  }, { os: 'ios', supported: true, alarm: 'authorized', notifications: 'granted', ...o } satisfies Phone)
-}
 /** The person back in the app from the phone's settings, where they allowed something. */
 const back = (page: Page, o: Partial<Phone>) =>
   page.evaluate((o) => {
@@ -108,56 +79,6 @@ async function open(page: Page, lang: string, route: string, hhmm: string, o: { 
 const stored = (page: Page, k: string) => page.evaluate((k) => JSON.parse(localStorage.getItem(k) ?? 'null'), k)
 const iftar = (page: Page) => page.getByTestId('ramadan-iftar')
 
-/** §8: one layer of frame to a section. A frame inside another, the section's own or one within it: a bordered or shadowed box
- *  that holds words and is neither a control nor a badge. A section open on the page's paper, with no frame of its own (the page in
- *  its night mihrab), may hold one layer: the iftar's words in a manuscript's rule. */
-const framesInside = (card: Locator) =>
-  card.evaluate((root) => {
-    const framed = (e: Element) => {
-      const s = getComputedStyle(e)
-      const sides = ['top', 'right', 'bottom', 'left'].filter((x) => parseFloat(s.getPropertyValue(`border-${x}-width`)) > 0 && s.getPropertyValue(`border-${x}-style`) !== 'none')
-      return sides.length === 4 || s.boxShadow !== 'none'
-    }
-    const out: string[] = []
-    for (const e of root.querySelectorAll<HTMLElement>('*')) {
-      if (e.closest('button, a, summary, [role=radiogroup], [role=progressbar], .tool-badge, .tool-badge-tr')) continue
-      const r = e.getBoundingClientRect()
-      if (r.width < 120 || r.height < 24 || !e.textContent?.trim() || !framed(e)) continue
-      let up = e.parentElement
-      while (up && up !== root && !framed(up)) up = up.parentElement
-      if (up && framed(up)) out.push(`${e.tagName}.${e.className}`)
-    }
-    return out
-  })
-/** §8: at least 8 pt between two things that are pressed, side by side or one over the other. A link of words with no
- *  frame of its own is measured by its words (what is seen), and its room for the finger never lies over another's. */
-const tightControls = (root: Locator) =>
-  root.evaluate((el) => {
-    const box = [...el.querySelectorAll<HTMLElement>('button, a[href]')]
-      .filter((b) => b.offsetParent && !b.closest('[role=radiogroup]'))
-      .map((b) => {
-        const s = getComputedStyle(b)
-        const bare = b.matches('a') && s.borderTopWidth === '0px' && s.boxShadow === 'none' && s.backgroundImage === 'none' && s.backgroundColor === 'rgba(0, 0, 0, 0)' && !b.querySelector('svg, img')
-        const words = document.createRange()
-        words.selectNodeContents(b)
-        return { b, touch: b.getBoundingClientRect(), r: bare ? words.getBoundingClientRect() : b.getBoundingClientRect() }
-      })
-      .filter((x) => x.r.width > 0 && x.r.height > 0)
-    const bad: string[] = []
-    for (let i = 0; i < box.length; i++)
-      for (let j = i + 1; j < box.length; j++) {
-        const [a, c] = [box[i], box[j]]
-        if (a.b.contains(c.b) || c.b.contains(a.b)) continue
-        const apart = (p: DOMRect, q: DOMRect) => Math.max(Math.max(p.left, q.left) - Math.min(p.right, q.right), Math.max(p.top, q.top) - Math.min(p.bottom, q.bottom))
-        const gap = apart(a.touch, c.touch) < -0.5 ? apart(a.touch, c.touch) : apart(a.r, c.r)
-        // rows of one list touch by design (each a full line with its own padding)
-        // …as do the sounds' rows, a line between them; the two buttons of one row are measured
-        const [ra, rc] = [a.b.closest('.sound-row'), c.b.closest('.sound-row')]
-        if (ra && rc && ra !== rc && ra.parentElement === rc.parentElement && gap > -0.5) continue
-        if (gap < 7.5 && !(a.b.matches('.dt-mawaqif, .row *, .v2-set-row, .sound-pick') && c.b.matches('.dt-mawaqif, .row *, .v2-set-row, .sound-pick'))) bad.push(`${gap.toFixed(1)} «${a.b.textContent?.trim()}» «${c.b.textContent?.trim()}»`)
-      }
-    return bad
-  })
 /** §8: nothing pressed and no line of words within 8 px of the frame it stands in (its nearest box with a border of its
  *  own: a group of the settings, the sheet). */
 const atEdge = (root: Locator) =>
