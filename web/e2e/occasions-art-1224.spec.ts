@@ -154,6 +154,9 @@ const room = (page: Page, scene: string) =>
     },
     scene,
   )
+/** The Ramadan page this build draws (ramadan-page.ts): the night mihrab, or in the premium build «مزخرف»’s own page, whose first card
+ *  holds the two lanterns beside its painting (PremiumLanterns.tsx). */
+const ramadanScene = async (page: Page) => ((await page.locator('.rmh-arch').count()) ? '.rmh-arch' : '[data-testid=ramadan-head]')
 const built = async (page: Page) => {
   await open(page, 'day', '/?lang=ar')
   await page.waitForSelector('[data-testid=mihrab-hero]')
@@ -193,9 +196,10 @@ test('the home: 8 points clear of every text on four phones, in short and long l
   expect(seen['440 ar fitr']).toBe(4)
 })
 
-test('the Ramadan page: the mihrab’s two lanterns clear of its texts; the dhikr, the table and the fatwa as they were', async ({ page }) => {
+test('the Ramadan page, whichever is built: its two lanterns clear of its texts; the dhikr, the table and the fatwa as they were', async ({ page }) => {
   test.setTimeout(300_000)
   test.skip(!(await built(page)), 'a build without VITE_OCC_LANTERNS')
+  const seen: string[] = []
   for (const p of PHONES) {
     await phone(page, p)
     for (const lang of ['ar', 'ur', 'en', 'de'])
@@ -204,12 +208,16 @@ test('the Ramadan page: the mihrab’s two lanterns clear of its texts; the dhik
         await page.waitForSelector('[data-testid=ramadan-countdown]')
         await page.evaluate(() => document.fonts.ready)
         await page.waitForTimeout(500)
-        const r = await room(page, '.rmh-arch')
+        const scene = await ramadanScene(page)
+        const r = await room(page, scene)
+        seen.push(`${p[0]} ${lang} ${when} ${scene}: ${r.n}, ${r.least === Infinity ? '-' : r.least.toFixed(1)}`)
         expect(r.least, `${p[0]} ${lang} ${when} ${JSON.stringify(r)}`).toBeGreaterThanOrEqual(8)
-        if (lang === 'ar') expect(r.n, `${p[0]} ${when}`).toBe(2)
+        // (the premium card is narrower beside its painting: on the smallest phones there may be no room for them)
+        if (lang === 'ar' && (scene === '.rmh-arch' || p[0] >= 390)) expect(r.n, `${p[0]} ${when}`).toBe(2)
         expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true)
       }
   }
+  console.log(seen.join('\n'))
   // the page's own section of the iftar (Ramadan 1.4.0: open from Asr to Isha, or when its notification asks for it)
   await open(page, 'day', '/today/ramadan?part=iftar&lang=ar')
   await expect(page.locator('[data-testid=ramadan-iftar] [data-testid=mq-words]')).toHaveText('«ذهب الظمأُ، وابتلت العروق، وثبت الأجر إن شاء الله»')
@@ -525,6 +533,8 @@ test('text at 200 % on a 375-point phone: the Ramadan mihrab grows; the count, t
   for (const lang of ['ar', 'en', 'de'])
     for (const when of ['day', 'night'] as const) {
       await open(page, when, `/today/ramadan?lang=${lang}`)
+      await page.waitForSelector('[data-testid=ramadan-countdown]', { state: 'attached' })
+      test.skip((await ramadanScene(page)) !== '.rmh-arch', 'the premium build’s ornate page has no mihrab: its own card is times-premium-140’s')
       await page.waitForSelector('[data-testid=ramadan-arc]', { state: 'attached' })
       await page.evaluate(() => document.fonts.ready)
       await page.waitForTimeout(500)
@@ -645,6 +655,7 @@ test('an Eid’s page, a hadith with no translation of the Encyclopedia’s: our
 
 test('an Eid’s page in the premium build: each hadith whole in one card with no box in it, its two stars at the title’s sides, clear of every text', async ({ page }) => {
   test.setTimeout(180_000)
+  const lanterns = await built(page)
   // (the server's texts are not in the repository: a stand-in that says what it is, long enough to fill a card)
   const text = Array.from({ length: 14 }, (_, i) => `نص للقياس وحده، السطر ${i + 1} من أربعة عشر.`).join(' ')
   for (const [size, lang] of [[PHONES[2], 'ar'], [PHONES[1], 'ar'], [PHONES[2], 'en']] as const) {
@@ -669,8 +680,17 @@ test('an Eid’s page in the premium build: each hadith whole in one card with n
       }
     })
     expect(r, `${size} ${lang}`).toEqual({ framed: [], cut: [], wide: false })
-    if (!(await page.locator('.ph [data-testid=occ-hangings]').count())) continue
+    if (!lanterns) continue
     await expect(page.locator('.ph .oa-hang')).toHaveCount(2)
+    // one at each side of the title, as far from its middle as the other (read while the title came in, both stood 23 px to one side)
+    const off = await page.evaluate(() => {
+      const range = document.createRange()
+      range.selectNodeContents(document.querySelector('.ph-title')!)
+      const [t, o] = [range.getBoundingClientRect(), document.querySelector('.ph')!.getBoundingClientRect()]
+      const at = [...document.querySelectorAll<HTMLElement>('.ph .oa-hang')].map((e) => parseFloat(e.style.left) + parseFloat(e.style.width) / 2)
+      return (at[0] + at[1]) / 2 - ((t.left + t.right) / 2 - o.left)
+    })
+    expect(Math.abs(off), `${size} ${lang}: the two stars about the title`).toBeLessThanOrEqual(1)
     const air = await room(page, '.ph')
     expect(air.n, `${size} ${lang}`).toBe(2)
     expect(air.least, `${size} ${lang}`).toBeGreaterThanOrEqual(7.5)
