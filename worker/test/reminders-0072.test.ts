@@ -10,6 +10,7 @@ import { LANG_REGISTRY } from '../../shared/langs'
 import data from '../../data/reminders.json'
 import namesDaily from '../../data/names-daily.json'
 import { hijriParts } from '../../web/src/daily/hijri'
+import { NO_EIDS } from '../../web/src/occasions/eid-rule'
 import { fastDayYmd } from '../../web/src/v2/daily/fasting-model'
 import { planWithCalendar } from '../../web/src/native/calendar-plan'
 import { dayTimes, ymdIn, type Ymd } from '../../web/src/daily/prayer'
@@ -208,11 +209,15 @@ describe('al-ayyam al-bid (Umm al-Qura, with the offset)', () => {
     // Ramadan 1448: 1 Ramadan is 8 February 2027.
     const r = plan({ now: new Date('2027-02-09T09:00:00Z'), extra: on({ fastBid: true }) }).filter((a) => a.at < Date.UTC(2027, 2, 8))
     expect(r).toEqual([])
-    // 13 Dhu al-Hijjah 1448 is 19 May 2027. Its eve, and the eve of the Eid, have the fasting calendar's notice
-    // instead (add-on 0072-add156 §2): «لا يُصام», no hadith, the calendar on a tap.
-    const d = plan({ now: new Date('2027-05-10T09:00:00Z'), extra: on({ fastBid: true }) }).filter((a) => a.at < Date.UTC(2027, 4, 31))
+    // 13 Dhu al-Hijjah 1448 is 19 May 2027. Its eve, and the eve of the Eid once the server has announced it (never by the
+    // calendar: occasions/eid-rule.ts), have the fasting calendar's notice instead (add-on 0072-add156 §2): «لا يُصام», no
+    // hadith, the calendar on a tap.
+    const eids = { fitr: null, adha: ymd('2027-05-16') }
+    const quiet = plan({ now: new Date('2027-05-10T09:00:00Z'), extra: on({ fastBid: true }) }).filter((a) => a.at < Date.UTC(2027, 4, 31))
+    expect(quiet.map((a) => dayOf(a.at))).toEqual(['2027-05-18', '2027-05-19', '2027-05-20'])
+    const d = plan({ now: new Date('2027-05-10T09:00:00Z'), extra: on({ fastBid: true }), eids }).filter((a) => a.at < Date.UTC(2027, 4, 31))
     expect(d.map((a) => [dayOf(a.at), a.title, a.body, a.url])).toEqual([
-      ['2027-05-15', 'تقويم الصيام', 'غدًا عيد الأضحى: لا يُصام\nبحسب التقويم، والعبرة بإعلان الرؤية', '/today/calendar'],
+      ['2027-05-15', 'تقويم الصيام', 'غدًا عيد الأضحى: لا يُصام', '/today/calendar'],
       ['2027-05-18', 'تقويم الصيام', 'غدًا من أيام التشريق: لا يُصام', '/today/calendar'],
       ['2027-05-19', 'صيام الأيام البيض', d[2].body, reminderPath('fastBid')],
       ['2027-05-20', 'صيام الأيام البيض', d[3].body, reminderPath('fastBid')],
@@ -270,7 +275,9 @@ describe('Monday and Thursday', () => {
         const f = fastingFor(day, offset, { fastBid: true, fastMonThu: true })
         const tomorrow = hijriParts(new Date(Date.UTC(day.y, day.m - 1, day.d + 1, 12)), offset, 'UTC')!
         const tomorrowYmd = { y: new Date(Date.UTC(day.y, day.m - 1, day.d + 1)).getUTCFullYear(), m: new Date(Date.UTC(day.y, day.m - 1, day.d + 1)).getUTCMonth() + 1, d: new Date(Date.UTC(day.y, day.m - 1, day.d + 1)).getUTCDate() }
-        const not = fastDayYmd(tomorrowYmd, offset)?.kind === 'not'
+        // (the 30th of Sha'ban may be the first of Ramadan until it is announced: not «لا يُصام», and no call to its fast either;
+        // the coordinator, 24 Dec 23:37)
+        const not = fastDayYmd(tomorrowYmd, offset)?.kind === 'not' || (tomorrow.month === 8 && tomorrow.day === 30)
         if (!not && !noVoluntaryFast(tomorrow)) continue
         if (not) notDays++
         expect(f, JSON.stringify(tomorrow)).toEqual({})
@@ -329,16 +336,17 @@ describe('the seasons\' fasting reminders (B16, relay/w1/topics/calendar-premium
     const now = new Date('2027-05-14T12:00:00+03:00')
     expect(plan({ now, extra: EXTRA_DEFAULTS })).toEqual([])
   })
-  it('each on its own evenings: Arafah the 8th of Dhul-Hijjah, Tasu\'a and Ashura the 8th and 9th of Muharram, six of Shawwal the Eid\'s evening, the ten the last of Dhul-Qa\'dah', () => {
+  it('each on its own evenings: Arafah the 8th of Dhul-Hijjah, Tasu\'a and Ashura the 8th and 9th of Muharram, six of Shawwal the evening after the Eid by the calendar (its own evening once announced), the ten the last of Dhul-Qa\'dah', () => {
     expect(evenings(allOn).map((e) => [e.id, e.reason, e.h])).toEqual([
       ['fastAshura', 'tasua', '9/1/1448'],
       ['fastAshura', 'ashura', '10/1/1448'],
-      ['fastShawwal', 'six_shawwal', '2/10/1448'],
+      // not announced, the 2nd of Shawwal may be the Eid: the call is to the 3rd (occasions/eid-rule.ts)
+      ['fastShawwal', 'six_shawwal', '3/10/1448'],
       ['fastDhulHijjah', 'dhul_hijjah_ten', '1/12/1448'],
       ['fastArafah', 'arafah', '9/12/1448'],
       ['fastAshura', 'tasua', '9/1/1449'],
       ['fastAshura', 'ashura', '10/1/1449'],
-      ['fastShawwal', 'six_shawwal', '2/10/1449'],
+      ['fastShawwal', 'six_shawwal', '3/10/1449'],
       ['fastDhulHijjah', 'dhul_hijjah_ten', '1/12/1449'],
       ['fastArafah', 'arafah', '9/12/1449'],
       ['fastAshura', 'tasua', '9/1/1450'],
@@ -346,7 +354,8 @@ describe('the seasons\' fasting reminders (B16, relay/w1/topics/calendar-premium
     ])
     // Arafah 1448 is Saturday 15 May 2027, so its evening before is Friday 14 May; the Eid al-Fitr is Tuesday 9 March
     expect(evenings(allOn).find((e) => e.reason === 'arafah')!.day).toBe('2027-05-14')
-    expect(evenings(allOn).find((e) => e.reason === 'six_shawwal')!.day).toBe('2027-03-09')
+    expect(evenings(allOn).find((e) => e.reason === 'six_shawwal')!.day).toBe('2027-03-10')
+    expect(seasonFor(ymd('2027-03-09'), 0, allOn, { fitr: ymd('2027-03-09'), adha: null })).toEqual({ id: 'fastShawwal', reason: 'six_shawwal' })
     // one switch, its own evenings only
     for (const k of SEASON_IDS) expect(new Set(evenings(on({ [k]: true })).map((e) => e.id))).toEqual(new Set([k]))
     // the offset moves them with the calendar
@@ -366,9 +375,13 @@ describe('the seasons\' fasting reminders (B16, relay/w1/topics/calendar-premium
       expect(seasonHadithLines(reason, 'en', null)).toEqual(h.quote.en ? [`«${h.quote.ar}»`, `“${h.quote.en}”`, `${h.gradeAr} · ${h.attributionAr}`] : [`«${h.quote.ar}»`, `${h.gradeAr} · ${h.attributionAr}`])
       expect(['65519', '10603']).not.toContain(h.id)
     }
-    // six of Shawwal: «يُستحب صيام ستة أيام منه»; the evening of the Eid, 9 March 2027
+    // six of Shawwal: «يُستحب صيام ستة أيام منه»; the evening of the Eid, 9 March 2027, once it is announced; not announced,
+    // tomorrow may be the Eid itself: silence, and the call the evening after (occasions/eid-rule.ts)
     const eid = ymd('2027-03-09')
-    expect(remindersOfDay(eid, times(eid), on({ fastShawwal: true }), 'ar', 0, H, SEASON_REMINDER_TEXT)[0].body.split('\n')[0]).toBe('غدًا من شوال: يُستحب صيام ستة أيام منه')
+    const six = (day: string, eids = NO_EIDS) => remindersOfDay(ymd(day), times(ymd(day)), on({ fastShawwal: true }), 'ar', 0, H, SEASON_REMINDER_TEXT, eids).map((x) => x.body.split('\n')[0])
+    expect(six('2027-03-09', { fitr: eid, adha: null })).toEqual(['غدًا من شوال: يُستحب صيام ستة أيام منه'])
+    expect(six('2027-03-09')).toEqual([])
+    expect(six('2027-03-10')).toEqual(['غدًا من شوال: يُستحب صيام ستة أيام منه'])
     // the 32 languages: a title and the calendar's line in each
     for (const l of BUILT) {
       const [x] = remindersOfDay(day, times(day), on({ fastArafah: true }), l, 0, H, SEASON_REMINDER_TEXT)
@@ -438,9 +451,13 @@ describe('the 64 (iOS), shared with everything', () => {
     expect(new Set(p.map((a) => a.id)).size).toBe(64)
     for (let i = 1; i < p.length; i++) expect(p[i].at).toBeGreaterThanOrEqual(p[i - 1].at)
     expect(p.every((a) => a.at > now.getTime())).toBe(true)
-    // Nine a day and the name: six days and a little; the Friday, a Monday-Thursday eve and the eve of the 13th inside them.
+    // Nine a day and the name: the bells of seven days to the hour (a part of the eighth date, prayers-first-1225), the
+    // others six days and a little; the Friday, a Monday-Thursday eve and the eve of the 13th inside them.
     const days = new Set(p.map((a) => dayOf(a.at)))
-    expect(days.size).toBeLessThanOrEqual(7)
+    const others = p.filter((a) => !ALL.includes(a.kind))
+    expect(new Set(others.map((a) => dayOf(a.at))).size).toBeLessThanOrEqual(7)
+    expect(days.size).toBeLessThanOrEqual(8)
+    expect(Math.max(...p.map((a) => a.at)) - now.getTime()).toBeLessThanOrEqual(7 * 86_400_000)
     for (const k of ['friday', 'fastBid', 'fastMonThu', 'nameDay']) expect(p.some((a) => a.kind === k), k).toBe(true)
     // The bells alone reach further (nine days): the reminders take their share of the 64.
     const bells = plan({ now, bells: ALL, ward: true })
@@ -519,7 +536,11 @@ describe('the words: ten languages, our tone', () => {
     const ids = toolHadithIds()
     expect(reminderHadithIds()).toEqual(['10108', '5908', '64673'])
     for (const id of reminderHadithIds()) expect(ids).toContain(id)
-    for (const id of ['10603', '65519']) expect(ids).not.toContain(id)
+    expect(ids).not.toContain('10603')
+    // 65519 (Muslim: «أيام التشريق…») is no reminder's evidence still; it is on the Eid al-Adha's own page, with 5401 (the
+    // council, 24 December 2026, item 7: native/occasions.ts EID_PAGES), so in the offline copy
+    expect(reminderHadithIds()).not.toContain('65519')
+    expect(ids).toContain('65519')
     // Off, none (the source given empty).
     expect(reminderHadithIds({})).toEqual([])
   })

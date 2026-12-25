@@ -1,7 +1,8 @@
-import { lazy, Suspense, useCallback, useEffect, useRef, useState } from 'react'
+import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { Quote, SuraResponse } from '../../../shared/api'
 import { AyahSheet, type WordStart } from './AyahSheet'
 import { loadPrefs, savePrefs } from './prefs'
+import { lastPlace, rememberPlace } from './read/places'
 import { QuranIndex } from './QuranIndex'
 import { isCurrentPath, navigate, quranPath, useRoute } from './route'
 import { PAGES } from '../v2/reading/meta'
@@ -18,6 +19,7 @@ import { indopak, useIndopakPackage } from './mushaf/indopak'
 import { SearchPage } from './mushaf/SearchPage'
 import { HifzPlan } from './mushaf/HifzViews'
 import { useI18n } from '../i18n'
+import { InStyle } from '../v2/in-style'
 import './quran.css'
 
 // «محفوظاتي» with its third tab «الإجابات» (B19 «اسأل» item أ, relay/w1/topics/ask-premium.md), in a build with
@@ -28,6 +30,10 @@ const SavedWithAnswers = import.meta.env.VITE_POLISH_ASK === 'on' ? lazy(() => i
 // are the ones below as they were.
 const RecitersPremium = import.meta.env.VITE_POLISH_RECITERS === 'on' ? lazy(() => import('../v2/polish/reciters/RecitersPremium')) : null
 const DownloadsPremium = import.meta.env.VITE_POLISH_RECITERS === 'on' ? lazy(() => import('../v2/polish/reciters/DownloadsPremium')) : null
+// The two pages in «حبر» (theme/reciters/, the boards of all-pages-1224), beside them in a build with VITE_THEME_INK=on as
+// well; in any other build each is null (v2/in-style.tsx).
+const RecitersInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_RECITERS === 'on' ? lazy(() => import('../theme/reciters/RecitersInk')) : null
+const DownloadsInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_RECITERS === 'on' ? lazy(() => import('../theme/reciters/DownloadsInk')) : null
 
 type Props = {
   sura?: number
@@ -69,16 +75,19 @@ export function Quran({ sura, aya, onAsk, onReport }: Props) {
     setOpenAya(aya ?? null)
   }, [sura, aya])
 
-  // Last position: opening a sura without an ayah keeps the last ayah read in that sura.
+  // Last position: opening a sura without an ayah opens it at its own last place (SuraView `last`) and keeps it.
   // An ayah is remembered only once the sura has loaded and the ayah exists (never «البقرة: ٩٩٩»).
   useEffect(() => {
     if (!sura) return
     const m = meta?.n === sura ? meta : null
     if (aya !== undefined && (!m || aya < 1 || aya > m.ayat)) return
+    if (aya !== undefined) return rememberPlace(sura, aya, false)
     const prev = loadPrefs().last
-    savePrefs({ last: { sura, aya: aya ?? (prev?.sura === sura ? prev.aya : 1) } })
+    if (prev?.sura !== sura) savePrefs({ last: { sura, aya: lastPlace(sura) } })
   }, [sura, aya, meta])
 
+  // Read once as the sura opens: the reading then writes it as it goes (read/useReader.ts).
+  const place = useMemo(() => (sura ? lastPlace(sura) : 1), [sura])
   const clearWordStart = useCallback(() => setWordStart(null), [])
   const select = (a: number | null) => {
     if (!sura) return
@@ -113,22 +122,28 @@ export function Quran({ sura, aya, onAsk, onReport }: Props) {
         <Saved />
       )
     if (page === 'ward') return <Ward />
-    if (page === 'reciters')
-      return import.meta.env.VITE_POLISH_RECITERS === 'on' && RecitersPremium ? (
-        <Suspense fallback={null}>
-          <RecitersPremium />
-        </Suspense>
-      ) : (
-        <Reciters />
-      )
-    if (page === 'downloads')
-      return import.meta.env.VITE_POLISH_RECITERS === 'on' && DownloadsPremium ? (
-        <Suspense fallback={null}>
-          <DownloadsPremium />
-        </Suspense>
-      ) : (
-        <DownloadsPage />
-      )
+    if (page === 'reciters') {
+      const ornate =
+        import.meta.env.VITE_POLISH_RECITERS === 'on' && RecitersPremium ? (
+          <Suspense fallback={null}>
+            <RecitersPremium />
+          </Suspense>
+        ) : (
+          <Reciters />
+        )
+      return RecitersInk ? <InStyle ink={<RecitersInk />} ornate={ornate} /> : ornate
+    }
+    if (page === 'downloads') {
+      const ornate =
+        import.meta.env.VITE_POLISH_RECITERS === 'on' && DownloadsPremium ? (
+          <Suspense fallback={null}>
+            <DownloadsPremium />
+          </Suspense>
+        ) : (
+          <DownloadsPage />
+        )
+      return DownloadsInk ? <InStyle ink={<DownloadsInk />} ornate={ornate} /> : ornate
+    }
     if (page === 'display') return <ReaderDisplayPage />
     return <QuranIndex />
   }
@@ -143,6 +158,7 @@ export function Quran({ sura, aya, onAsk, onReport }: Props) {
         sura={sura}
         selected={openAya ?? undefined}
         scrollTo={scrollTo}
+        last={place}
         onOpen={(a) => select(a)}
         onLoaded={loaded}
         onWordLong={(a, w) => {

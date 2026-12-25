@@ -101,6 +101,9 @@ const AskSettings = import.meta.env.VITE_POLISH_ASK === 'on' ? lazy(() => import
 // «منبّه السحور» and «ضبط التاريخ الهجري» (Ramadan 1.4.0): their own chunks, asked for when the settings open.
 const SuhoorSettings = lazy(() => import('../native/SuhoorSettings'))
 const HijriSettings = lazy(() => import('../v2/daily/HijriAdjust'))
+// «نمط التصميم» and «المظهر» («حبر», QUEUE 15 Dec 03:45 §2; theme/StyleSettings.tsx), under the language, in a build with
+// VITE_THEME_INK=on only: off, «مظهر يومك» below folds to the element it was and the chunk is not in the build.
+const StyleSettings = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../theme/StyleSettings')) : null
 
 export function SettingsSheet({ open, onClose, settings, update, onClear, onSources, onAbout, onInstall, onLanguage, onReciters, onDownloads, onDemo, onBuild, thumbPage }: SettingsProps) {
   const { t, lang } = useI18n()
@@ -163,7 +166,16 @@ export function SettingsSheet({ open, onClose, settings, update, onClear, onSour
         {settings.world && <WorldSettings world={settings.world} content={settings.content} onSupport={(content) => update({ content })} />}
       </section>
       {/* «مظهر يومك» (add223): the six looks, «الشكل السابق» and the toast's «تراجع» (the history kept in the settings). */}
-      <LookSettings lang={lang} value={homeLookOf(settings.look)} history={lookHistoryOf(settings.lookHistory)} onChange={update} qibla={qiblaOf(settings.qibla)} onQibla={(qibla) => update({ qibla })} arch={settings.arch} crest={settings.crest} onVariant={(v) => update(v)} mine={settings.mine ?? null} mineOn={!!settings.mineOn} drafting={!!settings.draft} onBuild={onBuild} onMine={(mineOn) => update({ mineOn })} page={thumbPage} open={open} />
+      {import.meta.env.VITE_THEME_INK === 'on' && StyleSettings ? (
+        <>
+          <Suspense fallback={null}>
+            <StyleSettings />
+          </Suspense>
+          <LookSettings lang={lang} value={homeLookOf(settings.look)} history={lookHistoryOf(settings.lookHistory)} onChange={update} qibla={qiblaOf(settings.qibla)} onQibla={(qibla) => update({ qibla })} arch={settings.arch} crest={settings.crest} onVariant={(v) => update(v)} mine={settings.mine ?? null} mineOn={!!settings.mineOn} drafting={!!settings.draft} onBuild={onBuild} onMine={(mineOn) => update({ mineOn })} page={thumbPage} open={open} />
+        </>
+      ) : (
+        <LookSettings lang={lang} value={homeLookOf(settings.look)} history={lookHistoryOf(settings.lookHistory)} onChange={update} qibla={qiblaOf(settings.qibla)} onQibla={(qibla) => update({ qibla })} arch={settings.arch} crest={settings.crest} onVariant={(v) => update(v)} mine={settings.mine ?? null} mineOn={!!settings.mineOn} drafting={!!settings.draft} onBuild={onBuild} onMine={(mineOn) => update({ mineOn })} page={thumbPage} open={open} />
+      )}
       {/* V2 (c13, SettingsAfter): where the explanation comes from first, one choice per type, kept on the device. */}
       <section className="v2-set-section" aria-labelledby="set-sources">
         <h3 id="set-sources">{a.setSources}</h3>

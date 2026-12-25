@@ -32,7 +32,7 @@
   flex-direction: column;
   padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
   overflow: hidden;
-  background: #f4ecd9 url('/art/paper.png') center / 320px;
+  background: #f4ecd9 url('/art/paper3x.webp') center / 320px;
   color: var(--text);
   overflow-wrap: anywhere;
 }
@@ -71,7 +71,10 @@
   padding: calc(2px + var(--ink-y, 0px)) calc(2px - var(--ink-x, 0px)) calc(2px - var(--ink-y, 0px)) calc(2px + var(--ink-x, 0px));
 }
 .fx-title {
+  /* as wide as its place between the two buttons, its words whole (longest-word.ts wholeWords) */
+  min-width: 0;
   margin: 0;
+  overflow-wrap: normal;
   font-family: var(--font-text);
   font-size: 1.5rem;
   font-weight: 700;
@@ -214,6 +217,11 @@
 }
 .fx-under .dhikr-src {
   margin: 0;
+}
+/* under the source (the council of 24 Dec 2026, item 8): the wording is the hadith's own for the morning */
+.fx-card > .dhikr-composed {
+  margin: 4px 2px 0;
+  opacity: 1;
 }
 .fx-more {
   display: inline-flex;
@@ -382,7 +390,7 @@
   padding: 0 env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
   border: 0;
   border-radius: 26px 26px 0 0;
-  background: #f4ecd9 url('/art/paper.png') center / 320px;
+  background: #f4ecd9 url('/art/paper3x.webp') center / 320px;
   box-shadow: 0 -10px 34px rgba(40, 30, 15, 0.16);
   color: var(--text);
   overflow: hidden;
@@ -470,7 +478,7 @@
   --fx-frame-line: #c9a04e;
   --fx-frame-in: rgba(6, 16, 46, 0.2);
   --fx-frame-hair: rgba(226, 194, 124, 0.5);
-  background: #0f1f45 url('/art/sky-lapis.png') center / cover no-repeat;
+  background: #0f1f45 url('/art/lapis3x.webp') center / 384px;
 }
 .fx[data-light='night'] .fx-end-btn {
   color: #0f1f45;
@@ -481,7 +489,7 @@
     0 6px 16px rgba(0, 0, 0, 0.3);
 }
 .fx[data-light='night'] .fx-sheet {
-  background: #13254f url('/art/sky-lapis.png') center / cover no-repeat;
+  background: #13254f url('/art/lapis3x.webp') center / 384px;
   box-shadow: 0 -10px 34px rgba(0, 0, 0, 0.4);
 }
 .fx[data-light='night'] .fx-grab {

@@ -279,7 +279,9 @@ test('search (web): only the suggestions with a row here; en and ur find theirs,
   await settle(page)
   const q = page.getByTestId('sp-search')
   await q.fill('لا شيء')
-  await expect(page.locator('.sp-sug')).toHaveText(['«الخط»', '«القارئ»'])
+  // with «حبر» (VITE_THEME_INK, its default since Talal's 10:13), «المظهر»'s value «تلقائي مع الفجر والمغرب» is a row «الفجر» finds
+  const ink = (await page.locator('[data-sp-key="appearance"]').count()) > 0 && (await page.evaluate(() => document.documentElement.dataset.style)) === 'ink'
+  await expect(page.locator('.sp-sug')).toHaveText(ink ? ['«الخط»', '«الفجر»', '«القارئ»'] : ['«الخط»', '«القارئ»'])
   await page.locator('.sp-sug').first().click()
   await expect(page.locator('[data-testid="sp-results"] .sp-t').first()).toHaveText('حجم الخط')
   await page.close()

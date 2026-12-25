@@ -15,7 +15,7 @@ test('closed while in review on the real queue: opened again, its answer comes b
   await page.locator('#q:visible').fill(q)
   await page.locator('button.send:visible').click()
   const line = page.locator('.turn').last().locator('.loading')
-  await expect(line).toHaveText('نراجع النصوص المطابقة…', { timeout: 60_000 })
+  await expect(line).toHaveText('أراجع النصوص المطابقة…', { timeout: 60_000 })
   const kept = JSON.parse((await page.evaluate(() => localStorage.getItem('ask.pending'))) ?? '[]') as { id: string; q: string }[]
   expect(kept.map((x) => x.q)).toEqual([q])
   console.log(`in review: ${kept[0].id} at ${new Date().toISOString()}`)

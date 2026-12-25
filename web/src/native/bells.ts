@@ -3,18 +3,19 @@
 // method and Asr school; the portion's reminder «كل يوم بعد العشاء بنصف ساعة» is Isha + 30 minutes, as the Worker's
 // Web Push does (worker/src/push/schedule.ts, AFTER_ISHA_MS). Nothing is sent to any server.
 //
-// iOS keeps at most 64 pending notifications per app (it silently drops the rest), so the plan is the next 64 at most,
-// in time order: with all six bells and the reminder that is nine days, with one bell two months (PLAN_DAYS caps it).
-// The morning and evening adhkar reminders (add-on 0072-add18 §2) share the same 64: with everything on, seven days.
-// So do the optional reminders of add-on 0072-add30 §5 (reminders.ts): the days planned follow what is on, as before.
+// iOS keeps at most 64 pending notifications per app (it silently drops the rest), so the plan is the next 64 at most:
+// with all six bells and the reminder that is nine days, with one bell two months (PLAN_DAYS caps it). The morning and
+// evening adhkar reminders (add-on 0072-add18 §2) and the optional reminders (add-on 0072-add30 §5, reminders.ts) share
+// the same 64. The prayers come first: every bell of PRAYER_FLOOR_DAYS days ahead, then the nearest of everything else.
 // The app plans again at every launch and every return to the foreground (web/src/native/NativeDevice.tsx), so the
 // window keeps moving while the app is used. This file is pure (no Capacitor): worker/test/native-device.test.ts.
 import { dayTimes, type AsrSchool, type LatLng, type Method, type PrayerOptions, type Ymd, ymdIn } from '../daily/prayer'
 import { preMessage, pushMessage } from '../daily/notify-text'
 import { PRE_KINDS, PRE_PRAYER, preMinutes, type PreAlert, type PreKind } from './pre-prayer'
-import { anyExtraOn, REMINDER_KINDS, remindersOfDay, SEASON_KIND, withoutSeasons, type ExtraReminders, type ReminderHadiths, type ReminderKind, type SeasonKind } from './reminders'
+import { anyExtraOn, REMINDER_KINDS, remindersOfDay, SEASON_KIND, stillToSay, withoutSeasons, type EidLate, type ExtraReminders, type ReminderHadiths, type ReminderKind, type SeasonKind } from './reminders'
 import { ADHAN_TEXT, prayerName } from './adhan-strings'
 import { anyOccasionOn, occasionOfDay, type OccasionPrefs } from './occasions'
+import type { Eids } from '../occasions/eid-rule'
 import { OCCASION_TEXT } from './occasion-strings'
 import { WIRD_URL, wirdMinutes, type WirdReminder } from './wird-reminder'
 import { WIRD_REMINDER_TEXT } from './wird-reminder-strings'
@@ -70,6 +71,13 @@ export const adhkarMinutes = (n: unknown, fallback = 15) => (ADHKAR_MINUTES as r
 
 /** iOS: «an app can have only the last 64 scheduled local notifications» (UNUserNotificationCenter). */
 export const IOS_PENDING_LIMIT = 64
+/** Every prayer bell of this many days ahead is in the plan, whatever else is on; the rest of the 64 goes to the nearest
+ *  of the others. It was the nearest 64 of everything: with every reminder on, up to twenty a day, a phone not opened for
+ *  four days lost its adhan with them (the fake clock's scenario 3, note N3; DELIVERY-1.4 row 1.18). Up to nine alerts a
+ *  day the two rules choose the same 64. */
+export const PRAYER_FLOOR_DAYS = 7
+const PRAYER_BELLS: ReadonlySet<string> = new Set(['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'] satisfies BellKind[])
+export const isBell = (kind: string) => PRAYER_BELLS.has(kind)
 /** However few alerts are on, plan no further than this many days ahead. */
 export const PLAN_DAYS = 60
 /** The reminder after Isha (board WardAfter, reply 0031-add16 §7): the same 30 minutes as the Worker. */
@@ -100,6 +108,10 @@ export type PlanInput = {
   storyContent?: StoryContent | null
   /** The Hijri offset of the calendar and the date card (the user's and the server's), for al-ayyam al-bid and the seasons. */
   hijriOffset?: number
+  /** What is known of the two Eids (occasions/eid-rule.ts): no alert speaks of one, or of the days beside it, but by it. */
+  eids?: Eids
+  /** The word of an Eid this phone heard of after its reminder's minute (reminders.ts stillToSay). */
+  eidLate?: EidLate | null
   /** Their hadiths in the text (reminders.ts REMINDER_HADITHS by default: none while REMINDER_VIRTUE is off). */
   reminderHadiths?: ReminderHadiths
   method: Method
@@ -130,7 +142,8 @@ export function occasionWords(lang: string, id: keyof (typeof OCCASION_TEXT)['ar
   return { name: TODAY[L].events[calendar], line: OCCASION_TEXT[L].line[id] }
 }
 
-/** The next alerts after `now`, at most `limit` (64), in time order. */
+/** The next alerts after `now`, at most `limit` (64): the prayers of PRAYER_FLOOR_DAYS days, then the nearest of the
+ *  rest; in time order. */
 export function planAlerts(input: PlanInput): PlannedAlert[] {
   const limit = Math.max(0, Math.min(input.limit ?? IOS_PENDING_LIMIT, IOS_PENDING_LIMIT))
   const days = Math.max(1, Math.min(input.days ?? PLAN_DAYS, PLAN_DAYS))
@@ -203,10 +216,10 @@ export function planAlerts(input: PlanInput): PlannedAlert[] {
       out.push({ id: alertId(day, kind), at, kind, title: m.title, body: m.body, url: m.url })
     }
     // The optional reminders of the day (each on its own days: Fridays, the evenings before a fast, every morning).
-    if (ex) for (const r of remindersOfDay(day, t, ex, input.lang, input.hijriOffset ?? 0, input.reminderHadiths)) if (r.at > now) out.push({ id: alertId(day, r.kind), ...r })
+    if (ex) for (const r of stillToSay(remindersOfDay(day, t, ex, input.lang, input.hijriOffset ?? 0, input.reminderHadiths, undefined, input.eids), day, now, input.eidLate)) out.push({ id: alertId(day, r.kind), ...r })
     // The calendar's season beginning the day after, the evening before at the fixed hour (add-on 0072-add160 §ب10).
     if (occ) {
-      const o = occasionOfDay(day, input.place.timeZone, occ, input.hijriOffset ?? 0, (x) => occasionWords(input.lang, x.id, x.calendar))
+      const o = occasionOfDay(day, input.place.timeZone, occ, input.hijriOffset ?? 0, (x) => occasionWords(input.lang, x.id, x.calendar), input.eids)
       if (o && o.at > now) out.push({ id: alertId(day, o.kind), ...o })
     }
     // «قصة وفائدة» (add-on 0072-add246 §4): the day's one, if its frequency picks the day, clear of the prayers' windows
@@ -219,8 +232,13 @@ export function planAlerts(input: PlanInput): PlannedAlert[] {
       }
     }
     // Every alert of a later day comes after all of this one's (a day is a day later), so once the limit is reached
-    // with a whole day planned, nothing later can enter the first `limit`.
-    if (out.length >= limit) break
+    // with a whole day planned, and the prayers' own days are, nothing later can enter the plan.
+    if (out.length >= limit && (k >= PRAYER_FLOOR_DAYS || !input.bells.some(isBell))) break
   }
-  return out.sort((a, b) => a.at - b.at).slice(0, limit)
+  const byTime = (a: PlannedAlert, b: PlannedAlert) => a.at - b.at
+  out.sort(byTime)
+  if (out.length <= limit) return out
+  const own = (a: PlannedAlert) => isBell(a.kind) && a.at <= now + PRAYER_FLOOR_DAYS * DAY_MS
+  const prayers = out.filter(own).slice(0, limit)
+  return [...prayers, ...out.filter((a) => !own(a)).slice(0, limit - prayers.length)].sort(byTime)
 }

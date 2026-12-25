@@ -46,10 +46,16 @@
   gap: 12px;
   align-items: center;
 }
+/* The iqama's minutes: the app's own list box (as .dl-range select, display.css), not the browser's. */
 .adhan-settings .adhan-select {
-  font: inherit;
   max-width: 60%;
-  min-height: 36px;
+  min-height: 44px;
+  padding: 0 8px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: var(--text);
+  font: inherit;
 }
 .adhan-settings > .row:not(.row-seg-only) {
   min-height: 52px;

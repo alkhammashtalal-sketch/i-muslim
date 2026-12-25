@@ -15,12 +15,15 @@
     "VITE_POLISH_SETTINGS": "off",
     "VITE_POLISH_TASBIH": "off",
     "VITE_POLISH_TIMES": "off",
+    "VITE_ART_KIT": "off",
     "VITE_ADHKAR_FOCUS": "off",
     "VITE_LESSONS_PAINTED": "off",
     "VITE_WELCOME_DESIGN": "off",
     "VITE_QIBLA_DIAL": "off",
     "VITE_FAST_TOMORROW_CARD": "off",
-    "VITE_NEW_MUSLIM_QUESTIONS": "off"
+    "VITE_NEW_MUSLIM_QUESTIONS": "off",
+    "VITE_OCC_LANTERNS": "off",
+    "VITE_THEME_INK": "off"
   },
   "premium": {
     "VITE_POLISH_ASK": "on",
@@ -37,12 +40,15 @@
     "VITE_POLISH_SETTINGS": "on",
     "VITE_POLISH_TASBIH": "on",
     "VITE_POLISH_TIMES": "on",
+    "VITE_ART_KIT": "on",
     "VITE_ADHKAR_FOCUS": "1",
     "VITE_LESSONS_PAINTED": "off",
     "VITE_WELCOME_DESIGN": "off",
     "VITE_QIBLA_DIAL": "off",
     "VITE_FAST_TOMORROW_CARD": "off",
-    "VITE_NEW_MUSLIM_QUESTIONS": "off"
+    "VITE_NEW_MUSLIM_QUESTIONS": "off",
+    "VITE_OCC_LANTERNS": "on",
+    "VITE_THEME_INK": "on"
   },
   "test_only": ["VITE_CAL_TEST", "VITE_DORAR_STATES", "VITE_SKY_TEST", "VITE_THUMBS_LIVE", "VITE_UPDATE_SHOT"],
   "settings": ["VITE_API_BASE", "VITE_API_PROXY", "VITE_ASK_MODE"]

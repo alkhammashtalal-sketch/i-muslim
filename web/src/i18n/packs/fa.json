@@ -649,6 +649,14 @@
  "web/src/native/share-text.ts#PLAY_STORE_NAME": {
   "": "پلی استور"
  },
+ "web/src/quran/read/strings.ts#READ": {
+  "fromAyah": "از آیهٔ {n}",
+  "repeatAyat": "تکرار آیه‌ها",
+  "downloadSura": "بارگیری سوره",
+  "downloadSub": "برای شنیدن بدون اینترنت",
+  "fromStart": "از آغاز سوره",
+  "about": "دربارهٔ این چاپ و تلاوت"
+ },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "گوش دهید",
   "listenAyah": "گوش دادن به آیه",
@@ -1046,6 +1054,7 @@
   "dayLabel": "{hijri}، {greg}",
   "fastingLegend": "روزهایی که روزه گرفتن در آن‌ها مستحب است",
   "courtLine": "بر پایهٔ تقویم ام‌القری؛ برای رمضان و دو عید، اعلام دیوان عالی ملاک است.",
+  "countryLine": "بر پایهٔ تقویم ام‌القری؛ برای رمضان و دو عید، اعلام کشور شما ملاک است.",
   "adjustDate": "تنظیم تاریخ ±",
   "offsetTitle": "تنظیم تاریخ هجری",
   "offsetNow": "تنظیم شما: {n} روز",
@@ -1557,7 +1566,7 @@
   "askThis": "بپرسید: {q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "دانش را به اشتراک بگذارید",
+  "make": "اشتراک‌گذاری به‌صورت کارت",
   "sheetTitle": "دانش را به اشتراک بگذارید",
   "sheetSub": "نشرش دهید",
   "sections": "بخش‌ها",
@@ -1881,9 +1890,11 @@
   "untilRamadan": "{d} تا رمضان مانده است",
   "firstDay": "نخستین روز آن: {date}",
   "dayOf": "روز {n} رمضان",
+  "nightOf": "شب {n} رمضان",
   "leftIftar": "زمان باقی‌مانده تا افطار",
   "leftFajr": "زمان باقی‌مانده تا اذان فجر",
   "fastToday": "روزهٔ امروز: {d}",
+  "fastTomorrow": "روزهٔ فردا: {d}",
   "tableTitle": "اوقات ماه",
   "colDay": "روز",
   "colDate": "تاریخ",
@@ -1893,6 +1904,8 @@
   "tableNote": "اوقات، محاسبهٔ خود برنامه برای مکان شماست، با روشی که در صفحهٔ اوقات نماز تنظیم شده است.",
   "aboutSuhoor": "دربارهٔ پایان سحری",
   "arabicOnly": "متن فتوا به عربی، همان‌گونه که در وب‌سایت شیخ آمده است.",
+  "fatwaRest": "ادامهٔ فتوا",
+  "sendTable": "ارسال جدول رمضان",
   "lockStart": "نمایش شمارش معکوس روی صفحهٔ قفل",
   "lockEnd": "توقف شمارش معکوس",
   "lockOn": "شمارش معکوس اکنون روی صفحهٔ قفل است.",
@@ -3206,7 +3219,7 @@
   "knew": "می‌دانستم",
   "again": "مرورش می‌کنم",
   "againNote": "وقتی برگردید اینجا می‌ماند.",
-  "ayahRef": "قرآن کریم · {ref}",
+  "ayahRef": "قرآن کریم، {ref}",
   "openAyah": "آن را در مصحف باز کنید",
   "hadithNo": "دانشنامهٔ احادیث نبوی ترجمه‌شده · شمارهٔ {id}",
   "trEnglish": "دانشنامه ترجمه‌ای از این حدیث به زبان شما ندارد؛ این ترجمهٔ انگلیسی آن است.",
@@ -3657,7 +3670,8 @@
   "alarmTitle": "سحری",
   "alarmSub": "اذان صبح {time}",
   "notifBody": "اذان صبح ساعت {time} است، {d} دیگر.",
-  "snooze": "تعویق"
+  "snooze": "تعویق",
+  "doubt": "اگر عید اعلام شده است، امروز روزه نگیرید؛ وگرنه سی روز را کامل کنید."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "از نخستین باز کردن آماده",
@@ -3761,8 +3775,8 @@
  "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
   "now": "اکنون",
   "times": "اذکار وقت",
-  "tabMawaqif": "اذکار موقعیت‌ها",
-  "tabDuas": "اذکار و دعاها",
+  "tabMawaqif": "اذکار",
+  "tabDuas": "دعاها",
   "groupDay": "روز شما",
   "groupSky": "سفر و آسمان",
   "groupFasting": "روزه",
@@ -3794,6 +3808,35 @@
   "allLooks": "همهٔ طرح‌ها",
   "buildSub": "هر بخش را خودتان انتخاب کنید",
   "preview": "پیش‌نمایش"
+ },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "سبک طراحی",
+  "newBadge": "جدید",
+  "ornate": "تزئینی",
+  "ornateSub": "قاب‌های طلایی و تابلوها",
+  "ink": "جوهر",
+  "inkSub": "آرام، و خط در مرکز",
+  "appearanceTitle": "نما",
+  "auto": "خودکار با فجر و مغرب",
+  "autoSub": "روز از فجر، شب از مغرب",
+  "system": "مطابق تنظیم گوشی",
+  "day": "همیشه روز",
+  "night": "همیشه شب",
+  "note": "هنگام خواندن تغییر نمی‌کند؛ با باز کردن برنامه یا رفتن میان صفحه‌ها تغییر می‌کند.",
+  "credit": "عنوان‌ها و متن خواندنی سبک «جوهر» با قلم Markazi Text است، با مجوز SIL Open Font License.",
+  "licence": "متن مجوز",
+  "searchStyle": "سبک، پوسته، طراحی، ظاهر",
+  "searchAppearance": "ظاهر، تیره، روشن، شب، روز، حالت تیره",
+  "tapDone": "پس از گفتن، «{done}» را بزنید."
+ },
+ "web/src/v2/occasions-art/strings.ts#OCC_ART": {
+  "look": "نمای مناسبت‌ها",
+  "lookHint": "در رمضان و دو عید، صفحهٔ اصلی و صفحهٔ رمضان با فانوس‌ها یا ستاره‌های آویزان آراسته می‌شود و سپس به حالت پیشین برمی‌گردد.",
+  "nextLine": "نماز بعدی: {p}، {when}",
+  "suhoorIftar": "سحری و افطار",
+  "allTimes": "همهٔ اوقات",
+  "greetMeaning": "الله از ما و از شما بپذیرد",
+  "eidGuidance": "رهنمود ایشان ﷺ در عید"
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "پرسش‌های اخیر شما",

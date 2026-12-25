@@ -4,13 +4,34 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Download · Muslim</title>
-<meta name="description" content="Download the Muslim app from the App Store, or open it on the web in any browser.">
+<meta name="description" content="Download the Muslim app from the App Store or the Play Store, or open it on the web in any browser.">
 <meta name="color-scheme" content="light">
 <meta name="theme-color" content="#f6f4ef">
 <meta name="referrer" content="no-referrer">
-<link rel="icon" href="/assets/icon-192.png" type="image/png">
-<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-<link rel="alternate" hreflang="ar" href="https://i-muslim-site.alkhammashtalal.workers.dev/get?lang=ar">
+<link rel="icon" href="/assets/favicon-32.png?v=0072-add285" sizes="32x32" type="image/png">
+<link rel="icon" href="/assets/favicon-48.png?v=0072-add285" sizes="48x48" type="image/png">
+<link rel="icon" href="/assets/icon-192.png?v=0072-add285" sizes="192x192" type="image/png">
+<link rel="icon" href="/assets/icon-512.png?v=0072-add285" sizes="512x512" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png?v=0072-add285" sizes="180x180">
+<link rel="canonical" href="https://i-muslim-site.alkhammashtalal.workers.dev/en/get">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Muslim">
+<meta property="og:title" content="Download · Muslim">
+<meta property="og:description" content="Download the Muslim app from the App Store or the Play Store, or open it on the web in any browser.">
+<meta property="og:url" content="https://i-muslim-site.alkhammashtalal.workers.dev/en/get">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ar_SA">
+<meta property="og:image" content="https://i-muslim-site.alkhammashtalal.workers.dev/assets/og-image.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Muslim app icon, with its Arabic line: learn about Islam in your language">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Download · Muslim">
+<meta name="twitter:description" content="Download the Muslim app from the App Store or the Play Store, or open it on the web in any browser.">
+<meta name="twitter:image" content="https://i-muslim-site.alkhammashtalal.workers.dev/assets/og-image.jpg">
+<meta name="twitter:image:alt" content="The Muslim app icon, with its Arabic line: learn about Islam in your language">
+<link rel="alternate" hreflang="ar" href="https://i-muslim-site.alkhammashtalal.workers.dev/get">
 <link rel="alternate" hreflang="en" href="https://i-muslim-site.alkhammashtalal.workers.dev/en/get">
 <link rel="stylesheet" href="/assets/site.css">
 </head>
@@ -19,22 +40,22 @@
 <div class="wrap">
   <header class="top">
     <a class="brand" href="/en/"><img src="/assets/icon-192.png" width="36" height="36" alt=""><span class="wordmark" lang="ar" aria-hidden="true">مسلم</span><span class="sr-only">Muslim</span></a>
-    <a class="lang" href="/get?lang=ar" lang="ar" hreflang="ar">العربية</a>
+    <a class="lang" href="/get" lang="ar" hreflang="ar">العربية</a>
   </header>
 
   <main>
-    <!-- The page of the stable link /get of every QR code (add-on 0072-add81 §2): an iPhone is sent to the App Store
-         before it reaches it; Android and computers see it. The Play Store button comes from site/src/stores.js and
-         becomes a link to the store once the app is published there. -->
+    <!-- The page of the stable link /get of every QR code (add-on 0072-add81 §2, and the update of 20 Dec 17:10):
+         assets/route.js sends a device to its own store (Play Store or App Store); any other device keeps the page with
+         both buttons. The Play Store button comes from site/src/stores.js. -->
     <section class="hero">
       <h1>Get the app</h1>
       <p class="lead">Choose your device’s store, or open Muslim on the web in any browser.</p>
       <div class="stores">
         <a class="btn btn-primary" data-store="app-store" href="https://apps.apple.com/app/id6822315551" rel="noopener noreferrer">Download on the App Store</a>
-        <span class="btn" data-store="google-play" role="link" aria-disabled="true">Play Store: in testing</span>
+        <a class="btn" data-store="google-play" href="https://play.google.com/store/apps/details?id=com.alkhammashtalal.imuslim" rel="noopener noreferrer">Download on the Play Store</a>
         <a class="btn" data-web href="https://i-muslim-next.alkhammashtalal.workers.dev/?lang=en" rel="noopener noreferrer">Open on the web</a>
       </div>
-      <p class="platforms">The Android app is in Google’s testing before it is published on the store. Until then, you can open Muslim on the web in your phone’s browser.</p>
+      <p class="platforms">Muslim is on the App Store and the Play Store, and you can also open it on the web in your phone’s browser.</p>
     </section>
   </main>
 
@@ -48,5 +69,6 @@
     </nav>
   </footer>
 </div>
+<script src="/assets/route.js" defer></script>
 </body>
 </html>

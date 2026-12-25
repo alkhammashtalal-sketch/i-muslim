@@ -674,6 +674,14 @@
  "web/src/native/share-text.ts#PLAY_STORE_NAME": {
   "": "Play Store"
  },
+ "web/src/quran/read/strings.ts#READ": {
+  "fromAyah": "{n}. ayədən",
+  "repeatAyat": "Ayələri təkrarla",
+  "downloadSura": "Surəni yüklə",
+  "downloadSub": "İnternetsiz dinləmək üçün",
+  "fromStart": "Surənin əvvəlindən",
+  "about": "Bu nəşr və tilavət haqqında"
+ },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "Dinlə",
   "listenAyah": "Ayəni dinlə",
@@ -1071,6 +1079,7 @@
   "dayLabel": "{hijri}, {greg}",
   "fastingLegend": "Orucu tutmaq tövsiyə olunan günlər",
   "courtLine": "Ümmül-Qura təqviminə görə; Ramazan və iki bayram üçün Ali Məhkəmənin elanı əsasdır.",
+  "countryLine": "Ümmül-Qura təqviminə görə; Ramazan və iki bayram üçün ölkənizin elanı əsasdır.",
   "adjustDate": "Tarixi tənzimlə ±",
   "offsetTitle": "Hicri tarixi tənzimlə",
   "offsetNow": "Tənzimləməniz: {n} gün",
@@ -1582,7 +1591,7 @@
   "askThis": "Soruşun: {q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "Elmi paylaş",
+  "make": "Kart kimi paylaş",
   "sheetTitle": "Elmi paylaş",
   "sheetSub": "Yayğınlaşdır",
   "sections": "Bölmələr",
@@ -1906,9 +1915,11 @@
   "untilRamadan": "Ramazanın başlamasına {d} qalıb",
   "firstDay": "İlk günü: {date}",
   "dayOf": "Ramazanın {n}. günü",
+  "nightOf": "Ramazanın {n}. gecəsi",
   "leftIftar": "İftara qalan vaxt",
   "leftFajr": "Sübh azanına qalan vaxt",
   "fastToday": "Bugünkü orucun müddəti: {d}",
+  "fastTomorrow": "Sabahkı orucun müddəti: {d}",
   "tableTitle": "Ayın vaxtları",
   "colDay": "Gün",
   "colDate": "Tarix",
@@ -1918,6 +1929,8 @@
   "tableNote": "Vaxtlar tətbiqin yeriniz üçün öz hesablamasıdır, namaz vaxtları ekranında seçilmiş üsulla.",
   "aboutSuhoor": "Səhurun sonu barədə",
   "arabicOnly": "Fətva ərəbcə, Şeyxin saytında olduğu kimi.",
+  "fatwaRest": "Fətvanın davamı",
+  "sendTable": "Ramazan cədvəlini göndər",
   "lockStart": "Geri sayımı Kilid ekranında göstər",
   "lockEnd": "Geri sayımı dayandır",
   "lockOn": "Geri sayım indi Kilid ekranındadır.",
@@ -3682,7 +3695,8 @@
   "alarmTitle": "Sahur",
   "alarmSub": "Sübh azanı saat {time}",
   "notifBody": "Sübh azanı saat {time}-dadır, {d} sonra.",
-  "snooze": "Təxirə sal"
+  "snooze": "Təxirə sal",
+  "doubt": "Bayram elan edilibsə, bu gün oruc tutmayın; yoxsa otuzu tamamlayın."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "İlk açılışdan hazırdır",
@@ -3786,8 +3800,8 @@
  "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
   "now": "İndi",
   "times": "Vaxtın zikrləri",
-  "tabMawaqif": "Anların zikrləri",
-  "tabDuas": "Zikrlər və dualar",
+  "tabMawaqif": "Zikrlər",
+  "tabDuas": "Dualar",
   "groupDay": "Gününüz",
   "groupSky": "Səfər və səma",
   "groupFasting": "Oruc",
@@ -3819,6 +3833,35 @@
   "allLooks": "Bütün dizaynlar",
   "buildSub": "Hər hissəni özünüz seçin",
   "preview": "Önizləmə"
+ },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "Dizayn üslubu",
+  "newBadge": "Yeni",
+  "ornate": "Naxışlı",
+  "ornateSub": "Qızıl çərçivələr və lövhələr",
+  "ink": "Mürəkkəb",
+  "inkSub": "Sakit, yazı ön planda",
+  "appearanceTitle": "Görünüş",
+  "auto": "Sübh və Məğrib ilə avtomatik",
+  "autoSub": "Sübhdən gündüz, Məğribdən gecə",
+  "system": "Telefonun ayarına görə",
+  "day": "Həmişə gündüz",
+  "night": "Həmişə gecə",
+  "note": "Oxuyarkən dəyişmir; tətbiqi açanda və ya ekranlar arasında keçəndə dəyişir.",
+  "credit": "Mürəkkəb üslubunun başlıqları və oxu mətni Markazi Text şrifti ilədir, SIL Open Font License ilə.",
+  "licence": "Lisenziya mətni",
+  "searchStyle": "üslub, mövzu, dizayn, görünüş",
+  "searchAppearance": "görünüş, tünd, açıq, gecə, gündüz",
+  "tapDone": "Dedikdən sonra “{done}” düyməsinə toxunun."
+ },
+ "web/src/v2/occasions-art/strings.ts#OCC_ART": {
+  "look": "Mübarək günlərin görünüşü",
+  "lookHint": "Ramazanda və iki bayramda ana səhifə ilə Ramazan səhifəsi asılı fənərlər və ya ulduzlarla bəzənir, sonra əvvəlki halına qayıdır.",
+  "nextLine": "Növbəti namaz: {p}, {when}",
+  "suhoorIftar": "Səhur və iftar",
+  "allTimes": "Bütün vaxtlar",
+  "greetMeaning": "Allah bizdən də, sizdən də qəbul etsin",
+  "eidGuidance": "Bayramda onun ﷺ yolu"
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Son suallarınız",

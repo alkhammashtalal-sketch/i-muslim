@@ -650,6 +650,14 @@
  "web/src/native/share-text.ts#PLAY_STORE_NAME": {
   "": "پلې سټور"
  },
+ "web/src/quran/read/strings.ts#READ": {
+  "fromAyah": "له آیت {n} څخه",
+  "repeatAyat": "آیتونه تکرارول",
+  "downloadSura": "سورت ښکته کول",
+  "downloadSub": "پرته له انټرنېټه د اورېدو لپاره",
+  "fromStart": "د سورت له پیله",
+  "about": "د دې چاپ او تلاوت په اړه"
+ },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "واورئ",
   "listenAyah": "آیت واورئ",
@@ -1047,6 +1055,7 @@
   "dayLabel": "{hijri}، {greg}",
   "fastingLegend": "هغه ورځې چې روژه نیول په کې مستحب دي",
   "courtLine": "د ام القرى د کلیز له مخې؛ د رمضان او دواړو اخترونو لپاره د سترې محکمې اعلان معتبر دی.",
+  "countryLine": "د ام القرى د کلیز له مخې؛ د رمضان او دواړو اخترونو لپاره ستاسو د هېواد اعلان معتبر دی.",
   "adjustDate": "نېټه برابرول ±",
   "offsetTitle": "هجري نېټه برابرول",
   "offsetNow": "ستاسو برابرول: {n} ورځې",
@@ -1558,7 +1567,7 @@
   "askThis": "وپوښتئ: {q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "علم شریک کړئ",
+  "make": "د کارت په توګه شریکول",
   "sheetTitle": "علم شریک کړئ",
   "sheetSub": "خپره یې کړئ",
   "sections": "برخې",
@@ -1882,9 +1891,11 @@
   "untilRamadan": "رمضان په {d} کې پیلېږي",
   "firstDay": "لومړۍ ورځ یې: {date}",
   "dayOf": "د رمضان {n}مه ورځ",
+  "nightOf": "د رمضان {n}مه شپه",
   "leftIftar": "روژه ماتي ته پاتې وخت",
   "leftFajr": "د سهار اذان ته پاتې وخت",
   "fastToday": "د نن روژه: {d}",
+  "fastTomorrow": "د سبا روژه: {d}",
   "tableTitle": "د میاشتې وختونه",
   "colDay": "ورځ",
   "colDate": "نېټه",
@@ -1894,6 +1905,8 @@
   "tableNote": "وختونه ستاسو د ځای لپاره د اپلیکېشن خپله محاسبه ده، په هغه طریقه چې د لمانځه د وختونو په پرده کې ټاکل شوې.",
   "aboutSuhoor": "د پېشمني د پای په اړه",
   "arabicOnly": "فتوا په عربي، لکه څنګه چې د شیخ په وېبپاڼه کې ده.",
+  "fatwaRest": "د فتوا پاتې برخه",
+  "sendTable": "د رمضان مهالوېش ولېږئ",
   "lockStart": "د قفل په پرده شمېرنه ښودل",
   "lockEnd": "شمېرنه ودرول",
   "lockOn": "شمېرنه اوس د قفل په پرده ده.",
@@ -3207,7 +3220,7 @@
   "knew": "پوهېدم",
   "again": "بیا به یې ګورم",
   "againNote": "کله چې بېرته راشئ دلته به وي.",
-  "ayahRef": "قرآن کریم · {ref}",
+  "ayahRef": "قرآن کریم، {ref}",
   "openAyah": "په مصحف کې یې پرانیزئ",
   "hadithNo": "د ژباړل شویو نبوي احادیثو پوهنغونډ · شمېره {id}",
   "trEnglish": "پوهنغونډ ستاسو په ژبه د دې حدیث ژباړه نه لري؛ دا یې انګلیسي ژباړه ده.",
@@ -3658,7 +3671,8 @@
   "alarmTitle": "پېشمنی",
   "alarmSub": "د سهار اذان {time}",
   "notifBody": "د سهار اذان په {time} دی، {d} وروسته.",
-  "snooze": "ځنډول"
+  "snooze": "ځنډول",
+  "doubt": "که اختر اعلان شوی وي، نن روژه مه نیسئ؛ که نه، دېرش ورځې پوره کړئ."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "له لومړي ځل خلاصولو سره چمتو",
@@ -3762,8 +3776,8 @@
  "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
   "now": "اوس",
   "times": "د وخت اذکار",
-  "tabMawaqif": "د شېبو اذکار",
-  "tabDuas": "اذکار او دعاګانې",
+  "tabMawaqif": "اذکار",
+  "tabDuas": "دعاګانې",
   "groupDay": "ستاسې ورځ",
   "groupSky": "سفر او اسمان",
   "groupFasting": "روژه",
@@ -3795,6 +3809,35 @@
   "allLooks": "ټول ډیزاینونه",
   "buildSub": "هره برخه پخپله وټاکئ",
   "preview": "مخکتنه"
+ },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "د ډیزاین بڼه",
+  "newBadge": "نوی",
+  "ornate": "ښکلی شوی",
+  "ornateSub": "طلايي چوکاټونه او انځورونه",
+  "ink": "رنګ",
+  "inkSub": "ارام، او لیک په مرکز کې",
+  "appearanceTitle": "بڼه",
+  "auto": "د سهار او ماښام سره خپلکاره",
+  "autoSub": "له سهار څخه ورځ، له ماښام څخه شپه",
+  "system": "د موبایل د تنظیم سره سم",
+  "day": "تل ورځ",
+  "night": "تل شپه",
+  "note": "د لوستلو پر مهال نه بدلیږي؛ کله چې اپلیکیشن پرانیزئ یا له یوې پاڼې بلې ته ځئ، بدلیږي.",
+  "credit": "د «رنګ» بڼې سرلیکونه او د لوستلو متن په Markazi Text فونټ دي، د SIL Open Font License لاندې.",
+  "licence": "د جواز متن",
+  "searchStyle": "سټایل، بڼه، ډیزاین",
+  "searchAppearance": "بڼه، تیاره، روښانه، شپه، ورځ",
+  "tapDone": "له ویلو وروسته «{done}» کېکاږئ."
+ },
+ "web/src/v2/occasions-art/strings.ts#OCC_ART": {
+  "look": "د ځانګړو ورځو بڼه",
+  "lookHint": "په رمضان او دواړو اخترونو کې کورپاڼه او د رمضان پاڼه په ځوړندو څراغونو یا ستورو ښکلې کېږي، بیا خپل پخواني حالت ته ګرځي.",
+  "nextLine": "راتلونکی لمونځ: {p}، {when}",
+  "suhoorIftar": "پېشمنی او روژه ماتی",
+  "allTimes": "ټول وختونه",
+  "greetMeaning": "الله دې یې له موږ او له تاسو ومني",
+  "eidGuidance": "په اختر کې د هغه ﷺ لارښوونه"
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "ستاسو وروستۍ پوښتنې",

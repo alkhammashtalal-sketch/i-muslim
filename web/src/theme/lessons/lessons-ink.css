@@ -1,0 +1,1084 @@
+/* The lessons' page in «حبر» (LessonsInk.tsx; the approved boards all-pages-1224/screens/prayer.png and prayer-step.png).
+ * The lesson inside keeps its own sheet (lessons/<id>/lesson.css, every rule under #lsn-<id>, an id): what is here for it
+ * stands under `.li #main .lsn`, an id and two classes, so it outweighs that sheet and its reset without a word of force, and
+ * nothing here hides a text of the lesson but its step bar, whose two buttons and number the foot shows.
+ * Colours by the root's names only, so both lights and every contrast are tokens-ink.css's; no card, no shadow, no box: a
+ * hairline and the page. Sizes in rem; 13 the smallest, 44 to the finger. */
+
+/* ---------- The painted court over the choice ---------- */
+.li-court {
+  position: relative;
+  height: 172px;
+  margin: 9px calc(14px - var(--ik-side)) 0;
+  border: 1px solid var(--gold);
+  border-radius: 20px;
+  background: var(--surface) url('../../v2/polish/lessons/art/prayer_court_rug.jpg') center 62% / cover no-repeat;
+}
+/* the second of the two gold lines, outside the first with the page between them */
+.li-court::before,
+.li #main .lsn .stage::before {
+  content: '';
+  position: absolute;
+  inset: -6px;
+  border: 1px solid var(--gold);
+  border-radius: 25px;
+  pointer-events: none;
+}
+
+/* ---------- The lesson's page, from edge to edge of ours; its colours ours ---------- */
+.li-lesson .lsn-wait {
+  margin: 40px 0;
+  text-align: center;
+  color: var(--muted);
+}
+.li #main .lsn-frame {
+  margin-inline: calc(-1 * var(--ik-side));
+}
+.li #main .lsn {
+  --bg: inherit;
+  --card: transparent;
+  --text: inherit;
+  --muted: inherit;
+  --primary: inherit;
+  --on-primary: inherit;
+  --azure: inherit;
+  --gold: inherit;
+  --gold-dark: inherit;
+  --border: var(--hair);
+  --soft-box: transparent;
+  --track: var(--hair);
+  --tint-blue: var(--surface);
+  --tint-gold: var(--surface);
+  --green: var(--text);
+  --green-bg: transparent;
+  --review: var(--gold-dark);
+  --review-bg: transparent;
+  --chip: transparent;
+  --sh1: transparent;
+  --sh2: transparent;
+  --font-ui: inherit;
+  --font-text: inherit;
+  color-scheme: inherit;
+  background: transparent;
+}
+.li #main .lsn .wrap {
+  max-width: none;
+}
+.li #main .lsn .content-note {
+  margin: 14px var(--ik-side) 0;
+  text-align: center;
+  color: var(--muted);
+}
+/* a text on its way from our server: a still line */
+.li #main .lsn .lsn-pending {
+  border-bottom: 1px solid var(--hair);
+  border-radius: 0;
+}
+.li #main .lsn :focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+/* ---------- 1 The stage: the double gold line ---------- */
+.li #main .lsn .stage {
+  position: relative;
+  isolation: isolate;
+  box-sizing: border-box;
+  height: 300px;
+  margin: 11px 16px 0;
+  border: 1px solid var(--gold);
+  border-radius: 18px;
+  overflow: visible;
+  background-color: var(--surface);
+  background-repeat: no-repeat;
+  box-shadow: none;
+}
+.li #main .lsn .stage::before {
+  border-radius: 23px;
+}
+/* the painted places as they are, each placed on its window by the lesson's scene (lessons/ink-scene.js): the wudu's court,
+   the prayer's, and for the Hajj the prayer's with its own marble over the rug's place, for no rug is under a pilgrim */
+.li-wudu #main .lsn .stage {
+  background-image: url('../../v2/polish/lessons/art/wudu_bg.jpg');
+  background-position: center 62%;
+  /* past the picture's own paper margin and its drawn frame, 4 parts in a hundred on each side, which stood as an empty strip
+   * inside the stage's (the council of 24 Dec 2026, second list, item 13) */
+  background-size: 112% auto;
+}
+.li-prayer #main .lsn .stage {
+  background-image: url('../../v2/polish/lessons/art/prayer_court_rug.jpg');
+  background-size: cover;
+}
+.li-hajj #main .lsn .stage {
+  background-image: url('../../v2/polish/lessons/art/prayer_court_rug.jpg');
+  background-size: cover;
+}
+.li-hajj #main .lsn .stage[data-court] {
+  background-image: url('./art/court_floor.webp'), url('../../v2/polish/lessons/art/prayer_court_rug.jpg');
+}
+.li #main .lsn .stage-canvas {
+  z-index: 1;
+  overflow: hidden;
+  border-radius: 17px;
+}
+/* by night the whole picture a little dimmed, the figure with its place */
+.li[data-light='night'] #main .lsn .stage::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  border-radius: 17px;
+  background: var(--bg);
+  opacity: 0.16;
+  pointer-events: none;
+}
+/* the chips and the replay: the page's paper, by night the letters' cream with the page's ink on it */
+.li #main .lsn .stage .cap,
+.li #main .lsn .stage .noface,
+.li #main .lsn .stage .replay span {
+  background: var(--bg);
+  color: var(--text);
+  box-shadow: none;
+}
+.li[data-light='night'] #main .lsn .stage .cap,
+.li[data-light='night'] #main .lsn .stage .noface,
+.li[data-light='night'] #main .lsn .stage .replay span {
+  background: var(--text);
+  color: var(--bg);
+}
+.li #main .lsn .stage .cap,
+.li #main .lsn .stage .noface {
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  max-width: calc(100% - 92px);
+  box-sizing: border-box;
+  padding: 4px 13px;
+  border-radius: 16px;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+.li #main .lsn .stage .cap {
+  top: 14px;
+  inset-inline-start: 14px;
+}
+.li #main .lsn .stage .noface {
+  inset-inline: auto 14px;
+  bottom: 14px;
+}
+.li[data-light='day'] #main .lsn .stage .noface {
+  color: var(--muted);
+}
+.li #main .lsn .stage .replay {
+  z-index: 3;
+  top: 10px;
+  inset-inline-end: 10px;
+}
+.li #main .lsn .stage .replay button {
+  padding: 0;
+}
+.li #main .lsn .stage .replay span {
+  width: 38px;
+  height: 38px;
+}
+
+/* ---------- 2 The step ---------- */
+/* shown in the foot, with the same words and number */
+.li #main .lsn nav.stepper {
+  display: none;
+}
+.li #main .lsn .card {
+  margin: 16px var(--ik-side) 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.li #main .lsn .card .kicker {
+  font-size: 0.8125rem;
+  font-weight: 400;
+  line-height: 1.6;
+  text-align: center;
+  color: var(--muted);
+}
+.li #main .lsn .card h1 {
+  margin: 4px 0 0;
+  font-family: var(--font-display);
+  font-size: min(2.125rem, 10.4vw);
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: center;
+  text-wrap: balance;
+  color: var(--text);
+}
+/* a section's name: the small star, the text gold */
+.li #main .lsn h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 24px 0 8px;
+  font-size: 0.90625rem;
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--gold-dark);
+}
+.li #main .lsn .li-mark .ik-mark {
+  position: relative;
+  display: block;
+  width: 13px;
+  height: 13px;
+}
+.li #main .lsn .card .intro-text {
+  margin: 10px 0 0;
+  font-size: 1rem;
+  line-height: 1.85;
+  text-align: center;
+  text-wrap: pretty;
+  color: var(--text);
+}
+.li #main .lsn .do-text {
+  margin: 4px 0 0;
+  font-family: var(--font-text);
+  font-size: 1.3125rem;
+  font-weight: 700;
+  line-height: 1.85;
+  text-align: center;
+  text-wrap: pretty;
+  color: var(--text);
+}
+/* outside the Arabic letters, whose face is lighter, a size less */
+.li #main .lsn[dir='ltr'] .do-text {
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.7;
+}
+/* «استمع» and the cards' two buttons, side by side under what to do */
+.li #main .lsn .li-acts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0 10px;
+  margin-top: 8px;
+}
+.li #main .lsn .hear-row,
+.li #main .lsn .cd-make-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0 10px;
+  margin: 0;
+}
+.li #main .lsn .hear-btn {
+  display: inline-block;
+  min-height: 52px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+.li #main .lsn .hear-btn:disabled {
+  cursor: default;
+  opacity: 0.55;
+}
+.li #main .lsn .hear-in,
+.li #main .lsn .cd-make {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-sizing: border-box;
+  min-height: 44px;
+  margin: 4px 0;
+  padding: 4px 18px;
+  border: 1px solid var(--gold);
+  border-radius: 22px;
+  background: transparent;
+  color: var(--text);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.li #main .lsn .hear-btn.is-on .hear-in {
+  background: var(--surface);
+}
+.li #main .lsn .hear-ico {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  color: var(--text);
+}
+/* what is sounding: the page's four bars, which the Hajj's own sheet leaves without their room */
+.li-hajj #main .lsn .hear-wave {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  height: 14px;
+}
+.li-hajj #main .lsn .hear-wave i {
+  display: block;
+  width: 2px;
+  height: 9px;
+  background: currentColor;
+}
+.li #main .lsn .hear-notes {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.li #main .lsn .hear-note,
+.li #main .lsn .hear-missing {
+  display: block;
+  margin: 2px 0 0;
+  font-size: 0.8125rem;
+  text-align: center;
+  color: var(--muted);
+}
+
+/* the texts: each in its frame; what explains it under it, a line at the most between them */
+.li #main .lsn .li-frame {
+  display: block;
+  margin: 12px 0 8px;
+}
+.li #main .lsn .li-frame .ar,
+.li #main .lsn .li-frame .lsn-ayah {
+  display: block;
+  margin: 0;
+  font-family: var(--font-text);
+  font-size: 1.3125rem;
+  line-height: 2.05;
+  text-align: center;
+  text-wrap: pretty;
+  color: var(--text);
+}
+.li #main .lsn .say-box {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+.li #main .lsn .say-box::before {
+  content: none;
+}
+/* under a frame, what says where its text is from stands in the middle as the text does */
+.li #main .lsn .say-box .label,
+.li #main .lsn .say-box .part-label,
+.li #main .lsn .say-box .example,
+.li #main .lsn .pron .pron-text {
+  text-align: center;
+}
+.li #main .lsn .say-box summary,
+.li #main .lsn .say-box .src,
+.li #main .lsn .say-box + .src,
+.li #main .lsn .say-box + .src + .full > summary,
+.li #main .lsn .li-bare summary,
+.li #main .lsn .listen,
+.li #main .lsn .listen + .src,
+.li #main .lsn .card > .repeat {
+  justify-content: center;
+  text-align: center;
+}
+.li #main .lsn .say-box .li-frame .dhikr {
+  font-size: 1.5rem;
+  line-height: 2.1;
+}
+.li #main .lsn .li-frame .ayat {
+  display: block;
+}
+.li #main .lsn .ayah {
+  padding: 4px 0;
+  border-radius: 8px;
+  text-align: center;
+}
+.li #main .lsn .ayah.sel {
+  background: transparent;
+}
+.li #main .lsn .ayah.now {
+  background: var(--surface);
+}
+.li #main .lsn .ayah .translit {
+  justify-content: center;
+}
+.li #main .lsn .ayah .tl-label,
+.li #main .lsn .part-label {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+.li #main .lsn .ayah .en-text,
+.li #main .lsn .meaning .en-text {
+  color: var(--text);
+}
+.li #main .lsn .ayah .en-text,
+.li #main .lsn .ayah .rl-line {
+  text-align: center;
+}
+.li #main .lsn .pm-cue .ruling {
+  text-align: start;
+}
+.li #main .lsn .mark text {
+  fill: var(--text);
+}
+.li #main .lsn .tafsir {
+  margin-top: 14px;
+  padding: 14px 0 0;
+  border: 0;
+  border-top: 1px solid var(--hair);
+  border-radius: 0;
+}
+.li #main .lsn .label,
+.li #main .lsn .topic {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.7;
+  color: var(--gold-dark);
+}
+.li #main .lsn .topic {
+  font-size: 1rem;
+  color: var(--text);
+}
+.li #main .lsn .src,
+.li #main .lsn .example,
+.li #main .lsn .none {
+  color: var(--muted);
+}
+.li #main .lsn .src a {
+  color: var(--muted);
+  text-decoration-color: var(--edge);
+  text-underline-offset: 4px;
+}
+.li #main .lsn .grade,
+.li #main .lsn .grade.hasan {
+  padding: 0;
+  background: transparent;
+  color: var(--text);
+  font-weight: 500;
+}
+.li #main .lsn details.full summary {
+  color: var(--text);
+}
+.li #main .lsn details.full summary::before {
+  flex: none;
+  border-color: var(--hair);
+  font-size: 0.8125rem;
+}
+
+/* each evidence: a row between hairlines, the thin book circle at its start */
+.li #main .lsn .how-item {
+  position: relative;
+  margin: 0;
+  padding: 14px 0 12px;
+  border: 0;
+  border-bottom: 1px solid var(--hair);
+}
+.li #main .lsn :not(.how-item) + .how-item {
+  border-top: 1px solid var(--hair);
+}
+.li #main .lsn .how-item::before {
+  content: '';
+  position: absolute;
+  top: 14px;
+  inset-inline-start: 0;
+  box-sizing: border-box;
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--hair);
+  border-radius: 50%;
+}
+.li #main .lsn .how-item::after {
+  content: '';
+  position: absolute;
+  top: 24px;
+  inset-inline-start: 10px;
+  width: 18px;
+  height: 18px;
+  background: var(--text);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 6c3-1.5 5.5-1.5 8 0 2.5-1.5 5-1.5 8 0v12c-3-1.5-5.5-1.5-8 0-2.5-1.5-5-1.5-8 0zM12 6v12'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 6c3-1.5 5.5-1.5 8 0 2.5-1.5 5-1.5 8 0v12c-3-1.5-5.5-1.5-8 0-2.5-1.5-5-1.5-8 0zM12 6v12'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+/* the words beside the circle; a text's frame under it, the page's whole width */
+.li #main .lsn .how-item > * {
+  margin-inline-start: 52px;
+}
+.li #main .lsn .how-item > .li-frame {
+  margin-inline-start: 0;
+}
+.li #main .lsn .how-item > :first-child:not(.li-frame) {
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  align-items: center;
+  min-height: 38px;
+  margin-top: 0;
+}
+.li #main .lsn .how-item.li-bare {
+  padding-top: 4px;
+  text-align: center;
+}
+.li #main .lsn .how-item.li-bare > * {
+  justify-content: center;
+  margin-inline-start: 0;
+}
+.li #main .lsn .how-item.li-bare::before,
+.li #main .lsn .how-item.li-bare::after {
+  content: none;
+}
+.li #main .lsn .how-item .ar {
+  font-size: 1.25rem;
+  line-height: 1.95;
+}
+/* a scholar's words, whoever says them: beside a hairline, not in a frame */
+.li #main .lsn .ruling {
+  margin: 0 0 14px;
+  padding-block: 0;
+  padding-inline: 14px 0;
+  border: 0;
+  border-inline-start: 1px solid var(--gold);
+}
+.li #main .lsn .how-item + .ruling {
+  margin-top: 18px;
+}
+.li #main .lsn .ruling .ar {
+  font-size: 1rem;
+  line-height: 1.95;
+}
+/* a disputed matter, a box of Ibn Baz's words, a notice: between hairlines, its word in the text gold */
+.li #main .lsn .khilaf,
+.li #main .lsn .bb-box,
+.li #main .lsn .notice {
+  margin: 12px 0;
+  padding: 14px 0;
+  border: 0;
+  border-block: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+}
+.li #main .lsn .khilaf + .khilaf,
+.li #main .lsn .how-item + .khilaf,
+.li #main .lsn .how-item + .bb-box,
+.li #main .lsn .how-item + .notice {
+  margin-top: 0;
+  border-top: 0;
+}
+.li #main .lsn .khilaf .badge,
+.li #main .lsn .bb-box .badge,
+.li #main .lsn .notice .badge {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-weight: 600;
+  color: var(--gold-dark);
+}
+.li #main .lsn .views {
+  padding: 0;
+  border-radius: 0;
+}
+.li #main .lsn .step-tag {
+  display: block;
+  margin: 6px 0 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-weight: 500;
+  text-align: center;
+  color: var(--gold-dark);
+}
+.li #main .lsn .editor-note,
+.li #main .lsn .slot {
+  border-color: var(--gold);
+}
+.li #main .lsn .slot {
+  border-style: solid;
+  border-width: 1px 0;
+  border-color: var(--hair);
+  border-radius: 0;
+  background: transparent;
+  color: var(--muted);
+}
+/* the close-ups, a photo, a table: a hairline round the picture */
+.li #main .lsn .feet .feet-h,
+.li #main .lsn .lsn-photo .feet-h {
+  margin-top: 16px;
+  font-weight: 500;
+  color: var(--muted);
+}
+.li #main .lsn .feet-view,
+.li #main .lsn .lsn-photo img {
+  border-color: var(--hair);
+  border-radius: 14px;
+}
+.li #main .lsn .qibla-tag,
+.li #main .lsn .num-tag {
+  background: var(--bg);
+  color: var(--text);
+  box-shadow: none;
+  font-size: 0.8125rem;
+}
+/* the buttons of a step (a step repeated, the app's own screens): hairline pills */
+.li #main .lsn .btn,
+.li #main .lsn .repeat button {
+  position: relative;
+  min-height: 44px;
+  padding: 6px 16px;
+  border: 1px solid var(--edge);
+  border-radius: 22px;
+  background: transparent;
+  color: var(--text);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.4;
+}
+.li #main .lsn .repeat,
+.li #main .lsn .links {
+  gap: 8px;
+}
+/* the lesson's own map on its first step: rows, their numbers in thin circles */
+.li #main .lsn .map {
+  gap: 0;
+}
+.li #main .lsn .map li {
+  grid-template-columns: 30px minmax(0, 1fr);
+  gap: 12px;
+  align-items: center;
+  padding: 7px 0;
+  border-top: 1px solid var(--hair);
+}
+.li #main .lsn .map .n {
+  width: 30px;
+  height: 30px;
+  background: transparent;
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+.li #main .lsn .map button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--text);
+}
+
+/* ---------- 3 The prayer's map and its bar, at the step's end ---------- */
+.li #main .lsn .pm-map {
+  margin: 26px var(--ik-side) 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--hair);
+}
+.li #main .lsn .pm-line {
+  gap: 0;
+}
+/* a rakah in a thin circle, the tashahhud a small gold mark; where the step is, the ink's own line */
+.li #main .lsn .pm-r span {
+  width: 32px;
+  height: 32px;
+  border: 1px solid var(--hair);
+  background: transparent;
+  color: var(--muted);
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+.li #main .lsn .pm-r.done span {
+  border-color: var(--gold);
+  background: transparent;
+}
+.li #main .lsn .pm-r.on span {
+  border-color: var(--text);
+  background: transparent;
+  color: var(--text);
+}
+.li #main .lsn .pm-t::before {
+  width: 11px;
+  height: 11px;
+  border: 1px solid var(--gold);
+  background: transparent;
+}
+.li #main .lsn .pm-t.done::before {
+  background: var(--gold);
+}
+.li #main .lsn .pm-t.on::before {
+  border-color: var(--text);
+  background: var(--text);
+}
+.li #main .lsn .pm-pos {
+  margin: 0;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--gold-dark);
+}
+/* what a prayer sets on a step: its line between hairlines */
+.li #main .lsn .pm-cue {
+  margin: 14px 0 0;
+  padding: 10px 0;
+  border: 0;
+  border-block: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+  text-align: center;
+}
+.li #main .lsn .pm-cue-text {
+  font-size: 1rem;
+  font-weight: 500;
+}
+.li #main .lsn .pm-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin: 14px var(--ik-side) 0;
+}
+.li #main .lsn .pm-bar .btn {
+  flex: 1 1 9rem;
+  justify-content: center;
+}
+.li #main .lsn .pm-practice-btn {
+  align-items: center;
+}
+.li #main .lsn .pm-pr-name {
+  font-weight: 500;
+  color: var(--text);
+}
+.li #main .lsn .pm-pr-note {
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+
+/* ---------- 4 The choice of a prayer ---------- */
+.li #main .lsn .pm-choose .card {
+  margin-top: 18px;
+}
+.li #main .lsn .pm-choose .card h1 {
+  font-size: min(2rem, 9.8vw);
+}
+.li #main .lsn .pm-choose .intro-text {
+  margin-top: 2px;
+  font-size: 0.84375rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+.li #main .lsn .pm-mode {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 0;
+  margin: 16px 0 18px;
+}
+.li #main .lsn .pm-mode-h {
+  flex: none;
+  margin-inline-end: 14px;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text);
+}
+/* the two choices in one hairline pill, the chosen one on the light surface */
+.li #main .lsn .pm-mode-btn {
+  position: relative;
+  /* the two always side by side, under «أصلّي:» where the line cannot hold the three */
+  flex: 1 1 min(5.5rem, 40vw);
+  justify-content: center;
+  text-align: center;
+  min-height: 44px;
+  padding: 5px 10px;
+  border: 1px solid var(--edge);
+  border-radius: 0;
+  color: var(--muted);
+}
+.li #main .lsn .pm-mode-h + .pm-mode-btn {
+  border-inline-end: 0;
+  border-start-start-radius: 22px;
+  border-end-start-radius: 22px;
+}
+.li #main .lsn .pm-mode-btn + .pm-mode-btn {
+  border-inline-start: 0;
+  border-start-end-radius: 22px;
+  border-end-end-radius: 22px;
+}
+.li #main .lsn .pm-mode-btn.on {
+  color: var(--text);
+  font-weight: 600;
+}
+.li #main .lsn .pm-mode-btn.on::before {
+  content: '';
+  position: absolute;
+  inset: 3px;
+  border: 0;
+  border-radius: 18px;
+  background: var(--surface);
+  pointer-events: none;
+}
+.li #main .lsn .pm-cards {
+  display: block;
+  margin: 0;
+  padding: 0;
+  border-bottom: 1px solid var(--hair);
+}
+.li #main .lsn .pm-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  min-height: 66px;
+  margin: 0;
+  padding: 6px 0;
+  border: 0;
+  border-top: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+  color: var(--text);
+  text-align: start;
+  box-shadow: none;
+}
+.li #main .lsn .li-lead {
+  flex: none;
+  width: 52px;
+  height: 52px;
+}
+.li #main .lsn .li-lead .ik-star {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.li #main .lsn .li-lead .ik-star-in {
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+.li #main .lsn .li-mid {
+  display: flex;
+  flex: 1 1 0;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2px 12px;
+  min-width: 0;
+}
+.li #main .lsn .li-words {
+  flex: 1 1 6rem;
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+.li #main .lsn .pm-card .pm-name {
+  display: block;
+  font-family: var(--font-display);
+  font-size: min(1.4375rem, 7vw);
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--text);
+}
+.li #main .lsn .pm-card .pm-meta {
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.li #main .lsn .pm-card .pm-meta + .pm-meta::before {
+  content: ' · ';
+  white-space: pre;
+}
+.li #main .lsn .pm-card .pm-time {
+  position: static;
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  align-items: flex-end;
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--text);
+}
+.li #main .lsn .pm-card .pm-today {
+  font-size: 0.8125rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+.li #main .lsn .li-end {
+  display: flex;
+  flex: none;
+  color: var(--muted);
+}
+.li #main .lsn .pm-note {
+  margin: 16px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.8;
+  color: var(--muted);
+}
+.li #main .lsn .pm-note a {
+  color: var(--text);
+}
+
+/* ---------- 5 «تدرّب معي» ---------- */
+.li #main .lsn .pm-practice-head {
+  margin: 12px var(--ik-side) 0;
+  text-align: center;
+}
+.li #main .lsn .pm-pr-label {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-weight: 500;
+  color: var(--gold-dark);
+}
+.li #main .lsn .pm-pr-lead {
+  color: var(--muted);
+}
+.li #main .lsn .pm-step {
+  font-family: var(--font-display);
+  font-size: min(1.625rem, 8vw);
+  font-weight: 600;
+  text-align: center;
+  color: var(--text);
+}
+.li #main .lsn .pm-do {
+  text-align: center;
+  color: var(--muted);
+}
+.li #main .lsn .li-frame .pm-big {
+  font-size: 1.625rem;
+  line-height: 2.1;
+}
+.li #main .lsn .pm-controls .btn {
+  justify-content: center;
+}
+.li #main .lsn .pm-controls .btn.primary {
+  border-color: var(--text);
+  background: var(--text);
+  color: var(--bg);
+}
+
+/* ---------- 6 The lesson's end: its pronunciation, its sources, its tools ---------- */
+.li #main .lsn footer {
+  display: block;
+  margin: 30px var(--ik-side) 0;
+}
+.li #main .lsn footer section {
+  padding: 4px 0 18px;
+  border-top: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.li #main .lsn footer h2 {
+  margin: 14px 0 4px;
+}
+.li #main .lsn footer p,
+.li #main .lsn footer li {
+  color: var(--muted);
+}
+.li #main .lsn footer a {
+  color: var(--text);
+}
+.li #main .lsn footer pre {
+  border-color: var(--hair);
+  border-radius: 8px;
+  background: transparent;
+  font-size: 0.8125rem;
+}
+
+/* ---------- The foot: the previous, the step's number, the next ---------- */
+.li-foot {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.li-foot .ik-btn {
+  flex: none;
+  box-sizing: border-box;
+  max-width: 100%;
+  min-height: 52px;
+  padding-inline: 22px;
+  border-radius: 26px;
+  font-size: 1.0625rem;
+  white-space: nowrap;
+}
+.li-foot .li-prev {
+  padding-inline: 18px;
+  color: var(--muted);
+}
+.li-foot .ik-btn:disabled {
+  opacity: 0.5;
+}
+.li-foot .ik-chev {
+  color: inherit;
+}
+.li-back {
+  display: inline-flex;
+  transform: scaleX(-1);
+}
+.li-prog {
+  display: grid;
+  flex: 1 1 0;
+  justify-items: center;
+  gap: 6px;
+  min-width: max-content;
+}
+.li-count {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.4;
+  white-space: nowrap;
+  color: var(--gold-dark);
+}
+.li-dash {
+  display: flex;
+  justify-content: center;
+  gap: 2px;
+  width: 100%;
+  max-width: 156px;
+}
+.li-dash i {
+  flex: 0 1 7px;
+  min-width: 1.5px;
+  height: 3px;
+  border-radius: 2px;
+  background: var(--muted);
+  opacity: 0.35;
+}
+.li-dash i.is-done {
+  background: var(--gold);
+  opacity: 0.6;
+}
+.li-dash i.is-on {
+  flex: 0 0 16px;
+  background: var(--gold);
+  opacity: 1;
+}
+/* the words do not fit in one row (a long language, a large text): the number above, the two buttons sharing the row */
+.li-foot[data-stack] {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+.li-foot[data-stack] .li-prog {
+  grid-row: 1;
+  grid-column: 1 / -1;
+  min-width: 0;
+}
+.li-foot[data-stack] .li-count {
+  white-space: normal;
+  text-align: center;
+}
+.li-foot[data-stack] .ik-btn {
+  padding-inline: 12px;
+  white-space: normal;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+@media (forced-colors: active) {
+  .li-dash i {
+    background: GrayText;
+  }
+  .li-dash i.is-on {
+    background: CanvasText;
+  }
+}

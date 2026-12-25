@@ -9,7 +9,7 @@
 //   - «بعد الصلاة» with «ابدأ»: running, its steps on top, the first done in gold, the second current in lapis; the
 //     floating bar never over the card;
 //   - the focus mode: the whole screen, a tap anywhere counts (corners and middle), its buttons do not count, the limit
-//     goes 33 → 100 → none, «إنهاء التركيز» closes;
+//     goes 33 → 100 → none, «إنهاء ملء الشاشة» closes;
 //   - the count's storage as before (muslim.tasbih.v1, the same fields).
 // SHOTS=<dir> saves each scene; the ring's ink goes to <dir>/ink.txt.
 //   cd web && VITE_POLISH_TASBIH=on npx vite --port 5521

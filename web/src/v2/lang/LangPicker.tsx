@@ -4,14 +4,15 @@
 // what is missing, «كامل» when nothing is, and a line under the list explains each badge shown); «لغة جهازك» and «آخر ما اخترت»
 // above it; a search on the device; and, for a language not served, a request that carries only its normalised name.
 // The board's last note («أزرار التطبيق بالعربية والإنجليزية مراجَعة، وبقية اللغات مترجمة آليًا…») is not true of the
-// 21 languages that have no interface; a true version of it stands in its place: the two reviewed interface languages,
-// the eight machine-translated ones (CLAUDE.md §4: marked as such), English for the rest, and the ayat and hadiths
+// languages that have no interface; a true version of it stands in its place: the two reviewed interface languages, the others
+// machine-translated (CLAUDE.md §4: marked as such), English where there is no translation yet, and the ayat and hadiths
 // never machine-translated.
 import { DraftMtNote } from '../../anylang/DraftMtNote'
 import { loadNkoFont } from '../../styles/load-nko'
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { lazy, useEffect, useMemo, useRef, useState } from 'react'
 import { numberLocale, useI18n } from '../../i18n'
 import { Screen } from '../daily/Screen'
+import { InStyle } from '../in-style'
 import { IcCheck, IcClear, IcGlobe, IcHand, IcInfo, IcLock, IcSearch } from './icons'
 import { highlightOrWhole, searchLangs, type Hit } from './search'
 import { deviceLang, isServed, loadWorldNames, MEANINGS_ONLY, servedRows, shownBadges, worldNamesGen, worldRows, type Badge, type LangRow } from './served'
@@ -19,6 +20,11 @@ import { isWorldLang, type WorldTier } from '../../../../shared/world-langs'
 import { alreadyRequested, previousChoice, requestLang, requestTextOf, type RequestResult } from './store'
 import { countText, fill, LANG_PICKER, NAMES_TYPED, type LangStrings } from './strings'
 import './lang.css'
+
+// The same page in «حبر» (theme/lang/LangInk.tsx; rest-ink.md «اللغة»), in a build with VITE_THEME_INK=on only: this screen's
+// own content, handed to its drawing there; in any other build it is null (v2/in-style.tsx). Opened from the welcome it is a
+// locked first screen and keeps its look (`locked`).
+const LangInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../theme/lang/LangInk')) : null
 
 type Part = { text: string; mark: boolean }
 const Marked = ({ parts }: { parts: Part[] }) => (
@@ -138,8 +144,8 @@ export function LangPicker({ content, onPick }: { content: string; onPick: (code
     (x): x is { code: string; sub: string } => !!x && byCode.has(x.code),
   )
 
-  return (
-    <Screen title={s.title}>
+  const page = (
+    <Screen title={s.title} still>
       <div role="search" className={`lp-search${q ? ' is-on' : ''}`}>
         <span className="lp-search-ic" aria-hidden="true">
           <IcSearch />
@@ -256,6 +262,7 @@ export function LangPicker({ content, onPick }: { content: string; onPick: (code
       )}
     </Screen>
   )
+  return LangInk ? <InStyle ink={<LangInk title={s.title}>{page.props.children}</LangInk>} ornate={page} locked /> : page
 }
 
 function Results({ hits, q, content, onPick, s }: { hits: Hit[]; q: string; content: string; onPick: (code: string) => void; s: LangStrings }) {

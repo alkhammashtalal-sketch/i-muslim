@@ -2,6 +2,9 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { routeCdn } from './helpers/packages'
+import { openRow } from './helpers/reader-options'
+// The options of the text reader are the rows of «…» since its new screen (approved by Talal 24 December, reader-1224):
+// what was pressed before the first ayah is opened from there; what each sheet holds is checked as before.
 
 // Quran Foundation compliance for 1.4.0 (QUEUE B4ب; RND-06 items 10 and 11): a print's page words from the regular API
 // are held for the visit only, never kept on the device; a downloaded print reads offline from its Content Sync copy
@@ -73,7 +76,7 @@ async function api(page: Page, sync: boolean) {
 /** Downloads the 1422 print through «المصاحف» (the person's own press), chooses it, and sees page 1 drawn. */
 async function downloadAndRead(page: Page, words: 'synced' | 'unavailable') {
   await page.goto('/quran/1?lang=ar')
-  await page.getByTestId('open-masahif').click()
+  await openRow(page, 'masahif')
   const card = page.locator('dialog.sheet[open]').getByTestId('print-v2')
   await card.getByTestId('download-v2').click()
   const row = card.getByTestId('pkg-v2')

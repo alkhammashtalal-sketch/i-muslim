@@ -159,6 +159,36 @@ describe('what loads when first opened (lazy-screens.tsx)', () => {
     // the welcome and the first screen stay static
     for (const m of ['./v2/welcome/Welcome', './v2/home/Home', './v2/home/AskCard', './v2/lang/LangPicker']) expect(app).toMatch(new RegExp(`from '${m.replace(/[./]/g, '\\$&')}'`))
   })
+  it('a daily tool opens without the Mushaf’s reader or the cards’ drawing code: nothing in its static imports leads to them', () => {
+    const src = path.join(WEB, 'src')
+    const file = (from: string, to: string) => ['', '.ts', '.tsx', '/index.ts', '/index.tsx'].map((x) => path.resolve(path.dirname(from), to) + x).find((p) => fs.existsSync(p) && fs.statSync(p).isFile())
+    const reach = (entry: string) => {
+      const seen = new Set([path.join(src, entry)])
+      for (const f of seen) {
+        if (!/\.tsx?$/.test(f)) continue
+        for (const m of fs.readFileSync(f, 'utf8').matchAll(/^(?:import|export) (?!type\b)(?:[^'"\n;]*? from )?['"](\.[^'"]+)['"]/gm)) {
+          const to = file(f, m[1])
+          if (to) seen.add(to)
+        }
+      }
+      return [...seen].map((f) => path.relative(src, f))
+    }
+    for (const entry of ['v2/daily/TodayView.tsx', 'v2/daily/mawaqif/Mawaqif.tsx', 'v2/daily/adhkar/QuranBox.tsx']) {
+      const all = reach(entry)
+      expect(all.length, entry).toBeGreaterThan(10)
+      for (const heavy of ['quran/SuraView.tsx', 'quran/AyahSheet.tsx', 'v2/cards/draw.ts']) expect(all, `${entry} → ${heavy}`).not.toContain(heavy)
+    }
+    // and none of the light tools brings the adhkar's words with it
+    expect(reach('v2/daily/TodayView.tsx')).not.toContain('v2/daily/mawaqif/Words.tsx')
+  })
+  it('the web’s first visit downloads the interface, not every language and painting; each is kept once read', () => {
+    const vite = read('vite.config.ts')
+    expect(vite).toContain("'assets/lang-[name]-[hash].js'")
+    expect(vite).toContain("'**/assets/lang-*'")
+    expect(vite).toMatch(/manifestTransforms: .*PRECACHE_PICTURE_MAX/)
+    for (const name of ['langs', 'pictures']) expect(vite).toContain(`cacheName: '${name}'`)
+    expect(read('src/main.tsx')).toMatch(/controllerchange[\s\S]{0,120}lang-/)
+  })
   it('the warm-up reads code only, after the first screen, and never the network', () => {
     const s = read('src/lazy-screens.tsx')
     expect(s).toMatch(/WARM_AFTER_MS = 4000/)

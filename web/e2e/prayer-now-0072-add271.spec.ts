@@ -3,7 +3,7 @@
 // - the card says which prayer is current and when it ends (Fajr until sunrise), then the next prayer with its time
 //   left; between sunrise and Dhuhr a wait in the dark gold; after Isha its end at the middle of the night; after it
 //   the wait until Fajr; the bar measures that span from the line's start in both directions;
-// - the row of the current prayer carries «الآن»; each unit of «٢ قبلها ✦ الفرض ٤ ✦ ٢ بعدها» stays whole (one line
+// - the row of the current prayer carries «الآن»; each unit of «قبلها ٤، الفرض ٤، بعدها ٢» stays whole (one line
 //   box each), at the normal and the largest text, and no row's name runs into its time;
 // - the last prayer's row can be scrolled into view, whole, inside the screen;
 // - the home's line says the same.
@@ -141,7 +141,7 @@ for (const lang of ['ar', 'en', 'ur'] as L[])
       await page.waitForTimeout(200)
       await shot(page, `rows-${lang}-${size}`, true)
       if (LOOK) return
-      // Each unit one line box: never «٢» on one line and «بعدها» on the next.
+      // Each unit one line box: never «بعدها» on one line and «٢» on the next.
       const broken = await page.locator('.dt-sunan-fard, .dt-sunan-side:not(.dt-sunan-sep)').evaluateAll((els) =>
         els.filter((e) => new Set([...e.getClientRects()].map((r) => Math.round(r.top))).size > 1).map((e) => e.textContent),
       )

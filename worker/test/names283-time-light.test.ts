@@ -155,7 +155,7 @@ describe('the paper’s light is the approved board’s (premium.py plight), the
     expect(PAGE_BOARD).toBe(328)
     expect(pageLayers('night', 1, true, true)).toEqual([SKY_GROUND, ...skyLightLayers('night', 1, true)])
     expect(pageLayers('night', 1, true, false)).toEqual(skyLightLayers('night', 1, true))
-    expect(SKY_GROUND.background).toContain("url('/art/sky-lapis.png') center / cover no-repeat")
+    expect(SKY_GROUND.background).toContain("url('/art/lapis3x.webp') center / 384px")
     expect(pageLayers('asr', 1.1, true, true)).toEqual(paperLightLayers('asr', 1.1, true))
   })
 })
@@ -176,7 +176,7 @@ describe('nothing moves, no text is touched, and the first screen does not grow'
     // every layer is a CSS gradient, a colour or the sky's picture: nothing else
     for (const light of LIGHTS)
       for (const l of [...skyLightLayers(light, 1, true), ...paperLightLayers(light, 1, true), SKY_GROUND])
-        expect(l.background).toMatch(/^(linear-gradient|radial-gradient|rgba\(|#0f1f45 url\('\/art\/sky-lapis\.png'\))/)
+        expect(l.background).toMatch(/^(linear-gradient|radial-gradient|rgba\(|#0f1f45 url\('\/art\/lapis3x\.webp'\))/)
     expect(PAGE_STAR_SEED).toBe(6)
   })
   it('read after the first screen: the pages draw the layers through lazy() and the warm-up reads them ahead', () => {

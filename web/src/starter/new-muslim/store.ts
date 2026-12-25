@@ -59,15 +59,17 @@ export function markStep(id: string) {
   if (!s.steps.includes(id)) save({ ...s, steps: [...s.steps, id] })
 }
 export const startPlan = () => plan(() => ({ on: true, paused: false, day: 1, seen: [] }))
-/** «إلى اليوم التالي»: today is kept as opened, and the plan moves one day (the last day stays). */
+/** «أتممت اليوم»: today is kept as opened, and the plan moves one day (the last day stays). */
 export const nextDay = () => plan((p) => ({ ...p, seen: days([...p.seen, p.day]), day: Math.min(PLAN_DAYS, p.day + 1) }))
-/** «تخطَّ هذا اليوم»: the plan moves one day, nothing kept. */
+/** «تخطَّ اليوم»: the plan moves one day, nothing kept. */
 export const skipDay = () => plan((p) => ({ ...p, day: Math.min(PLAN_DAYS, p.day + 1) }))
 /** A day picked from the list. */
 export const goToDay = (n: number) => plan((p) => ({ ...p, on: true, paused: false, day: dayOf(n) }))
 export const pausePlan = () => plan((p) => ({ ...p, paused: true }))
 export const resumePlan = () => plan((p) => ({ ...p, paused: false }))
 export const restartPlan = startPlan
+/** «تراجع» after a pause or a new start: the plan as it was, its day and the days opened. */
+export const putPlan = (was: Plan) => plan(() => was)
 export function rate(id: string, r: Rating) {
   const s = getState()
   save({ ...s, q: { ...s.q, [id]: r } })

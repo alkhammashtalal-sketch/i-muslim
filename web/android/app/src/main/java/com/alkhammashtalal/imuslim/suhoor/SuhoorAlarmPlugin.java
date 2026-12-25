@@ -32,6 +32,11 @@ public class SuhoorAlarmPlugin extends Plugin {
             if (ramadanOn != null) o.put("ramadanOn", ramadanOn.booleanValue());
             String url = call.getString("hijriUrl", "");
             if (url.startsWith("https://") || url.startsWith("http://")) o.put("hijriUrl", url);
+            // the place's zone and the Eids the page read with the offset (occasions/eid-rule.ts)
+            String zone = call.getString("zone", "");
+            if (!zone.isEmpty()) o.put("zone", zone);
+            JSObject eids = call.getObject("eids");
+            if (eids != null) o.put("eids", eids);
             JSArray slots = call.getArray("slots");
             o.put("slots", slots == null ? new JSArray() : slots);
         } catch (Exception ignored) {}

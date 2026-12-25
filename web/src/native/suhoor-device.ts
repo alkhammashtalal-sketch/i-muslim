@@ -8,6 +8,7 @@ import { registerPlugin } from '@capacitor/core'
 import { deviceStorage } from '../storage/device'
 import type { AsrSchool, LatLng, Method, PrayerOptions, Ymd } from '../daily/prayer'
 import { occasionOn, type OccasionConfig } from '../occasions/engine'
+import type { Eids } from '../occasions/eid-rule'
 import type { MoonNative } from './fasting-moon'
 import { GLOBAL_OFFSETS, loadSuhoorPrefs, suhoorActive, suhoorAlerts, suhoorNative, suhoorPath, suhoorSlots, suhoorSlotsByGlobal, type SuhoorAlert, type SuhoorNative, type SuhoorPath, type SuhoorPrefs } from './suhoor'
 
@@ -36,6 +37,8 @@ export type SuhoorSideInput = {
   /** The two apart, for the native alarms' days under every server offset (suhoorSlotsByGlobal), and where the phone
    *  reads the server's again in the background. Without them: the days of `offset` alone. */
   server?: { user: number; global: number; hijriUrl?: string; globalAt?: number | null; occasions?: OccasionConfig }
+  /** What is known of the two Eids (occasions/eid-rule.ts). */
+  eids?: Eids
   lang: string
   platform: 'ios' | 'android' | 'web'
   /** «إيقاف» in the language (alarm-strings.ts). */
@@ -66,10 +69,10 @@ const appDeps: SuhoorDeps = {
 export async function suhoorSide(i: SuhoorSideInput, deps: SuhoorDeps = appDeps): Promise<{ path: SuhoorPath; alerts: SuhoorAlert[]; later: SuhoorAlert[]; native: SuhoorNative | null }> {
   if (i.platform === 'web') return { path: 'none', alerts: [], later: [], native: null }
   const prefs = deps.load()
-  const slots = suhoorActive(prefs) && i.place ? suhoorSlots({ place: i.place, method: i.method, asr: i.asr, adjust: i.adjust, offset: i.offset, prefs, now: deps.now(), occasions: i.server?.occasions }) : []
+  const slots = suhoorActive(prefs) && i.place ? suhoorSlots({ place: i.place, method: i.method, asr: i.asr, adjust: i.adjust, offset: i.offset, prefs, now: deps.now(), occasions: i.server?.occasions, eids: i.eids }) : []
   // the alarms: every server offset's days, tagged, so the phone follows an announcement made while the app is closed
-  const tagged = suhoorActive(prefs) && i.place && i.server ? suhoorSlotsByGlobal({ place: i.place, method: i.method, asr: i.asr, adjust: i.adjust, user: i.server.user, prefs, now: deps.now(), occasions: i.server.occasions }) : slots
-  const native = suhoorNative(tagged, prefs, i.lang, i.place?.timeZone ?? 'UTC', i.stop, i.server ? { global: i.server.global, hijriUrl: i.server.hijriUrl, globalAt: i.server.globalAt, ramadanOn: occasionOn('ramadan', i.server.occasions) } : undefined)
+  const tagged = suhoorActive(prefs) && i.place && i.server ? suhoorSlotsByGlobal({ place: i.place, method: i.method, asr: i.asr, adjust: i.adjust, user: i.server.user, prefs, now: deps.now(), occasions: i.server.occasions, eids: i.eids }) : slots
+  const native = suhoorNative(tagged, prefs, i.lang, i.place?.timeZone ?? 'UTC', i.stop, i.server ? { global: i.server.global, hijriUrl: i.server.hijriUrl, globalAt: i.server.globalAt, ramadanOn: occasionOn('ramadan', i.server.occasions), eids: i.eids } : undefined)
   if (!suhoorActive(prefs) && !deps.used()) return { path: suhoorPath(i.platform, null), alerts: [], later: [], native: null }
   if (suhoorActive(prefs)) deps.markUsed()
   const path = suhoorPath(i.platform, await deps.available())
@@ -81,8 +84,9 @@ export async function suhoorSide(i: SuhoorSideInput, deps: SuhoorDeps = appDeps)
   // The notifications follow an announcement as the alarms do (fasting-moon.ts): each day with its offsets when not all
   // of them, and the days of the other offsets (the 30th of Ramadan after −1), which the phone sets when they are in force.
   const server = i.server
-  const days = suhoorSlotsByGlobal({ place: i.place, method: i.method, asr: i.asr, adjust: i.adjust, user: server.user, prefs, now: deps.now(), occasions: server.occasions })
-  const globalsAt = new Map(days.map((d) => [d.at, d.globals]))
+  const days = suhoorSlotsByGlobal({ place: i.place, method: i.method, asr: i.asr, adjust: i.adjust, user: server.user, prefs, now: deps.now(), occasions: server.occasions, eids: i.eids })
+  // (a day may be there twice: the thirtieth of Ramadan, in doubt under one number and not under another, suhoor.ts)
+  const globalsAt = new Map(days.filter((d) => d.globals.includes(server.global)).map((d) => [d.at, d.globals]))
   const other = days.filter((d) => !d.globals.includes(server.global))
   return {
     path,

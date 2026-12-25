@@ -1,6 +1,9 @@
 import { expect, test, type Page } from '@playwright/test'
 import { noTip } from './helpers/no-tip'
 import { textView } from './helpers/text-view'
+import { closeSheet, openCredit } from './helpers/reader-options'
+// The options of the text reader are the rows of «…» since its new screen (approved by Talal 24 December, reader-1224):
+// what was pressed before the first ayah is opened from there; what each sheet holds is checked as before.
 // The answer's first-time tip (V2 c20) is not what these tests are about.
 // The sura view's own listen bar (the new reader's pages: reader-build-0072.spec.ts).
 test.beforeEach(async ({ page }) => {
@@ -30,8 +33,9 @@ test.describe('recitation', () => {
     const w = watch(page)
     await page.goto('/quran/1?lang=ar')
     const listen = page.locator('.listen-bar .listen-main')
-    await expect(listen).toHaveText('استمع')
-    await expect(page.locator('.listen-bar .listen-credit a')).toHaveAttribute('href', 'https://www.mp3quran.net')
+    await expect(listen).toHaveAccessibleName('استمع')
+    await expect(await openCredit(page)).toHaveAttribute('href', 'https://www.mp3quran.net')
+    await closeSheet(page)
     // Loaded, with the timing file fetched from our origin, and still not one request to mp3quran.
     await page.waitForLoadState('networkidle')
     expect(w.media).toEqual([])
@@ -39,7 +43,7 @@ test.describe('recitation', () => {
 
     await listen.click()
     await expect(page.locator('#a-1.is-reciting')).toBeVisible()
-    await expect(listen).toHaveText('إيقاف مؤقت')
+    await expect(listen).toHaveAccessibleName('إيقاف مؤقت')
     expect(w.media.length).toBeGreaterThan(0)
     expect(w.media.every((u) => u.startsWith('https://cdn.mp3quran.net/audio/abdulrahman-sudais/r1/001.mp3'))).toBe(true)
     // Ayah 2 begins at 6.04 s: the light moves on with the recitation.
@@ -47,13 +51,13 @@ test.describe('recitation', () => {
     await expect(page.locator('.ayah.is-reciting')).toHaveCount(1)
 
     await listen.click()
-    await expect(listen).toHaveText('متابعة')
+    await expect(listen).toHaveAccessibleName('تابع')
     await expect(page.locator('.ayah.is-reciting')).toHaveCount(1)
     await listen.click()
-    await expect(listen).toHaveText('إيقاف مؤقت')
+    await expect(listen).toHaveAccessibleName('إيقاف مؤقت')
 
     await page.locator('.listen-bar .listen-stop').click()
-    await expect(listen).toHaveText('استمع')
+    await expect(listen).toHaveAccessibleName('استمع')
     await expect(page.locator('.ayah.is-reciting')).toHaveCount(0)
     expect(w.csp).toEqual([])
   })
@@ -82,14 +86,14 @@ test.describe('recitation', () => {
     await expect(page.locator('.listen-bar .listen-main')).toBeEnabled()
     await context.setOffline(true)
     await expect(page.locator('.listen-bar .listen-main')).toBeDisabled()
-    await expect(page.locator('.listen-bar .listen-note')).toHaveText('التلاوة تحتاج اتصالًا')
+    await expect(page.locator('#reading-line')).toHaveText('التلاوة تحتاج اتصالًا')
     await context.setOffline(false)
   })
 
   test('English: the same player in English', async ({ page }) => {
     await page.goto('/quran/112?lang=en')
-    await expect(page.locator('.listen-bar .listen-main')).toHaveText('Listen')
+    await expect(page.locator('.listen-bar .listen-main')).toHaveAccessibleName('Listen')
     // The reciter by name (rule 14's exception, command 20), as mp3quran writes it in English.
-    await expect(page.locator('.listen-bar .listen-credit a')).toHaveText('Recited by Abdulrahman Alsudaes · mp3quran.net')
+    await expect(await openCredit(page)).toHaveText('Recited by Abdulrahman Alsudaes · mp3quran.net')
   })
 })

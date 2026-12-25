@@ -244,7 +244,7 @@ test('Maghrib: the Sun half under the horizon and the pill «حان وقت صل�
   await expect(page.locator('[data-testid=sky-maghrib-pill]')).toContainText('حان وقت صلاة المغرب')
 })
 
-test('no city: the sky for Makkah, the line and «حدّد مدينتك لمواقيت الصلاة», no weather line', async ({ page }) => {
+test('no city: the sky for Makkah, the line and «اختر مدينتك لمواقيت الصلاة», no weather line', async ({ page }) => {
   await setup(page, { at: AT.day, place: null })
   await open(page)
   await expect(page.locator('.sf-standin')).toHaveText(T.standIn)

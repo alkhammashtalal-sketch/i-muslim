@@ -24,13 +24,19 @@ import { buzz } from '../../../native/haptics'
 import { QuranBox } from './QuranBox'
 import { DhikrSay } from '../mawaqif/DhikrSay'
 import { useSayFiles } from '../mawaqif/say-load'
+import { listDeck, situationDeck } from '../mawaqif/share-dhikr'
+import { ShareAsCard } from '../../cards/ShareAsCard'
+import { shareable } from '../../cards/shareable'
+import { ShareHadith } from '../ShareHadith'
 import type { SayFiles } from '../mawaqif/say-model'
 import { ADHKAR_SPLIT, boxText, CATS, chipsOf, countKey, isPart, loadCounts, MORNING_EVENING, partItems, partNow, saveCounts, widgetItems, type AdhkarChip, type AdhkarItem, type AdhkarPart } from './adhkar-model'
 import { introOf } from './intro'
 import { batch3Shown, DhikrVirtue, TimesPanel, timesOf, useNotes, VirtueBlock, type NotesFile, type TimeKey } from './Virtue'
+import { InStyle } from '../../in-style'
 import { watchInk } from '../../ink-centre'
 import { ADHKAR_FOCUS } from './focus/flag'
 import { adhkarHaptics } from './focus/haptics'
+import { ArtDivider } from '../../ornament/ArtKit'
 
 /** The page's framed texts centred by their ink (CLAUDE.md §8; add-on 0072-add279): the chips both ways, «متى تقال» and
  *  the sources' links up and down (their start kept). tools.css reads --ink-x/--ink-y in their padding. */
@@ -46,12 +52,18 @@ export { CATS }
 const AdhkarFocus = import.meta.env.VITE_ADHKAR_FOCUS === '1' ? lazy(() => import('./focus/AdhkarFocus')) : null
 
 /** The premium design (relay/w1/topics/mawaqif-premium.md B10), in a build with VITE_POLISH_EMPTY=on only: the home of
- *  the time cards, the switch «أذكار المواقف» / «أذكار وأدعية» and the situations by group or the sections, in place of
+ *  the time cards, the switch «أذكار» / «أدعية» and the situations by group or the sections, in place of
  *  the rows of chips; a list opened from it in the same painted frame (polish/mawaqif/AdhkarPremium.tsx). In any other
  *  build both are null, the branches are dead code, and the page is as it was. */
 const PremiumHome = import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => import('../../polish/mawaqif/AdhkarPremium').then((m) => ({ default: m.AdhkarHome }))) : null
 const PremiumList = import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => import('../../polish/mawaqif/AdhkarPremium').then((m) => ({ default: m.ListFrame }))) : null
-/** The premium home's second choice in ?part=, «أذكار وأدعية» (its first is the situations', MAWAQIF_TAB). */
+/** «حبر» (relay/w1/topics/design-system-ink.md; the boards adhkar.png and dhikr.png of all-pages-1224): the reading mode, the
+ *  home and a list in the reader's other style, each beside its ornate chunk, in a build with VITE_THEME_INK=on only; in any
+ *  other build they are null and the branches are dead code (v2/in-style.tsx). */
+const FocusInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_ADHKAR_FOCUS === '1' ? lazy(() => import('../../../theme/adhkar/FocusInk')) : null
+const HomeInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => import('../../../theme/adhkar/AdhkarInk').then((m) => ({ default: m.AdhkarHomeInk }))) : null
+const ListInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => import('../../../theme/adhkar/AdhkarInk').then((m) => ({ default: m.ListInk }))) : null
+/** The premium home's second choice in ?part=, «أدعية» (its first is the situations', MAWAQIF_TAB). */
 const DUAS_TAB = 'duas'
 
 /** B10: what the address names in the premium design: a list (a time, a section, a category, an old link's) or else the
@@ -143,9 +155,11 @@ function DhikrCard({
   grade,
   tier,
   attribution,
+  composed,
   tr,
   counter,
   virtue,
+  share,
   open: startOpen,
   children,
 }: {
@@ -156,11 +170,16 @@ function DhikrCard({
   grade: string | null
   tier: string
   attribution: string | null
+  /** 3008's morning (0049-add1 أ): our own line, that the hadith has the evening's words, right under the source and never
+   *  folded (the council of 24 Dec 2026, second list, item 1): who reads the box and the grade reads it too. */
+  composed?: ReactNode
   /** The language row's grade and takhrij beside the Arabic (add-on 0072-add160). */
   tr: TrSource | null
   counter?: ReactNode
   /** add-on 0072-add279 §4: «فضله», under the counter, never folded. */
   virtue?: ReactNode
+  /** «شارك كبطاقة» (all-pages-1224 §3), at the card's end; none where the grade is not shared (cards/shareable.ts). */
+  share?: ReactNode
   open: boolean
   children: ReactNode
 }) {
@@ -190,6 +209,7 @@ function DhikrCard({
           </span>
         )}
       </div>
+      {composed}
       <TrSourceLine tr={tr} tier={tier} />
       {counter}
       {virtue}
@@ -202,6 +222,7 @@ function DhikrCard({
       <div id={foldId} className="dhikr-fold" hidden={!open} data-testid={`fold-${id}`}>
         {open && children}
       </div>
+      {share}
     </section>
   )
 }
@@ -210,7 +231,7 @@ function DhikrCard({
  *  0049-add2). One component, so the reading mode's identity test (worker/test/adhkar-focus-140.test.ts) reads the
  *  list's own card. */
 export function PartCard({ h, part, say, notes, m2, open }: { h: AdhkarItem; part: AdhkarPart; say: SayFiles | null; notes: NotesFile | null; m2: ReturnType<typeof useMethod2>; open: boolean }) {
-  const { s, num, lang } = useTools()
+  const { s, num, lang, t } = useTools()
   const { content } = useI18n()
   return (
     <DhikrCard
@@ -224,15 +245,23 @@ export function PartCard({ h, part, say, notes, m2, open }: { h: AdhkarItem; par
       grade={h.grade}
       tier={h.tier}
       attribution={h.attribution}
+      composed={
+        h.composed && (
+          <p className="dhikr-composed" data-testid={`composed-${h.id}`}>
+            {s.composedLine}
+          </p>
+        )
+      }
       tr={lang !== 'ar' ? withMethod2(h, trSource(h, h.translation), m2, content) : null}
       counter={h.count && <Counter key={`${part}:${h.id}`} h={h} part={part} />}
       virtue={<VirtueBlock h={h} part={part} notes={notes} />}
+      share={
+        shareable(h) &&
+        (h.box.length > 0 || h.quran) && (
+          <ShareAsCard testId={`dhikr-cards-${h.id}`} make={() => listDeck(h, part, { lang, content, say, beside: lang !== 'ar' ? withMethod2(h, trSource(h, h.translation), m2, content) : null, mark: t.badgeMT })} />
+        )
+      }
     >
-      {h.composed && (
-        <p className="dhikr-composed" data-testid={`composed-${h.id}`}>
-          {s.composedLine}
-        </p>
-      )}
       <FoldBody h={h} />
     </DhikrCard>
   )
@@ -267,6 +296,7 @@ export function FoldBody({ h }: { h: ToolHadith }) {
  *  polish/mawaqif/SituationPremium.tsx) shows the sections «المنزل» and «المسجد» in the very card drawn here. */
 export function CatCard({ h, say, notes }: { h: ToolHadith; say: SayFiles | null; notes: NotesFile | null }) {
   const { content } = useI18n()
+  const { s } = useTools()
   return (
     <section className="tool-card" data-hadith={h.id} aria-labelledby={`adhkar-${h.id}`}>
       <HadithTitle h={h} id={`adhkar-${h.id}`} />
@@ -278,6 +308,7 @@ export function CatCard({ h, say, notes }: { h: ToolHadith; say: SayFiles | null
       </HadithBlock>
       {/* add279 §4–§5 (batch 3): «فضله» under a category's hadith too, the same block as the lists' */}
       {batch3Shown() && <DhikrVirtue id={h.id} count={h.count?.n ?? null} when={null} notes={notes} />}
+      <ShareHadith h={h} kicker={s.adhkarTitle} trGrade />
     </section>
   )
 }
@@ -301,7 +332,7 @@ function SectionFold({ hadith, highlights }: { hadith: string; highlights: strin
 }
 
 function SectionCards({ k }: { k: AdhkarSection }) {
-  const { lang } = useTools()
+  const { lang, t } = useTools()
   const { content } = useI18n()
   const trFile = useMawaqifTr(content)
   const m2 = useMethod2(content)
@@ -331,6 +362,7 @@ function SectionCards({ k }: { k: AdhkarSection }) {
               tr={withMethod2(it, trSource(it, mawaqifTrOf(trFile, it.hadith)), m2, content)}
               // review-2: a hadith said in consecutive steps (65725) shows its virtue once, under its last
               virtue={all[i + 1]?.situation.id === sit.id && all[i + 1]?.step.item.hadith === it.hadith ? undefined : <DhikrVirtue id={it.hadith} at={sit.id} count={it.count ?? null} when={sit.id} notes={notes} />}
+              share={shareable({ id: it.hadith, grade: it.grade, attribution: it.attribution }) && <ShareAsCard testId={`dhikr-cards-${id}`} make={() => situationDeck(sit, step, { lang, content, say, beside: withMethod2(it, trSource(it, mawaqifTrOf(trFile, it.hadith)), m2, content), mark: t.badgeMT })} />}
               head={
                 <>
                   <p className="dhikr-intro">{it.intro[lang]}</p>
@@ -467,12 +499,41 @@ export function Adhkar() {
           : (situation(ADHKAR_SECTIONS[c][0])?.name[lang] ?? c)
         : s.cat[c]
 
-  if (AdhkarFocus && part && view === 'focus')
-    return (
+  if (AdhkarFocus && part && view === 'focus') {
+    const ornate = (
       <Suspense fallback={<Loading />}>
         <AdhkarFocus key={part} part={part} items={state.items as AdhkarItem[] | undefined} error={!!state.error} onRetry={load} opened={opened} say={say} notes={notes} m2={m2} onList={showList} />
       </Suspense>
     )
+    if (!FocusInk) return ornate
+    // «حبر»'s chips over the dhikr: another list in place of this one, so «back» still comes home
+    const swap = (c: AdhkarPart) => {
+      const q = new URLSearchParams(location.search)
+      q.set('part', c)
+      q.delete('hadith')
+      q.delete('i')
+      history.replaceState(history.state, '', `${location.pathname}?${q.toString()}`)
+      // with its dhikrs still to come: the list before it would be measured by this one's place, and that place written over
+      setState({})
+      setCatState(c)
+    }
+    // and «المواقف» over it: «back» from them comes back to the dhikr
+    const toHome = () => {
+      const q = new URLSearchParams(location.search)
+      q.set('part', MAWAQIF_TAB)
+      q.delete('hadith')
+      q.delete('i')
+      // (openToday's own mark: there is a page of the app to go back to, also where the reading was opened by a link)
+      history.pushState({ ...(history.state ?? {}), muslimToday: true }, '', `${location.pathname}?${q.toString()}`)
+      setCatState(MAWAQIF_TAB)
+    }
+    return (
+      <InStyle
+        ink={<FocusInk key={part} part={part} items={state.items as AdhkarItem[] | undefined} error={!!state.error} onRetry={load} opened={opened} say={say} notes={notes} m2={m2} onList={showList} onPart={swap} onHome={toHome} />}
+        ornate={ornate}
+      />
+    )
+  }
 
   // The page's lists under the chips (and, in the premium design, under its painted header in place of them).
   const body = (
@@ -504,24 +565,39 @@ export function Adhkar() {
   )
 
   if (PremiumHome && PremiumList) {
-    if (cat === MAWAQIF_TAB || cat === DUAS_TAB)
-      return (
+    if (cat === MAWAQIF_TAB || cat === DUAS_TAB) {
+      const choice = cat === DUAS_TAB ? 'duas' : 'mawaqif'
+      const ornate = (
         <Suspense fallback={<div className="dt-screen" />}>
-          <PremiumHome choice={cat === DUAS_TAB ? 'duas' : 'mawaqif'} onChoice={setCat} onOpen={setCat} />
+          <PremiumHome choice={choice} onChoice={setCat} onOpen={setCat} />
         </Suspense>
       )
-    return (
+      return HomeInk ? <InStyle ink={<HomeInk choice={choice} onChoice={setCat} onOpen={setCat} />} ornate={ornate} /> : ornate
+    }
+    const ornate = (
       <Suspense fallback={<div className="dt-screen" />}>
         <PremiumList title={chipName(cat)} ink={INK}>
           {body}
         </PremiumList>
       </Suspense>
     )
+    if (!ListInk) return ornate
+    return (
+      <InStyle
+        ink={
+          <ListInk title={chipName(cat)} ink={INK}>
+            {body}
+          </ListInk>
+        }
+        ornate={ornate}
+      />
+    )
   }
 
   return (
     <>
       <ToolHead title={s.adhkarTitle} />
+      {import.meta.env.VITE_ART_KIT === 'on' && <ArtDivider />}
       <main id="main" className={ADHKAR_FOCUS ? 'tool scroll adhkar-motion' : 'tool scroll'} ref={mainRef}>
         <div role="group" aria-label={s.categories} className="tool-chips">
           {allChips.map((c) => (

@@ -12,12 +12,16 @@ import { lazy, Suspense, useEffect, useLayoutEffect, useMemo, useRef, useState, 
 import { Sheet } from '../../components/Sheet'
 import { totalOffset } from '../../daily/hijri'
 import { useI18n } from '../../i18n'
+import { useEids } from '../../occasions/eid-store'
+import type { Eids } from '../../occasions/eid-rule'
 import { monthAround, noon, sameDay, type CalDay, type CalEvent } from './calendar-model'
 import { fastDayLocal, type FastDay } from './fasting-model'
 import { FastingSheet } from './FastingSheet'
 import { FAST } from './strings-fasting'
 import { fill, gregorianText, hijriWritten, num } from './format'
 import { getHadith, hadeethEncUrl, type HadithView } from './hadith-client'
+import { ShareAsCard } from '../cards/ShareAsCard'
+import { shareable } from '../cards/shareable'
 import { isOffline, OFFLINE_LINE } from '../../offline-line/strings'
 import { contentDir } from '../lang/served'
 import { fatwa, mawlidExcerpt } from './fatwas'
@@ -29,6 +33,9 @@ import { Screen } from './Screen'
 import { loadGlobalOffset, loadHijriOffset } from './store'
 import { OffsetChoices } from './HijriAdjust'
 import { TODAY } from './strings-today'
+import { courtLine } from './court-line'
+import { countSepOf } from '../../i18n/digits'
+import { InStyle } from '../in-style'
 
 const DAY = 86_400_000
 
@@ -38,11 +45,17 @@ const DAY = 86_400_000
 // (CalendarView); nothing is computed there in a new way.
 const CalendarPremium = import.meta.env.VITE_POLISH_CALENDAR === 'on' ? lazy(() => import('../polish/calendar/CalendarPremium')) : null
 
+// «حبر» (relay/w1/topics/design-system-ink.md; the board calendar.png of all-pages-1224): the same month in the reader's other
+// style, in a build with VITE_THEME_INK=on beside it. Off, the literal null, as above.
+const CalendarInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_CALENDAR === 'on' ? lazy(() => import('../../theme/calendar/CalendarInk')) : null
+
 /** What the premium design (polish/calendar/CalendarPremium.tsx, VITE_POLISH_CALENDAR) draws: this screen's own state. */
 export type CalendarView = {
   month: CalDay[]
   fasts: Map<number, FastDay | null>
   offset: number
+  /** What is known of the two Eids (occasions/eid-rule.ts). */
+  eids: Eids
   today: Date
   selected: Date
   select: (d: Date) => void
@@ -74,25 +87,29 @@ export function Calendar() {
   const device = useDeviceCalendar()
   const [addDay, setAddDay] = useState(false)
   const [addOccasions, setAddOccasions] = useState(false)
-  const month = useMemo(() => monthAround(anchor, offset), [anchor, offset])
+  // the two Eids by the one rule, read today (occasions/eid-rule.ts)
+  const eids = useEids()
+  const todayNo = today.getTime()
+  const month = useMemo(() => monthAround(anchor, offset, eids, new Date(todayNo)), [anchor, offset, eids, todayNo])
   // Each day's fasting mark, with the same offset as its Hijri date.
-  const fasts = useMemo(() => new Map((month ?? []).map((d) => [d.date.getTime(), fastDayLocal(d.date, offset)] as const)), [month, offset])
+  const fasts = useMemo(() => new Map((month ?? []).map((d) => [d.date.getTime(), fastDayLocal(d.date, offset, eids, new Date(todayNo))] as const)), [month, offset, eids, todayNo])
   const [fastSheet, setFastSheet] = useState<Date | null>(null)
   const f = FAST[lang]
 
-  if (!month)
-    return (
+  if (!month) {
+    const none = (
       <Screen title={s.calTitle}>
         <section className="dt-card dt-pad">
           <p className="dt-body">{s.noUmmAlQura}</p>
         </section>
       </Screen>
     )
+    return CalendarInk ? <InStyle ink={<CalendarInk />} ornate={none} /> : none
+  }
 
   const first = month[0]
   const last = month[month.length - 1]
-  const shift = (d: Date) => new Date(d.getTime() + offset * DAY)
-  const title = hijriWritten(shift(first.date), lang, { month: 'long', year: 'numeric' })
+  const title = hijriWritten(first.date, lang, { month: 'long', year: 'numeric' }, undefined, offset)
   const range = `${gregorianText(first.date, lang, { day: 'numeric', month: 'long' })} – ${gregorianText(last.date, lang, { day: 'numeric', month: 'long', year: 'numeric' })}`
   const weekdayIn = (weekday: 'short' | 'narrow' | 'long') => Array.from({ length: 7 }, (_, i) => gregorianText(new Date(2026, 9, 11 + i, 12), lang, { weekday }))
   const weekdays = weekdayIn('short')
@@ -117,16 +134,17 @@ export function Calendar() {
     return () => ro.disconnect()
   }, [lang])
   const sel = month.find((d) => sameDay(d.date, selected)) ?? null
-  const hijriName = (d: CalDay) => hijriWritten(shift(d.date), lang, { day: 'numeric', month: 'long' }) ?? ''
+  const hijriName = (d: CalDay) => hijriWritten(d.date, lang, { day: 'numeric', month: 'long' }, undefined, offset) ?? ''
 
-  if (CalendarPremium)
-    return (
+  if (CalendarPremium) {
+    const page = (
       <Suspense fallback={null}>
         <CalendarPremium
           v={{
             month,
             fasts,
             offset,
+            eids,
             today,
             selected,
             select: setSelected,
@@ -150,6 +168,9 @@ export function Calendar() {
         />
       </Suspense>
     )
+    // «حبر»: the same page, given its own drawing by the one round it
+    return CalendarInk ? <InStyle ink={<CalendarInk>{page}</CalendarInk>} ornate={page} /> : page
+  }
 
   return (
     <Screen title={s.calTitle}>
@@ -241,13 +262,13 @@ export function Calendar() {
       {sel && (
         <DayCard
           day={sel}
-          hijri={hijriWritten(shift(sel.date), lang, { weekday: 'long', day: 'numeric', month: 'long' }) ?? ''}
+          hijri={hijriWritten(sel.date, lang, { weekday: 'long', day: 'numeric', month: 'long' }, undefined, offset) ?? ''}
           onAdd={device.day ? () => setAddDay(true) : undefined}
         />
       )}
 
       <section className="dt-card dt-pad">
-        <p className="dt-body">{s.courtLine}</p>
+        <p className="dt-body">{courtLine(lang)}</p>
         <div className="dt-chips">
           <button type="button" className="dt-chip" onClick={() => setSheet(true)}>
             <IcAdjust />
@@ -274,7 +295,7 @@ export function Calendar() {
       <FastingSheet
         open={!!fastSheet}
         onClose={() => setFastSheet(null)}
-        title={fastSheet ? (hijriWritten(shift(fastSheet), lang, { weekday: 'long', day: 'numeric', month: 'long' }) ?? '') : ''}
+        title={fastSheet ? (hijriWritten(fastSheet, lang, { weekday: 'long', day: 'numeric', month: 'long' }, undefined, offset) ?? '') : ''}
         day={fastSheet ? (fasts.get(fastSheet.getTime()) ?? null) : null}
       />
       <Sheet open={why} onClose={() => setWhy(false)} title={s.whyButton}>
@@ -299,7 +320,8 @@ function DayCard({ day, hijri, onAdd }: { day: CalDay; hijri: string; onAdd?: ()
       <div className="dt-muted">
         {hijri && (
           <>
-            <bdi>{hijri}</bdi> ·{' '}
+            <bdi>{hijri}</bdi>
+            {countSepOf(lang)}
           </>
         )}
         <bdi>{greg}</bdi>
@@ -374,6 +396,8 @@ export function EventHadith({ event }: { event: CalEvent }) {
           {s.openSource}
         </a>
       </Sheet>
+      {/* «شارك كبطاقة» (all-pages-1224 §3): the occasion's hadith under its name */}
+      {shareable(h) && <ShareAsCard testId={`event-cards-${event.key}`} make={async () => (await import('../cards/decks')).toolHadithDeck(h, lang, { title: s.events[event.key as keyof typeof s.events] ?? event.name })} />}
     </div>
   )
 }

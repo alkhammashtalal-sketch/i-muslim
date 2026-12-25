@@ -1,5 +1,5 @@
 // The painted sky's stars (add-on 0072-add53, Talal's word of 31 October): small sharp gold stars drawn in code over
-// the painting's starless lapis (/art/sky-lapis.png, drawn once as cover), as the date card's sky. The same steps as
+// the painting's starless lapis (/art/lapis3x.webp, its seamless tile), as the date card's sky. The same steps as
 // the widgets' SkyStarField (web/ios/App/MuslimWidgets/Theme.swift) and WidgetPainter.java's skyStars, so one box gets
 // the same stars on every platform: a seeded mulberry32, then darts kept when the star is whole inside the box (12 px
 // in from its edge, past the frame), clear of the text and the shamsa, and apart from the other stars.
@@ -69,12 +69,44 @@ export function placeStars(w: number, h: number, s: number, clear: SkyClear[], s
   return stars
 }
 
-/** One star's outline: eight sharp rays, the four on the axes long, the four between half as long, a fine waist. */
+/** The first and the last 5 % of a page's width: the one place a star may stand beside text that scrolls. */
+export const STAR_EDGE = 0.05
+/** How far such a star stays from a letter: one on the rāʾ of «ربِّ» read as a zāy (the council of 24 Dec 2026, item 1). */
+export const STAR_LETTER = 10
+
+/** The stars of a page whose text scrolls: those placed over its first text (`top`, px) as they were, and under it one at
+ *  most in each 150 px of the two edges, whole in the edge; none within STAR_LETTER of a line of `letters`. */
+export function pageStars(w: number, h: number, s: number, clear: SkyClear[], letters: SkyClear[], top: number, seed: number): SkyStar[] {
+  if (!(w > 0 && h > 0 && s > 0)) return []
+  const free = (x: number, y: number, r: number) => !letters.some((c) => hits(c, x, y, r, w, h, STAR_LETTER)) && !clear.some((c) => hits(c, x, y, r, w, h, 3 * s))
+  const stars = placeStars(w, h, s, clear, seed).filter((o) => o.y + o.r + STAR_LETTER <= top && free(o.x, o.y, o.r))
+  const next = mulberry32(seed + 1)
+  const step = 150 * s
+  for (let y0 = Math.max(0, Math.min(top, h)); y0 < h; y0 += step)
+    for (const last of [false, true]) {
+      const u = next()
+      const r = Math.min((STAR_SIZES.find(([, p]) => u < p)?.[0] ?? 3.2) * s, (w * STAR_EDGE) / 3)
+      const room = w * STAR_EDGE - 2 * r
+      // a few tries in its own length of the edge: beside a gap in the text there is room, beside a full line none
+      for (let k = 0; k < 8; k++) {
+        const x = r + (0.35 + 0.65 * next()) * room
+        const y = y0 + next() * step
+        const px = last ? w - x : x
+        if (y < r + 2 * s || y + r + 12 * s > h || !free(px, y, r)) continue
+        stars.push({ x: px, y, r })
+        break
+      }
+    }
+  return stars
+}
+
+/** One star's outline: eight sharp rays, the four on the axes a little the longer, a full waist: with the four between half as
+ *  long and a fine waist, a small star was seen as a «+» (the art critic, 24 December 2026). */
 export function starPath({ x, y, r }: SkyStar): string {
   const pts: string[] = []
   for (let i = 0; i < 16; i++) {
     const a = (i * Math.PI) / 8 - Math.PI / 2
-    const len = i % 4 === 0 ? r : i % 2 === 0 ? r * 0.5 : r * 0.15
+    const len = i % 4 === 0 ? r : i % 2 === 0 ? r * 0.72 : r * 0.24
     pts.push(`${(x + len * Math.cos(a)).toFixed(2)} ${(y + len * Math.sin(a)).toFixed(2)}`)
   }
   return `M${pts.join('L')}Z`

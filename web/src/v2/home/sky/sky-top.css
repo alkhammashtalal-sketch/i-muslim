@@ -345,7 +345,7 @@
 }
 .sky-viewer-head h2 {
   margin: 0;
-  font-family: 'Amiri', serif;
+  font-family: var(--font-text);
   font-size: 1.375rem;
   line-height: 1.5;
   color: #f1e2bd;
@@ -431,7 +431,7 @@
 }
 .sky-rain-text {
   display: block;
-  font-family: 'Amiri', serif;
+  font-family: var(--font-text);
   font-size: 1.0625rem;
   line-height: 1.9;
   color: #2c2112;

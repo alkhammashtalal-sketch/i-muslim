@@ -3,19 +3,20 @@ import path from 'node:path'
 import { expect, test, type Locator, type Page } from '@playwright/test'
 import { NAME_CARD } from '../src/v2/daily/names/strings-name-card'
 import { NAME_DAY } from '../src/v2/daily/names/strings-name-day'
-import { ENRICHED, namesRoute } from './names-stub'
+import { namesRoute } from './names-stub'
 import { expandCard } from './helpers/yourday-open'
 
 // Add-on 0072-add23 on the luxury name card (the web: NameCard, NamePage, NameOfDay; not the widgets or the share image):
 // - §1 الشافي: Ibn Baz's two sentences from «حكم التداوي من الأمراض» last in «معنى الاسم», «قال ابن باز», the book
-//   «فتاوى نور على الدرب» and the fatwa's link with its title (needs the batch with them: NAMES_ENRICHED_FILE).
-// - §4.4 no «·» beside Arabic-Indic digits in an Arabic context of the card: the card's star («هود ✦ ٥٧»).
+//   «فتاوى نور على الدرب» and the fatwa's link with its title (the batch with them: data/names-enriched.json, names-stub.ts).
+// - §4.4 no «·» beside Arabic-Indic digits in an Arabic context of the card: the card's drawn star («هود ✦ ٥٧»), and in a
+//   line of text the comma (arabic-marks.ts).
 // - §4.5 the volume and page in Arabic-Indic digits in the Arabic interface («ج١، ص٢١٩–٢٢٠»), Western elsewhere.
 // - §4.6 the header's Hijri date takes the user's offset (Settings → the calendar, muslim.hijri.offset.v1) and the global one.
 // - §4.7 outside Arabic: the quotes in Arabic under «the text is in Arabic» in the reader's language, never translated;
 //   «أثره في قلبك» in Arabic under «the explanation is available in Arabic».
 //   VITE_API_PROXY=https://i-muslim-v11.… npx vite --port 8853 &
-//   NAMES_ENRICHED_FILE=…/names-enriched.json BASE_URL=http://localhost:8853 npx playwright test v2-0072-names-add23 --project=mobile
+//   BASE_URL=http://localhost:8853 npx playwright test v2-0072-names-add23 --project=mobile
 test.use({ serviceWorkers: 'block' })
 const SHOTS = process.env.SHOTS_DIR ?? path.resolve(import.meta.dirname, '../../out/shots/0072-names-add23')
 const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }
@@ -60,7 +61,6 @@ async function shoot(page: Page, card: Locator, name: string) {
 }
 
 test('§1 الشافي: Ibn Baz’s two sentences last of the scholars’ quotes in «معنى الاسم», with the fatwa’s link with its title', async ({ page }) => {
-  test.skip(((ENRICHED?.['4'] as { meaning?: unknown[] } | undefined)?.meaning?.length ?? 0) < 4, 'the batch with Ibn Baz (NAMES_ENRICHED_FILE)')
   const card = await namePage(page, 4)
   // The scholars' quotes the server sends on the meaning (the enriched batch): since add-on 0072-add157 §1.2 the card's
   // rewritten readings follow them in «معنى الاسم» as its last parts (`[data-part^="quoted-"]`, their own quotes), so
@@ -95,7 +95,7 @@ test('add157 §2 الشافي: the ruling on seeking treatment, each view as its
     'تركه أفضل — آخرون من أهل العلم، كما حكاه ابن باز',
   ])
   await expect(views.nth(0).locator('a')).toHaveAttribute('href', IBN_BAZ)
-  await expect(views.nth(0).locator('.nc-src > span')).toHaveText('فتاوى ابن باز ✦ الفتوى ٨١٠٤ ✦ حكم التداوي من الأمراض')
+  await expect(views.nth(0).locator('.nc-src > span')).toHaveText('فتاوى ابن باز · الفتوى ٨١٠٤، حكم التداوي من الأمراض')
   await expect(views.nth(1).locator('a')).toHaveAttribute('href', /^https:\/\/binothaimeen\.net\/ar\/voice_library\/lessonDetails\/.+\/b68e6c55-7e7b-45b4-b2b2-c32f6e1f0884$/)
   await expect(views.nth(1).locator('.nc-view-quote')).toContainText('وما تساوى فيه الأمران فتركه أفضل')
   await expect(box.locator('a[href="https://www.alifta.gov.sa"]')).toHaveText('الرئاسة العامة للبحوث العلمية والإفتاء')
@@ -119,13 +119,14 @@ test('§4.4–4.5 Arabic: no «·» beside an Arabic-Indic digit anywhere in the
   }
   const c4 = await namePage(page, 4)
   await expect(c4.locator('[data-sec="meaning"] [data-part="quote"]').nth(1).locator('.nc-src')).toContainText(/ج١، ص٢١٩⁠–⁠٢٢٠/)
-  // The hadith's source line beside its number: the star; on each of the card's hadiths (the evidence and the dua, and
-  // since add-on 0072-add157 §1.2 the same two cited in «قراءة أعمق»)
+  // The hadith's source line, «موسوعة الأحاديث النبوية المترجمة · الحديث ٤٣١»: «·» between two words, no star in a line (the
+  // council of 24 December 2026, second list, item 3); on each of the card's hadiths (the evidence and the dua, and since
+  // add-on 0072-add157 §1.2 the same two cited in «قراءة أعمق»)
   const hs = c4.locator('[data-part="hadith"] .tool-source')
   expect(await hs.count()).toBeGreaterThan(0)
   for (const h of await hs.all()) {
-    await expect(h).toContainText('✦')
-    await expect(h).not.toContainText('·')
+    await expect(h).toContainText(' · ')
+    await expect(h).not.toContainText('✦')
   }
 })
 

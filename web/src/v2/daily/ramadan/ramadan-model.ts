@@ -6,6 +6,7 @@
 // no card. Pure functions: worker/test/ramadan-0072.test.ts.
 import { hijriParts } from '../../../daily/hijri'
 import { dayTimes, ymdIn, type LatLng, type PrayerOptions, type Ymd } from '../../../daily/prayer'
+import { NO_EIDS, ramadanMayGoOn, type Eids } from '../../../occasions/eid-rule'
 import { governingDay, type DayTimes, type SwitchAt } from '../../../occasions/engine'
 
 const DAY = 86_400_000
@@ -14,7 +15,8 @@ export const LIVE_MAX_MS = 8 * 3600_000
 
 export type Hijri = { day: number; month: number; year: number }
 /** 'off': in the month's days by the date, but the occasions engine does not show Ramadan (the server's kill switch,
- *  or the switch still waiting for the reading to end): no day, no countdown, no home card. */
+ *  or the switch still waiting for the reading to end): no day, no countdown, no home card. The same while nobody has said
+ *  whether a day is Ramadan's thirtieth or the Eid (ramadanShownState). */
 export type Phase = 'before' | 'shaban' | 'ramadan' | 'off'
 
 /** A civil day `n` days after `d`. */
@@ -79,16 +81,25 @@ export function ramadanState(today: Ymd, offset = 0): RamadanState | null {
  *  (occasions/engine.ts), whose «ramadan» is `shown` (on, and applied when it interrupts nothing). Its days run from
  *  switch to switch: with `switchAt` Maghrib (ينتظر المراجع الشرعي, relay/w1/topics/occasions.md §5) the eve's night is
  *  already day 1, and the last day ends at its Maghrib. Not shown yet on the eve: the day as it was (Sha'ban's
- *  countdown); still shown after the last Maghrib (a reading open): the last day as it was; shown off by the server: 'off'. */
-export function ramadanShownState(now: Date, timeZone: string, offset: number, shown: boolean, times: DayTimes | null, switchAt: SwitchAt = 'maghrib'): RamadanState | null {
-  const civil = ramadanState(ymdIn(now, timeZone), offset)
-  const gov = ramadanState(governingDay(now, timeZone, switchAt, times), offset)
+ *  countdown); still shown after the last Maghrib (a reading open): the last day as it was; shown off by the server: 'off'.
+ *  From the Maghrib of the calendar's twenty-ninth, with no Eid announced (`eids`, occasions/eid-rule.ts): 'off' too. The last
+ *  iftar is not said to be the last by a calculation: no countdown to the next Ramadan, and none to an iftar nobody may be
+ *  fasting for, until the Eid or the month's thirty is announced. */
+export function ramadanShownState(now: Date, timeZone: string, offset: number, shown: boolean, times: DayTimes | null, switchAt: SwitchAt = 'maghrib', eids: Eids = NO_EIDS): RamadanState | null {
+  const today = ymdIn(now, timeZone)
+  const day = governingDay(now, timeZone, switchAt, times)
+  const civil = ramadanState(today, offset)
+  const gov = ramadanState(day, offset)
   if (!civil || !gov) return civil ?? gov
   const inGov = gov.phase === 'ramadan'
   const inCivil = civil.phase === 'ramadan'
+  if (shown && (inGov || inCivil)) return inGov ? gov : civil
+  for (const d of [day, today]) {
+    const h = ramadanMayGoOn(d, offset, eids) && hijriOf(d, offset)
+    const last = h && ramadanState(addDays(d, -h.day), offset)
+    if (last && last.phase === 'ramadan') return { ...last, today, phase: 'off', dayN: undefined }
+  }
   // Outside the month by both: exactly as before the engine (Sha'ban's countdown by the civil day).
-  if (!inGov && !inCivil) return civil
-  if (shown) return inGov ? gov : civil
   if (!inCivil) return civil
   if (!inGov) return gov
   return { ...gov, phase: 'off', dayN: undefined }
@@ -143,6 +154,14 @@ export function countdownAt(at: LatLng & { timeZone: string }, now: Date, days: 
   // After today's Maghrib (on the eve of the first day too): tomorrow's suhoor ends at its Fajr.
   if (inMonth(tomorrow) && now >= dayTimes(at, today, opts).maghrib) return { kind: 'suhoor', at: dayTimes(at, tomorrow, { ...opts, ramadan: true }).fajr }
   return null
+}
+
+/** The span a countdown runs over: the day's fast (its Fajr to its Maghrib), or the night before a suhoor's end (the
+ *  evening's Maghrib to that Fajr). */
+export function countdownSpan(at: LatLng & { timeZone: string }, c: Countdown, opts: PrayerOptions): { from: Date; to: Date } {
+  const day = ymdIn(c.at, at.timeZone)
+  const from = c.kind === 'iftar' ? dayTimes(at, day, { ...opts, ramadan: true }).fajr : dayTimes(at, addDays(day, -1), { ...opts, ramadan: true }).maghrib
+  return { from, to: c.at }
 }
 
 /** Whether a countdown can go on the Lock Screen now: Apple keeps a Live Activity for eight hours at most. */

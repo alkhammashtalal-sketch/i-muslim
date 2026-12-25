@@ -10,7 +10,7 @@ import { expandCard } from './helpers/yourday-open'
 // - The sections in order, present-only: الدليل، معنى الاسم عند العلماء، من أقوال السلف في الاسم، أثره في قلبك، ادعُ الله
 //   به، تفسير الآية (folded). The two new sections come from the server (§2, another branch): here they are the
 //   placeholders of e2e/names-stub.ts (their words say so), and without them the sections are absent.
-// - On the home: the header, the evidence, the first meaning quote and one saying, then «أكمل القراءة» opens the rest in
+// - On the home: the header, the evidence, the first meaning quote and one saying, then «اقرأ المزيد» opens the rest in
 //   place, no navigation. The footer: «شارك» (/today/name/<n>/share), previous and next, «كل الأسماء», the book.
 // - Night (Isha to Fajr in Riyadh): the night painting. Outside Arabic: add-on 0071-add5 §2.3.
 // - AA contrast for every text in the card, nothing sideways at 320 with 135% text, motion ≤ 200 ms and none with reduced
@@ -28,8 +28,8 @@ const at = (n: number, hhmm = '10:00') => new Date(Date.parse(`2026-10-22T${hhmm
 const ORDER = ['evidence', 'meaning', 'salaf', 'heart', 'dua', 'tafsir']
 // الحفيظ (entry 2) has no dua that names it (add-on 0072-add79 §2): its card has no «ادعُ الله به».
 const ORDER_2 = ORDER.filter((k) => k !== 'dua')
-/** The shots on «الوكيل» (25 October's batch, 26 October's name) when the reviewed batch is given, else «الحفيظ». */
-const SHOT_N = ENRICHED?.['5'] ? 5 : 2
+/** The shots on «الوكيل», of the reviewed batch. */
+const SHOT_N = 5
 const DEVICES = { promax: { width: 440, height: 956 }, se: { width: 375, height: 667 } } as const
 
 async function setup(page: Page, o: { n: number; time?: string; enriched?: boolean; heart?: boolean; place?: boolean } = { n: 2 }) {
@@ -119,7 +119,8 @@ async function noSideways(root: Locator, width: number) {
 }
 
 /** Every text in the card against its ground, WCAG AA (4.5:1; 3:1 for 18.66 px bold or 24 px and up). The ground is the
- *  nearest painted background; the name's is the shamsa's disc, its darkest pixel in the picture. */
+ *  nearest painted background; the name's is the shamsa's disc, its darkest pixel in the picture; an ayah's number's is the
+ *  heart of its own medallion, drawn in svg, which keeps its light by night (add-on 0072-add283, names/time-light.css). */
 async function contrast(card: Locator) {
   return card.evaluate(async (root) => {
     const lum = ([r, g, b]: number[]) => {
@@ -166,6 +167,15 @@ async function contrast(card: Locator) {
       }
       return layers.reduceRight((under, top) => over(top, under), [255, 255, 255])
     }
+    // The medallion's heart as this marker draws it (Ornaments.tsx Mkp: a <use> of #mkp, which reads its colours from here).
+    const heart = (mkp: Element): number[] => {
+      const c = document.createElementNS('http://www.w3.org/2000/svg', 'circle')
+      c.setAttribute('class', 'o-paper-heart')
+      mkp.querySelector('svg')!.append(c)
+      const fill = rgba(getComputedStyle(c).fill)
+      c.remove()
+      return fill
+    }
     const bad: string[] = []
     let n = 0
     for (const el of [root, ...root.querySelectorAll('*')]) {
@@ -174,7 +184,8 @@ async function contrast(card: Locator) {
       const cs = getComputedStyle(el)
       if (cs.visibility === 'hidden' || cs.display === 'none' || (el as HTMLElement).offsetParent === null) continue
       const fg = rgba(cs.color)
-      const bg = el.closest('.nc-name') ? disc : ground(el)
+      const mkp = el.closest('.mkp')
+      const bg = el.closest('.nc-name') ? disc : mkp ? heart(mkp) : ground(el)
       const r = ratio(over(fg, bg), bg)
       const size = parseFloat(cs.fontSize)
       const large = size >= 24 || (size >= 18.66 && Number(cs.fontWeight) >= 700)
@@ -186,7 +197,7 @@ async function contrast(card: Locator) {
 }
 
 test.describe('the home: the card opens in place', () => {
-  test('ar: header, evidence, the first meaning, one saying, then «أكمل القراءة» shows the rest here', async ({ page, request }) => {
+  test('ar: header, evidence, the first meaning, one saying, then «اقرأ المزيد» shows the rest here', async ({ page, request }) => {
     const card = await home(page, 'ar', { n: 2 })
     // The header: the name in the shamsa, the line under it.
     await expect(card.locator('h2.nc-name')).toHaveText('الحفيظ')
@@ -217,7 +228,7 @@ test.describe('the home: the card opens in place', () => {
     await expect(card.locator('[data-listen-slot="name"]')).toBeAttached()
     await expect(card.locator('[data-listen-slot="evidence"]')).toHaveAttribute('data-id', 'quran:11:57')
     const more = card.getByTestId('name-more')
-    await expect(more).toHaveText('أكمل القراءة')
+    await expect(more).toHaveText('اقرأ المزيد')
     await expect(more).toHaveAttribute('aria-expanded', 'false')
     await expect(more).toBeEnabled()
     await shoot(page, card, 'check-home-closed-ar-390.png')
@@ -295,9 +306,8 @@ test.describe('the home: the card opens in place', () => {
   })
 })
 
-test('the content branch’s reviewed batch (الوكيل): three meanings, the saying with how it is carried, the context line, «أثره في قلبك»', async ({ page }) => {
-  test.skip(!ENRICHED?.['5'], 'NAMES_ENRICHED_FILE: data/names-enriched.json of the content branch')
-  const e = ENRICHED!['5'] as { meaning: { text: string; by: string; context?: string }[]; salaf: { text: string; via?: string }[]; heart: string }
+test('the reviewed batch (الوكيل): three meanings, the saying with how it is carried, the context line, «أثره في قلبك»', async ({ page }) => {
+  const e = ENRICHED['5'] as { meaning: { text: string; by: string; context?: string }[]; salaf: { text: string; via?: string }[]; heart: string }
   const card = await namePage(page, 'ar', { n: 5 })
   expect(await sections(card)).toEqual(ORDER)
   await expect(card.locator('[data-sec="meaning"] .nc-quote-text')).toHaveText(e.meaning.map((q) => q.text))
@@ -314,7 +324,6 @@ test('the content branch’s reviewed batch (الوكيل): three meanings, the 
   await expect(rd).not.toContainText('قراءة ميسرة:')
   await shoot(page, card, 'check-page-ar-batch1-5.png')
   // A prophet's words in the ayah (الشافي: «وإذا مرضت فهو يشفين»): the context line against the scholar's words.
-  test.skip(!ENRICHED?.['4'], 'no entry 4')
   const c4 = await namePage(page, 'ar', { n: 4 })
   const q4 = c4.locator('[data-sec="meaning"] .nc-quote').first()
   await expect(q4.locator('.nc-quote-box > .nc-context + .nc-quote-text')).toBeVisible()
@@ -440,7 +449,7 @@ test('motion: the chevron’s turn within 200 ms, none with reduced motion; labe
 })
 
 // The screenshots for the review (add-on 0072-add11 §4): home closed and open, the page; day and night; 16 Pro Max and
-// SE; Arabic and English. The meaning and Salaf sections show the placeholders (their words say so).
+// SE; Arabic and English.
 for (const [dev, size] of Object.entries(DEVICES)) {
   for (const lang of ['ar', 'en']) {
     for (const [look, time] of [

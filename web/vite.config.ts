@@ -25,14 +25,27 @@ function rootsSources(file: string): string[] {
   const sources = (JSON.parse(fs.readFileSync(file, 'utf8')) as { sources?: unknown }).sources
   return Array.isArray(sources) ? sources.filter((x): x is string => typeof x === 'string') : []
 }
+/** The grounds that lapis3x.webp and paper3x.webp replaced: in the repository, in no build. */
+const OLD_GROUNDS = ['art/sky-lapis.png', 'art/paper.png']
+const GROUNDS = ['art/lapis3x.webp', 'art/paper3x.webp']
+/** The art kit's four pictures as the build names them (web/src/v2/ornament/art, 356 KB): in a build with VITE_ART_KIT=on
+ *  alone, where the pages that show them open offline too. */
+const ART_KIT = ['assets/headpiece-*.webp', 'assets/divider-*.webp', 'assets/corner-*.webp', 'assets/ring-*.webp']
 const LESSON_CHUNK = /[\\/]src[\\/]lessons[\\/](?:[a-z]+[\\/]|lesson-host|chrome)|[\\/]node_modules[\\/]three[\\/]/
 /** The modules of the player's chunk and the daily lists' chunk as the build made them before the share cards' drawing
  *  code left the first screen (docs/PERFORMANCE.md, «Measurements»). */
 const LISTEN_CHUNK =
   /[\\/]src[\\/](?:components[\\/](?:Ornaments|Sheet)\.tsx|config[\\/](?:reciter-names|voice-guard|voice-mode)\.json|listen[\\/]|quran[\\/](?:AyahEnd\.tsx|Listen\.tsx|(?:download|qf|recitation|word)-strings\.ts|recitation\.ts)|trust[\\/]sacred\.ts|v2[\\/]reading[\\/](?:Downloads|NowPlaying|ReciterAvatar|RepeatSheet)\.tsx|v2[\\/]reading[\\/](?:display-strings|player-strings|repeat|store|strings)\.ts|v2[\\/]reading[\\/](?:icons|ui)\.tsx|v2[\\/]reading[\\/]photos[\\/]|voice[\\/](?:session|speaker)\.ts)/
 const DAILY_CHUNK = /[\\/]data[\\/](?:daily-ayat|salaf-daily)\.json$|[\\/]src[\\/](?:v2[\\/]daily[\\/]names[\\/]strings-name-day|v2[\\/]daily[\\/]salaf[\\/]salaf-model|v2[\\/]home[\\/]daily-ayah)\.ts$/
+/** The file that gives a screen its drawing in the reader's style, «حبر» or «مزخرف». */
+const IN_STYLE = /[\\/]src[\\/]v2[\\/]in-style\.tsx$/
 // The FormatJS polyfill and its four languages' data (web/src/i18n/intl-polyfill.ts, add-on 0072-add159): named intl-*.
 const INTL_CHUNK = /[\\/]node_modules[\\/]@formatjs[\\/]|[\\/]src[\\/]i18n[\\/]intl-(?:polyfill-load|hijri-cldr)\./
+/** One language's data: a JSON file named by its code (web/src/i18n/packs/fa.json, data/names-i18n/tr.json, …), named lang-* in
+ *  the build. Arabic's own stay with the interface. */
+const LANG_FILE = /[\\/](?!ar\.)[a-z]{2,3}\.json$/
+/** The heaviest picture of a page that the web's first visit downloads by itself; a heavier one is kept once seen. */
+const PRECACHE_PICTURE_MAX = 60 * 1024
 
 // https://vite.dev/config/
 export default defineConfig(({ mode }) => {
@@ -58,6 +71,14 @@ export default defineConfig(({ mode }) => {
     configResolved(c) {
       outDir = path.resolve(c.root, c.build.outDir)
     },
+  }
+
+  // src/v2/in-style.tsx (a screen in the reader's style, «حبر» or «مزخرف») does nothing by being read: said to the bundler,
+  // so a build without VITE_THEME_INK, where no screen uses it, keeps no edge from a screen's file to the file it stands in
+  // (the month asked for the adhkar's 115 KB when it opened).
+  const inStylePure: Plugin = {
+    name: 'muslim-in-style-pure',
+    transform: { filter: { id: IN_STYLE }, handler: () => ({ moduleSideEffects: false }) },
   }
 
   // The native build's entry (add-on 0072-add25): src/main-native.tsx loads the device's storage, then main.tsx.
@@ -114,6 +135,17 @@ export default defineConfig(({ mode }) => {
     apply: 'build',
     closeBundle() {
       fs.rmSync(path.resolve(outDir, 'qcf'), { recursive: true, force: true })
+    },
+  }
+
+  // The two old grounds (all-pages-1224 §2, 24 Dec 2026): lapis3x.webp and paper3x.webp took their place at 3 px a point.
+  // The pictures stay in the repository (the widgets' own files are checked against them, worker/test/
+  // names-card-0072.test.ts; the site copies them) and leave every build.
+  const noOldGrounds: Plugin = {
+    name: 'muslim-no-old-grounds',
+    apply: 'build',
+    closeBundle() {
+      for (const f of OLD_GROUNDS) fs.rmSync(path.resolve(outDir, f), { force: true })
     },
   }
 
@@ -249,6 +281,10 @@ export default defineConfig(({ mode }) => {
               // modules named (no dependencies pulled in), and only those read at start: nothing else loads for it.
               { name: 'Listen', test: LISTEN_CHUNK, tags: ['$initial'], priority: 50, includeDependenciesRecursively: false },
               { name: 'salaf-model', test: DAILY_CHUNK, tags: ['$initial'], priority: 50, includeDependenciesRecursively: false },
+              // «حبر»: the file that chooses a screen's drawing (src/v2/in-style.tsx), read by every screen that has two, in
+              // a file of its own: the bundler stood it in the adhkar's words (Words.tsx, 116 KB), and the month, which
+              // reads nothing else there, asked for them all. In a build without VITE_THEME_INK no screen reads it.
+              { name: 'in-style', test: IN_STYLE, priority: 60, includeDependenciesRecursively: false },
             ],
           },
           chunkFileNames: (chunk: { name: string; moduleIds: readonly string[] }) =>
@@ -256,7 +292,9 @@ export default defineConfig(({ mode }) => {
               ? 'assets/lesson-[name]-[hash].js'
               : !chunk.name.startsWith('intl-') && chunk.moduleIds.some((m) => INTL_CHUNK.test(m))
                 ? 'assets/intl-[name]-[hash].js'
-                : 'assets/[name]-[hash].js',
+                : chunk.moduleIds.length > 0 && chunk.moduleIds.every((m) => LANG_FILE.test(m))
+                  ? 'assets/lang-[name]-[hash].js'
+                  : 'assets/[name]-[hash].js',
         },
       },
     },
@@ -272,8 +310,10 @@ export default defineConfig(({ mode }) => {
       outDirOf,
       // the premium switches' own strings only in a build with the switch on (flag-packs.ts)
       flagPacks({ ...process.env, ...env }),
+      inStylePure,
       react(),
       noPageFonts,
+      noOldGrounds,
       native && undrawnArt,
       native && woff2Only,
       native && nativeEntry,
@@ -298,8 +338,9 @@ export default defineConfig(({ mode }) => {
               // Interface and self-hosted fonts work offline, the reciters' two photos too (jpg, 36 KB; reply 0047 §1).
               // /api/ask is a POST and is never cached.
               // The ready looks' grounds (builder/Thumbs.tsx, Talal 16 Dec §1, about 110 KB): the previews hold offline too.
-              // Only these: every webp of the app would add megabytes to the first visit.
-              globPatterns: ['**/*.{js,css,html,woff2,png,jpg,svg,webmanifest}', 'looks/*.webp'],
+              // Only these, and the art kit's four with its switch on: every webp of the app would add megabytes to the
+              // first visit.
+              globPatterns: ['**/*.{js,css,html,woff2,png,jpg,svg,webmanifest}', 'looks/*.webp'].concat(env.VITE_ART_KIT === 'on' ? ART_KIT : []),
               // The main chunk of 1.2 («سماء», the reader and the cards together) is 2.24 MB, over Workbox's 2 MiB default,
               // which fails the web build; it must stay precached, or the app would not open offline (add-on 0072-add148).
               maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,
@@ -310,7 +351,10 @@ export default defineConfig(({ mode }) => {
               // Quran Foundation's QCF V2 page fonts (add-on 0072-add71 §2, about 94 MB): each page's font when «صفحة» shows it.
               // The Intl polyfill's chunks (intl-*, about 1.6 MB for the four languages): only where the engine lacks the
               // chosen language, so no other reader downloads them (add-on 0072-add159).
-              globIgnores: ['**/qcf/**', '**/mushaf/**', '**/app-icons/*.png', '**/icons/icon-1024.png', '**/icons/icon-512.png', '**/icons/icon-maskable-512.png', '**/assets/lesson-*', '**/assets/intl-*', '**/art/medallion.png', '**/assets/SkyTop-*', '**/assets/SkyViewer-*', '**/assets/riyad-book-*'],
+              // The languages' own files (lang-*, 421 files, 22 MB) and the pages' heavy pictures (20, 8 MB): the first visit had
+              // grown from 13.4 MB (1.3) to 42.3 with them; each is kept once read or seen («langs» and «pictures» below).
+              globIgnores: ['**/qcf/**', '**/mushaf/**', '**/app-icons/*.png', '**/icons/icon-1024.png', '**/icons/icon-512.png', '**/icons/icon-maskable-512.png', '**/assets/lesson-*', '**/assets/intl-*', '**/assets/lang-*', '**/art/medallion.png', '**/assets/SkyTop-*', '**/assets/SkyViewer-*', '**/assets/riyad-book-*', ...OLD_GROUNDS],
+              manifestTransforms: [(entries) => ({ manifest: entries.filter((e) => !(/^\/?assets\/.+\.(?:png|jpe?g|webp)$/.test(e.url) && e.size > PRECACHE_PICTURE_MAX)) })],
               navigateFallbackDenylist: [/^\/api\//],
               // Prayer bells and the portion reminder (reply 0032 part E): the push and notification-click handlers.
               importScripts: ['push-sw.js'],
@@ -426,6 +470,29 @@ export default defineConfig(({ mode }) => {
                   options: { cacheName: 'intl-polyfill', expiration: { maxEntries: 20 }, cacheableResponse: { statuses: [200] } },
                 },
                 {
+                  // A language's files read once (lang-* above; main.tsx reads the first visit's again) stand offline.
+                  urlPattern: ({ url }) => /^\/assets\/lang-[^/]+\.js$/.test(url.pathname),
+                  handler: 'CacheFirst',
+                  options: {
+                    cacheName: 'langs',
+                    expiration: { maxEntries: 60 },
+                    cacheableResponse: { statuses: [200] },
+                    // a file gone with an old release is answered with the app's page, which must not stay
+                    plugins: [{ cacheWillUpdate: async ({ response }) => (response && /javascript/.test(response.headers.get('content-type') ?? '') ? response : null) }],
+                  },
+                },
+                {
+                  // The pages' pictures and the occasions' ornaments, kept once seen: the first visit leaves the heavy ones out.
+                  urlPattern: ({ url }) => /^\/assets\/[^/]+\.(?:webp|png|jpe?g)$/.test(url.pathname),
+                  handler: 'CacheFirst',
+                  options: {
+                    cacheName: 'pictures',
+                    expiration: { maxEntries: 80 },
+                    cacheableResponse: { statuses: [200] },
+                    plugins: [{ cacheWillUpdate: async ({ response }) => (response && /^image\//.test(response.headers.get('content-type') ?? '') ? response : null) }],
+                  },
+                },
+                {
                   // A lesson opened once (its chunks, named lesson-* above) opens again offline.
                   urlPattern: ({ url }) => /^\/assets\/lesson-[^/]+\.(js|css)$/.test(url.pathname),
                   handler: 'CacheFirst',
@@ -443,7 +510,8 @@ export default defineConfig(({ mode }) => {
                 },
               ],
             },
-            includeAssets: ['icons/icon-192.png', 'icons/apple-touch-icon.png'],
+            // The two grounds under the home and most pages (92 KB, in place of 640 KB of png) hold offline too.
+            includeAssets: ['icons/icon-192.png', 'icons/apple-touch-icon.png', ...GROUNDS],
             includeManifestIcons: false,
             manifest: manifest as Partial<ManifestOptions>,
           }),

@@ -2,6 +2,9 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { installPrints, routeCdn, routeSync } from './helpers/packages'
+import { closeSheet, openOptions, openRow } from './helpers/reader-options'
+// The options of the text reader are the rows of «…» since its new screen (approved by Talal 24 December, reader-1224):
+// what was pressed before the first ayah is opened from there; what each sheet holds is checked as before.
 
 // The new reader (add-ons 0072-add129, 0072-add130 §1, 0072-add132). Runs on the vite dev server with the API proxied
 // to next (its QF pages on), with the page fonts and the Complex's materials fetched by scripts/qf/mushaf-assets.mjs
@@ -279,7 +282,7 @@ test('memorisation: words hidden in place, a tap reveals one, a line or an ayah;
 test('search by word in the Complex\'s text: everyday spelling finds the Uthmani word; a result opens its page with it lit', async ({ page }) => {
   await page.goto('/quran/search')
   await page.getByTestId('quran-search').fill('الكتاب')
-  await expect(page.getByTestId('search-count')).toContainText('موضعًا')
+  await expect(page.getByTestId('search-count')).toContainText('المواضع')
   await expect(page.locator('.ms-result mark').first()).toBeVisible()
   if (SHOTS) await page.screenshot({ path: `${SHOTS}/search-word-ar-${page.viewportSize()!.width}.png` })
   await page.getByRole('radio', { name: 'الجذر' }).click()
@@ -322,7 +325,7 @@ test('a page font whose bytes are not that page\'s (another page\'s font): the C
   // The next opening finds the print incomplete: the text view, and «المصاحف» offers to finish it.
   await page.goto('/quran/page/78')
   await expect(page.getByTestId('mushaf-reader')).toHaveCount(0)
-  await page.getByTestId('open-masahif').click()
+  await openRow(page, 'masahif')
   await expect(page.getByTestId('pkg-v4')).toHaveAttribute('data-status', 'partial')
   await expect(page.getByTestId('resume-v4')).toBeVisible()
 })
@@ -355,9 +358,10 @@ test('«المعلّم» while al-Husary\'s Muallim is not listed (his timings n
 test('transliteration under the ayah in «آية آية», from Quran Foundation as it comes, off by default', async ({ page }) => {
   await prefs(page, { mode: 'ayah' })
   await page.goto('/quran/1')
-  await expect(page.getByTestId('translit-toggle')).toBeVisible({ timeout: 30_000 })
+  await expect(page.locator('#a-1')).toBeVisible({ timeout: 30_000 })
   await expect(page.getByTestId('translit')).toHaveCount(0)
-  await page.getByTestId('translit-toggle').check()
+  await (await openOptions(page)).getByTestId('translit-toggle').check()
+  await closeSheet(page)
   await expect(page.getByTestId('translit')).toHaveCount(7, { timeout: 30_000 })
   await expect(page.getByTestId('translit').first()).toHaveText(/^Bismi/)
   if (SHOTS) await page.screenshot({ path: `${SHOTS}/translit-on-ar-${page.viewportSize()!.width}.png` })

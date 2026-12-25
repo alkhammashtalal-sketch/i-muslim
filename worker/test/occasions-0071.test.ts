@@ -105,7 +105,10 @@ describe('nextOccasion: today’s, else the next to begin (Umm al-Qura on the de
       seen.add(r.occasion.key)
     }
     expect(max).toBeLessThanOrEqual(31)
-    expect([...seen].sort()).toEqual(OCCASIONS.map((o) => o.key).sort())
+    // the Adha comes the day after Arafah, so the line would only ever say it «tomorrow» or «today»: the server's word
+    // alone (occasions/eid-rule.ts), and then it does
+    expect([...seen].sort()).toEqual(OCCASIONS.map((o) => o.key).filter((k) => k !== 'eid_adha').sort())
+    expect(nextOccasion(at(2027, 5, 16), H, 400, { fitr: null, adha: { y: 2027, m: 5, d: 16 } })).toMatchObject({ days: 0, occasion: { key: 'eid_adha' } })
   })
 
   it('the offsets move it as they move the calendar: a day later by Umm al-Qura is a day nearer', () => {

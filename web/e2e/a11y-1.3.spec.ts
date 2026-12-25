@@ -12,6 +12,9 @@ import kaaba from './fixtures/answer-kaaba.json' with { type: 'json' }
 import { noTip } from './helpers/no-tip'
 import { pastWelcome } from './past-welcome'
 import { workerRoutes } from './helpers/worker-data'
+import { openRow } from './helpers/reader-options'
+// The options of the text reader are the rows of «…» since its new screen (approved by Talal 24 December, reader-1224):
+// what was pressed before the first ayah is opened from there; what each sheet holds is checked as before.
 
 test.skip(/workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never a deployed link')
 test.use({ serviceWorkers: 'block' })
@@ -20,6 +23,8 @@ test.use({ serviceWorkers: 'block' })
 test.beforeEach(({ page }) => workerRoutes(page))
 
 const REPORT = process.env.A11Y_REPORT ?? ''
+/** The King Fahd Complex's words, each a button that opens the word's sheet: built before a build, never in git. */
+const HAVE_WORDS = fs.existsSync(path.resolve(import.meta.dirname, '../public/uthmani/hafs.json'))
 const ONLY = process.env.A11Y_ONLY ? new Set(process.env.A11Y_ONLY.split(',')) : null
 const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }
 const MANIFEST = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../public/sounds/manifest.json'), 'utf8'))
@@ -66,7 +71,7 @@ const SCREENS: Screen[] = [
       await p.getByTestId('word-sheet').waitFor({ timeout: 15000 })
     },
   },
-  { name: 'masahif', url: '/quran/2', ready: '.ayah-num', open: async (p) => (await p.getByTestId('open-masahif').click(), await sheet(p)) },
+  { name: 'masahif', url: '/quran/2', ready: '.ayah-num', open: async (p) => (await openRow(p, 'masahif'), await sheet(p)) },
   { name: 'mushaf-page', url: '/quran/page/50' },
   { name: 'reciters', url: '/quran/reciters' },
   { name: 'search', url: '/quran/search' },
@@ -228,6 +233,7 @@ for (const lang of LANGS)
   for (const s of SCREENS) {
     if (ONLY && !ONLY.has(s.name)) continue
     test(`${lang} ${s.name}: no serious or critical axe violation (390 px)`, async ({ page }) => {
+      test.skip(!HAVE_WORDS && s.name === 'word-sheet', 'the Complex\'s words (public/uthmani, built from files outside git) are not here: this sheet is checked on the Mac')
       test.setTimeout(90_000)
       await load(page, s, lang)
       // A sheet is checked alone: the page under it is inert while it is open.

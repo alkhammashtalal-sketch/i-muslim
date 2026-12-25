@@ -89,6 +89,7 @@
    "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT/versionLabel",
    "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF/hadithNo",
    "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF/title",
+   "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT/tabMawaqif",
    "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN/cardLabel",
    "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN/title",
    "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN/yearTitle",
@@ -779,6 +780,14 @@
  "web/src/native/share-text.ts#PLAY_STORE_NAME": {
   "": "Play Store"
  },
+ "web/src/quran/read/strings.ts#READ": {
+  "fromAyah": "Ab Vers {n}",
+  "repeatAyat": "Verse wiederholen",
+  "downloadSura": "Die Sure herunterladen",
+  "downloadSub": "Zum Hören ohne Internet",
+  "fromStart": "Vom Anfang der Sure",
+  "about": "Über diese Ausgabe und die Rezitation"
+ },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "Anhören",
   "listenAyah": "Den Vers anhören",
@@ -1176,6 +1185,7 @@
   "dayLabel": "{hijri}, {greg}",
   "fastingLegend": "Tage, an denen Fasten empfohlen ist",
   "courtLine": "Nach dem Umm-al-Qura-Kalender; für Ramadan und die beiden Feste zählt die Bekanntgabe des Obersten Gerichts.",
+  "countryLine": "Nach dem Umm-al-Qura-Kalender; für Ramadan und die beiden Feste zählt die Bekanntgabe Ihres Landes.",
   "adjustDate": "Datum anpassen ±",
   "offsetTitle": "Das Hidschra-Datum anpassen",
   "offsetNow": "Ihre Anpassung: {n} Tage",
@@ -1687,7 +1697,7 @@
   "askThis": "Fragen: {q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "Teilen Sie Wissen",
+  "make": "Als Karte teilen",
   "sheetTitle": "Teilen Sie Wissen",
   "sheetSub": "Verbreiten Sie es",
   "sections": "Abschnitte",
@@ -2011,9 +2021,11 @@
   "untilRamadan": "Ramadan beginnt in {d}",
   "firstDay": "Sein erster Tag: {date}",
   "dayOf": "Tag {n} des Ramadan",
+  "nightOf": "Nacht {n} des Ramadan",
   "leftIftar": "Zeit bis zum Iftar",
   "leftFajr": "Zeit bis zum Fadschr-Adhan",
   "fastToday": "Heutiges Fasten: {d}",
+  "fastTomorrow": "Morgiges Fasten: {d}",
   "tableTitle": "Die Zeiten des Monats",
   "colDay": "Tag",
   "colDate": "Datum",
@@ -2023,6 +2035,8 @@
   "tableNote": "Die Zeiten sind die eigene Berechnung der App für Ihren Ort, mit der Methode aus dem Bildschirm der Gebetszeiten.",
   "aboutSuhoor": "Zum Ende des Suhur",
   "arabicOnly": "Die Fatwa auf Arabisch, wie auf der Website des Scheichs.",
+  "fatwaRest": "Der Rest der Fatwa",
+  "sendTable": "Ramadan-Zeiten senden",
   "lockStart": "Countdown auf dem Sperrbildschirm zeigen",
   "lockEnd": "Countdown beenden",
   "lockOn": "Der Countdown ist jetzt auf dem Sperrbildschirm.",
@@ -3787,7 +3801,8 @@
   "alarmTitle": "Suhur",
   "alarmSub": "Fadschr-Adhan um {time}",
   "notifBody": "Der Fadschr-Adhan ist um {time}, in {d}.",
-  "snooze": "Schlummern"
+  "snooze": "Schlummern",
+  "doubt": "Ist das Fest verkündet, fasten Sie heute nicht; sonst vollenden Sie die dreißig."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "Bereit ab dem ersten Öffnen",
@@ -3891,8 +3906,8 @@
  "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
   "now": "Jetzt",
   "times": "Adhkar der Tageszeit",
-  "tabMawaqif": "Adhkar für Momente",
-  "tabDuas": "Adhkar und Bittgebete",
+  "tabMawaqif": "Adhkar",
+  "tabDuas": "Bittgebete",
   "groupDay": "Ihr Tag",
   "groupSky": "Reise und Himmel",
   "groupFasting": "Fasten",
@@ -3924,6 +3939,35 @@
   "allLooks": "Alle Designs",
   "buildSub": "Wählen Sie jeden Teil selbst",
   "preview": "Vorschau"
+ },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "Designstil",
+  "newBadge": "Neu",
+  "ornate": "Verziert",
+  "ornateSub": "Goldene Rahmen und Gemälde",
+  "ink": "Tinte",
+  "inkSub": "Ruhig, die Schrift im Mittelpunkt",
+  "appearanceTitle": "Erscheinungsbild",
+  "auto": "Automatisch mit Fadschr und Maghrib",
+  "autoSub": "Tag ab Fadschr, Nacht ab Maghrib",
+  "system": "Wie am Telefon eingestellt",
+  "day": "Immer Tag",
+  "night": "Immer Nacht",
+  "note": "Es wechselt nicht, während Sie lesen; es wechselt, wenn Sie die App öffnen oder zwischen Bildschirmen wechseln.",
+  "credit": "Der Stil Tinte setzt seine Überschriften und Lesetexte in Markazi Text, unter der SIL Open Font License.",
+  "licence": "Lizenztext",
+  "searchStyle": "Stil, Thema, Gestaltung, Aussehen",
+  "searchAppearance": "Erscheinungsbild, dunkel, hell, Nacht, Tag, Dunkelmodus",
+  "tapDone": "Tippen Sie auf „{done}“, wenn Sie ihn gesprochen haben."
+ },
+ "web/src/v2/occasions-art/strings.ts#OCC_ART": {
+  "look": "Festliches Aussehen",
+  "lookHint": "Im Ramadan und an den beiden Festen schmücken hängende Laternen oder Sterne die Startseite und die Ramadan-Seite; danach sehen sie wieder aus wie zuvor.",
+  "nextLine": "Nächstes Gebet: {p}, {when}",
+  "suhoorIftar": "Suhur und Iftar",
+  "allTimes": "Alle Zeiten",
+  "greetMeaning": "Möge Allah es von uns und von Ihnen annehmen",
+  "eidGuidance": "Seine Rechtleitung ﷺ am Fest"
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Ihre letzten Fragen",

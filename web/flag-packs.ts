@@ -35,8 +35,13 @@ export const FLAG_TABLES: Readonly<Record<string, readonly [env: string, on: str
   'web/src/native/my-calendar-strings.ts#MY_CALENDAR_TEXT': ['VITE_POLISH_CALENDAR', 'on'],
   'web/src/native/season-reminder-strings.ts#SEASON_REMINDER_TEXT': ['VITE_POLISH_CALENDAR', 'on'],
   'web/src/v2/polish/calendar/strings-calendar-premium.ts#CALENDAR_PREMIUM': ['VITE_POLISH_CALENDAR', 'on'],
+  // the occasions' look (islamic-art-1224.md): its switch, the home's line, the Ramadan page's two words
+  'web/src/v2/occasions-art/strings.ts#OCC_ART': ['VITE_OCC_LANTERNS', 'on'],
   // B21 «الإعدادات»: the search, its count and suggestions, the groups' and the cards' own words (SettingsPremium.tsx)
   'web/src/v2/polish/settings/strings-settings-premium.ts#SETTINGS_PREMIUM_TEXT': ['VITE_POLISH_SETTINGS', 'on'],
+  // «حبر»: «نمط التصميم», «المظهر» and Markazi Text's line on «المصادر والشكر» (read by theme/StyleSettings.tsx and
+  // theme/InkCredit.tsx, both loaded only under the switch)
+  'web/src/theme/strings-ink.ts#INK_TEXT': ['VITE_THEME_INK', 'on'],
 }
 
 const PACK_FILE = /\/src\/i18n\/packs\/[a-z]{2,3}\.json$/

@@ -4,12 +4,13 @@
 // du'a at the foot as on the board. Opened from the settings and from every «عن المصدر» sheet. Its first card opens
 // «عن الترجمات» (add-on 0072-add160 §ج5).
 import { useQfExtras } from '../../quran/qf-extras'
-import { useEffect, useState } from 'react'
+import { lazy, Suspense, useEffect, useState } from 'react'
 import type { Lang, SourcesStatus } from '../../../../shared/api'
 import { useI18n } from '../../i18n'
 import { fmt } from '../../quran/format'
 import { IconChevronEnd } from '../answer/icons'
 import { openToday, Screen } from '../daily/Screen'
+import { InStyle } from '../in-style'
 import { getSourcesStatus } from './api'
 import { GroupIconOf, IconFlag, IconHeart, IconSync } from './icons'
 import { dateText, GROUPS, isProper, SOURCES, takeText, text, type Source } from './registry'
@@ -23,6 +24,12 @@ import { LatinRuns } from './latin-runs'
 import { useInk } from '../use-ink'
 import { SOURCES_INK } from '../ink-frames-rules8'
 import './sources.css'
+
+// Markazi Text's line, the font of «حبر» (theme/InkCredit.tsx; relay/w1/topics/design-system-ink.md §3), in a build with
+// VITE_THEME_INK=on only: off, the du'a below folds to the element it was and the chunk is not in the build.
+const InkCredit = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../theme/InkCredit')) : null
+// And the page itself in «حبر» (theme/about/SourcesInk.tsx): this screen's own content, handed to its drawing there.
+const SourcesInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../theme/about/SourcesInk')) : null
 
 /** What the row shows at its end: an update waiting, else the version, else the fetch date (no version API). */
 function rowMeta(src: Source, lang: Lang, s: SourcesStrings, status: SourcesStatus | null) {
@@ -112,7 +119,7 @@ export function Sources() {
     }
   }, [content])
 
-  return (
+  const page = (
     <Screen title={s.title}>
       <p className="sr-intro" ref={ink}>
         {s.intro}
@@ -205,15 +212,30 @@ export function Sources() {
         </button>
       </section>
 
-      <p className="sr-dua">
-        <span aria-hidden="true">
-          <IconHeart />
-        </span>
-        <span>{s.dua}</span>
-      </p>
+      {import.meta.env.VITE_THEME_INK === 'on' && InkCredit ? (
+        <>
+          <Suspense fallback={null}>
+            <InkCredit />
+          </Suspense>
+          <p className="sr-dua">
+            <span aria-hidden="true">
+              <IconHeart />
+            </span>
+            <span>{s.dua}</span>
+          </p>
+        </>
+      ) : (
+        <p className="sr-dua">
+          <span aria-hidden="true">
+            <IconHeart />
+          </span>
+          <span>{s.dua}</span>
+        </p>
+      )}
 
       <SourceInfoSheet source={open} onClose={() => setOpen(null)} status={live} />
       <ReportErrorSheet open={report} onClose={() => setReport(false)} />
     </Screen>
   )
+  return SourcesInk ? <InStyle ink={<SourcesInk title={s.title}>{page.props.children}</SourcesInk>} ornate={page} /> : page
 }

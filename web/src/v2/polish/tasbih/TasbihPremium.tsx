@@ -17,7 +17,7 @@
 // and the same vibration (native/haptics.ts buzz), so a reader's count and settings carry over both ways.
 // Motion (motion-premium.md, within CLAUDE.md §11's 200 ms, v2/motion/tokens.ts): each tap flashes the next dot gold for
 // 120 ms, and the end of a round lights the whole ring once with the longer vibration; with «تقليل الحركة» fades only.
-import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, type KeyboardEvent, type MouseEvent, type RefObject } from 'react'
+import { useCallback, useContext, useEffect, useLayoutEffect, useMemo, useRef, useState, type KeyboardEvent, type MouseEvent, type RefObject } from 'react'
 import { createPortal } from 'react-dom'
 import data from '../../../../../data/tasbih-after-prayer.json'
 import { langMeta } from '../../../i18n'
@@ -35,6 +35,7 @@ import { fill } from '../../daily/strings-tools'
 import { isDotZero, loadTasbih, TASBIH_HADITHS, TASBIH_KEY, tasbihSteps, tasbihTap, tasbihWords, type Limit, type TasbihSaved } from '../../daily/tasbih/tasbih-model'
 import { Failed, HadithBlock, Loading, useTools } from '../../daily/ToolParts'
 import { lightOf, type Light } from '../../home/wcard/wcard-model'
+import { InkDraw } from '../../in-style'
 import type { InkAxes } from '../../ink-centre'
 import { coverWatch } from '../../nav/useBarAutoHide'
 import { Divider, Medal, PremiumPage } from '../empty/PremiumPage'
@@ -134,6 +135,40 @@ function Ring({ n, limit, flash, glow, shown, of, aria, onTap, big }: RingProps)
   )
 }
 
+/** What this screen is and does, for another drawing of it («حبر», theme/tasbih/TasbihInk.tsx): its state and its moves, every
+ *  one the screen's own, and the places its measures work on. */
+export type TasbihView = {
+  st: TasbihSaved
+  texts: Record<string, ToolHadith> | null
+  error: boolean
+  retry: () => void
+  words: ReturnType<typeof tasbihWords>
+  steps: ReturnType<typeof tasbihSteps>
+  /** The count's limit (0: none), the words counted, and whether «بعد الصلاة» is done. */
+  limit: number
+  current: string | null
+  afterDone: boolean
+  /** Outside Arabic, how each word is said (add-on 0072-add266). */
+  say: ReturnType<typeof useSayFiles>
+  sayOf: (k: string) => { text: string; lang: string } | null
+  currentKey: string | null
+  /** One more at each tap; one more at each round's end. */
+  flash: number
+  glow: number
+  tap: () => void
+  change: (f: (v: TasbihSaved) => TasbihSaved) => void
+  reset: () => void
+  pickWord: (i: number) => void
+  setLimit: (l: Limit) => void
+  toggleAfter: () => void
+  onPageTap: (e: MouseEvent) => void
+  focus: boolean
+  setFocus: (on: boolean) => void
+  root: RefObject<HTMLDivElement | null>
+  chips: RefObject<HTMLDivElement | null>
+  focusOpen: RefObject<HTMLButtonElement | null>
+}
+
 export default function TasbihPremium() {
   const { lang, s, num } = useTools()
   const P = TASBIH_PREMIUM_TEXT[lang]
@@ -217,6 +252,10 @@ export default function TasbihPremium() {
   }, [st.word, texts])
 
   const focusOpen = useRef<HTMLButtonElement>(null)
+  // «حبر»: the same state and moves in its own drawing (in-style.tsx)
+  const draw = import.meta.env.VITE_THEME_INK === 'on' ? useContext(InkDraw).tasbih : undefined
+  if (import.meta.env.VITE_THEME_INK === 'on' && draw)
+    return draw({ st, texts, error, retry: fetchAll, words, steps, limit, current, afterDone, say, sayOf, currentKey, flash, glow, tap, change, reset, pickWord, setLimit, toggleAfter, onPageTap, focus, setFocus, root, chips, focusOpen })
   const ringProps = {
     n: st.n,
     limit,
@@ -477,6 +516,7 @@ function Focus(p: FocusProps) {
     <div
       ref={ref}
       className="tb-focus"
+      data-back
       data-light={p.light}
       dir={p.rtl ? 'rtl' : 'ltr'}
       role="dialog"

@@ -13,6 +13,7 @@ import { execFileSync } from 'node:child_process'
 import fs from 'node:fs'
 import path from 'node:path'
 import { afterAll, describe, expect, it, vi } from 'vitest'
+import { beforeArList } from './ar-list-1225'
 
 class MemStorage {
   m = new Map<string, string>()
@@ -49,6 +50,8 @@ vi.mock('../../web/src/v2/home/builder/Thumbs', () => ({
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
 const BASE = 'c574a026e'
+// three tables of words that differ from it by the reading critic's list alone (25 December 2026, ar-list-1225.ts)
+const WORDS = ['web/src/storage/sync-strings.ts', 'web/src/v2/answer/strings.ts', 'web/src/anylang/strings.ts']
 
 // the base's SettingsSheet and AlertSettings, their imports pointed at the branch's files (but AlertSettings, the base's)
 const TMP = path.join(ROOT, 'web/.settings140-base')
@@ -157,25 +160,51 @@ describe('off: the settings as they were (ramadan-148)', () => {
       // the engine at the launch, a screen change and the way back, set aside as their own
       .replace("import { refreshOccasions } from './occasions/occasion-store'\n", '')
       .replace(/ {2}\/\/ «المناسبات» \(occasions-148[\s\S]*?document\.removeEventListener\('resume', back\)\n {4}\}\n {2}\}, \[\]\)\n\n/, '')
+      // «القرّاء» and «التنزيلات» in the premium design (premium-night-1224): their switch, the app's header kept off them, and
+      // the two pages with no margin round them
+      .replace(/ {2}\/\/ «القرّاء» and «التنزيلات» in the premium design[\s\S]*?const premiumReciters = [^\n]*\n/, '')
+      .replace('!premiumLibrary && !premiumReciters && !premiumAsk', '!premiumLibrary && !premiumAsk')
+      .replace(/ {10}\) : premiumReciters \? \(\n {12}<Suspense fallback=\{null\}>\n[\s\S]*? {12}<\/Suspense>\n/, '')
       // the bar's language button centred by its ink (rules8-1224, CLAUDE.md §8): two imports, the hook, and its ref
       .replace("import { useInk } from './v2/use-ink'\nimport { BAR_INK } from './v2/ink-frames-rules8'\n", '')
       .replace(/ {2}\/\/ the bar's language button centred by its ink[^\n]*\n {2}const barInk = useInk\(true, BAR_INK\)\n/, '')
       .replace('className="v2-lang-pill" ref={barInk} onClick', 'className="v2-lang-pill" onClick')
+      // the Quran's reading screen (reader-1224, approved by Talal 24 December 2026): a sura being read has its own bar and
+      // player in the places given here, instead of the app's header, its short sky and the floating bar; and its own line
+      // of «no connection», under that bar (CLAUDE.md §8: nothing but paper or sky behind the clock)
+      .replace(/ {2}\/\/ A sura being read \(approved by Talal 24 December[\s\S]*?const inReading = inLibrary && route\.view === 'quran' && !!route\.sura\n/, '')
+      .replace('const showNav = !inReading && ', 'const showNav = ')
+      .replace("tall on the home page, short elsewhere; the reading's own ground. */}", 'tall on the home page, short elsewhere. */}')
+      .replace(/\{inReading \? <div id="reading-ground"[^\n]*? \/> : (<div className=\{`v2-sky[^\n]*? \/>)\}\n/, '$1\n')
+      .replace('{!inReading && !inToday && !inLang', '{!inToday && !inLang')
+      .replace(/ {10}\{inReading && <div id="reading-(?:top|foot)"[^\n]*\n/g, '')
+      .replace("className={`scroll reader${inReading ? ' is-reading' : ''}`}", 'className="scroll reader"')
+      .replace(/ {10}\{\/\* \(in a sura being read it is the reading's own, under its bar[^\n]*\n/, '')
+      .replace('{!online && !premiumAsk && !inReading && (', '{!online && !premiumAsk && (')
       // the name Android's back button finds «سؤال جديد» by (play-back-1210, native/android/back.ts)
       .replace('aria-label={t.newChat} data-testid="new-chat">', 'aria-label={t.newChat}>')
       // and the answer it clears in either design of «اسأل» (24 Dec): the shell's mark, and the event App.tsx hears
       .replace(' data-answer={turns.length > 0 || undefined}>', '>')
       .replace(/ {4}\/\/ Android's back button on an answer[^\n]*\n {4}const answerBack = [^\n]*\n {4}window\.addEventListener\('muslim:answer-back', answerBack\)\n/, '')
       .replace("      window.removeEventListener('muslim:answer-back', answerBack)\n", '')
+      // and a path opened from outside the app without the open page's own query (spotlight-1224: a title in the phone's search)
+      .replace(/ {6}\/\/ From outside the app \(a title in the phone's search[^\n]*\n[^\n]*\n {6}if \(location\.search\) history\.replaceState\([^\n]*\n/, '')
       // (the update prompt now reads the same at-rest value the engine does)
       .replace('atRest={atRest}', "atRest={!welcome && view === 'chat' && route.view === 'chat' && turns.length === 0 && !draft && !homeVoice && sheet === null && !building && aboutSource === null}")
+      // the bar's «اسأل» lit on «اسأل» alone (the council of 24 December, item 4: a page of «اليوم» lights none of the three)
+      .replace(/ {14}\{\/\* lit where the reader is and nowhere else[^\n]*\n/, '')
+      .replace("aria-current={view === 'chat' && route.view === 'chat' ? 'page' : undefined} onClick={(e) => (e.preventDefault(), askFromBar())}", "aria-current={!inLibrary && view !== 'about' ? 'page' : undefined} onClick={(e) => (e.preventDefault(), askFromBar())}")
     expect(strip).toBe(base)
   })
-  it('components/Sheets.tsx is the base file, byte for byte, but the two rows of Ramadan 1.4.0', () => {
+  it('components/Sheets.tsx is the base file, byte for byte, but the two rows of Ramadan 1.4.0 and «نمط التصميم»', () => {
     // «منبّه السحور» and «ضبط التاريخ الهجري» (r140/spec.md §2 and §5, approved 24 December 11:36), after «المنبّه»
+    // «حبر» (ink-foundation-140) adds «نمط التصميم» above «مظهر يومك» behind VITE_THEME_INK, folding to the element it
+    // was without the flag (worker/test/ink-foundation-140.test.ts); with that fold undone the file is the base's
     const strip = read('web/src/components/Sheets.tsx')
       .replace(/\/\/ «منبّه السحور» and «ضبط التاريخ الهجري» \(Ramadan 1\.4\.0\)[^\n]*\nconst SuhoorSettings = [^\n]*\nconst HijriSettings = [^\n]*\n/, '')
       .replace(/ {6}\{\/\* «منبّه السحور» and «ضبط التاريخ الهجري»[\s\S]*?<\/Suspense>\n/, '')
+      .replace(/\/\/ «نمط التصميم».*\n\/\/ VITE_THEME_INK=on only.*\nconst StyleSettings = .*\n/, '')
+      .replace(/ {6}\{import\.meta\.env\.VITE_THEME_INK === 'on' && StyleSettings \? \(\n[\s\S]*?\n {6}\) : \(\n {8}(.*)\n {6}\)\}\n/, '      $1\n')
     expect(strip).toBe(execFileSync('git', ['show', `${BASE}:web/src/components/Sheets.tsx`], { cwd: ROOT, encoding: 'utf8' }))
   })
   for (const lang of ['ar', 'en', 'ur'] as Lang[]) {
@@ -263,14 +292,48 @@ describe('on: every row of SettingsSheet is in the premium page', () => {
     const src = read('web/src/v2/polish/settings/SettingsPremium.tsx')
     expect(src).toMatch(/<Sheet open=\{lookOpen\} onClose=\{\(\) => setLookOpen\(false\)\} title=\{sky\.section\}>\n\s*<LookSettings\n/)
     expect(src).toMatch(/onClick=\{\(\) => openLook\(\)\} data-testid="sp-look-all"/)
-    expect(execFileSync('git', ['diff', '--stat', BASE, '--', 'web/src/native/AppIconSettings.tsx', 'web/src/native/FajrAlarmSettings.tsx', 'web/src/storage', ':!web/src/storage/erase.ts', 'web/src/trust', 'web/src/v2/answer', ':!web/src/v2/answer/HadithBox.tsx', 'web/src/anylang', ':!web/src/anylang/ready-ui/ko.json'], { cwd: ROOT, encoding: 'utf8' })).toBe('')
+    expect(execFileSync('git', ['diff', '--stat', BASE, '--', 'web/src/native/AppIconSettings.tsx', 'web/src/native/FajrAlarmSettings.tsx', 'web/src/storage', ':!web/src/storage/erase.ts', 'web/src/trust', ':!web/src/trust/DisputedBadge.tsx', 'web/src/v2/answer', ':!web/src/v2/answer/HadithBox.tsx', ':!web/src/v2/answer/Clarify.tsx', ':!web/src/v2/answer/ReplyAyah.tsx', ':!web/src/v2/answer/TafsirBox.tsx', 'web/src/anylang', ':!web/src/anylang/ready-ui/ko.json', ':!web/src/anylang/WorldSettings.tsx', ':!web/src/anylang/DraftMtNote.tsx', ':!web/src/anylang/anylang.css', ...WORDS.map((f) => `:!${f}`)], { cwd: ROOT, encoding: 'utf8' })).toBe('')
+    for (const f of WORDS) expect(beforeArList(f, read(f)), f).toBe(execFileSync('git', ['show', `${BASE}:${f}`], { cwd: ROOT, encoding: 'utf8' }))
+    // DisputedBadge.tsx and Clarify.tsx differ by the ayah in «حبر»'s own letters alone (24 December 2026, ReplyAyah.tsx), folding to the base without it
+    const folded = read('web/src/trust/DisputedBadge.tsx')
+      .replace("import { ReplyAyah } from '../v2/answer/ReplyAyah'\n", '')
+      .replace(/ {14}\{import\.meta\.env\.VITE_THEME_INK === 'on' && q\.kind === 'ayah' \? \(\n {16}<ReplyAyah id=\{q\.id\} text=\{q\.text\} \/>\n {14}\) : \(\n([\s\S]*?) {14}\)\}\n/, (_m, p: string) => p.replace(/^ {2}/gm, ''))
+    expect(folded).toBe(execFileSync('git', ['show', `${BASE}:web/src/trust/DisputedBadge.tsx`], { cwd: ROOT, encoding: 'utf8' }))
+    const near = read('web/src/v2/answer/Clarify.tsx')
+      .replace("import { ReplyAyah } from './ReplyAyah'\n", '')
+      .replace(/ {8}\) : import\.meta\.env\.VITE_THEME_INK === 'on' \? \(\n {10}<ReplyAyah id=\{q\.id\} text=\{q\.text\} \/>\n/, '')
+    expect(near).toBe(execFileSync('git', ['show', `${BASE}:web/src/v2/answer/Clarify.tsx`], { cwd: ROOT, encoding: 'utf8' }))
+    // DraftMtNote.tsx differs by the size of its words alone: 13 px in the language picker too (24 December 2026)
+    const draft = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/anylang/DraftMtNote.tsx'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[+-](?![+-])/.test(l) && !/^[+-]\s*\/\//.test(l))
+    expect(draft.map((l) => l.replace(/ = .*$/, '').replace(/\s+/g, ' '))).toEqual(['- const style', '+ const style'])
+    // anylang.css: two rules added (that list, and the report's note), nothing of it changed
+    const css = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/anylang/anylang.css'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[+-](?![+-])/.test(l))
+    expect(css.filter((l) => l.startsWith('-'))).toEqual([])
+    expect(css.filter((l) => l.includes('{'))).toEqual(['+.al-select {', '+.al-report textarea {'])
+    // WorldSettings.tsx differs by one class alone: its list drawn as the app's own, not the browser's (visible-1224)
+    expect(execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/anylang/WorldSettings.tsx'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[+-](?![+-])/.test(l)).map((l) => l.slice(1).replace(' al-select', ''))).toEqual(Array(2).fill('        <select className="v2-set-value" value={content} onChange={(e) => onSupport(e.target.value)} data-testid="anylang-support">'))
+    // DraftMtNote.tsx: its style line alone, 12.8 px to 13.1 in the language picker (gate-rest-1225)
+    const note = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/anylang/DraftMtNote.tsx'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[+-](?![+-])\s*(?!\/\/)\S/.test(l))
+    expect(note).toEqual([
+      "-  const style = Tag === 'span' ? { display: 'block', fontSize: '0.8em', lineHeight: 1.5, opacity: 0.85 } : { margin: '0.8em 18px', fontSize: '0.82em', lineHeight: 1.5, opacity: 0.85, textAlign: 'center' as const }",
+      "+  const style = { fontSize: '0.82em', lineHeight: 1.5, opacity: 0.85, ...(Tag === 'span' ? { display: 'block' } : { margin: '0.8em 18px', textAlign: 'center' as const }) }",
+    ])
     // HadithBox.tsx differs by the rule of the incomplete hadiths alone (24 December 2026, incomplete-hadiths-140.test.ts):
     // one line replaced (the explanation open from the start for such a hadith), the rest its own component and import
     const box = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/v2/answer/HadithBox.tsx'], { cwd: ROOT, encoding: 'utf8' }).split('\n')
     expect(box.filter((l) => /^-(?!--)/.test(l))).toEqual(['-  const [explain, setExplain] = useState(false)'])
     expect(box.filter((l) => /^\+(?!\+\+)/.test(l))).toHaveLength(32)
-    // erase.ts differs from the base by the occasions' kept server offset alone (occasions-148: «muslim.hijri.server.v1» in NOT_ERASED)
-    expect(execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/storage/erase.ts'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[+-][^+-]/.test(l))).toEqual(["+  'muslim.hijri.server.v1',"])
+    // TafsirBox.tsx differs by the mark of Android's back button on its tip alone (24 December 2026, android-back-1210.test.ts)
+    const tip = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/v2/answer/TafsirBox.tsx'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[-+](?![-+]{2})/.test(l))
+    expect(tip).toHaveLength(2)
+    expect(tip[1].slice(1).replace(' data-back', '')).toBe(tip[0].slice(1))
+    // erase.ts differs from the base by the occasions' keys alone, each named in its group: the server's file kept
+    // (occasions-148, NOT_ERASED), and «مظهر المناسبات» with the day the Eid's gold last fell (islamic-art-1224.md, 24
+    // December 2026: a setting, and a mark of this device), the evening «غدًا عيد الفطر» was said late (eid-late.ts), and «حبر»'s one
+    // kept setting (ink-foundation-140: «muslim.style.v1»); and the last ayah read in each sura, an activity erased (the reading
+    // screen, reader-1224: in ACTIVITY_KEYS)
+    const erase = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/storage/erase.ts'], { cwd: ROOT, encoding: 'utf8' })
+    expect(erase.split('\n').filter((l) => /^[+-](?![+-])/.test(l) && !/^\+\s*\/\//.test(l)).map((l) => l.replace(/, \/\/.*$/, ','))).toEqual(["+  'muslim.reader.places.v1',", "+  'muslim.occasions.look.v1',", "+  'muslim.style.v1',", "+  'muslim.hijri.server.v1',", "+  'muslim.occasions.glitter.v1',", "+  'muslim.eid.late.v1',"])
     // LookSettings.tsx and the Korean names changed after, by Talal's word of 16 December (talal-1216-review.md §3: four
     // looks removed, six renamed, no line under the default), in worker/test/looks-retired-talal1216.test.ts; nothing else
     const look = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/v2/home/sky/LookSettings.tsx'], { cwd: ROOT, encoding: 'utf8' })
@@ -476,5 +539,65 @@ describe('the words', () => {
   })
   it('no exclamation mark in any of them (CLAUDE.md §11)', () => {
     for (const l of ALL) expect(JSON.stringify(SETTINGS_PREMIUM_TEXT[l]), l).not.toMatch(/[!！¡]/)
+  })
+})
+
+// «نمط التصميم» and «المظهر» («حبر», relay/w1/topics/settings-premium.md addendum 15 Dec 07:05 §3, ink-foundation-140):
+// in «عام» after the language and before the three cards, behind VITE_THEME_INK, and found by the search in every
+// language by their titles, their values and their other words («النمط», «المظهر», «ليلي», «نهاري»).
+describe('«حبر»: «نمط التصميم» and «المظهر» in «عام», and the search finds them', () => {
+  const src = read('web/src/v2/polish/settings/SettingsPremium.tsx')
+  it('placed after the language and before the three cards, only with VITE_THEME_INK, lazily', () => {
+    const general = src.indexOf('<Group id="general"')
+    const block = src.indexOf('data-sp-key="style"')
+    const cards = src.indexOf('data-sp-key="look" data-testid="sp-look-card"')
+    expect(general).toBeGreaterThan(0)
+    expect(block).toBeGreaterThan(src.indexOf("{row('language')}", general))
+    expect(block).toBeLessThan(src.indexOf('</Group>', general))
+    expect(cards).toBeGreaterThan(block)
+    expect(src).toContain("const StyleSettings = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../../theme/StyleSettings')) : null")
+    expect(src).toMatch(/\{import\.meta\.env\.VITE_THEME_INK === 'on' && StyleSettings \? \(\n\s+<div className="sp-ink" data-sp-key="style">\n\s+<div data-sp-key="appearance">/)
+  })
+  it('in all 32 languages: each row found by its title, its value and each of its words, in «عام»', async () => {
+    // the two rows are built in a build with VITE_THEME_INK=on alone (SettingsPremium.tsx buildRows)
+    vi.stubEnv('VITE_THEME_INK', 'on')
+    try {
+    const { INK_TEXT } = await import('../../web/src/theme/strings-ink')
+    const { inkSearch } = await import('../../web/src/theme/ink-search')
+    const langs = LANG_REGISTRY.filter((l) => l.status === 'built').map((l) => l.code) as Lang[]
+    expect(langs).toHaveLength(32)
+    for (const lang of langs) {
+      const ink = inkSearch(lang)
+      const s = INK_TEXT[lang]
+      expect(s?.searchStyle && s.searchAppearance, lang).toBeTruthy()
+      const rows = SP.buildRows({ lang, t: STRINGS[lang], settings: { ...(SETTINGS as object), lang, content: lang } as never, pins: { tafsir: 'best', hadith: 'best' }, reciter: RECITERS[0], native: false, update: vi.fn(), onLanguage: vi.fn(), onBuild: vi.fn(), onReciters: vi.fn(), onDownloads: vi.fn(), onSources: vi.fn(), onAbout: vi.fn(), onInstall: vi.fn(), onClear: vi.fn(), onDemo: vi.fn(), onClose: vi.fn(), openLook: vi.fn(), setPinFor: vi.fn(), ink })
+      const all = Object.values(rows)
+      const general = rows.language.group
+      for (const [key, part] of [['style', ink.style], ['appearance', ink.appearance]] as const) {
+        expect(rows[key].group, `${lang} ${key}`).toBe(general)
+        expect(rows[key].searchOnly, `${lang} ${key}`).toBe(true)
+        for (const q of [part.title, ...(part.value ? [part.value] : []), ...part.words])
+          expect(Q.searchRows(all, q).map((h) => h.row.key), `${lang} ${key} «${q}»`).toContain(key)
+      }
+      // B21's suggestions lead to their own rows: never to these two by their words (the automatic choice's value, «تلقائي مع
+      // الفجر والمغرب», is found by «الفجر» as any value is)
+      const bare = SP.buildRows({ lang, t: STRINGS[lang], settings: { ...(SETTINGS as object), lang, content: lang } as never, pins: { tafsir: 'best', hadith: 'best' }, reciter: RECITERS[0], native: false, update: vi.fn(), onLanguage: vi.fn(), onBuild: vi.fn(), onReciters: vi.fn(), onDownloads: vi.fn(), onSources: vi.fn(), onAbout: vi.fn(), onInstall: vi.fn(), onClear: vi.fn(), onDemo: vi.fn(), onClose: vi.fn(), openLook: vi.fn(), setPinFor: vi.fn(), ink: { style: { ...ink.style, value: '' }, appearance: { ...ink.appearance, value: undefined } } })
+      for (const w of SETTINGS_PREMIUM_TEXT[lang].suggest) expect(Q.searchRows(Object.values(bare), w).map((h) => h.row.key), `${lang} «${w}»`).not.toContain('style')
+      for (const w of SETTINGS_PREMIUM_TEXT[lang].suggest) expect(Q.searchRows(Object.values(bare), w).map((h) => h.row.key), `${lang} «${w}»`).not.toContain('appearance')
+    }
+    const ar = inkSearch('ar')
+    for (const [q, key] of [['النمط', 'style'], ['المظهر', 'appearance'], ['ليلي', 'appearance'], ['نهاري', 'appearance'], ['حبر', 'style'], ['مزخرف', 'style']] as const)
+      expect([...ar.style.words, ar.style.title].concat(key === 'appearance' ? [...ar.appearance.words, ar.appearance.title] : []).some((w) => w.includes(q)), q).toBe(true)
+    } finally {
+      vi.unstubAllEnvs()
+    }
+  })
+  it('without the flag, no row of them, even with the search\'s words given', async () => {
+    const { inkSearch } = await import('../../web/src/theme/ink-search')
+    for (const ink of [undefined, inkSearch('ar')]) {
+      const rows = SP.buildRows({ lang: 'ar', t: STRINGS.ar, settings: SETTINGS, pins: { tafsir: 'best', hadith: 'best' }, reciter: RECITERS[0], native: false, update: vi.fn(), onLanguage: vi.fn(), onBuild: vi.fn(), onReciters: vi.fn(), onDownloads: vi.fn(), onSources: vi.fn(), onAbout: vi.fn(), onInstall: vi.fn(), onClear: vi.fn(), onDemo: vi.fn(), onClose: vi.fn(), openLook: vi.fn(), setPinFor: vi.fn(), ink })
+      expect(rows.style).toBeUndefined()
+      expect(rows.appearance).toBeUndefined()
+    }
   })
 })

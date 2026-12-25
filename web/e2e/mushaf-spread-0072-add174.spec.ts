@@ -264,7 +264,7 @@ test.describe('the recitation on the iPad spread', () => {
     // On past page 52's last ayah: the spread turns to 53–54 by itself.
     await expect.poll(() => shown(page), { timeout: 20_000 }).toEqual([53, 54])
     await expect(page.locator('section.mp[data-page="53"] .mw.is-reciting').first()).toBeVisible({ timeout: 10_000 })
-    await page.getByRole('button', { name: 'إيقاف التلاوة' }).click()
+    await page.getByRole('button', { name: 'أوقف التلاوة' }).click()
   })
 })
 
@@ -294,7 +294,7 @@ test.describe('turning the iPad between landscape and portrait', () => {
     await page.setViewportSize({ width: 1180, height: 820 })
     await expect.poll(() => shown(page)).toEqual([51, 52])
     await expect(page.locator(`section.mp[data-page="52"] .mw.is-reciting[data-a="${aya}"]`).first()).toBeVisible()
-    await page.getByRole('button', { name: 'إيقاف التلاوة' }).click()
+    await page.getByRole('button', { name: 'أوقف التلاوة' }).click()
   })
   test('with an ayah of the left page selected (its panel open): portrait shows that page, landscape its spread', async ({ page }) => {
     await open(page, '/quran/page/51')
@@ -375,7 +375,7 @@ test.describe('#13: the ayah\'s panel in the mushaf', () => {
     await page.locator('.mp-foot').click()
     await page.getByRole('button', { name: 'المعلّم' }).click()
     await expect(page.locator('.mw.is-reciting').first()).toBeVisible({ timeout: 20_000 })
-    await page.getByRole('button', { name: 'إيقاف التلاوة' }).click()
+    await page.getByRole('button', { name: 'أوقف التلاوة' }).click()
     await expect(page.locator('.mw.is-reciting')).toHaveCount(0)
     await page.locator('.mw[data-s="3"][data-a="13"]').first().click()
     const dlg = page.locator('dialog[open]')

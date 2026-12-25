@@ -30,6 +30,9 @@ vi.stubGlobal('localStorage', store)
 vi.stubGlobal('sessionStorage', new MemStorage())
 vi.stubGlobal('location', new URL('https://example.invalid/today/goals'))
 
+// the occasions' store is the browser's (it has no server snapshot): Ramadan's card, which reads it, is out of season here
+vi.mock('../../web/src/occasions/occasion-store', async (orig) => ({ ...(await orig<object>()), useOccasions: () => [] }))
+
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
 
@@ -101,29 +104,41 @@ describe('off: the two screens as they were (ramadan-148)', () => {
       expect(src, f).toMatch(/if \(import\.meta\.env\.VITE_POLISH_GOALS === 'on' && Premium\)/)
       expect(src, f).not.toMatch(/^import [^\n]*polish\/goals/m)
     }
-    // nothing else of the app reaches the premium modules
+    // nothing else of the app reaches the premium modules but the page's drawing in «حبر», itself lazy behind both switches
     const hits = execFileSync('git', ['grep', '-l', 'polish/goals', '--', 'web/src'], { cwd: ROOT, encoding: 'utf8' }).trim().split('\n')
-    expect(hits.filter((f) => /\.tsx?$/.test(f) && !f.startsWith('web/src/v2/polish/goals/')).sort()).toEqual(['web/src/v2/daily/Goals.tsx', 'web/src/v2/wird/WirdPlan.tsx'])
+    expect(hits.filter((f) => /\.tsx?$/.test(f) && !f.startsWith('web/src/v2/polish/goals/')).sort()).toEqual(['web/src/theme/goals/GoalsInk.tsx', 'web/src/v2/daily/Goals.tsx', 'web/src/v2/wird/WirdPlan.tsx'])
   })
   it('the base files differ only by the branch and by exports (Prayed.tsx by exports alone)', () => {
     const strip = (s: string) =>
       s
         .replace(/^export (const|function|type) /gm, '$1 ')
         .replace(/import \{ lazy, Suspense, useId/, 'import { useId')
+        // the comma for the dot beside a number, in every build (the council of 24 Dec 2026, item 2)
+        .replace("import { countSepOf } from '../../i18n/digits'\n", '')
+        .replace(/\}\n\s*\{countSepOf\(lang\)\}\n\s*\{/, '} · {')
+        // the one line that names v2/in-style.tsx («حبر»'s drawing beside this one), which does nothing by being read
+        .replace("import { InStyle } from '../in-style'\n", '')
+        // a goal's starting number, thirty in every build (that council's item 23, and its second list, item 2)
+        .replace(/ {2}\/\/ thirty days by default[^\n]*\n {2}\/\/[^\n]*\n(?=.*useState\(30\))/, '')
+        .replace('const [target, setTarget] = useState(30)', 'const [target, setTarget] = useState(40)')
         .replace(/\n\/\/ «[^\n]*premium design[\s\S]*?\nfunction (WirdPlanBefore|GoalsBefore)\(\) \{/, '\nfunction $1() {')
         .replace(/function (WirdPlanBefore|GoalsBefore)\(/, (_, n) => `function ${n === 'GoalsBefore' ? 'Goals' : 'WirdPlan'}(`)
+        // and by a goal's default days (24 December 2026, the council's item 23: thirty, no more forty)
+        .replace(/(?:  \/\/ [^\n]*\n){2}(  const \[target, setTarget\] = useState\()30\)/, '$140)')
     for (const f of ['web/src/v2/daily/Goals.tsx', 'web/src/v2/wird/WirdPlan.tsx', 'web/src/v2/daily/Prayed.tsx']) {
       const base = execFileSync('git', ['show', `${BASE}:${f}`], { cwd: ROOT, encoding: 'utf8' })
       expect(strip(read(f)), f).toBe(strip(base))
     }
   })
   const plan = () => days.makePlan({ kind: 'sura', n: 3 }, 5, model.DEFAULT_AFTER, true, today)
+  /** A line's separator aside: the comma stands for the dot beside an Arabic number since the council of 24 Dec 2026, item 2. */
+  const apart = (html: string) => html.replace(/ · |، /g, ' | ')
   for (const lang of ['ar', 'en', 'ur'] as Lang[]) {
     it(`${lang}: «أهدافي» and «خطتي» (setting and the day) render the same markup as on ramadan-148`, () => {
       expect(render(lang, h(Goals))).toBe(render(lang, h(GoalsB)))
-      expect(render(lang, h(WirdPlan))).toBe(render(lang, h(WirdPlanB)))
+      expect(apart(render(lang, h(WirdPlan)))).toBe(apart(render(lang, h(WirdPlanB))))
       planStore.set(plan())
-      expect(render(lang, h(WirdPlan))).toBe(render(lang, h(WirdPlanB)))
+      expect(apart(render(lang, h(WirdPlan)))).toBe(apart(render(lang, h(WirdPlanB))))
       // with goals, the five marked, the five hidden
       goalsLib.saveGoals([{ id: 'g1', title: 'x', createdAt: today, doneDays: [today], target: 40 }])
       prayed.savePrayed({ full: ['2026-12-01'], day: today, prayed: ['fajr'] })
@@ -262,12 +277,13 @@ describe('nothing existing removed', () => {
     // the cards in the order of the prayers they follow (Fajr, Asr, Isha by default)
     expect(html.indexOf('data-testid="part-new"')).toBeLessThan(html.indexOf('data-testid="part-review"'))
     expect(html.indexOf('data-testid="part-review"')).toBeLessThan(html.indexOf('data-testid="part-khatma"'))
-    // «الصفحة ٥٠ · الأسطر …» of the 1439 page
-    expect(html.replace(/<[^>]+>/g, '')).toMatch(/الصفحة ٥٠ · الأسطر [٠-٩]+–[٠-٩]+/)
+    // «الصفحة ٥٠، الأسطر …» of the 1439 page (the comma since the council of 24 Dec 2026, item 2: a dot beside an Arabic
+    // number reads as a zero)
+    expect(html.replace(/<[^>]+>/g, '')).toMatch(/الصفحة ٥٠، الأسطر [٠-٩]+–[٠-٩]+/)
     // without «أظهر ختمتي في وردي», no khatma card
     expect(render('ar', h(PlanBody, { plan: { ...p, withKhatma: false } }))).not.toContain('data-testid="part-khatma"')
   })
-  it('«أهدافي»: the intro, the five, the state, the count, the goals, the presets, «هدف من عندك», «عدّل الأهداف», the four rows, privacy', () => {
+  it('«أهدافي»: the intro, the five, the state, the count, the goals, the presets, «هدف خاص بك», «عدّل الأهداف», the four rows, privacy', () => {
     goalsLib.saveGoals([{ id: 'g1', title: 'x', createdAt: today, doneDays: [], target: 40 }])
     const html = decode(render('ar', h(GoalsBody)))
     for (const p of prayed.FIVE) expect(html, p).toContain(`data-testid="five-${p}"`)
@@ -288,7 +304,7 @@ describe('nothing existing removed', () => {
     setWard({ days: 30, done: 3 })
     html = decode(render('ar', h(GoalsBody)))
     const status = (id: string) => (new RegExp(`data-testid="${id}">(.*?)<svg`).exec(html)?.[1] ?? '').replace(/<[^>]+>/g, '')
-    expect(status('row-plan-status')).toMatch(/· يومك ١ من/)
+    expect(status('row-plan-status')).toMatch(/، يومك ١ من/) // the comma, as above
     expect(html).toContain('data-testid="row-test-status"')
     expect(status('row-khatma-status')).toBe('الجزء ٤ من ٣٠')
   })

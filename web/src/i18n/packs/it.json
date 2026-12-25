@@ -107,6 +107,7 @@
    "web/src/v2/daily/adhkar/strings-virtue.ts#VIRTUE_TEXT/timesBinbaz",
    "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF/hadithNo",
    "web/src/v2/daily/mawaqif/strings-mawaqif.ts#MAWAQIF/title",
+   "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT/tabMawaqif",
    "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN/cardLabel",
    "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN/title",
    "web/src/v2/daily/ramadan/strings-ramadan.ts#RAMADAN/yearTitle",
@@ -803,6 +804,14 @@
  "web/src/native/share-text.ts#PLAY_STORE_NAME": {
   "": "Play Store"
  },
+ "web/src/quran/read/strings.ts#READ": {
+  "fromAyah": "Dal versetto {n}",
+  "repeatAyat": "Ripeti i versetti",
+  "downloadSura": "Scarica la sura",
+  "downloadSub": "Per ascoltarla senza connessione",
+  "fromStart": "Dall’inizio della sura",
+  "about": "Informazioni su questa edizione e sulla recitazione"
+ },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "Ascolta",
   "listenAyah": "Ascolta il versetto",
@@ -1203,6 +1212,7 @@
   "dayLabel": "{hijri}, {greg}",
   "fastingLegend": "Giorni in cui il digiuno è raccomandato",
   "courtLine": "Secondo il calendario Umm al-Qura; per il Ramadan e i due Eid, vale l’annuncio della Corte Suprema.",
+  "countryLine": "Secondo il calendario Umm al-Qura; per il Ramadan e i due Eid, vale l’annuncio del tuo Paese.",
   "adjustDate": "Regola la data ±",
   "offsetTitle": "Regola la data hijri",
   "offsetNow": "La tua regolazione: {n} giorni",
@@ -1717,7 +1727,7 @@
   "askThis": "Chiedi: {q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "Condividi la conoscenza",
+  "make": "Condividi come scheda",
   "sheetTitle": "Condividi la conoscenza",
   "sheetSub": "Diffondilo",
   "sections": "Sezioni",
@@ -2043,9 +2053,11 @@
   "untilRamadan": "Il Ramadan inizia tra {d}",
   "firstDay": "Il suo primo giorno: {date}",
   "dayOf": "Giorno {n} del Ramadan",
+  "nightOf": "Notte {n} del Ramadan",
   "leftIftar": "Tempo rimanente all’iftar",
   "leftFajr": "Tempo rimanente all’adhan del Fajr",
   "fastToday": "Il digiuno di oggi: {d}",
+  "fastTomorrow": "Il digiuno di domani: {d}",
   "tableTitle": "Gli orari del mese",
   "colDay": "Giorno",
   "colDate": "Data",
@@ -2055,6 +2067,8 @@
   "tableNote": "Gli orari sono il calcolo dell’app stessa per il tuo luogo, con il metodo impostato nella schermata degli orari di preghiera.",
   "aboutSuhoor": "Sulla fine del suhur",
   "arabicOnly": "La fatwa in arabo, come sul sito dello Sheikh.",
+  "fatwaRest": "Il resto della fatwa",
+  "sendTable": "Invia gli orari del Ramadan",
   "lockStart": "Mostra il conto alla rovescia nella schermata di blocco",
   "lockEnd": "Ferma il conto alla rovescia",
   "lockOn": "Il conto alla rovescia è ora nella schermata di blocco.",
@@ -3831,7 +3845,8 @@
   "alarmTitle": "Suhur",
   "alarmSub": "Adhan del Fajr alle {time}",
   "notifBody": "L’adhan del Fajr è alle {time}, tra {d}.",
-  "snooze": "Posticipa"
+  "snooze": "Posticipa",
+  "doubt": "Se l’Eid è annunciato, oggi non si digiuna; altrimenti si completano i trenta."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "Pronto dalla prima apertura",
@@ -3935,8 +3950,8 @@
  "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
   "now": "Ora",
   "times": "Adhkar del momento della giornata",
-  "tabMawaqif": "Adhkar dei momenti",
-  "tabDuas": "Adhkar e suppliche",
+  "tabMawaqif": "Adhkar",
+  "tabDuas": "Suppliche",
   "groupDay": "La tua giornata",
   "groupSky": "Il viaggio e il cielo",
   "groupFasting": "Il digiuno",
@@ -3969,6 +3984,35 @@
   "allLooks": "Tutti i design",
   "buildSub": "Scegli tu ogni parte",
   "preview": "Anteprima"
+ },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "Stile del design",
+  "newBadge": "Nuovo",
+  "ornate": "Ornato",
+  "ornateSub": "Cornici dorate e dipinti",
+  "ink": "Inchiostro",
+  "inkSub": "Calmo, con la scrittura al centro",
+  "appearanceTitle": "Aspetto",
+  "auto": "Automatico con Fajr e Maghrib",
+  "autoSub": "Giorno da Fajr, notte da Maghrib",
+  "system": "Come impostato sul telefono",
+  "day": "Sempre giorno",
+  "night": "Sempre notte",
+  "note": "Non cambia mentre leggi; cambia quando apri l’app o passi da una schermata all’altra.",
+  "credit": "Lo stile Inchiostro usa Markazi Text per titoli e testo di lettura, con la SIL Open Font License.",
+  "licence": "Testo della licenza",
+  "searchStyle": "stile, tema, grafica, aspetto",
+  "searchAppearance": "aspetto, scuro, chiaro, notte, giorno, modalità scura",
+  "tapDone": "Tocca «{done}» quando l’hai detto."
+ },
+ "web/src/v2/occasions-art/strings.ts#OCC_ART": {
+  "look": "Aspetto delle ricorrenze",
+  "lookHint": "Nel Ramadan e nelle due feste di Eid la pagina iniziale e quella del Ramadan si adornano di lanterne o stelle appese, poi tornano come prima.",
+  "nextLine": "Prossima preghiera: {p}, {when}",
+  "suhoorIftar": "Suhur e iftar",
+  "allTimes": "Tutti gli orari",
+  "greetMeaning": "Che Allah accetti da noi e da te",
+  "eidGuidance": "La sua guida ﷺ nel giorno di Eid"
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Le tue domande recenti",

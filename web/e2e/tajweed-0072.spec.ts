@@ -2,8 +2,9 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { WORD } from '../src/quran/word-strings'
-import ar_ from '../src/i18n/ar'
-const STR = ar_ as unknown as { modeMushaf: string; close: string }
+import { chooseMode, openRow } from './helpers/reader-options'
+// The options of the text reader are the rows of «…» since its new screen (approved by Talal 24 December, reader-1224):
+// what was pressed before the first ayah is opened from there; what each sheet holds is checked as before.
 
 // Add-ons 0072-add65 §3-§4 and 0072-add66 (Talal 1 November): the two levels of touch in the reader. A tap in the reading
 // opens the ayah sheet as before; each word of the ayah there is its own element and opens the word sheet over it (the
@@ -229,7 +230,7 @@ test('the long press on an ayah that opens with «۞» (2:26, the reading text):
   await expect(wordSheet(page)).toHaveCount(0)
 })
 
-test('copying is in the ayah sheet («نسخ مع المرجع»), now that the reading\'s text is not selected by a drag (add72 §4)', async ({ page, context, browserName }) => {
+test('copying is in the ayah sheet («انسخ مع المصدر»), now that the reading\'s text is not selected by a drag (add72 §4)', async ({ page, context, browserName }) => {
   test.skip(browserName !== 'chromium', 'clipboard permissions')
   await context.grantPermissions(['clipboard-read', 'clipboard-write'])
   await readerApi(page)
@@ -237,7 +238,7 @@ test('copying is in the ayah sheet («نسخ مع المرجع»), now that the 
   await page.goto('/quran/2/5?lang=ar')
   await expect(ayahSheet(page)).toBeVisible()
   expect(await page.locator('#a-5').evaluate((el) => getComputedStyle(el).userSelect)).toBe('none')
-  await ayahSheet(page).getByRole('button', { name: 'نسخ مع المرجع' }).click()
+  await ayahSheet(page).getByRole('button', { name: 'انسخ مع المصدر' }).click()
   const copied = await page.evaluate(() => navigator.clipboard.readText())
   expect(copied).toContain(rows.find((r) => r.sura === 2 && r.aya === 5)!.text.split(' ')[0])
   expect(copied).toMatch(/البقرة/)
@@ -271,7 +272,7 @@ test('«التجويد الملوّن»: off by default; on, the page and the ay
   const box = async () => page.locator('.mushaf section').first().evaluate((el) => ({ h: el.getBoundingClientRect().height, lines: Math.round(el.getBoundingClientRect().height) }))
   await page.evaluate(() => document.fonts.ready)
   const before = await box()
-  await page.getByTestId('open-display').click()
+  await openRow(page, 'display')
   const sw = page.getByTestId('tajweed-switch')
   await expect(sw).toHaveAttribute('aria-checked', 'false')
   await expect(page.locator('dialog.sheet[open]').getByRole('switch', { name: WORD.ar.switchLabel })).toBeVisible()
@@ -336,11 +337,11 @@ test('«آية», then «الخط والحجم» (which loads the Hafs file), cl
   await start(page, { mode: 'ayah' })
   await page.goto('/quran/2?lang=ar')
   await expect(page.locator('#a-1')).toBeVisible()
-  await page.getByTestId('open-display').click()
+  await openRow(page, 'display')
   await expect(page.getByTestId('mushaf-hafs')).toBeVisible()
   await page.keyboard.press('Escape')
   await expect(page.locator('dialog.sheet[open]')).toHaveCount(0)
-  await page.getByRole('radio', { name: STR.modeMushaf, exact: true }).click()
+  await chooseMode(page, 'mushaf')
   await expect(page.locator('.mushaf[data-mushaf=hafs]')).toBeVisible()
   await expect(page.locator('.sura [role=status]')).toHaveCount(0)
 })

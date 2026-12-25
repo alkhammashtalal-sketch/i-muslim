@@ -85,6 +85,7 @@ const INVENTORY = [
   'muslim.ask.saved.v1', // «احفظ الإجابة» (B19)
   'muslim.ask.prefs.v1', // «احفظ أسئلتي الأخيرة» and «أعد السؤال تلقائيًا» (B19)
   'imuslim.downloads.wifiOnly.v1', // «التنزيل على الواي فاي فقط» and the queue that waits for Wi-Fi (B22, web/src/v2/polish/reciters/wifi-only.ts)
+  'muslim.style.v1', // «نمط التصميم» and «المظهر», the «حبر» style's choice on this device (VITE_THEME_INK, web/src/theme/ink-prefs.ts), a setting kept by «احذف نشاطي»
   'muslim.home.cards.v1',
   // B16 (VITE_POLISH_CALENDAR): «مناسباتي» and «صيامي», on the phone and in the iCloud copy (native/my-calendar.ts)
   'muslim.myEvents.v1',
@@ -94,6 +95,10 @@ const INVENTORY = [
   'muslim.lang.v1',
   // the gentle reminders of the calendar's seasons (add-on 0072-add160 §ب10, native/alert-prefs.ts)
   'muslim.occasions.v1',
+  // «مظهر المناسبات» and the day the Eid's gold last fell (islamic-art-1224.md; web/src/v2/occasions-art/look.ts)
+  'muslim.occasions.look.v1',
+  'muslim.occasions.glitter.v1',
+  'muslim.eid.late.v1',
   'muslim.place.v1',
   // when a located place was last read, and the one a refresh replaced (the GPS refresh on open, sky-0072 v11)
   'muslim.place.gpsAt.v1',
@@ -107,6 +112,8 @@ const INVENTORY = [
   'muslim.prayer.minutes.v1',
   'muslim.qada.v1',
   'muslim.push.v1',
+  // the last ayah read in each sura (the reading screen, reader-1224; web/src/quran/read/places.ts)
+  'muslim.reader.places.v1',
   'muslim.reading.v1',
   'muslim.review.v1',
   'muslim.shortcuts.order.v1',
@@ -243,7 +250,7 @@ describe('1. the inventory: one storage for every file', () => {
     keys.delete('muslim.index.by')
     for (const k of ['muslim.pageResume', 'muslim.pageResume.used', 'muslim.pageResume.at', 'muslim.probe.held']) keys.delete(k)
     expect([...keys].sort()).toEqual([...INVENTORY].sort())
-    expect(INVENTORY).toHaveLength(100) // 90 + «مسجدي» (B18) + the new-Muslim reminder (B17) + the ask's three device keys (B19) + my occasions and my fasting (B16) + «التنزيل على الواي فاي فقط» (B22) + the Qibla sun reminder (B20) + the server's Hijri file read (occasions-148)
+    expect(INVENTORY).toHaveLength(105) // the last ayah of each sura (reader-1224) + «نمط التصميم» (ink-foundation-140) + the Eid's word said late, once (eid-late.ts) + the occasions' look and gold (islamic-art-1224) + 90 + «مسجدي» (B18) + the new-Muslim reminder (B17) + the ask's three device keys (B19) + my occasions and my fasting (B16) + «التنزيل على الواي فاي فقط» (B22) + the Qibla sun reminder (B20) + the server's Hijri file read (occasions-148)
     for (const k of INVENTORY) expect(isUserKey(k)).toBe(true)
     for (const k of [MOVED_KEY, JOURNAL_KEY, ERROR_KEY, 'workbox-something', 'muslim', 'muslim:widgets', 'ask.pendingx']) expect(isUserKey(k)).toBe(false)
   })

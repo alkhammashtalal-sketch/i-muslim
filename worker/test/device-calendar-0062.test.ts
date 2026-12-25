@@ -35,22 +35,28 @@ describe('the occasions offered: the calendar page’s yearly ones, nothing else
 })
 
 describe('three years of occasions on their Umm al-Qura days', () => {
+  // The two Eids are never handed over by the calendar (occasions/eid-rule.ts; the review of 24 December): an entry of the
+  // phone's calendar is read on its day, which by the calendar alone may be one of fasting. The six of Shawwal are then
+  // handed over from the 3rd, for the 2nd may be the Eid.
   const spans = occasionSpans(KEYS, TODAY_0, 0, 3)
+  const EIDS = ['eid_fitr', 'eid_adha']
   const of = (k: string) => spans.filter((s) => s.key === k)
 
-  it('each occasion in three Hijri years: 1448 to 1450, and Muharram’s (after today) 1449 to 1451', () => {
-    for (const k of KEYS) {
+  it('each occasion in three Hijri years: 1448 to 1450, and Muharram’s (after today) 1449 to 1451; no Eid by the calendar', () => {
+    for (const k of EIDS) expect(of(k), k).toEqual([])
+    for (const k of KEYS.filter((x) => !EIDS.includes(x))) {
       const years = [...new Set(of(k).map((s) => s.hYear))]
       expect(years, k).toEqual(['muharram', 'tasua', 'ashura'].includes(k) ? [1449, 1450, 1451] : [1448, 1449, 1450])
     }
     // One event a year, Sha'ban two (its 15th is never marked).
-    for (const k of KEYS) expect(of(k), k).toHaveLength(k === 'shaban' ? 6 : 3)
+    for (const k of KEYS.filter((x) => !EIDS.includes(x))) expect(of(k), k).toHaveLength(k === 'shaban' ? 6 : 3)
   })
 
   it('every day of each event is a day the page marks with that occasion, and the days just outside are not', () => {
     for (const s of spans) {
       for (let t = s.start.getTime(); t <= s.end.getTime(); t += DAY) expect(has(noon(new Date(t)), s.key, 0), `${s.key} ${iso(new Date(t))}`).toBe(true)
-      expect(has(noon(new Date(s.start.getTime() - DAY)), s.key, 0), `${s.key} before`).toBe(false)
+      if (s.key !== 'six_shawwal') expect(has(noon(new Date(s.start.getTime() - DAY)), s.key, 0), `${s.key} before`).toBe(false)
+      else expect(hijriOf(s.start, 0, 'ar')).toMatch(/^٣ شوال/)
       expect(has(noon(new Date(s.end.getTime() + DAY)), s.key, 0), `${s.key} after`).toBe(false)
     }
   })
@@ -61,9 +67,10 @@ describe('three years of occasions on their Umm al-Qura days', () => {
       expect([h(s.start).month, h(s.start).day]).toEqual([9, 1])
       expect([h(new Date(s.end.getTime() + DAY)).month, h(new Date(s.end.getTime() + DAY)).day]).toEqual([10, 1])
     }
-    for (const s of of('eid_fitr')) expect([h(s.start).month, h(s.start).day, iso(s.end)]).toEqual([10, 1, iso(s.start)])
+    // an Eid announced, on the day announced and that day alone
+    const told = occasionSpans(KEYS, TODAY_0, 0, 3, { fitr: { y: 2027, m: 3, d: 9 }, adha: { y: 2027, m: 5, d: 16 } })
+    expect(told.filter((s) => EIDS.includes(s.key)).map((s) => [s.key, iso(s.start), iso(s.end)])).toEqual([['eid_fitr', '2027-03-09', '2027-03-09'], ['eid_adha', '2027-05-16', '2027-05-16']])
     for (const s of of('arafah')) expect([h(s.start).month, h(s.start).day]).toEqual([12, 9])
-    for (const s of of('eid_adha')) expect([h(s.start).month, h(s.start).day]).toEqual([12, 10])
     for (const s of of('ashura')) expect([h(s.start).month, h(s.start).day]).toEqual([1, 10])
     for (const s of of('muharram')) expect(h(s.start).day).toBe(2) // the 1st is never marked
     const sh = of('shaban')
@@ -75,9 +82,7 @@ describe('three years of occasions on their Umm al-Qura days', () => {
   it('the dates, as the device’s Umm al-Qura calendar (ICU) gives them to the page', () => {
     const at = (k: string, i = 0) => [iso(of(k)[i].start), iso(of(k)[i].end)]
     expect(at('ramadan')).toEqual(['2027-02-08', '2027-03-08'])
-    expect(at('eid_fitr')).toEqual(['2027-03-09', '2027-03-09'])
     expect(at('arafah')).toEqual(['2027-05-15', '2027-05-15'])
-    expect(at('eid_adha', 1)).toEqual(['2028-05-05', '2028-05-05'])
     expect(at('ramadan', 2)).toEqual(['2029-01-16', '2029-02-13'])
     expect(at('ashura', 2)).toEqual(['2029-05-23', '2029-05-23'])
   })
@@ -113,7 +118,10 @@ describe('three years of occasions on their Umm al-Qura days', () => {
 
 describe('the events handed to the phone', () => {
   it('occasions: all day, the page’s name as the title, the Hijri days and the Umm al-Qura line in the notes; a reminder a day before at 9:00 or none', () => {
-    const spans = occasionSpans(['ramadan', 'eid_fitr'], TODAY_0, 0, 1)
+    // an Eid is handed to the phone's calendar only once the server has announced it (occasions/eid-rule.ts): there it is
+    // read on its day, and by the calendar alone that day may be one of fasting
+    expect(occasionSpans(['ramadan', 'eid_fitr'], TODAY_0, 0, 1).map((s) => s.key)).toEqual(['ramadan'])
+    const spans = occasionSpans(['ramadan', 'eid_fitr'], TODAY_0, 0, 1, { fitr: { y: 2027, m: 3, d: 9 }, adha: null })
     const s = TODAY.ar
     const ev = occasionEvents(spans, 0, 'ar', s.events as Record<string, string>, s.courtLine, 'dayBefore')
     expect(ev.map((e) => e.title)).toEqual(['رمضان', 'عيد الفطر'])
@@ -130,8 +138,9 @@ describe('the events handed to the phone', () => {
     const timed = dayEvent('Visit', d, 0, 'en', { h: 17, min: 30 }, 'dayBefore')
     expect(timed).toMatchObject({ allDay: false, time: { h: 17, min: 30 }, alarms: [-86_400] })
     expect(timed.notes).toMatch(/Saturday.*13.*1448/)
-    // The user's offset moves the Hijri date written, as on the page.
-    expect(dayEvent('x', d, 1, 'ar', null, 'none').notes).toBe(hijriOf(new Date(d.getTime() + DAY), 0, 'ar', true))
+    // The user's offset moves the Hijri date written, as on the page; the weekday stays the event's own (24 December 2026: it
+    // was the next day's, «الأحد» on a Saturday).
+    expect(dayEvent('x', d, 1, 'ar', null, 'none').notes).toBe('السبت، ١٤ جمادى الأولى ١٤٤٨ هـ')
     expect(alarmsFor('none', false)).toEqual([])
     expect(alarmsFor('at', false)).toEqual([0])
   })

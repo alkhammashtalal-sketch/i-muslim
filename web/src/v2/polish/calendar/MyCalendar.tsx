@@ -16,12 +16,14 @@ import { savedPlace } from '../../../daily/location'
 import { dayTimes } from '../../../daily/prayer'
 import { dayKey, nextOccurrence, toggleDay, ymdOfDate, type EventBasis, type EventRemind, type EventRepeat, type MyEvent, type MyEvents, type MyFasts } from '../../../native/my-calendar'
 import { MY_CALENDAR_TEXT } from '../../../native/my-calendar-strings'
+import type { DayWord } from '../../../occasions/eid-rule'
 import type { FastDay } from '../../daily/fasting-model'
 import { gregorianText, hijriWritten, num, timeOf } from '../../daily/format'
 import { IcChevron, IcPlus } from '../../daily/icons'
 import { loadPrayerPrefs, prayerOptions } from '../../daily/store'
 import { CpSheet, CpSheetHead } from './DaySheet'
 import { MoonDisc } from './MoonDisc'
+import { countSepOf } from '../../../i18n/digits'
 
 const DAY = 86_400_000
 const civilOf = (d: Date) => new Date(d.getFullYear(), d.getMonth(), d.getDate(), 12)
@@ -36,8 +38,10 @@ export function suhoorIftar(date: Date, lang: Lang, ramadan: boolean): { suhoor:
 }
 
 /** Whether «نويتُ صيامه» is offered: a day from tomorrow on (today's suhoor has passed by the time it is read), never a
- *  day the calendar marks «لا يُصام», never in Ramadan (its fast is the obligation). */
-export const canIntend = (date: Date, today: Date, fast: FastDay | null, inRamadan: boolean) => civilOf(date).getTime() > civilOf(today).getTime() && fast?.kind !== 'not' && !inRamadan
+ *  day the calendar marks «لا يُصام», never in Ramadan (its fast is the obligation), and never one that may be an Eid or of
+ *  Tashreeq while nobody has said (`word`: the day's by occasions/eid-rule.ts). */
+export const canIntend = (date: Date, today: Date, fast: FastDay | null, inRamadan: boolean, word?: DayWord | null) =>
+  civilOf(date).getTime() > civilOf(today).getTime() && fast?.kind !== 'not' && !inRamadan && !word?.noFast && !word?.unsure
 /** «صمتُ هذا اليوم» on today and the days past, never a day «لا يُصام». */
 export const canMarkFasted = (date: Date, today: Date, fast: FastDay | null) => civilOf(date).getTime() <= civilOf(today).getTime() && fast?.kind !== 'not'
 
@@ -45,6 +49,7 @@ export function DayExtras({
   date,
   today,
   fast,
+  word,
   inRamadan,
   intended,
   fasts,
@@ -57,6 +62,8 @@ export function DayExtras({
   date: Date
   today: Date
   fast: FastDay | null
+  /** What the rule on the Eids says of the day (occasions/eid-rule.ts). */
+  word: DayWord | null
   inRamadan: boolean
   intended: boolean
   fasts: MyFasts
@@ -94,7 +101,7 @@ export function DayExtras({
           </span>
         </div>
       )}
-      {canIntend(date, today, fast, inRamadan) && sw('cp-intend', t.intend, intended, () => onIntend(!intended))}
+      {canIntend(date, today, fast, inRamadan, word) && sw('cp-intend', t.intend, intended, () => onIntend(!intended))}
       {canMarkFasted(date, today, fast) && sw('cp-fasted', t.fasted, fasts.fasted.includes(key), () => onFasts({ ...fasts, fasted: toggleDay(fasts.fasted, key) }))}
       {canMarkFasted(date, today, fast) && (fasts.owed > 0 || fasts.made.includes(key)) && sw('cp-made', t.madeUp, fasts.made.includes(key), () => onFasts({ ...fasts, made: toggleDay(fasts.made, key) }))}
       {dayEvents.map((e) => (
@@ -182,7 +189,9 @@ export function EventSheet({ event, date, offset, native, onSave, onDelete, onCl
             }}
           />
           <span className="cp-field-v" data-testid="cp-event-both">
-            {hijriWritten(new Date(d.date.getTime() + offset * DAY), lang, { day: 'numeric', month: 'long', year: 'numeric' }) ?? ''} · {gregorianText(d.date, lang, { day: 'numeric', month: 'long', year: 'numeric' })}
+            {hijriWritten(d.date, lang, { day: 'numeric', month: 'long', year: 'numeric' }, undefined, offset) ?? ''}
+            {countSepOf(lang)}
+            {gregorianText(d.date, lang, { day: 'numeric', month: 'long', year: 'numeric' })}
           </span>
         </label>
         {seg(t.repeat, d.repeat, [['once', t.once], ['monthly', t.monthly], ['yearly', t.yearly]], (repeat) => setD({ ...d, repeat }), 'cp-event-repeat')}

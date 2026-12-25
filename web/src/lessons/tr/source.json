@@ -132,7 +132,7 @@
   {
    "k": "1eec4a10",
    "en": "HadeethEnc · version {v} · no. {id}",
-   "ar": "موسوعة الأحاديث النبوية المترجمة · الإصدار {v} · رقم {id}",
+   "ar": "موسوعة الأحاديث النبوية المترجمة · الإصدار {v}، رقم {id}",
    "ids": [
     "template"
    ]
@@ -228,7 +228,7 @@
   {
    "k": "a2f534a1",
    "en": "Ibn Baz’s fatwas · fatwa {number} · {title}",
-   "ar": "فتاوى ابن باز · الفتوى {number} · {title}",
+   "ar": "فتاوى ابن باز · الفتوى {number}، {title}",
    "ids": [
     "template"
    ]
@@ -2171,7 +2171,7 @@
   {
    "k": "5f997c0b",
    "en": "Set your place on the prayer times screen, and each prayer’s time shows here.",
-   "ar": "حدّد مكانك في شاشة المواقيت، فيظهر هنا وقت كل صلاة.",
+   "ar": "اختر مدينتك في شاشة المواقيت، فيظهر هنا وقت كل صلاة.",
    "ids": [
     "web/src/lessons/prayer/lesson.js#PRAYER_T/noPlace"
    ]
@@ -2683,7 +2683,7 @@
   {
    "k": "29ffc3e6",
    "en": "Tap any ayah to see its tafsir.",
-   "ar": "المس أي آية لترى تفسيرها.",
+   "ar": "اضغط أي آية لترى تفسيرها.",
    "ids": [
     "web/src/lessons/prayer/lesson.js#T/tapAyah",
     "web/src/lessons/wudu/lesson.js#T/tapAyah"

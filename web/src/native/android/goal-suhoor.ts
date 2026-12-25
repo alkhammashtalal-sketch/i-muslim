@@ -9,6 +9,7 @@
 // ring is counted too.
 import { savedPlace } from '../../daily/location'
 import type { AsrSchool, Method } from '../../daily/prayer'
+import { knownEids } from '../../occasions/eid-store'
 import { loadHijriOffset, loadPrayerPrefs } from '../../v2/daily/store'
 import { clearOfSuhoor, loadSuhoorPrefs, SUHOOR_GOAL_APART_MS, SUHOOR_LEAD_MS, suhoorSlotsByGlobal } from '../suhoor'
 
@@ -20,7 +21,7 @@ export function suhoorAlarmTimes(now: Date): { at: number }[] {
   if (!prefs.on || !place) return []
   const p = loadPrayerPrefs(place)
   const from = new Date(now.getTime() - SUHOOR_GOAL_APART_MS - SUHOOR_LEAD_MS)
-  return suhoorSlotsByGlobal({ place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, user: loadHijriOffset(), prefs, now: from })
+  return suhoorSlotsByGlobal({ place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, user: loadHijriOffset(), prefs, now: from, eids: knownEids() })
 }
 
 /** The goals' items for GoalStore: an «منبّه» within two minutes of a suhoor alarm goes as a notification. */

@@ -47,7 +47,7 @@ export type NameDayStrings = {
 const ar: NameDayStrings = {
   title: 'هو الله',
   cardLabel: 'هو الله: {name}',
-  evidence: 'الشاهد',
+  evidence: 'الدليل',
   meaningAyah: 'شاهد للمعنى من القرآن، لا للفظ الاسم',
   duaQuran: 'دعاء من القرآن',
   praiseQuran: 'ثناء من القرآن',

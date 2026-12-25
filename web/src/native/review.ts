@@ -5,7 +5,8 @@
 // REVIEW_CAP_DAYS (review-rules.ts).
 // What it keeps (the active days, when it last asked, the last trouble in «اسأل», the last alert opened) stays on this
 // device, in the app's storage under one key.
-import { savedPlace } from '../daily/location'
+import { deviceZone, savedPlace } from '../daily/location'
+import { eidsOf } from '../occasions/eid-rule'
 import { dayTimes, type AsrSchool, type Method, type Ymd } from '../daily/prayer'
 import { loadHijriOffset, loadPrayerPrefs, loadServerHijri, prayerOptions } from '../v2/daily/store'
 import { totalOffset } from '../daily/hijri'
@@ -106,7 +107,7 @@ async function suhoorTimes(now: Date): Promise<{ at: number; fajr: number }[]> {
     // occasions engine, as the alarms themselves do (suhoor.ts suhoorReason)
     const server = await loadServerHijri()
     const offset = totalOffset(loadHijriOffset(), server.offset)
-    return suhoorSlots({ place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, offset, prefs, now: new Date(now.getTime() - 86_400_000), days: 2, occasions: server.occasions })
+    return suhoorSlots({ place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, offset, prefs, now: new Date(now.getTime() - 86_400_000), days: 2, occasions: server.occasions, eids: eidsOf(server, [place.timeZone, deviceZone()]) })
   } catch {
     return []
   }

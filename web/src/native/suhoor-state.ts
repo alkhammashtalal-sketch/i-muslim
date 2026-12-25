@@ -6,6 +6,7 @@ import { savedPlace } from '../daily/location'
 import { totalOffset } from '../daily/hijri'
 import type { AsrSchool, Method } from '../daily/prayer'
 import { suhoorNext, type SuhoorNext } from '../v2/daily/ramadan/parts/model'
+import { knownEids } from '../occasions/eid-store'
 import { lastServerHijri, loadHijriOffset, loadPrayerPrefs } from '../v2/daily/store'
 import { loadSuhoorPrefs, suhoorSlots, type SuhoorPrefs } from './suhoor'
 
@@ -24,14 +25,15 @@ export function useSuhoorPrefs(): SuhoorPrefs {
   return p
 }
 
-/** The next ring and that day's Fajr adhan, or null: off, no place yet, or no fasting day in the days ahead. */
+/** The next ring and that day's Fajr adhan, or null: off, no place yet, or no fasting day in the days ahead. By what is known of
+ *  the Eids, as the alarms themselves (device.ts ctxOf), so it never names a ring that is not set. */
 export function suhoorNextNow(prefs: SuhoorPrefs, now = new Date()): (SuhoorNext & { timeZone: string }) | null {
   const place = savedPlace()
   if (!place || !prefs.on) return null
   const p = loadPrayerPrefs(place)
   const server = lastServerHijri()
   const offset = totalOffset(loadHijriOffset(), server.offset)
-  const slots = suhoorSlots({ place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, offset, prefs, now, occasions: server.occasions })
+  const slots = suhoorSlots({ place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, offset, prefs, now, occasions: server.occasions, eids: knownEids(server, place.timeZone) })
   const n = suhoorNext(slots, now, place.timeZone)
   return n && { ...n, timeZone: place.timeZone }
 }

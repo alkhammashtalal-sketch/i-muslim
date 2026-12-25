@@ -16,8 +16,9 @@ import type { CardId } from '../yourday/model'
 import type { YourDaySkin } from '../sections/context'
 import { TODAY } from '../../daily/strings-today'
 import { useFit } from '../mihrab/fit'
-import { KINDS, THEMES, labelsOf, pathOf, prayerU, sunOf, U0, U1, uOf, xy, type Box, type SkyKey } from '../mihrab/sunpath'
-import { sparklePts, starPts } from '../mihrab/geo'
+import { KINDS, THEMES, clearOfSun, labelWidth, labelsOf, pathOf, prayerU, sunOf, U0, U1, uOf, xy, type Box, type SkyKey } from '../mihrab/sunpath'
+import { countSepOf } from '../../../i18n/digits'
+import { starPts } from '../mihrab/geo'
 import { Framed } from '../mihrab/MihrabHome'
 import type { AskProps, HeroInfo, LookChunk } from '../sections/parts'
 import GEO from './arc.gen.json'
@@ -128,8 +129,10 @@ export function ArcHero({ d, v, first = false }: { d: HeroInfo; v: V; first?: bo
   const nowU = t ? uOf(t, d.now) : 0
   const done = t && nowU > U0 ? pathOf(U0, Math.min(nowU, U1), b) : null
   const sun = t ? sunOf(t, d.now, b) : null
-  const labels = t ? labelsOf(t, nowU, d.next, d.sky === 'night', b) : []
-  const top = [d.city, d.weather && d.temp ? `${d.weather} ${d.temp}` : d.weather].filter(Boolean).join(' ✦ ')
+  const labels = t
+    ? clearOfSun(labelsOf(t, nowU, d.next, d.sky === 'night', b), sun, sun?.kind === 'dim' ? 6 : v === 3 ? 9.5 : 8, (l) => labelWidth(`${tt.prayers[l.k]} ${d.at[l.k]}`, 700, 12.5), 12.5, [b.x0 - 20, b.x1 + 20])
+    : []
+  const top = [d.city, d.weather && d.temp ? `${d.weather} ${d.temp}` : d.weather].filter(Boolean).join(countSepOf(d.lang))
   const ridges = (v === 2 ? GEO.sky2Ridges : GEO.sky3Ridges) as [string, string, number][]
   const ridgeEls = (
     <>
@@ -196,7 +199,7 @@ export function ArcHero({ d, v, first = false }: { d: HeroInfo; v: V; first?: bo
       {KINDS.map((k) => {
         const [x, y] = xy(prayerU(t, k), b)
         const nx = k === d.next
-        if (k === 'fajr') return <polygon key={k} points={sparklePts(x, y, nx ? 7 : 6, 0.28)} fill={nx ? '#ffcf8a' : 'rgba(255,255,255,.92)'} stroke="#fff" strokeWidth="1" data-prayer={k} />
+        if (k === 'fajr') return <polygon key={k} points={starPts(x, y, nx ? 6.4 : 5.4)} fill={nx ? '#ffcf8a' : 'rgba(255,255,255,.92)'} stroke="#fff" strokeWidth="1" data-prayer={k} />
         if (k === 'isha')
           return (
             <g key={k} transform={`translate(${(x - 6.5).toFixed(1)} ${(y - 6.5).toFixed(1)}) scale(1.3)`} data-prayer={k}>

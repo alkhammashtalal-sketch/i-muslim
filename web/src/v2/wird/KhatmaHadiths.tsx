@@ -10,6 +10,7 @@ import { num } from '../daily/format'
 import { IcCheckBadge } from '../daily/icons'
 import { PENDING } from './pending'
 import { WIRD_PLAN } from './strings-plan'
+import { countSepOf } from '../../i18n/digits'
 
 export function KhatmaHadiths() {
   const { lang } = useI18n()
@@ -29,7 +30,9 @@ export function KhatmaHadiths() {
               {h.grade}
             </span>
             <span className="dt-muted" lang="ar" dir="rtl">
-              {h.rawi} · {h.book} {num(h.number, 'ar')}
+              {h.rawi}
+              {countSepOf('ar')}
+              {h.book} {num(h.number, 'ar')}
             </span>
           </figcaption>
           <a className="dt-source" href={h.source} target="_blank" rel="noopener noreferrer">
@@ -45,7 +48,7 @@ export function KhatmaHadiths() {
           </blockquote>
           <a className="dt-source" href={r.url} target="_blank" rel="noopener noreferrer">
             <span className="dt-source-text" lang="ar" dir="rtl">
-              {r.author} · {r.book} · {num(r.page, 'ar')}
+              {[r.author, r.book, num(r.page, 'ar')].join(countSepOf('ar'))}
             </span>
           </a>
         </figure>

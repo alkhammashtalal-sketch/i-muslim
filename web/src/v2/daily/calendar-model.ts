@@ -3,6 +3,7 @@
 // sahih or hasan hadith, its grade shown as written, checked by worker/test/calendar-events.test.ts). Days left unmarked by decision stay unmarked.
 import calendar from '../../../../data/calendar-events.json'
 import { hijriParts } from '../../daily/hijri'
+import { civilOf, dayWord, dayWordOf, NO_EIDS, type DayWord, type Eids } from '../../occasions/eid-rule'
 
 export type CalEvent = { key: string; name: string; hadith_id: string; when: { month?: number | 'each'; days?: string; weekdays?: string[]; night?: boolean }[] }
 export const EVENTS = calendar.events as CalEvent[]
@@ -41,6 +42,19 @@ export function eventsOn(h: { month: number; day: number }, weekday: number): Ca
   return all.some((e) => NO_DOT.has(e.key)) ? all.filter((e) => !FASTING.has(e.key)) : all
 }
 
+const EIDS = new Set(['eid_fitr', 'eid_adha'])
+/** The events of a civil day, by the one rule on the Eids (occasions/eid-rule.ts): the table above by the day's date,
+ *  counted from an Eid announced near it; an Eid named only where it may be said; no voluntary fast on a day that is an
+ *  Eid's or Tashreeq's, or may be, an Arafah nobody has vouched for among them (`unsure`: its name stands in the «غدًا» line,
+ *  fasting-model.ts). Every screen, reminder, widget and export takes a day's events from here, never from the table itself
+ *  (worker/test/eid-guard-1224.test.ts). */
+export const eventsOf = (w: DayWord, weekday: number): CalEvent[] => eventsOn(w.h, weekday).filter((e) => (EIDS.has(e.key) ? e.key === w.eid : !((w.noFast || w.unsure) && FASTING.has(e.key))))
+/** The same for a local date after the offset; `read` the day its words are read on (today, on a screen). */
+export function eventsOfDate(date: Date, offset: number, eids: Eids = NO_EIDS, read: Date = new Date()): CalEvent[] {
+  const w = dayWord(civilOf(date), offset, eids, civilOf(read))
+  return w ? eventsOf(w, date.getDay()) : []
+}
+
 export type CalDay = { date: Date; h: { day: number; month: number; year: number }; weekday: number; events: CalEvent[]; fasting: boolean }
 
 /** Local noon of a date (DST-safe stepping). */
@@ -48,8 +62,9 @@ export const noon = (d: Date) => new Date(d.getFullYear(), d.getMonth(), d.getDa
 const sameDay = (a: Date, b: Date) => a.getFullYear() === b.getFullYear() && a.getMonth() === b.getMonth() && a.getDate() === b.getDate()
 export { sameDay }
 
-/** The Hijri month around `anchor` (local dates), with the offset in days; null without Umm al-Qura. */
-export function monthAround(anchor: Date, offset: number): CalDay[] | null {
+/** The Hijri month around `anchor` (local dates), with the offset in days; null without Umm al-Qura. `eids`: what is known
+ *  of the two Eids; `read`: today, when the page is read (eid-rule.ts). */
+export function monthAround(anchor: Date, offset: number, eids: Eids = NO_EIDS, read: Date = new Date()): CalDay[] | null {
   const at = noon(anchor)
   const h0 = hijriParts(at, offset)
   if (!h0) return null
@@ -59,7 +74,7 @@ export function monthAround(anchor: Date, offset: number): CalDay[] | null {
     const date = noon(new Date(first.getTime() + i * DAY))
     const h = hijriParts(date, offset)!
     if (i > 0 && h.day === 1) break
-    const events = eventsOn(h, date.getDay())
+    const events = eventsOf(dayWordOf(civilOf(date), h, eids, civilOf(read))!, date.getDay())
     const fasting = events.some((e) => FASTING.has(e.key)) && !events.some((e) => NO_DOT.has(e.key))
     days.push({ date, h, weekday: date.getDay(), events, fasting })
   }

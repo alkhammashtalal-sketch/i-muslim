@@ -1,3 +1,4 @@
+import { lazy } from 'react'
 import { ADHAN_CREDIT, ALERT_TEXT } from '../native/alert-strings'
 import { ADHAN_SOURCES, ADHAN_TEXT } from '../native/adhan-strings'
 import { MUEZZIN_CREDITS, muezzinName } from '../native/muezzins'
@@ -5,6 +6,7 @@ import { levelLabel, machineUi, useI18n } from '../i18n'
 import { isNative } from '../native/platform'
 import { fmt, numFmt } from '../quran/format'
 import { LEVELS } from '../trust/level-strings'
+import { InStyle } from '../v2/in-style'
 import { CONTENT_COUNTS, hasMukhtasar, uiName } from '../v2/lang/served'
 import { sitePage } from '../v2/site/links'
 import { SITE_LINKS } from '../v2/site/strings'
@@ -22,6 +24,10 @@ import './about.css'
 // Quran inside the app) shows in the iOS/Android app only; a content language without al-Mukhtasar is told so; the
 // eight machine-translated languages carry the badge «ترجمة آلية» under the title, as the app marks them elsewhere.
 
+// The same page in «حبر» (theme/about/AboutInk.tsx; rest-ink.md «عن التطبيق والمصادر»), in a build with VITE_THEME_INK=on only:
+// this page's own content, handed to its drawing there; in any other build it is null (v2/in-style.tsx).
+const AboutInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../theme/about/AboutInk')) : null
+
 export function About() {
   const { t, lang, content } = useI18n()
   const a = ABOUT[lang]
@@ -30,7 +36,7 @@ export function About() {
   // «٣٠ لغة», «٩ لغات», "30 languages": the count with its noun by the language's plural rules (reply 0043-add3).
   const plural = new Intl.PluralRules(lang)
   const count = (n: number) => fmt(t.langCount[plural.select(n) as keyof typeof t.langCount] ?? t.langCount.other, { n: numFmt(lang)(n) })
-  return (
+  const page = (
     <main id="main" className="page" tabIndex={-1}>
       <h1>{t.aboutTitle}</h1>
       {machineUi(lang) && (
@@ -137,13 +143,14 @@ export function About() {
         {/* The Two Holy Mosques' muezzins (decision 425): by name and mosque, with the pages their recordings came from. */}
         <p data-testid="about-adhan-permission">{(ADHAN_TEXT[lang] ?? ADHAN_TEXT.ar).sourcesPermission}</p>
         {MUEZZIN_CREDITS.map((x) => (
-          <p key={x.key}>
+          <p key={x.key} className="about-pages">
             <span>{`${muezzinName(x.key, lang)} (${(ADHAN_TEXT[lang] ?? ADHAN_TEXT.ar).mosques[x.mosque]}): `}</span>
             <span dir="ltr" lang="en">
               {x.pages.map((u, n) => (
                 <span key={u}>
                   {n > 0 && ' · '}
-                  <a className="text-link" href={u} target="_blank" rel="noopener noreferrer">
+                  {/* An address has no spaces: it breaks anywhere, or it is wider than the phone and the page moves sideways. */}
+                  <a className="text-link" style={{ overflowWrap: 'anywhere' }} href={u} target="_blank" rel="noopener noreferrer">
                     {u.replace('https://', '')}
                   </a>
                 </span>
@@ -163,4 +170,5 @@ export function About() {
       <p className="small">{fmt(t.versionLine, { v: __APP_VERSION__ })}</p>
     </main>
   )
+  return AboutInk ? <InStyle ink={<AboutInk title={t.about}>{page.props.children}</AboutInk>} ornate={page} /> : page
 }

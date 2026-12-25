@@ -225,9 +225,12 @@ describe('the Ramadan page and card through the engine (ramadan-model.ts ramadan
     expect(st(t, true)).toMatchObject({ phase: 'ramadan', dayN: 1 })
     expect(st(t, false)).toMatchObject({ phase: 'shaban', daysLeft: 1 })
   })
-  it('the last day after Maghrib: over once applied; the last day while a reading holds it', () => {
+  it('the last day after Maghrib: over once applied and announced; the last day while a reading holds it', () => {
     const t = new Date(maghribOf('2027-03-08') + 5 * 60_000)
-    expect(st(t, false)).toMatchObject({ phase: 'before' })
+    // (nobody has said yet that it was the last: quiet, not a count to the next one; the reviewer's note of 24 December,
+    // moon-word-1224.test.ts)
+    expect(st(t, false)).toMatchObject({ phase: 'off', dayN: undefined, ramadan: { year: 1448 } })
+    expect(ramadanShownState(t, TZ, 0, false, times, 'maghrib', { fitr: ymd('2027-03-09'), adha: null, kingdom: 0 })).toMatchObject({ phase: 'before' })
     expect(st(t, true)).toMatchObject({ phase: 'ramadan', dayN: 29 })
   })
   it('turned off by the server in the month: «off», no day, no card', () => {
@@ -249,17 +252,18 @@ describe('the suhoor’s Ramadan days follow the kill switch (suhoor.ts)', () =>
 })
 
 describe('the kill switch reaches the phone’s alarms with the app closed (occasions-148 review)', () => {
-  it('the native slots are tagged Ramadan only when Ramadan under every offset kept; the person’s own fast under one keeps it untagged', () => {
+  it('the native slots are tagged Ramadan when Ramadan under every offset kept; none is kept under one that makes the day an Eid or the day after it', () => {
     const prefs = { ...SUHOOR_DEFAULTS, on: true, monThu: true }
     const by = suhoorSlotsByGlobal({ place: RIYADH, ...OPTS, user: 0, prefs, now: at('2027-03-05', 20), days: 4 })
     const of = (d: string) => by.find((x) => x.day === d)
-    // 8 Mar is a Monday: Ramadan under −2, −1, 0; Eid under +1; the person’s Monday (2 Shawwal) under +2
-    expect(of('2027-03-08')?.globals).toEqual([-2, -1, 0, 2])
-    expect(of('2027-03-08')?.ramadan).toBe(false)
+    // 8 Mar is a Monday: Ramadan under −2, −1, 0; Eid under +1; and under +2 the 2nd of Shawwal, which unannounced may be
+    // the Eid itself, so no longer the person’s Monday (occasions/eid-rule.ts)
+    expect(of('2027-03-08')?.globals).toEqual([-2, -1, 0])
+    expect(of('2027-03-08')?.ramadan).toBe(true)
     expect(of('2027-03-07')?.ramadan).toBe(true)
     const n = suhoorNative(by, prefs, 'ar', TZ, 'إيقاف', { global: 0, globalAt: 5, ramadanOn: false })
     expect(n.ramadanOn).toBe(false)
-    expect(n.slots.find((x) => x.day === '2027-03-08')?.ramadan).toBeUndefined()
+    expect(n.slots.find((x) => x.day === '2027-03-08')?.ramadan).toBe(true)
     expect(n.slots.find((x) => x.day === '2027-03-07')?.ramadan).toBe(true)
     expect(suhoorNative(by, prefs, 'ar', TZ, 'إيقاف', { global: 0 }).ramadanOn).toBeUndefined()
   })
@@ -303,16 +307,19 @@ describe('the server file’s read (v2/daily/store.ts loadServerHijri)', () => {
   it('one offset for the engine and the Ramadan card and page (occasions-148 review): the device’s +1 before the server answers, never 0', async () => {
     // the server said +1 yesterday; today its answer is still on the way (a slow network) when the home draws
     mem.set('muslim.hijri.global.v1', '1')
-    mem.set('muslim.hijri.server.v1', JSON.stringify({ at: 1, occasions: { ramadan: { on: true }, lastTen: { on: true } } }))
+    mem.set('muslim.hijri.server.v1', JSON.stringify({ at: Date.parse('2027-02-06T09:00:00Z'), occasions: { ramadan: { on: true }, lastTen: { on: true } } }))
     vi.stubGlobal('fetch', () => new Promise(() => {}))
     const occ = await import('../../web/src/occasions/occasion-store')
     const now = new Date('2027-02-07T09:00:00Z') // 7 Feb, noon in Riyadh: 1 Ramadan under +1, 30 Sha'ban under 0
     expect(occ.shownOccasions(now)).toEqual(['ramadan'])
-    expect(occ.occasionOffset(now)).toBe(1)
+    // the +1 is in the calendar itself, from the file kept, for the month it was said about (24 December 2026,
+    // shared/hijri-months.ts): what is added over it is the person's own, none here
+    expect(occ.occasionOffset(now)).toBe(0)
     // the card and the page count by the engine's offset: Ramadan's first day, not «off»
-    const card = ramadanShownState(now, TZ, occ.occasionOffset(now), true, null)
+    const model = await import('../../web/src/v2/daily/ramadan/ramadan-model')
+    const card = model.ramadanShownState(now, TZ, occ.occasionOffset(now), true, null)
     expect([card.phase, card.dayN]).toEqual(['ramadan', 1])
-    // what the card showed before (useHijriOffset at 0 until the fetch): not Ramadan on a true Ramadan day
+    // what the card showed before (nothing of the server's until the fetch): not Ramadan on a true Ramadan day
     expect(ramadanShownState(now, TZ, 0, true, null).phase).not.toBe('ramadan')
     // and the hook's first value is now the device's last good read
     const store = await import('../../web/src/v2/daily/store')

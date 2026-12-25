@@ -11,7 +11,7 @@ const ar: Strings = {
   suggestionsTitle: 'أسئلة مقترحة',
   inputLabel: 'سؤالك',
   placeholder: 'اكتب سؤالك…',
-  send: 'إرسال',
+  send: 'أرسل',
   settings: 'الإعدادات',
   sources: 'المصادر',
   close: 'إغلاق',
@@ -36,10 +36,10 @@ const ar: Strings = {
   explanationRefs: 'المراجع',
   tafsirFrom: 'التفسير المعتمد',
   fullText: 'النص كاملًا',
-  copyWithRef: 'نسخ مع المرجع',
+  copyWithRef: 'انسخ مع المصدر',
   copied: 'نُسخ',
-  share: 'مشاركة',
-  report: 'إبلاغ عن خطأ',
+  share: 'شارك',
+  report: 'أبلغ عن خطأ',
   askScholar: 'اسأل الجهة المختصة',
   disclaimer: 'هذه الإجابة مأخوذة من مصدر معتمد ولا تُعد فتوى.',
 
@@ -65,16 +65,16 @@ const ar: Strings = {
 
   loadingSearch: 'أبحث في المصادر…',
   loadingVerify: 'أتحقق من النص…',
-  askSearching: 'نبحث في المصادر الموثوقة…',
-  askReviewing: 'نراجع النصوص المطابقة…',
+  askSearching: 'أبحث في المصادر الموثوقة…',
+  askReviewing: 'أراجع النصوص المطابقة…',
   errConnection: 'تعذّر الاتصال. تحقّق من الشبكة وحاول مرة أخرى.',
-  retry: 'إعادة المحاولة',
+  retry: 'أعد المحاولة',
   offline: 'أنت غير متصل بالإنترنت',
   errRateLimited: "اكتمل عدد الأسئلة المتاح لهذا اليوم، ويسعدنا سؤالك غدًا.",
   errMonthlyCap: "الإجابات الجديدة متوقفة مؤقتًا حتى أول الشهر القادم. وبقية التطبيق متاحة، ومعها الأسئلة الشائعة والإجابات السابقة.", // the month's model budget (reply 0037 §5): only new answers stop
   errAnswersLimited: "اكتمل عدد الإجابات الجديدة المتاح لهذا اليوم، ويسعدنا سؤالك غدًا. وبقية التطبيق متاحة، ومعها الأسئلة الشائعة والإجابات السابقة.", // the day's 60 new answers per device
   errBurst: "وصلت أسئلة كثيرة في وقت قصير. أعد سؤالك بعد دقيقة من فضلك.", // 6 new answers in a minute per device
-  errBadInput: "يتسع السؤال لـ ٥٠٠ حرف؛ يمكنك اختصاره قليلًا.",
+  errBadInput: "يتسع السؤال لـ٥٠٠ حرف؛ يمكنك اختصاره قليلًا.",
   errServer: 'حدث خطأ من جهتنا. حاول مرة أخرى.',
 
   sourcesTitle: 'من أين تأتي الإجابات؟',
@@ -120,15 +120,15 @@ const ar: Strings = {
   before: 'ما قبله',
   after: 'ما بعده',
   openSource: 'فتح المصدر الأصلي ↗',
-  copy: 'نسخ',
+  copy: 'انسخ',
 
-  reportTitle: 'الإبلاغ عن خطأ',
+  reportTitle: 'أبلغ عن خطأ',
   reportIntro: 'ما الخطأ في هذا النص؟',
   reasonMismatch: 'النص غير مطابق للمصدر',
   reasonRef: 'المرجع خاطئ',
   reasonTranslation: 'الترجمة غير دقيقة',
   reasonOther: 'أخرى',
-  reportSend: 'إرسال',
+  reportSend: 'أرسل',
   reportSent: 'شكرًا لك، وصل بلاغك.',
   reportPrivacy: 'نرسل رقم المقطع والسبب فقط، دون نص سؤالك أو أي بيانات شخصية.',
 
@@ -174,7 +174,7 @@ const ar: Strings = {
   continueReading: "تابع القراءة",
   modeLabel: "طريقة القراءة",
   modeMushaf: "صفحة", // reply 0032 D-10: «آيات/صفحة»
-  modeAyah: "آيات",
+  modeAyah: "آية آية",
   pageMark: "صفحة {n}",
   ayahButton: "الآية {n}",
   ayahSheetTitle: "{name}: {a}",
@@ -192,7 +192,7 @@ const ar: Strings = {
   nextAyah: "الآية التالية",
   askAboutAyah: "اسأل عن هذه الآية",
   askAboutAyahDraft: "ما معنى الآية {a} من سورة {name}؟",
-  readerLoading: "جارٍ التحميل…",
+  readerLoading: "يُحمَّل…",
   readerNotFound: "لم أجد هذه السورة أو الآية.",
   readerSourceNote: "نص القرآن من مشروع المصحف الإلكتروني بجامعة الملك سعود، كما هو.",
   featuredTitle: "آية من القرآن الكريم",
@@ -229,7 +229,7 @@ const ar: Strings = {
   starterPrev: "الخطوة السابقة: {title}",
   starterLast: "هذه آخر خطوة في المسار.",
   storiesTitle: "قصص من السنة",
-  storiesIntro: "مواقف حقيقية من حياة النبي ﷺ وأصحابه {topic}، كل قصة بنصها ودرجتها وشرحها. اضغط أي قصة تقرأها.",
+  storiesIntro: "مواقف حقيقية من حياة النبي ﷺ وأصحابه {topic}، كل قصة بنصها ودرجتها وشرحها. اضغط أي قصة لتقرأها.",
   storiesChapter: "باب: {name}",
   storiesChapters: "أبواب: {names}",
 
@@ -266,7 +266,7 @@ const ar: Strings = {
   explainSource: "المصدر: التفسير الميسر ↗",
   explainUnavailable: "تعذّر إعداد الشرح الآن. التفسير الميسر أعلاه هو المرجع.",
   badgeMTUntested: "ترجمة آلية — لغة غير مختبرة",
-  aboutLanguages: "واجهة التطبيق بعشر لغات: العربية والإنجليزية مراجَعتان، والثماني الأخرى ترجمة آلية. ومعاني الآيات بـ{m} غير العربية، من «موسوعة القرآن الكريم» و«مشروع آيات» بجامعة الملك سعود. وتفسير «المختصر» مترجمًا بـ{x}. والأحاديث مع شرحها بـ{h}، ما ترجمته منها «موسوعة الأحاديث النبوية». كلها ترجمات منشورة، ولا نترجم آية ولا حديثًا آليًا. وفي بعض الآيات ترجمة آلية مراجَعة للتفسير الميسر، عليها وسم واضح.",
+  aboutLanguages: "واجهة التطبيق بـ١٢٨ لغة: العربية والإنجليزية بمراجعة بشرية، والباقي ترجمة آلية، وما لم يُترجم منه بعد يظهر بالإنجليزية. ومعاني الآيات بـ{m} غير العربية، من «موسوعة القرآن الكريم» و«مشروع آيات» بجامعة الملك سعود. وتفسير «المختصر» مترجمًا بـ{x}. والأحاديث مع شرحها بـ{h}، ما ترجمته منها «موسوعة الأحاديث النبوية». كلها ترجمات منشورة، ولا نترجم آية ولا حديثًا آليًا. وفي بعض الآيات ترجمة آلية مراجَعة للتفسير الميسر، عليها وسم واضح.",
   langCount: {"one": "لغة واحدة", "two": "لغتين", "few": "{n} لغات", "many": "{n} لغة", "other": "{n} لغة"},
 
   // Rule 13 (CLAUDE.md §3): fixed line under every «شروط الصلاة» passage
@@ -282,7 +282,7 @@ const ar: Strings = {
   voiceAsk: "اسأل بصوتك",
   voiceListening: "جارٍ الاستماع…",
   voiceTranscribing: "جارٍ تحويل الصوت إلى نص…",
-  voiceUnclear: "لم أسمع جيدًا، جرّب مرة أخرى",
+  voiceUnclear: "لم أسمع جيدًا، حاول مرة أخرى",
   voiceUnsupported: "المتصفح لا يدعم التسجيل",
   voiceDenied: "الإذن مرفوض. يمكنك السماح بالميكروفون من إعدادات المتصفح.",
   voiceStop: "أوقف التسجيل وحوّله إلى نص",
@@ -297,7 +297,7 @@ const ar: Strings = {
   voiceChat: "محادثة صوتية",
   voiceSendingSoon: "سأرسل سؤالك بعد لحظات…",
   voiceSendCancel: "إلغاء",
-  voiceStopReading: "إيقاف القراءة",
+  voiceStopReading: "أوقف القراءة",
   voiceReading: "جارٍ القراءة…",
   voiceTalk: "تكلّم",
   voiceNoVoice: "لا يتوفر صوت لهذه اللغة على جهازك",
@@ -317,8 +317,8 @@ const ar: Strings = {
 
   // The content language's meanings saved on the device in the app (reply 0037 §3.6): a quiet line with the size and
   // the progress; it asks first only above 20 MB.
-  meaningsSaving: "نحفظ معاني الآيات بلغتك على جهازك لتقرأها بلا اتصال",
-  meaningsAsk: "هل نحفظ معاني الآيات بلغتك على جهازك لتقرأها بلا اتصال؟",
+  meaningsSaving: "نحفظ معاني الآيات بلغتك على جهازك لتقرأها بلا إنترنت",
+  meaningsAsk: "هل نحفظ معاني الآيات بلغتك على جهازك لتقرأها بلا إنترنت؟",
   meaningsSaveNow: "احفظها",
   meaningsNotNow: "ليس الآن",
   meaningsSaved: "حُفظت معاني الآيات على جهازك",

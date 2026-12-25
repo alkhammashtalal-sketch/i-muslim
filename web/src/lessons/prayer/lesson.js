@@ -29,7 +29,7 @@ import { fatihaSources } from './fatiha-audio.js'
 // prayer of the definitions it is given (opts.prayers: prayers.js), with its rakahs, its recitation and today's time
 // from the prayer-times screen (opts.times). A chosen prayer's steps are the approved steps, every rakah written out
 // (prayers.js buildSteps, from template.js): its map at the top (a dot for each rakah, a mark at each tashahhud, and
-// «الركعة ٣ من ٤ · السجدة الثانية»), the template's line at the top of a step with the texts it rests on, and
+// «الركعة ٣ من ٤، السجدة الثانية»), the template's line at the top of a step with the texts it rests on, and
 // «تدرّب معي» («للتدرّب قبل الصلاة»): what is said, in order, in large type, one part after another. The rest of
 // the page is the approved lesson as it was.
 // Add-on 0072-add17 (the independent review of batch 1): one choice before the prayer, «أصلّي: منفردًا أو إمامًا /
@@ -51,7 +51,7 @@ export const PRAYER_T = {
     rakat: (n) => (n === 2 ? 'ركعتان' : n === 3 ? 'ثلاث ركعات' : n === 4 ? 'أربع ركعات' : `${AR(n)} ركعات`),
     today: 'اليوم',
     timesNote: 'الأوقات من شاشة المواقيت، لمكانك.',
-    noPlace: 'حدّد مكانك في شاشة المواقيت، فيظهر هنا وقت كل صلاة.',
+    noPlace: 'اختر مدينتك في شاشة المواقيت، فيظهر هنا وقت كل صلاة.',
     timesOpen: 'شاشة المواقيت',
     other: 'اختر صلاة أخرى',
     prayerOf: (name) => `صلاة ${name}`,
@@ -169,7 +169,6 @@ useSet(opts.prayers)
 const T = {
   ar: {
     name: 'مسلم', sub: 'علّمني الصلاة', dir: 'rtl',
-    review: 'صفحة مراجعة لاعتماد طلال، وليست في التطبيق بعد. المثال ركعتا الفجر.',
     langBtn: 'English', langAria: 'اعرض الصفحة بالإنجليزية',
     themeDay: 'نهار', themeNight: 'ليل', themeAria: 'بدّل بين النهار والليل',
     kicker: ['تمهيد', 'الركعة الأولى', 'الركعة الثانية', 'ملحق: مثال من صلاة الظهر', 'بعد الصلاة', 'ملحق'],
@@ -179,12 +178,12 @@ const T = {
     translitH: 'النطق', qfSrc: 'النطق اللاتيني · Quran Foundation',
     meaningHadith: 'معناه من شرح موسوعة الأحاديث',
     full: 'النص كاملًا كما في الموسوعة',
-    hadithSrc: (h) => `موسوعة الأحاديث النبوية المترجمة · الإصدار ${h.ar.version} · رقم ${ar(h.id)}`,
+    hadithSrc: (h) => `موسوعة الأحاديث النبوية المترجمة · الإصدار ${arVersion(h.ar.version)}، رقم ${ar(h.id)}`,
     openHadith: 'افتحه في الموسوعة',
     quranSrc: 'نص المصحف والتفسير الميسر: المصحف الإلكتروني بجامعة الملك سعود',
     openQuran: 'افتح الآية في موقعها',
     tafsirH: (ref) => `التفسير الميسر · ${ref}`,
-    tapAyah: 'المس أي آية لترى تفسيرها.',
+    tapAyah: 'اضغط أي آية لترى تفسيرها.',
     example: 'مثال: سورة الإخلاص',
     listen: 'استمع للفاتحة', pause: 'إيقاف مؤقت', resume: 'أكمل الاستماع',
     reciter: (n) => `التلاوة بصوت ${n} · موقع إم بي ثري قرآن. ولا يُطلب الصوت إلا عند الضغط.`, site: 'افتح الموقع',
@@ -232,7 +231,6 @@ const T = {
   },
   en: {
     name: 'Muslim', sub: 'Teach me the prayer', dir: 'ltr',
-    review: 'A review page for Talal’s approval, not in the app yet. The worked example is the two rakahs of Fajr.',
     langBtn: 'العربية', langAria: 'Show the page in Arabic',
     themeDay: 'Day', themeNight: 'Night', themeAria: 'Switch between day and night',
     kicker: ['Introduction', 'First rakah', 'Second rakah', 'Appendix: an example from Dhuhr', 'After the prayer', 'Appendix'],
@@ -323,6 +321,10 @@ if (TR) {
 }
 const quranRef = (ref) => (TR ? TR.fill('Quran {ref}', { ref }) : `Quran ${ref}`)
 const ar = (n) => String(n).replace(/\d/g, (d) => '٠١٢٣٤٥٦٧٨٩'[d])
+// an edition's number in Arabic («١٫٧٫٠»), as Virtue.tsx writes the encyclopedia's (the council of 24 Dec 2026, item 12)
+const arVersion = (v) => ar(String(v).replace(/^v/, '')).replace(/\./g, '٫')
+// between two of the lesson's numbers: the comma in Arabic, where «·» reads as a zero (the council of 24 Dec 2026, item 2)
+const apart = () => (state.lang === 'ar' ? '، ' : ' · ')
 
 // ---- state ----
 const qs = new URLSearchParams(location.search)
@@ -486,14 +488,14 @@ function closeLine(F) {
   if (L.field === 'hadeeth') lines.push(sourceLine(L.id))
   else {
     const ids = [L.id, ...(state.lang === 'en' && F.line_en ? [F.line_en.id] : [])]
-    lines.push(h('p', { class: 'src' }, h('span', { text: `${partLabel(L.field)} · ${ids.map((i) => (state.lang === 'ar' ? ar(i) : i)).join(' · ')}` })))
+    lines.push(h('p', { class: 'src' }, h('span', { text: `${[partLabel(L.field), ...ids.map((i) => (state.lang === 'ar' ? ar(i) : i))].join(apart())}` })))
   }
   return lines
 }
 function evidenceDetails(F) {
   const t = T[state.lang]
   const evIds = [...new Set(F.evidence.map((x) => x.id))] // a hadith with two excerpts (text and explanation) is named once
-  return F.evidence.length ? h('details', { class: 'full feet-ev' }, h('summary', { text: `${t.feetEv} · ${evIds.map((x) => (state.lang === 'ar' ? ar(x) : x)).join(' · ')}` }), ...F.evidence.map((x) => excerptBlock(x))) : null
+  return F.evidence.length ? h('details', { class: 'full feet-ev' }, h('summary', { text: `${[t.feetEv, ...evIds.map((x) => (state.lang === 'ar' ? ar(x) : x))].join(apart())}` }), ...F.evidence.map((x) => excerptBlock(x))) : null
 }
 function feetBlock(st) {
   const t = T[state.lang]
@@ -571,23 +573,25 @@ function rulingBlock(st) {
 // a Latin run in Arabic text (a reference such as «580b» or «Book 5, Hadith 148») in its own isolate, so it and the
 // brackets round it keep their places in the Arabic line; the text is unchanged (a <bdi> adds no characters)
 const LATIN = /[A-Za-z0-9][A-Za-z0-9 .,:/_-]*[A-Za-z0-9]|[A-Za-z]/g
-function isolated(text) {
+function isolated(text, write = (s) => s) {
   const out = []
   let at = 0
   for (const m of text.matchAll(LATIN)) {
     if (!/[A-Za-z]/.test(m[0])) continue
-    if (m.index > at) out.push(document.createTextNode(text.slice(at, m.index)))
+    if (m.index > at) out.push(document.createTextNode(write(text.slice(at, m.index))))
     const b = document.createElement('bdi')
     b.textContent = m[0]
     out.push(b)
     at = m.index + m[0].length
   }
-  if (at < text.length) out.push(document.createTextNode(text.slice(at)))
+  if (at < text.length) out.push(document.createTextNode(write(text.slice(at))))
   return out
 }
 function evItem(p) {
   const t = T[state.lang]
-  const part = (k, cls) => (p[k] ? h(cls === 'inline' ? 'span' : 'p', { class: cls, lang: 'ar', dir: 'rtl', 'data-ref': `evidence:${p.row}`, 'data-col': p[k].col, 'data-start': p[k].start, 'data-end': p[k].end }, ...isolated(p[k].text)) : null)
+  // the source's number and its grader's in Arabic digits on the Arabic page (the council of 24 Dec 2026, item 12); a Latin
+  // run («Book 2, Hadith 363») and the hadith's own words as they are
+  const part = (k, cls) => (p[k] ? h(cls === 'inline' ? 'span' : 'p', { class: cls, lang: 'ar', dir: 'rtl', 'data-ref': `evidence:${p.row}`, 'data-col': p[k].col, 'data-start': p[k].start, 'data-end': p[k].end }, ...isolated(p[k].text, state.lang === 'ar' && (k === 'takhrij' || k === 'grade') ? ar : undefined)) : null)
   const meta = (k) => (p[k] ? h('p', { class: 'src' }, h('span', { text: t.evParts[k] + ': ' }), part(k, 'inline')) : null)
   return h('div', { class: 'how-item ev-item ' + p.src },
     p.topic ? h('p', { class: 'topic', text: p.topic[state.lang] }) : null,
@@ -746,9 +750,9 @@ function lessonMap() {
       const A = DATA.quran[s.say.ayat[0]], B = DATA.quran[s.say.ayat.at(-1)]
       q = state.lang === 'ar' ? `${A.sura_name} ${ar(A.aya)}–${ar(B.aya)}` : quranRef(`${A.sura}:${A.aya}–${B.aya}`)
     }
-    const idText = [...ids.map((i) => (state.lang === 'ar' ? ar(i) : i)), q].filter(Boolean).join(' · ')
+    const idText = [...ids.map((i) => (state.lang === 'ar' ? ar(i) : i)), q].filter(Boolean).join(apart())
     // in a prayer, each step with its rakah (add-on 0072-add13)
-    const title = PRAYER && s.at?.r ? `${t.rakahN(s.at.r)} · ${s.title[state.lang]}` : s.title[state.lang]
+    const title = PRAYER && s.at?.r ? `${t.rakahN(s.at.r)}${apart()}${s.title[state.lang]}` : s.title[state.lang]
     return h('li', {}, h('span', { class: 'n', text: state.lang === 'ar' ? ar(s.n + 1) : String(s.n + 1) }),
       h('span', {}, h('button', { type: 'button', onclick: () => go(s.n), text: title }), h('br'), h('span', { class: 'ids', text: idText })))
   }))]
@@ -790,7 +794,7 @@ const kickerOf = (st) => (PRAYER ? `${T[state.lang].prayerOf(PRAYER.name[state.l
 function posOf(st) {
   const t = T[state.lang]
   const name = st.posName?.[state.lang] ?? st.title[state.lang]
-  return st.at.r ? `${t.rakahOf(st.at.r, PRAYER.rakat)} · ${name}` : name
+  return st.at.r ? `${t.rakahOf(st.at.r, PRAYER.rakat)}${apart()}${name}` : name
 }
 
 // the prayer's map: a dot for each rakah, a mark at each tashahhud, and where you are. Each opens its first step (or,
@@ -927,7 +931,7 @@ function prayerBar() {
 function stepCard(st) {
   const t = T[state.lang]
   RV?.resetStep() // each hadith's translation once in the step
-  const stepBtn = (k) => { const s = STEPS.find((x) => x.key === k); return h('button', { type: 'button', onclick: () => go(s.n), text: `${state.lang === 'ar' ? ar(s.n + 1) : s.n + 1} · ${s.title[state.lang]}` }) }
+  const stepBtn = (k) => { const s = STEPS.find((x) => x.key === k); return h('button', { type: 'button', onclick: () => go(s.n), text: `${state.lang === 'ar' ? ar(s.n + 1) : s.n + 1}${apart()}${s.title[state.lang]}` }) }
   const intro = PRAYER ? fillWords((SET.words[PRAYER.intro] ?? SET.words.intro)[state.lang], { name: PRAYER.name[state.lang] }) : t.intro
   // the four fixed fields of every step (add-on 0071-add8 §أ): what to do (our sentence), what to say, the evidence, its
   // ruling; the close-ups after «what to do»; under «the evidence» our data first, then sunnah.com (add-on 0071-add10).
@@ -1083,7 +1087,7 @@ function renderPractice() {
     const line = state.lang === 'en' && RV ? RV.ayahLine(A, 'p', 'pm-mean') : FALLBACK
     if (line !== FALLBACK) meaning = line
     else if (state.lang === 'en') meaning = ayahPart(A, 'text_en', 'p', { class: 'en-text pm-mean', lang: 'en', dir: 'ltr' })
-    src = h('p', { class: 'src' }, h('span', { text: `${state.lang === 'ar' ? `${A.sura_name} ${ar(A.aya)}` : quranRef(`${A.sura}:${A.aya}`)} · ${t.quranSrc}` }), h('a', { href: A.url, target: '_blank', rel: 'noopener', text: t.openQuran }))
+    src = h('p', { class: 'src' }, h('span', { text: `${state.lang === 'ar' ? `${A.sura_name} ${ar(A.aya)}` : quranRef(`${A.sura}:${A.aya}`)}${apart()}${t.quranSrc}` }), h('a', { href: A.url, target: '_blank', rel: 'noopener', text: t.openQuran }))
   } else if (b.kind === 'binbaz') {
     big = h('p', { class: 'ar pm-big', lang: 'ar', dir: 'rtl', 'data-ref': `binbaz:${b.r.id}`, 'data-kind': 'excerpt', 'data-start': b.r.start, 'data-end': b.r.end, text: b.r.text })
     // its meaning in English as HadeethEnc's translation words it, where the step names one
@@ -1146,10 +1150,13 @@ function placeTags(v) {
 async function makeCompanion(canvas) {
   // the painted figure (add-on 00:40ب, awaiting Talal's approval; VITE_LESSONS_PAINTED): the toon figure with its ink line
   // on the same painting, the add-on's camera and zoom; else the approved scene
-  if (PREM?.painted) COURT = makePainted(() => canvas.closest('.stage'), PREM.painted.Outline)
+  // in «حبر» the board's man in the whole court (../ink-scene.js, given by that style's page alone)
+  if (PREM?.ink) COURT = PREM.ink('prayer', () => canvas.closest('.stage'))
+  else if (PREM?.painted) COURT = makePainted(() => canvas.closest('.stage'), PREM.painted.Outline)
   else if (PREM) COURT = makeCourt(() => canvas.closest('.stage'))
   // the scene's checks (web/e2e/lessons-premium-140.spec.ts) read the figure and the camera with ?probe=1, only here
   if (PREM && qs.get('probe') === '1') window.__lessonProbe = { companion: () => companion, court: () => COURT }
+  if (PREM?.ink) return createCompanion(canvas, { theme: state.theme, still, reducedMotion: () => reducedMQ.matches, onViews: placeTags, painted: COURT })
   return createCompanion(canvas, { theme: state.theme, still, reducedMotion: () => reducedMQ.matches, onViews: placeTags, ...(PREM?.painted ? { painted: COURT } : PREM ? { quality: true, court: COURT } : {}) })
 }
 
@@ -1232,7 +1239,7 @@ function footer() {
   // the tools whose code or files are in this page in the app, each licence copied from the file that came with it
   // (the review page's list, without esbuild and Playwright, which built and photographed the review page only)
   const tools = sec('tools', L === 'ar' ? 'الأدوات ورخصها' : 'Tools and their licences',
-    h('p', { text: L === 'ar' ? 'الرفيق مرسوم كله هنا بالكود في three.js: جسمه وثوبه وطاقيته وقدماه ويداه وهيئاته، ورأسه أملس بلا ملامح وجه، وأذناه شكل أملس بلا تفاصيل. لا شيء من PrayAlong: لا كود ولا نموذج ولا أصول. ونص كل رخصة أدناه منسوخ من ملف الرخصة الذي جاء مع الأداة نفسها.' : 'The companion is drawn entirely here in code with three.js: its body, thobe, cap, feet, hands and postures, and a smooth head with no facial features, its ears a plain shape with no detail. Nothing is taken from PrayAlong: no code, no model, no assets. Each licence below is copied from the licence file that came with the tool itself.' }),
+    h('p', { text: L === 'ar' ? 'الرفيق مرسوم كله بالكود في three.js، ورأسه أملس بلا ملامح وجه. ونص كل رخصة أدناه منسوخ من ملف الرخصة الذي جاء مع الأداة نفسها.' : 'The companion is drawn entirely here in code with three.js: its body, thobe, cap, feet, hands and postures, and a smooth head with no facial features, its ears a plain shape with no detail. Nothing is taken from PrayAlong: no code, no model, no assets. Each licence below is copied from the licence file that came with the tool itself.' }),
     ...(DATA.licenses || []).map((l) => h('details', { class: 'full' }, h('summary', { text: `${l.name} ${l.version} · ${l.license} · ${L === 'ar' ? l.use.ar : l.use.en}` }),
       h('p', { class: 'src' }, h('a', { href: l.repo, target: '_blank', rel: 'noopener', text: l.repo })),
       h('pre', { text: l.text }))))

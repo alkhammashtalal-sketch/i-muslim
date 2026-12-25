@@ -21,10 +21,14 @@ type S = {
   installVoice: string
 }
 
+/** The Arabic interface without an Arabic voice (the council's second list, الكلمات): what the device lacks first, then where it
+ *  is put. Beside the table and not in it, since it names one voice; the table's line («{lang}») is said of the others. */
+export const NO_ARABIC_VOICE = 'لا صوت عربيًّا في جهازك. ثبّته من إعدادات الجهاز'
+
 const LISTEN_BASE: Record<BaseLang, S> = {
   ar: {
     listen: 'استمع',
-    stop: 'إيقاف',
+    stop: 'أوقف',
     listenAyah: 'استمع للآية',
     listenMeaning: 'استمع للمعنى',
     listenName: 'استمع',

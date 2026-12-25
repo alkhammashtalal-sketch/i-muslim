@@ -20,8 +20,8 @@ export const COPIES = [
     ]),
   ),
   ['web/node_modules/@fontsource/ibm-plex-sans-arabic/LICENSE', 'fonts/LICENSE-ibm-plex-sans-arabic.txt'],
-  ['web/public/icons/icon-192.png', 'assets/icon-192.png'],
-  ['web/public/icons/apple-touch-icon.png', 'assets/apple-touch-icon.png'],
+  // The site's icons are no longer copies of the app's (add-on 0072-add285, Talal 4 Dec 23:25): assets/icon-192.png,
+  // icon-512.png, apple-touch-icon.png and favicon-32/48.png are the simplified mark of og285, pinned by site.test.ts.
   // The live date card (add-on 0072-add89 §1, site/live/): the painting and the sky's two masks at the app's own /art/
   // paths, so the app's sky.css and home.css rules work unchanged, and the shamsa's day in Amiri Bold (OFL, its
   // licence beside it), the Arabic subset the app self-hosts.
@@ -32,8 +32,12 @@ export const COPIES = [
   ['web/node_modules/@fontsource/amiri/LICENSE', 'fonts/LICENSE-amiri.txt'],
   // The live «اسم الله لليوم» (add-on 0072-add89 §2): the name card's paper, sky and shamsa at the app's /art/ paths,
   // and Amiri Regular for its ayah and quotes; loaded only when the card is built near the screen.
+  // (paper3x.webp and lapis3x.webp since all-pages-1224 §2: name-card.css names them, so the next build of live.css asks for
+  // them; the two before them stay while the built live.css still names them)
   ['web/public/art/paper.png', 'art/paper.png'],
   ['web/public/art/sky-lapis.png', 'art/sky-lapis.png'],
+  ['web/public/art/paper3x.webp', 'art/paper3x.webp'],
+  ['web/public/art/lapis3x.webp', 'art/lapis3x.webp'],
   ['web/public/art/medallion.png', 'art/medallion.png'],
   ['web/node_modules/@fontsource/amiri/files/amiri-arabic-400-normal.woff2', 'fonts/amiri-arabic-400-normal.woff2'],
 ]

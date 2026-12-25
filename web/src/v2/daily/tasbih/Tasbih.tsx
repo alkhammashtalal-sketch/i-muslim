@@ -19,6 +19,8 @@ import { DhikrSay } from '../mawaqif/DhikrSay'
 import { useSayFiles } from '../mawaqif/say-load'
 import { sayLine } from '../mawaqif/say-model'
 import { COVER_RECHECK, coverWatch } from '../../nav/useBarAutoHide'
+import { ArtRing, IN_RING } from '../../ornament/ArtKit'
+import { InStyle } from '../../in-style'
 
 type Saved = TasbihSaved
 const KEY = TASBIH_KEY
@@ -30,16 +32,21 @@ export const canVibrate = canBuzz
 // header, the ring with its 33 dots, the focus mode (polish/tasbih/TasbihPremium.tsx). Off, the branch is dead code and
 // its chunk is not in the build (as VITE_POLISH_G1, polish/flag.ts); the count, its storage and the words are the same.
 const Premium = import.meta.env.VITE_POLISH_TASBIH === 'on' ? lazy(() => import('../../polish/tasbih/TasbihPremium')) : null
+// «حبر» (relay/w1/topics/design-system-ink.md; the board tasbih.png of all-pages-1224): the same count in the reader's other
+// style, in a build with VITE_THEME_INK=on beside it. Off, the literal null, as above.
+const TasbihInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_TASBIH === 'on' ? lazy(() => import('../../../theme/tasbih/TasbihInk')) : null
 
 const ZERO = { fontSize: '9.5rem', lineHeight: 0.41 } as const
 
 export function Tasbih() {
-  if (import.meta.env.VITE_POLISH_TASBIH === 'on' && Premium)
-    return (
+  if (import.meta.env.VITE_POLISH_TASBIH === 'on' && Premium) {
+    const ornate = (
       <Suspense fallback={null}>
         <Premium />
       </Suspense>
     )
+    return TasbihInk ? <InStyle ink={<TasbihInk />} ornate={ornate} /> : ornate
+  }
   return <TasbihBefore />
 }
 
@@ -116,6 +123,30 @@ function TasbihBefore() {
   const p = limit ? Math.min(1, st.n / limit) : 0
   const afterDone = st.after && st.step === steps.length - 1 && st.n >= (steps[st.step]?.count ?? 1)
 
+  const counter = (
+    <button
+      type="button"
+      className="tasbih-ring"
+      style={{ ['--p' as string]: String(p), ...(import.meta.env.VITE_ART_KIT === 'on' ? IN_RING : null) }}
+      onClick={(e) => (e.stopPropagation(), tap())}
+      aria-label={limit ? fill(s.countAria, { n: num(st.n), of: num(limit) }) : num(st.n)}
+      data-testid="tasbih-ring"
+    >
+      {/* the lone Arabic zero is a small dot in the font: drawn larger, so it reads as «٠» (tasbih-premium.md item 4) */}
+      {/* the lone Arabic zero («٠», «۰») is a speck in the font (tasbih-premium.md item 4): drawn at nearly three
+          times the size, on a line no taller than the digits', so it reads as a zero and the ring keeps its
+          layout (inline, not in tools.css: the first screen's style sheet is at its budget, add160 §ب12) */}
+      {isDotZero(num(st.n)) ? (
+        <span className="n is-zero" style={ZERO}>
+          {num(st.n)}
+        </span>
+      ) : (
+        <span className="n">{num(st.n)}</span>
+      )}
+      {limit ? <span className="of">{fill(s.ofN, { n: num(limit) })}</span> : null}
+    </button>
+  )
+
   return (
     <>
       <ToolHead title={s.tasbihTitle} />
@@ -159,27 +190,7 @@ function TasbihBefore() {
               </p>
               {/* the steps after the prayer: their words' meaning is the hadith's translation at the screen's end */}
               {currentKey && <DhikrSay files={say} k={currentKey} meaning={!st.after} />}
-              <button
-                type="button"
-                className="tasbih-ring"
-                style={{ ['--p' as string]: String(p) }}
-                onClick={(e) => (e.stopPropagation(), tap())}
-                aria-label={limit ? fill(s.countAria, { n: num(st.n), of: num(limit) }) : num(st.n)}
-                data-testid="tasbih-ring"
-              >
-                {/* the lone Arabic zero is a small dot in the font: drawn larger, so it reads as «٠» (tasbih-premium.md item 4) */}
-                {/* the lone Arabic zero («٠», «۰») is a speck in the font (tasbih-premium.md item 4): drawn at nearly three
-                    times the size, on a line no taller than the digits', so it reads as a zero and the ring keeps its
-                    layout (inline, not in tools.css: the first screen's style sheet is at its budget, add160 §ب12) */}
-                {isDotZero(num(st.n)) ? (
-                  <span className="n is-zero" style={ZERO}>
-                    {num(st.n)}
-                  </span>
-                ) : (
-                  <span className="n">{num(st.n)}</span>
-                )}
-                {limit ? <span className="of">{fill(s.ofN, { n: num(limit) })}</span> : null}
-              </button>
+              {import.meta.env.VITE_ART_KIT === 'on' ? <ArtRing>{counter}</ArtRing> : counter}
               <p className="tool-note" style={{ textAlign: 'center', margin: '8px 0 12px' }}>
                 {s.tapHint}
               </p>

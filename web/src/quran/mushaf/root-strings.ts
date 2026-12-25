@@ -32,7 +32,7 @@ export type RootStrings = {
 const ROOTS_BASE: Record<BaseLang, RootStrings> = {
   ar: {
     rootHint: 'اكتب جذرًا، مثل: ر ح م',
-    rootResults: 'الجذر {root}: {n} موضعًا في {m} آية',
+    rootResults: 'الجذر {root}: المواضع {n}، والآيات {m}',
     rootNone: 'لا جذر بهذه الحروف في بيانات الجذور.',
     rootSuggest: 'جذور قريبة مما كتبت:',
     rootChip: 'ابحث بالجذر {root}',

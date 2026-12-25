@@ -88,7 +88,7 @@ test.describe('reading additions (0032 C)', () => {
     await expect(page.locator('.rd-saved-row')).toHaveCount(1)
     await expect(page.locator('.rd-saved-row')).toContainText('صفحة ٤٢')
     // «on your phone», no longer «only»: on the iPhone the bookmarks also go to the person's iCloud (add-on 0072-add174 §5)
-    await expect(page.locator('.rd-privacy')).toHaveText('علاماتك وملاحظاتك محفوظة على جوالك، ولا تصلنا.')
+    await expect(page.locator('.rd-privacy')).toHaveText('علاماتك وملاحظاتك محفوظة على جهازك، ولا تصلنا.')
     await pageCheck(page)
     await page.locator('.rd-saved-row a').click()
     await expect(page).toHaveURL(/\/quran\/2\/255/)
@@ -201,8 +201,9 @@ test.describe('reading additions (0032 C)', () => {
 
   test('C8 sajda: the mark from the Mushaf text, «place of a prostration of recitation», no ruling', async ({ page }) => {
     await page.goto('/quran/7/206?lang=ar')
-    // the ayah's own words (the box opens with its sura's head since the frame of the Complex's pages)
-    await expect(sheet(page).locator('.rd-ayah-box [data-testid=ayah-words]').first()).toContainText('۩')
+    // the ayah's own words, by its id (the box opens with its sura's head since the frame of the Complex's pages): in the
+    // Complex's face, or, where its files are not (web/public/uthmani, outside git), in the app's
+    await expect(sheet(page).locator('.rd-ayah-box [data-ayah="quran:7:206"]')).toContainText('۩')
     await expect(sheet(page).locator('.rd-sajda')).toHaveText(/موضع سجدة تلاوة/)
     await expect(sheet(page).locator('.rd-sajda')).not.toContainText(/واجب|سنة|مستحب/)
     await page.goto('/quran/7/205?lang=ar')

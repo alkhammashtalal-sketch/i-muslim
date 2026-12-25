@@ -1,9 +1,9 @@
 /* The luxury name card (add-on 0072-add11 §1), in the welcome painting's manner as the widgets' board draws it
  * (out/design-v2/widgets/widgets.html; web/ios/App/MuslimWidgets/Theme.swift): the sky (the painting's starred lapis,
- * since add-on 0072-add53 the painting's starless lapis sky-lapis.png drawn once as cover, never tiled, with small sharp gold stars
+ * the painting's starless lapis as a seamless tile, lapis3x.webp at 384 px (all-pages-1224 §2), with small sharp gold stars
  * drawn in code over it, as the date card's sky; SkyStarsLayer in NameCard.tsx), its gold frame, the shamsa (medallion.png, the widgets' file, drawn
  * whole) with the name in its light disc in the lapis ink #1b3466, the gold band under the sky, then the painting's
- * paper (paper.png at 320 px over #f1e6cc). Every colour of text keeps AA on its ground (the small lines on the paper
+ * paper (paper3x.webp at 320 px over #f1e6cc). Every colour of text keeps AA on its ground (the small lines on the paper
  * darker than the app's own: --muted #5f5242 6.2:1, the heads #77581c 5.0:1; the line under the name #e2c27c 8:1 on
  * the sky). Nothing moves but a chevron's turn (150 ms), and that not with reduced motion. */
 .nc {
@@ -24,7 +24,7 @@
   overflow: hidden;
   border: 1px solid rgba(167, 127, 51, 0.55);
   border-radius: 22px;
-  background: var(--nc-paper) url('/art/paper.png') center / 320px;
+  background: var(--nc-paper) url('/art/paper3x.webp') center / 320px;
   box-shadow:
     0 1px 2px var(--sh1),
     0 12px 32px var(--sh2);
@@ -37,9 +37,9 @@
   position: relative;
   isolation: isolate;
   padding: 16px 16px 18px;
-  /* The painting's own lapis with no star in it (web/scripts/sky-lapis-cut.py, from welcome-B4), drawn once over the
-   * whole header (cover, no repeat: no tile seam); the shamsa's picture melts into it by its own radial mask. */
-  background: var(--nc-field) url('/art/sky-lapis.png') center / cover no-repeat;
+  /* The painting's own lapis with no star in it (web/scripts/sky-lapis-cut.py, from welcome-B4), stitched into a
+   * tile with no seam at 3 px a point (all-pages-1224 §2); the shamsa's picture melts into it by its own radial mask. */
+  background: var(--nc-field) url('/art/lapis3x.webp') center / 384px;
   text-align: center;
 }
 /* The stars over the sky (SkyStarsLayer), above the night's tone as the date card raises its stars at night, under the
@@ -372,6 +372,10 @@
 }
 .nc-qf {
   margin-top: 6px;
+}
+/* the ayat quoted in Ibn Kathir's English, in the app's Naskh (as in the reader's sheet, reading.css) */
+.nc-qf p[lang='ar'] {
+  font-family: var(--font-text);
 }
 .nc-qf-h {
   margin: 10px 0 4px;

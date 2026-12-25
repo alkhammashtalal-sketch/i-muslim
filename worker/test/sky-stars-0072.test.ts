@@ -4,7 +4,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
-import { placeStars, STAR_GOLD, STAR_HEART, STAR_HEART_RATIO, STAR_SIZES, type SkyClear } from '../../web/src/v2/daily/names/sky-stars'
+import { pageStars, placeStars, STAR_EDGE, STAR_GOLD, STAR_HEART, STAR_HEART_RATIO, STAR_LETTER, STAR_SIZES, type SkyClear } from '../../web/src/v2/daily/names/sky-stars'
 
 const ROOT = path.resolve(__dirname, '../..')
 const read = (p: string) => fs.readFileSync(path.join(ROOT, p), 'utf8')
@@ -70,8 +70,9 @@ describe('the sky’s stars (add-on 0072-add53)', () => {
     const pairs = (t: string) => [...t.matchAll(/[({]\s*([\d.]+)f?,\s*([\d.]+)f?\s*[)}]/g)].map((m) => [Number(m[1]), Number(m[2])])
     expect(pairs(between(swift, 'static let sizes', '\n'))).toEqual(STAR_SIZES)
     expect(pairs(between(java, 'STAR_SIZES = ', ';'))).toEqual(STAR_SIZES)
-    // The star's shape: the rays on the axes r long, those between half, the waist 0.15 r; the same 16 points.
-    const shape = /i % 4 ===? 0 \? (\w+\.)?r{1,2} : \(?i % 2 ===? 0 \? (\w+\.)?r{1,2} \* 0\.5f? : (\w+\.)?r{1,2} \* 0\.15f?\)?/
+    // The star's shape: the rays on the axes r long, those between 0.72 r, the waist 0.24 r; the same 16 points (half and
+    // 0.15 before 24 December 2026: a small star was seen as a «+», no-cross-1224.test.ts).
+    const shape = /i % 4 ===? 0 \? (\w+\.)?r{1,2} : \(?i % 2 ===? 0 \? (\w+\.)?r{1,2} \* 0\.72f? : (\w+\.)?r{1,2} \* 0\.24f?\)?/
     expect(between(ts, 'export function starPath', '\n}')).toMatch(shape)
     expect(between(swift, 'struct SkyStarShape', 'struct SkyStars')).toMatch(shape)
     expect(between(java, 'Paint gold', 'private static double mulberry')).toMatch(shape)
@@ -119,9 +120,33 @@ describe('the sky’s stars (add-on 0072-add53)', () => {
     for (const a of st) for (const b of st) if (a !== b) expect(Math.hypot(a.x - b.x, a.y - b.y)).toBeGreaterThanOrEqual(26 + a.r + b.r)
     for (const x of st) expect(STAR_SIZES.map(([r]) => r)).toContain(x.r)
   })
-  it('no tiled sky and no hand-placed ✦ is left: the picture is drawn once, as cover', () => {
+  // the council of 24 Dec 2026, item 1: a star on the rāʾ of «ربِّ» read as a zāy, and one among the month's numbers as a zero
+  it('a page whose text scrolls: its stars over the first text or whole in the edges (5 %), 10 px from every letter', () => {
+    let edge = 0
+    for (const [w, h] of [[390, 2400], [320, 1800], [440, 900], [768, 3000]]) {
+      // a title at 120, full lines 20 px in from the sides, and a gap of 60 px between the paragraphs
+      const letters: SkyClear[] = [{ x: 0.3, y: 120 / h, w: 0.4, h: 30 / h }]
+      for (let y = 220; y < h; y += 26 * 6 + 60) for (let k = 0; k < 6; k++) letters.push({ x: 20 / w, y: (y + 26 * k) / h, w: 1 - 40 / w, h: 22 / h })
+      for (const seed of [1, 6, 11, 22, 31]) {
+        const st = pageStars(w, h, 1, [], letters, 120, seed)
+        expect(st).toEqual(pageStars(w, h, 1, [], letters, 120, seed)) // the same night at every opening
+        for (const x of st) {
+          const over = x.y + x.r + STAR_LETTER <= 120
+          if (!over) edge++
+          expect(over || x.x + x.r <= w * STAR_EDGE + 1e-9 || x.x - x.r >= w * (1 - STAR_EDGE) - 1e-9).toBe(true)
+          for (const c of letters) {
+            const dx = Math.max(c.x * w - (x.x + x.r), x.x - x.r - (c.x + c.w) * w, 0)
+            const dy = Math.max(c.y * h - (x.y + x.r), x.y - x.r - (c.y + c.h) * h, 0)
+            expect(Math.max(dx, dy)).toBeGreaterThanOrEqual(STAR_LETTER - 1e-6)
+          }
+        }
+      }
+    }
+    expect(edge).toBeGreaterThan(40)
+  })
+  it('no hand-placed ✦ is left: in the app the lapis is its seamless tile (all-pages-1224 §2), in the widgets drawn once', () => {
     const css = read('web/src/v2/daily/names/name-card.css')
-    expect(css).toMatch(/url\('\/art\/sky-lapis\.png'\) center \/ cover no-repeat/)
+    expect(css).toMatch(/url\('\/art\/lapis3x\.webp'\) center \/ 384px;/)
     expect(css).not.toMatch(/sky-stars\.png/)
     const theme = read('web/ios/App/MuslimWidgets/Theme.swift')
     expect(theme).not.toMatch(/TiledImage\(name:\s*"sky"/)

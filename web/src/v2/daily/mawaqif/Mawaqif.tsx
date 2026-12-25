@@ -9,7 +9,7 @@
 import { notMine } from '../../../paging/covered'
 import { AnyRich } from '../../../anylang/AnyRich'
 import { lazy, Suspense, useEffect, useMemo, useRef, useState, type ReactNode, type TouchEvent } from 'react'
-import { useI18n } from '../../../i18n'
+import { digitsIn, useI18n } from '../../../i18n'
 import { isAndroid, isNative } from '../../../native/platform'
 import { navigate } from '../../../quran/route'
 import { getHadith, hadeethEncUrl, type HadithView } from '../hadith-client'
@@ -22,7 +22,11 @@ import { mawaqifTabPath } from './mawaqif-tab'
 import { fill } from '../format'
 import { IcCarAuto, IcMic, IcNfc } from './icons'
 import { DhikrSay } from './DhikrSay'
+import { situationDeck } from './share-dhikr'
+import { ShareAsCard } from '../../cards/ShareAsCard'
+import { shareable } from '../../cards/shareable'
 import { DhikrVirtue, TimesPanel, timesOf, useNotes, type TimeKey } from '../adhkar/Virtue'
+import { InStyle } from '../../in-style'
 import { watchInk } from '../../ink-centre'
 
 /** The virtue's and the time's framed texts centred by their ink (CLAUDE.md §8; add-on 0072-add279 batch 2). */
@@ -34,6 +38,7 @@ import { keepScreenOn } from './keep-awake'
 import { MAWAQIF } from './strings-mawaqif'
 import { Words } from './Words'
 import { AutoAndroid, SituationActions } from '../../../native/android/Mawaqif'
+import { ArtFrame, UNBOXED } from '../../ornament/ArtKit'
 import './mawaqif.css'
 
 /** The premium design (relay/w1/topics/mawaqif-premium.md B10), in a build with VITE_POLISH_EMPTY=on only: the page in
@@ -42,16 +47,48 @@ import './mawaqif.css'
  *  branch is dead code, and the page is as it was. */
 const SitPremium = import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => import('../../polish/mawaqif/SituationPremium').then((m) => ({ default: m.SituationFrame }))) : null
 
-/** The situation page's frame: the daily screens' (Screen), or the premium one. */
-function SitFrame({ sit, children }: { sit: Situation; children: ReactNode }) {
+/** The same page in «حبر» (theme/adhkar/SituationInk.tsx; v2/in-style.tsx), beside it in a build with VITE_THEME_INK=on
+ *  only (and with VITE_ADHKAR_FOCUS=1, whose words its foot reads); in any other build, null. */
+const SitInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_EMPTY === 'on' && import.meta.env.VITE_ADHKAR_FOCUS === '1' ? lazy(() => import('../../../theme/adhkar/SituationInk')) : null
+
+/** Where the reader is among a situation's adhkar, and the moves between them, for a frame that draws them itself. */
+export type SitMoves = { at: number; n: number; prev: string; next: string; go: (i: number) => void }
+
+/** The situation page's frame: the daily screens' (Screen), or the premium one. `steps`: the moves as the page draws them, under
+ *  the dhikr; «حبر» draws its own at the screen's foot from `moves`. `after`: what follows them. */
+function SitFrame({ sit, moves, steps, after, children }: { sit: Situation; moves: SitMoves; steps: ReactNode; after: ReactNode; children: ReactNode }) {
   const { lang } = useI18n()
-  if (import.meta.env.VITE_POLISH_EMPTY === 'on' && SitPremium)
-    return (
+  if (import.meta.env.VITE_POLISH_EMPTY === 'on' && SitPremium) {
+    const ornate = (
       <Suspense fallback={<div className="dt-screen" />}>
-        <SitPremium sit={sit}>{children}</SitPremium>
+        <SitPremium sit={sit}>
+          {children}
+          {steps}
+          {after}
+        </SitPremium>
       </Suspense>
     )
-  return <Screen title={sit.name[lang]}>{children}</Screen>
+    return SitInk ? (
+      <InStyle
+        ink={
+          <SitInk sit={sit} moves={moves}>
+            {children}
+            {after}
+          </SitInk>
+        }
+        ornate={ornate}
+      />
+    ) : (
+      ornate
+    )
+  }
+  return (
+    <Screen title={sit.name[lang]}>
+      {children}
+      {steps}
+      {after}
+    </Screen>
+  )
 }
 
 const grade = (g: string) => (/حسن/.test(g) && !/صحيح/.test(g) ? ' hasan' : '')
@@ -101,7 +138,7 @@ function FullHadith({ item }: { item: MawaqifItem }) {
             </p>
           )}
           <a className="mq-src-link" href={hadeethEncUrl(item.hadith, lang)} target="_blank" rel="noopener">
-            {fill(s.hadithNo, { n: item.hadith })}
+            {fill(s.hadithNo, { n: digitsIn(item.hadith, lang) })}
           </a>
         </>
       )}
@@ -112,9 +149,10 @@ function FullHadith({ item }: { item: MawaqifItem }) {
 /** One dhikr of a situation as its page shows it: our line, its words, how to say them and what they mean outside Arabic,
  *  the takhrij and the grade with HadeethEnc's own in the reader's language, its virtue, and the whole hadith folded.
  *  The situation's page and the Ramadan page's «عند الإفطار» draw this one (Ramadan 1.4.0, r140/spec.md §3: the same
- *  component and its data); there the words have no box of their own, the section being the one frame (CLAUDE.md §8). */
-export function DhikrBody({ sit, cur, last, notes, boxId = 'mq-box', boxClass = 'mq-box' }: { sit: Situation; cur: MawaqifStep; last: boolean; notes: ReturnType<typeof useNotes>; boxId?: string; boxClass?: string }) {
-  const { lang, content } = useI18n()
+ *  component and its data); there the words have no box of their own, the section being the one frame (CLAUDE.md §8).
+ *  `page`: the situation's own page, with the art kit's frame round the words said and «شارك كبطاقة» under the text. */
+export function DhikrBody({ sit, cur, last, notes, boxId = 'mq-box', boxClass = 'mq-box', page = false }: { sit: Situation; cur: MawaqifStep; last: boolean; notes: ReturnType<typeof useNotes>; boxId?: string; boxClass?: string; page?: boolean }) {
+  const { lang, content, t } = useI18n()
   // HadeethEnc's grade and takhrij in the reader's language beside the Arabic (add-on 0072-add160)
   const trFile = useMawaqifTr(content)
   // and the reviewed method 2 line where HadeethEnc has none (add-on 0072-add163 §ب)
@@ -122,10 +160,15 @@ export function DhikrBody({ sit, cur, last, notes, boxId = 'mq-box', boxClass = 
   // add-on 0072-add264: how to say each dhikr and its meaning, outside Arabic
   const say = useSayFiles()
   const { item } = cur
+  const words = <Words item={item} id={boxId} open="«" close="»" boxClass={boxClass} boxStyle={import.meta.env.VITE_ART_KIT === 'on' && page ? UNBOXED : undefined} textClass="mq-words" />
   return (
     <>
       <p className="mq-intro">{item.intro[lang]}</p>
-      <Words item={item} id={boxId} open="«" close="»" boxClass={boxClass} textClass="mq-words" />
+      {import.meta.env.VITE_ART_KIT === 'on' && page && item.kind === 'say' ? (
+        <ArtFrame>{words}</ArtFrame>
+      ) : (
+        words
+      )}
       {/* Decision 15 of 1.3 and add-on 0072-add264: how to say the words in the reader's letters, and their meaning
           from Hisn al-Muslim in the reader's language (else its English), where an approved source has them. */}
       {item.kind === 'say' && <DhikrSay files={say} k={`mq:${sit.id}-${cur.index}`} />}
@@ -150,6 +193,8 @@ export function DhikrBody({ sit, cur, last, notes, boxId = 'mq-box', boxClass = 
       {/* review-2: a hadith said in consecutive steps (65725) shows its virtue once, under its last */}
       {last && <DhikrVirtue id={item.hadith} at={sit.id} count={item.count ?? null} when={sit.id} notes={notes} />}
       <FullHadith key={item.hadith + cur.index} item={item} />
+      {/* «شارك كبطاقة» (all-pages-1224 §3), under the text and apart from «التالي» */}
+      {page && shareable({ id: item.hadith, grade: item.grade, attribution: item.attribution }) && <ShareAsCard key={`cards-${cur.index}`} testId="mq-cards" make={() => situationDeck(sit, cur, { lang, content, say, beside: withMethod2(item, trSource(item, mawaqifTrOf(trFile, item.hadith)), m2, content), mark: t.badgeMT })} />}
     </>
   )
 }
@@ -193,10 +238,35 @@ function SituationPage({ sit, step, dhikr = null }: { sit: Situation; step: stri
   const nextStep = steps[at + 1]
   const nextLabel = nextStep ? (nextStep.stage.id !== cur.stage.id && nextStep.stage.name ? fill(s.nextTo, { s: nextStep.stage.name[lang] }) : s.next) : null
   const { item } = cur
+  const next = (
+    <div className="mq-next">
+      <span className="mq-dots" aria-label={fill(s.of, { n: String(at + 1), t: String(steps.length) })}>
+        {steps.map((x) => (
+          <i key={x.index} className={x.index === at ? 'on' : undefined} />
+        ))}
+      </span>
+      {at > 0 && (
+        <button type="button" className="mq-nx mq-prev" onClick={() => go(at - 1)}>
+          {s.prev}
+        </button>
+      )}
+      {nextLabel && (
+        <button type="button" className="mq-nx" onClick={() => go(at + 1)} data-testid="mq-next">
+          {nextLabel}
+        </button>
+      )}
+    </div>
+  )
   return (
     // B10: in the premium frame the page scrolls inside it (mawaqif-premium.css .mq-page-p)
     <div className={import.meta.env.VITE_POLISH_EMPTY === 'on' ? 'mq-page mq-page-p' : 'mq-page'} ref={page} onTouchStart={onStart} onTouchEnd={onEnd}>
-      <SitFrame sit={sit}>
+      <SitFrame
+        sit={sit}
+        moves={{ at, n: steps.length, prev: s.prev, next: nextLabel ?? s.next, go }}
+        steps={next}
+        // Android: the dhikr on the home screen, and its link for an NFC tag (reply 0067).
+        after={isAndroid() && <SituationActions sit={sit} step={cur.stage.id} />}
+      >
         {stages.length > 1 && (
           <div role="group" aria-label={s.stages} className="mq-stages">
             {stages.map((st) => (
@@ -215,28 +285,9 @@ function SituationPage({ sit, step, dhikr = null }: { sit: Situation; step: stri
         )}
         {timesOf(sit.id) && <TimesPanel part={sit.id as TimeKey} notes={notes} />}
         <section className="mq-card" {...(item.kind === 'quran' ? { 'aria-label': item.intro[lang] } : { 'aria-labelledby': 'mq-box' })} data-hadith={item.hadith} data-step={cur.index}>
-          <DhikrBody sit={sit} cur={cur} last={steps[at + 1]?.item.hadith !== item.hadith} notes={notes} />
+          <DhikrBody sit={sit} cur={cur} last={steps[at + 1]?.item.hadith !== item.hadith} notes={notes} page />
         </section>
         <p className="mq-awake">{s.awake}</p>
-        <div className="mq-next">
-          <span className="mq-dots" aria-label={fill(s.of, { n: String(at + 1), t: String(steps.length) })}>
-            {steps.map((x) => (
-              <i key={x.index} className={x.index === at ? 'on' : undefined} />
-            ))}
-          </span>
-          {at > 0 && (
-            <button type="button" className="mq-nx mq-prev" onClick={() => go(at - 1)}>
-              {s.prev}
-            </button>
-          )}
-          {nextLabel && (
-            <button type="button" className="mq-nx" onClick={() => go(at + 1)} data-testid="mq-next">
-              {nextLabel}
-            </button>
-          )}
-        </div>
-        {/* Android: the dhikr on the home screen, and its link for an NFC tag (reply 0067). */}
-        {isAndroid() && <SituationActions sit={sit} step={cur.stage.id} />}
       </SitFrame>
     </div>
   )

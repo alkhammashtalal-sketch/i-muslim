@@ -8,22 +8,43 @@ import { BAND_INK } from '../../ink-frames-rules8'
 import { G, G2, GD, LAP, cartoucheD, palmetteD, starPts } from './geo'
 import { Lattice, LapisPattern } from './Hero'
 import { FIT_MIN, laidOut, watchFit } from './fit'
+import type { InkAxes } from '../../ink-centre'
 
 /** The cartouche's padding beside the title (the board's «يومك» cartouche is 150 wide for a 45 px title: 105 of ends
  *  and padding). The band runs 28 px in from each side of the page, as on the board's 430. */
 const PAD = 106
 const MIN_W = 150
 const MAX_W = 340
+/** A low band, an occasion's (occasions-art/home-occasion.ts occBand) or a short screen's (foot.ts BAND_SHORT): its cartouche's
+ *  padding, and the least its title is drawn at, 15 px, so a countdown's long title keeps one line and the next prayer's line its
+ *  place over the app's bar. */
+const LOW_PAD = 56
+const LOW_MIN = 0.72
+/** An occasion's title is set in its cartouche by occ-air.ts: nothing is watched here. */
+const OCC_BAND_INK: Record<string, InkAxes> = {}
+/** The height of a title's letters at the board's 21 px. */
+function inkHeight(el: HTMLElement): number {
+  const g = document.createElement('canvas').getContext('2d')
+  if (!g) return 0
+  const cs = getComputedStyle(el)
+  g.font = `${cs.fontWeight} 21px ${cs.fontFamily}`
+  const m = g.measureText(el.textContent ?? '')
+  return m.actualBoundingBoxAscent + m.actualBoundingBoxDescent
+}
 
 export function cartoucheWidth(titleW: number) {
   return Math.max(MIN_W, Math.min(MAX_W, Math.ceil(titleW + PAD)))
 }
 
-export function TitleBand({ title, id, testId }: { title: string; id?: string; testId?: string }) {
+export function TitleBand({ title, id, testId, tight = 0, aired = false }: { title: string; id?: string; testId?: string; tight?: number; aired?: boolean }) {
   const uid = useId().replace(/:/g, '')
   const h = useRef<HTMLHeadingElement | null>(null)
+  // a low band: `tight` its height, under the usual 50, its title's letters 2 px clear of the cartouche's edges. `aired`: an
+  // occasion's, whose title occasions-art/occ-air.ts sets in the middle by its ink
+  const low = tight > 0
+  const H0 = low ? tight : 50
   // the title centred in its cartouche by its ink (CLAUDE.md §8; ink-frames-rules8.ts): the band's own box watched
-  const ink = useInk(true, BAND_INK)
+  const ink = useInk(true, aired ? OCC_BAND_INK : BAND_INK)
   const hRef = useCallback(
     (el: HTMLHeadingElement | null) => {
       h.current = el
@@ -31,7 +52,7 @@ export function TitleBand({ title, id, testId }: { title: string; id?: string; t
     },
     [ink],
   )
-  const [geo, setGeo] = useState({ cw: MIN_W, hh: 50, fit: 1, wrap: false, W: 430 })
+  const [geo, setGeo] = useState({ cw: MIN_W, hh: H0, fit: 1, wrap: false, W: 430 })
   useLayoutEffect(() => {
     const el = h.current
     if (!el) return
@@ -42,27 +63,30 @@ export function TitleBand({ title, id, testId }: { title: string; id?: string; t
       if (!span || !laidOut(span)) return
       span.style.removeProperty('font-size')
       span.style.whiteSpace = 'nowrap'
-      const natural = span.scrollWidth
-      const room = Math.min(MAX_W, W - 90) - PAD
-      let fit = 1
+      const natural = low ? (span.scrollWidth * 21) / (parseFloat(getComputedStyle(span).fontSize) || 21) : span.scrollWidth
+      const room = low ? W - 72 - LOW_PAD : Math.min(MAX_W, W - 90) - PAD
+      const most = low ? Math.min(1, Math.floor(((H0 - 18) / (inkHeight(span) || 1)) * 1000) / 1000) : 1
+      let fit = most
       let wrap = false
-      if (natural > room) {
-        fit = Math.max(FIT_MIN, Math.floor((room / natural) * 1000) / 1000)
+      if (natural * most > room) {
+        fit = Math.max(low ? LOW_MIN : FIT_MIN, Math.floor((room / natural) * 1000) / 1000)
         wrap = natural * fit > room + 0.5
       }
       span.style.whiteSpace = ''
-      const cw = cartoucheWidth(Math.min(room, natural * fit))
+      const cw = low ? Math.max(MIN_W, Math.ceil(Math.min(room, natural * fit) + LOW_PAD)) : cartoucheWidth(Math.min(room, natural * fit))
       // a wrapped title: the band grows with its lines
-      let hh = 50
+      let hh = H0
       if (wrap) {
         span.style.fontSize = `${21 * fit}px`
         span.style.whiteSpace = 'normal'
-        hh = Math.max(50, Math.ceil(span.getBoundingClientRect().height + 20))
+        // an occasion's: by its lines' ink, 3 px clear of the cartouche's edges (a line's box is higher than its letters)
+        const lines = span.getBoundingClientRect().height
+        hh = Math.max(H0, Math.ceil(20 + (low ? lines - 21 * fit * 1.25 + inkHeight(span) * fit : lines)))
       }
       setGeo((g) => (g.cw === cw && g.hh === hh && g.fit === fit && g.wrap === wrap && g.W === W ? g : { cw, hh, fit, wrap, W }))
     }
     return watchFit(el, measure)
-  }, [title])
+  }, [title, low, H0])
   const { cw, hh, W } = geo
   const x0 = W / 2 - cw / 2
   const ch = hh - 14
@@ -71,7 +95,7 @@ export function TitleBand({ title, id, testId }: { title: string; id?: string; t
       <svg className="mh-band-svg" width={W} height={hh + 4} viewBox={`0 -2 ${W} ${hh + 4}`} aria-hidden="true">
         <defs>
           <LapisPattern id={`${uid}l`} w={W} h={hh} />
-          <Lattice id={`${uid}g`} line={G2} fill="rgba(226,194,124,.10)" sw={0.7} s={22} />
+          <Lattice id={`${uid}g`} line={G2} fill="rgba(226,194,124,.10)" sw={0.7} s={22} dy={hh / 2 - 11} />
         </defs>
         <rect x="28" y="0" width={W - 56} height={hh} fill={`url(#${uid}l)`} />
         <rect x="28" y="0" width={W - 56} height={hh} fill={`url(#${uid}g)`} opacity=".85" />

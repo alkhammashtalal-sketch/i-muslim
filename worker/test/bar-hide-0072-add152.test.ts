@@ -58,8 +58,14 @@ describe('in the app', () => {
     expect(app).toContain("shell.style.setProperty('--v2-nav-h'")
     expect(css).toMatch(/\.has-v2-nav \.scroll \{\s*padding-bottom: calc\(var\(--v2-nav-h, 60px\) \+ 44px\);/)
   })
-  it('the page’s own column only, a pause, the top strip and the focus', () => {
-    expect(hook).toContain("el.id !== 'main'")
+  it('the page’s own column only, a pause, the top strip and the focus', async () => {
+    const { isPageColumn } = await import('../../web/src/v2/nav/useBarAutoHide')
+    const el = (id: string, ...c: string[]) => ({ id, classList: { contains: (x: string) => c.includes(x) } })
+    // main#main.scroll, or a premium page (.pe), which scrolls itself (premium-night-1224)
+    expect([el('main', 'scroll'), el('', 'pe', 'lbp'), el('', 'pe', 'rcp')].map(isPageColumn)).toEqual([true, true, true])
+    // not a sheet, a list or another column, not main without its scroller, not «اسأل»'s start screen, not the document
+    expect([el('', 'scroll'), el('main'), el('', 'sheet'), el('', 'pe', 'ak'), null, { id: 'main' }].map((x) => isPageColumn(x))).toEqual([false, false, false, false, false, false])
+    expect(hook).toContain('if (!el || !isPageColumn(el)) return')
     expect(hook).toContain("addEventListener('focusin'")
     expect(hook).toContain("addEventListener('pointerdown'")
     expect(hook).toContain('BAR.idleMs')

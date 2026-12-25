@@ -12,17 +12,51 @@ export const POLISH_FRAMES: Record<string, InkAxes> = {
   '.polish-head .v2-icon-btn': 'both',
 }
 
+/** How far over the bar the fade begins, px; and on the home with its lines set over the bar and nothing scrolled. */
+const OVER = 44
+const REST = 4
+
 /** The fade before the floating bar (G1 #1): an element of its own on the body, fixed under the bar (z-index 19, the bar
  *  20, the page 1; the welcome, the journey and the sheets above all), as tall as the bar's top from the screen's foot and
- *  44 px more (polish-g1.css). It is there while the bar is shown and goes when the bar hides (bar-hide.ts) or the page
+ *  16 px more, 44 on the home (polish-g1.css). It is there while the bar is shown and goes when the bar hides (bar-hide.ts) or the page
  *  has none, so App.tsx draws nothing for it. */
 function fadeBeforeBar() {
   const fade = document.createElement('div')
   fade.className = 'polish-fade is-hidden'
   fade.setAttribute('aria-hidden', 'true')
   fade.dataset.testid = 'polish-fade'
+  const ground = document.createElement('span')
+  ground.className = 'polish-ground'
+  fade.append(ground)
   document.body.append(fade)
   let nav: HTMLElement | null = null
+  /** Over a premium page (`.pe`: «المكتبة», «القرّاء», «اسأل») the fade is that page's own ground: its paper with the light
+   *  of the time, or the night's sky (premium-empty.css), as tall as the page and standing on its foot, so the grain and
+   *  the light go on under the bar. In the app's pale paper it was a band of another colour there, near white by night.
+   *  The light's layers are the page's (TimeLayers.tsx, their style inline), copied when they change; nothing is measured
+   *  in a scrolled frame. */
+  let laid = ''
+  function layGround() {
+    const pe = document.querySelector<HTMLElement>('.pe')
+    const lights = pe ? [...pe.querySelectorAll<HTMLElement>(':scope > .tl-pl')] : []
+    const key = pe ? [innerWidth, pe.dataset.light, ...lights.map((l) => l.getAttribute('style'))].join('|') : ''
+    if (key === laid) return
+    laid = key
+    fade.classList.toggle('on-pe', !!pe)
+    if (!pe) return
+    // its place in the window without the page's own entrance (a transform): offsets leave it out
+    ground.style.left = `${(pe.offsetParent?.getBoundingClientRect().left ?? 0) + pe.offsetLeft}px`
+    ground.style.width = `${pe.offsetWidth}px`
+    ground.dataset.light = pe.dataset.light ?? ''
+    ground.replaceChildren(
+      ...lights.map((l) => {
+        const c = l.cloneNode() as HTMLElement
+        c.className = 'tl-pl'
+        c.removeAttribute('data-testid')
+        return c
+      }),
+    )
+  }
   const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(() => sync()) : null
   // one watch for the page's changes: the bar (its fade), a reminder's days (fitDays) and the tools' header (fitHeads)
   // when they come, go or resize
@@ -35,18 +69,29 @@ function fadeBeforeBar() {
     }
     fade.classList.toggle('is-hidden', !n || n.classList.contains('is-hidden'))
     fade.classList.toggle('on-paper', !!document.querySelector('.mh-page.is-paper'))
+    fade.classList.toggle('at-home', !!document.querySelector('.v2-home, .mh-page'))
     // the fade's two gold rails continue the page's margin rules: none where the page draws none, the default look
     // (talal-1216 §4, mihrab.css) and «المخطوطة المذهّبة» (codex.css). Read from the look's marks, not the computed
     // style: sync runs on the page's mutations, and a style read there forced a second style pass in every scrolled
     // frame (review of 61e442068)
     fade.classList.toggle('no-rails', !!document.querySelector(".mh-page.is-paper:is([data-look='mihrab'], [data-hero='codex1-hero'])"))
+    layGround()
     if (n && n.offsetHeight) fade.style.setProperty('--pg1-bar', `${n.offsetHeight}px`)
+    atRest()
     fitDays()
     fitHeads()
   }
+  // on the home, on a day whose lines are set over the bar (home/mihrab/foot.ts data-line, an occasion's data-occ), it grows with the
+  // first points of the scroll, from REST over the bar to its whole height (polish-g1.css)
+  let over = 0
+  function atRest(home: Element | null = document.querySelector('.scroll.is-home')) {
+    const px = home?.querySelector('.mh-page:is([data-line], [data-occ])') ? Math.min(OVER, REST + Math.max(0, home.scrollTop)) : OVER
+    if (px !== over) fade.style.setProperty('--pg1-over', `${(over = px)}px`)
+  }
+  addEventListener('scroll', (e) => e.target instanceof Element && e.target.matches('.scroll.is-home') && atRest(e.target), { capture: true, passive: true })
   void document.fonts?.ready.then(sync)
   addEventListener('resize', sync)
-  new MutationObserver(sync).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['class', 'aria-pressed'] })
+  new MutationObserver(sync).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ['class', 'aria-pressed', 'data-light'] })
   sync()
 }
 

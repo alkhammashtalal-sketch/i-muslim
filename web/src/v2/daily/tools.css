@@ -179,6 +179,11 @@
   color: var(--muted, var(--text));
   opacity: 0.85;
 }
+/* On the card itself, right under the source line and never folded (the council of 24 Dec 2026, second list, item 1). */
+.tool-card > .dhikr-composed {
+  margin: 0 4px 8px;
+  opacity: 1;
+}
 /* Under 5490's evening box (0072-add79 §1): the narration whose wording it is, the source line's size. */
 .dhikr-wording {
   margin: -6px 4px 2px;
@@ -689,7 +694,7 @@
   font-size: 0.9375rem;
   line-height: 1.9;
 }
-/* The page view's pending note, and the words screen. */
+/* The words screen's pending tag. */
 .lines-pending {
   display: inline-flex;
   align-items: center;

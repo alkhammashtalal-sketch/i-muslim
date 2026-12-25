@@ -285,7 +285,7 @@ test.describe('a language not served (LangNotFound)', () => {
     })
     await page.goto('/language?lang=ar&theme=light')
     await search(page).fill('Hmong')
-    await expect(page.locator('.lp-nf-title')).toHaveText('ما لقينا «Hmong» بين لغاتنا الحين')
+    await expect(page.locator('.lp-nf-title')).toHaveText('لم نجد «Hmong» بين لغاتنا الآن')
     await expect(page.locator('.lp-nf-body')).toHaveText(AR.notFoundBody)
     await expect(page.locator('.lp-note')).toContainText(AR.requestPrivacy)
     await expect(page.locator('.lp-h2')).toHaveText(AR.untilThen)
@@ -325,7 +325,7 @@ test.describe('a language not served (LangNotFound)', () => {
     // add-on 0072-add158 §1.6, and Greek is a listed world language since add216, shared/world-langs.json).
     await page.getByRole('button', { name: AR.clear }).click()
     await search(page).fill('اللاتينية')
-    await expect(page.locator('.lp-nf-title')).toHaveText('ما لقينا «اللاتينية» بين لغاتنا الحين')
+    await expect(page.locator('.lp-nf-title')).toHaveText('لم نجد «اللاتينية» بين لغاتنا الآن')
     await page.getByRole('button', { name: AR.request }).click()
     await expect(page.getByText(AR.requestSent)).toBeVisible()
     await page.getByRole('button', { name: AR.clear }).click()

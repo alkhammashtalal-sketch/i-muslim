@@ -345,8 +345,8 @@ describe('the app identity and the iOS and Android projects (reply 0033 §ب1, �
     expect(users(/watchPosition|requestAlways/)).toEqual([])
   })
 
-  it('Save Image: the ayah’s image, the qudsi card’s image (add-on 0072-add223) and the month’s timetable (times-premium.md item 5) are the only images the app shares', () => {
-    expect(users(/\bshareImage\(/)).toEqual(['native/share.ts', 'v2/daily/month/MonthPage.tsx', 'v2/home/qudsi/QudsiShare.tsx', 'v2/reading/ShareSheet.tsx'])
+  it('Save Image: the ayah’s image, the qudsi card’s (add-on 0072-add223) and a month’s table (24 December: «أرسل جدول رمضان» and «أوقات الشهر» shown in the app too) are the only images the app shares', () => {
+    expect(users(/\bshareImage\(/)).toEqual(['native/share.ts', 'v2/daily/month/MonthShareSheet.tsx', 'v2/home/qudsi/QudsiShare.tsx', 'v2/reading/ShareSheet.tsx'])
     expect(users(/import \{[^}]*\bShareSheet\b[^}]*\} from/)).toEqual(['quran/AyahSheet.tsx'])
   })
 
@@ -367,21 +367,18 @@ describe('the app identity and the iOS and Android projects (reply 0033 §ب1, �
     // The «Always» key (required by Apple, never shown) says exactly the same in both languages.
     expect(stringsValue(ar, 'NSLocationAlwaysAndWhenInUseUsageDescription')).toBe(LOCATION_AR)
     expect(stringsValue(en, 'NSLocationAlwaysAndWhenInUseUsageDescription')).toBe(stringsValue(en, 'NSLocationWhenInUseUsageDescription'))
-    // Save Image: the images the app makes (the ayah's, ShareSheet; the month's timetable, MonthPage, times-premium.md item 5;
-    // and «اصنع كروت», add-on 0072-add30 §1, saved add-only).
-    expect(stringsValue(ar, 'NSPhotoLibraryAddUsageDescription')).toBe('يُستعمل فقط حين تختار حفظ صورة صنعتها في التطبيق (صورة آية أو جدول مواقيت الشهر أو «شارك العلم»)، لتُضاف إلى صورك.')
-    expect(stringsValue(en, 'NSPhotoLibraryAddUsageDescription')).toBe("Used only when you choose to save an image you made in the app (an ayah's image, the month's prayer times or «Share knowledge»), to add it to your Photos.")
-    // every language the app localizes the text in names the month's table by its own words: the text differs from the
-    // English and lists three kinds of image, so none kept the older two (the count is the separators inside the brackets).
+    // Save Image: any image the app makes (the ayah's, ShareSheet; «اصنع كروت», add-on 0072-add30 §1, saved add-only; the months'
+    // tables, MonthShareSheet, 24 December): it named two of them before, and the tables' are a third.
+    expect(stringsValue(ar, 'NSPhotoLibraryAddUsageDescription')).toBe('يُستعمل فقط حين تختار حفظ صورة صنعتها في التطبيق، لتُضاف إلى صورك.')
+    expect(stringsValue(en, 'NSPhotoLibraryAddUsageDescription')).toBe("Used only when you choose to save an image you made in the app, to add it to your Photos.")
+    // …and in every language the app localizes the text in, by its own words and with no closed list between brackets: the
+    // cards (a dhikr, an occasion, a new Muslim's step) are pictures too, and a list would leave them out.
     const lprojs = fs.readdirSync(path.join(WEB, 'ios/App/App')).filter((d) => d.endsWith('.lproj') && d !== 'Base.lproj')
     expect(lprojs.length).toBe(32)
     for (const d of lprojs) {
       const v = stringsValue(read(`ios/App/App/${d}/InfoPlist.strings`), 'NSPhotoLibraryAddUsageDescription')!
       if (d !== 'en.lproj') expect(v, d).not.toBe(stringsValue(en, 'NSPhotoLibraryAddUsageDescription'))
-      const list = v.match(/[(（]([^)）]*)[)）]/)![1]
-      if (d === 'ar.lproj') expect(list.split(' أو '), d).toHaveLength(3)
-      else if (d === 'th.lproj') expect(list, d).toContain('ตารางเวลาละหมาดประจำเดือน')
-      else expect(list, d).toMatch(/[,،、፣]/)
+      expect(v, d).not.toMatch(/[(（]/)
     }
     // The base Info.plist carries the English texts (the development region is en).
     const info = read('ios/App/App/Info.plist')

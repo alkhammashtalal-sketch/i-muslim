@@ -9,6 +9,7 @@ import { IconChevronEnd } from '../answer/icons'
 import { Sheet } from '../../components/Sheet'
 import { useI18n } from '../../i18n'
 import { isNative } from '../../native/platform'
+import { courtLine } from './court-line'
 import { fill, hijriWritten, num } from './format'
 import { hijriRow, offsetChoices } from './hijri-adjust'
 import { RAMADAN_PARTS } from './ramadan/parts/strings'
@@ -90,7 +91,7 @@ export default function HijriSettings({ lang }: { lang: Lang }) {
             <p className="dt-body">{after}</p>
             {global !== 0 && <p className="dt-note">{fill(P.globalNote, { n: num(global, lang) })}</p>}
             {isNative() && <p className="dt-note">{P.appliesTo}</p>}
-            <p className="dt-note">{s.courtLine}</p>
+            <p className="dt-note">{courtLine(lang)}</p>
           </>
         )}
       </Sheet>

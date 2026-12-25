@@ -84,7 +84,8 @@ beforeEach(() => store.clear())
 describe('off: «اسأل» as it was (ramadan-148)', () => {
   it('every branch reads VITE_POLISH_ASK === "on" where it is written; the premium modules only lazily, from three files', () => {
     const hits = execFileSync('git', ['grep', '-lE', "(from |import\\()'[./]+(v2/)?polish/ask/", '--', 'web/src'], { cwd: ROOT, encoding: 'utf8' }).trim().split('\n')
-    expect(hits.filter((f) => !f.startsWith('web/src/v2/polish/ask/')).sort()).toEqual(['web/src/App.tsx', 'web/src/components/Sheets.tsx', 'web/src/quran/Quran.tsx'])
+    // (and the same page in «حبر», a chunk that AskPremium.tsx alone asks for, behind VITE_THEME_INK)
+    expect(hits.filter((f) => !f.startsWith('web/src/v2/polish/ask/')).sort()).toEqual(['web/src/App.tsx', 'web/src/components/Sheets.tsx', 'web/src/quran/Quran.tsx', 'web/src/theme/ask/AskInk.tsx'])
     for (const f of ['web/src/App.tsx', 'web/src/components/Sheets.tsx', 'web/src/quran/Quran.tsx']) {
       const src = read(f)
       expect(src, f).not.toMatch(/^import [^\n]*polish\/ask/m)
@@ -107,10 +108,26 @@ describe('off: «اسأل» as it was (ramadan-148)', () => {
     const RULE = ['shared/incomplete-hadiths.json', 'shared/incomplete-hadiths.ts']
     // …and, of the same day, a hadith's benefits hidden (65405), in hadith.ts and hadith-quiz.ts
     const RULE_IN = ['worker/src/ask.ts', 'worker/src/hadith-quiz.ts', 'worker/src/hadith.ts', 'worker/src/retrieve.ts']
+    // …and the model that takes the runtime model's place when Cloudflare stops it (24 December 2026,
+    // topics/final-review-1224.md أ2; model-swap.test.ts): the callers of a model and its prices, never ask.ts (method2: a
+    // glossary with no reviewer left is not kept as «nothing usable»). While the
+    // model is there the request is the one of before (llm.test.ts, «sends one call …»).
+    const SWAP = [
+      ...['anylang/content', 'anylang/method2', 'anylang/models', 'anylang/probe', 'anylang/rich', 'anylang/spend', 'anylang/warm', 'explain', 'index', 'limits', 'llm', 'model-swap'].map((f) => `worker/src/${f}.ts`),
+      ...['anylang', 'limits', 'llm'].map((f) => `worker/src/config/${f}.json`),
+    ]
     const changed = execFileSync('git', ['diff', '--name-only', BASE, '--', 'worker/src', 'shared'], { cwd: ROOT, encoding: 'utf8' }).trim().split('\n').filter(Boolean)
-    expect(changed.filter((f) => ![...ALLOWED, ...RULE, ...RULE_IN].includes(f))).toEqual([])
+    // …and what the ask path never reads (24 December 2026): the Hijri file as the server sends it, and the hadiths no new
+    // «شارك كبطاقة» offers
+    const APART = ['shared/hijri-months.ts', 'worker/src/app-files.ts', 'worker/src/hijri-file.ts', 'shared/unshared-hadiths.json', 'shared/unshared-hadiths.ts']
+    for (const f of ['ask', 'retrieve', 'hadith', 'hadith-quiz']) expect(read(`worker/src/${f}.ts`), f).not.toMatch(/hijri-months|hijri-file|app-files|unshared-hadiths/)
+    expect(changed.filter((f) => ![...ALLOWED, ...RULE, ...RULE_IN, ...APART, ...SWAP].includes(f))).toEqual([])
     const lines = (f: string) => execFileSync('git', ['diff', '-U0', BASE, '--', f], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[-+](?![-+])/.test(l))
     expect(lines('worker/src/index.ts')).toEqual([
+      '+  /** Another runtime model, its price, and another reviewer, without a deploy of the code (src/model-swap.ts). */',
+      '+  LLM_MODEL?: string',
+      '+  LLM_MODEL_PRICE?: string',
+      '+  REVIEW_MODEL?: string',
       "+  /** 'off': the QCF pages alone off (QUEUE F1; src/qf-extras.ts), the reciters and their sync as they are. Unset: as before. */",
       '+  QF_PAGES?: string',
     ])
@@ -403,11 +420,13 @@ describe('the words: 32 languages, the packs\' own block, no exclamation mark', 
 describe('the privacy policy: one line in each of the ten pages', () => {
   const pages = ['privacy.html', ...['en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'].map((l) => `${l}/privacy.html`)]
   it('the line is under «what stays on your device», once', () => {
+    const device = (h: string) => h.slice(h.indexOf('id="p-device"'), h.indexOf('</section>', h.indexOf('id="p-device"')))
     for (const p of pages) {
       const html = read(`site/public/${p}`)
-      const dev = html.slice(html.indexOf('id="p-device"'), html.indexOf('</section>', html.indexOf('id="p-device"')))
+      const dev = device(html)
       const before = execFileSync('git', ['show', `${BASE}:site/public/${p}`], { cwd: ROOT, encoding: 'utf8' })
-      expect(html.split('\n').length - before.split('\n').length, p).toBe(1)
+      // its own section alone: the page's head has lines of its own (the link preview's tags, add-on 0072-add285)
+      expect(dev.split('\n').length - device(before).split('\n').length, p).toBe(1)
       expect((html.match(/<li>/g) ?? []).length - (before.match(/<li>/g) ?? []).length, p).toBe(1)
       expect(dev, p).toMatch(/«[^»]+»/)
       expect(html, p).not.toMatch(/<li><strong>[^<]*<\/strong>[^<]*!/)
@@ -418,7 +437,7 @@ describe('the privacy policy: one line in each of the ten pages', () => {
     expect(ar).toContain('يمسحان الأسئلة الأخيرة وحدها')
     expect(ar).toContain('تُحذف واحدةً واحدةً من «الإجابات» في «محفوظاتي»، أو كلها مع «احذف نشاطي»')
     expect(read('site/public/en/privacy.html')).toContain('clear the recent questions only; the answers you keep are removed one by one from «Answers» in «Saved», or all together with «Delete my activity»')
-    for (const p of pages) expect(read(`site/public/${p}`), p).toMatch(/<time datetime="2026-12-15">/)
+    for (const p of pages) expect(read(`site/public/${p}`), p).toMatch(/<time datetime="2026-12-25">/)
   })
 })
 

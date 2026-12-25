@@ -400,7 +400,7 @@ const PLACE_BTN = 'مكانك'
 async function openPlaceSheet(page: Page) {
   await page.goto('/today/times?lang=ar')
   await page.getByRole('button', { name: PLACE_BTN }).first().click()
-  await expect(page.getByRole('button', { name: 'استخدم موقعي' })).toBeVisible()
+  await expect(page.getByRole('button', { name: 'استعمل موقعي' })).toBeVisible()
 }
 
 test('automatic place (GPS, the app’s own flow, granted): the sky and its weather follow it, rounded to 0.1°', async ({ page, context }) => {
@@ -410,7 +410,7 @@ test('automatic place (GPS, the app’s own flow, granted): the sky and its weat
   await weather(page, WX.partly, '2026-11-03T08:30:00+03:00')
   await openPlaceSheet(page)
   if (SHOTS) await page.screenshot({ path: path.join(SHOTS, 'location-sheet.png'), animations: 'disabled' })
-  await page.getByRole('button', { name: 'استخدم موقعي' }).click()
+  await page.getByRole('button', { name: 'استعمل موقعي' }).click()
   await expect.poll(() => page.evaluate(() => JSON.parse(localStorage.getItem('muslim.place.v1') ?? 'null')?.source)).toBe('gps')
   await page.goto('/?lang=ar')
   await page.locator('[data-testid=sky-top]').waitFor()
@@ -425,7 +425,7 @@ test('automatic place refused: the message, and the manual city list still there
   await setup(page, 'maghribi', '2026-11-03T08:30:00+03:00', null)
   await weather(page, WX.clear, '2026-11-03T08:30:00+03:00')
   await openPlaceSheet(page)
-  await page.getByRole('button', { name: 'استخدم موقعي' }).click()
+  await page.getByRole('button', { name: 'استعمل موقعي' }).click()
   await expect(page.getByText('لم يُسمح بالموقع. اختر مدينة من القائمة.')).toBeVisible()
   if (SHOTS) await page.screenshot({ path: path.join(SHOTS, 'location-denied.png'), animations: 'disabled' })
   await page.getByPlaceholder('ابحث عن مدينة').fill('الرياض')
@@ -744,9 +744,13 @@ for (const [width, height] of [[360, 640], [375, 667], [360, 568]] as const)
         expect(g.next.top, 'below the top').toBeGreaterThanOrEqual(0)
         expect(g.next.bottom, 'above the tab bar').toBeLessThanOrEqual(g.nav.top)
         expect(g.own, 'nothing over the card').toBe(true)
-        expect(g.fit).toBeGreaterThanOrEqual(0.6)
+        // The least the sky is drawn at. In the rain on the smallest one it gives up a little more than anywhere else since
+        // the next prayer's line says the current prayer too and has a second row at 360 px (add-on 0072-add271 §4).
+        expect(g.fit).toBeGreaterThanOrEqual(rain && height === 568 ? 0.55 : 0.6)
         expect(g.fit).toBeLessThanOrEqual(1)
         if (rain) {
+          // the hadith in the app's own Naskh (CLAUDE.md §8), not in the system's: it named a face the app does not have
+          expect(await page.locator('.sky-rain-text').evaluate((e) => getComputedStyle(e).fontFamily)).toMatch(/^"Amiri Arabic"/)
           const rb = (await page.locator('[data-testid=sky-rain-line]').boundingBox())!
           expect(rb.y + rb.height).toBeLessThanOrEqual(g.next.top + 0.5)
         }

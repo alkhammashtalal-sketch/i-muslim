@@ -704,6 +704,14 @@
  "web/src/native/share-text.ts#PLAY_STORE_NAME": {
   "": "Play Store"
  },
+ "web/src/quran/read/strings.ts#READ": {
+  "fromAyah": "Kuanzia aya ya {n}",
+  "repeatAyat": "Rudia aya",
+  "downloadSura": "Pakua sura",
+  "downloadSub": "Kusikiliza bila mtandao",
+  "fromStart": "Kuanzia mwanzo wa sura",
+  "about": "Kuhusu toleo hili na usomaji"
+ },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "Sikiliza",
   "listenAyah": "Sikiliza aya",
@@ -1101,6 +1109,7 @@
   "dayLabel": "{hijri}, {greg}",
   "fastingLegend": "Siku ambazo kufunga kunapendekezwa",
   "courtLine": "Kwa kalenda ya Ummul-Qura; kwa Ramadhani na Idi mbili, tangazo la Mahakama Kuu ndilo linalozingatiwa.",
+  "countryLine": "Kwa kalenda ya Ummul-Qura; kwa Ramadhani na Idi mbili, tangazo la nchi yako ndilo linalozingatiwa.",
   "adjustDate": "Rekebisha tarehe ±",
   "offsetTitle": "Rekebisha tarehe ya Hijria",
   "offsetNow": "Marekebisho yako: siku {n}",
@@ -1612,7 +1621,7 @@
   "askThis": "Uliza: {q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "Shiriki elimu",
+  "make": "Shiriki kama kadi",
   "sheetTitle": "Shiriki elimu",
   "sheetSub": "Ieneze",
   "sections": "Sehemu",
@@ -1936,9 +1945,11 @@
   "untilRamadan": "Ramadhani itaanza baada ya {d}",
   "firstDay": "Siku yake ya kwanza: {date}",
   "dayOf": "Siku ya {n} ya Ramadhani",
+  "nightOf": "Usiku wa {n} wa Ramadhani",
   "leftIftar": "Muda uliobaki hadi futari",
   "leftFajr": "Muda uliobaki hadi adhana ya Alfajiri",
   "fastToday": "Funga ya leo: {d}",
+  "fastTomorrow": "Funga ya kesho: {d}",
   "tableTitle": "Nyakati za mwezi",
   "colDay": "Siku",
   "colDate": "Tarehe",
@@ -1948,6 +1959,8 @@
   "tableNote": "Nyakati ni hesabu ya programu yenyewe kwa mahali ulipo, kwa njia iliyowekwa kwenye skrini ya nyakati za Swala.",
   "aboutSuhoor": "Kuhusu mwisho wa daku",
   "arabicOnly": "Fatwa kwa Kiarabu, kama ilivyo kwenye tovuti ya Sheikh.",
+  "fatwaRest": "Sehemu iliyobaki ya fatwa",
+  "sendTable": "Tuma ratiba ya Ramadhani",
   "lockStart": "Onyesha muda unaohesabiwa kwenye Skrini iliyofungwa",
   "lockEnd": "Simamisha muda unaohesabiwa",
   "lockOn": "Muda unaohesabiwa sasa uko kwenye Skrini iliyofungwa.",
@@ -3712,7 +3725,8 @@
   "alarmTitle": "Daku",
   "alarmSub": "Adhana ya Alfajiri saa {time}",
   "notifBody": "Adhana ya Alfajiri ni saa {time}, baada ya {d}.",
-  "snooze": "Ahirisha"
+  "snooze": "Ahirisha",
+  "doubt": "Ikiwa Idi imetangazwa, usifunge leo. Kama sivyo, kamilisha siku thelathini."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "Tayari tangu kufunguliwa mara ya kwanza",
@@ -3816,8 +3830,8 @@
  "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
   "now": "Sasa",
   "times": "Adhkari za wakati",
-  "tabMawaqif": "Adhkari za hali",
-  "tabDuas": "Adhkari na dua",
+  "tabMawaqif": "Adhkari",
+  "tabDuas": "Dua",
   "groupDay": "Siku yako",
   "groupSky": "Safari na anga",
   "groupFasting": "Saumu",
@@ -3849,6 +3863,35 @@
   "allLooks": "Miundo yote",
   "buildSub": "Chagua kila sehemu mwenyewe",
   "preview": "Onyesho la awali"
+ },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "Mtindo wa muundo",
+  "newBadge": "Mpya",
+  "ornate": "Uliopambwa",
+  "ornateSub": "Fremu za dhahabu na michoro",
+  "ink": "Wino",
+  "inkSub": "Utulivu, maandishi ndiyo kiini",
+  "appearanceTitle": "Mwonekano",
+  "auto": "Kiotomatiki pamoja na Alfajiri na Magharibi",
+  "autoSub": "Mchana kuanzia Alfajiri, usiku kuanzia Magharibi",
+  "system": "Kulingana na mpangilio wa simu",
+  "day": "Mchana daima",
+  "night": "Usiku daima",
+  "note": "Haubadiliki unaposoma; hubadilika unapofungua programu au kuhamia skrini nyingine.",
+  "credit": "Mtindo wa Wino huandika vichwa na maandishi ya kusoma kwa Markazi Text, chini ya SIL Open Font License.",
+  "licence": "Maandishi ya leseni",
+  "searchStyle": "mtindo, mandhari, muundo, mwonekano",
+  "searchAppearance": "mwonekano, giza, angavu, usiku, mchana",
+  "tapDone": "Gusa “{done}” baada ya kuisema."
+ },
+ "web/src/v2/occasions-art/strings.ts#OCC_ART": {
+  "look": "Mwonekano wa siku maalumu",
+  "lookHint": "Katika Ramadhani na Idi mbili, ukurasa wa mwanzo na ukurasa wa Ramadhani hupambwa kwa taa au nyota zinazoning’inia, kisha hurudi kama ulivyokuwa.",
+  "nextLine": "Swala inayofuata: {p}, {when}",
+  "suhoorIftar": "Daku na futari",
+  "allTimes": "Nyakati zote",
+  "greetMeaning": "Allah akubali kutoka kwetu na kwako",
+  "eidGuidance": "Mwongozo wake ﷺ siku ya Idi"
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Maswali yako ya karibuni",

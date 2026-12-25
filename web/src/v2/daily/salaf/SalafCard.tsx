@@ -30,6 +30,7 @@ import { useCardView } from '../../home/yourday/Card'
 import { CardButton, OpenMark, wModeOf } from '../../home/wcard/WCard'
 import './salaf.css'
 import { OnceOpened, whenOnline } from '../../../lazy-screens'
+import { ArtFrame, UNBOXED } from '../../ornament/ArtKit'
 
 // «شارك» as an image loads when first opened (its drawing code; add-on 0072-add160 §ب12).
 const SalafShareSheet = lazy(whenOnline(() => import('./SalafShare').then((m) => ({ default: m.SalafShareSheet }))))
@@ -46,28 +47,32 @@ const EXPLAIN = 'التوضيح'
 type CardTr = { lang: string; labels: Method2Salaf['labels']; card: Method2SalafCard | null; share: string; sourceName: string }
 
 /** The card itself, for the home page and for the widget's share link (SalafPage.tsx). `tr`: the reader's language
- *  (add-on 0072-add163 §ب); without it, the Arabic card as it always was. */
-export function SalafCardView({ card, onShare, onCards, tr }: { card: Card; onShare?: () => void; onCards?: () => void; tr?: CardTr | null }) {
+ *  (add-on 0072-add163 §ب); without it, the Arabic card as it always was. `page`: on the saying's own page, where the
+ *  illuminated frame stands round it in a build with VITE_ART_KIT=on (ornament/ArtKit.tsx). */
+export function SalafCardView({ card, onShare, onCards, tr, page = false }: { card: Card; onShare?: () => void; onCards?: () => void; tr?: CardTr | null; page?: boolean }) {
   if (tr) return <SalafCardTr card={card} onShare={onShare} onCards={onCards} tr={tr} />
+  const saying = (
+    <blockquote className="sl-quote" style={import.meta.env.VITE_ART_KIT === 'on' && page ? UNBOXED : undefined} cite={card.url}>
+      <p className="sl-text">
+        {salafParts(card).map((p, i) =>
+          p.gloss ? (
+            <span key={i} className="sl-gloss">
+              {p.text}
+            </span>
+          ) : (
+            p.text
+          ),
+        )}
+      </p>
+    </blockquote>
+  )
   return (
     <section className="sl-card" aria-labelledby="sl-title" data-testid="salaf-day" data-n={card.n} lang="ar" dir="rtl">
       <h2 id="sl-title" className="sl-title">
         {TITLE}
       </h2>
       <h3 className="sl-topic">{card.topic}</h3>
-      <blockquote className="sl-quote" cite={card.url}>
-        <p className="sl-text">
-          {salafParts(card).map((p, i) =>
-            p.gloss ? (
-              <span key={i} className="sl-gloss">
-                {p.text}
-              </span>
-            ) : (
-              p.text
-            ),
-          )}
-        </p>
-      </blockquote>
+      {import.meta.env.VITE_ART_KIT === 'on' && page ? <ArtFrame>{saying}</ArtFrame> : saying}
       <p className="sl-sayer">{salafAttribution(card)}</p>
       <p className="sl-ref">
         {/* The book in «المكتبة» (Talal 1 Dec 10:33, item 4). */}
@@ -265,7 +270,7 @@ export function SalafCard() {
   const inLang = trLang && card ? salafIn(m2, trLang, card.n) : null
   const deck = useMemo(() => (cards && card ? salafDeck(card, lang, TITLE) : null), [cards, card, lang])
   if (!card || !(salafShown(lang) || inLang)) return null
-  // «يومك» (add-on 0072-add220 §3): the paper card folded, «من أقوال السلف ✦ <who said it>» and its topic line, in the
+  // «يومك» (add-on 0072-add220 §3): the paper card folded, «من أقوال السلف · <who said it>» and its topic line, in the
   // reader's words where reviewed, else the card's Arabic; open, its top over the card as it always was.
   const mode = wModeOf(view)
   if (mode === 'folded' || mode === 'preview' || mode === 'head') {
@@ -276,7 +281,7 @@ export function SalafCard() {
         <span className="wc-row">
           <span className="wc-headrow" style={{ flex: 1, minWidth: 0, justifyContent: 'flex-start', display: 'block' }}>
             <span className="wc-h">{inLang ? inLang.labels.title : TITLE}</span>
-            <span className="wc-h" aria-hidden="true">{' ✦ '}</span>
+            <span className="wc-h" aria-hidden="true">{' · '}</span>
             <span className="wc-meta" lang={sayer ? trLang! : 'ar'} dir={sayer ? undefined : 'rtl'}>
               {sayer ?? card.sayer}
             </span>

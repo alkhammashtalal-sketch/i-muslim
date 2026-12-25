@@ -4,24 +4,25 @@ import { expect, test, type Locator, type Page } from '@playwright/test'
 import { HOME } from '../src/v2/home/strings'
 import { HOME_CARDS } from '../src/v2/home/yourday/strings'
 import { SHORTCUTS } from '../src/v2/daily/shortcuts/strings-shortcuts'
+import en from '../src/i18n/en'
 import { namesRoute } from './names-stub'
 
 // «يومك» as cards (add-on 0072-add161 §2; the coordinator's choices by Talal's mandate, 0072-add163 §1), on a preview
 // (never a deployed link), in Arabic and English at 390 and 360:
 //   D  every card expanded by the reader («وسّع الكل»): the home page's sections in the same order and with the same
 //      text as 9a44ce3f's build (the reference e2e/fixtures/home-dom-9a44ce3f.json, written by this spec with REF_OUT
-//      against that build); the one thing added is «+ أضف كرتًا» at the end. Since add-on 0072-add177 §0 (Talal, 15
+//      against that build); the one thing added is «+ أضف بطاقة» at the end. Since add-on 0072-add177 §0 (Talal, 15
 //      November 20:44) every card is compact by default (e2e/daily-short-0072-add177.spec.ts): the tests that need the
 //      sections as they were start from that expanded layout
 //   U  «رتّب يومك» by «أعلى / أسفل» and the arrow keys on the handle: announced, kept after a reload
 //   G  by dragging the handle
-//   H  hide by the long press's sheet, show again from «أضف كرتًا»
+//   H  hide by the long press's sheet, show again from «أضف بطاقة»
 //   C  «اختصر الكل / وسّع الكل»; a compact card opens in place (180 ms) and folds back; since add-on 0072-add220 §3
 //      (decision 260(ج)) the compact card is the widget's folded paper card, and opened in place its body is the
 //      widget's open card (wc-ayah-body, wc-hadith-body); a card the reader made «expanded» keeps its full card
 //   R  «إعادة الترتيب الافتراضي»
 //   M  reduced motion: no transition
-//   N  the new cards from «أضف كرتًا», with their previews
+//   N  the new cards from «أضف بطاقة», with their previews
 // SHOTS=dir saves the default, «رتّب يومك», the add list and the compact page.
 //   npx vite preview --port 4151 && BASE_URL=http://localhost:4151 npx playwright test e2e/v2-0072-home-cards.spec.ts --project=mobile
 test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh' })
@@ -50,8 +51,14 @@ const DEFAULT_ORDER = () => ['shortcuts', 'name', 'qudsi', 'ayah', 'hadith', 'sa
  *  0072-add220 §2); «شاركهم الأجر» hidden. */
 const SAVED_ORDER = () => ['shortcuts', 'ayah', 'hadith', 'mawaqif', 'ramadan', 'name', 'qudsi', 'salaf']
 /** The reference build's words renamed since: «كتب العقيدة» → «مكتبة العقيدة» (add-on 0072-add220 §2) → «المكتبة», the
- *  app's own word, once the tile opened every book (library-34; fixes-34, fix 3). */
-const RENAMED = (line: string) => line.replace(/م?كتبة?العقيدة/, 'المكتبة').replace(/(Books|Library) ofcreed/, 'Library')
+ *  app's own word, once the tile opened every book (library-34; fixes-34, fix 3); the cards' button «شارك العلم» →
+ *  «شارك كبطاقة», one name everywhere (all-pages-1224 §3). */
+const RENAMED = (line: string) =>
+  line
+    .replace(/م?كتبة?العقيدة/, 'المكتبة')
+    .replace(/(Books|Library) ofcreed/, 'Library')
+    .replace(/شارك العلم$/, 'شارك كبطاقة')
+    .replace(/Share knowledge$/, 'Share as a card')
 const COMBOS = [
   ['ar', 390],
   ['ar', 360],
@@ -144,7 +151,7 @@ async function open(page: Page, lang: string, width: number, cards = true) {
 }
 
 /** The home page's sections in order: tag, classes, test id and text, the cards' frames (no box of their own)
- *  looked through. The live regions and «+ أضف كرتًا» are named apart. */
+ *  looked through. The live regions and «+ أضف بطاقة» are named apart. */
 const signature = (page: Page) =>
   page.evaluate(() => {
     const out: string[] = []
@@ -169,6 +176,23 @@ const signature = (page: Page) =>
     walk(document.querySelector('.v2-home')!)
     return out
   })
+
+/** The reference's ayah line in its parts: the card's title, the sura's title, its order and count, the ayah, the rest. */
+const AYAH_LINE = {
+  ar: /^(article\.dc-ayah-card\S* آية اليوم)(.+)(ترتيبها ١آياتها ٧)(.+)( ١صفحة ١.*)$/,
+  en: /^(article\.dc-ayah-card\S* Ayah of the day)(.+)(Surah 17 ayat)(.+)( ١Page 1.*)$/,
+}
+/** The reference's lines as this build writes the ayah (add-on 0072-add167, src/quran/mushaf-ayah): the King Fahd
+ *  Complex's sura title and words where the build has the Complex's file (public/uthmani/hafs.json, made from files
+ *  outside git), as the reference build had; where it has not, as on GitHub, what the card shows then: the sura's name and
+ *  (أ)'s own text, here the sample's. Every other word of the line, and every other line, is the reference's. */
+async function asBuilt(page: Page, lang: 'ar' | 'en', lines: string[]) {
+  const file = await page.request.get('/uthmani/hafs.json')
+  if (file.ok() && /json/.test(file.headers()['content-type'] ?? '')) return lines
+  const q = firstLine('quran.sample.jsonl') as { sura: number; sura_name: string; text: string }
+  const name = lang === 'ar' ? `سورة ${q.sura_name}` : fill(en.suraNum, { n: q.sura })
+  return lines.map((l) => l.replace(AYAH_LINE[lang], (_, title, _sura, counts, _ayah, rest) => title + name + counts + q.text + rest))
+}
 
 const cardOrder = (page: Page) => page.locator('.yd-frame').evaluateAll((els) => els.map((e) => e.getAttribute('data-card')))
 const visible = async (l: Locator) => (await l.count()) > 0 && (await l.first().isVisible())
@@ -213,7 +237,7 @@ for (const [lang, width] of COMBOS) {
     // the three instrument looks draw the same day page (.v2-home) under their sky, so the comparison holds there, line
     // for line («السماء» and «النجوم» put the date in the sky, the looks of add255 draw their own page)
     for (const look of ['khalil', 'zaman', 'maghribi'])
-    test(`D: by default the page is 9a44ce3f’s, with «+ أضف كرتًا» alone added at its end; nothing stored (${look})`, async ({ page }) => {
+    test(`D: by default the page is 9a44ce3f’s, with «+ أضف بطاقة» alone added at its end; nothing stored (${look})`, async ({ page }) => {
       test.skip(!!REF_OUT)
       await setup(page, { layout: EXPANDED, look })
       await open(page, lang, width)
@@ -227,8 +251,9 @@ for (const [lang, width] of COMBOS) {
       const noTiles = (l: string) => (/sc-shortcuts\[shortcuts\]/.test(l) ? l.replace(/\].*$/, ']') : l)
       // and «الحديث القدسي لليوم» (add-on 0072-add218, after the reference build) after «هو الله»
       const later = (l: string) => /\[qudsi-compact\]/.test(l)
-      expect(now.filter((s) => !added.includes(s) && !later(s)).map(noTiles)).toEqual(ref.sections[`${lang}-${width}`].map(RENAMED).map(noTiles))
-      // «+ أضف كرتًا» after the fixed sections, before the foot line
+      const want = await asBuilt(page, lang, ref.sections[`${lang}-${width}`].map(RENAMED))
+      expect(now.filter((s) => !added.includes(s) && !later(s)).map(noTiles)).toEqual(want.map(noTiles))
+      // «+ أضف بطاقة» after the fixed sections, before the foot line
       const at = (re: RegExp) => now.findIndex((s) => re.test(s))
       expect(at(/\[yd-add\]/)).toBeGreaterThan(at(/home-sections/))
       expect(at(/\[yd-add\]/)).toBeLessThan(at(/home-footer/))
@@ -300,7 +325,7 @@ for (const [lang, width] of COMBOS) {
       expect((await cardOrder(page)).slice(0, 2)).toEqual(['hadith', 'shortcuts'])
     })
 
-    test('H: hidden from the long press’s sheet, shown again from «أضف كرتًا»', async ({ page }) => {
+    test('H: hidden from the long press’s sheet, shown again from «أضف بطاقة»', async ({ page }) => {
       await setup(page)
       await open(page, lang, width)
       await hold(page, page.locator('.yd-frame[data-card="ayah"] > .yd-kc'))
@@ -387,7 +412,7 @@ for (const [lang, width] of COMBOS) {
       expect(await opened.evaluate((e) => getComputedStyle(e).animationName)).toBe('none')
     })
 
-    test('N: the new cards from «أضف كرتًا», each with its preview; the next-prayer line stays as it is', async ({ page }) => {
+    test('N: the new cards from «أضف بطاقة», each with its preview; the next-prayer line stays as it is', async ({ page }) => {
       // the next-prayer line (.dt-nextline) of the look this test was written for, «الأصلي», removed on 16 December:
       // «عنكبوت خليل» draws the same day page under its sky
       await setup(page, { look: 'khalil' })

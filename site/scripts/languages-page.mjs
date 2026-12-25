@@ -2,9 +2,11 @@
 // and English, from shared/world-langs.json: every language a reader may choose, by its tier, as the app's picker
 // shows it (the 32 «مراجَعة»; then «كاملة», «القرآن والأساسيات», «أي لغة» for the languages that passed the model
 // quality test). Static files of the site Worker (prepared here; deployed only with the site, by window 1).
-//   node site/scripts/languages-page.mjs
+//   node site/scripts/languages-page.mjs     (after a change of shared/world-langs.json; worker/test/site-277.test.ts
+//                                             fails until the two pages are the ones it writes)
 import fs from 'node:fs'
 import path from 'node:path'
+import { fileURLToPath } from 'node:url'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const W = JSON.parse(fs.readFileSync(path.join(ROOT, 'shared/world-langs.json'), 'utf8'))
@@ -23,8 +25,11 @@ const T = {
       B: 'معاني القرآن بترجمة بشرية، والباقي بترجمة آلية.',
       C: 'الواجهة والشروح بترجمة آلية، والآية والحديث بالعربية بجانب ترجمة بشرية بلغة مساندة.',
     },
-    count: (n) => `${n.toLocaleString('ar-u-nu-arab')} لغة`,
-    total: (n) => `في التطبيق ${n.toLocaleString('ar-u-nu-arab')} لغة غير العربية.`,
+    // «لغة واحدة», «لغتان», «٣ لغات», «١١ لغة»
+    count: (n) => (n === 1 ? 'لغة واحدة' : n === 2 ? 'لغتان' : `${n.toLocaleString('ar-u-nu-arab')} ${new Intl.PluralRules('ar').select(n) === 'few' ? 'لغات' : 'لغة'}`),
+    // the first sentence of the app's «عن التطبيق» on its languages, word for word (web/src/i18n/ar.ts aboutLanguages;
+    // worker/test/ar-strings-1225.test.ts compares them): every language a reader may choose, Arabic with them
+    total: (n) => `واجهة التطبيق بـ${T.ar.count(n + 1)}: العربية والإنجليزية بمراجعة بشرية، والباقي ترجمة آلية، وما لم يُترجم منه بعد يظهر بالإنجليزية.`,
     home: 'الرئيسية',
     privacy: 'سياسة الخصوصية',
     support: 'الدعم',
@@ -44,7 +49,7 @@ const T = {
       C: 'The interface and the explanations by machine translation; the ayah and the hadith in Arabic beside a human translation in a support language.',
     },
     count: (n) => `${n.toLocaleString('en')} ${n === 1 ? 'language' : 'languages'}`,
-    total: (n) => `${n.toLocaleString('en')} languages besides Arabic in the app.`,
+    total: (n) => `The interface is in ${T.en.count(n + 1)}: Arabic and English are reviewed by people, the others are machine translations, and what is not translated yet shows in English.`,
     home: 'Home',
     privacy: 'Privacy policy',
     support: 'Support',
@@ -118,6 +123,10 @@ ${groups.filter(Boolean).join('\n')}
 `
 }
 
-fs.writeFileSync(path.join(ROOT, 'site/public/languages.html'), page('ar'))
-fs.writeFileSync(path.join(ROOT, 'site/public/en/languages.html'), page('en'))
-console.log(`languages pages: ${listed.length} languages besides Arabic (${TIERS.map((t) => `${t} ${listed.filter((l) => l.tier === t).length}`).join(', ')})`)
+/** The two pages by their path in site/public. */
+export const languagesPages = () => ({ 'languages.html': page('ar'), 'en/languages.html': page('en') })
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  for (const [f, html] of Object.entries(languagesPages())) fs.writeFileSync(path.join(ROOT, 'site/public', f), html)
+  console.log(`languages pages: ${listed.length} languages besides Arabic (${TIERS.map((t) => `${t} ${listed.filter((l) => l.tier === t).length}`).join(', ')})`)
+}

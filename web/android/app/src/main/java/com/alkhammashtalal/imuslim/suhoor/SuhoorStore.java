@@ -131,6 +131,21 @@ public final class SuhoorStore {
         e.apply();
     }
 
+    /** The Eids the server announced to this person, as last read (SuhoorRules.Eids). */
+    static SuhoorRules.Eids eids(Context ctx) {
+        SharedPreferences sp = prefs(ctx);
+        return new SuhoorRules.Eids(sp.getString("eidFitr", null), sp.getString("eidAdha", null));
+    }
+
+    /** Keep the Eids read (null: nothing read), by keepGlobal's rule: an older read never replaces a newer one, so one
+     *  called off gives its day's alarm back. */
+    static void keepEids(Context ctx, SuhoorRules.Eids e, long at) {
+        if (e == null || at < 0) return;
+        SharedPreferences sp = prefs(ctx);
+        if (!SuhoorRules.fresher(at, sp.getLong("eidsAt", -1))) return;
+        sp.edit().putString("eidFitr", e.fitr).putString("eidAdha", e.adha).putLong("eidsAt", at).apply();
+    }
+
     /** The suhoor rang now (SuhoorService): a goal's alarm in the next two minutes comes as its notification. */
     static void noteRing(Context ctx, long now) {
         prefs(ctx).edit().putLong("lastRing", now).apply();
@@ -160,12 +175,14 @@ public final class SuhoorStore {
             StringBuilder b = new StringBuilder();
             try (java.io.BufferedReader r = new java.io.BufferedReader(new java.io.InputStreamReader(c.getInputStream(), java.nio.charset.StandardCharsets.UTF_8))) {
                 char[] buf = new char[512];
-                for (int n; (n = r.read(buf)) > 0 && b.length() < 4096; ) b.append(buf, 0, n);
+                for (int n; (n = r.read(buf)) > 0 && b.length() < 16384; ) b.append(buf, 0, n);
             }
             long now = System.currentTimeMillis();
             keepGlobal(ctx, SuhoorRules.parseGlobal(b.toString()), now);
             // the server's «ramadan» switch from the same answer: the re-arm after this drops the Ramadan days while off
             keepRamadanOn(ctx, SuhoorRules.parseRamadanOn(b.toString()), now);
+            // and an Eid announced for the place and for the phone: the re-arm drops its day (occasions/eid-rule.ts)
+            keepEids(ctx, SuhoorRules.parseEids(b.toString(), saved(ctx).optString("zone", ""), java.util.TimeZone.getDefault().getID()), now);
         } catch (Exception ignored) {
             // no network: the last value stands
         } finally {
@@ -229,9 +246,11 @@ public final class SuhoorStore {
         int n = 0;
         if (saved != null) keepGlobal(ctx, saved.has("global") ? saved.optInt("global") : SuhoorRules.NO_GLOBAL, saved.optLong("globalAt", -1));
         if (saved != null && saved.has("ramadanOn")) keepRamadanOn(ctx, saved.optBoolean("ramadanOn", true) ? 1 : 0, saved.optLong("globalAt", -1));
+        JSONObject said = saved == null ? null : saved.optJSONObject("eids");
+        if (said != null) keepEids(ctx, new SuhoorRules.Eids(said.isNull("fitr") ? null : said.optString("fitr"), said.isNull("adha") ? null : said.optString("adha")), saved.optLong("globalAt", -1));
         long now = System.currentTimeMillis();
         long first = -1;
-        for (SuhoorRules.Slot slot : SuhoorRules.wanted(s.optBoolean("on"), slots(s), now, SuhoorRules.DAYS, global(ctx, s), ramadanOn(ctx, s))) {
+        for (SuhoorRules.Slot slot : SuhoorRules.wanted(s.optBoolean("on"), slots(s), now, SuhoorRules.DAYS, global(ctx, s), ramadanOn(ctx, s), eids(ctx))) {
             int code = SuhoorRules.code(slot.day, false);
             if (code == 0) continue;
             try {

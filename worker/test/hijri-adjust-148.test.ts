@@ -60,11 +60,12 @@ describe('one store, and the suhoor follows it', () => {
     expect(dev).toContain('const userOffset = loadHijriOffset()')
     expect(dev).toContain('const suhoor = await suhoorSide({ place, method: p.method as Method, asr: p.asr as AsrSchool, adjust: p.adjust, offset: hijriOffset')
   })
-  it('a day’s offset moves the suhoor’s first night by a day', () => {
+  it('a day’s offset moves the suhoor’s first night by a day, but not for a person of the Kingdom (native/suhoor.ts ramadanFast)', () => {
     const place = { lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh' }
-    const at = (offset: number) => S.suhoorSlots({ place, method: 'UmmAlQura', asr: 'shafi', offset, prefs: { ...S.SUHOOR_DEFAULTS, on: true }, now: new Date('2027-01-30T00:00:00Z') })[0].day
+    const at = (offset: number, kingdom?: number) => S.suhoorSlots({ place, method: 'UmmAlQura', asr: 'shafi', offset, prefs: { ...S.SUHOOR_DEFAULTS, on: true }, now: new Date('2027-01-30T00:00:00Z'), ...(kingdom === undefined ? {} : { eids: { fitr: null, adha: null, kingdom } }) })[0].day
     expect(at(0)).toBe('2027-02-08')
     expect(at(1)).toBe('2027-02-07')
     expect(at(-1)).toBe('2027-02-09')
+    expect([-1, 0, 1].map((user) => at(user, 0))).toEqual(['2027-02-08', '2027-02-08', '2027-02-08'])
   })
 })

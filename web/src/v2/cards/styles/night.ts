@@ -1,5 +1,5 @@
 // «الليل» (rebuilt from the app's sky card, add-on 0072-add193, after the cards' council): the welcome painting's starless
-// lapis (art/sky-lapis.png, every other row mirrored), its gold rays and lilies (art/sky-gold-mask.png, its scattered
+// lapis (art/lapis3x.webp, its seamless tile), its gold rays and lilies (art/sky-gold-mask.png, its scattered
 // stars left out) in one gold round the shamsa (art/medallion.png, a soft round mask), a gold frame of 4 px and a 1 px
 // rule inside it, and a few small gold eight-pointed stars in the margins, 80 px clear of every text and ornament.
 // Amiri for the Arabic texts and the numbers, Markazi Text for the short lines, Cormorant Garamond for other scripts.

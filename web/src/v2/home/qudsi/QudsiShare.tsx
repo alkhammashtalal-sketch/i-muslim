@@ -61,7 +61,7 @@ export async function drawQudsiImage(q: QudsiImageInput): Promise<HTMLCanvasElem
     document.fonts?.load(`400 ${16 * K}px ${NASKH}`, q.text),
     document.fonts?.load(`600 ${13 * K}px ${UI}`, q.count),
   ]).catch(() => undefined)
-  const [paper, lapis] = await Promise.all([img('/art/paper.png'), img('/art/sky-lapis.png')])
+  const [paper, lapis] = await Promise.all([img('/art/paper3x.webp'), img('/art/lapis3x.webp')])
   const c = document.createElement('canvas')
   c.width = W
   c.height = H
@@ -73,7 +73,7 @@ export async function drawQudsiImage(q: QudsiImageInput): Promise<HTMLCanvasElem
     const t = 320 * K
     for (let y = 0; y < H; y += t) for (let x = 0; x < W; x += t) ctx.drawImage(paper, x, y, t, t)
   }
-  // the sky: the painting's lapis as cover, its stars, the title and its line
+  // the sky: the painting's lapis, its seamless tile, its stars, the title and its line
   const skyH = 96 * K
   ctx.save()
   ctx.beginPath()
@@ -82,8 +82,8 @@ export async function drawQudsiImage(q: QudsiImageInput): Promise<HTMLCanvasElem
   ctx.fillStyle = '#1a2e55'
   ctx.fillRect(0, 0, W, skyH)
   if (lapis) {
-    const s = Math.max(W / lapis.width, skyH / lapis.height)
-    ctx.drawImage(lapis, (W - lapis.width * s) / 2, (skyH - lapis.height * s) / 2, lapis.width * s, lapis.height * s)
+    const t = Math.round(384 * K)
+    for (let y = 0; y < skyH; y += t) for (let x = 0; x < W; x += t) ctx.drawImage(lapis, x, y, t, t)
   }
   const stars = placeStars(W, skyH, K * (400 / 380), [{ x: 0.2, y: 0, w: 0.6, h: 1 }], 23)
   ctx.fillStyle = STAR_GOLD

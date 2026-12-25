@@ -635,6 +635,14 @@
  "web/src/native/share-text.ts#PLAY_STORE_NAME": {
   "": "Play 商店"
  },
+ "web/src/quran/read/strings.ts#READ": {
+  "fromAyah": "从第 {n} 节开始",
+  "repeatAyat": "重复经文",
+  "downloadSura": "下载本章",
+  "downloadSub": "用于离线收听",
+  "fromStart": "从本章开头",
+  "about": "关于此版本与诵读"
+ },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "收听",
   "listenAyah": "收听这节经文",
@@ -1029,6 +1037,7 @@
   "dayLabel": "{hijri}，{greg}",
   "fastingLegend": "值得封斋的日子",
   "courtLine": "依据乌姆古拉历；莱麦丹月和两个节日以最高法院的公告为准。",
+  "countryLine": "依据乌姆古拉历；莱麦丹月和两个节日以您所在国家的公告为准。",
   "adjustDate": "调整日期 ±",
   "offsetTitle": "调整伊斯兰历日期",
   "offsetNow": "您的调整：{n} 天",
@@ -1537,7 +1546,7 @@
   "askThis": "提问：{q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "分享知识",
+  "make": "以卡片形式分享",
   "sheetTitle": "分享知识",
   "sheetSub": "传播出去",
   "sections": "板块",
@@ -1859,9 +1868,11 @@
   "untilRamadan": "距莱麦丹月还有{d}",
   "firstDay": "第一天：{date}",
   "dayOf": "莱麦丹月第 {n} 天",
+  "nightOf": "莱麦丹月第 {n} 夜",
   "leftIftar": "距开斋还剩",
   "leftFajr": "距晨礼宣礼还剩",
   "fastToday": "今天的封斋时长：{d}",
+  "fastTomorrow": "明天的封斋时长：{d}",
   "tableTitle": "本月时间",
   "colDay": "日",
   "colDate": "日期",
@@ -1871,6 +1882,8 @@
   "tableNote": "时间由应用根据您所在地计算，采用礼拜时间页面中设定的方法。",
   "aboutSuhoor": "关于封斋饭结束时间",
   "arabicOnly": "教法裁决为阿拉伯语原文，与谢赫网站上的一致。",
+  "fatwaRest": "教法裁决的其余部分",
+  "sendTable": "发送莱麦丹月时间表",
   "lockStart": "在锁定屏幕上显示倒计时",
   "lockEnd": "停止倒计时",
   "lockOn": "倒计时现已显示在锁定屏幕上。",
@@ -3623,7 +3636,8 @@
   "alarmTitle": "封斋饭",
   "alarmSub": "晨礼宣礼 {time}",
   "notifBody": "晨礼宣礼在 {time}，还有 {d}。",
-  "snooze": "稍后提醒"
+  "snooze": "稍后提醒",
+  "doubt": "若已宣布开斋节，今天请勿封斋；否则请封满三十天。"
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "首次打开即可使用",
@@ -3727,8 +3741,8 @@
  "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
   "now": "现在",
   "times": "时段记念词",
-  "tabMawaqif": "场合记念词",
-  "tabDuas": "记念词与祈祷",
+  "tabMawaqif": "记念词",
+  "tabDuas": "祈祷词",
   "groupDay": "你的一天",
   "groupSky": "旅行与天空",
   "groupFasting": "斋戒",
@@ -3759,6 +3773,35 @@
   "allLooks": "全部设计",
   "buildSub": "每个部分由你自己选择",
   "preview": "预览"
+ },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "设计风格",
+  "newBadge": "新",
+  "ornate": "装饰",
+  "ornateSub": "金色边框与画作",
+  "ink": "墨",
+  "inkSub": "安静，以文字为主",
+  "appearanceTitle": "外观",
+  "auto": "随晨礼和昏礼自动切换",
+  "autoSub": "晨礼起为白天，昏礼起为夜晚",
+  "system": "跟随手机设置",
+  "day": "始终白天",
+  "night": "始终夜晚",
+  "note": "阅读时不会切换；在打开应用或切换页面时切换。",
+  "credit": "「墨」风格的标题和阅读文字使用 Markazi Text 字体，采用 SIL Open Font License。",
+  "licence": "许可证文本",
+  "searchStyle": "风格、主题、设计、外观",
+  "searchAppearance": "外观、深色、浅色、夜间、白天、深色模式",
+  "tapDone": "念完后点按“{done}”。"
+ },
+ "web/src/v2/occasions-art/strings.ts#OCC_ART": {
+  "look": "节庆外观",
+  "lookHint": "在莱麦丹月和两个尔德节期间，首页和莱麦丹月页面会以悬挂的灯笼或星饰装点，之后恢复原样。",
+  "nextLine": "下一番礼拜：{p}，{when}",
+  "suhoorIftar": "封斋饭与开斋",
+  "allTimes": "全部时间",
+  "greetMeaning": "愿安拉接受我们和您的功修",
+  "eidGuidance": "他 ﷺ 在节日的引导"
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "你最近的问题",

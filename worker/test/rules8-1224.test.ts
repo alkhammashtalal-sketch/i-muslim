@@ -81,7 +81,9 @@ describe('the audits’ frames centred by their ink, each watched where it is dr
     expect(home).toContain('const occInk = useInk(true, OCC_INK)')
     expect(home).toContain('<a ref={occInk} className="mh-occ"')
     const band = read('web/src/v2/home/mihrab/TitleBand.tsx')
-    expect(band).toContain('const ink = useInk(true, BAND_INK)')
+    // every section's by the app's one measure; an occasion's title is set by its own (occasions-art/occ-air.ts)
+    expect(band).toContain('const ink = useInk(true, aired ? OCC_BAND_INK : BAND_INK)')
+    expect(band).toContain('const OCC_BAND_INK: Record<string, InkAxes> = {}')
     expect(band).toContain('<h2 ref={hRef}')
     const app = read('web/src/App.tsx')
     expect(app).toContain('const barInk = useInk(true, BAR_INK)')
@@ -116,7 +118,9 @@ describe('«ضوء الوقت» on the prayer times', () => {
     expect(pt).toContain('<Screen title={s.timesTitle} light={light}>')
     const screen = read('web/src/v2/daily/Screen.tsx')
     expect(screen).toContain("import { TimeLayer } from './names/time-layers-lazy'")
-    expect(screen).toContain("<div className={light ? 'dt-screen dt-lit' : 'dt-screen'} data-light={light}>")
+    // the light behind the page's scroller, which carries the light's inks (soft-top-1225.test.ts)
+    expect(screen).toContain('<div className="dt-light" data-light={light} aria-hidden="true" data-testid="screen-light">')
+    expect(screen).toMatch(/className=\{`dt-screen[^`]*\$\{light \? ' dt-lit' : ''\}`\} data-light=\{light\}/)
     expect(screen).toContain('<TimeLayer part="paper" light={light} rtl={rtl} ground />')
     expect(screen).toContain("{light === 'night' && <TimeLayer part=\"stars\" whole={STARS_CLEAR} />}")
   })
@@ -147,7 +151,7 @@ describe('«ضوء الوقت» on the prayer times', () => {
     const css = read('web/src/v2/daily/times-light.css').replace(/\/\*[^]*?\*\//g, '')
     const selectors = [...css.matchAll(/(?:^|[}{])\s*([^{}@]+)\{/g)].flatMap((m) => m[1].split(',').map((x) => x.trim()))
     expect(selectors.length).toBeGreaterThan(15) // the sheet is read, not an empty list
-    for (const sel of selectors) expect(sel).toMatch(/^\.dt-(lit\[data-light|light$)/)
+    for (const sel of selectors) expect(sel).toMatch(/^(\.dt-lit\[data-light|\.dt-light(\[data-light='night'\])?$|:root \.column > \.dt-light\.dt-light\[)/)
     // the class is this frame's and nobody else's
     const page = read('web/src/v2/polish/empty/PremiumPage.tsx')
     expect(page).toContain('`dt-screen pe pe-enter')
@@ -156,9 +160,14 @@ describe('«ضوء الوقت» on the prayer times', () => {
 
   it('the backdrop covers the phone screen with its status area; by night the words off the cards in the paper’s colour; nothing moves', () => {
     const css = read('web/src/v2/daily/times-light.css')
-    // the screen under the status area and the home indicator (premium-empty.css .pe), the light held from the very top
-    expect(css).toMatch(/\.dt-lit\[data-light\] \{[^}]*margin-top: calc\(-1 \* env\(safe-area-inset-top\)\);[^}]*padding-top: env\(safe-area-inset-top\);/)
-    expect(css).toMatch(/\.dt-light \{\s*position: sticky;\s*top: calc\(-1 \* env\(safe-area-inset-top\)\);/)
+    // the light the shell's column whole, its safe areas too, behind the page's scroller: never moved by it, and with more
+    // weight than app.css's «every child of .column» (0,5,0), which would put it in the flow
+    expect(css).toMatch(/:root \.column > \.dt-light\.dt-light\[data-light\]\[aria-hidden\] \{\s*position: absolute;\s*z-index: 0;/)
+    expect(css).toMatch(/\.dt-light \{\s*inset: 0;\s*pointer-events: none;/)
+    expect(read('web/src/styles/app.css')).toMatch(/\.column > :not\(\.folio-art\):not\(\.orn-defs\):not\(\.v2-sky\):not\(\.v2-nav\) \{\s*position: relative;\s*z-index: 1;/)
+    expect(css).not.toMatch(/position: sticky/)
+    // nothing of the page reaches under the clock any more
+    expect(css).not.toMatch(/margin-top|padding-top/)
     expect(css).toMatch(/\.dt-lit\[data-light='night'\] \{\s*--text: #f3ead6;/)
     expect(css).not.toMatch(/(transition|animation)[a-z-]*\s*:/)
     expect(css).not.toMatch(/:is\(|:where\(/)
@@ -168,7 +177,11 @@ describe('«ضوء الوقت» on the prayer times', () => {
 describe('the library’s links at least 8 pt apart', () => {
   it('the editions’ lines and the reader’s own editions', () => {
     const css = read('web/src/library/library-books.css')
-    expect(css).toMatch(/\.lib-others li \+ li \{\s*margin-top: 6px;/)
+    // and 44 px from one edition to the next, each touched on 44 (docs/V2_UI_SPEC.md; the review of gate-rest-1225)
+    expect(css).toMatch(/\.lib-others li \+ li \{\s*margin-top: 20px;/)
+    expect(css).toMatch(/\.lib-mine\.is-many \{\s*row-gap: 20px;/)
+    expect(css).toMatch(/\.lib-mine a::after,\s*\.lib-others a::after \{[^}]*min-height: 44px;/)
+    expect(read('web/src/library/Library.tsx')).toContain("mine.length > 1 ? ' is-many' : ''")
     expect(css).toMatch(/\.lib-mine \{[^}]*gap: 6px 8px;/)
   })
 })

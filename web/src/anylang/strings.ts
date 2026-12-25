@@ -6,7 +6,7 @@
 export const ANYLANG_TABLE_ID = 'web/src/anylang/strings.ts#ANYLANG'
 
 export const ANYLANG_AR = {
-  mtReport: 'ترجمة آلية — بلّغنا عن خطأ',
+  mtReport: 'ترجمة آلية — أبلغ عن خطأ',
   mark: 'ترجمة آلية',
   supportLang: 'لغة مساندة',
   supportHelp: 'اللغة التي تظهر بها الترجمة البشرية لمعاني القرآن والأحاديث بجانب النص العربي.',

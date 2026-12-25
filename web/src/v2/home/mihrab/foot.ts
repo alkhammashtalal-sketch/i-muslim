@@ -1,0 +1,130 @@
+// The hero's foot (the council, 24 December, item 13 and the second round's first). The app's bar covered what the page says
+// first under the belt: on a phone under 700 points high (an SE) the occasion's name with its count or greeting; and on every
+// phone, on a day with the line of the next occasion, that line pushed the next prayer under the bar. It stands now in the place
+// of the medallion's hint (mihrab.css data-line), and the sky between the horizon and the belt gives way by what still lacks for
+// the next prayer's line to stand eight points over the bar, FOOT_MOST units at the most (Hero.tsx heroFoot). A day with no line
+// keeps the sky whole, and an occasion's lines take only the few points they may lack between them (occasions-art/occ-air.ts).
+import { useLayoutEffect, useState, type RefObject } from 'react'
+import { afterFonts, inkBox } from '../../ink-centre'
+
+/** A screen under this height is short. */
+export const SHORT = 700
+/** The most the foot gives, in the hero's units: the path's ends then lie along the horizon, their names between it and the
+ *  belt (Hero.tsx heroFoot). */
+export const FOOT_MOST = 76
+
+/** The top of the app's bar on the screen, with the page at its top. */
+export function barTop(page: HTMLElement): number {
+  const safe = document.createElement('i')
+  safe.style.cssText = 'position:absolute;visibility:hidden;width:0;height:env(safe-area-inset-bottom,0px)'
+  page.append(safe)
+  const h = safe.getBoundingClientRect().height
+  safe.remove()
+  return window.innerHeight - h - 22 - (parseFloat(getComputedStyle(page).getPropertyValue('--v2-nav-h')) || 60)
+}
+/** How far the page's boxes are drawn above where they stand with nothing scrolled. */
+export function scrolled(page: HTMLElement): number {
+  let y = 0
+  for (let p = page.parentElement; p; p = p.parentElement) y += p.scrollTop
+  return y
+}
+/** The units the foot gives for `lack` points at the page's scale. Pure. */
+export const footOf = (lack: number, s: number, most = FOOT_MOST) => Math.max(0, Math.min(most, Math.ceil(lack / (s || 1))))
+
+/** The height of the band «الصلاة القادمة» on such a day on a short screen, an occasion's own there (TitleBand.tsx `tight`), and the
+ *  least it stands over the bar: under an SE's line the most of the foot leaves no eight points for it. */
+export const BAND_SHORT = 42
+const BAND_CLEAR = 3
+/** The foot for a day with a line: what brings `next` (the foot of the next prayer's line, by its letters) eight points over the
+ *  bar. On a short screen, where the most would not, what brings the band «الصلاة القادمة» whole over it, else the occasion's line
+ *  itself. `y`: their feet on the page with the hero whole. Pure. */
+export function footFor(y: { line: number; band: number | null; next: number | null }, bar: number, s: number, short: boolean): number {
+  const lack = (foot: number) => foot + 8 - bar
+  const inReach = (foot: number | null, clear = 8): foot is number => foot !== null && foot + clear - bar <= FOOT_MOST * s
+  if (!short) return footOf(lack(y.next ?? y.line), s)
+  return footOf(lack(inReach(y.next) ? y.next : inReach(y.band, BAND_CLEAR) ? y.band : y.line), s)
+}
+/** The size «when» takes beside the prayer's name so the two stand on one row, of its own; under the least it goes to the next
+ *  row, and is there as wide as that row at the most (a Tamil one). Pure. */
+export const WHEN_LEAST = 0.8
+export const WHEN_UNDER = 0.6
+export function whenSize(room: number, name: number, gap: number, when: number): number {
+  const beside = (room - name - gap) / when
+  const k = beside >= WHEN_LEAST ? beside : Math.max(WHEN_UNDER, room / when)
+  return k >= 1 ? 1 : Math.floor(k * 1000) / 1000
+}
+/** The least the prayer's own name is drawn at, of its size, where the foot has no more to give (a Turkish «Öğle», a Malayalam
+ *  name: their letters reach far up and down). */
+export const NAME_LEAST = 0.76
+
+const LINE_VARS = ['--mh-when', '--mh-main', '--mh-under', '--mh-name'] as const
+const clearLine = (page: HTMLElement) => LINE_VARS.forEach((v) => page.style.removeProperty(v))
+/** The next prayer's line on such a day, its name at `size` of its own: its name and when on one row where they can be, eight
+ *  points by their ink under the band and between two rows. The foot of its letters on the screen, and the name's height. */
+function setLine(page: HTMLElement, size = 1): { foot: number; name: number } | null {
+  const main = page.querySelector<HTMLElement>('.mh-next-main')
+  const name = main?.querySelector<HTMLElement>('.mh-next-name')
+  const when = main?.querySelector<HTMLElement>('.mh-next-in')
+  const band = page.querySelector('.mh-next .mh-band-svg > rect')?.getBoundingClientRect()
+  clearLine(page)
+  if (!main || !name || !when || !band) return null
+  if (size < 1) page.style.setProperty('--mh-name', String(size))
+  const wide = when.style.whiteSpace
+  when.style.whiteSpace = 'nowrap'
+  const k = whenSize(main.clientWidth, name.getBoundingClientRect().width, parseFloat(getComputedStyle(main).columnGap) || 0, when.getBoundingClientRect().width)
+  when.style.whiteSpace = wide
+  if (k < 1) page.style.setProperty('--mh-when', String(k))
+  const ink = (el: HTMLElement) => inkBox(el) ?? el.getBoundingClientRect()
+  const [n, w] = [ink(name), ink(when)]
+  const under = when.getBoundingClientRect().top > (n.top + n.bottom) / 2
+  page.style.setProperty('--mh-main', `${(8 - (Math.min(n.top, under ? n.top : w.top) - band.bottom)).toFixed(2)}px`)
+  if (under) page.style.setProperty('--mh-under', `${(8 - (w.top - n.bottom)).toFixed(2)}px`)
+  return { foot: Math.max(ink(name).bottom, ink(when).bottom), name: n.bottom - n.top }
+}
+
+/** The foot on a day of no occasion. An occasion's own is told by occ-air.ts (`set`). `on`: the mihrab's hero, on the page
+ *  itself and not in a preview. */
+export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasion: boolean, s: number, key: string): [number, (n: number) => void] {
+  const [cut, set] = useState(0)
+  useLayoutEffect(() => {
+    if (!on) return set(0)
+    if (occasion) return
+    const page = hero.current?.closest<HTMLElement>('.mh-page')
+    if (!page) return
+    let alive = true
+    const run = () => {
+      if (!alive) return
+      const line = [...page.querySelectorAll('.mh-body-top > .mh-occ, .mh-body-top > .mh-occ-note')].pop()
+      // (a page drawn smaller, a look's own card, keeps the style sheet's)
+      const small = Math.abs(page.getBoundingClientRect().width - page.offsetWidth) > 1
+      if (!line || small) return clearLine(page), set(0)
+      const [y, bar, short] = [scrolled(page), barTop(page), window.innerHeight < SHORT]
+      const foot = line.getBoundingClientRect().bottom
+      // (the units given now, as the page draws them)
+      const given = (parseFloat(getComputedStyle(page).getPropertyValue('--mh-cut')) || 0) * s
+      let next = setLine(page)
+      // what the most of the foot leaves lacking, the prayer's name gives
+      for (let k = 1; next && !short && k > NAME_LEAST; ) {
+        const over = next.foot + y + given + 8 - bar - FOOT_MOST * s
+        if (over <= 0.25) break
+        k = Math.max(NAME_LEAST, Math.floor((k - Math.max(0.01, (over * k) / next.name)) * 1000) / 1000)
+        next = setLine(page, k)
+      }
+      const band = page.querySelector('.mh-next .mh-band-svg > rect')?.getBoundingClientRect().bottom
+      set(footFor({ line: foot + y + given, band: band === undefined ? null : band + y + given, next: next && next.foot + y + given }, bar, s, short))
+    }
+    run()
+    afterFonts(run)
+    window.addEventListener('resize', run)
+    // the next prayer's name, another at each prayer, and when, another at each minute
+    const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(run) : null
+    for (const el of page.querySelectorAll('.mh-next-name, .mh-next-in')) ro?.observe(el)
+    return () => {
+      alive = false
+      clearLine(page)
+      ro?.disconnect()
+      window.removeEventListener('resize', run)
+    }
+  }, [hero, on, occasion, s, key])
+  return [on ? cut : 0, set]
+}

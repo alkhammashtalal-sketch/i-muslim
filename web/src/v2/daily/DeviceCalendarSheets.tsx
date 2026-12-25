@@ -7,10 +7,13 @@ import { useEffect, useId, useMemo, useState } from 'react'
 import { Sheet } from '../../components/Sheet'
 import { useI18n } from '../../i18n'
 import { addToDeviceCalendar, deviceCalendarAbility, type Ability, type AddResult } from '../../native/device-calendar'
+import { useEids } from '../../occasions/eid-store'
 import { dayEvent, hijriOf, occasionEvents, occasionSpans, YEARLY, type Reminder } from './device-calendar'
 import { fill, gregorianText, plural } from './format'
 import { DEVCAL } from './strings-devcal'
 import { TODAY } from './strings-today'
+import { courtLine } from './court-line'
+import { countSepOf } from '../../i18n/digits'
 
 /** What this phone can add, asked once. */
 export function useDeviceCalendar(): Ability {
@@ -131,7 +134,8 @@ export function AddOccasionsSheet({ open, onClose, offset }: { open: boolean; on
   const [today] = useState(() => new Date())
   // All the occasions' runs for three years, computed once per opening (each occasion's are independent of the
   // others'); the chosen ones are added, and each occasion's next run is shown under its name, to check against the page.
-  const all = useMemo(() => (open ? occasionSpans(YEARLY.map((e) => e.key), today, offset, 3) : []), [open, today, offset])
+  const eids = useEids()
+  const all = useMemo(() => (open ? occasionSpans(YEARLY.map((e) => e.key), today, offset, 3, eids) : []), [open, today, offset, eids])
   const spans = useMemo(() => all.filter((x) => chosen.includes(x.key)), [all, chosen])
   const next = (key: string) => all.find((x) => x.key === key)
   const names = s.events as Record<string, string>
@@ -139,7 +143,7 @@ export function AddOccasionsSheet({ open, onClose, offset }: { open: boolean; on
   async function add() {
     if (!spans.length || busy) return
     setBusy(true)
-    setResult(await addToDeviceCalendar(occasionEvents(spans, offset, lang, names, s.courtLine, reminder)))
+    setResult(await addToDeviceCalendar(occasionEvents(spans, offset, lang, names, courtLine(lang), reminder)))
     setBusy(false)
   }
 
@@ -148,7 +152,8 @@ export function AddOccasionsSheet({ open, onClose, offset }: { open: boolean; on
       <div className="dt-form dt-devcal">
         <p className="dt-body">{d.occasionsIntro}</p>
         <fieldset className="dt-choices">
-          {YEARLY.map((e) => {
+          {/* an occasion with no day to add is not offered: an Eid the server has not announced */}
+          {YEARLY.filter((e) => next(e.key)).map((e) => {
             const n = next(e.key)
             return (
               <label key={e.key} className="dt-choice dt-devcal-occ">
@@ -162,7 +167,7 @@ export function AddOccasionsSheet({ open, onClose, offset }: { open: boolean; on
                   <span className="dt-devcal-name">{names[e.key] ?? e.name}</span>
                   {n && (
                     <span className="dt-muted dt-devcal-next">
-                      {fill(d.nextOn, { date: `${hijriOf(n.start, offset, lang)} · ${gregorianText(n.start, lang, { day: 'numeric', month: 'long', year: 'numeric' })}` })}
+                      {fill(d.nextOn, { date: `${hijriOf(n.start, offset, lang)}${countSepOf(lang)}${gregorianText(n.start, lang, { day: 'numeric', month: 'long', year: 'numeric' })}` })}
                     </span>
                   )}
                 </span>

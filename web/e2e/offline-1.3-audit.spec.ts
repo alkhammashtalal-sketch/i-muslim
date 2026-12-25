@@ -3,6 +3,9 @@ import path from 'node:path'
 import { test, type Page } from '@playwright/test'
 import { pastWelcome } from './past-welcome'
 import { nativeApp } from './helpers/native-offline'
+import { openRow } from './helpers/reader-options'
+// The options of the text reader are the rows of «…» since its new screen (approved by Talal 24 December, reader-1224):
+// what was pressed before the first ayah is opened from there; what each sheet holds is checked as before.
 
 // The audit of «بلا إنترنت» (B11 of release 1.3): every screen and sheet of the native build, opened with no
 // connection on a phone that has never been online since install, at 390 px, in Arabic, English and French. For each:
@@ -39,7 +42,7 @@ export const AUDIT_SCREENS: Screen[] = [
   { name: 'ayah-2-255', url: '/quran/2/255' },
   { name: 'ayah-sheet', url: '/quran/2', open: (p) => p.locator('.ayah-num').nth(4).click() },
   { name: 'word-sheet', url: '/quran/page/3', open: (p) => p.locator('[data-word], .qw, .mushaf-word').nth(3).click({ timeout: 5000 }) },
-  { name: 'masahif', url: '/quran/2', open: (p) => p.getByTestId('open-masahif').click() },
+  { name: 'masahif', url: '/quran/2', open: (p) => openRow(p, 'masahif') },
   { name: 'mushaf-page', url: '/quran/page/50' },
   { name: 'search', url: '/quran/search' },
   { name: 'reciters', url: '/quran/reciters' },

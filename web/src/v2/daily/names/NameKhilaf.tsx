@@ -9,15 +9,16 @@
 // without repeating them.
 import { useI18n } from '../../../i18n'
 import { arabicDigits } from '../../../quran/format'
+import { joinOf } from '../arabic-marks'
 import type { NameKhilaf, NameView } from './name-day-api'
 import { KHILAF } from './strings-khilaf'
 
 /** Digits in the Arabic line in Arabic-Indic («الشريط رقم [٢٠١]»), as the card writes its own (add-on 0072-add23 §4.5). */
 const eastern = (t: string) => t.replace(/\d+/g, (m) => arabicDigits(Number(m)))
-/** The source line of a view, Arabic, its parts apart with the card's star (no «·» beside an Arabic-Indic digit, §4.4):
- *  «فتاوى ابن باز ✦ الفتوى ٨١٠٤ ✦ حكم التداوي من الأمراض». */
+/** The source line of a view, Arabic, its parts apart by the app's rule (no «·» beside an Arabic-Indic digit, §4.4):
+ *  «فتاوى ابن باز · الفتوى ٨١٠٤، حكم التداوي من الأمراض». */
 export const viewSource = (v: NameView) =>
-  (v.site === 'binbaz.org.sa' ? ['فتاوى ابن باز', `الفتوى ${v.number}`, v.title] : ['موقع ابن عثيمين', v.series ?? '', v.title]).filter(Boolean).map(eastern).join(' ✦ ')
+  joinOf(...(v.site === 'binbaz.org.sa' ? ['فتاوى ابن باز', `الفتوى ${v.number}`, v.title] : ['موقع ابن عثيمين', v.series ?? '', v.title]).map(eastern))
 
 export function NameKhilafBox({ khilaf, shown = [] }: { khilaf: NameKhilaf; shown?: string[] }) {
   const { t, lang } = useI18n()

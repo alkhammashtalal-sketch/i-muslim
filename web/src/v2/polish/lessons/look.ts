@@ -8,8 +8,19 @@ import type { Light } from "../../home/wcard/wcard-model";
  *  three.js's OutlineEffect, loaded by the frame in its own chunk and handed to the prayer lesson's figure. */
 export type LessonPainted = { Outline: unknown };
 
+/** The scene of «حبر» (lessons/ink-scene.js inkScene), handed to the three lessons by that style's page alone
+ *  (theme/lessons/LessonsInk.tsx), so neither it nor its figure is in a build without VITE_THEME_INK. */
+export type LessonInkScene = (
+  kind: "prayer" | "wudu" | "hajj",
+  stageOf: () => Element | null,
+) => unknown;
+
 /** The lesson's look in the premium frame: the time's light (the widget's SkyLight state), and the painted figure. */
-export type LessonLook = { light: Light; painted?: LessonPainted | null };
+export type LessonLook = {
+  light: Light;
+  painted?: LessonPainted | null;
+  ink?: LessonInkScene | null;
+};
 
 export const LessonLookContext = /*#__PURE__*/ createContext<LessonLook | null>(
   null,

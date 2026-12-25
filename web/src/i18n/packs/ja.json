@@ -648,6 +648,14 @@
  "web/src/native/share-text.ts#PLAY_STORE_NAME": {
   "": "Play ストア"
  },
+ "web/src/quran/read/strings.ts#READ": {
+  "fromAyah": "アーヤ {n} から",
+  "repeatAyat": "アーヤの繰り返し",
+  "downloadSura": "スーラをダウンロード",
+  "downloadSub": "オフラインで聴くため",
+  "fromStart": "スーラの最初から",
+  "about": "この版と読誦について"
+ },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "聴く",
   "listenAyah": "アーヤを聴く",
@@ -1042,6 +1050,7 @@
   "dayLabel": "{hijri}、{greg}",
   "fastingLegend": "斎戒が推奨される日",
   "courtLine": "ウンム・アル＝クラー暦によります。ラマダーンと二つのイードについては、最高裁判所の発表が基準です。",
+  "countryLine": "ウンム・アル＝クラー暦によります。ラマダーンと二つのイードについては、お住まいの国の発表が基準です。",
   "adjustDate": "日付を調整 ±",
   "offsetTitle": "ヒジュラ暦の日付を調整",
   "offsetNow": "あなたの調整：{n} 日",
@@ -1550,7 +1559,7 @@
   "askThis": "質問する：{q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "知識を分かち合う",
+  "make": "カードとして共有",
   "sheetTitle": "知識を分かち合う",
   "sheetSub": "広めよう",
   "sections": "セクション",
@@ -1872,9 +1881,11 @@
   "untilRamadan": "ラマダーンまであと {d}",
   "firstDay": "初日：{date}",
   "dayOf": "ラマダーン {n} 日目",
+  "nightOf": "ラマダーン第 {n} 夜",
   "leftIftar": "イフタールまでの残り時間",
   "leftFajr": "ファジュルのアザーンまでの残り時間",
   "fastToday": "今日の斎戒の長さ：{d}",
+  "fastTomorrow": "明日の斎戒の長さ：{d}",
   "tableTitle": "今月の時刻",
   "colDay": "日",
   "colDate": "日付",
@@ -1884,6 +1895,8 @@
   "tableNote": "時刻は、礼拝時刻の画面で設定した方法による、あなたの場所に対するアプリ自身の計算です。",
   "aboutSuhoor": "スフールの終わりについて",
   "arabicOnly": "師のサイトにあるとおり、アラビア語のファトワー。",
+  "fatwaRest": "ファトワーの続き",
+  "sendTable": "ラマダーンの時刻表を送る",
   "lockStart": "ロック画面にカウントダウンを表示",
   "lockEnd": "カウントダウンを停止",
   "lockOn": "カウントダウンがロック画面に表示されています。",
@@ -3636,7 +3649,8 @@
   "alarmTitle": "スフール",
   "alarmSub": "ファジュルのアザーン {time}",
   "notifBody": "ファジュルのアザーンは{time}、あと{d}です。",
-  "snooze": "スヌーズ"
+  "snooze": "スヌーズ",
+  "doubt": "イードが発表済みなら本日は斎戒せず、未発表なら三十日を満たしてください。"
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "はじめて開いたときから準備完了",
@@ -3740,8 +3754,8 @@
  "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
   "now": "今",
   "times": "時間帯のズィクル",
-  "tabMawaqif": "場面のズィクル",
-  "tabDuas": "ズィクルとドゥアー",
+  "tabMawaqif": "ズィクル",
+  "tabDuas": "ドゥアー",
   "groupDay": "あなたの一日",
   "groupSky": "旅と空",
   "groupFasting": "断食",
@@ -3772,6 +3786,35 @@
   "allLooks": "すべてのデザイン",
   "buildSub": "すべての部分を自分で選ぶ",
   "preview": "プレビュー"
+ },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "デザインのスタイル",
+  "newBadge": "新しい",
+  "ornate": "装飾",
+  "ornateSub": "金の枠と絵画",
+  "ink": "インク",
+  "inkSub": "静かで、文字が主役",
+  "appearanceTitle": "表示",
+  "auto": "ファジュルとマグリブで自動",
+  "autoSub": "ファジュルから昼、マグリブから夜",
+  "system": "スマートフォンの設定に合わせる",
+  "day": "常に昼",
+  "night": "常に夜",
+  "note": "読んでいる間は切り替わりません。アプリを開いたときや画面を移動したときに切り替わります。",
+  "credit": "「インク」スタイルの見出しと本文は Markazi Text フォントを使用しています（SIL Open Font License）。",
+  "licence": "ライセンス本文",
+  "searchStyle": "スタイル、テーマ、デザイン、見た目",
+  "searchAppearance": "外観、ダーク、ライト、夜、昼、ダークモード",
+  "tapDone": "唱えたら「{done}」をタップしてください。"
+ },
+ "web/src/v2/occasions-art/strings.ts#OCC_ART": {
+  "look": "特別な日の装い",
+  "lookHint": "ラマダーンと二つのイードの間、ホームとラマダーンのページに吊り灯籠や星の飾りが付き、その後は元に戻ります。",
+  "nextLine": "次の礼拝：{p}、{when}",
+  "suhoorIftar": "スフールとイフタール",
+  "allTimes": "すべての時刻",
+  "greetMeaning": "アッラーが私たちとあなたから受け入れてくださいますように",
+  "eidGuidance": "イードでの預言者 ﷺ の導き"
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "最近の質問",

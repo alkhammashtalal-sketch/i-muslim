@@ -76,6 +76,8 @@
   line-height: 1.4;
   text-align: center;
   color: #77581c;
+  word-break: break-word;
+  overflow-wrap: anywhere;
 }
 
 /* «مظهر يومك» as its own paper sheet in the settings (the Looks board, decision 265 (أ) §8): the paper, its inset gold
@@ -84,7 +86,7 @@
   position: relative;
   padding: 18px 20px 22px;
   border-radius: 28px;
-  background: #f1e6cc url('/art/paper.png') center / 320px;
+  background: #f1e6cc url('/art/paper3x.webp') center / 320px;
   box-shadow: 0 1px 2px rgba(60, 40, 10, 0.18), 0 18px 34px -20px rgba(20, 28, 60, 0.55);
   color: #2a1e14;
   --muted: #5f5242;
@@ -475,7 +477,7 @@
   flex-direction: column;
 }
 .v2-build-title {
-  font-family: Amiri, serif;
+  font-family: var(--font-text);
   font-weight: 700;
   font-size: 23px;
   line-height: 1.5;

@@ -79,8 +79,8 @@ enum SkyStarField {
     }
 }
 
-/// One star of the date card: eight sharp rays, the four on the axes long and the four between them half as long,
-/// on a fine waist, with a light at the heart.
+/// One star of the date card: eight sharp rays, the four on the axes a little the longer, on a full waist (with the
+/// four between half as long a small star was seen as a «+»; 24 December 2026), with a light at the heart.
 struct SkyStarShape: Shape {
     var stars: [SkyStarField.Star]
     var heart = false
@@ -95,7 +95,7 @@ struct SkyStarShape: Shape {
             }
             for i in 0..<16 {
                 let angle = Double(i) * .pi / 8 - .pi / 2
-                let len: CGFloat = i % 4 == 0 ? st.r : (i % 2 == 0 ? st.r * 0.5 : st.r * 0.15)
+                let len: CGFloat = i % 4 == 0 ? st.r : (i % 2 == 0 ? st.r * 0.72 : st.r * 0.24)
                 let pt = CGPoint(x: st.x + len * CGFloat(cos(angle)), y: st.y + len * CGFloat(sin(angle)))
                 if i == 0 { p.move(to: pt) } else { p.addLine(to: pt) }
             }

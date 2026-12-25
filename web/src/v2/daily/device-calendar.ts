@@ -8,9 +8,12 @@
 //     never marks (12 Rabi' I, 27 Rajab, 15 Sha'ban, 1 Muharram) is never covered either: Sha'ban is two events,
 //     the 1st to the 14th and the 16th to the 29th. The phone's calendar repeats yearly by the Gregorian year, so
 //     each year is an event of its own.
+//     The two Eids only once the server has announced them (occasions/eid-rule.ts): an entry of the phone's calendar is
+//     read on its day, with nothing beside it to say that it was computed.
 import type { Lang } from '../../../../shared/api'
 import { hijriParts } from '../../daily/hijri'
-import { EVENTS, eventsOn, noon, type CalEvent } from './calendar-model'
+import { NO_EIDS, type Eids } from '../../occasions/eid-rule'
+import { EVENTS, eventsOfDate, noon, type CalEvent } from './calendar-model'
 import { hijriWritten } from './format'
 
 const DAY = 86_400_000
@@ -34,7 +37,7 @@ export const calDate = (d: Date): CalDate => ({ y: d.getFullYear(), m: d.getMont
 
 /** The Hijri date of a local day after the offset, written in the language, with its year («٣ جمادى الأولى ١٤٤٨ هـ»). */
 export const hijriOf = (date: Date, offset: number, lang: Lang, weekday = false) =>
-  hijriWritten(new Date(noon(date).getTime() + offset * DAY), lang, { ...(weekday ? { weekday: 'long' } : {}), day: 'numeric', month: 'long', year: 'numeric' }) ?? ''
+  hijriWritten(noon(date), lang, { ...(weekday ? { weekday: 'long' } : {}), day: 'numeric', month: 'long', year: 'numeric' }, undefined, offset) ?? ''
 
 /** The occasions offered: those of the calendar page that come once a Hijri year on fixed days (not the odd nights,
  *  which are nights, and not Monday and Thursday or the white days, which are weekly and monthly). */
@@ -45,8 +48,11 @@ export type Span = { key: string; hYear: number; start: Date; end: Date }
 
 /** The runs of the chosen occasions in the next `years` Hijri years, from `today` (a run in progress counts, from its
  *  first day). Ordered by date. */
-export function occasionSpans(keys: string[], today: Date, offset: number, years = 3): Span[] {
+export function occasionSpans(keys: string[], today: Date, offset: number, years = 3, eids: Eids = NO_EIDS): Span[] {
   const want = new Set(keys)
+  // (when the server's file was read vouches for a day at hand, not for the years ahead: Arafah's entry, with the line that the
+  // announcement decides in its notes, stands as before)
+  const known = { ...eids, at: undefined }
   const t0 = noon(today)
   const out: Span[] = []
   const open = new Map<string, Span>()
@@ -56,7 +62,7 @@ export function occasionSpans(keys: string[], today: Date, offset: number, years
     const date = noon(new Date(t0.getTime() + i * DAY))
     const h = hijriParts(date, offset)
     if (!h) return []
-    const on = new Set(eventsOn(h, date.getDay()).map((e) => e.key))
+    const on = new Set(eventsOfDate(date, offset, known, date).map((e) => e.key))
     for (const key of want) {
       const run = open.get(key)
       if (on.has(key)) {

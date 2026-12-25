@@ -36,6 +36,9 @@ final class SuhoorNote {
             .setColor(0xFF1E3A6B)
             .setContentTitle(SuhoorStore.word(ctx, "title", "السحور"))
             .setContentText(sub)
+            // Whole when the notification is opened, not cut at one line, as the goals' (GoalReceiver): on the thirtieth of
+            // Ramadan it says what to do either way (web/src/native/suhoor-strings.ts `doubt`), and half of it would mislead.
+            .setStyle(new NotificationCompat.BigTextStyle().bigText(sub))
             .setContentIntent(SuhoorReceiver.openIntent(ctx))
             .setCategory(NotificationCompat.CATEGORY_ALARM)
             .setPriority(NotificationCompat.PRIORITY_HIGH)

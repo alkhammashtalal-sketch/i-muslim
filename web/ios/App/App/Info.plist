@@ -86,7 +86,7 @@
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>NSAlarmKitUsageDescription</key>
-	<string>So each prayer’s adhan is heard at its time in the voice of the muezzin you chose, even when the phone is on silent or in a Focus, and for the Fajr alarm if you turn it on. You can turn it off in the adhan settings at any time.</string>
+	<string>So each prayer’s adhan is heard at its time in the voice of the muezzin you chose, even when the phone is on silent or in a Focus, and for the Fajr alarm, the suhoor alarm and your goals’ alarms if you turn them on. You can turn any of them off in the app at any time.</string>
 	<key>NSCalendarsWriteOnlyAccessUsageDescription</key>
 	<string>Used only when you choose to add an event or the occasions to your calendar. The app can add events but cannot read your calendar.</string>
 	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
@@ -96,7 +96,7 @@
 	<key>NSMicrophoneUsageDescription</key>
 	<string>The microphone is used only when you press its button to ask by voice. The recording is sent to be turned into text, which appears in the question box for you to review and send. The audio is not stored.</string>
 	<key>NSPhotoLibraryAddUsageDescription</key>
-	<string>Used only when you choose to save an image you made in the app (an ayah's image, the month's prayer times or «Share knowledge»), to add it to your Photos.</string>
+	<string>Used only when you choose to save an image you made in the app, to add it to your Photos.</string>
 	<key>NSSupportsLiveActivities</key>
 	<true/>
 	<key>UIBackgroundModes</key>

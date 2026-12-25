@@ -71,7 +71,7 @@
 /* The page by night: sky, the text in the paper's colour, the heads and links in the line's gold and a pale lapis, the
  * leaves a veil of the night's lapis under a gold edge. */
 .nc[data-light='night'] {
-  background: #0f1f45 url('/art/sky-lapis.png') center / cover no-repeat;
+  background: #0f1f45 url('/art/lapis3x.webp') center / 384px;
 }
 .nc[data-light='night'] :is(.nc-body, .nc-foot) {
   --text: #f3ead6;

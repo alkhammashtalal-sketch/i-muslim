@@ -1,11 +1,11 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Locator, type Page } from '@playwright/test'
-import { ENRICHED, namesRoute } from './names-stub'
+import { namesRoute } from './names-stub'
 import { expandCard } from './helpers/yourday-open'
 
 // Add-on 0072-add16: the luxury name card shows what the server now sends for batch 1 (data/names-enriched.json, served
-// while NAMES_ENRICHED is on; here through e2e/names-stub.ts with NAMES_ENRICHED_FILE set to that file):
+// while NAMES_ENRICHED is on; here through e2e/names-stub.ts):
 // - `meaningHadith` (الأول، الآخر، الظاهر): the HadeethEnc hadith «أنت الأول فليس قبلك شيء…», first in «معنى الاسم» under
 //   «من السنة في معنى الاسم», its text read by the id from /api/adhkar/hadith (the server under test), its grade and
 //   takhrij as written, the HadeethEnc source line; outside Arabic HadeethEnc's own translation, never a machine one.
@@ -15,10 +15,9 @@ import { expandCard } from './helpers/yourday-open'
 // - Without the fields (NAMES_ENRICHED off, as on next): none of it, and nothing else changes.
 // Against a vite server of this branch proxied to a server that has the hadiths and the ayat (env v11):
 //   VITE_API_PROXY=https://i-muslim-v11.… npx vite --port 8853 &
-//   NAMES_ENRICHED_FILE=../data/names-enriched.json BASE_URL=http://localhost:8853 npx playwright test v2-0072-names-add16 --project=mobile
+//   BASE_URL=http://localhost:8853 npx playwright test v2-0072-names-add16 --project=mobile
 // Shots (SHOTS_DIR) at 390: the page of الأول، الآخر، الظاهر، القريب، الشافي, ar and en, by day and by night.
 test.use({ serviceWorkers: 'block' })
-test.skip(!ENRICHED?.['15'], 'NAMES_ENRICHED_FILE: the reviewed batch is needed')
 const SHOTS = process.env.SHOTS_DIR ?? path.resolve(import.meta.dirname, '../../out/shots/0072-names-add16')
 const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }
 const at = (n: number, hhmm = '10:00') => new Date(Date.parse(`2026-10-22T${hhmm}:00+03:00`) + (n - 1) * 86_400_000)
@@ -95,7 +94,7 @@ test.describe('the fields present (the reviewed batch)', () => {
     })
   }
 
-  test('الأول on its day at home: the hadith is the first meaning shown before «أكمل القراءة»', async ({ page }) => {
+  test('الأول on its day at home: the hadith is the first meaning shown before «اقرأ المزيد»', async ({ page }) => {
     await setup(page, 15)
     // the whole card on the home is the expanded size's since add-on 0072-add220 §3 (helpers/yourday-open.ts)
     await expandCard(page, 'name')

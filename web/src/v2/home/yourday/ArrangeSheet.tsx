@@ -107,6 +107,8 @@ export function ArrangeSheet({ open, onClose }: { open: boolean; onClose: () => 
     d.raf = requestAnimationFrame(autoScroll)
   }
   // Window listeners, not pointer capture: React moves the rows' nodes as the order changes, which would drop a capture.
+  // They take the event on its way down (`true`): the sheet stops React's pointer events at its dialog (add-on
+  // 0072-add273 §4), and React stops the event itself with them at the app's root, so none climbs back to the window.
   // The handle has touch-action: none, so a finger on it drags and does not scroll the sheet.
   const onDown = (id: CardId, g: Group) => (e: PointerEvent<HTMLButtonElement>) => {
     if (e.button !== 0 || drag.current) return
@@ -123,9 +125,9 @@ export function ArrangeSheet({ open, onClose }: { open: boolean; onClose: () => 
       const d = drag.current
       if (!d) return
       cancelAnimationFrame(d.raf)
-      removeEventListener('pointermove', move)
-      removeEventListener('pointerup', up)
-      removeEventListener('pointercancel', up)
+      removeEventListener('pointermove', move, true)
+      removeEventListener('pointerup', up, true)
+      removeEventListener('pointercancel', up, true)
       const row = rowOf(d.id)
       if (row) row.style.transform = ''
       drag.current = null
@@ -134,9 +136,9 @@ export function ArrangeSheet({ open, onClose }: { open: boolean; onClose: () => 
     }
     drag.current = { id, group: g, grabY: e.clientY - me.getBoundingClientRect().top, y: e.clientY, dy: 0, raf: 0, up }
     setDragId(id)
-    addEventListener('pointermove', move, { passive: false })
-    addEventListener('pointerup', up)
-    addEventListener('pointercancel', up)
+    addEventListener('pointermove', move, { capture: true, passive: false })
+    addEventListener('pointerup', up, true)
+    addEventListener('pointercancel', up, true)
     drag.current.raf = requestAnimationFrame(autoScroll)
   }
   useEffect(() => () => drag.current?.up(), [])

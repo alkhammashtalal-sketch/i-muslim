@@ -3,8 +3,11 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { noTip } from './helpers/no-tip'
 import { openSettings, pinLook } from './helpers/look'
+import { qudsiRoute } from './helpers/worker-data'
 // The answer's first-time tip (V2 c20) is not what these tests are about.
 test.beforeEach(({ page }) => noTip(page))
+// «الحديث القدسي لليوم» on the home page asks a route the gate's older server does not have; its 404 is a console error.
+test.beforeEach(({ page }) => qudsiRoute(page))
 
 // Each question counts toward the live daily limit (40 per device), so only the mobile project asks new ones.
 const SHOTS = path.resolve(import.meta.dirname, '../../docs/screenshots')
@@ -20,7 +23,8 @@ test.beforeEach(async ({ page }) => {
   offline = false
   page.on('pageerror', (e) => problems.push(`pageerror: ${e.message}`))
   page.on('console', (m) => {
-    if (m.type() === 'error') problems.push(`console: ${m.text()}`)
+    // with its address: «Failed to load resource» alone does not say which
+    if (m.type() === 'error') problems.push(`console: ${m.text()} (${m.location().url})`)
   })
 })
 test.afterEach(() => {
@@ -30,7 +34,7 @@ test.afterEach(() => {
 
 async function ask(page: Page, q: string) {
   await page.locator('#q').fill(q)
-  // The question button: «اسأل الآن» on the home page (second version), «إرسال» in a conversation.
+  // The question button: «اسأل الآن» on the home page (second version), «أرسل» in a conversation.
   await page.locator('button.send').click()
   // «اسأل»'s two lines (add-on 0071-add4 §2): the search, then the texts in review when the question waits its turn.
   await expect(page.getByRole('status').filter({ hasText: /نبحث في المصادر الموثوقة|نراجع النصوص المطابقة/ }).first()).toBeVisible()
@@ -114,7 +118,7 @@ test('an answered question shows the source text, its reference, al-Muyassar and
   await card.getByRole('button', { name: 'إجابة غير مفيدة' }).click()
   const report = page.locator('dialog[open]')
   await report.getByText('المرجع خاطئ').click()
-  await report.getByRole('button', { name: 'إرسال' }).click()
+  await report.getByRole('button', { name: 'أرسل' }).click()
   await expect(report).toContainText('شكرًا لك، وصل بلاغك.')
   expect(sent).toEqual({ passageId: 'quran:5:6', reason: 'wrong_ref' })
   await shot(page, 'report')

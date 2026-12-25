@@ -1,0 +1,8 @@
+/* A daily page's foot (Screen.tsx): to the phone's own bottom edge. The shell's column keeps the home indicator's inset
+ * as padding (v2-shell.css), so the page was cut above it by a hard line, over a band of plain paper (the iPhone's
+ * simulator, 24 December). The inset is the page's own room after its last line instead, as the premium pages do
+ * (premium-empty.css .pe). The top edge: soft-top.ts. */
+.dt-page {
+  margin-bottom: calc(-1 * env(safe-area-inset-bottom));
+  padding-bottom: env(safe-area-inset-bottom);
+}

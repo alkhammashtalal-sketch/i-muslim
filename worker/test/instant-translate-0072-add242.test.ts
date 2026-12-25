@@ -113,7 +113,7 @@ afterEach(() => {
 })
 
 describe('where the button may be at all: the iPhone app with the plugin, iOS 18 or later', () => {
-  it('the web: no plugin call, nothing registered, the row keeps «ما فهمت؟» and «راسلنا» only', async () => {
+  it('the web: no plugin call, nothing registered, the row keeps «غير واضح؟» and «راسلنا» only', async () => {
     const calls = asApp('web')
     expect(instantPossible()).toBe(false)
     expect(await bootInstantTranslation()).toBe(false)

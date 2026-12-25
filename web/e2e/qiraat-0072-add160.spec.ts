@@ -1,6 +1,9 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
+import { closeSheet, openOptions, openRow } from './helpers/reader-options'
+// The options of the text reader are the rows of «…» since its new screen (approved by Talal 24 December, reader-1224):
+// what was pressed before the first ayah is opened from there; what each sheet holds is checked as before.
 
 // Add-on 0072-add160 §ب2: «القراءات» in the reader. Hafs stays the default and a reader who changes nothing sees only the
 // button; the sheet lists the Complex's eight riwayat by their reader; «عن هذه القراءة» with the licence and the
@@ -63,13 +66,14 @@ test.describe('«القراءات»', () => {
     await readerApi(page)
     await page.addInitScript(() => localStorage.getItem('imuslim.reader.v1') || localStorage.setItem('imuslim.reader.v1', JSON.stringify({ mode: 'mushaf' })))
     await page.goto('/quran/1?lang=ar')
-    // a reader who changes nothing: Hafs, and the one new button
+    // a reader who changes nothing: Hafs, and «القراءات» a row of «…» with Hafs its value
     await expect(page.locator('.mushaf[data-mushaf=hafs]')).toBeVisible()
-    await expect(page.getByTestId('open-qiraat')).toHaveText('القراءات')
+    await expect((await openOptions(page)).getByTestId('open-qiraat').locator('.rdr-row-label')).toHaveText('القراءات')
+    await closeSheet(page)
     await expect(page.getByTestId('qiraat-sheet')).toHaveCount(0)
     await shot(page, 'qiraat-ar-reader-390.png')
 
-    await page.getByTestId('open-qiraat').click()
+    await openRow(page, 'qiraat')
     const sheet = page.getByTestId('qiraat-sheet')
     await expect(sheet).toBeVisible()
     for (const k of ['hafs', 'shubah', 'warsh', 'qalun', 'bazzi', 'qunbul', 'douri', 'susi']) await expect(page.getByTestId(`qiraa-${k}`)).toBeVisible()
@@ -125,7 +129,7 @@ test.describe('«القراءات»', () => {
     await expect(page.locator('.mushaf[data-mushaf=warsh]')).toBeVisible()
     await expect(page.getByTestId('mushaf-source')).toContainText('رواية ورش عن نافع المدني')
     await shot(page, 'qiraat-ar-warsh-text-390.png')
-    await page.getByTestId('open-qiraat').click()
+    await openRow(page, 'qiraat')
     await page.getByTestId('qiraa-hafs').click()
     await expect(page.locator('.mushaf[data-mushaf=hafs]')).toBeVisible()
   })
@@ -134,8 +138,9 @@ test.describe('«القراءات»', () => {
     await readerApi(page)
     await page.addInitScript(() => localStorage.getItem('imuslim.reader.v1') || localStorage.setItem('imuslim.reader.v1', JSON.stringify({ mode: 'mushaf' })))
     await page.goto('/quran/2?lang=en')
-    await expect(page.getByTestId('open-qiraat')).toHaveText('Readings')
-    await page.getByTestId('open-qiraat').click()
+    await expect((await openOptions(page)).getByTestId('open-qiraat').locator('.rdr-row-label')).toHaveText('Readings')
+    await closeSheet(page)
+    await openRow(page, 'qiraat')
     await expect(page.getByRole('dialog', { name: 'Readings and narrations' })).toBeVisible()
     await expect(page.getByTestId('qiraa-susi')).toContainText('رواية السوسي عن أبي عمرو البصري')
     await expect(page.getByTestId('qiraa-susi')).toContainText('as-Susi ‘an Abi ‘Amr')

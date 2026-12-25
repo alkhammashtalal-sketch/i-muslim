@@ -109,7 +109,7 @@ describe('the other fasting days (the person’s choice)', () => {
     expect(s.length).toBeGreaterThanOrEqual(3)
     for (const x of s) expect([13, 14, 15]).toContain(hijri(x.day).day)
   })
-  it('never a day the calendar marks «لا يُصام»: Eid al-Fitr, the days of Tashreeq (13 Dhul-Hijjah though white), the days before Ramadan', () => {
+  it('never Eid al-Fitr nor the days of Tashreeq (13 Dhul-Hijjah though white); the days before Ramadan keep a fast of habit: eid-doubt-1224, 2c', () => {
     for (const from of ['2027-01-20T00:00:00Z', '2027-03-01T00:00:00Z', '2027-05-01T00:00:00Z']) {
       const s = slots(from, { monThu: true, white: true })
       for (const x of s.filter((y) => y.reason !== 'ramadan')) expect(fastDayYmd(ymd(x.day), 0)?.kind, x.day).not.toBe('not')
@@ -436,7 +436,10 @@ describe('the server’s offset and the alarm stopped', () => {
     const src = read('web/src/v2/daily/store.ts')
     // occasions-148: one read gives the offset, its time and the occasions; a failed read gives the last good ones
     expect(src).toContain('.catch(() => lastServerHijri())')
-    expect(src).toContain('if (!Number.isInteger(n)) return lastServerHijri()')
+    // …and a file whose offset is spoilt leaves the offset as it was while its `occasions` still stand: a switch turned
+    // off always arrives (the review of 24 December; worker/test/eid-gate-1224.test.ts reads such files)
+    expect(src).toContain('if (!good && !said) return last')
+    expect(src).toContain('Math.max(-2, Math.min(2, Number(o))) : last.offset')
     expect(src).toContain('offset: lastGlobalOffset()')
     expect(read('web/src/native/device.ts')).toContain('server: { user: userOffset, global: globalOffset, hijriUrl: hijriHref(), globalAt: server.at, occasions: server.occasions }')
   })

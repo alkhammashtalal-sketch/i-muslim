@@ -40,7 +40,7 @@
 .dt-time.is-current {
   border-inline-start: 3px solid var(--gold-dark);
 }
-/* Each unit, its number with its word («٢ بعدها»), stays whole; the line breaks only at a separator (§3). */
+/* Each unit, its number with its word («بعدها ٢»), stays whole; the line breaks only at a separator (§3). */
 .dt-sunan-fard,
 .dt-sunan-side:not(.dt-sunan-sep) {
   white-space: nowrap;

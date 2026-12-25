@@ -74,7 +74,8 @@ const cases = report.map((r) => {
     q: c.q,
     lang: c.lang,
     expected: c.expected,
-    manual: c.manual ?? null,
+    // (without the set's own note to the team on two of its cases: the page is public)
+    manual: c.manual?.replace(/\s*off-08 \(القاموس\) وoff-11 .*$/s, '') ?? null,
     type: r.type,
     level: r.level ?? null,
     disputed: !!r.disputed,

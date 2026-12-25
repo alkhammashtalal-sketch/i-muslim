@@ -105,7 +105,7 @@ test.describe('the home card', () => {
   // opening in place to its paged short view (e2e/daily-short-0072-add177.spec.ts, e2e/home-wcard-0072-add220.spec.ts),
   // not this NameCard; the NameCard and its ayah, hadith and pages are checked on the name's page below.
   test.skip(true, 'the home card is the folded paper card since add220 §3 / add177 §0 (their own specs)')
-  test('ar: the name and its ayah from D1, no tafsir and no readings before «أكمل القراءة», and the page from its footer', async ({ page }) => {
+  test('ar: the name and its ayah from D1, no tafsir and no readings before «اقرأ المزيد», and the page from its footer', async ({ page }) => {
     const card = await home(page, 'ar', 2)
     await expect(card.locator('.nd-name')).toHaveText('الحفيظ')
     await expect(card.getByTestId('name-title')).toContainText('هو الله')
@@ -115,7 +115,7 @@ test.describe('the home card', () => {
     expect(((await q.locator('.nd-ayah').textContent()) ?? '').startsWith(p.text.trimEnd())).toBe(true)
     await expect(card.locator('[data-part="tafsir"]')).toHaveCount(0)
     await expect(card.getByTestId('name-day-readings')).toHaveCount(0)
-    await expect(card.getByTestId('name-more')).toHaveText('أكمل القراءة')
+    await expect(card.getByTestId('name-more')).toHaveText('اقرأ المزيد')
     await shoot(page, card, 'home-card-ar-390.png')
     await card.getByTestId('name-more').click()
     await expect(page).not.toHaveURL(/\/today\/name/)

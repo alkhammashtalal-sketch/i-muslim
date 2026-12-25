@@ -120,6 +120,11 @@ export const mihrab: Kit = {
     head: 'col',
     numSlash: true,
     qrRim: C.gold,
+    // inside the inner gold rule at the heading's first line, 24 px clear of it each side
+    headW: (f, y) => {
+      const v = Math.max(0, arch(f).spring - y + 16)
+      return 2 * (Math.sqrt(A.inner * A.inner - v * v) - (A.cr - A.cl) / 2 - 24)
+    },
     layout: (f): Partial<Layout> => {
       const a = arch(f)
       // the number under the apex's star, the heading under it, the text in the arch; «مسلم» over the lower rule

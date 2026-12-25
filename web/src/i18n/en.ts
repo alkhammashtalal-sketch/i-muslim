@@ -269,7 +269,7 @@ const en = {
   explainSource: "Source: al-Tafsir al-Muyassar ↗",
   explainUnavailable: "The explanation could not be prepared now. Al-Tafsir al-Muyassar above remains the reference.",
   badgeMTUntested: "Machine translation — untested language",
-  aboutLanguages: "The interface is in ten languages: Arabic and English are reviewed, and the other eight are machine translations. The meanings of the ayat are in {m} besides Arabic, from the Noble Quran Encyclopedia and the Ayat project of King Saud University. The al-Mukhtasar tafsir is translated into {x}. The hadiths with their explanation are in {h}, as far as the Encyclopedia of Translated Prophetic Hadiths has translated them. All are published translations; we never machine-translate an ayah or a hadith. For some ayat there is a reviewed machine translation of al-Tafsir al-Muyassar, clearly labelled.",
+  aboutLanguages: "The interface is in 128 languages: Arabic and English are reviewed by people, the others are machine translations, and what is not translated yet shows in English. The meanings of the ayat are in {m} besides Arabic, from the Noble Quran Encyclopedia and the Ayat project of King Saud University. The al-Mukhtasar tafsir is translated into {x}. The hadiths with their explanation are in {h}, as far as the Encyclopedia of Translated Prophetic Hadiths has translated them. All are published translations; we never machine-translate an ayah or a hadith. For some ayat there is a reviewed machine translation of al-Tafsir al-Muyassar, clearly labelled.",
   langCount: {"one": "{n} language", "other": "{n} languages"} as LangPlural,
 
   // Rule 13 (CLAUDE.md §3): fixed line under every «شروط الصلاة» passage

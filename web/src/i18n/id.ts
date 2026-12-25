@@ -265,7 +265,7 @@ const id: Strings = {
   explainSource: "Sumber: Tafsir al-Muyassar ↗",
   explainUnavailable: "Penjelasan belum dapat disiapkan sekarang. Tafsir al-Muyassar di atas tetap menjadi rujukan.",
   badgeMTUntested: "Terjemahan mesin — bahasa belum diuji",
-  aboutLanguages: "Antarmuka tersedia dalam sepuluh bahasa: bahasa Arab dan Inggris telah ditinjau, dan delapan lainnya terjemahan mesin. Makna ayat tersedia dalam {m} selain bahasa Arab, dari Ensiklopedia Al-Qur'an dan proyek Ayat Universitas King Saud. Tafsir al-Mukhtashar diterjemahkan ke {x}. Hadis beserta penjelasannya tersedia dalam {h}, sejauh yang telah diterjemahkan oleh Ensiklopedia Hadis Nabi Terjemahan. Semuanya terjemahan yang telah diterbitkan; kami tidak pernah menerjemahkan ayat atau hadis dengan mesin. Untuk beberapa ayat ada terjemahan mesin al-Tafsir al-Muyassar yang telah ditinjau, dengan label yang jelas.",
+  aboutLanguages: "Antarmuka tersedia dalam 128 bahasa: bahasa Arab dan Inggris ditinjau oleh manusia, yang lain terjemahan mesin, dan yang belum diterjemahkan tampil dalam bahasa Inggris. Makna ayat tersedia dalam {m} selain bahasa Arab, dari Ensiklopedia Al-Qur'an dan proyek Ayat Universitas King Saud. Tafsir al-Mukhtashar diterjemahkan ke {x}. Hadis beserta penjelasannya tersedia dalam {h}, sejauh yang telah diterjemahkan oleh Ensiklopedia Hadis Nabi Terjemahan. Semuanya terjemahan yang telah diterbitkan; kami tidak pernah menerjemahkan ayat atau hadis dengan mesin. Untuk beberapa ayat ada terjemahan mesin al-Tafsir al-Muyassar yang telah ditinjau, dengan label yang jelas.",
   langCount: {"other": "{n} bahasa"},
 
   // Rule 13 (CLAUDE.md §3): fixed line under every «شروط الصلاة» passage

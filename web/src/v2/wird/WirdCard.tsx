@@ -18,6 +18,7 @@ import { FIVE, type Five } from '../../daily/prayed'
 import { isPaused, localDay, todayPortion, type Part, type Pos } from './model'
 import { planStore } from './stores'
 import { WIRD } from './strings'
+import { countSepOf } from '../../i18n/digits'
 import './wird.css'
 
 type Row = { part: Part; after: Five; title: string; line: string; done?: boolean; go: () => void }
@@ -42,7 +43,7 @@ export function WirdCard() {
   if (portion)
     rows.push({ part: 'new', after: plan.after.new, title: W.partNew, line: range(portion.from, portion.to), done: portion.marked, go: () => openToday('/today/wird') })
   if (!paused && due.length)
-    rows.push({ part: 'review', after: plan.after.review, title: W.partReview, line: due.slice(0, 2).map((p) => fill(W.pageN, { n: n(p) })).join(' · '), go: () => navigate(mushafPagePath(due[0])) })
+    rows.push({ part: 'review', after: plan.after.review, title: W.partReview, line: due.slice(0, 2).map((p) => fill(W.pageN, { n: n(p) })).join(countSepOf(lang)), go: () => navigate(mushafPagePath(due[0])) })
   const keepKhatma = !paused || plan.pause?.keepKhatma
   const list = portions(ward.days)
   const k = list[Math.min(ward.done, list.length)]

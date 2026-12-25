@@ -174,7 +174,10 @@ describe('motion (motion-premium.md): on the shared tokens, within §11 until Ta
     expect(slideFrom('back', false)).toBe(-24)
     const head = read('web/src/v2/polish/header/painted-header.css')
     expect(head).toMatch(/height: calc\(var\(--ph-hb[^;]*- var\(--ph-hd, 0px\) \* var\(--ph-k, 0\)\)/)
-    expect(head).toMatch(/font-size: calc\(1\.875rem - 0\.375rem \* var\(--ph-k, 0\)\)/)
+    // from 1.875rem to 1.5rem with the header, each size times its own share for a word too long at the largest text
+    // (--ph-f0, --ph-f1: 1 at the usual one; PaintedHeader.tsx fitTitle)
+    const size = head.match(/font-size: calc\(1\.875rem \* var\(--ph-f0, 1\) \* \(1 - var\(--ph-k, 0\)\) \+ 1\.5rem \* var\(--ph-f1, 1\) \* var\(--ph-k, 0\)\)/)
+    expect(size).toBeTruthy()
   })
 })
 

@@ -23,8 +23,9 @@ import { SkyLayers } from './SkyLayers'
 import { totalOffset } from '../../daily/hijri'
 import { IcChevron } from '../daily/icons'
 import { loadGlobalOffset, loadHijriOffset } from '../daily/store'
+import { useEids } from '../../occasions/eid-store'
 import { cardHijri, occasionWhen, SIGHTED } from './occasions'
-import { TODAY } from '../daily/strings-today'
+import { courtLine } from '../daily/court-line'
 import { HOME } from './strings'
 import { FAST_TOMORROW_CARD } from './fast-tomorrow-flag'
 import { fastDayLocal, type FastDay } from '../daily/fasting-model'
@@ -39,7 +40,7 @@ import { Badge, CardBody, CardButton, FoldButton, HeadRow, OpenMark, Pill, useOn
 import { countLine, foldedHadith, wholeAyah } from './wcard/wcard-model'
 import { glimpse } from './yourday/glimpse'
 import { HOME_CARDS } from './yourday/strings'
-import { sepOf } from '../daily/arabic-marks'
+import { joinOf } from '../daily/arabic-marks'
 import { isWeak } from '../hadith/api'
 import './home.css'
 
@@ -104,14 +105,17 @@ export function DayCards({ afterDate }: { afterDate?: ReactNode } = {}) {
   const [now] = useState(() => new Date())
   // The Umm al-Qura date on the disc (reply 0031-add10 §5) and the occasion under the card, with the same offset.
   const offset = useHijriOffset()
-  const { disc: hijri, occasion: occ } = useMemo(() => cardHijri(lang, now, offset), [lang, now, offset])
+  // the two Eids by the one rule (occasions/eid-rule.ts): «اليوم» and «غدًا» of an Eid by the server's word alone
+  const eids = useEids()
+  const { disc: hijri, occasion: next, unsaid } = useMemo(() => cardHijri(lang, now, offset, eids), [lang, now, offset, eids])
+  const occ = unsaid ? null : next
   const dateCard = useRef<HTMLElement>(null)
   // The sky with the time of day (add-on 0071-add16): the same clock and adhan object as the next-prayer line.
   const sky = useDaySky()
   // «غدًا الاثنين: يُستحب صيامه» under the card (add-on 0072-add156 §2), behind FAST_TOMORROW_CARD (fast-tomorrow-flag.ts)
   // until the coordinator approves the first screen with it; tomorrow by the same offset as the disc.
   const tomorrow = useMemo(() => new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1, 12), [now])
-  const fast = useMemo(() => (FAST_TOMORROW_CARD ? fastDayLocal(tomorrow, offset) : null), [tomorrow, offset])
+  const fast = useMemo(() => (FAST_TOMORROW_CARD ? fastDayLocal(tomorrow, offset, eids, now) : null), [tomorrow, offset, eids, now])
   const fastLine = fast ? tomorrowLine(fast, tomorrow.getDay(), lang) : null
   const [fastOpen, setFastOpen] = useState(false)
   // The occasion line says no more than the «غدًا» line when both name tomorrow's same day: then the «غدًا» line alone.
@@ -176,9 +180,9 @@ export function DayCards({ afterDate }: { afterDate?: ReactNode } = {}) {
       )}
       {/* The Sharia review (add-on 0072-add155 §3.4): a countdown to Ramadan, an Eid or Arafah is the calendar's; the
           sighting's announcement decides, in the calendar page's own words (courtLine). */}
-      {occ && SIGHTED.has(occ.occasion.key) && (
+      {(unsaid || (occ && SIGHTED.has(occ.occasion.key))) && (
         <p className="dc-occ-note" data-testid="occasion-sighting">
-          {TODAY[lang].courtLine}
+          {courtLine(lang)}
         </p>
       )}
       {fast && fastLine && (
@@ -196,7 +200,7 @@ export function DayCards({ afterDate }: { afterDate?: ReactNode } = {}) {
             <FastingSheet
               open={fastOpen}
               onClose={() => setFastOpen(false)}
-              title={hijriWritten(new Date(tomorrow.getTime() + offset * 86_400_000), lang, { weekday: 'long', day: 'numeric', month: 'long' }) ?? ''}
+              title={hijriWritten(tomorrow, lang, { weekday: 'long', day: 'numeric', month: 'long' }, undefined, offset) ?? ''}
               day={fast}
             />
           </OnceOpened>
@@ -257,7 +261,7 @@ export function AyahOfDay() {
   // ayah's reference, never its words (CLAUDE.md §11).
   const mode = wModeOf(view)
   if (mode !== 'old') {
-    const meta = `${lang === 'ar' ? a.suraName : fmt(t.suraNum, { n: num(a.sura) })}${sepOf(lang)}${lang === 'ar' ? arabicDigits(a.aya) : num(a.aya)}`
+    const meta = joinOf(lang === 'ar' ? a.suraName : fmt(t.suraNum, { n: num(a.sura) }), lang === 'ar' ? arabicDigits(a.aya) : num(a.aya))
     if (mode === 'body') return <AyahBody ayah={ayah} refLine={refLine} meta={meta} meaning={meaning} />
     const whole = mode === 'head' ? null : wholeAyah(ayah.text)
     return (
@@ -505,7 +509,7 @@ function AyahBody({ ayah, refLine, meta, meaning }: { ayah: PassageResponse; ref
               {p}
             </span>
           ))}
-          <span className="wc-src">{`${r.srcMuyassar}${sepOf(lang)}${r.srcKsu}`}</span>
+          <span className="wc-src">{joinOf(r.srcMuyassar, r.srcKsu)}</span>
         </>
       )}
       <span className="wc-actions">

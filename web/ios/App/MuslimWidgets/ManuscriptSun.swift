@@ -294,11 +294,16 @@ enum MSShape {
 
     static func circle(_ x: CGFloat, _ y: CGFloat, _ r: CGFloat) -> Path { Path(ellipseIn: CGRect(x: x - r, y: y - r, width: 2 * r, height: 2 * r)) }
 
-    /// spark(): the four-pointed star, waist r · 0.2.
+    /// spark(): the app's small eight-pointed star, two squares crossed (inner radius r · 0.7654). The board's had four
+    /// points with a waist of r · 0.2, which reads as a «+» this small (the art critic, 24 December 2026).
     static func spark(_ x: CGFloat, _ y: CGFloat, _ r: CGFloat) -> Path {
-        let k = r * 0.2
-        return poly([CGPoint(x: x, y: y - r), CGPoint(x: x + k, y: y - k), CGPoint(x: x + r, y: y), CGPoint(x: x + k, y: y + k),
-                     CGPoint(x: x, y: y + r), CGPoint(x: x - k, y: y + k), CGPoint(x: x - r, y: y), CGPoint(x: x - k, y: y - k)])
+        var pts: [CGPoint] = []
+        for i in 0..<16 {
+            let rr = i % 2 == 0 ? r : r * 0.7654
+            let a = Double.pi * Double(i) / 8 - Double.pi / 2
+            pts.append(CGPoint(x: x + rr * CGFloat(cos(a)), y: y + rr * CGFloat(sin(a))))
+        }
+        return poly(pts)
     }
 
     /// star8(): the eight-pointed star, inner radius r · 0.5.

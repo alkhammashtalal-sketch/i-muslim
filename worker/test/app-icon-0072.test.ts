@@ -36,7 +36,7 @@ describe('the iPhone app icon: the approved files as they are', () => {
     [`${CAT}/AppIcon.appiconset/AppIcon-tinted.png`, '30ce7e08b6953d6ceaa0980c3c15e1d2'], // icon-tinted.png
     [`${CAT}/AppIconClassic.appiconset/AppIconClassic.png`, '728adc66c8208f9ed661dddcb6bc93d9'], // icon-alt-classic.png «الصافية»
     [`${CAT}/AppIconFramed.appiconset/AppIconFramed.png`, 'ed4d96340b32987feeda5b1f5fe07f5d'], // icon-alt-framed.png
-    [`${CAT}/AppIconIvory.appiconset/AppIconIvory.png`, '2d018950f2427ef34caa20bc110b60b3'], // icon-alt-ivory.png
+    [`${CAT}/AppIconIvory.appiconset/AppIconIvory.png`, '79d734aad590743183ea7aede2fca29d'], // icon-alt-ivory.png, its star the app's eight-pointed one (six points before 24 December 2026: read as another faith's)
   ]
   it('each file byte for byte, 1024 × 1024, 8-bit RGB without alpha and without tRNS', () => {
     for (const [f, sum] of FILES) {

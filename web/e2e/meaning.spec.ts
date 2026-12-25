@@ -3,13 +3,15 @@ import { expect, test, type Page } from '@playwright/test'
 import kaaba from './fixtures/answer-kaaba.json' with { type: 'json' }
 import ar from '../src/i18n/ar'
 import { textView } from './helpers/text-view'
-import en from '../src/i18n/en'
 import hi from '../src/i18n/hi'
 import id from '../src/i18n/id'
 import tr from '../src/i18n/tr'
 import ur from '../src/i18n/ur'
 import { fakeRecitation } from './helpers/fake-recitation'
 import { noTip } from './helpers/no-tip'
+import { chooseMode } from './helpers/reader-options'
+// The options of the text reader are the rows of «…» since its new screen (approved by Talal 24 December, reader-1224):
+// what was pressed before the first ayah is opened from there; what each sheet holds is checked as before.
 // The answer's first-time tip (V2 c20) is not what these tests are about.
 test.beforeEach(({ page }) => noTip(page))
 
@@ -114,7 +116,7 @@ test('ar: the surah read ayah by ayah has no English meaning', async ({ page }) 
   // The sura view's own mode switch (the new reader's «آية آية» leads to the same view).
   await textView(page)
   await page.goto('/quran/112?lang=ar')
-  await page.getByRole('radio', { name: ar.modeAyah }).click()
+  await chooseMode(page, 'ayah')
   await expect(page.locator('.ayah-list li').first()).toBeVisible()
   await expect(page.locator('.ayah-list [lang="en"]')).toHaveCount(0)
 })
@@ -123,7 +125,7 @@ test('en: the English meaning stays, in the ayah sheet and the surah', async ({ 
   await page.goto('/quran/2/255?lang=en')
   await expect(sheetOf(page).locator('p.translation[lang="en"]')).toContainText('Allah - there is no deity except Him')
   await page.goto('/quran/112?lang=en')
-  await page.getByRole('radio', { name: en.modeAyah }).click()
+  await chooseMode(page, 'ayah')
   await expect(page.locator('.ayah-list p.translation[lang="en"]')).toHaveCount(4)
 })
 

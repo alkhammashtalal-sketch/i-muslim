@@ -1,0 +1,9 @@
+{
+  "_about": "Hadiths «شارك كبطاقة» never passes on, though HadeethEnc grades them sahih (all-pages-1224 §3, the independent review of 24 Dec 2026; Talal, 24 Dec 14:28: the authentic Sunna alone): a wording in them is not what the grade covers, or is not the dua's own. No button and no set of cards (web/src/v2/cards/shareable.ts); their own pages show them as before. The text is never edited (HadeethEnc's terms). An id leaves this list by a decision of the project's Sharia reviewer or its owner.",
+  "ids": [
+    { "id": "6177", "why": "The words «هلال رشد وخير» are not in the narrations the hadith is graded by: HadeethEnc's own takhrij says al-Tirmidhi, Ahmad and al-Darimi do not have them, and that they come in Ibn Abi Shayba's by a mursal chain" },
+    { "id": "3293", "why": "The istikhara: the narrator's own words stand inside the dua («أَوْ قَالَ:» twice, and «وَيُسَمِّي حَاجَتَهُ»), and a card cannot set them apart as the page does. Waits for the Sharia reviewer's answer on how they are shown (24 Dec 2026)" },
+    { "id": "5485", "why": "The narrator's doubt stands inside the dua («اسْتُرْ عَوْرَتِي -أَو: عَوْرَاتِي-»), and a card cannot set it apart from the dua's own words. Waits for the Sharia reviewer's answer on how it is shown (24 Dec 2026)" },
+    { "id": "5949", "why": "HadeethEnc's wording differs from al-Bukhari's, as its own takhrij says: the beginning of the hadith is not the Sahih's, and «الخميلة» is not in the sources it names (worker/src/config/hadith-day-exclude.json)" }
+  ]
+}

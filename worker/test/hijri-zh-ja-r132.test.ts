@@ -44,8 +44,10 @@ describe('zh and ja Hijri month names', () => {
   })
   it('the namer is a chunk of its own, read with the zh or ja pack, never before the first screen', () => {
     const src = (f: string) => fs.readFileSync(path.join(__dirname, '../..', f), 'utf8')
+    // every Hijri date is written by daily/hijri.ts (24 December 2026: with the months as announced), which reads the namer's
+    // own door
     for (const f of ['web/src/v2/daily/format.ts', 'web/src/daily/hijri.ts', 'web/src/v2/home/hijri-disc.ts']) {
-      expect(src(f), f).toMatch(/namedHijri(Format|Parts)[^\n]*from '\.\.\/(\.\.\/)?i18n\/digits'/)
+      expect(src(f), f).toMatch(f.endsWith('daily/hijri.ts') ? /namedHijri(Format|Parts)[^\n]*from '\.\.\/i18n\/digits'/ : /hijriFormat(Parts)?\b[^\n]*from '\.\.\/\.\.\/daily\/hijri'/)
       expect(src(f), f).not.toMatch(/i18n\/hijri-named'/)
     }
     expect(src('web/src/i18n/pack-load.ts')).toMatch(/code === 'zh' \|\| code === 'ja' \? import\('\.\/hijri-named'\)/)

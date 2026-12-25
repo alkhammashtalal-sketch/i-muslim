@@ -725,7 +725,8 @@ struct QuietCard: View {
                         .padding(.vertical, 18 * s)
                         .frame(maxWidth: .infinity)
                 }
-                InsetFrame(color: ground == .paper ? MW.frameOnPaper : MW.frameOnSky, s: s)
+                InsetFrame(color: ground == .paper ? MW.frameOnPaper : MW.frameOnSky, s: s,
+                           shamsa: ground == .medallion ? MedallionBackground.middle(size, s: s) : nil)
             }
         }
     }
@@ -1378,7 +1379,7 @@ struct DateView: View {
                                         .init(color: Color(hex: 0x091634, alpha: 0.92), location: 1)],
                                 startPoint: .top, endPoint: .bottom))
                     }
-                    InsetFrame(color: MW.frameOnSky, s: s)
+                    InsetFrame(color: MW.frameOnSky, s: s, shamsa: MedallionBackground.middle(size, s: s))
                 }
             }
         } else {

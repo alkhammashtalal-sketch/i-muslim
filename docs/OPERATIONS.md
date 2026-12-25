@@ -14,7 +14,7 @@
 | Workers Paid | 5 دولارات شهريًا للحساب؛ 10 ملايين طلب و30 مليون مللي ثانية معالج؛ وطلبات الملفات الثابتة مجانية بلا حد | 0.30$ لكل مليون طلب؛ 0.02$ لكل مليون مللي ثانية معالج | https://developers.cloudflare.com/workers/platform/pricing/ |
 | D1 | 25 مليار صف مقروء، و50 مليون صف مكتوب، و5 GB تخزين، شهريًا | 0.001$ لكل مليون صف مقروء؛ 1.00$ لكل مليون صف مكتوب؛ 0.75$ لكل GB شهريًا | https://developers.cloudflare.com/d1/platform/pricing/ |
 | Vectorize | 50 مليون بُعد مستعلَم و10 ملايين بُعد مخزَّن، شهريًا | 0.01$ لكل مليون بُعد مستعلَم؛ 0.05$ لكل 100 مليون بُعد مخزَّن | https://developers.cloudflare.com/vectorize/platform/pricing/ |
-| Workers AI — DeepSeek V4 Flash (`@cf/deepseek-ai/deepseek-v4-flash-0731`) | 10,000 «نيورون» يوميًا مجانًا لكل Workers AI | 0.44$ لكل مليون رمز إدخال؛ 1.32$ لكل مليون رمز إخراج | https://developers.cloudflare.com/workers-ai/platform/pricing/ |
+| Workers AI — DeepSeek V4.1 Flash (`@cf/deepseek-ai/deepseek-v4.1-flash-1017`) | 10,000 «نيورون» يوميًا مجانًا لكل Workers AI | 0.30$ لكل مليون رمز إدخال؛ 1.20$ لكل مليون رمز إخراج | https://developers.cloudflare.com/workers-ai/platform/pricing/ |
 | Workers AI — bge-m3 (التضمين) | (المجاني اليومي نفسه) | 0.012$ لكل مليون رمز إدخال | الصفحة نفسها |
 | Workers AI — Whisper large v3 turbo (السؤال بالصوت) | (المجاني اليومي نفسه) | 0.0005$ لكل دقيقة صوت | الصفحة نفسها |
 

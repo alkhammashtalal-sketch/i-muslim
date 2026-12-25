@@ -123,6 +123,7 @@ const NAMES_KEPT = [
   'Quranic Arabic Corpus',
   'SIL Open Font License',
   'IBM Plex Sans Arabic',
+  'Markazi Text',
   'Sahih International',
   'Ayman dhū alghiná',
   'Internet Archive',

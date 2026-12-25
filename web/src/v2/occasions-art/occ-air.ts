@@ -1,0 +1,127 @@
+// The air between the lines under the home's belt while an occasion is shown (the medallion's label, the band, the count or
+// the greeting, its meaning, the next prayer's line), by their ink, in every language (CLAUDE.md §8: two lines never touch).
+// A Hindi or a Thai line, and the mark over «الله», reach further from their line's middle than a Latin one, so no one
+// line-height serves them all. Between every two lines there are eight points of air by their ink, always (the council,
+// 24 December, item 14). The room from the medallion's foot to the app's bar, less the lines' ink, is shared among them alike;
+// where it is short of that, the hero's foot gives the points that lack (home/mihrab/foot.ts, `onFoot`), then the greeting up to
+// a fifth of its size. On a short screen what must be over the bar is the band and the large line. The band's title is set in
+// the middle of its cartouche by its ink in the same pass. Until this has run, and where the page is a scaled copy, the style
+// sheet's own air stands (home-occasion.ts occGap).
+import { barTop, footOf, scrolled, SHORT } from '../home/mihrab/foot'
+import { afterFonts, inkBox } from '../ink-centre'
+
+/** A line: its ink's distance from its box's top, the ink's height, its distance from the box's foot (less than 0 where the
+ *  letters reach out of the box). */
+export type Line = { top: number; ink: number; foot: number }
+/** The least air between two lines' ink and the most; and what stays between the last of them and the bar. On a short screen
+ *  the first line may stand nearer the medallion, which is no line, and the last nearer the bar. */
+export const AIR = { least: 8, most: 10, end: 4, short: { first: 4, end: 1 } } as const
+/** The least the large line is drawn at, of its size; on a short screen, after the foot has given all it has. */
+export const GIVE = 0.8
+export const GIVE_SHORT = 0.7
+
+const inks = (lines: Line[]) => lines.reduce((n, l) => n + l.ink, 0)
+/** The points `lines` lack in `room`, each with the least air over it (0 or less: they fit). Pure. */
+export const lackOf = (room: number, lines: Line[], short = false): number =>
+  inks(lines) + AIR.least * (lines.length - 1) + (short ? AIR.short.first + AIR.short.end : AIR.least + AIR.end) - room
+/** The air over each line, in `room`. Pure. */
+export function airOf(room: number, lines: Line[]): number {
+  return Math.max(AIR.least, Math.min(AIR.most, (room - AIR.end - inks(lines)) / lines.length))
+}
+/** The size the large line takes for the least air, of its own (1: as it is). Pure. */
+export function giveOf(room: number, lines: Line[], large: number, short = false): number {
+  const lack = lackOf(room, lines, short)
+  return lack <= 0 ? 1 : Math.max(short ? GIVE_SHORT : GIVE, Math.floor((1 - lack / lines[large].ink) * 1000) / 1000)
+}
+/** Each line's margin above it, so the air is `gap` from ink to ink (`first`: over the first). Pure. */
+export const marginsOf = (gap: number, lines: Line[], first = gap): number[] => lines.map((l, i) => (i ? gap - lines[i - 1].foot : first) - l.top)
+
+const LINES = [
+  ['label', '.mh-qlabel'],
+  ['band', '.mh-next .mh-band-title'],
+  ['big', '.oh-big'],
+  ['meaning', '.oh-meaning'],
+  ['next', '.oh-next'],
+] as const
+
+/** Sets the page's air now, once its fonts are in, and when its size or the band's changes; `onFoot` is told the units the
+ *  hero's foot gives. Returns the clean-up. */
+export function watchAir(page: HTMLElement, onFoot?: (cut: number) => void): () => void {
+  const put = (name: string, v: string | null) => (v == null ? page.style.removeProperty(`--oa-${name}`) : page.style.setProperty(`--oa-${name}`, v))
+  const clear = () => ['k', 'title', ...LINES.map(([n]) => n)].forEach((n) => put(n, null))
+  const quarter = (v: number) => `${Math.round(v * 4) / 4}px`
+  const run = () => {
+    const medal = page.querySelector('.mh-medal-svg')
+    const at = page.getBoundingClientRect()
+    if (!medal || Math.abs(at.width - page.offsetWidth) > 1) return clear()
+    const shown = LINES.map(([name, q]) => [name, page.querySelector<HTMLElement>(q)] as const).filter((x): x is readonly [(typeof x)[0], HTMLElement] => !!x[1]?.getClientRects().length)
+    const big = shown.findIndex(([n]) => n === 'big')
+    if (big < 0) return clear()
+    const read = () =>
+      shown.map(([name, el]): Line => {
+        const r = el.getBoundingClientRect()
+        // the band by its drawn edges (its picture stands 2 px under its box's top: TitleBand.tsx); the others by their letters
+        const i = (name === 'band' ? el.querySelector('.mh-band-svg > rect')?.getBoundingClientRect() : inkBox(el)) ?? r
+        return { top: i.top - r.top, ink: i.bottom - i.top, foot: r.bottom - i.bottom }
+      })
+    // the room, with the page at its top and the hero whole: from the medallion's foot to the app's bar
+    const css = getComputedStyle(page)
+    const s = parseFloat(css.getPropertyValue('--s')) || 1
+    const cut = parseFloat(css.getPropertyValue('--mh-cut')) || 0
+    const whole = barTop(page) - (medal.getBoundingClientRect().bottom + scrolled(page) + cut * s)
+    // what must be over the bar: every line, or on a short screen as far as the large one
+    const short = window.innerHeight < SHORT
+    const must = (l: Line[]) => (short ? l.slice(0, big + 1) : l)
+    put('k', null)
+    let lines = read()
+    const give = onFoot ? footOf(lackOf(whole, must(lines), short), s) : 0
+    onFoot?.(give)
+    const room = whole + give * s
+    // then the large line gives, by what the drawn letters still lack; where a fifth of its size is not enough it keeps its own,
+    // but on a short screen, where every point of it is a point out of the bar
+    const end = short ? GIVE_SHORT : GIVE
+    for (let k = giveOf(room, must(lines), big, short); k < 1; ) {
+      put('k', String(k))
+      const less = read()
+      const still = lackOf(room, must(less), short)
+      if (still <= 0.5 || (k <= end && short)) lines = less
+      else if (k <= end) put('k', null)
+      else {
+        k = Math.max(end, Math.floor((k - Math.max(0.01, still / less[big].ink)) * 1000) / 1000)
+        continue
+      }
+      break
+    }
+    // on a short screen what is still lacking then comes from the air over the first line, down to a point: the medallion there
+    // is no line
+    const first = short ? Math.max(1, AIR.short.first - Math.max(0, lackOf(room, must(lines), short))) : undefined
+    // the label's own air none where it is not shown (the hint, on a short screen)
+    put('label', '0px')
+    marginsOf(short ? AIR.least : airOf(room, lines), lines, first).forEach((m, i) => put(shown[i][0], quarter(m)))
+    // the title in the middle of the cartouche as drawn
+    const title = page.querySelector<HTMLElement>('.mh-next .mh-band-h')
+    const f = page.querySelector('.mh-next .mh-band-svg [data-frame]')?.getBoundingClientRect()
+    const ink = title && inkBox(title)
+    if (!ink || !f) return put('title', null)
+    put('title', quarter((parseFloat(page.style.getPropertyValue('--oa-title')) || 0) + (f.top + f.bottom - ink.top - ink.bottom) / 2))
+  }
+  let raf = 0
+  let alive = true
+  const soon = () => {
+    if (alive && !raf) raf = requestAnimationFrame(() => ((raf = 0), run()))
+  }
+  // now, so nothing is seen to move; and on the next frame, once the band has taken the size its title asked for
+  run()
+  soon()
+  afterFonts(soon)
+  const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(soon) : null
+  for (const el of page.querySelectorAll('.mh-next .mh-band-title, .mh-next .mh-band-h')) ro?.observe(el)
+  window.addEventListener('resize', soon)
+  return () => {
+    alive = false
+    if (raf) cancelAnimationFrame(raf)
+    ro?.disconnect()
+    window.removeEventListener('resize', soon)
+    clear()
+  }
+}

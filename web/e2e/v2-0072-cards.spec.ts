@@ -22,11 +22,18 @@ if (B4) test.beforeEach(async ({ page }) => page.addInitScript(() => ((window as
 test.describe.configure({ timeout: SHOTS ? 900_000 : 480_000 })
 const SIZE = { post: [1080, 1440], story: [1080, 1920], snap: [1080, 1920], square: [1080, 1080] } as const
 const SHAPE_AR = { post: 'منشور ٣:٤', story: 'قصة إنستغرام', snap: 'سناب', square: 'مربع' } as const
-const STYLE_AR = { manuscript: 'المخطوطة', paper: 'الورق', geometry: 'الهندسة', tadhhib: 'تذهيب', goldleaf: 'ورق الذهب', tashjir: 'تشجير', mamluk: 'النجمة المملوكية', zellige: 'زليج', iznik: 'إزنيق', kufic: 'كوفي' } as const
+const STYLE_AR = { manuscript: 'المخطوطة', paper: 'الورق', geometry: 'الهندسة', tadhhib: 'تذهيب', goldleaf: 'ورق الذهب', tashjir: 'تشجير', mamluk: 'النجمة المملوكية', zellige: 'زليج', iznik: 'إزنيق الكلاسيكي', kufic: 'كوفي' } as const
 const SHAPE_EN = { post: 'Post 3:4', story: 'Instagram story', snap: 'Snapchat', square: 'Square' } as const
-const STYLE_EN = { manuscript: 'Manuscript', paper: 'Paper', geometry: 'Geometry', tadhhib: 'Illumination', goldleaf: 'Gold leaf', tashjir: 'Floral Gilding', mamluk: 'Mamluk Star', zellige: 'Zellige', iznik: 'Iznik', kufic: 'Kufic' } as const
-/** The ten designs (add-on 0072-add39, the two of add-on 0072-add104 §1, the five of add-ons 0072-add107 and 0072-add110). */
+const STYLE_EN = { manuscript: 'Manuscript', paper: 'Paper', geometry: 'Geometry', tadhhib: 'Illumination', goldleaf: 'Gold leaf', tashjir: 'Floral Gilding', mamluk: 'Mamluk Star', zellige: 'Zellige', iznik: 'Iznik · Classic', kufic: 'Kufic' } as const
+/** The ten designs this spec walks (add-on 0072-add39, the two of add-on 0072-add104 §1, the five of add-ons 0072-add107
+ *  and 0072-add110; the first «إزنيق» is «إزنيق الكلاسيكي» since the new one took its name, 1 December). */
 const STYLES = ['manuscript', 'paper', 'geometry', 'tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik', 'kufic'] as const
+/** The designs the builder offers: every one at every size (add-on 0072-add273 §4, Talal 2 December 15:40, which replaced
+ *  decision 72's square without «زليج» and «إزنيق»). One that does not suit a size is there with the line that says so, and
+ *  chosen, the set is drawn in a last resort (src/v2/cards/CardsSheet.tsx NOT_SQUARE and FALLBACK). */
+const EVERY = 23
+const NOT_SQUARE: readonly string[] = ['zellige', 'iznik']
+const LAST_RESORTS = ['manuscript', 'paper', 'geometry']
 
 async function builder(page: Page) {
   const sheet = page.getByTestId('cards-sheet')
@@ -61,17 +68,12 @@ async function allForms(page: Page, base: string, lang: 'ar' | 'en' = 'ar') {
   for (const shape of B4 ? (['post'] as const) : (['post', 'story', 'square'] as const)) {
     await sheet.getByRole('tab', { name: shapes[shape], exact: true }).click()
     for (const style of B4 ? (['manuscript'] as const) : STYLES) {
-      // decision 72 (the review of add-on 0072-add171): «زليج» and «إزنيق» are not offered in the square
-      if (shape === 'square' && (style === 'zellige' || style === 'iznik')) {
-        await expect(sheet.getByRole('radio', { name: styles[style], exact: true })).toHaveCount(0)
-        continue
-      }
       await sheet.getByRole('radio', { name: styles[style], exact: true }).click()
       await expect(sheet.getByRole('radio', { name: styles[style], exact: true })).toHaveAttribute('aria-checked', 'true')
       // Each design's choice shows its cover.
-      // the twenty-two designs' covers (the twenty of add-on 0072-add163 §٤, «الأندلس» of add203 and «المسجد النبوي» of
-      // add204, and the new «إزنيق» beside «إزنيق الكلاسيكي»: twenty-three; this spec walks the ten it has always walked), twenty in the square (decision 72)
-      await expect(page.getByTestId('cards-styles').locator('img')).toHaveCount(shape === 'square' ? 20 : 23, { timeout: 90_000 })
+      // the twenty-three designs' covers (the twenty of add-on 0072-add163 §٤, «الأندلس» of add203, «المسجد النبوي» of
+      // add204 and the new «إزنيق»), at every size alike
+      await expect(page.getByTestId('cards-styles').locator('img')).toHaveCount(EVERY, { timeout: 90_000 })
       const strip = page.getByTestId('cards-preview')
       await expect(strip).toHaveAttribute('data-shape', shape)
       await expect(strip).toHaveAttribute('data-ready', 'true', { timeout: 30_000 })
@@ -80,6 +82,10 @@ async function allForms(page: Page, base: string, lang: 'ar' | 'en' = 'ar') {
       const unfitLine = page.getByTestId('cards-style-unfit')
       const drawnStyle = (await unfitLine.count()) ? await unfitLine.getAttribute('data-drawn') : style
       await expect(strip).toHaveAttribute('data-style', drawnStyle!)
+      if (shape === 'square' && NOT_SQUARE.includes(style)) {
+        await expect(unfitLine).toContainText(lang === 'ar' ? `«${styles[style]}»` : `“${styles[style]}”`)
+        expect(LAST_RESORTS, `${style} in the square: drawn in a last resort`).toContain(drawnStyle)
+      }
       const n = Number(await strip.getAttribute('data-count'))
       expect(n).toBeGreaterThanOrEqual(3)
       // No limit (add-on 0072-add162 §2): over 20 cards a post or a square is made as posts of 20, listed; the buttons

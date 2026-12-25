@@ -1,6 +1,6 @@
 // Add-on 0072-add241 §1 (Talal 22 November 22:33, and his clarification at 22:41), laid out by add-on 0072-add243 §1: where
 // the reader's language has no translation and the Arabic stands in, «الترجمة قيد التنفيذ» above it, then one quiet row:
-// the «ترجمة فورية» slot (instant-slot.ts, another agent's), «ما فهمت؟» (drafts the question in «اسأل»), and «راسلنا», a
+// the «ترجمة فورية» slot (instant-slot.ts, another agent's), «غير واضح؟» (drafts the question in «اسأل»), and «راسلنا», a
 // small mailto: link to the support address. Every string in the reader's interface language, never Arabic unless the
 // interface is Arabic; never on an ayah or a hadith's own words (add242 §2.5, add243 §5.4).
 //   - the note shows only where the Arabic stands in, never where a translation exists (web/src/v2/pending/pending-model.ts);
@@ -138,7 +138,7 @@ describe('never on an ayah or a hadith’s own words (add242 §2.5, add243 §5.4
   })
 })
 
-describe('«ما فهمت؟» drafts the question in «اسأل»', () => {
+describe('«غير واضح؟» drafts the question in «اسأل»', () => {
   it('the question names what is not understood, by type and reference, in the interface language', () => {
     expect(askDraft(PENDING_TR.en, 'tafsir', '2:255')).toBe('What does the tafsir of ayah 2:255 mean?')
     expect(askDraft(PENDING_TR.en, 'hadith-sharh', '3013')).toBe('What does the explanation of hadith number 3013 mean?')
@@ -196,7 +196,7 @@ describe('the strings in each served interface language', () => {
   const strings = served()
 
   it('Arabic and English are written; the subject never carries Arabic letters', () => {
-    expect(PENDING_TR.ar.unclear).toBe('ما فهمت؟')
+    expect(PENDING_TR.ar.unclear).toBe('غير واضح؟')
     expect(PENDING_TR.ar.mail).toBe('راسلنا')
     expect(PENDING_TR.ar.note).toBe('ترجمة هذا النص إلى لغتك قيد التنفيذ')
     expect(PENDING_TR.ar.copied).toBe('نُسخ البريد')

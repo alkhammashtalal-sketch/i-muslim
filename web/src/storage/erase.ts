@@ -36,6 +36,7 @@ export const ACTIVITY_KEYS: readonly string[] = [
   'muslim.myFasts.v1', // «صيامي» (B16): the days fasted, and «قضاء رمضان»
   'muslim.prayed.v1', // «صليت»
   'muslim.qada.v1',
+  'muslim.reader.places.v1', // the last ayah read in each sura (quran/read/places.ts)
   'muslim.shortcuts.order.v1', // «يومك»: the buttons' order
   'muslim.shortcuts.goalsRow.v1', // «يومك»: «أهدافي» moved once into the first row (Ramadan 1.4.0)
   'muslim.today.state.v1', // «حالي اليوم»
@@ -96,6 +97,7 @@ export const SETTINGS_KEYS: readonly string[] = [
   'muslim.welcome.v1',
   'muslim.icloud.v1', // «مزامنة آي كلاود» (cloud.ts SYNC_KEY), this device's switch
   'muslim.haptics.v1', // «اهتزاز الأذكار» (adhkar/focus/haptics.ts)
+  'muslim.occasions.look.v1', // «مظهر المناسبات» (islamic-art-1224.md, v2/occasions-art/look.ts)
   // The adhkar widget's categories and their order (add-on 0072-add247 §1.4, native/widget-adhkar.ts): a choice made in
   // the widget's own settings, which the system keeps with the widget and the extension writes to the App Group at each
   // reload; the app only reads it back. A setting, kept (decision 104), and an erase here would come back at the next
@@ -103,6 +105,7 @@ export const SETTINGS_KEYS: readonly string[] = [
   'muslim.adhkarWidget.order.v1',
   'muslim.ask.prefs.v1', // «احفظ أسئلتي الأخيرة» and «أعد السؤال تلقائيًا» (B19, polish/ask/ask-store.ts)
   'imuslim.downloads.wifiOnly.v1', // «التنزيل على الواي فاي فقط» and the queue it holds (B22, polish/reciters/wifi-only.ts)
+  'muslim.style.v1', // «نمط التصميم» and «المظهر» («حبر», VITE_THEME_INK; theme/ink-prefs.ts)
 ]
 export const ALERT_KEYS: readonly string[] = [
   'imuslim.newmuslim.remind.v1', // «المسلم الجديد»'s «ذكّرني كل يوم» (B17, starter/new-muslim/premium/nm-remind-prefs.ts)
@@ -141,6 +144,10 @@ export const NOT_ERASED: readonly string[] = [
   'muslim.journey.v1',
   // the update screen's state on this device (native/update-rules.ts)
   'muslim.update.v1',
+  // the day the Eid's gold last fell on this device, once a day (v2/occasions-art/look.ts)
+  'muslim.occasions.glitter.v1',
+  // the evening «غدًا عيد الفطر» was said late on this device, so it is said once (native/eid-late.ts)
+  'muslim.eid.late.v1',
 ]
 
 export type EraseOptions = { withLangPlace: boolean }

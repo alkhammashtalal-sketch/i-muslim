@@ -7,11 +7,14 @@
 // The line names the occasion that begins today, else the next one to begin: «الأيام البيض · بعد يومين». An occasion
 // longer than a day is named on its first day; on the days after it the line looks ahead to the next one (in Ramadan,
 // to the Eid; in the ten days, to Arafah).
+// The two Eids by the one rule (occasions/eid-rule.ts): «اليوم» and «غدًا» of an Eid by the server's announcement alone;
+// not announced, the line passes over it from the day before its computed day to the day after, to the next occasion.
 import type { Lang } from '../../../../shared/api'
 import calendar from '../../../../data/calendar-events.json'
 import data from '../../../../data/occasions.json'
 import { EVENTS } from '../daily/calendar-model'
 import { hijriParts } from '../../daily/hijri'
+import { civilOf, dayWordOf, NO_EIDS, type Eids } from '../../occasions/eid-rule'
 import { plural } from '../daily/format'
 import { hijriDisc } from './hijri-disc'
 import type { OccasionStrings } from './strings'
@@ -36,6 +39,12 @@ type HDay = { day: number; month: number }
  *  line under the date card, a countdown by the calendar, carries the calendar's line «… والعبرة … بإعلان …» under it. */
 export const SIGHTED: ReadonlySet<OccasionKey> = new Set<OccasionKey>(['ramadan', 'eid_fitr', 'arafah', 'eid_adha'])
 
+/** Whether the home's band already names this very occasion: an Eid on its own day (`eid`, what the band shows). Its line is not
+ *  said again under the prayers' table. By night, when the band is the next prayer's, the line stands; and in Ramadan, whose band
+ *  is the countdown, it names the occasion after. */
+export const saidInBand = (eid: 'eidFitr' | 'eidAdha' | undefined, occ: { occasion: { key: OccasionKey }; days: number } | null): boolean =>
+  !!eid && occ?.days === 0 && occ.occasion.key === (eid === 'eidFitr' ? 'eid_fitr' : 'eid_adha')
+
 /** The days the calendar never marks (12 Rabi' I, 27 Rajab, 15 Sha'ban, 1 Muharram; the coordinator's decision, even
  *  when a range covers them, as the white days cover the 15th of Sha'ban): never named by the line either. */
 const NOT_MARKED = new Set((calendar.not_marked.days as HDay[]).map((d) => `${d.month}-${d.day}`))
@@ -47,22 +56,29 @@ export const beginsOn = (o: Occasion, h: HDay) => o.day === h.day && inMonth(o, 
 export const holdsOn = (o: Occasion, h: HDay) => h.day >= o.day && h.day <= o.to && inMonth(o, h.month) && marked(h)
 
 /** The occasion of today (`days` 0), else the next one to begin, `days` local days from `today`; null when the Hijri
- *  date cannot be computed (no Umm al-Qura in this engine) or nothing begins within `horizon` days. */
-export function nextOccasion(today: Date, hijriOf: (d: Date) => HDay | null, horizon = 400): { occasion: Occasion; days: number } | null {
+ *  date cannot be computed (no Umm al-Qura in this engine) or nothing begins within `horizon` days. `eids`: what is known
+ *  of the two Eids (none given: none announced). */
+export function nextOccasion(today: Date, hijriOf: (d: Date) => HDay | null, horizon = 400, eids: Eids = NO_EIDS): { occasion: Occasion; days: number } | null {
+  const read = civilOf(today)
   for (let i = 0; i <= horizon; i++) {
     // Local noon, stepped by the calendar date (safe across a daylight-saving change).
-    const h = hijriOf(new Date(today.getFullYear(), today.getMonth(), today.getDate() + i, 12))
-    if (!h) return null
-    const o = OCCASIONS.find((x) => (i === 0 ? holdsOn(x, h) : beginsOn(x, h)))
+    const date = new Date(today.getFullYear(), today.getMonth(), today.getDate() + i, 12)
+    const w = dayWordOf(civilOf(date), hijriOf(date), eids, read)
+    if (!w) return null
+    const o = OCCASIONS.find((x) => (x.key === 'eid_fitr' || x.key === 'eid_adha' ? w.eid === x.key : i === 0 ? holdsOn(x, w.h) : beginsOn(x, w.h)))
     if (o) return { occasion: o, days: i }
   }
   return null
 }
 
 /** The date card's Hijri date and its occasion line, from one offset (add-on 0071-add15 §3: the disc applies the same
- *  offset as the line, the user's and the global one), so the two never name different days. */
-export function cardHijri(lang: string, now: Date, offset: number) {
-  return { disc: hijriDisc(lang, now, undefined, offset), occasion: nextOccasion(now, (d) => hijriParts(d, offset)) }
+ *  offset as the line, the user's and the global one), so the two never name different days. `unsaid`: the calendar writes
+ *  «١ شوال» or «١٠ ذو الحجة» and nobody announced an Eid, so in the line's place stands that the announcement decides
+ *  (daily/court-line.ts), and the date is not taken for the Eid. */
+export function cardHijri(lang: string, now: Date, offset: number, eids: Eids = NO_EIDS) {
+  const of = (d: Date) => hijriParts(d, offset)
+  const noon = new Date(now.getFullYear(), now.getMonth(), now.getDate(), 12)
+  return { disc: hijriDisc(lang, now, undefined, offset), occasion: nextOccasion(now, of, undefined, eids), unsaid: !!dayWordOf(civilOf(now), of(noon), eids)?.hidden }
 }
 
 /** How far it is, in the words the line uses: today, tomorrow, in n days (under a month), in about n months. */

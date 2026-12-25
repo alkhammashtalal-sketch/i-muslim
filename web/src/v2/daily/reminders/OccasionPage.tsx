@@ -4,26 +4,28 @@
 // translation in the reader's language where it has one, the grade and the takhrij as written, the language row's
 // beside them, and the source line whose sheet holds the link (ToolParts HadithBlock). Where the fasting calendar quotes
 // a part of the same hadith (data/fasting-days.json), that part is marked, the text unchanged. Then the calendar.
-import { useCallback, useEffect, useState } from 'react'
+import { lazy, Suspense, useCallback, useEffect, useState } from 'react'
 import { useI18n } from '../../../i18n'
 import { REMINDER_TEXT } from '../../../native/reminder-strings'
-import { occasionOf, type Occasion, type OccasionId } from '../../../native/occasions'
+import { EID_PAGES, isEidPage, occasionOf, type EidPage, type Occasion, type OccasionId } from '../../../native/occasions'
 import { getToolHadith, type ToolHadith } from '../api'
 import { FAST_HADITHS } from '../fasting-model'
 import { openToday, Screen } from '../Screen'
 import { FAST } from '../strings-fasting'
 import { TODAY } from '../strings-today'
 import { Failed, HadithBlock, HadithTitle, Loading } from '../ToolParts'
+import { ShareHadith } from '../ShareHadith'
+import { titleInText } from './title-in-text'
 import '../tools.css'
 import './reminders.css'
 
 /** The fasting calendar's verbatim quote of this hadith for the season, if it quotes the same one. */
-const quoteOf = (o: Occasion, id: string) => {
+const quoteOf = (o: Pick<Occasion, 'fast'>, id: string) => {
   const f = o.fast ? FAST_HADITHS[o.fast] : undefined
   return f && f.id === id ? [f.quote.ar] : []
 }
 
-function OneHadith({ o, id }: { o: Occasion; id: string }) {
+export function OneHadith({ o, id, title }: { o: Pick<Occasion, 'fast'>; id: string; title: string }) {
   const { content } = useI18n()
   const [h, setH] = useState<ToolHadith | 'loading' | 'error'>('loading')
   const load = useCallback(() => {
@@ -34,24 +36,59 @@ function OneHadith({ o, id }: { o: Occasion; id: string }) {
   if (h === 'loading') return <Loading />
   if (h === 'error') return <Failed onRetry={load} />
   return (
-    <div data-testid={`occasion-hadith-${id}`}>
-      <HadithTitle h={h} />
+    <div className="occ-hadith" data-testid={`occasion-hadith-${id}`}>
+      <OwnTitle h={h} />
       <HadithBlock h={h} trGrade />
+      {/* «شارك كبطاقة» (all-pages-1224 §3): the page's hadith under the occasion's name; to a screen reader, which hadith */}
+      <ShareHadith h={h} title={title} trGrade which />
     </div>
   )
 }
 
-export function OccasionPage({ id }: { id: OccasionId }) {
+/** The hadith's title, a quiet line, only where its words are not the text's own (title-in-text.ts): the title as it is shown, in
+ *  the reader's language with the translation under the Arabic, or in Arabic. */
+function OwnTitle({ h }: { h: ToolHadith }) {
   const { lang } = useI18n()
-  const o = occasionOf(id)
-  const title = TODAY[lang].events[o.calendar]
-  const rt = REMINDER_TEXT[lang] ?? REMINDER_TEXT.ar
+  const tr = lang !== 'ar' && h.translation?.title ? h.translation : undefined
+  if (tr ? titleInText(tr.title, tr.text) : titleInText(h.title, h.text)) return null
+  return (
+    <div className="occ-title">
+      <HadithTitle h={h} />
+    </div>
+  )
+}
+
+/** What the page says: its title, its hadiths, and whether it is an Eid's (opened from its own day, announced: no «بحسب
+ *  التقويم»). Read by both designs. */
+export function useOccasionPage(id: OccasionId | EidPage) {
+  const { lang } = useI18n()
+  const eid = isEidPage(id) ? id : null
+  const o: Pick<Occasion, 'hadiths' | 'fast'> & { calendar: Occasion['calendar'] | 'eid_fitr' | 'eid_adha' } = eid ? EID_PAGES[eid] : occasionOf(id as OccasionId)
+  return { lang, eid, o, title: TODAY[lang].events[o.calendar], rt: REMINDER_TEXT[lang] ?? REMINDER_TEXT.ar }
+}
+
+// In the premium design (polish/times/OccasionPremium.tsx), in a build with VITE_POLISH_TIMES=on only: read where it is written, as
+// the Ramadan page's (RamadanPage.tsx); off, the branch is dead code and its chunk is not in the build.
+const Premium = import.meta.env.VITE_POLISH_TIMES === 'on' ? lazy(() => import('../../polish/times/OccasionPremium')) : null
+
+export function OccasionPage({ id }: { id: OccasionId | EidPage }) {
+  if (import.meta.env.VITE_POLISH_TIMES === 'on' && Premium)
+    return (
+      <Suspense fallback={null}>
+        <Premium id={id} />
+      </Suspense>
+    )
+  return <OccasionBefore id={id} />
+}
+
+function OccasionBefore({ id }: { id: OccasionId | EidPage }) {
+  const { lang, eid, o, title, rt } = useOccasionPage(id)
   return (
     <Screen title={title}>
       <section className="tool-card pad" data-testid="occasion-page" aria-label={title}>
-        <p className="tool-note">{FAST[lang].sighting}</p>
+        {!eid && <p className="tool-note">{FAST[lang].sighting}</p>}
         {o.hadiths.map((x) => (
-          <OneHadith key={x.id} o={o} id={x.id} />
+          <OneHadith key={x.id} o={o} id={x.id} title={title} />
         ))}
         <p className="reminder-go">
           <button type="button" className="tool-btn" onClick={() => openToday('/today/calendar')}>

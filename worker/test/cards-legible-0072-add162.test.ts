@@ -36,7 +36,7 @@ describe('the least sizes (add-on 0072-add162 §1)', () => {
           for (const base of [d.big, d.bigQuote, d.txt, d.explain]) expect(L.floorPx('body', base * floor), `${st} ${sh} ${size}`).toBeGreaterThanOrEqual(45)
         }
   })
-  it('«حجم الخط في الكروت»: the body 52, 60 and 68 px, every other text in proportion', () => {
+  it('«حجم الخط في البطاقات»: the body 52, 60 and 68 px, every other text in proportion', () => {
     expect(model.BODY_PX).toEqual({ normal: 52, large: 60, larger: 68 })
     for (const st of model.STYLES) {
       const [a, b, c] = (['normal', 'large', 'larger'] as const).map((size) => draw.spec(st, 'post', { size, urdu: 'nastaliq' }))

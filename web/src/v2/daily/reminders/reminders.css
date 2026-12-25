@@ -32,3 +32,18 @@
 .reminder-dorar {
   margin-inline-start: 12px;
 }
+/* a season's or an Eid's page: a hadith's title stands clear of the button of the one before it */
+.occ-hadith + .occ-hadith {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+/* a hadith's title that says what its text does not (OccasionPage.tsx OwnTitle): a quiet line over it */
+.occ-hadith .occ-title .tool-title {
+  margin: 0 0 6px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.6;
+  text-wrap: pretty;
+  color: var(--muted);
+}

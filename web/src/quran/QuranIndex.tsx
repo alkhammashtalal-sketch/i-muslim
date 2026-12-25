@@ -1,4 +1,4 @@
-import { useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
+import { useContext, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import type { SuraSummary } from '../../../shared/api'
 import { useI18n } from '../i18n'
 import { getSuras } from './api'
@@ -6,6 +6,7 @@ import { arabicDigits, fmt, foldArabic, numFmt } from './format'
 import { Mkp } from '../components/Ornaments'
 import { loadPrefs } from './prefs'
 import { navigate, quranPath } from './route'
+import { lastPlace } from './read/places'
 import { LibraryTabs } from '../library/LibraryTabs'
 import { IcBook, IcBookmark, IcChevron, IcMic } from '../v2/reading/icons'
 import { JuzIndex } from '../v2/reading/JuzIndex'
@@ -17,9 +18,12 @@ import { IcTextSize } from '../v2/reading/ReaderDisplay'
 import '../v2/reading/display.css'
 import './quran-ink.css'
 import { TajweedLessonsLink } from '../lessons/TajweedLessonsLink'
-import { toWesternDigits } from '../i18n/digits'
+import { countSepOf, toWesternDigits } from '../i18n/digits'
 import { PremiumIndex } from '../library/premium/premium-index'
+import { ArtDivider } from '../v2/ornament/ArtKit'
+import { fitIndex } from './index-fit'
 import { QURAN_INK } from '../v2/ink-frames-rules8'
+import { InkDraw } from '../v2/in-style'
 
 /** Internal link that navigates without a reload (and still works as a normal link). */
 export function ReaderLink({
@@ -60,6 +64,24 @@ function parseRef(q: string): { sura: number; aya?: number } | null {
   return { sura: Number(m[1]), aya: m[2] ? Number(m[2]) : undefined }
 }
 
+/** What the index holds and does, for another drawing of it («حبر», theme/library/IndexInk.tsx): its state and its moves, every
+ *  one the index's own. */
+export type QuranIndexView = {
+  suras: SuraSummary[] | null
+  failed: boolean
+  /** The suras that the search leaves, in their order; the ayah a reference names («٢:٢٥٥»), with its sura. */
+  shown: SuraSummary[]
+  jump: { sura: SuraSummary; aya: number } | null
+  q: string
+  setQ: (q: string) => void
+  submit: () => void
+  by: 'suras' | 'juz'
+  setBy: (by: 'suras' | 'juz') => void
+  last: { sura: number; aya: number } | null
+  lastSura: SuraSummary | null
+  badLink: boolean
+}
+
 export function QuranIndex() {
   const { t, lang } = useI18n()
   // «المكتبة» in the premium design (B13, library/premium/LibraryPremium.tsx), in a build with VITE_POLISH_LIBRARY=on
@@ -93,6 +115,9 @@ export function QuranIndex() {
   // Suras or juz and quarters (reply 0032 C-1); the choice lasts for the visit.
   const [by, setBy] = useState<'suras' | 'juz'>(() => (sessionStorage.getItem('muslim.index.by') === 'juz' ? 'juz' : 'suras'))
   const last = loadPrefs().last
+  // at a large text: the search's hint whole in its field, the premium tiles' words whole (index-fit.ts)
+  const root = useRef<HTMLDivElement>(null)
+  useLayoutEffect(() => (root.current ? fitIndex(root.current) : undefined), [by, lang, P])
 
   useEffect(() => {
     let alive = true
@@ -120,8 +145,37 @@ export function QuranIndex() {
   // The router sends /quran/<n> with an n outside 1–114 here; say so instead of showing the index silently.
   const badLink = /^\/quran\/\d/.test(location.pathname)
 
+  // «حبر»: the same index in its own drawing (v2/in-style.tsx)
+  const draw = import.meta.env.VITE_THEME_INK === 'on' ? useContext(InkDraw).suras : undefined
+  if (import.meta.env.VITE_THEME_INK === 'on' && draw)
+    return draw({
+      suras,
+      failed,
+      shown,
+      jump: jump && ref?.aya ? { sura: jump, aya: ref.aya } : null,
+      q,
+      setQ,
+      submit: () => {
+        if (jump) navigate(quranPath(jump.n, ref?.aya))
+        else if (shown.length === 1) navigate(quranPath(shown[0].n))
+      },
+      by,
+      setBy: (v) => {
+        setBy(v)
+        try {
+          sessionStorage.setItem('muslim.index.by', v)
+        } catch {
+          // storage unavailable
+        }
+      },
+      last: last ?? null,
+      lastSura: lastSura || null,
+      badLink,
+    })
+
   return (
-    <div className="reader-index">
+    <div className="reader-index" ref={root}>
+      {import.meta.env.VITE_ART_KIT === 'on' && !P && <ArtDivider />}
       {!P && <LibraryTabs current="quran" />}
       {badLink && (
         <p className="card-body" role="status">
@@ -130,7 +184,9 @@ export function QuranIndex() {
       )}
       {last && (
         <section className="rd-card">
-          <ReaderLink to={quranPath(last.sura, last.aya)} className="rd-row continue-card">
+          {/* The sura opens at its last place by itself (read/places.ts), with no ayah's panel over the reading; one read to
+              its end opens from its start, so its last ayah is named. */}
+          <ReaderLink to={quranPath(last.sura, lastPlace(last.sura) === last.aya ? undefined : last.aya)} className="rd-row continue-card">
             <span className="rd-tile">
               <IcBook />
             </span>
@@ -142,9 +198,9 @@ export function QuranIndex() {
                     {lastSura.name}
                   </span>
                 )}
-                {' · '}
+                {countSepOf(lang)}
                 {lang === 'ar' ? arabicDigits(last.aya) : fmt(t.ayahButton, { n: num(last.aya) })}
-                {' · '}
+                {countSepOf(lang)}
                 {fmt(r.page, { n: lang === 'ar' ? arabicDigits(pageOf(last.sura, last.aya)) : num(pageOf(last.sura, last.aya)) })}
               </span>
             </span>

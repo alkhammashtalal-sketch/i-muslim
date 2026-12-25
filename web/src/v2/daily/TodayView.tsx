@@ -8,15 +8,11 @@ import { Goals } from './Goals'
 import { Mosques } from './Mosques'
 import { PrayerTimes } from './PrayerTimes'
 import { Qibla } from './Qibla'
-import { Sources } from '../sources/Sources'
 import { AboutTranslationsScreen } from '../sources/about-translations-lazy'
-import { Mawaqif } from './mawaqif/Mawaqif'
-import { NamePage } from './names/NamePage'
-import { SalafPage } from './salaf/SalafPage'
 import { LessonScreen } from '../../lessons/LessonScreen'
 import { ReminderPage } from './reminders/ReminderPage'
-import { RamadanPage } from './ramadan/RamadanPage'
 import { MonthScreen } from './month/month-lazy'
+import { MawaqifScreen, NameScreen, RamadanScreen, SalafScreen, SourcesScreen } from './today-lazy'
 import { FiveMinutesScreen, FortyScreen, SelfTestScreen, WirdPlanScreen } from '../wird/wird-lazy'
 import { NewMuslimScreen } from '../../starter/new-muslim/lazy'
 import { QudsiPage } from '../home/qudsi/QudsiPage'
@@ -28,15 +24,15 @@ export const TODAY_SCREENS: Record<string, ComponentType> = {
   calendar: Calendar,
   goals: Goals,
   mosques: Mosques,
-  sources: Sources, // at /sources (reply 0033 §أ3), in the same frame
+  sources: SourcesScreen, // at /sources (reply 0033 §أ3), in the same frame
   translations: AboutTranslationsScreen, // «عن الترجمات» at /today/translations (add-on 0072-add160 §ج5), from «المصادر والشكر»
-  mawaqif: Mawaqif, // at /mawaqif… (reply 0050), shown once its table is reviewed
-  name: NamePage, // «اسم من أسماء الله» at /today/name and /today/name/<n> (add-on 0072-add1), …/share (0072-add10)
-  salaf: SalafPage, // «من أقوال السلف» at /today/salaf/<n>/share (add-on 0072-add10 §2) and /today/salaf/<n> (0072-add246 §4)
+  mawaqif: MawaqifScreen, // at /mawaqif… (reply 0050), shown once its table is reviewed
+  name: NameScreen, // «اسم من أسماء الله» at /today/name and /today/name/<n> (add-on 0072-add1), …/share (0072-add10)
+  salaf: SalafScreen, // «من أقوال السلف» at /today/salaf/<n>/share (add-on 0072-add10 §2) and /today/salaf/<n> (0072-add246 §4)
   qudsi: QudsiPage, // «الحديث القدسي» at /today/qudsi/<n> (a «قصة وفائدة» notification, add-on 0072-add246 §4)
   lesson: LessonScreen, // «علّمني» lessons at /today/lesson/<id> (add-on 0072; web/src/lessons)
   reminder: ReminderPage, // an optional reminder's page at /today/reminder/<kind> (add-on 0072-add30 §5)
-  ramadan: RamadanPage, // «رمضان» at /today/ramadan and imuslim://today/ramadan (add-on 0072-add34 §ب8)
+  ramadan: RamadanScreen, // «رمضان» at /today/ramadan and imuslim://today/ramadan (add-on 0072-add34 §ب8)
   month: MonthScreen, // «جدول مواقيت الشهر» at /today/month, from the times screen (add-on 0072-add68 §2, scope-1.3.2 row 2.5)
   // «يومك وحفظك» (add-on 0072-add163 §٢; web/src/v2/wird), a chunk of their own
   wird: WirdPlanScreen, // «خطتي»
@@ -52,10 +48,11 @@ export const TODAY_SCREENS: Record<string, ComponentType> = {
 const hiddenHere = (tool: string) => tool === 'mosques' && isAndroid()
 
 export function TodayView({ tool }: { tool: string }) {
-  const hidden = hiddenHere(tool)
+  // an address kept outside the app (a title in the phone's search) may name a page a later version no longer has
+  const S = hiddenHere(tool) ? undefined : TODAY_SCREENS[tool]
+  const none = !S
   useEffect(() => {
-    if (hidden) navigate('/')
-  }, [hidden])
-  const S = hidden ? undefined : TODAY_SCREENS[tool]
+    if (none) navigate('/')
+  }, [none])
   return S ? <S /> : null
 }

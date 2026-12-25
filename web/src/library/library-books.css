@@ -67,6 +67,28 @@
   color: var(--primary);
   overflow-wrap: anywhere;
 }
+/* every edition 44 px to the finger (docs/V2_UI_SPEC.md: every button 44; a link was touched on its line alone, 24 px), by an
+ * invisible box centred on it as the home's controls have (add-on 0072-add252 §3.3); nothing drawn changes. Where the
+ * reader's language has several (two or three, of two books), and in the list of the other languages, the lines stand 44
+ * apart, so no two boxes meet. */
+.lib-mine.is-many {
+  row-gap: 20px;
+}
+.lib-mine a,
+.lib-others a {
+  position: relative;
+}
+.lib-mine a::after,
+.lib-others a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 100%;
+  min-height: 44px;
+  transform: translateY(-50%);
+}
 .lib-k {
   font-weight: 600;
   color: var(--gold-dark);
@@ -95,13 +117,14 @@
   color: var(--muted);
 }
 .lib-others ul {
-  margin: 0;
+  /* the first link's 44 px clear of the line that folds the list */
+  margin: 10px 0 0;
   padding-inline-start: 18px;
 }
-/* each language's edition on its own line, its link at least 8 pt from the next (16 Dec §7.3; item rules8-1224): they
- * were 2.8 px apart, the line's leading alone */
+/* each language's edition on its own line, its link at least 8 pt from the next (16 Dec §7.3; item rules8-1224), 44 px from
+ * one to the next as above: they were 2.8 px apart, the line's leading alone */
 .lib-others li + li {
-  margin-top: 6px;
+  margin-top: 20px;
 }
 .lib-n {
   color: var(--muted);

@@ -1,0 +1,802 @@
+/* «التقويم» in «حبر» (all-pages-1224/screens/calendar.png and its code, models_cli.py under pages.py): what is this screen's own
+ * over the kit (theme/kit/kit.css), read with it alone. The month on the page itself, no card: hairlines, one light surface for
+ * the white days, the ink for today. Then the page's own sheets (.cp-sheet and what is in it, polish/calendar), dressed as
+ * ink-2-day-sheet, ink-4 and ink-5: the raised layer, hairlines, one filled button. Nothing here hides a word. */
+
+/* ---------- The month's head ---------- */
+.cl-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 9px 0 0;
+}
+.cl-title {
+  flex: 1;
+  min-width: 0;
+  text-align: center;
+}
+.cl-title h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  /* it grows with the phone's text as far as a month's name keeps whole between the two arrows */
+  font-size: min(2.5rem, 17vw);
+  font-weight: 600;
+  line-height: 1.1;
+}
+[dir='ltr'] .cl-title h2 {
+  font-family: var(--font-ui);
+  font-size: min(1.75rem, 10vw);
+  line-height: 1.35;
+}
+.cl-title p {
+  margin: 6px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  text-wrap: balance;
+  color: var(--muted);
+}
+.cl-none {
+  margin: 24px 0;
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  text-align: center;
+  color: var(--muted);
+}
+
+/* ---------- The weekdays and the days ---------- */
+.cl-wds,
+.cl-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+.cl-wds {
+  margin-top: 16px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--hair);
+}
+.cl .cl-wd {
+  font-size: 0.8125rem;
+  font-weight: 400;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.cl .cl-wd.is-fri {
+  font-weight: 600;
+  color: var(--gold-dark);
+}
+/* the rows as low as their two numbers and marks allow, and lower still in a month of six: so the three buttons stand whole
+ * on the first screen, with their names (the council of 24 Dec 2026, item 10) */
+.cl-grid {
+  row-gap: 2px;
+  margin-top: 6px;
+}
+.cl-day {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-width: 0;
+  min-height: 52px;
+  padding: 3px 0 9px;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.cl-day b {
+  /* as far as two digits stand clear of the next day's */
+  font-size: min(1.125rem, 7.2vw);
+  font-weight: 500;
+  line-height: 1.2;
+}
+.cl-grid[data-rows='6'] .cl-day {
+  min-height: 46px;
+  padding: 1px 0 7px;
+}
+.cl-grid[data-rows='6'] .cl-marks {
+  bottom: 2px;
+}
+.cl-g {
+  font-size: 0.8125rem;
+  line-height: 1.2;
+  color: var(--muted);
+}
+.cl-day.is-fri b {
+  color: var(--gold-dark);
+}
+/* past: quieter, and still read (the board fades it to 45%, under 4.5 to 1) */
+.cl-day.is-past b {
+  font-weight: 400;
+  color: var(--muted);
+}
+.cl-day.is-past.is-fri b {
+  color: var(--gold-dark);
+}
+.cl-day.is-white {
+  background: var(--surface);
+}
+.cl-day.is-chosen {
+  box-shadow: inset 0 0 0 1.5px var(--gold);
+}
+.cl-day.is-today {
+  background: var(--text);
+}
+.cl-day.is-today b,
+.cl-day.is-today .cl-g {
+  color: var(--bg);
+}
+.cl-marks {
+  position: absolute;
+  right: 0;
+  bottom: 3px;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  height: 7px;
+}
+/* a day's fasting in three shapes that are no digit (the council of 24 Dec 2026, second list, item 17: under «٨» a hollow circle
+ * read as «٨٥», and a dot as a zero): recommended, the small eight-pointed star in gold; disliked alone, a dash; not fasted, a
+ * small cross. The key under the table has the very same, and the rows under it (.cl-lead, .cp-status) a size up */
+.cl-mk {
+  position: relative;
+  display: block;
+  flex: none;
+  box-sizing: border-box;
+  color: var(--muted);
+}
+.cl-mk.is-rec {
+  width: 6px;
+  height: 6px;
+  background: var(--gold);
+  clip-path: polygon(50% 0%, 64.6% 14.6%, 85.4% 14.6%, 85.4% 35.4%, 100% 50%, 85.4% 64.6%, 85.4% 85.4%, 64.6% 85.4%, 50% 100%, 35.4% 85.4%, 14.6% 85.4%, 14.6% 64.6%, 0% 50%, 14.6% 35.4%, 14.6% 14.6%, 35.4% 14.6%);
+}
+.cl-mk.is-one {
+  width: 8px;
+  height: 1.6px;
+  border-radius: 1px;
+  background: currentcolor;
+}
+.cl-mk.is-not {
+  width: 7px;
+  height: 7px;
+}
+.cl-mk.is-not::before,
+.cl-mk.is-not::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 8px;
+  height: 1.5px;
+  margin: -0.75px 0 0 -4px;
+  border-radius: 1px;
+  background: currentcolor;
+  transform: rotate(45deg);
+}
+.cl-mk.is-not::after {
+  transform: rotate(-45deg);
+}
+.cl-day.is-today .cl-mk {
+  color: var(--bg);
+}
+/* the person's own marks: an occasion's diamond at the end's corner, a day fasted's tick at the start's */
+.cl-diamond {
+  display: inline-block;
+  flex: none;
+  width: 6px;
+  height: 6px;
+  background: var(--text);
+  transform: rotate(45deg);
+}
+.cl-diamond.is-corner {
+  position: absolute;
+  top: 6px;
+  inset-inline-end: 6px;
+}
+.cl-diamond.is-big {
+  width: 10px;
+  height: 10px;
+}
+.cl-day.is-today .cl-diamond {
+  background: var(--bg);
+}
+.cl-tick {
+  position: absolute;
+  top: 4px;
+  inset-inline-start: 4px;
+  display: grid;
+  place-items: center;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: var(--gold);
+  color: var(--bg);
+}
+.cl-tick.is-key {
+  position: static;
+  flex: none;
+}
+.cl-key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  margin-top: 10px;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.cl-key > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.cl-white-key {
+  flex: none;
+  box-sizing: border-box;
+  width: 12px;
+  height: 12px;
+  border: 1px solid var(--hair);
+  border-radius: 3px;
+  background: var(--surface);
+}
+
+/* ---------- The three, side by side between hairlines ---------- */
+.cl-acts {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 16px;
+  overflow: hidden;
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+}
+/* each draws the line before it and the line over it, the outer ones out of sight: so they part as well when large words set
+ * them on more than one row */
+.cl-act {
+  display: flex;
+  flex: 1 1 6.75rem;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  min-width: 0;
+  margin-top: -1px;
+  margin-inline-start: -1px;
+  padding: 17px 6px 16px;
+  border: 0;
+  border-top: 1px solid var(--hair);
+  border-inline-start: 1px solid var(--hair);
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  text-align: center;
+  cursor: pointer;
+}
+.cl-act-ic {
+  display: grid;
+  flex: none;
+  place-items: center;
+  box-sizing: border-box;
+  width: 46px;
+  height: 46px;
+  margin-bottom: 3px;
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px var(--edge);
+}
+.cl-act.is-on .cl-act-ic {
+  box-shadow: inset 0 0 0 1.5px var(--gold);
+  color: var(--gold-dark);
+}
+.cl-act-t {
+  font-size: 0.90625rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+.cl-act-v {
+  max-width: 100%;
+  font-size: 0.8125rem;
+  line-height: 1.45;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+/* ---------- Today, tomorrow, «القادم» ---------- */
+.cl .cp-moon circle {
+  fill: none;
+  stroke: var(--hair);
+  stroke-width: 1;
+}
+.cl .cp-moon path {
+  fill: var(--gold-glow);
+}
+.cl-today {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 22px 0 14px;
+}
+.cl-today .cp-moon {
+  flex: none;
+}
+.cl-today p {
+  margin: 0;
+}
+.cl-today-k {
+  font-size: 0.90625rem;
+  font-weight: 500;
+  line-height: 1.5;
+  color: var(--gold-dark);
+}
+.cl-today-h {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+[dir='ltr'] .cl-today-h {
+  font-family: var(--font-ui);
+  font-size: 1.1875rem;
+  line-height: 1.45;
+}
+.cl-today-g {
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+/* a row's end goes under its words, never into them, when they are large */
+.cl .ik-row {
+  flex-wrap: wrap;
+  row-gap: 2px;
+}
+.cl .ik-row-text {
+  min-width: min-content;
+}
+.cl .ik-row-v {
+  margin-inline-start: auto;
+}
+.cl-lead {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 26px;
+}
+/* the same three before a row's words, a size up */
+.cl .cl-lead .dt-cal-dot,
+.cl .cp-status .dt-cal-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 0;
+  background: var(--gold);
+  clip-path: polygon(50% 0%, 64.6% 14.6%, 85.4% 14.6%, 85.4% 35.4%, 100% 50%, 85.4% 64.6%, 85.4% 85.4%, 64.6% 85.4%, 50% 100%, 35.4% 85.4%, 14.6% 85.4%, 14.6% 64.6%, 0% 50%, 14.6% 35.4%, 14.6% 14.6%, 35.4% 14.6%);
+}
+.cl .cl-lead .dt-cal-mark.is-single,
+.cl .cp-status .dt-cal-mark.is-single {
+  width: 11px;
+  height: 2px;
+  border: 0;
+  border-radius: 1px;
+  background: var(--muted);
+}
+.cl .cl-lead .dt-cal-mark.is-not,
+.cl .cp-status .dt-cal-mark.is-not {
+  position: relative;
+  width: 10px;
+  height: 10px;
+  border-radius: 0;
+  background: transparent;
+}
+.cl .cl-lead .dt-cal-mark.is-not::before,
+.cl .cl-lead .dt-cal-mark.is-not::after,
+.cl .cp-status .dt-cal-mark.is-not::before,
+.cl .cp-status .dt-cal-mark.is-not::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 11px;
+  height: 2px;
+  margin: -1px 0 0 -5.5px;
+  border-radius: 1px;
+  background: var(--muted);
+  transform: rotate(45deg);
+}
+.cl .cl-lead .dt-cal-mark.is-not::after,
+.cl .cp-status .dt-cal-mark.is-not::after {
+  transform: rotate(-45deg);
+}
+.cl-when {
+  font-size: 0.875rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.cl-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 4px 22px;
+  margin: 8px 0 0;
+}
+.cl-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: 1.5;
+  cursor: pointer;
+}
+.cl-link span {
+  border-bottom: 1px solid var(--edge);
+}
+.cl-link svg {
+  flex: none;
+}
+.cl-note {
+  margin: 8px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  text-align: center;
+  color: var(--muted);
+}
+.cl-court {
+  margin-top: 24px;
+}
+
+/* ---------- The sheets: the raised layer ---------- */
+.cl .cp-sheet {
+  /* the names the sheet's own rules read, in «حبر»'s */
+  --pe-ink: var(--text);
+  --text: var(--ik-text);
+  --muted: var(--ik-muted);
+  --gold-dark: var(--ik-gold-dark);
+  padding: 10px 24px calc(28px + env(safe-area-inset-bottom));
+  border-radius: 28px 28px 0 0;
+  background: var(--raised);
+  box-shadow: inset 0 1px 0 var(--hair);
+  color: var(--ik-text);
+}
+/* (the sheet's own rules write --text, --muted and --gold-dark again in the ornate page's paper: they are taken from here) */
+.cl {
+  --ik-text: var(--text);
+  --ik-muted: var(--muted);
+  --ik-gold-dark: var(--gold-dark);
+}
+.cl .cp-grab {
+  width: 38px;
+  background: var(--hair);
+}
+.cl .cp-sh-head {
+  gap: 14px;
+}
+.cl .cp-medal-sheet {
+  width: 48px;
+  height: 48px;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--hair);
+}
+.cl .cp-medal .cp-moon {
+  filter: none;
+}
+.cl .cp-sh-title h2 {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--text);
+}
+[dir='ltr'] .cl .cp-sh-title h2 {
+  font-family: var(--font-ui);
+  font-size: 1.25rem;
+  line-height: 1.4;
+}
+.cl .cp-sh-title p {
+  color: var(--muted);
+}
+.cl .cp-x {
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  color: var(--muted);
+}
+.cl .cp-status {
+  display: flex;
+  min-height: 0;
+  margin: 14px 0 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  font-size: 0.90625rem;
+  font-weight: 600;
+  color: var(--gold-dark);
+}
+.cl .cp-sighting,
+.cl .cp-src,
+.cl .cp-note {
+  color: var(--muted);
+}
+/* the evidence: its name in the text gold, the words, the grade and the takhrij on one quiet line */
+.cl .pe-frame.cp-ev {
+  margin-top: 16px;
+  padding: 0;
+  border: 0;
+  border-image: none;
+  background: transparent;
+  box-shadow: none;
+  text-align: center;
+}
+.cl .cp-ev-head {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--gold-dark);
+}
+.cl .cp-ev-quote {
+  font-size: 1.25rem;
+  line-height: 1.85;
+  color: var(--text);
+}
+.cl .cp-ev-tr {
+  color: var(--text);
+}
+.cl .cp-ev-meta {
+  justify-content: center;
+  color: var(--muted);
+}
+.cl .cp-grade {
+  min-height: 0;
+  padding: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  font-weight: 600;
+  color: var(--text);
+}
+.cl .cp-ev .tool-src-tr {
+  justify-content: center;
+}
+.cl .cp-ev .tool-badge-tr,
+.cl .cp-ev .tool-badge-tr.hasan {
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+}
+.cl .cp-read {
+  font-size: 0.875rem;
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: var(--edge);
+  text-underline-offset: 5px;
+  color: var(--text);
+}
+.cl .cp-events-title {
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  font-weight: 600;
+  text-align: center;
+  color: var(--text);
+}
+[dir='ltr'] .cl .cp-events-title {
+  font-family: var(--font-ui);
+  font-size: 1.0625rem;
+}
+.cl .dt-hadith {
+  margin: 8px 0 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.cl .dt-hadith-text {
+  border: 0;
+  background: transparent;
+  color: var(--text);
+}
+.cl .dt-hadith-meta {
+  justify-content: center;
+}
+.cl .dt-grade {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--text);
+}
+.cl .cp-src,
+.cl .cp-events .dt-note {
+  text-align: center;
+}
+/* «ذكّرني بالصيام»: a switch and its own line together, a hairline between one and the next */
+.cl .cp-remind {
+  gap: 0;
+  margin-top: 12px;
+  padding: 0;
+}
+.cl .cp-remind .v2-set-group {
+  padding: 4px 0 12px;
+}
+:root[data-style='ink']:not([data-ink-home]) .cl .cp-remind .v2-set-group > .row {
+  min-height: 48px;
+  border-bottom: 0;
+}
+:root[data-style='ink']:not([data-ink-home]) .cl .cp-remind .v2-set-group > .v2-set-hint {
+  margin: -4px 0 0;
+}
+.cl .cp-remind > .v2-set-hint {
+  margin: 0;
+  padding: 14px 0 0;
+  border-top: 1px solid var(--hair);
+}
+.cl .v2-set-new {
+  padding: 0;
+  border: 0;
+  font-weight: 500;
+  color: var(--gold-dark);
+}
+/* the end of the suhoor and the iftar: two columns between hairlines */
+.cl .cp-mine {
+  gap: 0;
+  margin: 16px 0 0;
+}
+.cl .cp-times {
+  gap: 0;
+  border-top: 1px solid var(--hair);
+}
+.cl .cp-times > span,
+.cl .cp-times.is-ltr > span {
+  padding: 12px 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  text-align: start;
+}
+.cl .cp-times > span + span,
+.cl .cp-times.is-ltr > span + span {
+  padding-inline-start: 16px;
+  border-inline-start: 1px solid var(--hair);
+}
+.cl .cp-times-k {
+  color: var(--muted);
+}
+.cl .cp-times-v {
+  font-weight: 500;
+  color: var(--text);
+}
+.cl .cp-switch-row {
+  min-height: 58px;
+  padding-inline: 0;
+  border-top: 1px solid var(--hair);
+}
+.cl .cp-switch-row .row-label {
+  font-weight: 500;
+}
+/* a row that opens: the occasions, in the sheets */
+.cl .cp-tile {
+  width: 100%;
+  min-height: 58px;
+  padding: 7px 0;
+  border-top: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--text);
+}
+.cl .cp-tile-k {
+  font-weight: 500;
+  color: var(--text);
+}
+.cl .cp-tile-v {
+  color: var(--muted);
+}
+.cl .cp-diamond {
+  border-radius: 0;
+  background: var(--text);
+}
+/* the buttons: one filled, the others in a hairline */
+.cl .cp-cta {
+  min-height: 50px;
+  border-radius: 25px;
+  background: var(--text);
+  box-shadow: none;
+  color: var(--bg);
+  font-size: 1rem;
+  font-weight: 500;
+}
+.cl .cp-cta:disabled {
+  opacity: 0.45;
+}
+.cl .cp-cta.cp-cta-soft,
+.cl [data-devcal='day'].cp-cta {
+  min-height: 46px;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  color: var(--text);
+  font-size: 0.90625rem;
+}
+.cl .cp-mine > .cp-cta:not(:first-child) {
+  margin-top: 0;
+}
+.cl .cp-mine > * + .cp-cta {
+  margin-top: 14px;
+}
+.cl .cp-btn {
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  color: var(--text);
+  font-weight: 500;
+}
+.cl .cp-btn-danger {
+  color: var(--warn);
+}
+/* the occasion's form and «صيامي» */
+.cl .cp-field-k,
+.cl .cp-qada-title {
+  font-weight: 500;
+  color: var(--gold-dark);
+}
+.cl .cp-field-v {
+  color: var(--muted);
+}
+.cl .cp-input {
+  min-height: 46px;
+  padding: 8px 16px;
+  border: 1px solid var(--edge);
+  border-radius: 16px;
+  background: transparent;
+  color: var(--text);
+}
+.cl .cp-input:focus {
+  border-color: var(--text);
+  outline: none;
+}
+.cl .cp-qada {
+  padding: 14px 0;
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.cl .cp-qada-row .cp-field-k {
+  color: var(--text);
+}
+.cl .cp-step {
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  color: var(--text);
+}
+.cl .cp-qada-n,
+.cl .cp-qada-made {
+  font-weight: 500;
+  color: var(--text);
+}
+@media (forced-colors: active) {
+  .cl-day.is-today,
+  .cl-day.is-chosen {
+    outline: 2px solid Highlight;
+    outline-offset: -2px;
+  }
+  .cl-day.is-white,
+  .cl-act-ic {
+    border: 1px solid ButtonText;
+  }
+  .cl-mk,
+  .cl-diamond,
+  .cl-tick {
+    forced-color-adjust: none;
+  }
+  .cl .cp-moon circle {
+    stroke: CanvasText;
+  }
+}

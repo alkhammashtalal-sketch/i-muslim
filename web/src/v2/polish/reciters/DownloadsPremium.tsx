@@ -20,6 +20,7 @@ import {
   resumeAll,
   suraBytes,
   useDownloads,
+  useSizes,
 } from '../../../quran/downloads'
 import { DOWNLOADS } from '../../../quran/download-strings'
 import { fmt, numFmt } from '../../../quran/format'
@@ -36,6 +37,8 @@ import { stopSample } from './sample'
 import { RECITERS_PREMIUM_TEXT, totalLabel } from './strings-reciters-premium'
 import { setWifiOnly, useWifiPref } from './wifi-only'
 import empty from './art/rc_empty.jpg'
+import { countSepOf, countsApart } from '../../../i18n/digits'
+import { sepOf } from '../../daily/arabic-marks'
 import '../../reading/downloads.css'
 import './reciters-premium.css'
 
@@ -48,6 +51,7 @@ export default function DownloadsPremium() {
   const num = numFmt(lang)
   // the page follows the downloads' list (its own reads below)
   useDownloads()
+  useSizes()
   const suras = useSuras()
   const [ask, setAsk] = useState<number | null>(null)
   const [open, setOpen] = useState<number | null>(null)
@@ -132,7 +136,7 @@ export default function DownloadsPremium() {
                     <span className="rd-reciter-name" id={`dl-r-${read}`}>
                       {name}
                     </span>
-                    <span className="rd-row-sub">{fmt(t.suras, { n: num(list.length), size: formatBytes(downloadedBytes(read), lang) })}</span>
+                    <span className="rd-row-sub">{countsApart(fmt(t.suras, { n: num(list.length), size: formatBytes(downloadedBytes(read), lang) }), lang)}</span>
                   </span>
                   <span className="rcp-se" aria-hidden="true">
                     <IcChevron size={16} />
@@ -252,8 +256,11 @@ function Active() {
     const have = q.all ? q.all.filter((x) => isDownloaded(q.read, x)).length : downloadedSuras(q.read).length
     const all = q.all ? q.all.length : 114
     share = have / all
-    line = `${fmt(t.downloading, { pct: pctOf(have, all) })} · ${q.all ? fmt(s.rangeProgress, { n: num(have), m: num(all) }) : fmt(t.progress, { n: num(have), m: num(114) })}`
-    if (q.paused) line = `${t.paused} · ${q.all ? fmt(s.rangeProgress, { n: num(have), m: num(all) }) : fmt(t.progress, { n: num(have), m: num(114) })}`
+    line = `${fmt(t.downloading, { pct: pctOf(have, all) })}${countSepOf(lang)}${q.all ? fmt(s.rangeProgress, { n: num(have), m: num(all) }) : fmt(t.progress, { n: num(have), m: num(114) })}`
+    if (q.paused) {
+      const done = q.all ? fmt(s.rangeProgress, { n: num(have), m: num(all) }) : fmt(t.progress, { n: num(have), m: num(114) })
+      line = `${t.paused}${sepOf(t.paused, done)}${done}`
+    }
   } else if (job) {
     share = job.total ? Math.min(1, job.bytes / job.total) : 0
     line = fmt(t.downloading, { pct: pctOf(job.bytes, job.total) })

@@ -5,6 +5,8 @@ import { Mkp } from '../../components/Ornaments'
 import { AyahEnd } from '../AyahEnd'
 import { arabicDigits } from '../format'
 import { addMushafFont, mushafFamily, useUthmaniSura } from '../uthmani'
+import { paletteName } from '../mushaf/palettes'
+import { useInkNight } from '../../v2/in-style'
 import { complexText, copyText } from './glyphs'
 import type { QcfFace } from './face'
 import type { HeadName } from './head'
@@ -97,11 +99,18 @@ type AyahProps = {
    *  place of the drawn words; left out, the drawn text itself. */
   srText?: string
   /** A span (shown as a block) where a paragraph cannot stand (inside a lesson's ayah button). */
+  /** 'p' under a sura's head (the day's card, the answers); 'span' where there is none (a lesson's ayah button). */
   as?: 'p' | 'span'
   /** Under the ayah where it is drawn from the Complex's file (its Hafs text, or its page's glyphs matched to it): the
    *  Complex's source line, where the place's own source line names (أ). */
   complexSource?: boolean
 }
+
+/** The room above an ayah drawn in the text font (Amiri) under a sura's head (SuraFrameHead): its waqf marks stand 1.815em
+ *  over the baseline (all the Quran's 20,002 words measured), 0.47em to 0.57em of it above the first line's box, and lay on
+ *  «آياتها ٢٨٦» (2:5, 2:255; final-review-1224 أ4.3). 8 px stay between them. The Complex's fonts keep their marks inside
+ *  the line and need none. Written here, not in a style sheet: the first screen's has no byte left (budget-0072-add160). */
+export const UNDER_HEAD: CSSProperties = { paddingTop: 'calc(0.57em + 2px)' }
 
 const defaultMark = (n: string) => <Mkp n={n} size={26} />
 
@@ -164,7 +173,7 @@ function AyahFace({ sura, aya, fallback, srHidden, className = '', mark = defaul
       </Tag>
     )
   return (
-    <Tag className={`ma ma-text ${className}`.trim()} lang="ar" dir="rtl" data-face="text" {...attrs}>
+    <Tag className={`ma ma-text ${className}`.trim()} lang="ar" dir="rtl" data-face="text" style={Tag === 'p' ? UNDER_HEAD : undefined} {...attrs}>
       <AyahEnd text={text} hidden={srHidden || !!own}>
         {own ? <span aria-hidden="true">{mark(n)}</span> : mark(n)}
       </AyahEnd>
@@ -194,12 +203,16 @@ type QcfProps = {
 /** The ayah in its page's font (face 1 of MushafAyah), drawn from the face's words alone. */
 export function QcfAyah({ face, text, srText, aya, className = '', srHidden, id, onWord, wordLabel, testId, as: Tag = 'p' }: QcfProps) {
   const n = arabicDigits(aya)
+  // «حبر» by night: the 1439 print's letters are drawn for light paper (its plain palette); on the page's dark ground, the
+  // print's own palette for it
+  // eslint-disable-next-line react-hooks/rules-of-hooks -- the condition is the build's constant, the same on every render
+  const night = import.meta.env.VITE_THEME_INK === 'on' ? useInkNight() : false
   const words = face.parts.flatMap((p) => p.words.map((w, i) => ({ w, i, p })))
   // The last word and the end mark never wrap apart (as AyahEnd keeps the ornament on the last word's line).
   const tail = words.slice(-2)
   const head = words.slice(0, -2)
   const glyph = (x: (typeof words)[number]) => {
-    const style = { fontFamily: `'${x.p.family}'`, fontPalette: x.p.palette } as CSSProperties
+    const style = { fontFamily: `'${x.p.family}'`, fontPalette: import.meta.env.VITE_THEME_INK === 'on' && night && x.p.palette ? paletteName(x.p.family, 'off', 'night') : x.p.palette } as CSSProperties
     if (x.w.t !== 'word' || !onWord)
       return (
         <span key={`${x.p.page}:${x.i}`} className={x.w.t === 'end' ? 'ma-end' : 'ma-w'} style={style} aria-hidden="true">

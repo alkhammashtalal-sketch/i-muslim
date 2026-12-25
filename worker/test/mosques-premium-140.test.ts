@@ -105,13 +105,18 @@ describe('off: the screen and the alerts as they were (ramadan-148)', () => {
     expect(device).toMatch(/\.\.\.\(import\.meta\.env\.VITE_POLISH_MOSQUES === 'on' \? \{ mosque: loadMosquePrefs\(\) \} : \{\}\)/)
     // nothing else of the app reaches the premium modules
     const hits = execFileSync('git', ['grep', '-lE', "(from |import\\()'[^']*polish/mosques", '--', 'web/src'], { cwd: ROOT, encoding: 'utf8' }).trim().split('\n')
-    expect(hits.filter((f) => /\.tsx?$/.test(f) && !f.startsWith('web/src/v2/polish/mosques/')).sort()).toEqual(['web/src/native/notify.ts', 'web/src/v2/daily/Mosques.tsx'])
+    expect(hits.filter((f) => /\.tsx?$/.test(f) && !f.startsWith('web/src/v2/polish/mosques/')).sort()).toEqual(
+      // (and the same page in «حبر», in a chunk of its own behind the switches; in-style.tsx a type alone)
+      ['web/src/native/notify.ts', 'web/src/theme/mosques/MosquesInk.tsx', 'web/src/v2/daily/Mosques.tsx', 'web/src/v2/in-style.tsx'],
+    )
+    expect(read('web/src/v2/in-style.tsx').match(/^import (?!type )[^\n]*polish\/mosques/gm)).toBeNull()
   })
   it('the base file differs only by the branch', () => {
     const base = execFileSync('git', ['show', `${BASE}:web/src/v2/daily/Mosques.tsx`], { cwd: ROOT, encoding: 'utf8' })
     const strip = (s: string) =>
       s
         .replace("import { lazy, Suspense, useCallback, useEffect, useState } from 'react'", "import { useCallback, useEffect, useState } from 'react'")
+        .replace("import { InStyle } from '../in-style'\n", '')
         .replace(/\n\/\/ «المساجد» in the premium design[\s\S]*?\nfunction MosquesScreen\(\) \{/, '\nexport function Mosques() {')
     expect(strip(read('web/src/v2/daily/Mosques.tsx'))).toBe(base)
   })

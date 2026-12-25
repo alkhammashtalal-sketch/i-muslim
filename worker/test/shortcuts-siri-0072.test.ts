@@ -365,7 +365,7 @@ describe.runIf(canSwift)('§4 the answers, by the app’s Swift', () => {
 
   it('without the data: the app’s own lines, never a guess', () => {
     expect(run('-', BASE, 'next')).toBe('NO-DATA')
-    expect(run(file('noplace', sample('ar', false)), BASE, 'next')).toBe('حدّد مدينتك في التطبيق')
+    expect(run(file('noplace', sample('ar', false)), BASE, 'next')).toBe('اختر مدينتك في التطبيق')
     // Past the last day the app wrote: open the app.
     expect(run(file('ar2', sample('ar')), BASE + 3 * 24 * H, 'next')).toBe('افتح التطبيق لتحديث المواقيت')
   })

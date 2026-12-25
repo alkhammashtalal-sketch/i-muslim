@@ -1,0 +1,421 @@
+/* «حبر»'s shared components (relay/w1/topics/design-system-ink.md §4; ds-kit.png), in one place, under the root's
+ * data-style="ink" alone: the classes every screen already uses (app.css, v2-shell.css, answer.css), drawn the new way
+ * through the same token names, so the old screens follow without a line of theirs changed. Nothing here removes a
+ * rule of «مزخرف»: with the style «مزخرف», or in a build without VITE_THEME_INK, this file is not loaded at all.
+ * No card with a shadow, no gold frame, no gradient button, no coloured square behind an icon; the gold is one touch. */
+
+/* ---------- The page: the ground and the time's light (§5) ---------- */
+:root[data-style='ink']:not([data-ink-home]) {
+  background: var(--bg);
+}
+:root[data-style='ink']:not([data-ink-home]) body,
+:root[data-style='ink']:not([data-ink-home]) .column {
+  background: transparent;
+}
+/* The light of the time, behind everything (theme/ink-runtime.ts adds it): a warm glow in the top 300 points by day,
+ * the night's gradient over the whole page by night, with no star in it (the council of 24 Dec 2026, second list, item 5),
+ * a faint light from below at «السحر». It replaces the sky band of «مزخرف» (.v2-sky); it never moves, so «تقليل الحركة» has
+ * nothing to stop. Named as the body's own child: the home's sky («السماء», sky-full.css) has its own class ink-light, older
+ * than «حبر», which these rules must not reach. */
+body > .ink-light {
+  display: none;
+}
+:root[data-style='ink']:not([data-ink-home]) body > .ink-light {
+  display: block;
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    var(--sky) top / 100% 300px no-repeat,
+    var(--sky-low, none) bottom / 100% 300px no-repeat;
+}
+:root[data-style='ink']:not([data-ink-home])[data-ink='night'] body > .ink-light {
+  background:
+    var(--sky-low, none) bottom / 100% 300px no-repeat,
+    var(--sky) 0 0 / 100% 100% no-repeat;
+}
+:root[data-style='ink']:not([data-ink-home]) .v2-sky {
+  visibility: hidden;
+}
+
+/* ---------- The top bar and the section titles ---------- */
+/* The glass bar of the pages under the short sky (v2-shell.css, add249) in «حبر»'s paper or night: the same names,
+ * ink on the ground's own glass, a hairline at its foot (night: --text #eee6d4 on #0d1828 at 82 %). */
+:root[data-style='ink']:not([data-ink-home])[data-ink='day'] {
+  --bar-tint: rgba(244, 239, 229, 0.86);
+  --bar-btn: rgba(23, 32, 45, 0.035);
+}
+:root[data-style='ink']:not([data-ink-home])[data-ink='night'] {
+  --bar-tint: rgba(13, 24, 40, 0.86);
+  --bar-btn: rgba(238, 230, 212, 0.05);
+}
+:root[data-style='ink']:not([data-ink-home]) {
+  --bar-line: var(--hair);
+  --bar-ink: var(--text);
+  --bar-btn-edge: var(--edge);
+}
+:root[data-style='ink']:not([data-ink-home]) .topbar,
+:root[data-style='ink']:not([data-ink-home]) .sheet-head {
+  background: transparent;
+  box-shadow: none;
+}
+:root[data-style='ink']:not([data-ink-home]) .sheet-head h2 {
+  font-weight: 500;
+  font-size: 1rem;
+  color: var(--text);
+}
+:root[data-style='ink']:not([data-ink-home]) .v2-set-section h3 {
+  margin: 0 0 8px;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--gold-dark);
+}
+
+/* ---------- Lists: hairlines instead of cards ---------- */
+:root[data-style='ink']:not([data-ink-home]) .v2-set-group,
+:root[data-style='ink']:not([data-ink-home]) .list {
+  background: transparent;
+  border: 0;
+  border-top: 1px solid var(--hair);
+  border-radius: 0;
+  box-shadow: none;
+}
+:root[data-style='ink']:not([data-ink-home]) .v2-set-row,
+:root[data-style='ink']:not([data-ink-home]) .list > li {
+  min-height: 52px;
+  padding-inline: 0;
+  border-bottom: 1px solid var(--hair);
+}
+:root[data-style='ink']:not([data-ink-home]) .v2-set-row + .v2-set-row,
+:root[data-style='ink']:not([data-ink-home]) .v2-set-group > * + * {
+  border-top: 0;
+}
+:root[data-style='ink']:not([data-ink-home]) .v2-set-group > .row:not(.row-seg-only) {
+  padding-inline: 0;
+  border-bottom: 1px solid var(--hair);
+}
+:root[data-style='ink']:not([data-ink-home]) .v2-set-group > .v2-set-hint {
+  margin-inline: 0;
+}
+:root[data-style='ink']:not([data-ink-home]) .v2-set-group .segmented {
+  margin-inline: 0;
+}
+:root[data-style='ink']:not([data-ink-home]) .v2-set-value,
+:root[data-style='ink']:not([data-ink-home]) .v2-set-end {
+  color: var(--muted);
+}
+
+/* ---------- The switch: 46 × 28 in a hairline, ink (cream at night) when on, never green ---------- */
+:root[data-style='ink']:not([data-ink-home]) .switch {
+  width: 46px;
+}
+:root[data-style='ink']:not([data-ink-home]) .switch::before {
+  top: 8px;
+  height: 28px;
+  border-radius: 14px;
+  border: 1px solid var(--off);
+  background: transparent;
+}
+:root[data-style='ink']:not([data-ink-home]) .switch::after {
+  top: 11px;
+  inset-inline-start: 3px;
+  width: 22px;
+  height: 22px;
+  background: var(--muted);
+  opacity: 0.55;
+}
+:root[data-style='ink']:not([data-ink-home]) .switch[aria-checked='true']::before {
+  background: var(--text);
+  border-color: var(--text);
+}
+:root[data-style='ink']:not([data-ink-home]) .switch[aria-checked='true']::after {
+  inset-inline-start: 21px;
+  background: var(--bg);
+  opacity: 1;
+}
+
+/* ---------- Segmented: a hairline of radius 16, the chosen one a light surface ---------- */
+:root[data-style='ink']:not([data-ink-home]) .segmented {
+  border: 0;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  border-radius: 16px;
+  padding: 0;
+}
+:root[data-style='ink']:not([data-ink-home]) .segmented button {
+  border-radius: 16px;
+  color: var(--muted);
+  font-weight: 400;
+}
+:root[data-style='ink']:not([data-ink-home]) .segmented button[aria-checked='true'] {
+  background: var(--surface);
+  color: var(--text);
+  box-shadow: none;
+  font-weight: 500;
+}
+
+/* ---------- Tabs: text alone, the chosen one in ink with a gold line under it ---------- */
+:root[data-style='ink']:not([data-ink-home]) [role='tablist'] {
+  background: transparent;
+  box-shadow: inset 0 -1px 0 var(--hair);
+  border: 0;
+  border-radius: 0;
+}
+:root[data-style='ink']:not([data-ink-home]) [role='tab'] {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  color: var(--muted);
+  font-weight: 400;
+}
+:root[data-style='ink']:not([data-ink-home]) [role='tab'][aria-selected='true'] {
+  background: transparent;
+  color: var(--text);
+  font-weight: 500;
+  box-shadow: inset 0 -1.5px 0 var(--gold);
+}
+
+/* ---------- Chips: 34 drawn (44 touched), a hairline; the chosen one framed in ink ---------- */
+:root[data-style='ink']:not([data-ink-home]) .chip,
+:root[data-style='ink']:not([data-ink-home]) .v2-chip {
+  position: relative;
+  min-height: 34px;
+  border: 0;
+  border-radius: 17px;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  color: var(--muted);
+  font-weight: 400;
+}
+:root[data-style='ink']:not([data-ink-home]) .chip::after,
+:root[data-style='ink']:not([data-ink-home]) .v2-chip::after {
+  content: '';
+  position: absolute;
+  inset: -5px 0;
+}
+:root[data-style='ink']:not([data-ink-home]) .v2-chip.is-on,
+:root[data-style='ink']:not([data-ink-home]) .chip[aria-pressed='true'],
+:root[data-style='ink']:not([data-ink-home]) .chip[aria-checked='true'] {
+  background: transparent;
+  border: 0;
+  box-shadow: inset 0 0 0 1px var(--text);
+  color: var(--text);
+  font-weight: 500;
+}
+
+/* ---------- Buttons: one filled pill of one colour, a hairline for the second, a hairline under a text link ---------- */
+:root[data-style='ink']:not([data-ink-home]) .btn {
+  border: 0;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  border-radius: 999px;
+  color: var(--text);
+  font-weight: 500;
+}
+:root[data-style='ink']:not([data-ink-home]) .rdd-open {
+  border-color: var(--edge);
+}
+:root[data-style='ink']:not([data-ink-home]) .btn-primary {
+  min-height: 48px;
+  border: 0;
+  background: var(--text);
+  color: var(--bg);
+  box-shadow: none;
+  font-weight: 500;
+}
+:root[data-style='ink']:not([data-ink-home]) .text-link {
+  color: var(--text);
+  text-decoration: none;
+  border-bottom: 1px solid var(--hair);
+}
+:root[data-style='ink']:not([data-ink-home]) .pill,
+:root[data-style='ink']:not([data-ink-home]) .icon-btn {
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--text);
+}
+:root[data-style='ink']:not([data-ink-home]) .pill {
+  box-shadow: inset 0 0 0 1px var(--hair);
+}
+
+/* ---------- Icons: line icons of 1.4 in ink or muted, nothing behind them ---------- */
+:root[data-style='ink']:not([data-ink-home]) .icon-btn svg,
+:root[data-style='ink']:not([data-ink-home]) .v2-set-end svg,
+:root[data-style='ink']:not([data-ink-home]) .v2-act svg {
+  stroke-width: 1.4;
+}
+:root[data-style='ink']:not([data-ink-home]) .v2-act {
+  background: transparent;
+  box-shadow: none;
+}
+
+/* ---------- Sheets and the composer: the raised layer, radius 28 on top, a hairline and one soft shadow ---------- */
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet,
+:root[data-style='ink']:not([data-ink-home]) dialog.v2-sheet {
+  background: var(--raised);
+  border-radius: 28px 28px 0 0;
+  box-shadow:
+    inset 0 1px 0 var(--hair),
+    0 10px 30px rgba(0, 0, 0, 0.08);
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .v2-set-group,
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .segmented button[aria-checked='false'] {
+  background: transparent;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet::backdrop,
+:root[data-style='ink']:not([data-ink-home]) dialog.v2-sheet::backdrop {
+  background: rgba(10, 15, 25, 0.28);
+}
+:root[data-style='ink']:not([data-ink-home]) .v2-sheet-handle {
+  background: var(--hair);
+}
+/* no gilded band across a sheet (components/Ornaments.tsx Tashjir, whose rope and vine are drawn in the ornate inks alone): the
+ * kit's small star before its name (all-pages-1224.md §2: a sheet takes the small star) */
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet > .tashjir {
+  visibility: hidden;
+  height: 8px;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .sheet-title > h2,
+:root[data-style='ink']:not([data-ink-home]) dialog.v2-sheet .v2-sheet-head h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .sheet-title > h2::before,
+:root[data-style='ink']:not([data-ink-home]) dialog.v2-sheet .v2-sheet-head h2::before {
+  content: '';
+  flex: none;
+  width: 13px;
+  height: 13px;
+  background: var(--star) center / contain no-repeat;
+}
+/* the sheets of a source and of the choice of one (v2/answer/SourceSheets.tsx, v2/sources): its icon in a thin ring and no square
+ * behind it, its choices between hairlines and no box round them, its way out in the edge of a control */
+:root[data-style='ink']:not([data-ink-home]) dialog.v2-sheet .v2-icon-btn {
+  border: 0;
+  background: transparent;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.v2-sheet .v2-src-badge {
+  border-radius: 50%;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.v2-sheet .v2-src-open {
+  border-color: var(--edge);
+  color: var(--text);
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.v2-sheet .v2-pin-list {
+  border: 0;
+  border-top: 1px solid var(--hair);
+  border-radius: 0;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.v2-sheet .v2-pin-row {
+  padding-inline: 0;
+  border-bottom: 1px solid var(--hair);
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.v2-sheet .v2-pin-row[aria-checked='true'] {
+  background: transparent;
+}
+:root[data-style='ink']:not([data-ink-home]) dialog.v2-sheet .v2-pin-row[aria-checked='true'] .v2-pin-radio {
+  color: var(--text);
+}
+
+/* ---------- The bottom bar keeps its own design in both styles (Talal 15 Dec 10:21 «طيب عدل الشريط السفلي», QUEUE
+ * 10:23): the floating glass pill, its words and the chosen one on its blue, as in v2-shell.css. No ink rule reaches it;
+ * the names it reads are given back to it in tokens-ink.css. ---------- */
+
+/* ---------- The empty state: a small faint star, a Markazi line, a muted line, one text link (ink-empty) ---------- */
+.ink-empty {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  padding: 40px 24px;
+  text-align: center;
+}
+.ink-empty-star {
+  color: var(--muted);
+  opacity: 0.6;
+}
+.ink-empty-title {
+  margin: 8px 0 0;
+  font-family: var(--font-display);
+  font-size: 1.625rem;
+  font-weight: 600;
+  line-height: 1.25;
+  color: var(--text);
+}
+.ink-empty-line {
+  margin: 0;
+  font-size: 0.9375rem;
+  color: var(--muted);
+}
+
+/* ---------- The one ornament: «hairline ◆ hairline» in the ornament gold at 45% ---------- */
+.ink-orn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  opacity: 0.45;
+  color: var(--gold);
+}
+.ink-orn::before,
+.ink-orn::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: currentColor;
+}
+.ink-orn > i {
+  width: 6px;
+  height: 6px;
+  transform: rotate(45deg);
+  background: currentColor;
+}
+
+/* ---------- The type scale (§3): headings and reading text in Markazi; the interface stays Plex ---------- */
+:root[data-style='ink']:not([data-ink-home]) .ink-h1 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 2.125rem;
+  line-height: 1.25;
+}
+:root[data-style='ink']:not([data-ink-home]) .ink-h2 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.75rem;
+  line-height: 1.25;
+}
+:root[data-style='ink']:not([data-ink-home]) .ink-read {
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  line-height: 1.65;
+}
+
+/* ---------- The reciters' real photos: a circle with a thin gold ring at 40% ---------- */
+:root[data-style='ink']:not([data-ink-home]) .rd-avatar.has-photo {
+  border: 0;
+  box-shadow: 0 0 0 1px rgba(163, 130, 75, 0.4);
+}
+:root[data-style='ink']:not([data-ink-home])[data-ink='night'] .rd-avatar.has-photo {
+  box-shadow: 0 0 0 1px rgba(205, 174, 114, 0.4);
+}
+
+/* ---------- A reciter with no photo: his first letter in a gold line, on the page's own ground (white by night too, the gold on
+ * it read at 2 to 1), in its middle by its ink (kit/initials.ts) ---------- */
+:root[data-style='ink']:not([data-ink-home]) .rd-avatar[data-initial] {
+  border-color: var(--edge);
+  background: transparent;
+  color: var(--gold-dark);
+}
+:root[data-style='ink']:not([data-ink-home]) .rd-avatar[data-initial]::before {
+  transform: translate(var(--ini-x, 0), var(--ini-y, 0));
+}
+
+/* ---------- The ayah's marker and the sura's name plate: light by night too, so the number and the name keep the day's ink ---------- */
+:root[data-style='ink']:not([data-ink-home])[data-ink='night'] .mkp-n,
+:root[data-style='ink']:not([data-ink-home])[data-ink='night'] .sura-head-name {
+  color: #17202d;
+}

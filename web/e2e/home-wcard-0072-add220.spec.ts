@@ -304,7 +304,7 @@ for (const lang of LANGS)
       const [tx, sh] = await Promise.all([starter.locator('.wc-starter-tx').boundingBox(), starter.locator('.wc-starter-shamsa').boundingBox()])
       const overlap = tx && sh && !(tx.x + tx.width <= sh.x + 0.5 || sh.x + sh.width <= tx.x + 0.5 || tx.y + tx.height <= sh.y + 0.5 || sh.y + sh.height <= tx.y + 0.5)
       if (overlap) bad.push('starter: the text over the shamsa')
-      // the prayer card, added from «أضف كرتًا»
+      // the prayer card, added from «أضف بطاقة»
       await page.getByTestId('yd-add').click()
       await page.locator('.yd-addrow[data-id="nextPrayer"] button').click()
       await page.keyboard.press('Escape')

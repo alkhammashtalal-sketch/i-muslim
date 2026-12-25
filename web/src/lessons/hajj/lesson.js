@@ -70,7 +70,7 @@ const T = {
     howH: 'الدليل', sayH: 'ماذا تقول', doH: 'ماذا تفعل', rulingH: 'حكمه',
     meaningHadith: 'معناه من شرح موسوعة الأحاديث',
     full: 'النص كاملًا كما في الموسوعة',
-    hadithSrc: (x) => `موسوعة الأحاديث النبوية المترجمة · الإصدار ${x.ar.version} · رقم ${ar(x.id)}`,
+    hadithSrc: (x) => `موسوعة الأحاديث النبوية المترجمة · الإصدار ${arVersion(x.ar.version)}، رقم ${ar(x.id)}`,
     openHadith: 'افتحه في الموسوعة',
     quranSrc: 'نص المصحف والتفسير الميسر: المصحف الإلكتروني بجامعة الملك سعود',
     openQuran: 'افتح الآية في موقعها',
@@ -142,6 +142,10 @@ if (TR) {
 }
 const quranRef = (ref) => (TR ? TR.fill('Quran {ref}', { ref }) : `Quran ${ref}`)
 const ar = (n) => String(n).replace(/\d/g, (d) => '٠١٢٣٤٥٦٧٨٩'[d])
+// an edition's number in Arabic («١٫٧٫٠»), as Virtue.tsx writes the encyclopedia's (the council of 24 Dec 2026, item 12)
+const arVersion = (v) => ar(String(v).replace(/^v/, '')).replace(/\./g, '٫')
+// between two of the lesson's numbers: the comma in Arabic, where «·» reads as a zero (the council of 24 Dec 2026, item 2)
+const apart = () => (state.lang === 'ar' ? '، ' : ' · ')
 
 // ---- state ----
 const qs = new URLSearchParams(location.search)
@@ -266,7 +270,7 @@ function quranEvidence(ex) {
   const enMeaning = state.lang === 'en' ? (rlBlock !== FALLBACK ? RV.ayahText(A) : okText(TX.ayah(A.id, 'text_en'))) : null
   if (ayahText) kids.push(listen({ kind: 'ayah', id: A.id, meaning: enMeaning ? { text: enMeaning, lang: rlBlock !== FALLBACK ? RL.lang : 'en', ayah: ayahText } : null }))
   if (state.lang === 'en') kids.push(rlBlock !== FALLBACK ? rlBlock : ayahPart(A, 'text_en', 'p', { class: 'en-text', lang: 'en', dir: 'ltr' }))
-  kids.push(h('p', { class: 'src' }, h('span', { text: `${state.lang === 'ar' ? A.ref : quranRef(`${A.sura}:${A.aya}`)} · ${t.quranSrc}` }), h('a', { href: A.url, target: '_blank', rel: 'noopener', text: t.openQuran })))
+  kids.push(h('p', { class: 'src' }, h('span', { text: `${state.lang === 'ar' ? A.ref : quranRef(`${A.sura}:${A.aya}`)}${apart()}${t.quranSrc}` }), h('a', { href: A.url, target: '_blank', rel: 'noopener', text: t.openQuran })))
   kids.push(h('details', { class: 'full' }, h('summary', { text: t.tafsirH(state.lang === 'ar' ? A.ref : `${A.sura}:${A.aya}`) }),
     ayahPart(A, 'muyassar', 'p', { class: 'ar', lang: 'ar', dir: 'rtl' }),
     okText(TX.ayah(A.id, 'muyassar')) ? listen({ kind: 'speak', text: okText(TX.ayah(A.id, 'muyassar')), lang: 'ar', role: 'tafsir', guard: { ayat: [ayahText || ''], muyassarOf: A.id } }) : null,
@@ -325,7 +329,7 @@ function lessonMap() {
     // hadith numbers, and the ayah by its sura and number
     const ids = [...new Set([...s.how.filter((x) => x.src !== 'quran' && x.src !== 'binbaz').map((x) => x.id), ...(s.say?.id ? [s.say.id] : [])])]
     const qs = s.how.filter((x) => x.src === 'quran').map((x) => { const A = DATA.quran[x.id]; return state.lang === 'ar' ? `${A.sura_name} ${ar(A.aya)}` : quranRef(`${A.sura}:${A.aya}`) })
-    const idText = [...ids.map((i) => (state.lang === 'ar' ? ar(i) : i)), ...qs].filter(Boolean).join(' · ')
+    const idText = [...ids.map((i) => (state.lang === 'ar' ? ar(i) : i)), ...qs].filter(Boolean).join(apart())
     return h('li', {}, h('span', { class: 'n', text: state.lang === 'ar' ? ar(s.n + 1) : String(s.n + 1) }),
       h('span', {}, h('button', { type: 'button', onclick: () => go(s.n), text: s.title[state.lang] }), h('br'), h('span', { class: 'ids', text: idText })))
   }))]
@@ -436,6 +440,8 @@ function render() {
 
 let loading = null
 async function makeCompanion(canvas) {
+  // in «حبر» the board's man, in ihram, in the painted court without its rug (../ink-scene.js, given by that style's page alone)
+  if (PREM?.ink) return createCompanion(canvas, { theme: state.theme, still, reducedMotion: () => reducedMQ.matches, rug: false, ihram: true, painted: PREM.ink('hajj', () => canvas.closest('.stage')) })
   return createCompanion(canvas, { theme: state.theme, still, reducedMotion: () => reducedMQ.matches, rug: false, ihram: true, ...(PREM ? { quality: true } : {}) })
 }
 

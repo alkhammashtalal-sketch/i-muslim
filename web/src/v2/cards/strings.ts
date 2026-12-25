@@ -11,7 +11,8 @@ import type { Style } from './model'
 export type Plural = Partial<Record<'zero' | 'one' | 'two' | 'few' | 'many', string>> & { other: string }
 
 export type CardsStrings = {
-  /** The button under every text that opens the builder. */
+  /** The button under every text that opens the builder: «شارك كبطاقة», one name everywhere (Talal's order of 24 Dec,
+   *  all-pages-1224 §3); the sheet it opens keeps its own title, «شارك العلم». */
   make: string
   sheetTitle: string
   /** The line under «شارك العلم» (add-on 0072-add172 §1). */
@@ -119,7 +120,7 @@ export type CardsStrings = {
 
 const CARDS_BASE: Record<BaseLang, CardsStrings> = {
   ar: {
-    make: 'شارك العلم',
+    make: 'شارك كبطاقة',
     sheetTitle: 'شارك العلم',
     sheetSub: 'انشرها',
     sections: 'الأقسام',
@@ -141,30 +142,30 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     iznik: 'إزنيق',
     kufic: 'كوفي',
     stylePreview: 'المعاينة: {name}',
-    count: { zero: '{n} كرت', one: 'كرت واحد', two: 'كرتان', few: '{n} كروت', many: '{n} كرتًا', other: '{n} كرت' },
+    count: { zero: '{n} بطاقة', one: 'بطاقة واحدة', two: 'بطاقتان', few: '{n} بطاقات', many: '{n} بطاقة', other: '{n} بطاقة' },
     none: 'اختر قسمًا واحدًا على الأقل.',
     saveAll: 'احفظ الكل',
     share: 'شارك',
-    saved: 'حُفظت الكروت في الصور',
+    saved: 'حُفظت البطاقات في الصور',
     of: '{i} من {n}',
-    cardAlt: 'الكرت {i} من {n}',
+    cardAlt: 'البطاقة {i} من {n}',
     prev: 'السابق',
     next: 'التالي',
     navCard: '{b}، {card}',
     instagram: 'لنشرها معًا في إنستغرام: «احفظ الكل»، ثم اخترها من الصور في منشور واحد.',
-    making: 'تُصنع الكروت…',
+    making: 'تُصنع البطاقات…',
     makingFiles: 'تُصنع الملفات: {p}',
     cancel: 'إلغاء',
     fromSources: 'من المصادر المعتمدة',
     explanation: 'الشرح',
     footnotes: 'حواشي الترجمة',
     wholeLesson: 'الدرس كله',
-    makeWhole: 'شارك العلم من الدرس كله',
+    makeWhole: 'شارك الدرس كله',
     hadithMeaning: 'المعنى الإجمالي',
     partOf: 'الجزء {i} من {n}',
     postGroup: 'المنشور {k} ({a}–{b})',
-    postsNote: 'المنشور الواحد في إنستغرام يحمل ٢٠ صورة، فقُسمت الكروت على منشورات، لكل منشور غلافه وختامه. و«احفظ الكل» يحفظها كلها.',
-    styleTooSmall: 'إطار «{name}» لا يسع بعض الأقسام بخط مريح بهذا المقاس، فصُنعت الكروت في «{other}».',
+    postsNote: 'المنشور الواحد في إنستغرام يحمل ٢٠ صورة، فقُسمت البطاقات على منشورات، لكل منشور غلافه وختامه. و«احفظ الكل» يحفظها كلها.',
+    styleTooSmall: 'إطار «{name}» لا يسع بعض الأقسام بخط مريح بهذا المقاس، فصُنعت البطاقات في «{other}».',
     noStyleHolds: 'بعض الأقسام لا يسعها أي شكل بهذا المقاس بخط مريح، فجرّب مقاسًا آخر.',
     styleNoFit: 'لا يسع هذه المجموعة',
     continues: 'يتبع…',
@@ -181,7 +182,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     andalus: 'الأندلس',
     madinah: 'المسجد النبوي',
     snap: 'سناب',
-    fontSize: 'حجم الخط في الكروت',
+    fontSize: 'حجم الخط في البطاقات',
     sizeNormal: 'عادي',
     sizeLarge: 'كبير',
     sizeLarger: 'أكبر',
@@ -190,7 +191,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     urduNaskh: 'نسخ',
   },
   en: {
-    make: 'Share knowledge',
+    make: 'Share as a card',
     sheetTitle: 'Share knowledge',
     sheetSub: 'Spread it',
     sections: 'Sections',
@@ -261,7 +262,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     urduNaskh: 'Naskh',
   },
   ur: {
-    make: 'علم بانٹیں',
+    make: 'کارڈ کی صورت میں شیئر کریں',
     sheetTitle: 'علم بانٹیں',
     sheetSub: 'اسے پھیلائیں',
     sections: 'حصے',
@@ -332,7 +333,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     urduNaskh: 'نسخ',
   },
   id: {
-    make: 'Bagikan ilmu',
+    make: 'Bagikan sebagai kartu',
     sheetTitle: 'Bagikan ilmu',
     sheetSub: 'Sebarkan',
     sections: 'Bagian',
@@ -403,7 +404,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     urduNaskh: 'Naskhi',
   },
   ms: {
-    make: 'Kongsi ilmu',
+    make: 'Kongsi sebagai kad',
     sheetTitle: 'Kongsi ilmu',
     sheetSub: 'Sebarkan',
     sections: 'Bahagian',
@@ -474,7 +475,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     urduNaskh: 'Naskh',
   },
   tr: {
-    make: 'İlmi paylaş',
+    make: 'Kart olarak paylaş',
     sheetTitle: 'İlmi paylaş',
     sheetSub: 'Yaygınlaştır',
     sections: 'Bölümler',
@@ -545,7 +546,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     urduNaskh: 'Nesih',
   },
   fr: {
-    make: 'Partagez le savoir',
+    make: 'Partager sous forme de carte',
     sheetTitle: 'Partagez le savoir',
     sheetSub: 'Faites-le connaître',
     sections: 'Sections',
@@ -616,7 +617,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     urduNaskh: 'Naskh',
   },
   es: {
-    make: 'Comparte el conocimiento',
+    make: 'Compartir como tarjeta',
     sheetTitle: 'Comparte el conocimiento',
     sheetSub: 'Difúndelo',
     sections: 'Secciones',
@@ -687,7 +688,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     urduNaskh: 'Naskh',
   },
   bn: {
-    make: 'জ্ঞান শেয়ার করুন',
+    make: 'কার্ড হিসেবে শেয়ার করুন',
     sheetTitle: 'জ্ঞান শেয়ার করুন',
     sheetSub: 'ছড়িয়ে দিন',
     sections: 'অংশ',
@@ -758,7 +759,7 @@ const CARDS_BASE: Record<BaseLang, CardsStrings> = {
     urduNaskh: 'নাসখ',
   },
   hi: {
-    make: 'ज्ञान साझा करें',
+    make: 'कार्ड के रूप में साझा करें',
     sheetTitle: 'ज्ञान साझा करें',
     sheetSub: 'इसे फैलाएँ',
     sections: 'भाग',

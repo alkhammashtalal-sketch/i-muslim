@@ -29,6 +29,7 @@ import { ML } from '../../web/src/quran/api'
 import { nowPlayingArtist, nowPlayingTitle } from '../../web/src/quran/media-session'
 import { registerPack } from '../../web/src/i18n/pack-core'
 import { RECITERS, SHOW_RECITER_NAME } from '../../web/src/quran/recitation'
+import { TASBIH_ALT_ID, TASBIH_HADITHS } from '../../web/src/v2/daily/tasbih/tasbih-model'
 import { ADHKAR_LANGS as BUILT_ADHKAR_LANGS, bundledSura, toolHadithIds } from '../../web/scripts/native-offline-gen'
 import { ADHKAR_TRANSLATIONS, handleAdhkar } from '../src/adhkar'
 import type { Env } from '../src/index'
@@ -359,6 +360,10 @@ describe.skipIf(!hasFullData)('offline: the app’s copy answers as the Worker d
     const ids = toolHadithIds()
     expect(ids).toContain('10948')
     expect(ids.length).toBeGreaterThanOrEqual(10)
+    // every text the tasbih's page reads by id, so in the app it opens with no connection (the council of 24 Dec 2026, second list,
+    // item 15)
+    expect([...TASBIH_HADITHS, TASBIH_ALT_ID].map(String).filter((id) => !ids.includes(id))).toEqual([])
+    expect(TASBIH_HADITHS.length).toBeGreaterThanOrEqual(3)
   })
 })
 
@@ -556,6 +561,42 @@ describe('offline: the layer', () => {
     expect([...failing.files.keys()].filter((k) => k.startsWith('kept/'))).toEqual([])
     const h = harness()
     expect((await h.get('/api/passage/quran:9:9'))!.status).toBe(404)
+  })
+
+  // «ماذا لو سقط الخادم كله؟» (24 December 2026, topics/final-review-1224.md أ2): something else answers in its place. In
+  // the app most of these have no CORS header and fail as a dead connection does; here each comes through, the worst case.
+  const GONE: Record<string, { status: number; body: string }> = {
+    'the Worker deleted (Cloudflare: 404 in plain text)': { status: 404, body: 'error code: 1042' },
+    'the Worker failing': { status: 500, body: 'error code: 1101' },
+    'its limit reached': { status: 429, body: 'error code: 1027' },
+    'the address unreachable': { status: 530, body: '<html>error 1016</html>' },
+    'a hotel’s sign-in page': { status: 200, body: '<!doctype html><html><body>Welcome to our Wi-Fi</body></html>' },
+  }
+  it.each(Object.entries(GONE))('%s: the app’s own copy answers, and nothing of it is kept', async (_what, a) => {
+    const h = harness()
+    for (const p of ['/api/adhkar/301?lang=ar', '/api/adhkar/hadith/10948?lang=ar', '/api/passage/quran:1:1', '/api/passage/quran:9:9', '/api/today?lang=ar']) h.net.answers.set(p, a)
+    expect(await h.get('/api/adhkar/301?lang=ar')).toMatchObject({ status: 200, body: { items: ['ar'] } })
+    expect(await h.get('/api/adhkar/hadith/10948?lang=ar')).toMatchObject({ status: 200, body: { id: '10948' } })
+    expect((await h.get('/api/passage/quran:1:1'))!.body).toEqual(ayahFrom(h.sura1, 1, null))
+    // what the app has no copy of: as with no connection where the answer is not our server's, else the server's error
+    for (const p of ['/api/passage/quran:9:9', '/api/today?lang=ar'])
+      if (a.status === 200 || a.status === 404) await expect(h.offline.answer(`https://api.test${p}`), p).rejects.toThrow('not our server')
+      else expect((await h.offline.answer(`https://api.test${p}`))!.status, p).toBe(a.status)
+    await new Promise((r) => setTimeout(r, 20))
+    expect([...h.files.keys()].filter((k) => k.startsWith('kept/'))).toEqual([])
+  })
+  it('a sign-in page an older version kept as an answer is not given back; our own 404 still stands', async () => {
+    const h = harness()
+    h.net.answers.set('/api/passage/quran:1:1', { status: 200, body: '{"id":"quran:1:1","from":"network"}' })
+    await h.get('/api/passage/quran:1:1')
+    await new Promise((r) => setTimeout(r, 20))
+    const f = [...h.files.keys()].find((k) => k.startsWith('kept/') && k !== 'kept/index.json')!
+    h.files.set(f, JSON.stringify({ ...JSON.parse(h.files.get(f)!), b: '<html>Welcome</html>' }))
+    h.net.online = false
+    expect((await h.get('/api/passage/quran:1:1'))!.body).toEqual(ayahFrom(h.sura1, 1, null))
+    const now = harness()
+    now.net.answers.set('/api/adhkar/301?lang=ar', { status: 404, body: '{"ok":false,"error":"not_found"}' })
+    expect((await now.get('/api/adhkar/301?lang=ar'))!.status).toBe(404)
   })
 
   it('the adhkar and their hadiths: the app’s copy in the reader’s language when the build made it (its manifest), Arabic for the others', async () => {

@@ -121,7 +121,10 @@ describe('the server’s offset and the alarm stopped', () => {
     expect(read).toBeLessThan(bg.indexOf('await AdhanAlarmScheduler.renew()'))
     const c = code(`${APP}/SuhoorAlarm.swift`)
     expect(c).toContain('timeoutInterval: 10')
-    expect(c).toContain('let n = SuhoorPlanCore.parseGlobal(data) else {')
+    // an answer whose offset is spoilt leaves the offset as it was, and its Eids still stand (24 December 2026)
+    expect(c).toContain('let n = SuhoorPlanCore.parseGlobal(data)')
+    expect(c).toContain('if n == nil { AlertLogStore.event("suhoor hijri offset: not well formed, kept") }')
+    expect(c).toContain('SuhoorPlanCore.keepGlobal(n, at: now)')
   })
 })
 

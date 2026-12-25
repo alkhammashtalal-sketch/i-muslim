@@ -29,7 +29,7 @@ import { bookIdOfShamela, bookIdOfTitle } from '../../../library/library-path'
 import { Fragment, useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type MouseEvent, type ReactNode } from 'react'
 import type { PassageResponse, TafsirText } from '../../../../../shared/api'
 import { Mkp } from '../../../components/Ornaments'
-import { placeStars, starPath, STAR_GOLD, STAR_HEART, STAR_HEART_RATIO, type SkyClear, type SkyStar } from './sky-stars'
+import { placeStars, starPath, STAR_GOLD, STAR_HEART, STAR_HEART_RATIO, STAR_LETTER, type SkyClear, type SkyStar } from './sky-stars'
 import { useI18n } from '../../../i18n'
 import { AyahEnd } from '../../../quran/AyahEnd'
 import { getKatheerEn, type QfTafsir } from '../../../quran/api'
@@ -130,14 +130,15 @@ function SkyStarsLayer() {
       const h = box.height
       if (!(w > 0 && h > 0)) return
       const clear: SkyClear[] = []
-      const add = (sel: string, oval = false) => {
+      const add = (sel: string, oval = false, more = 0) => {
         head.querySelectorAll<HTMLElement>(sel).forEach((el) => {
           const r = el.getBoundingClientRect()
-          if (r.width > 0 && r.height > 0) clear.push({ x: (r.left - box.left) / w, y: (r.top - box.top) / h, w: r.width / w, h: r.height / h, oval })
+          if (r.width > 0 && r.height > 0) clear.push({ x: (r.left - more - box.left) / w, y: (r.top - more - box.top) / h, w: (r.width + 2 * more) / w, h: (r.height + 2 * more) / h, oval })
         })
       }
       add('.nc-shamsa', true)
-      add('.nc-line')
+      // 10 px from its letters with placeStars' own 3 (the council of 24 Dec 2026, item 1)
+      add('.nc-line', false, STAR_LETTER - 3)
       add('.nc-listen')
       const placed = placeStars(w, h, 1, clear, 31)
       setStars({ w, h, d: placed.map(starPath), hearts: placed })
@@ -216,10 +217,11 @@ function ShamsaName({ name }: { name: string }) {
   )
 }
 
-/** A small four-pointed star of the board (✦), drawn in gold beside the section heads. Decoration only. */
+/** The app's small eight-pointed star, drawn in gold beside the section heads. Decoration only. (The board's was the
+ *  four-pointed «✦», which reads as a «+» this small; the art critic, 24 December 2026.) */
 const Star = () => (
   <svg className="nc-star" width="10" height="10" viewBox="-5 -5 10 10" aria-hidden="true" focusable="false">
-    <path d="M0-5Q.9-.9 5 0Q.9.9 0 5Q-.9.9-5 0Q-.9-.9 0-5Z" />
+    <path d="M0 -5L1.46 -3.54L3.54 -3.54L3.54 -1.46L5 0L3.54 1.46L3.54 3.54L1.46 3.54L0 5L-1.46 3.54L-3.54 3.54L-3.54 1.46L-5 0L-3.54 -1.46L-3.54 -3.54L-1.46 -3.54Z" />
   </svg>
 )
 
@@ -329,11 +331,10 @@ function AyahQuote({ part, label }: { part: Extract<Loaded, { kind: 'ayah' }>; l
 }
 
 function HadithQuote({ part, label }: { part: Extract<Loaded, { kind: 'hadith' }>; label?: string }) {
-  const eastern = useEasternDigits()
   return (
     <div className="nd-part nc-item" data-part="hadith" data-id={part.h.id}>
       {label && <p className="nd-label nc-label">{label}</p>}
-      <HadithBlock h={part.h} sep={eastern ? '✦' : '·'} />
+      <HadithBlock h={part.h} />
     </div>
   )
 }
@@ -678,7 +679,6 @@ export function NameCard({ mode, data, parts, day, pending = false }: Props) {
   // «ضوء الوقت» (add-on 0072-add283): the widget's state now, the night where there is none (NameNow.sky)
   const light = lightOf(sky.state)
   const rtl = langDir(lang) === 'rtl'
-  const eastern = useEasternDigits()
   const offset = useHijriOffset()
   const e = data.entry
   const home = mode === 'home'
@@ -838,7 +838,7 @@ export function NameCard({ mode, data, parts, day, pending = false }: Props) {
               x.kind === 'hadith' ? (
                 <div key={`h${x.h.id}`} className="nd-part nc-item nc-sunnah" data-part="meaning-hadith" data-id={x.h.id}>
                   <p className="nd-label nc-label">{c.meaningSunnah}</p>
-                  <HadithBlock h={x.h} sep={eastern ? '✦' : '·'} />
+                  <HadithBlock h={x.h} />
                 </div>
               ) : x.kind === 'qpart' ? (
                 <QuotedPart key={`q${x.part}`} part={x.part} items={x.items} n={e.n} name={e.name} sharh={sharh} label={x.part === 'meaning' ? d.meaningLabel : x.part === 'easy' ? d.easyLabel : d.deepLabel} />

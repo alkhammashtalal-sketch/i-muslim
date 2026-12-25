@@ -62,7 +62,7 @@ function widgets(place: Place | null, from: Date, days = 60, lang = 'ar') {
   return {
     v: 1, lang, rtl: lang === 'ar' || lang === 'ur', built: from.getTime(),
     place: place ? { name: place.name, tz } : null,
-    labels: { nextPrayer: 'الصلاة القادمة', remaining: 'المتبقي', after: 'بعد {t}', ayahOfDay: '', hadithOfDay: '', tasbih: '', adhkarNow: '', cont: '', openApp: 'افتح التطبيق لتحديث المواقيت', noPlace: 'حدّد مدينتك في التطبيق', names: {} },
+    labels: { nextPrayer: 'الصلاة القادمة', remaining: 'المتبقي', after: 'بعد {t}', ayahOfDay: '', hadithOfDay: '', tasbih: '', adhkarNow: '', cont: '', openApp: 'افتح التطبيق لتحديث المواقيت', noPlace: 'اختر مدينتك في التطبيق', names: {} },
     days: out,
     tasbih: { steps: [], step: 0, n: 0, after: false, total: 0, day: '', digits: '٠١٢٣٤٥٦٧٨٩' },
     adhkar: { day: '', morning: { title: '', progress: '', none: '', fraction: 0, url: '' }, evening: { title: '', progress: '', none: '', fraction: 0, url: '' } },
@@ -345,7 +345,7 @@ describe.skipIf(!swiftc)('PrayerPlan.swift, as the iPhone runs it', () => {
     expect(run('afterStart', put({ started: 'p2', running: [P, F] }))).toEqual(['p1', 'f1'])
     // A start that did not happen (off in Settings, no times, over twelve hours, refused): nothing ends.
     expect(run('afterStart', put({ started: null, running: [P, F] }))).toEqual([])
-    // «أخفِ العدّ» ends the prayer's alone, «أوقف» on Ramadan's card Ramadan's alone.
+    // «أخفِ العدّاد» ends the prayer's alone, «أوقف» on Ramadan's card Ramadan's alone.
     expect(run('onStop', 'prayer', put({ running: [P, F] }))).toEqual(['p1'])
     expect(run('onStop', 'fasting', put({ running: [P, F] }))).toEqual(['f1'])
     expect(run('onStop', 'prayer', put({ running: [F] }))).toEqual([])

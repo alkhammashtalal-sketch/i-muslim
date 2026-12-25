@@ -13,7 +13,7 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { skyLightLayers, type Layer, type Light } from './time-light'
 import { PAGE_BOARD, PAGE_STAR_SEED, paperLightLayers } from './paper-light'
-import { placeStars, starPath, STAR_GOLD, STAR_HEART, STAR_HEART_RATIO, type SkyClear, type SkyStar } from './sky-stars'
+import { pageStars, placeStars, starPath, STAR_GOLD, STAR_HEART, STAR_HEART_RATIO, type SkyClear, type SkyStar } from './sky-stars'
 import './time-light.css'
 import { watchCardInk } from './name-card-ink'
 
@@ -55,8 +55,8 @@ export function HeadLight({ light, rtl }: { light: Light; rtl: boolean }) {
   )
 }
 
-/** The sky as a layer: the painting's starless lapis drawn once as cover, never tiled (add-on 0072-add53). */
-export const SKY_GROUND: Layer = { background: "#0f1f45 url('/art/sky-lapis.png') center / cover no-repeat", blend: 'normal' }
+/** The sky as a layer: the painting's starless lapis (add-on 0072-add53) as its seamless tile, 3 px a point (all-pages-1224 §2). */
+export const SKY_GROUND: Layer = { background: "#0f1f45 url('/art/lapis3x.webp') center / 384px", blend: 'normal' }
 
 /** The layers of a page at a time: by night (`ground`: with the sky itself under SkyLight's night), by day the paper's. */
 export function pageLayers(light: Light, k: number, rtl: boolean, ground: boolean): Layer[] {
@@ -113,7 +113,10 @@ export function PaperLight({ light, rtl, sticky = false, ground = false }: { lig
 const BOXES = 'a, button, summary, img, audio, svg:not(.tl-stars), .nc-div, .nc-quote-box, .tool-text, .nc-fold, .nc-khilaf, .nc-pair, .nb, .nd-made, .wc-pill, .wc-badge, .wc-dots, .wc-rule'
 
 /** The night page's stars (the board's npage night): the widget's stars over the parent, clear of what is on it (and
- *  of `whole`, kept clear entire, e.g. a header with stars of its own); placed again when the parent changes size. */
+ *  of `whole`, kept clear entire, e.g. a header with stars of its own); placed again when the parent changes size.
+ *  A page's text scrolls, so its stars stand over the first text and in the two edges alone, 10 px from every letter
+ *  (sky-stars.ts pageStars; the council of 24 Dec 2026, item 1). A card of «يومك» gives its `scale` and keeps the
+ *  widget's own stars. */
 export function PageStars({ seed = PAGE_STAR_SEED, scale, whole }: { seed?: number; scale?: (w: number) => number; whole?: string }) {
   const svg = useRef<SVGSVGElement>(null)
   const [stars, setStars] = useState<{ w: number; h: number; d: string; hearts: SkyStar[] } | null>(null)
@@ -138,7 +141,19 @@ export function PageStars({ seed = PAGE_STAR_SEED, scale, whole }: { seed?: numb
         const own = [...el.childNodes].some((n) => n.nodeType === 3 && n.textContent!.trim())
         if (own || el.matches(BOXES)) add(el)
       })
-      const placed = placeStars(w, h, scaleRef.current?.(w) ?? 1, clear, seed)
+      const card = scaleRef.current
+      // the lines as their letters stand (a paragraph's box is wider than its ink)
+      const letters: SkyClear[] = []
+      if (!card) {
+        const line = document.createRange()
+        const walk = document.createTreeWalker(box, NodeFilter.SHOW_TEXT)
+        for (let n = walk.nextNode(); n; n = walk.nextNode()) {
+          if (!n.textContent!.trim()) continue
+          line.selectNodeContents(n)
+          for (const r of line.getClientRects()) if (r.width > 0 && r.height > 0) letters.push({ x: (r.left - r0.left) / w, y: (r.top - r0.top) / h, w: r.width / w, h: r.height / h })
+        }
+      }
+      const placed = card ? placeStars(w, h, card(w), clear, seed) : pageStars(w, h, 1, clear, letters, h * Math.min(1, ...letters.map((c) => c.y)), seed)
       setStars({ w, h, d: placed.map(starPath).join(''), hearts: placed })
     }
     place()
@@ -165,7 +180,15 @@ export function PageStars({ seed = PAGE_STAR_SEED, scale, whole }: { seed?: numb
   )
 }
 
+/** In «حبر» the night of an inner page is its gradient alone (the council of 24 Dec 2026, second list, item 5), so a page that style has
+ *  not drawn yet lays no star either; the home and the welcome keep theirs (theme/ink-runtime.ts, `data-ink-home`). */
+const gradientAlone = () => {
+  const root = document.documentElement
+  return root.dataset.style === 'ink' && !root.hasAttribute('data-ink-home')
+}
+
 /** The one entry the pages read lazily (time-layers-lazy.tsx): the header's sky light, the page's light, or its stars. */
 export default function TimeLayer(p: ({ part: 'head' } & Parameters<typeof HeadLight>[0]) | ({ part: 'paper' } & Parameters<typeof PaperLight>[0]) | ({ part: 'stars' } & Parameters<typeof PageStars>[0])) {
+  if (import.meta.env.VITE_THEME_INK === 'on' && p.part === 'stars' && gradientAlone()) return null
   return p.part === 'head' ? <HeadLight {...p} /> : p.part === 'paper' ? <PaperLight {...p} /> : <PageStars {...p} />
 }

@@ -7,7 +7,8 @@
 //     (corner-fit.ts's own boxes and rule);
 //   - the sky with the time of day: skyStateOf, skyLight and starSet (sky-state.ts) over adhan's object for the day
 //     (daily/prayer.ts dayObject), with «تلقائي حسب البلد» (daily/method-auto.ts) for the place;
-//   - the next occasion under the card (occasions.ts), opening its evidence in the web app.
+//   - the next occasion under the card (occasions.ts), opening its evidence in the web app; on «١ شوال» and «١٠ ذو الحجة» by the
+//     calendar, in its place the app's own line that the announcement decides (COURT), so the date is not taken for the Eid.
 // The place is never asked for (no geolocation; the site's Permissions-Policy denies it): the visitor's time zone
 // (Intl) picks its most populous city from site/live/zones.json, and the six times are estimated there. A zone not in
 // the table gets no sky, as in the app when there is no place (the painting as painted).
@@ -24,6 +25,16 @@ import { HOME } from '../../web/src/v2/home/strings'
 import zones from './zones.json'
 
 type Lang = 'ar' | 'en'
+/** That the announcement decides, not the calendar: the Supreme Court's in the Kingdom, the visitor's own country's elsewhere
+ *  (web/src/v2/daily/court-line.ts). The app's two lines (strings-today.ts, whose ten languages stay out of this page), held the
+ *  same by worker/test/site-live-0072.test.ts. */
+export const COURT: Record<Lang, { courtLine: string; countryLine: string }> = {
+  ar: { courtLine: 'وفق تقويم أم القرى، والعبرة في رمضان والعيدين بإعلان المحكمة العليا.', countryLine: 'وفق تقويم أم القرى، والعبرة في رمضان والعيدين بإعلان بلدك.' },
+  en: {
+    courtLine: 'By the Umm al-Qura calendar; for Ramadan and the two Eids, the Supreme Court’s announcement is what counts.',
+    countryLine: 'By the Umm al-Qura calendar; for Ramadan and the two Eids, your country’s announcement is what counts.',
+  },
+}
 const API = 'https://i-muslim-next.alkhammashtalal.workers.dev'
 const LAYERS = ['tone', 'tone2', 'light', 'gild'] as const
 
@@ -86,10 +97,15 @@ function layer(name: (typeof LAYERS)[number], sky: Sky, cls = ''): HTMLSpanEleme
 function mount(card: HTMLElement) {
   const lang: Lang = document.documentElement.lang === 'en' ? 'en' : 'ar'
   const s = HOME[lang]
-  const place = placeOfZone(Intl.DateTimeFormat().resolvedOptions().timeZone)
+  const zone = Intl.DateTimeFormat().resolvedOptions().timeZone
+  const place = placeOfZone(zone)
   const locale = lang === 'ar' ? 'ar-u-ca-gregory-nu-arab' : 'en-u-ca-gregory'
   const under = card.parentElement!.querySelector<HTMLElement>('.dd-under')!
   const occ = card.parentElement!.querySelector<HTMLAnchorElement>('.dc-occasion')!
+  const note = document.createElement('p')
+  note.className = 'dc-occ-note'
+  note.hidden = true
+  occ.after(note)
   let offset = 0
   let shown: Sky | null = null
   let timer: ReturnType<typeof setTimeout> | null = null
@@ -118,7 +134,10 @@ function mount(card: HTMLElement) {
     under.textContent = `${weekday} · ${gDate}`
     const label = [weekday, disc?.full, gDate].filter(Boolean).join(' · ')
     card.setAttribute('aria-label', lang === 'ar' ? `بطاقة التاريخ: ${label}` : `The date card: ${label}`)
-    const o = cardHijri(lang, now, offset).occasion
+    const { occasion, unsaid } = cardHijri(lang, now, offset)
+    const o = unsaid ? null : occasion
+    note.hidden = !unsaid
+    note.textContent = unsaid ? COURT[lang][zone === 'Asia/Riyadh' ? 'courtLine' : 'countryLine'] : ''
     occ.hidden = !o
     if (o) {
       occ.href = `${API}/hadith/${o.occasion.hadithId}`

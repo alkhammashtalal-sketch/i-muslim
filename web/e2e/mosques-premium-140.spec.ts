@@ -250,7 +250,7 @@ test.describe('3 the states', () => {
       await expect(page.getByTestId('mp-hero')).toHaveCount(0)
       await shot(page, `state-none-${lang}`)
     })
-    test(`error, nothing saved ${lang}: the card with «حاول مرة ثانية»; retry asks again`, async ({ page }) => {
+    test(`error, nothing saved ${lang}: the card with «أعد المحاولة»; retry asks again`, async ({ page }) => {
       await open(page, d, lang, 'day', 'error', {})
       await expect(page.getByTestId('mp-error')).toBeVisible()
       await expect(page.getByTestId('mp-hero')).toHaveCount(0)

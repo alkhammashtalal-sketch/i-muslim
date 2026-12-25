@@ -113,18 +113,28 @@ describe('1 · the bar covers no text', () => {
     // the bar floats 22 px over the edge (v2-shell.css), which this counts
     expect(read('web/src/styles/v2-shell.css')).toMatch(/bottom: calc\(22px \+ env\(safe-area-inset-bottom\)\)/)
   })
-  it('the fade: fixed under the bar (z 19 < the bar’s 20), opaque 44 px over the bar, gone with the bar', () => {
+  it('the fade: fixed under the bar (z 19 < the bar’s 20), opaque 16 px over the bar (44 on the home, as it was), gone with the bar', () => {
     const fade = rules(CSS).find(([s]) => s === `${P} .polish-fade`)![1]
     expect(fade).toMatch(/position: fixed/)
     expect(fade).toMatch(/z-index: 19/)
     expect(fade).toMatch(/pointer-events: none/)
-    expect(fade).toMatch(/height: calc\(var\(--pg1-bar, 60px\) \+ 22px \+ 44px/)
-    expect(fade).toMatch(/linear-gradient\(to bottom, rgba\(246, 244, 239, 0\), var\(--bg\) 44px\)/)
+    // 16, not 44, on every page but the home: names at rest over the bar were washed out (the council of 24 Dec 2026, second
+    // list, item 10); the home's own look is locked
+    expect(fade).toMatch(/height: calc\(var\(--pg1-bar, 60px\) \+ 22px \+ 16px/)
+    expect(fade).toMatch(/linear-gradient\(to bottom, rgba\(246, 244, 239, 0\), var\(--bg\) 16px\)/)
+    const home = rules(CSS).find(([s]) => s === `${P} .polish-fade.at-home`)![1]
+    expect(home).toMatch(/height: calc\(var\(--pg1-bar, 60px\) \+ 22px \+ var\(--pg1-over, 44px\)/)
+    expect(home).toMatch(/linear-gradient\(to bottom, rgba\(246, 244, 239, 0\), var\(--bg\) var\(--pg1-over, 44px\)\)/)
+    expect(read('web/src/v2/polish/start.ts')).toContain("fade.classList.toggle('at-home', !!document.querySelector('.v2-home, .mh-page'))")
     expect(fade).toMatch(/transition: opacity 200ms/)
     expect(read('web/src/styles/v2-shell.css')).toMatch(/\.column > \.v2-nav \{\s*position: fixed;\s*z-index: 20;/)
     expect(CSS).toMatch(/\.polish-fade\.is-hidden \{\s*opacity: 0;/)
     // the element follows the bar: its height, and hidden with it or without it (start.ts)
     const start = read('web/src/v2/polish/start.ts')
+    // 44 everywhere, but on the home's own days with its lines set over the bar and nothing scrolled (24 December 2026: the next
+    // prayer's line, 8 px from the bar, was washed out)
+    expect(start).toContain("home?.querySelector('.mh-page:is([data-line], [data-occ])') ? Math.min(OVER, REST + Math.max(0, home.scrollTop)) : OVER")
+    expect(start).toMatch(/const OVER = 44\nconst REST = 4\n/)
     expect(start).toMatch(/fade\.classList\.toggle\('is-hidden', !n \|\| n\.classList\.contains\('is-hidden'\)\)/)
     expect(start).toMatch(/fade\.style\.setProperty\('--pg1-bar', `\$\{n\.offsetHeight\}px`\)/)
     // on the home's paper the same paper (no :has, which iOS 15 has not: stylelint's browser list)

@@ -12,6 +12,7 @@ import { EXTRA_DEFAULTS, fastNotice, remindersOfDay, type ExtraReminders, type R
 import { capital, nameOf, statusOf, tomorrowLine } from '../../web/src/v2/daily/fasting-line'
 import { fastDay, fastDayLocal, fastDayYmd, hadithsOf, type FastDay } from '../../web/src/v2/daily/fasting-model'
 import { FAST } from '../../web/src/v2/daily/strings-fasting'
+import { NO_EIDS } from '../../web/src/occasions/eid-rule'
 import { hadithLinesOf } from './hadith-data'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
@@ -19,6 +20,9 @@ const JSONL = path.join(ROOT, 'data/processed/hadith.jsonl')
 const LANGS = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'] as const
 
 type Row = { iso: string; y: number; m: number; d: number; wd: number; h: { day: number; month: number; year: number }; f: FastDay }
+/** The year seen from before it, as the calendar's page counts down to an Eid: from the day before an Eid by the calendar to
+ *  the day after, unannounced, nothing is said of it (occasions/eid-rule.ts; worker/test/eid-guard-1224.test.ts). */
+const AHEAD = { y: 2026, m: 6, d: 1 }
 /** Every day of 1448 (1 Muharram is 16 June 2026, 1 Muharram 1449 is 6 June 2027), read in UTC. */
 function year(offset = 0): Row[] {
   const out: Row[] = []
@@ -27,7 +31,7 @@ function year(offset = 0): Row[] {
     const h = hijriParts(t, offset, 'UTC')!
     if (h.year !== 1448) continue
     const ymd = { y: t.getUTCFullYear(), m: t.getUTCMonth() + 1, d: t.getUTCDate() }
-    out.push({ iso: t.toISOString().slice(0, 10), ...ymd, wd: t.getUTCDay(), h, f: fastDayYmd(ymd, offset)! })
+    out.push({ iso: t.toISOString().slice(0, 10), ...ymd, wd: t.getUTCDay(), h, f: fastDayYmd(ymd, offset, NO_EIDS, AHEAD)! })
   }
   return out
 }
@@ -66,7 +70,8 @@ describe('the year 1448, day by day', () => {
   it('Monday and Thursday: recommended everywhere but Ramadan, the days not fasted and the four unmarked', () => {
     const monThu = Y.filter((r) => r.wd === 1 || r.wd === 4)
     for (const r of monThu) {
-      const out = r.h.month === 9 || r.f.kind === 'not' || (r.h.month === 1 && r.h.day === 1) || (r.h.month === 3 && r.h.day === 12) || (r.h.month === 7 && r.h.day === 27) || (r.h.month === 8 && r.h.day === 15)
+      // (the 2nd of Shawwal, unannounced, may be the Eid itself: no fast is named on it)
+      const out = r.h.month === 9 || (r.h.month === 10 && r.h.day === 2) || r.f.kind === 'not' || (r.h.month === 1 && r.h.day === 1) || (r.h.month === 3 && r.h.day === 12) || (r.h.month === 7 && r.h.day === 27) || (r.h.month === 8 && r.h.day === 15)
       if (out) expect(r.f.reasons, r.iso).not.toContain('mon_thu')
       else expect(r.f, r.iso).toMatchObject({ kind: 'recommended' })
       if (!out) expect(r.f.reasons, r.iso).toContain('mon_thu')
@@ -112,10 +117,15 @@ describe('the year 1448, day by day', () => {
     expect(hadithsOf(ram[0].f).map((x) => x.h.id)).toEqual(['65492'])
   })
 
-  it('Shawwal: the Eid not fasted (with the sighting line), then the six', () => {
+  it('Shawwal: the Eid not fasted (with the sighting line), then the six; the 2nd only once the Eid is announced, for it may be the Eid', () => {
     expect(at(10, 1).f).toEqual({ kind: 'not', reasons: ['eid_fitr'], sighting: true })
-    for (let d = 2; d <= 29; d++) expect(at(10, d).f.reasons, `${d}`).toContain('six_shawwal')
-    expect(at(10, 2).f.reasons[0]).toBe('six_shawwal')
+    for (let d = 3; d <= 29; d++) expect(at(10, d).f.reasons, `${d}`).toContain('six_shawwal')
+    expect(at(10, 3).f.reasons[0]).toBe('six_shawwal')
+    expect(at(10, 2).f).toEqual({ kind: null, reasons: [], sighting: false })
+    const { y, m, d } = at(10, 1)
+    expect(fastDayYmd({ y, m, d: d + 1 }, 0, { fitr: { y, m, d }, adha: null })!.reasons[0]).toBe('six_shawwal')
+    // announced: «لا يُصام» with no «بحسب التقويم»
+    expect(fastDayYmd({ y, m, d }, 0, { fitr: { y, m, d }, adha: null })).toEqual({ kind: 'not', reasons: ['eid_fitr'], sighting: false })
   })
 
   it('Dhul-Hijjah: the ten days, Arafah, the Eid and the three days of Tashreeq', () => {
@@ -162,7 +172,7 @@ describe('the year 1448, day by day', () => {
   })
 
   it('the local reading (the calendar and the date card) is the same day as the UTC one (the reminders)', () => {
-    for (const r of Y.filter((_, i) => i % 7 === 0)) expect(fastDayLocal(new Date(r.y, r.m - 1, r.d, 12), 0), r.iso).toEqual(r.f)
+    for (const r of Y.filter((_, i) => i % 7 === 0)) expect(fastDayLocal(new Date(r.y, r.m - 1, r.d, 12), 0, NO_EIDS, new Date(2026, 5, 1, 12)), r.iso).toEqual(r.f)
   })
 })
 
@@ -249,9 +259,13 @@ describe('the «غدًا» line: never an order, never blame', () => {
 describe('the evening notice of a day not fasted (reminders.ts)', () => {
   const ymd = (iso: string) => ({ y: Number(iso.slice(0, 4)), m: Number(iso.slice(5, 7)), d: Number(iso.slice(8, 10)) })
   const eve = (m: number, d: number) => ymd(new Date(Date.parse(at(m, d).iso) - 86_400_000).toISOString().slice(0, 10))
-  it('the eve of either Eid with a fasting reminder on; the eve of a Tashreeq day the reminder would name', () => {
-    expect(fastNotice(eve(10, 1), 0, { fastBid: false, fastMonThu: true }, 'ar')).toEqual({ kind: 'fastMonThu', lines: ['غدًا عيد الفطر: لا يُصام', 'بحسب التقويم، والعبرة بإعلان الرؤية'] })
-    expect(fastNotice(eve(12, 10), 0, { fastBid: true, fastMonThu: false }, 'en')).toEqual({ kind: 'fastBid', lines: ['Tomorrow is Eid al-Adha: it is not a day of fasting', 'By the calendar; the sighting’s announcement is what counts'] })
+  const said = (m: number, d: number, rows = Y) => ({ y: at(m, d, rows).y, m: at(m, d, rows).m, d: at(m, d, rows).d })
+  it('the eve of either Eid once the server has announced it, with a fasting reminder on, and never by the calendar; the eve of a Tashreeq day the reminder would name', () => {
+    // by the calendar tomorrow may be the thirtieth of Ramadan, whose fast is due: nothing is said
+    expect(fastNotice(eve(10, 1), 0, { fastBid: false, fastMonThu: true }, 'ar')).toBe(null)
+    expect(fastNotice(eve(12, 10), 0, { fastBid: true, fastMonThu: false }, 'en')).toBe(null)
+    expect(fastNotice(eve(10, 1), 0, { fastBid: false, fastMonThu: true }, 'ar', { fitr: said(10, 1), adha: null })).toEqual({ kind: 'fastMonThu', lines: ['غدًا عيد الفطر: لا يُصام'] })
+    expect(fastNotice(eve(12, 10), 0, { fastBid: true, fastMonThu: false }, 'en', { fitr: null, adha: said(12, 10) })).toEqual({ kind: 'fastBid', lines: ['Tomorrow is Eid al-Adha: it is not a day of fasting'] })
     // 11 Dhul-Hijjah is a Monday: named by the Monday-Thursday reminder; 13 Dhul-Hijjah by the white days'.
     expect(fastNotice(eve(12, 11), 0, { fastBid: false, fastMonThu: true }, 'ar')!.lines).toEqual(['غدًا من أيام التشريق: لا يُصام'])
     expect(fastNotice(eve(12, 11), 0, { fastBid: true, fastMonThu: false }, 'ar')).toBe(null)
@@ -260,11 +274,13 @@ describe('the evening notice of a day not fasted (reminders.ts)', () => {
     expect(fastNotice(eve(10, 1), 0, { fastBid: false, fastMonThu: false }, 'ar')).toBe(null)
     expect(fastNotice(eve(2, 4), 0, { fastBid: true, fastMonThu: true }, 'ar')).toBe(null)
   })
-  it('the offset moves the notice with the Eid', () => {
-    expect(fastNotice(eve(10, 1), 1, { fastBid: false, fastMonThu: true }, 'ar')).toBe(null)
-    const Z = year(1)
-    const e = ymd(new Date(Date.parse(at(10, 1, Z).iso) - 86_400_000).toISOString().slice(0, 10))
-    expect(fastNotice(e, 1, { fastBid: false, fastMonThu: true }, 'ar')!.lines[0]).toBe('غدًا عيد الفطر: لا يُصام')
+  it('no offset moves an Eid announced, and none makes one', () => {
+    const e = ymd(new Date(Date.parse(at(10, 1, year(1)).iso) - 86_400_000).toISOString().slice(0, 10))
+    for (const offset of [-2, -1, 0, 1, 2]) {
+      expect(fastNotice(eve(10, 1), offset, { fastBid: false, fastMonThu: true }, 'ar')).toBe(null)
+      expect(fastNotice(e, offset, { fastBid: false, fastMonThu: true }, 'ar')).toBe(null)
+      expect(fastNotice(eve(10, 1), offset, { fastBid: false, fastMonThu: true }, 'ar', { fitr: said(10, 1), adha: null })!.lines).toEqual(['غدًا عيد الفطر: لا يُصام'])
+    }
   })
   it('a pure function of the Hijri days around it (fastDay)', () => {
     const days = [{ day: 30, month: 8 }, { day: 1, month: 9 }]

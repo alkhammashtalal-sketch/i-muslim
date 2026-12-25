@@ -4,8 +4,8 @@ import kaaba from './fixtures/answer-kaaba.json' with { type: 'json' }
 // «اسأل»'s queue seen from the app (add-ons 0071-add3 §1 and 0071-add4; worker/src/queue.ts, web/src/api/client.ts).
 // The server is stubbed here, so no question reaches the model: /api/ask answers «in review» with an id, and
 // /api/ask/job/:id says «in review» until the test lets the answer through (the fixture answer-kaaba.json).
-//   - The two lines, each only while its work runs: «نبحث في المصادر الموثوقة…» while the request runs (the search is in
-//     it), then «نراجع النصوص المطابقة…» once the server says the texts are in review; then the answer.
+//   - The two lines, each only while its work runs: «أبحث في المصادر الموثوقة…» while the request runs (the search is in
+//     it), then «أراجع النصوص المطابقة…» once the server says the texts are in review; then the answer.
 //   - Nothing about waiting: no place in line, no time, no «الضغط عالٍ», no button to try again.
 //   - The app closed while its question is in review: opened again, the question and its line are back, and the answer
 //     comes by the id.
@@ -56,11 +56,11 @@ test('the two lines in order, each while its work runs, then the answer; nothing
   const s = await stub(page)
   const turn = await ask(page)
   const line = turn.locator('.loading[role=status]')
-  await expect(line).toHaveText('نبحث في المصادر الموثوقة…')
-  await expect(line).toHaveText('نراجع النصوص المطابقة…', { timeout: 5_000 })
+  await expect(line).toHaveText('أبحث في المصادر الموثوقة…')
+  await expect(line).toHaveText('أراجع النصوص المطابقة…', { timeout: 5_000 })
   // It stays on the review line while the server says so (no timer moves it on).
   await page.waitForTimeout(2_500)
-  await expect(line).toHaveText('نراجع النصوص المطابقة…')
+  await expect(line).toHaveText('أراجع النصوص المطابقة…')
   expect(await turn.innerText()).not.toMatch(WAITING_WORDS)
   await expect(turn.getByRole('button')).toHaveCount(0)
   s.release()
@@ -73,14 +73,14 @@ test('the two lines in order, each while its work runs, then the answer; nothing
 test('the box stays free while a question is in review: another may be asked', async ({ page }) => {
   await stub(page, { askMs: 300 })
   await ask(page)
-  await expect(page.locator('.turn').last().locator('.loading')).toHaveText('نراجع النصوص المطابقة…', { timeout: 5_000 })
+  await expect(page.locator('.turn').last().locator('.loading')).toHaveText('أراجع النصوص المطابقة…', { timeout: 5_000 })
   await expect(page.locator('#q:visible')).toBeEnabled()
 })
 
 test('closed while in review: opened again, the question and its line are back, and the answer comes by its id', async ({ context, page }) => {
   const s = await stub(page, { askMs: 300 })
   const turn = await ask(page)
-  await expect(turn.locator('.loading')).toHaveText('نراجع النصوص المطابقة…', { timeout: 5_000 })
+  await expect(turn.locator('.loading')).toHaveText('أراجع النصوص المطابقة…', { timeout: 5_000 })
   const kept = JSON.parse((await page.evaluate(() => localStorage.getItem('ask.pending'))) ?? '[]') as { id: string; q: string }[]
   expect(kept.map((x) => [x.id, x.q])).toEqual([[JOB, Q]])
   await page.close()
@@ -98,9 +98,9 @@ test('closed while in review: opened again, the question and its line are back, 
 test('a poll that fails (no connection) is tried again in silence, with no button', async ({ page }) => {
   const s = await stub(page, { askMs: 300, failPolls: 2 })
   const turn = await ask(page)
-  await expect(turn.locator('.loading')).toHaveText('نراجع النصوص المطابقة…', { timeout: 5_000 })
+  await expect(turn.locator('.loading')).toHaveText('أراجع النصوص المطابقة…', { timeout: 5_000 })
   await expect.poll(() => s.state.failed, { timeout: 15_000 }).toBe(2)
-  await expect(turn.locator('.loading')).toHaveText('نراجع النصوص المطابقة…')
+  await expect(turn.locator('.loading')).toHaveText('أراجع النصوص المطابقة…')
   await expect(turn.getByRole('button')).toHaveCount(0)
   s.release()
   await expect(turn.locator('article.card .v2-tbox').first()).toBeVisible({ timeout: 30_000 })

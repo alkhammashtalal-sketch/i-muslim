@@ -7,6 +7,7 @@ import { ReaderLink } from '../quran/QuranIndex'
 import { getBook } from './api'
 import { isShurutPassage } from '../trust/shurut'
 import { ShurutNote } from '../trust/ShurutNote'
+import { countsApart } from '../i18n/digits'
 
 type Props = {
   book: string
@@ -78,7 +79,7 @@ export function BookView({ book, selected, scrollTo, onOpen, onLoaded }: Props) 
           {b?.name ?? ' '}
         </h2>
       </SuraHead>
-      {b && <p className="sura-meta small">{fmt(t.bookMeta, { c: num(b.chapters.length), s: num(count) })}</p>}
+      {b && <p className="sura-meta small">{countsApart(fmt(t.bookMeta, { c: num(b.chapters.length), s: num(count) }), lang)}</p>}
       {t.booksInArabic && <p className="small">{t.booksInArabic}</p>}
 
       {!b ? (

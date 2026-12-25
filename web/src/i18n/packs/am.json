@@ -650,6 +650,14 @@
  "web/src/native/share-text.ts#PLAY_STORE_NAME": {
   "": "ፕሌይ ስቶር"
  },
+ "web/src/quran/read/strings.ts#READ": {
+  "fromAyah": "ከአንቀጽ {n} ጀምሮ",
+  "repeatAyat": "አንቀጾችን ድገም",
+  "downloadSura": "ሱራውን አውርድ",
+  "downloadSub": "ያለ ኢንተርኔት ለማዳመጥ",
+  "fromStart": "ከሱራው መጀመሪያ",
+  "about": "ስለዚህ እትምና ቂርኣት"
+ },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "ያዳምጡ",
   "listenAyah": "አንቀጹን ያዳምጡ",
@@ -1047,6 +1055,7 @@
   "dayLabel": "{hijri}፣ {greg}",
   "fastingLegend": "መጾም የሚወደድባቸው ቀናት",
   "courtLine": "በኡሙል ቁራ የቀን መቁጠሪያ፤ ለረመዳንና ለሁለቱ ዒዶች የሚቆጠረው የጠቅላይ ፍርድ ቤቱ ማስታወቂያ ነው።",
+  "countryLine": "በኡሙል ቁራ የቀን መቁጠሪያ፤ ለረመዳንና ለሁለቱ ዒዶች የሚቆጠረው የአገርዎ ማስታወቂያ ነው።",
   "adjustDate": "ቀኑን አስተካክል ±",
   "offsetTitle": "የሂጅራ ቀኑን ያስተካክሉ",
   "offsetNow": "የእርስዎ ማስተካከያ፦ {n} ቀናት",
@@ -1558,7 +1567,7 @@
   "askThis": "ይጠይቁ፦ {q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "እውቀትን አጋራ",
+  "make": "እንደ ካርድ አጋራ",
   "sheetTitle": "እውቀትን አጋራ",
   "sheetSub": "አሰራጨው",
   "sections": "ክፍሎች",
@@ -1882,9 +1891,11 @@
   "untilRamadan": "ረመዳን እስኪገባ {d}",
   "firstDay": "የመጀመሪያ ቀኑ፦ {date}",
   "dayOf": "የረመዳን {n}ኛ ቀን",
+  "nightOf": "የረመዳን {n}ኛ ሌሊት",
   "leftIftar": "እስከ ኢፍጣር የቀረው ጊዜ",
   "leftFajr": "እስከ ፈጅር አዛን የቀረው ጊዜ",
   "fastToday": "የዛሬው ጾም፦ {d}",
+  "fastTomorrow": "የነገው ጾም፦ {d}",
   "tableTitle": "የወሩ ሰዓታት",
   "colDay": "ቀን",
   "colDate": "ቀን",
@@ -1894,6 +1905,8 @@
   "tableNote": "ሰዓታቱ በሶላት ሰዓታት ማያ ገጽ ላይ በተመረጠው ዘዴ፣ መተግበሪያው ለቦታዎ ራሱ ያሰላቸው ናቸው።",
   "aboutSuhoor": "ስለ ሱሑር መጨረሻ",
   "arabicOnly": "ፈትዋው በዐረብኛ፣ በሸይኹ ድረ-ገጽ እንዳለው።",
+  "fatwaRest": "የፈትዋው ቀሪ ክፍል",
+  "sendTable": "የረመዳንን የጊዜ ሰሌዳ ላክ",
   "lockStart": "ቆጠራውን በቁልፍ ማያ ገጹ ላይ አሳይ",
   "lockEnd": "ቆጠራውን አቁም",
   "lockOn": "ቆጠራው አሁን በቁልፍ ማያ ገጹ ላይ ነው።",
@@ -3658,7 +3671,8 @@
   "alarmTitle": "ሱሑር",
   "alarmSub": "የፈጅር አዛን {time}",
   "notifBody": "የፈጅር አዛን {time} ላይ ነው፣ በ{d} ውስጥ።",
-  "snooze": "አሸልብ"
+  "snooze": "አሸልብ",
+  "doubt": "ዒድ ከታወጀ ዛሬ አይጹሙ፤ ካልታወጀ ሠላሳውን ቀን ይሙሉ።"
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "ከመጀመሪያው መክፈት ጀምሮ ዝግጁ",
@@ -3762,8 +3776,8 @@
  "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
   "now": "አሁን",
   "times": "የሰዓቱ አዝካር",
-  "tabMawaqif": "የአጋጣሚዎች አዝካር",
-  "tabDuas": "አዝካርና ዱዓዎች",
+  "tabMawaqif": "አዝካር",
+  "tabDuas": "ዱዓዎች",
   "groupDay": "ቀንዎ",
   "groupSky": "ጉዞና ሰማይ",
   "groupFasting": "ጾም",
@@ -3795,6 +3809,35 @@
   "allLooks": "ሁሉም ንድፎች",
   "buildSub": "እያንዳንዱን ክፍል ራስዎ ይምረጡ",
   "preview": "ቅድመ እይታ"
+ },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "የዲዛይን ስልት",
+  "newBadge": "አዲስ",
+  "ornate": "ያጌጠ",
+  "ornateSub": "የወርቅ ክፈፎችና ስዕሎች",
+  "ink": "ቀለም",
+  "inkSub": "ጸጥ ያለ፣ ጽሑፉ ዋና ነው",
+  "appearanceTitle": "መልክ",
+  "auto": "ከፈጅርና ከመግሪብ ጋር በራስ-ሰር",
+  "autoSub": "ከፈጅር ጀምሮ ቀን፣ ከመግሪብ ጀምሮ ሌሊት",
+  "system": "በስልኩ ቅንብር መሰረት",
+  "day": "ሁልጊዜ ቀን",
+  "night": "ሁልጊዜ ሌሊት",
+  "note": "እያነበቡ አይለወጥም፤ መተግበሪያውን ሲከፍቱ ወይም ከአንድ ማያ ገጽ ወደ ሌላ ሲሄዱ ይለወጣል።",
+  "credit": "የ«ቀለም» ስልት ርዕሶችና የንባብ ጽሑፍ በ Markazi Text ፊደል ናቸው፣ በ SIL Open Font License ስር።",
+  "licence": "የፈቃዱ ጽሑፍ",
+  "searchStyle": "ቅጥ, ገጽታ, ንድፍ",
+  "searchAppearance": "ገጽታ, ጨለማ, ብሩህ, ሌሊት, ቀን",
+  "tapDone": "ካሉት በኋላ «{done}» ይንኩ።"
+ },
+ "web/src/v2/occasions-art/strings.ts#OCC_ART": {
+  "look": "የልዩ ወቅቶች ገጽታ",
+  "lookHint": "በረመዳን እና በሁለቱ ዒዶች መነሻ ገጹ እና የረመዳን ገጽ በተንጠለጠሉ ፋኖሶች ወይም ከዋክብት ያጌጣሉ፣ ከዚያም ወደነበሩበት ይመለሳሉ።",
+  "nextLine": "የሚቀጥለው ሶላት፦ {p}፣ {when}",
+  "suhoorIftar": "ሱሑር እና ኢፍጣር",
+  "allTimes": "ሁሉም ሰዓቶች",
+  "greetMeaning": "አላህ ከእኛም ከእርስዎም ይቀበል",
+  "eidGuidance": "በዒድ የእርሳቸው ﷺ መመሪያ"
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "የቅርብ ጊዜ ጥያቄዎችዎ",

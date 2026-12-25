@@ -550,7 +550,7 @@ describe('item 5: «مناسباتي»', () => {
     expect(isCloudKey(C.MY_EVENTS_KEY)).toBe(true)
     expect(isCloudKey(C.MY_FASTS_KEY)).toBe(true)
     expect([CLOUD_KEYS['muslim.myEvents.v1'], CLOUD_KEYS['muslim.myFasts.v1']]).toEqual(['newest', 'newest'])
-    expect(read('web/src/native/my-calendar-strings.ts')).toContain("'مناسباتك على جوالك، ولا تصلنا.'")
+    expect(read('web/src/native/my-calendar-strings.ts')).toContain("'مناسباتك على جهازك، ولا تصلنا.'")
     const { ACTIVITY_KEYS, partKept } = await import('../../web/src/storage/erase')
     expect(ACTIVITY_KEYS).toEqual(expect.arrayContaining([C.MY_EVENTS_KEY, C.MY_FASTS_KEY]))
     // «احذف نشاطي»: the days intended go, the suhoor alarm's own choices stay
@@ -660,7 +660,12 @@ describe('item 8: the one budget of 64 (the coordinator\'s rule of 15 Dec for B1
         const others = base.filter((a) => !BELLS.includes(a.kind))
         const dropped = others.filter((a) => !kept.has(a.id))
         const keptOthers = others.filter((a) => kept.has(a.id))
-        if (dropped.length && keptOthers.length) expect(Math.min(...dropped.map((a) => a.at)), tag).toBeGreaterThanOrEqual(Math.max(...keptOthers.map((a) => a.at)))
+        // (apart from the week's or the white days' reminder on a night a season speaks: one fasting reminder an evening;
+        // the six of Shawwal, not announced, now fall on the evening of the 2nd, a Wednesday before a Thursday in 1448)
+        const nightOf = (id: number) => Math.floor((id - 1) / B.DAY_SLOTS)
+        const seasons = new Set(out.filter((a) => a.kind === 'fastSeason').map((a) => nightOf(a.id)))
+        const far = dropped.filter((a) => !((a.kind === 'fastBid' || a.kind === 'fastMonThu') && seasons.has(nightOf(a.id))))
+        if (far.length && keptOthers.length) expect(Math.min(...far.map((a) => a.at)), tag).toBeGreaterThanOrEqual(Math.max(...keptOthers.map((a) => a.at)))
         // as many base alerts gave way as new ones came in, no more
         const fresh = out.filter((a) => !baseById.has(a.id))
         expect(base.length - (out.length - fresh.length), tag).toBe(dropped.length)
@@ -949,8 +954,8 @@ describe('the flag-off build carries none of B16\'s strings (the size review of 
     expect(rem).not.toMatch(/^import \{[^}]*\} from '\.\/season-reminder-strings'/m)
     expect(rem).toMatch(/^import type \{ SeasonReminderText \} from '\.\/season-reminder-strings'/m)
     const plan = read('web/src/native/calendar-plan.ts')
-    expect(plan).toContain("remindersOfDay(day, t, seasons, input.lang, offset, input.reminderHadiths, SEASON_REMINDER_TEXT)")
-    expect(plan).toContain('intendedReminder(day, t, input.extra, input.lang, offset, intended, SEASON_REMINDER_TEXT)')
+    expect(plan).toContain("remindersOfDay(day, t, seasons, input.lang, offset, input.reminderHadiths, SEASON_REMINDER_TEXT, input.eids)")
+    expect(plan).toContain('intendedReminder(day, t, input.extra, input.lang, offset, intended, SEASON_REMINDER_TEXT, input.eids)')
     // every module that imports the strings' values is behind the switch, lazily
     for (const f of ['web/src/native/SeasonReminderRows.tsx', 'web/src/v2/polish/calendar/FastRemindSheet.tsx', 'web/src/v2/polish/calendar/CalendarPremium.tsx', 'web/src/v2/polish/calendar/MyCalendar.tsx', 'web/src/native/calendar-plan.ts'])
       expect(read(f), f).toMatch(/from '[./]+(native\/)?(season-reminder|my-calendar)-strings'/)

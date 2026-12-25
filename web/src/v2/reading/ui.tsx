@@ -3,6 +3,7 @@ import { BookLink } from '../../library/BookLink'
 import { bookIdOfSourceKey } from '../../library/library-path'
 import { LIB } from '../../library/strings-library'
 import { useEffect, useId, useState, type ReactNode } from 'react'
+import type { Lang } from '../../../../shared/api'
 import { useI18n } from '../../i18n'
 import { fmt } from '../../quran/format'
 import { IconChevronBack } from '../../components/Icons'
@@ -140,13 +141,17 @@ export function useToast(): [ReactNode, (text: string) => void] {
   ]
 }
 
+/** «قبل يومين», «قبل ٣ أيام», «قبل ١١ يومًا», «قبل أسبوعين»: the Arabic noun changes with its number, so the platform writes the whole
+ *  phrase, in the interface's digits. The other languages' one form serves every number from two on. */
+const agoAr = (n: number, unit: 'day' | 'week') => new Intl.RelativeTimeFormat('ar-u-nu-arab').format(-n, unit)
+
 /** «Today», «Yesterday», «n days ago»… from an ISO time, in the interface's digits. */
-export function whenLabel(iso: string, r: { today: string; yesterday: string; daysAgo: string; weeksAgo: string }, num: (n: number) => string) {
+export function whenLabel(iso: string, r: { today: string; yesterday: string; daysAgo: string; weeksAgo: string }, num: (n: number) => string, lang: Lang) {
   const d = new Date(iso)
   const start = (x: Date) => new Date(x.getFullYear(), x.getMonth(), x.getDate()).getTime()
   const days = Math.round((start(new Date()) - start(d)) / 86_400_000)
   if (days <= 0) return r.today
   if (days === 1) return r.yesterday
-  if (days < 14) return fmt(r.daysAgo, { n: num(days) })
-  return fmt(r.weeksAgo, { n: num(Math.floor(days / 7)) })
+  const [n, unit] = days < 14 ? ([days, 'day'] as const) : ([Math.floor(days / 7), 'week'] as const)
+  return lang === 'ar' ? agoAr(n, unit) : fmt(unit === 'day' ? r.daysAgo : r.weeksAgo, { n: num(n) })
 }

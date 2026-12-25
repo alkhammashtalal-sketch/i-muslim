@@ -19,14 +19,15 @@
 //   6 the foot: the Supreme Court's line, then «ضبط التاريخ» and «لماذا لا نعرض بعض المناسبات؟».
 // Motion (motion-premium.md; the tokens of v2/motion/tokens.ts, 200 ms at most by CLAUDE.md §11): one moment, the month
 // sliding in the way the language reads (the next from the left in Arabic); with «تقليل الحركة» a fade.
-import { useLayoutEffect, useMemo, useRef, useState, type AnimationEvent, type CSSProperties } from 'react'
+import { useContext, useLayoutEffect, useMemo, useRef, useState, type AnimationEvent, type CSSProperties, type ReactElement, type RefObject } from 'react'
 import { langMeta, useI18n } from '../../../i18n'
 import { hijriParts } from '../../../daily/hijri'
+import { civilOf, dayWord } from '../../../occasions/eid-rule'
 import type { CalendarView } from '../../daily/Calendar'
-import { eventsOn, sameDay, type CalDay } from '../../daily/calendar-model'
+import { eventsOfDate, sameDay, type CalDay } from '../../daily/calendar-model'
 import { AddDaySheet } from '../../daily/DeviceCalendarSheets'
 import { tomorrowLine } from '../../daily/fasting-line'
-import { fastDayLocal } from '../../daily/fasting-model'
+import { fastDayLocal, type FastDay } from '../../daily/fasting-model'
 import { FastMark } from '../../daily/FastMark'
 import { fill, gregorianText, hijriWritten, num, plural } from '../../daily/format'
 import { IcAdjust, IcCalendar, IcChevron, IcQuestion } from '../../daily/icons'
@@ -34,7 +35,9 @@ import { RAMADAN } from '../../daily/ramadan/strings-ramadan'
 import { DEVCAL } from '../../daily/strings-devcal'
 import { FAST } from '../../daily/strings-fasting'
 import { TODAY } from '../../daily/strings-today'
+import { courtLine } from '../../daily/court-line'
 import { HOME } from '../../home/strings'
+import { InkDraw } from '../../in-style'
 import { Medal, PremiumPage } from '../empty/PremiumPage'
 import { isWhite, slideOf, upcoming, type Upcoming } from './cal-premium-model'
 import { DaySheet } from './DaySheet'
@@ -51,7 +54,6 @@ import { MoonDisc } from './MoonDisc'
 import { CALENDAR_PREMIUM } from './strings-calendar-premium'
 import './calendar-premium.css'
 
-const DAY = 86_400_000
 const local = (d: Date, k: number) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + k, 12)
 const capital = (x: string) => x.charAt(0).toLocaleUpperCase() + x.slice(1)
 
@@ -63,6 +65,40 @@ const NavChevron = ({ way }: { way: 'prev' | 'next' }) => (
   </svg>
 )
 
+/** What this page shows and does, for another drawing of it («حبر», theme/calendar/CalendarInk.tsx): the classic screen's view,
+ *  and what this page adds to it, every word and move the page's own. */
+export type CalendarPage = {
+  v: CalendarView
+  monthName: string
+  year: string
+  range: string
+  /** The weekdays' names, the short ones where each fits its column (`headRef` holds the row that is measured). */
+  weekdays: string[]
+  narrowDays: string[]
+  narrow: boolean
+  headRef: RefObject<HTMLDivElement | null>
+  step: (way: 'prev' | 'next') => void
+  /** The day's sheet. */
+  openDay: (d: Date) => void
+  labelOf: (d: CalDay, kind: string | null, single: boolean) => string
+  mineOn: (d: CalDay) => boolean
+  fastedOn: (d: CalDay) => boolean
+  hijriToday: string
+  gregorianToday: string
+  tomorrow: { date: Date; text: string; sighting: string | null; kind: FastDay['kind']; label: string } | null
+  next: Upcoming[]
+  nextMine: { e: MyEvent; at: Date; days: number }[]
+  editMine: (e: MyEvent) => void
+  /** The tiles: «ذكّرني بالصيام» in the phone's app alone (null elsewhere), «مناسباتي» and «صيامي». */
+  remind: { ex: ExtraReminders; open: () => void } | null
+  mine: MyEvents
+  fastedThisMonth: number
+  openMine: () => void
+  openFasts: () => void
+  /** The page as it stands here, for its sheets: the same ones, whichever drawing is up. */
+  page: ReactElement
+}
+
 export default function CalendarPremium({ v }: { v: CalendarView }) {
   const { lang } = useI18n()
   const rtl = langMeta(lang).dir === 'rtl'
@@ -70,19 +106,18 @@ export default function CalendarPremium({ v }: { v: CalendarView }) {
   const f = FAST[lang]
   const P = CALENDAR_PREMIUM[lang]
   const occ = HOME[lang].occ
-  const { month, fasts, offset, today } = v
-  const shift = (d: Date) => new Date(d.getTime() + offset * DAY)
+  const { month, fasts, offset, eids, today } = v
   const first = month[0]
   const last = month[month.length - 1]
-  const monthName = hijriWritten(shift(first.date), lang, { month: 'long' }) ?? ''
-  const year = hijriWritten(shift(first.date), lang, { year: 'numeric' }) ?? ''
+  const monthName = hijriWritten(first.date, lang, { month: 'long' }, undefined, offset) ?? ''
+  const year = hijriWritten(first.date, lang, { year: 'numeric' }, undefined, offset) ?? ''
   const twoYears = first.date.getFullYear() !== last.date.getFullYear()
   const range = `${gregorianText(first.date, lang, { day: 'numeric', month: 'long', ...(twoYears ? { year: 'numeric' } : {}) })} – ${gregorianText(last.date, lang, { day: 'numeric', month: 'long', year: 'numeric' })}`
   const weekdayIn = (weekday: 'short' | 'narrow' | 'long') => Array.from({ length: 7 }, (_, i) => gregorianText(new Date(2026, 9, 11 + i, 12), lang, { weekday }))
   const weekdays = weekdayIn('short')
   const narrowDays = weekdayIn('narrow')
   const longDays = weekdayIn('long')
-  const hijriName = (d: Date) => hijriWritten(shift(d), lang, { day: 'numeric', month: 'long' }) ?? ''
+  const hijriName = (d: Date) => hijriWritten(d, lang, { day: 'numeric', month: 'long' }, undefined, offset) ?? ''
 
   // The weekday names: the short ones where each fits its column, else the narrow («ح»), the whole name for screen readers.
   const headRef = useRef<HTMLDivElement>(null)
@@ -96,6 +131,8 @@ export default function CalendarPremium({ v }: { v: CalendarView }) {
       if (col && spans.length) setNarrow(Math.max(...spans.map((x) => x.getBoundingClientRect().width)) > col.clientWidth - 2)
     }
     check()
+    // «حبر»: and once the fonts are in (a name measured in a stand-in's letters can be drawn wider than its column)
+    if (import.meta.env.VITE_THEME_INK === 'on' && draw) void document.fonts?.ready.then(check)
     const ro = new ResizeObserver(check)
     ro.observe(el)
     return () => ro.disconnect()
@@ -161,18 +198,18 @@ export default function CalendarPremium({ v }: { v: CalendarView }) {
     const h = inMonth?.h ?? hijriParts(open, offset)
     return {
       date: open,
-      fast: inMonth ? (fasts.get(inMonth.date.getTime()) ?? null) : fastDayLocal(open, offset),
-      events: inMonth ? inMonth.events : h ? eventsOn(h, open.getDay()) : [],
+      fast: inMonth ? (fasts.get(inMonth.date.getTime()) ?? null) : fastDayLocal(open, offset, eids, today),
+      events: inMonth ? inMonth.events : h ? eventsOfDate(open, offset, eids, today) : [],
     }
-  }, [open, month, fasts, offset])
+  }, [open, month, fasts, offset, eids, today.getTime()])
 
   const tomorrow = local(today, 1)
-  const tomorrowFast = useMemo(() => fastDayLocal(tomorrow, offset), [tomorrow.getTime(), offset])
+  const tomorrowFast = useMemo(() => fastDayLocal(tomorrow, offset, eids, today), [tomorrow.getTime(), offset, eids])
   const tLine = tomorrowLine(tomorrowFast, tomorrow.getDay(), lang)
-  const next = useMemo(() => upcoming(today, offset), [today.getTime(), offset])
+  const next = useMemo(() => upcoming(today, offset, eids), [today.getTime(), offset, eids])
   const sep = lang === 'ar' || lang === 'ur' ? '، ' : ', '
 
-  return (
+  const page = (
     <PremiumPage title={s.calTitle} testId="calendar-premium" className="cp-page" frames={CP_FRAMES} whole={CP_WHOLE}>
       <section className="pe-frame cp-frame" data-testid="cp-month" aria-label={`${monthName} ${year}`}>
         <div className="cp-sky" data-testid="cp-sky">
@@ -280,7 +317,7 @@ export default function CalendarPremium({ v }: { v: CalendarView }) {
         </span>
         <span className="cp-today-text">
           <span className="cp-today-k">{P.today}</span>
-          <span className="cp-today-h">{hijriWritten(shift(today), lang, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }) ?? ''}</span>
+          <span className="cp-today-h">{hijriWritten(today, lang, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }, undefined, offset) ?? ''}</span>
           <span className="cp-today-g">{gregorianText(today, lang, { day: 'numeric', month: 'long', year: 'numeric' })}</span>
         </span>
       </section>
@@ -320,7 +357,7 @@ export default function CalendarPremium({ v }: { v: CalendarView }) {
       )}
 
       <p className="cp-court" data-testid="cp-court">
-        {s.courtLine}
+        {courtLine(lang)}
       </p>
       <div className="cp-foot">
         <button type="button" className="cp-btn" onClick={v.openAdjust} data-testid="cp-adjust">
@@ -336,7 +373,7 @@ export default function CalendarPremium({ v }: { v: CalendarView }) {
       {sheetDay && (
         <DaySheet
           date={sheetDay.date}
-          title={hijriWritten(shift(sheetDay.date), lang, { weekday: 'long', day: 'numeric', month: 'long' }) ?? ''}
+          title={hijriWritten(sheetDay.date, lang, { weekday: 'long', day: 'numeric', month: 'long' }, undefined, offset) ?? ''}
           sub={gregorianText(sheetDay.date, lang, { day: 'numeric', month: 'long', year: 'numeric' })}
           fast={sheetDay.fast}
           events={sheetDay.events}
@@ -346,6 +383,7 @@ export default function CalendarPremium({ v }: { v: CalendarView }) {
               date={sheetDay.date}
               today={today}
               fast={sheetDay.fast}
+              word={dayWord(civilOf(sheetDay.date), offset, eids, civilOf(today))}
               inRamadan={hijriParts(sheetDay.date, offset)?.month === 9}
               intended={intended.includes(keyOf(sheetDay.date))}
               fasts={myFasts}
@@ -412,6 +450,53 @@ export default function CalendarPremium({ v }: { v: CalendarView }) {
       {v.sheets}
     </PremiumPage>
   )
+  // «حبر»: the same page in its own drawing (in-style.tsx), with the names a day's cell has above
+  const draw = import.meta.env.VITE_THEME_INK === 'on' ? useContext(InkDraw).calendar : undefined
+  if (import.meta.env.VITE_THEME_INK === 'on' && draw) {
+    const fastedOn = (d: CalDay) => myFasts.fasted.includes(keyOf(d.date)) || myFasts.made.includes(keyOf(d.date))
+    const its = (d: CalDay) => eventsOnDay(mine, ymdOfDate(d.date), offset)
+    return draw({
+      v,
+      monthName,
+      year,
+      range,
+      weekdays,
+      narrowDays,
+      narrow,
+      headRef,
+      step,
+      openDay: setOpen,
+      labelOf: (d, kind, single) =>
+        [
+          longDays[d.weekday],
+          fill(s.dayLabel, { hijri: hijriName(d.date), greg: gregorianText(d.date, lang, { day: 'numeric', month: 'long' }) }),
+          kind === 'recommended' ? f.legend.recommended : kind === 'not' ? f.legend.not : '',
+          single ? f.legend.single : '',
+          isWhite(d) ? occ.names.white_days : '',
+          its(d)
+            .map((e) => e.name)
+            .join(sep),
+          fastedOn(d) ? M.keyFasted : '',
+        ]
+          .filter(Boolean)
+          .join(sep),
+      mineOn: (d) => its(d).length > 0,
+      fastedOn,
+      hijriToday: hijriWritten(today, lang, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }, undefined, offset) ?? '',
+      gregorianToday: gregorianText(today, lang, { day: 'numeric', month: 'long', year: 'numeric' }),
+      tomorrow: tLine && { date: tomorrow, text: tLine.text, sighting: tLine.sighting ?? null, kind: tomorrowFast?.kind ?? null, label: `${tLine.text}${tLine.sighting ? `${sep}${tLine.sighting}` : ''}${sep}${f.opens}` },
+      next,
+      nextMine: nextMine.map(({ e, n }) => ({ e, at: new Date(n.day.y, n.day.m - 1, n.day.d, 12), days: n.days })),
+      editMine: (e) => setEditing({ event: e, date: today }),
+      remind: native ? { ex, open: () => setRemind(true) } : null,
+      mine,
+      fastedThisMonth,
+      openMine: () => setEventsOpen(true),
+      openFasts: () => setFastsOpen(true),
+      page,
+    })
+  }
+  return page
 }
 
 function DayCell({
@@ -485,7 +570,7 @@ function UpcomingRow({ u, offset }: { u: Upcoming; offset: number }) {
   const name = u.kind === 'white' ? occ.names.white_days : u.kind === 'ramadan' ? fill(RAMADAN[lang].yearTitle, { y: num(u.year, lang) }) : occ.names[u.key]
   const sub =
     u.kind === 'white'
-      ? fill(P.dayRange, { from: num(13, lang), to: num(15, lang), month: hijriWritten(new Date(u.from.getTime() + offset * DAY), lang, { month: 'long' }) ?? '' })
+      ? fill(P.dayRange, { from: num(13, lang), to: num(15, lang), month: hijriWritten(u.from, lang, { month: 'long' }, undefined, offset) ?? '' })
       : longDate(u.first)
   return (
     <div className="cp-row" data-testid={`cp-up-${u.kind}`} data-days={u.days}>

@@ -74,11 +74,29 @@
   position: absolute;
   inset: 0 0 -2.5rem;
   z-index: -1;
-  background:
-    linear-gradient(180deg, rgba(14, 28, 62, 0.05) 0%, rgba(14, 28, 62, 0.45) 30%, rgba(14, 28, 62, 0.8) 52%, rgba(14, 28, 62, 0.8) calc(100% - 2.5rem), rgba(14, 28, 62, 0.4)),
-    #16305f url('./art/rc_wave.jpg') center 20% / 170% auto no-repeat;
+  background: #16305f;
   -webkit-mask-image: linear-gradient(180deg, #000 calc(100% - 2.5rem), transparent);
   mask-image: linear-gradient(180deg, #000 calc(100% - 2.5rem), transparent);
+}
+/* the waves at the board's size, 170% of the card's width (the picture is 1500 × 750, so 85% high), from the card's top,
+ * their foot melting into the lapis: a head taller than the picture (a narrow phone, a long name, a large text) showed
+ * the picture's two edges as lines across the card */
+.rcp .rcp-cur-bg::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding-top: 85%;
+  background: url('./art/rc_wave.jpg') center top / 170% auto no-repeat;
+  -webkit-mask-image: linear-gradient(180deg, #000 76%, transparent);
+  mask-image: linear-gradient(180deg, #000 76%, transparent);
+}
+.rcp .rcp-cur-bg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(14, 28, 62, 0.05) 0%, rgba(14, 28, 62, 0.45) 30%, rgba(14, 28, 62, 0.8) 52%, rgba(14, 28, 62, 0.8) calc(100% - 2.5rem), rgba(14, 28, 62, 0.4));
 }
 .rcp .rcp-cur-in {
   position: relative;
@@ -108,7 +126,9 @@
   line-height: 1.45;
   color: #fbf0d2;
   text-shadow: 0 2px 10px rgba(10, 20, 50, 0.6);
-  overflow-wrap: anywhere;
+  /* as wide as the card's head, its words whole (longest-word.ts wholeWords) */
+  align-self: stretch;
+  overflow-wrap: normal;
 }
 .rcp .rcp-cur-w {
   margin: 0;
@@ -161,6 +181,8 @@
 .rcp .rcp-cur-dl .dl-card {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr));
+  /* (no column wider than the card: the phone's larger text) */
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr));
   gap: 8px;
   margin: 0;
   padding: 12px;
@@ -214,7 +236,8 @@
 .rcp .rcp-cur-dl .rd-primary,
 .rcp .rcp-cur-dl .rd-secondary {
   min-block-size: 44px;
-  padding: 0 14px;
+  /* room over and under a label of two lines: at the phone's largest text the marks of «كاملًا» lay on the edge */
+  padding: 10px 14px;
   border-radius: 22px;
   font-size: 0.875rem;
   font-weight: 700;
@@ -334,9 +357,18 @@
 
 /* ── 4 a reciter's row: photo, name, riwaya and «منزّلة N»; ▷; the star; the lapis check ── */
 .rcp .rcp-row {
-  /* the ▷, the star and the mark side by side, 44 each, so the name and «منزّلة N» keep the room */
-  gap: 2px;
+  /* the ▷, the star and the mark side by side, 44 each, so the name and «منزّلة N» keep the room; under the name, at the
+     row's end, where its longest word does not fit beside them (a narrow phone, the phone's larger text) */
+  flex-wrap: wrap;
+  gap: 0 2px;
   min-block-size: 68px;
+}
+.rcp .rcp-ctl {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin-inline-start: auto;
 }
 .rcp .rd-reciter + .rd-reciter {
   border-top: 1px solid var(--rcp-hair);
@@ -347,8 +379,16 @@
   background: rgba(233, 200, 119, 0.2);
 }
 .rcp .rcp-pick {
+  flex: 1 1 0;
+  min-inline-size: auto;
+  max-inline-size: 100%;
   gap: 8px;
   padding-block: 8px;
+}
+.rcp .rcp-pick .rcp-rt {
+  min-inline-size: auto;
+  max-inline-size: calc(100% - 52px);
+  overflow-wrap: break-word;
 }
 .rcp .rcp-rt {
   flex: 1;
@@ -359,6 +399,9 @@
   text-align: start;
 }
 .rcp .rd-reciter-name {
+  /* a name of one long word breaks inside its row, never past it (the row's text box is as wide as its longest word) */
+  word-break: break-word;
+  overflow-wrap: anywhere;
   font-size: 0.96875rem;
   font-weight: 700;
   line-height: 1.45;
@@ -393,6 +436,8 @@
 }
 .rcp .rcp-dl {
   flex-shrink: 0;
+  /* one piece on its line; in two only where it is wider than the whole of it (the phone's larger text) */
+  white-space: normal;
   display: inline-flex;
   align-items: center;
   gap: 3px;
@@ -429,6 +474,12 @@
   inline-size: 26px;
   block-size: 26px;
   border-radius: 50%;
+}
+/* the narrowest phones: no empty place kept for the mark of a row that is not chosen */
+@media (max-width: 339px) {
+  .rcp .rcp-ck:not(.is-on) {
+    display: none;
+  }
 }
 .rcp .rcp-ck.is-on {
   display: grid;
@@ -577,8 +628,9 @@
 /* ── 7 «التنزيل على الواي فاي فقط» ── */
 .rcp .rcp-wf {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: 10px;
+  gap: 4px 10px;
   margin-top: 12px;
   padding: 12px;
   border-radius: 16px;
@@ -590,6 +642,12 @@
   display: grid;
   color: #8a6420;
 }
+.rcp .rcp-wf .rcp-rt {
+  flex: 1 1 0;
+  min-inline-size: auto;
+  max-inline-size: calc(100% - 36px);
+  overflow-wrap: break-word;
+}
 .rcp .rcp-wf-t {
   font-size: 0.9375rem;
   font-weight: 700;
@@ -599,6 +657,7 @@
 .rcp .rcp-sw {
   position: relative;
   flex: none;
+  margin-inline-start: auto;
   inline-size: 56px;
   block-size: 44px;
   padding: 0;

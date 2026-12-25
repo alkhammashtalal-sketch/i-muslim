@@ -1,0 +1,157 @@
+/* The five pieces of illumination (relay/w1/topics/all-pages-1224.md §1; pages.py), their drawing alone: it comes with the
+ * pieces' own file, so nothing here places a word or takes room on a page; the room is written in geometry.ts and set by
+ * the page itself (ArtKit.tsx). Decoration: no touch reaches them, no reader names them, and in forced colours they go
+ * and the words stand alone. Physical sides throughout: the pictures are the same in both directions. The golds are the
+ * art's own (its rules' mean). */
+.ilm {
+  pointer-events: none;
+  -webkit-user-select: none;
+  user-select: none;
+}
+/* A picture on its way (picture.ts): its piece is not seen until it has come whole. */
+.ilm.is-coming {
+  visibility: hidden;
+}
+.ilm-divider {
+  display: block;
+  max-width: 100%;
+  margin: 0 auto;
+  object-fit: contain;
+}
+
+/* ── the headpiece ── */
+.ilm-head-art {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: auto;
+}
+
+/* ── the frame round a text ── */
+.ilm-frame-art {
+  --ilm-c: 96px;
+  --ilm-ch: 106px;
+  /* 22 of the picture's pixels, its two rules and what is between them */
+  --ilm-r: 7.05px;
+}
+.ilm-frame-art.is-small {
+  --ilm-c: 64px;
+  --ilm-ch: 71px;
+  --ilm-r: 4.7px;
+}
+.ilm-frame-art {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+.ilm-corner {
+  position: absolute;
+  width: var(--ilm-c);
+  height: var(--ilm-ch);
+}
+.ilm-corner.is-tr {
+  top: 0;
+  right: 0;
+}
+.ilm-corner.is-tl {
+  top: 0;
+  left: 0;
+  transform: scaleX(-1);
+}
+.ilm-corner.is-br {
+  bottom: 0;
+  right: 0;
+  transform: scaleY(-1);
+}
+.ilm-corner.is-bl {
+  bottom: 0;
+  left: 0;
+  transform: scale(-1, -1);
+}
+/* The corners' two rules carried from one to the next, 1 px under each corner. Each side is the art's own section, its 22
+ * pixels from the edge inward as the picture has them at the corner's end, so a rule meets its corner with no step. Four boxes
+ * of their own, each held to its side as the corners are: as four grounds of one box they were placed inside it, and in a frame
+ * of a broken height the lower one stood a point above its corners (the council of 24 Dec 2026, second list, item 12). The stops
+ * are lengths from the side's own edge, and the box a point deeper than the rule: as parts of a box of 9.4 device pixels, drawn as
+ * 9 here and as 10 there, the inner line moved by one. */
+.ilm-rule {
+  --u: calc(var(--ilm-r) / 100);
+  --h: rgba(82, 17, 0, 0.29) calc(2.3 * var(--u)), #cf956c calc(6.8 * var(--u)), #edc37e calc(11.4 * var(--u)), #debc69 calc(15.9 * var(--u)), #dfbe6b calc(20.5 * var(--u)), #f2c883 calc(25 * var(--u)), #d0966e calc(29.5 * var(--u)), rgba(77, 7, 1, 0.26) calc(34.1 * var(--u)), rgba(77, 7, 1, 0) calc(38.6 * var(--u)), rgba(136, 79, 55, 0) calc(70.5 * var(--u)), rgba(136, 79, 55, 0.63) calc(75 * var(--u)), #f8bc95 calc(79.5 * var(--u)), #f8c48e calc(84.1 * var(--u)), #ca9268 calc(88.6 * var(--u)), rgba(75, 4, 4, 0.34) calc(93.2 * var(--u)), rgba(75, 4, 4, 0) calc(97.7 * var(--u));
+  --v: rgba(137, 85, 42, 0.72) calc(2.3 * var(--u)), #d09d69 calc(6.8 * var(--u)), #bf9149 calc(11.4 * var(--u)), #c29543 calc(15.9 * var(--u)), #c69746 calc(20.5 * var(--u)), #d5a063 calc(25 * var(--u)), rgba(123, 60, 36, 0.66) calc(29.5 * var(--u)), rgba(123, 60, 36, 0) calc(34.1 * var(--u)), rgba(26, 1, 0, 0) calc(65.9 * var(--u)), rgba(26, 1, 0, 0.15) calc(70.5 * var(--u)), rgba(142, 105, 65, 0.96) calc(75 * var(--u)), #ca9c65 calc(79.5 * var(--u)), #cb9a63 calc(84.1 * var(--u)), rgba(107, 69, 23, 0.71) calc(88.6 * var(--u)), rgba(107, 69, 23, 0) calc(93.2 * var(--u));
+  position: absolute;
+}
+.ilm-rule.is-t,
+.ilm-rule.is-b {
+  right: calc(var(--ilm-c) - 1px);
+  left: calc(var(--ilm-c) - 1px);
+  height: calc(var(--ilm-r) + 1px);
+}
+.ilm-rule.is-r,
+.ilm-rule.is-l {
+  top: calc(var(--ilm-ch) - 1px);
+  bottom: calc(var(--ilm-ch) - 1px);
+  width: calc(var(--ilm-r) + 1px);
+}
+.ilm-rule.is-t {
+  top: 0;
+  background: linear-gradient(to bottom, var(--h));
+}
+.ilm-rule.is-b {
+  bottom: 0;
+  background: linear-gradient(to top, var(--h));
+}
+.ilm-rule.is-r {
+  right: 0;
+  background: linear-gradient(to left, var(--v));
+}
+.ilm-rule.is-l {
+  left: 0;
+  background: linear-gradient(to right, var(--v));
+}
+
+/* ── the ring ── */
+.ilm-ring-art {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* ── the star ── */
+.ilm-star-art,
+.ilm-star-mini {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.ilm-star-art {
+  fill: rgba(255, 253, 246, 0.6);
+  stroke: #b8913f;
+}
+.ilm-star-art.is-now {
+  fill: #1e3a6b;
+  stroke: #1e3a6b;
+}
+.ilm-star-mini path {
+  fill: #b8913f;
+}
+[data-light='night'] .ilm-star-art {
+  fill: rgba(255, 255, 255, 0.04);
+  stroke: #cdae72;
+}
+[data-light='night'] .ilm-star-art.is-now {
+  fill: #cdae72;
+}
+[data-light='night'] .ilm-star-mini path {
+  fill: #cdae72;
+}
+
+@media (forced-colors: active) {
+  .ilm {
+    display: none;
+  }
+}

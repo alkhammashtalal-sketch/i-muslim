@@ -75,7 +75,7 @@ const ar: MushafStrings = {
   showTools: 'أظهر أدوات المصحف',
   listen: 'استمع',
   pause: 'إيقاف مؤقت',
-  stopListen: 'إيقاف التلاوة',
+  stopListen: 'أوقف التلاوة',
   masahif: 'المصاحف',
   tajweed: 'التجويد',
   teaching: 'المعلّم',
@@ -117,7 +117,7 @@ const ar: MushafStrings = {
   paperNight: 'ليلي',
   fallback: 'تعذّر رسم هذه الصفحة بخطها، فهذا نص المجمع لآياتها.',
   loading: 'تُفتح الصفحة…',
-  hiddenWord: 'كلمة مخفية، المس لكشفها',
+  hiddenWord: 'كلمة مخفية، اضغط لكشفها',
 }
 
 const en: MushafStrings = {
@@ -316,14 +316,14 @@ export type MoreStrings = {
   translitSource: string
 }
 const moreAr: MoreStrings = {
-  levelWord: 'كلمة', levelLine: 'سطر', levelAyah: 'آية', hideBy: 'الكشف', showAll: 'أظهر الكل', done: 'انتهيت', reciteHint: 'سمّع من حفظك، والمس الكلمة لتكشفها',
+  levelWord: 'كلمة', levelLine: 'سطر', levelAyah: 'آية', hideBy: 'الكشف', showAll: 'أظهر الكل', done: 'انتهيت', reciteHint: 'سمّع من حفظك، واضغط الكلمة لتكشفها',
   howWas: 'كيف كان تسميعك؟', howNote: 'اختيارك يحدد موعد مراجعتها القادمة', again: 'أحتاج إعادتها', hard: 'بصعوبة', good: 'حفظتها', easy: 'بسهولة', nextOn: 'المراجعة {date}',
   fsrsNote: 'المواعيد بطريقة التكرار المتباعد، من مكتبة مفتوحة المصدر', plan: 'خطتي', planIntro: 'ما حفظته يعود إليك في وقته، قبل أن يُنسى.', dueToday: 'للمراجعة اليوم', upcoming: 'القادم',
   planEmpty: 'لا شيء في خطتك بعد. افتح صفحة، ثم «الحفظ».', planNote: 'خطتك على جهازك وحده. وموعد المراجعة يظهر هنا وفي أعلى المصحف، بلا إشعارات.', pageItem: 'صفحة {n}، {sura}',
   dueLine: 'حان موعد مراجعة صفحة {n}', review: 'راجِع', hideLine: 'أخفِ هذا السطر', remove: 'أزل من الخطة',
-  searchTitle: 'البحث في القرآن', byWord: 'الكلمة', byRoot: 'الجذر', searchHint: 'اكتب كلمة من القرآن', results: '{n} موضعًا', noResults: 'لا موضع لهذه الكلمة.',
+  searchTitle: 'البحث في القرآن', byWord: 'الكلمة', byRoot: 'الجذر', searchHint: 'اكتب كلمة من القرآن', results: 'المواضع: {n}', noResults: 'لا موضع لهذه الكلمة.',
   rootMissing: 'البحث بالجذر ينتظر بيانات الجذور من مصدرها، ولم تصل بعد.', textFrom: 'النص من ملف مجمع الملك فهد، رواية حفص',
-  offline: 'بلا إنترنت', download: 'نزّل ({size})', downloading: 'يُنزَّل… صفحة {n} من ٦٠٤', onDevice: 'على جهازك', deleteIt: 'احذف', deleteConfirm: 'تحذف {name} من جهازك؟ تبقى تقرؤها مع الإنترنت كما كانت.',
+  offline: 'بلا إنترنت', download: 'نزّل ({size})', downloading: 'يُنزَّل… صفحة {n} من ٦٠٤', onDevice: 'على جهازك', deleteIt: 'احذف', deleteConfirm: 'هل تحذف {name} من جهازك؟ تبقى تقرؤها مع الإنترنت كما كانت.',
   sizeNote: 'الحجم لخطوط صفحات الطبعة الـ٦٠٤ كما هي على خادم مصدرها. وكلمات الصفحات تُجدَّد كل ستة أيام مع الاتصال.',
   translit: 'النطق اللاتيني تحت الآية', translitSource: 'من مؤسسة القرآن، يُعرض كما جاء. والنص العربي فوقه دائمًا.',
 }

@@ -2,6 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import registry from '../../data/sources.json' with { type: 'json' }
+import FLAGS from '../release-flags.json' with { type: 'json' }
 import kaaba from './fixtures/answer-kaaba.json' with { type: 'json' }
 import { noTip } from './helpers/no-tip'
 import { TODAY } from '../src/v2/daily/strings-today'
@@ -79,11 +80,16 @@ async function compare(page: Page, board: string, ours: string) {
   await p2.close()
 }
 
-// The sources of the search by root's data the server here was built with: what vite.config.ts reads for __ROOTS_DATA__.
+// The sources of the search by root's data the server here was built with: what vite.config.ts reads for __ROOTS_DATA__
+// (web/public/roots, made from data/sources; both are outside git, so the gate's build has none).
 const ROOTS_FILE = path.resolve(import.meta.dirname, '../public/roots/roots.json')
 const ROOTS_FROM: string[] = fs.existsSync(ROOTS_FILE) ? ((JSON.parse(fs.readFileSync(ROOTS_FILE, 'utf8')) as { sources?: string[] }).sources ?? []) : []
+// The new calendar's library is credited where that calendar is (VITE_POLISH_CALENDAR; feb970481, B16): the switch of the
+// set the server here was started with (web/release-flags.json: off in the store's).
+const CALENDAR = FLAGS[process.env.RELEASE_FLAGS === 'premium' ? 'premium' : 'store'].VITE_POLISH_CALENDAR === 'on'
 const shownHere = (flag?: string) =>
-  flag === 'roots' ? ROOTS_FROM.includes('qul') : flag === 'roots-qac' ? ROOTS_FROM.includes('qac-0.4') : flag !== 'qf'
+  flag === 'calendar' ? CALENDAR : flag === 'roots' ? ROOTS_FROM.includes('qul') : flag === 'roots-qac' ? ROOTS_FROM.includes('qac-0.4') : flag !== 'qf'
+const HAVE_QUL_ROOTS = shownHere('roots')
 
 test.describe('the page', () => {
   test('ar, day: every registry source in its group, counts from the data, the last check from the Worker, the du\'a', async ({ page }) => {
@@ -197,7 +203,7 @@ test.describe('the sheets', () => {
   })
 
   test('QUL\'s roots (add-on 0072-add149 §2): the corpus\'s licence linked, and QUL\'s terms with the corpus\'s conditions, both', async ({ page }) => {
-    test.skip(!shownHere('roots'), 'the root search\'s data of this server is not QUL\'s')
+    test.skip(!HAVE_QUL_ROOTS, 'the root search\'s data of this server is not QUL\'s')
     await stubStatus(page)
     for (const lang of ['ar', 'en'] as const) {
       await page.goto(`/sources?lang=${lang}&theme=light`)

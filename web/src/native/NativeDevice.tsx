@@ -35,6 +35,7 @@ import { noteAlertTap, noteLaunch, reviewMoment } from './review'
 import { MeaningsStrip } from './MeaningsStrip'
 import { requestWidgetSync, syncWidgets } from './widget-data'
 import { watchTime } from './time-watch'
+import { adhanTap } from './android/adhan-tap'
 import { installAndroidBack } from './android/back'
 import { installAndroidMedia } from './android/media'
 import { setIconShortcuts } from './android/shortcuts'
@@ -145,6 +146,13 @@ export function NativeDevice({ lang, content, go, welcomeUp = false }: { lang: s
     return () => clearTimeout(t)
   }, [content])
 
+  // iPhone: the suras', the adhkar's and the pages' titles in the phone's own search (title-index.ts), after the start.
+  useEffect(() => {
+    if (platform() !== 'ios' || !isLang(lang)) return
+    const t = setTimeout(() => void import('./title-index').then((m) => m.indexTitles(lang)).catch(() => undefined), WARM_AFTER_MS)
+    return () => clearTimeout(t)
+  }, [lang])
+
   useEffect(() => {
     requestWidgetSync()
   }, [lang, content])
@@ -197,17 +205,24 @@ export function NativeDevice({ lang, content, go, welcomeUp = false }: { lang: s
     // An opened alert: no rating asked in the half hour after it (review.ts).
     const off = onAlertTap((path) => {
       noteAlertTap()
+      // As a link below: the open page's own query (the evening's adhkar, a lesson's step) does not follow the alert's.
+      if (path.includes('?')) history.replaceState(history.state, '', location.pathname + location.hash)
       go(path)
     })
     // A widget's link opens its page.
     const link = CapApp.addListener('appUrlOpen', ({ url }) => {
-      const path = widgetPath(url)
-      if (!path) return
+      const to = widgetPath(url)
+      if (!to) return
+      // Android: the adhan's own notification, its link carrying the prayer (android/adhan-tap.ts).
+      const tapped = isAndroid() ? adhanTap(to) : null
+      if (tapped) noteAlertTap()
+      const path = tapped ?? to
       // Android: a link is a whole address, so the open page's own query does not follow it (navigate keeps
       // location.search; reply 0067: the icon's shortcuts and NFC tags arrive while any page is open).
       // A widget's link carries its item's part and page (…?part=meaning&wp=3, add-on 0072-add247 §1.1; widget-links.ts):
       // the open page's own query goes, so the link's is the one the page reads.
-      if (isAndroid() || path.includes('?')) history.replaceState(history.state, '', location.pathname)
+      // Its #about stays for App.tsx goTo to leave: dropped here, «عن التطبيق» would stay over the page opened.
+      if (isAndroid() || path.includes('?')) history.replaceState(history.state, '', location.pathname + location.hash)
       // «اسأل» from the icon's menu (add-on 0072-add30 §3): the home page, its question box focused.
       if (path === ASK_PATH) {
         go('/')

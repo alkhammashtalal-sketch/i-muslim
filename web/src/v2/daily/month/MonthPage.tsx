@@ -2,18 +2,14 @@
 // scope-1.3.2 row 2.5), opened from the times screen. A civil month at a time, with the previous and next months; each
 // day's Gregorian and Hijri date (Umm al-Qura with the calendar's offset) and its six times from the times screen's own
 // engine and settings (month-model.ts); today's row marked. «شارك الجدول» draws the month as an image on the device
-// (month-image.ts) and hands it to the browser's share sheet, or saves it where there is none (on the web for now; see
-// MonthShareSheet). Nothing here needs the network.
+// (month-image.ts) and hands it to the system's share sheet, or saves it where there is none (MonthShareSheet.tsx).
+// Nothing here needs the network.
 import { lazy, Suspense, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import type { Lang } from '../../../../../shared/api'
-import { Sheet } from '../../../components/Sheet'
 import { ymdIn, type DayTimes } from '../../../daily/prayer'
 import { langMeta, useI18n } from '../../../i18n'
-import { isNative } from '../../../native/platform'
-import { shareImage } from '../../../native/share'
-import { toBlob } from '../../reading/share-image'
+import { InStyle } from '../../in-style'
 import { storeMark } from '../../reading/store-mark'
-import { useReadingStrings } from '../../reading/ui'
 import { fill, gregorianText, hijriWritten, timeOf } from '../format'
 import { useHijriOffset } from '../hijri-offset'
 import { IcPin } from '../icons'
@@ -24,7 +20,8 @@ import { Privacy, Screen } from '../Screen'
 import { loadPrayerChoices, prayerOptions, resolvePrayer } from '../store'
 import { TODAY } from '../strings-today'
 import { civilNoon, hijriSpan, monthRows, namesHijriMonth, shiftMonth, type MonthRow } from './month-model'
-import { drawMonthImage, type MonthImageInput } from './month-image'
+import type { MonthImageInput } from './month-image'
+import { MonthShareSheet } from './MonthShareSheet'
 import { MONTH } from './strings-month'
 import '../ramadan/ramadan.css'
 import './month.css'
@@ -33,6 +30,9 @@ const SIX = ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'] as const sati
 // B12 (relay/w1/topics/times-premium.md item 3): the premium table, in a build with VITE_POLISH_TIMES=on only; off, the
 // literal null, the branch is dead code and its chunk is not in the build. It draws this page's own rows and words.
 const MonthPremium = import.meta.env.VITE_POLISH_TIMES === 'on' ? lazy(() => import('../../polish/times/MonthPremium')) : null
+// «حبر» (relay/w1/topics/design-system-ink.md; times/ink/addendum.md 4): the same rows in the reader's other style, in a
+// build with VITE_THEME_INK=on beside it; off, null as above.
+const MonthInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_TIMES === 'on' ? lazy(() => import('../../../theme/times/MonthInk')) : null
 
 /** What the premium table (polish/times/MonthPremium.tsx) draws: this page's own rows, titles and handlers. */
 export type MonthView = {
@@ -128,28 +128,29 @@ export function MonthPage() {
       {image && <MonthShareSheet open={shareOpen} onClose={() => setShareOpen(false)} input={image} fileBase={`prayer-times-${y}-${String(m).padStart(2, '0')}`} />}
     </>
   )
-  if (MonthPremium)
-    return (
+  if (MonthPremium) {
+    const v: MonthView = {
+      rows,
+      hasPlace: !!place,
+      title,
+      hijriTitle,
+      placeLine,
+      shift,
+      setShift,
+      isToday,
+      hijriAt: (r) => hijriAt(r, offset),
+      tz,
+      openPlace: () => setPlaceSheet(true),
+      share: rows ? () => setShareOpen(true) : null,
+      sheets,
+    }
+    const ornate = (
       <Suspense fallback={null}>
-        <MonthPremium
-          v={{
-            rows,
-            hasPlace: !!place,
-            title,
-            hijriTitle,
-            placeLine,
-            shift,
-            setShift,
-            isToday,
-            hijriAt: (r) => hijriAt(r, offset),
-            tz,
-            openPlace: () => setPlaceSheet(true),
-            share: rows ? () => setShareOpen(true) : null,
-            sheets,
-          }}
-        />
+        <MonthPremium v={v} />
       </Suspense>
     )
+    return MonthInk ? <InStyle ink={<MonthInk v={v} />} ornate={ornate} /> : ornate
+  }
 
   return (
     <Screen title={M.title}>
@@ -234,71 +235,5 @@ export function MonthPage() {
 
       {sheets}
     </Screen>
-  )
-}
-
-/** The image, «شارك» and «احفظ» (the reading's own words), as the other share sheets. */
-function MonthShareSheet({ open, onClose, input, fileBase }: { open: boolean; onClose: () => void; input: MonthImageInput; fileBase: string }) {
-  const { t } = useI18n()
-  const r = useReadingStrings()
-  const [got, setGot] = useState<{ url: string; canvas: HTMLCanvasElement } | null>(null)
-  const key = JSON.stringify(input)
-  useEffect(() => {
-    if (!open) return
-    let alive = true
-    setGot(null)
-    void drawMonthImage(JSON.parse(key) as MonthImageInput).then((canvas) => alive && setGot({ url: canvas.toDataURL('image/png'), canvas }))
-    return () => {
-      alive = false
-    }
-  }, [open, key])
-  const fileName = `${fileBase}.png`
-  const text = `${input.title}\n${input.placeLine}`
-  const save = async () => {
-    if (!got) return
-    const blob = await toBlob(got.canvas)
-    const a = document.createElement('a')
-    a.href = URL.createObjectURL(blob)
-    a.download = fileName
-    document.body.appendChild(a)
-    a.click()
-    a.remove()
-  }
-  // The browser's share sheet with the image, else a download. Inside the iPhone and Android apps the same path as the
-  // ayah's card (native/share.ts: a cache file, then the system sheet, which offers «Save Image» on iPhone with the
-  // Photos purpose text that names this table, ios/App/App/*.lproj/InfoPlist.strings).
-  const share = async () => {
-    if (!got) return
-    try {
-      if (isNative()) return void (await shareImage(await toBlob(got.canvas), fileName, input.title, text))
-      const file = new File([await toBlob(got.canvas)], fileName, { type: 'image/png' })
-      const nav = navigator as Navigator & { canShare?: (d: { files: File[] }) => boolean }
-      if (nav.share && nav.canShare?.({ files: [file] })) return void (await nav.share({ files: [file], title: input.title, text }).catch(() => undefined))
-    } catch {
-      // handed over by download instead
-    }
-    await save()
-  }
-  return (
-    <Sheet open={open} onClose={onClose} title={input.title}>
-      {got ? (
-        <img className="rd-share-preview mt-preview" src={got.url} alt={input.title} data-testid="month-share-image" />
-      ) : (
-        <p className="small" role="status">
-          {t.readerLoading}
-        </p>
-      )}
-      <div className="rd-share-buttons">
-        <button type="button" className="rd-primary" onClick={share} disabled={!got} data-testid="month-share-go">
-          {r.shareImage}
-        </button>
-        {/* the app's web view cannot download a file; its system sheet saves the image */}
-        {!isNative() && (
-          <button type="button" className="rd-secondary" onClick={save} disabled={!got}>
-            {r.saveImage}
-          </button>
-        )}
-      </div>
-    </Sheet>
   )
 }

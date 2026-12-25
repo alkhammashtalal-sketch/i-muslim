@@ -220,12 +220,10 @@
   transform: scaleX(-1);
 }
 
-/* A line of the Quran's own text, cut (never typed), one line with an ellipsis. */
+/* The Quran's own text, cut (never typed) only where the Mushaf lets a reader stop (meta.ts firstWords): shown whole, on as
+ * many lines as it takes, since a line's end is no such place (the council of 24 Dec, item 9). */
 .rd-first {
   display: block;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
 }
 .rd-first > span,
 .rd-ayah-text {
@@ -1120,7 +1118,7 @@ dialog.sheet .text-link {
   font-weight: 600;
   margin: 12px 0 4px;
 }
-.rd-qf p[dir='rtl'] {
-  font-family: 'Amiri', var(--font-ar, serif);
+.rd-qf p[lang='ar'] {
+  font-family: var(--font-text);
   text-align: right;
 }

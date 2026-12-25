@@ -5,6 +5,7 @@ import type { Lang } from '../../../shared/api'
 import { useI18n } from '../i18n'
 import { navigate } from '../quran/route'
 import { Screen } from '../v2/daily/Screen'
+import { InStyle } from '../v2/in-style'
 import { LESSONS, lessonOfPath, loadLesson } from './registry'
 import { LESSON_CARD } from './strings'
 
@@ -12,6 +13,9 @@ import { LESSON_CARD } from './strings'
 // only: the premium frame around the same lesson page (polish/lessons/LessonsPremium.tsx). The flag is read here, where
 // it is written, so off it is the literal false and the frame's chunk is not in the build.
 const Premium = import.meta.env.VITE_POLISH_LESSONS === 'on' ? lazy(() => import('../v2/polish/lessons/LessonsPremium')) : null
+// And in «حبر» (all-pages-1224.md), the one page of the prayer's, the wudu's and the Hajj's lessons, where the style is its
+// own; the tajweed book's page is still the ornate one in both.
+const LessonInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_LESSONS === 'on' ? lazy(() => import('../theme/lessons/LessonsInk')) : null
 
 const cache = new Map<string, LazyExoticComponent<ComponentType<{ lang: Lang }>>>()
 function pageOf(id: string) {
@@ -47,16 +51,33 @@ export function LessonScreen() {
     if (!Page) navigate('/', { replace: true })
   }, [Page])
   if (!meta || !Page) return null
-  if (import.meta.env.VITE_POLISH_LESSONS === 'on' && Premium)
-    return (
+  if (import.meta.env.VITE_POLISH_LESSONS === 'on' && Premium) {
+    const title = meta.title[lang] ?? meta.title.en
+    const page = (
       <Suspense fallback={<p className="lsn-wait">{LESSON_CARD[lang].loading}</p>}>
-        <Premium id={meta.id} title={meta.title[lang] ?? meta.title.en}>
-          <Suspense fallback={<p className="lsn-wait">{LESSON_CARD[lang].loading}</p>}>
-            <Page key={meta.id} lang={lang} />
-          </Suspense>
+        <Page key={meta.id} lang={lang} />
+      </Suspense>
+    )
+    const ornate = (
+      <Suspense fallback={<p className="lsn-wait">{LESSON_CARD[lang].loading}</p>}>
+        <Premium id={meta.id} title={title}>
+          {page}
         </Premium>
       </Suspense>
     )
+    return LessonInk && meta.id !== 'tajweed' ? (
+      <InStyle
+        ink={
+          <LessonInk id={meta.id} title={title}>
+            {page}
+          </LessonInk>
+        }
+        ornate={ornate}
+      />
+    ) : (
+      ornate
+    )
+  }
   return (
     <Screen title={meta.title[lang] ?? meta.title.en}>
       <Suspense fallback={<p className="lsn-wait">{LESSON_CARD[lang].loading}</p>}>

@@ -19,7 +19,7 @@
 // the reader will not see, and «ذكّرني قبلها» (the app only: qibla-reminder.ts in the one budget of 64). Without a place:
 // the dial faint (28%) under a glass card «حدّد مكانك لنحسب القبلة», «استخدم موقعي» gold and «ابحث عن مدينة» outlined,
 // and the sheet with the Sun's row in Makkah's time only.
-import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react'
+import { useContext, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactElement, type ReactNode } from 'react'
 import type { Lang } from '../../../../../shared/api'
 import { declination, qiblaBearing, turnBy, weakCalibration } from '../../../daily/qibla'
 import { locate } from '../../../daily/location'
@@ -37,14 +37,17 @@ import { IconChevronBack } from '../../../components/Icons'
 import { useDaySky } from '../../daily/day-clock'
 import { TimeLayer } from '../../daily/names/time-layers-lazy'
 import { lightOf } from '../../home/wcard/wcard-model'
+import { InkDraw } from '../../in-style'
+import { useWholeWords } from '../../whole-words'
 import { PE_FRAMES } from '../empty/PremiumPage'
 import { markBack, pressTap, slideFrom, takeWay } from '../empty/motion-empty'
 import { loadQiblaRemind, saveQiblaRemind, useQiblaRemind } from './qibla-remind-prefs'
 import { declinationTile, kaabaKm, MAKKAH_TZ, sunOverKaaba, sunSeen, toMinute } from './qibla-sun'
 import { QIBLA_PREMIUM_TEXT } from './strings-qibla-premium'
-import { useQiblaSensor } from './use-qibla-sensor'
+import { useQiblaSensor, type Sensor } from './use-qibla-sensor'
 import { QP_FRAMES, QP_WHOLE } from './frames'
 import night from './art/qibla_night.jpg'
+import { countSepOf } from '../../../i18n/digits'
 import '../../motion/motion.css'
 import '../empty/premium-empty.css'
 import './qibla-premium.css'
@@ -119,6 +122,37 @@ function momentText(at: number, lang: Lang, tz: string) {
   return { date: gregorianText(d, lang, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }, tz), time: timeOf(d, lang, tz) }
 }
 
+/** What this page shows and does, for another drawing of it («حبر», theme/qibla/QiblaInk.tsx): the approved dial itself in its
+ *  state now, the sensor's state, the words this page picks for it, the Sun's moments and the place's sheet. The sensor, its
+ *  permission, the calibration and the light tap stay here. */
+export type QiblaPage = {
+  /** The place's name; null before one is chosen. */
+  place: string | null
+  /** Read from the phone's own location. */
+  auto: boolean
+  openPlace: () => void
+  setPlace: (p: Parameters<ReturnType<typeof usePlace>[1]>[0]) => void
+  /** The dial (faint without a place, as its parent draws it). */
+  dial: ReactNode
+  sensor: Sensor
+  start: () => void
+  aligned: boolean
+  advice: string | null
+  /** What a screen reader hears: the advice held for a second. */
+  heard: string | null
+  headingNow: string
+  weak: boolean
+  noSensor: string
+  distance: string | null
+  declination: string
+  moments: { at: number; date: string; time: string; unseen: boolean }[]
+  /** «ذكّرني قبلها»: in the phone's app alone. */
+  remind: boolean
+  replan: (on: boolean) => Promise<string>
+  /** The page as it stands here, for its sheet: the same one, whichever drawing is up. */
+  page: ReactElement
+}
+
 export default function QiblaPremium() {
   const { lang } = useI18n()
   const s = TODAY[lang]
@@ -165,6 +199,7 @@ export default function QiblaPremium() {
   // The page: its way in, a press's light tap, and its framed texts centred by their ink (as PremiumPage.tsx).
   const root = useRef<HTMLDivElement>(null)
   const [from] = useState(() => slideFrom(takeWay(), rtl))
+  useWholeWords(root)
   useEffect(() => {
     const el = root.current
     if (!el) return
@@ -179,7 +214,7 @@ export default function QiblaPremium() {
     }
   }, [])
 
-  return (
+  const page = (
     <div
       ref={root}
       className={`dt-screen pe pe-enter qp${aligned ? ' is-ok' : ''}${place ? '' : ' is-noplace'}`}
@@ -317,6 +352,31 @@ export default function QiblaPremium() {
       />
     </div>
   )
+  // «حبر»: the same page in its own drawing (in-style.tsx)
+  const draw = import.meta.env.VITE_THEME_INK === 'on' ? useContext(InkDraw).qibla : undefined
+  if (import.meta.env.VITE_THEME_INK === 'on' && draw)
+    return draw({
+      place: place && (placeName ?? s.placeTitle),
+      auto: place?.source === 'gps',
+      openPlace: () => setSheet(true),
+      setPlace,
+      dial: OCTOBER ? <Compass bearing={bearing ?? 0} heading={heading ?? 0} aligned={aligned} /> : <QiblaDial bearing={bearing} heading={heading ?? 0} live={sensor === 'on' && heading != null} aligned={aligned} />,
+      sensor,
+      start: () => void start(),
+      aligned,
+      advice,
+      heard,
+      headingNow: fill(s.headingNow, { d: num(Math.round(heading ?? 0) % 360, lang) }),
+      weak: weakCalibration(accuracy),
+      noSensor: fill(s.noSensor, { d: deg }),
+      distance: km == null ? null : kmText(km, lang),
+      declination: decText,
+      moments: moments.map((m) => ({ at: m.at, ...momentText(m.at, lang, tz), unseen: !!place && !sunSeen(place, m.at) })),
+      remind: remindersHere(),
+      replan: (on) => replan(lang, on),
+      page,
+    })
+  return page
 }
 
 /** «حدّد مكانك لنحسب القبلة»: the dial faint behind a glass card, the location on this tap, or the place sheet's search. */
@@ -378,7 +438,7 @@ function SunRow({ lang, moments, tz, place }: { lang: Lang; moments: ReturnType<
   }
   const when = (i: number) => {
     const t = momentText(moments[i].at, lang, tz)
-    return `${t.date} · ${t.time}${place ? '' : ` ${P.makkahTime}`}`
+    return `${t.date}${countSepOf(lang)}${t.time}${place ? '' : ` ${P.makkahTime}`}`
   }
   const unseen = (i: number) =>
     !!place && !sunSeen(place, moments[i].at) ? (

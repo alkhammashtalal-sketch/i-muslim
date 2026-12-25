@@ -746,6 +746,14 @@
  "web/src/native/share-text.ts#PLAY_STORE_NAME": {
   "": "Play Store"
  },
+ "web/src/quran/read/strings.ts#READ": {
+  "fromAyah": "Lati aaya {n}",
+  "repeatAyat": "Tun awọn aaya ka",
+  "downloadSura": "Gba suura naa silẹ",
+  "downloadSub": "Lati gbọ laisi intanẹẹti",
+  "fromStart": "Lati ibẹrẹ suura naa",
+  "about": "Nipa itẹjade yii ati kika naa"
+ },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "Tẹti si i",
   "listenAyah": "Tẹti si aaya naa",
@@ -1140,6 +1148,7 @@
   "dayLabel": "{hijri}, {greg}",
   "fastingLegend": "Awọn ọjọ ti a ṣe ni ẹni ire lati gba awẹ",
   "courtLine": "Ni ibamu pẹlu kalẹnda Umm al-Qura; fun Ramadan ati Ọdun mejeeji, ikede Ile-ẹjọ Giga julọ ni o ṣe pataki.",
+  "countryLine": "Ni ibamu pẹlu kalẹnda Umm al-Qura; fun Ramadan ati Ọdun mejeeji, ikede orilẹ-ede rẹ ni o ṣe pataki.",
   "adjustDate": "Ṣatunṣe ọjọ ±",
   "offsetTitle": "Ṣatunṣe ọjọ Hijrah",
   "offsetNow": "Atunṣe yin: ọjọ {n}",
@@ -1648,7 +1657,7 @@
   "askThis": "Ẹ beere: {q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "Ẹ pín ìmọ̀",
+  "make": "Pín gẹ́gẹ́ bí káàdì",
   "sheetTitle": "Ẹ pín ìmọ̀",
   "sheetSub": "Ẹ tàn án kálẹ̀",
   "sections": "Awọn abala",
@@ -1970,9 +1979,11 @@
   "untilRamadan": "Ramadan yoo bẹrẹ lẹyin {d}",
   "firstDay": "Ọjọ akọkọ rẹ: {date}",
   "dayOf": "Ọjọ {n} ninu Ramadan",
+  "nightOf": "Oru {n} ninu Ramadan",
   "leftIftar": "Akoko to ku titi di isinu",
   "leftFajr": "Akoko to ku titi di adhan Subhi",
   "fastToday": "Gigun awẹ oni: {d}",
+  "fastTomorrow": "Gigun awẹ ọla: {d}",
   "tableTitle": "Awọn akoko oṣu naa",
   "colDay": "Ọjọ",
   "colDate": "Ọjọ",
@@ -1982,6 +1993,8 @@
   "tableNote": "Awọn akoko naa jẹ iṣiro ohun elo naa funra rẹ fun ibi ti ẹ wa, pẹlu ọna ti a ṣeto loju iboju awọn akoko irun.",
   "aboutSuhoor": "Nipa opin saari",
   "arabicOnly": "Fatwa naa ni ede Larubawa, gẹgẹ bi o ṣe wa lori oju opo Sheikh naa.",
+  "fatwaRest": "Iyoku fatwa naa",
+  "sendTable": "Fi atẹ akoko Ramadan ranṣẹ",
   "lockStart": "Fi kika iṣẹju to ku han lori Iboju Titiipa",
   "lockEnd": "Da kika naa duro",
   "lockOn": "Kika naa wa lori Iboju Titiipa nisinsinyi.",
@@ -3734,7 +3747,8 @@
   "alarmTitle": "Saari",
   "alarmSub": "Adhan Fajr ni {time}",
   "notifBody": "Adhan Fajr wa ni {time}, ni {d}.",
-  "snooze": "Sun siwaju"
+  "snooze": "Sun siwaju",
+  "doubt": "Bi a ba ti kede Ọdun, ẹ ma gba awẹ loni. Bi bẹẹ kọ, ẹ pari ọgbọn ọjọ."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "Ó ti ṣetán láti ìgbà àkọ́kọ́ tí o ṣí i",
@@ -3838,8 +3852,8 @@
  "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
   "now": "Nísinsìnyí",
   "times": "Àwọn ìrántí àsìkò ọjọ́",
-  "tabMawaqif": "Àwọn ìrántí àwọn àsìkò",
-  "tabDuas": "Àwọn ìrántí àti àdúrà",
+  "tabMawaqif": "Awọn iranti",
+  "tabDuas": "Àwọn àdúrà",
   "groupDay": "Ọjọ́ rẹ",
   "groupSky": "Ìrìn-àjò àti ojú ọ̀run",
   "groupFasting": "Ààwẹ̀",
@@ -3870,6 +3884,35 @@
   "allLooks": "Gbogbo àwọn àwòrán",
   "buildSub": "Yan apá kọ̀ọ̀kan fúnra rẹ",
   "preview": "Àgbéyẹ̀wò"
+ },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "Ara apẹrẹ",
+  "newBadge": "Tuntun",
+  "ornate": "Olọ́ṣọ̀ọ́",
+  "ornateSub": "Àwọn férémù wúrà àti àwòrán",
+  "ink": "Táǹdàǹ",
+  "inkSub": "Ìdákẹ́jẹ́, kíkọ ló ṣe pàtàkì",
+  "appearanceTitle": "Ìrísí",
+  "auto": "Láìfọwọ́yí pẹ̀lú Subhi àti Magrib",
+  "autoSub": "Ọ̀sán láti Subhi, òru láti Magrib",
+  "system": "Gẹ́gẹ́ bí ètò fóònù",
+  "day": "Ọ̀sán nígbà gbogbo",
+  "night": "Òru nígbà gbogbo",
+  "note": "Kì í yí padà nígbà tí o ń kà; ó ń yí padà nígbà tí o bá ṣí áàpù tàbí lọ sí ojú-ìwé mìíràn.",
+  "credit": "Ara Táǹdàǹ ń lo Markazi Text fún àkọlé àti ọ̀rọ̀ kíkà, lábẹ́ SIL Open Font License.",
+  "licence": "Ọ̀rọ̀ ìwé-àṣẹ",
+  "searchStyle": "ara, àkòrí, àwòṣe, ìrísí",
+  "searchAppearance": "ìrísí, òkùnkùn, ìmọ́lẹ̀, òru, ọ̀sán",
+  "tapDone": "Tẹ “{done}” lẹ́yìn tí o bá sọ ọ́."
+ },
+ "web/src/v2/occasions-art/strings.ts#OCC_ART": {
+  "look": "Irisi awọn ọjọ pataki",
+  "lookHint": "Ni Ramadan ati ni ọdun Eid mejeeji, a maa fi atupa tabi irawọ ti a so rọ ṣe oju-iwe ile ati oju-iwe Ramadan lọṣọ, lẹhinna wọn a pada si bi wọn ti ri.",
+  "nextLine": "Irun to kan: {p}, {when}",
+  "suhoorIftar": "Saari àti ìṣínu",
+  "allTimes": "Gbogbo àkókò",
+  "greetMeaning": "Ki Allahu gba a lọwọ wa ati lọwọ yin",
+  "eidGuidance": "Itọsọna rẹ ﷺ ni ọjọ Ọdun"
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Àwọn ìbéèrè rẹ àìpẹ́",

@@ -1,0 +1,22 @@
+/* The kit's frame (ج) where the page's own style sheet cannot reach it: inside a lesson, whose sheet gives every element
+ * under its root back to the browser (lessons/<id>/lesson.css, `all: revert`). LessonsInk.tsx draws the frame in a shadow root
+ * with this sheet: the ornament's own rules, and the frame's room as kit.css has it. The words stay in the lesson. */
+@import '../../v2/ornament/ornament.css';
+
+.ik-frame {
+  position: relative;
+}
+.ik-frame-in {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-sizing: border-box;
+  min-height: 220px;
+  padding: 38px 22px 32px;
+  text-align: center;
+}
+.ik-frame.is-small .ik-frame-in {
+  min-height: 150px;
+  padding: 30px 20px 26px;
+}

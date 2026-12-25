@@ -148,7 +148,16 @@ for (const s of STEPS)
     await expect(off).toContainText('مع أساس السماء')
     expect(Number(await off.locator('.bd-opt-pic').evaluate((e) => getComputedStyle(e).opacity))).toBeCloseTo(0.45, 2)
     expect((await stored(page)).draft.d[s.step]).toBe(s.pick)
-    await page.locator(`[data-testid=builder-opt-${s.pick}] [data-thumb=ready]`).waitFor({ timeout: 20_000 })
+    await page
+      .locator(`[data-testid=builder-opt-${s.pick}] [data-thumb=ready]`)
+      .waitFor({ timeout: 20_000 })
+      .catch(async (e: Error) => {
+        const at = await page.evaluate(() => ({
+          options: [...document.querySelectorAll<HTMLElement>('[data-testid^=builder-opt-]')].map((o) => `${o.dataset.testid} ${o.querySelector('[data-thumb]')?.getAttribute('data-thumb')} at ${Math.round(o.getBoundingClientRect().left)}`),
+          drawing: [...document.querySelectorAll('.bd-factory .mh-page')].map((p) => p.className),
+        }))
+        throw new Error(`${e.message}\n${JSON.stringify(at, null, 1)}`)
+      })
     await shot(page, `4-${s.step}-ar`)
   })
 
@@ -163,7 +172,7 @@ test('the base change: compatible choices kept, the others replaced, one line na
   // an option of the sky on paper: the confirm sheet
   await page.locator('[data-testid=builder-opt-tiles-squircle]').click()
   const sheet = page.locator('[data-testid=builder-confirm]')
-  await expect(sheet).toContainText('يحتاج أساس السماء. نغيّر الأساس؟')
+  await expect(sheet).toContainText('يحتاج أساس السماء. هل نغيّر الأساس؟')
   await shot(page, '5-confirm-ar')
   // «إلغاء» changes nothing
   await page.locator('[data-testid=builder-confirm-no]').click()
@@ -214,7 +223,7 @@ async function finish(page: Page) {
   await expect(page.locator('[data-testid=builder]')).toHaveAttribute('data-step', 'ready')
 }
 
-test('«صفحتك جاهزة»: chips, «عدّل جزء» jumps, «اعتمد تصميمي» makes «تصميمي» the look, after a reload and a language change', async ({ page }) => {
+test('«صفحتك جاهزة»: chips, «عدّل جزءًا» jumps, «اعتمد تصميمي» makes «تصميمي» the look, after a reload and a language change', async ({ page }) => {
   await open(page)
   await finish(page)
   await expect(page.locator('[data-testid=builder-chips]')).toContainText('الجدول البسيط')
@@ -290,21 +299,34 @@ test('memory stays flat across 50 option changes', async ({ page }) => {
   }
   // («الجدول المذهّب», next-lattice, removed with «المخطوطة المذهّبة ٢» on 16 December: the paper's two tables)
   const opts = ['next-simple', 'next-glyphs']
-  // a warm-up round, so every chunk the changes use is in
-  for (const o of opts) await page.locator(`[data-testid=builder-opt-${o}]`).click()
-  await page.clock.runFor(2000)
-  const before = await heap()
-  for (let i = 0; i < 50; i++) {
-    await page.locator(`[data-testid=builder-opt-${opts[i % opts.length]}]`).click()
-    await page.clock.runFor(250)
+  const fifty = async () => {
+    for (let i = 0; i < 50; i++) {
+      await page.locator(`[data-testid=builder-opt-${opts[i % opts.length]}]`).click()
+      await page.clock.runFor(250)
+    }
+    await page.clock.runFor(2000)
   }
-  await page.clock.runFor(2000)
+  // a warm-up round, so every chunk the changes use is in, and with them what the app reads after its first screen
+  // (branch boot-1225: read on the page's own timers, which wait for this clock, then over the network, which does not)
+  for (const o of opts) await page.locator(`[data-testid=builder-opt-${o}]`).click()
+  for (let i = 0; i < 3; i++) {
+    await page.clock.runFor(2000)
+    await page.waitForLoadState('networkidle')
+  }
+  const before = await heap()
+  await fifty()
   const after = await heap()
+  // what grows once is a cache filled; what leaks grows again with every fifty
+  await fifty()
+  const later = await heap()
   const growth = (after - before) / before
-  const line = `memory across 50 option changes: before ${(before / 1048576).toFixed(2)} MB, after ${(after / 1048576).toFixed(2)} MB, growth ${(growth * 100).toFixed(1)} %`
+  const again = (later - after) / after
+  const mb = (n: number) => (n / 1048576).toFixed(2)
+  const line = `memory across 50 option changes: before ${mb(before)} MB, after ${mb(after)} MB, growth ${(growth * 100).toFixed(1)} %; a second fifty: ${mb(later)} MB, ${(again * 100).toFixed(1)} %`
   console.log(line)
   if (process.env.MEM_OUT) fs.writeFileSync(process.env.MEM_OUT, line + '\n')
-  expect(growth).toBeLessThan(0.1)
+  expect(growth, line).toBeLessThan(0.1)
+  expect(again, line).toBeLessThan(0.05)
 })
 
 // ---- text in its frame, 32 languages × 375 and 430, every builder screen
@@ -380,7 +402,7 @@ test('text in its frame: 32 languages at 375 and 430 on every builder screen', a
   fs.mkdirSync(path.dirname(TIF_OUT), { recursive: true })
   fs.writeFileSync(
     TIF_OUT,
-    `# Text in its frame, stage D («صمّم صفحتك», add-on 0072-add256 §6)\n\nweb/e2e/builder-0072-add256.spec.ts, the mobile project, on the app's build. Every builder screen (the entry card, the seven steps, the base-change sheet, «صفحتك جاهزة», the «عدّل جزء» list): every text box inside its frame and the screen, none clipped.\n\n| language | width | result |\n| --- | --- | --- |\n${rows.join('\n')}\n\n${fails ? `${fails} failing` : 'All pass'} (${rows.length} runs).\n`,
+    `# Text in its frame, stage D («صمّم صفحتك», add-on 0072-add256 §6)\n\nweb/e2e/builder-0072-add256.spec.ts, the mobile project, on the app's build. Every builder screen (the entry card, the seven steps, the base-change sheet, «صفحتك جاهزة», the «عدّل جزءًا» list): every text box inside its frame and the screen, none clipped.\n\n| language | width | result |\n| --- | --- | --- |\n${rows.join('\n')}\n\n${fails ? `${fails} failing` : 'All pass'} (${rows.length} runs).\n`,
   )
   expect(fails).toBe(0)
 })

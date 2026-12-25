@@ -1,11 +1,13 @@
 // What the daily screens keep on the device (localStorage, wrapped: private modes may refuse it). Nothing is sent.
 import { API_BASE, api } from '../../api/base'
-import { savedPlace, type Place } from '../../daily/location'
+import { deviceZone, PLACE_EVENT, savedPlace, type Place } from '../../daily/location'
+import { setHijriCalendar } from '../../daily/hijri'
 import { autoRule, type Adjust } from '../../daily/method-auto'
 import { METHODS, type AsrSchool, type Method } from '../../daily/prayer'
 import { deviceStorage } from '../../storage/device'
 import { afterMs } from '../../anylang/timeout'
-import { parseOccasionConfig, type OccasionConfig } from '../../occasions/engine'
+import { eidDays, parseOccasionConfig, type OccasionConfig } from '../../occasions/engine'
+import { calendarOf, dayNumber, monthAbout, parseMonths, shiftsOf } from '../../../../shared/hijri-months'
 
 const get = <T,>(key: string, fallback: T): T => {
   try {
@@ -145,13 +147,34 @@ export const lastGlobalOffset = () => Math.max(-2, Math.min(2, Math.trunc(get<nu
  *  keep the fresher of the page's value and their own background read (fake-clock F2: never a stale offset over a newer
  *  one); the occasions stand when the server cannot be reached. */
 export const SERVER_HIJRI_KEY = 'muslim.hijri.server.v1'
-/** What the server's /api/config/hijri gave last: the offset, the occasions' part, and when (null: never read well). */
-export type ServerHijri = { offset: number; occasions: OccasionConfig; at: number | null }
+/** What the server's /api/config/hijri gave last: the offset, the occasions' part, and when (null: never read well).
+ *  `months`: a shift for each month it names (shared/hijri-months.ts); null: a file of before them, whose one `offset` is
+ *  for its month alone, `of` (the month it was first seen about). */
+export type ServerHijri = { offset: number; occasions: OccasionConfig; at: number | null; months?: Record<string, number> | null; of?: number | null }
 export function lastServerHijri(): ServerHijri {
-  const x = get<{ at?: unknown; occasions?: unknown } | null>(SERVER_HIJRI_KEY, null)
+  const x = get<{ at?: unknown; occasions?: unknown; months?: unknown; of?: unknown } | null>(SERVER_HIJRI_KEY, null)
   const at = typeof x?.at === 'number' && Number.isFinite(x.at) ? x.at : null
-  return { offset: lastGlobalOffset(), occasions: parseOccasionConfig(x?.occasions), at }
+  return { offset: lastGlobalOffset(), occasions: parseOccasionConfig(x?.occasions), at, months: parseMonths(x?.months), of: typeof x?.of === 'number' ? x.of : null }
 }
+const today = (t = Date.now()) => {
+  const d = new Date(t)
+  return dayNumber({ y: d.getFullYear(), m: d.getMonth() + 1, d: d.getDate() })
+}
+/** The months as announced, and the Eids announced to this person, into the calendar every Hijri date goes by
+ *  (daily/hijri.ts): from the kept file as the app starts, again with each good read and each change of the place. */
+function applyCalendar(s: ServerHijri) {
+  if (get(SERVER_HIJRI_KEY, null) === null && get(GLOBAL_OFFSET_KEY, null) === null) return void setHijriCalendar(undefined)
+  const of = s.offset ? (s.of ?? monthAbout(null, today(s.at ?? undefined))) : null
+  const shifts = s.months ? shiftsOf(s.months) : new Map(of === null ? [] : [[of, s.offset] as const])
+  setHijriCalendar(calendarOf(shifts, eidDays(s.occasions, [savedPlace()?.timeZone, deviceZone()])))
+}
+export const refreshHijriCalendar = () => applyCalendar(lastServerHijri())
+refreshHijriCalendar()
+if (typeof window !== 'undefined') window.addEventListener?.(PLACE_EVENT, refreshHijriCalendar)
+/** Told of each good read of the server's file as it arrives, whoever asked for it (occasions/occasion-store.ts and
+ *  eid-store.ts: an Eid called off, or moved to another day, leaves the screen and the reminders at once). */
+const onServerHijri = new Set<(s: ServerHijri) => void>()
+export const whenServerHijri = (f: (s: ServerHijri) => void) => void onServerHijri.add(f)
 /** The app came back to the foreground (NativeDevice.tsx): the next plan reads the server's offset again. */
 export const forgetGlobalOffset = () => {
   globalOffset = null
@@ -163,21 +186,34 @@ export function loadServerHijri(): Promise<ServerHijri> {
   const read = fetch(hijriHref(), { signal: afterMs(GLOBAL_OFFSET_TIMEOUT_MS) })
     .then(async (r) => {
       if (!r.ok) throw new Error(String(r.status))
-      // with no network the app's offline layer answers (native/offline.ts), status 200, and says when it was read
-      const from = r.headers?.get('x-read-at') ?? null
-      return { j: (await r.json()) as { offset?: unknown; occasions?: unknown }, from: from === null ? null : Number(from) || 0 }
+      // with no network the app's offline layer answers (native/offline.ts), status 200, and says when it was read (0: the
+      // app's own copy): never a fresh word of the server
+      const from = r.headers?.get?.('x-read-at') ?? null
+      return { j: (await r.json()) as { offset?: unknown; occasions?: unknown; months?: unknown } | null, from: from === null ? null : Number(from) || 0 }
     })
     .then(({ j, from }): ServerHijri => {
-      const n = Number(j?.offset)
-      if (!Number.isInteger(n)) return lastServerHijri()
       const last = lastServerHijri()
+      // «{"offset": n}» with n whole: −2 to 2. A file whose offset is missing or spoilt leaves the offset as it was, and its
+      // `occasions` still stand: an Eid called off, or a switch turned off, always arrives (the review of 24 December)
+      const o = j?.offset
+      const good = (typeof o === 'number' || (typeof o === 'string' && !!o.trim())) && Number.isInteger(Number(o))
+      const said = !!j?.occasions && typeof j.occasions === 'object' && !Array.isArray(j.occasions)
+      if (!good && !said) return last
+      // what the phone kept is taken only where it is the later word (a slow answer that came after the page had given up),
+      // and with the time it came
       if (from !== null && last.at !== null && from < last.at) return last
-      const v = Math.max(-2, Math.min(2, n))
-      const occasions = parseOccasionConfig(j?.occasions)
+      const v = good ? Math.max(-2, Math.min(2, Number(o))) : last.offset
+      const occasions = parseOccasionConfig(j!.occasions)
       const at = from === null ? Date.now() : from || null
-      set(GLOBAL_OFFSET_KEY, v)
-      set(SERVER_HIJRI_KEY, { at, occasions })
-      return { offset: v, occasions, at }
+      const months = parseMonths(j!.months)
+      // the older number is for its own month alone: the one it was first seen about
+      const of = months || !v ? null : v === last.offset && last.of != null ? last.of : monthAbout(null, today(at ?? undefined))
+      if (good) set(GLOBAL_OFFSET_KEY, v)
+      set(SERVER_HIJRI_KEY, { at, occasions, ...(months ? { months } : {}), ...(of === null ? {} : { of }) })
+      const s: ServerHijri = { offset: v, occasions, at, months, of }
+      applyCalendar(s)
+      for (const f of onServerHijri) f(s)
+      return s
     })
     .catch(() => lastServerHijri())
   globalOffset = { read, at: now }

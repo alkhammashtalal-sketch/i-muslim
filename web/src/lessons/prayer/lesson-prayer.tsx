@@ -23,6 +23,7 @@ import { reviewMoment } from '../../native/review'
 import batch1 from './prayers-batch-1.json'
 import batch2 from './prayers-batch-2.json'
 import '../lesson-app.css'
+import '../lesson-buttons.css'
 import './lesson.css'
 import './prayers.css'
 

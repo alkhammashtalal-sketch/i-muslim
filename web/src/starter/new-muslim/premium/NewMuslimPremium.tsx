@@ -41,9 +41,12 @@ import { islamHouseLinks } from '../islamhouse'
 import { Question } from '../NewMuslim'
 import { goToDay, markStep, nextDay, pausePlan, restartPlan, resumePlan, skipDay, startPlan, useNm } from '../store'
 import { NM } from '../strings'
+import { ShareAsCard } from '../../../v2/cards/ShareAsCard'
+import { makeStepDeck } from '../share-step'
 import { AYAT, HADITH, hadithIdOf, isAyah, loadLangTexts, type LangTexts } from '../texts'
 import { dayDots, dayItems, dayName, hereStep, listenShown, stepLine, stepLinks, stepStates, type NmItem } from './nm-premium-model'
 import { loadRemind, saveRemind, useRemind, type NmRemind } from './nm-remind-prefs'
+import { countsApart } from '../../../i18n/digits'
 import { NM_PREMIUM } from './strings-nm-premium'
 import hero from './art/nm_hero.jpg'
 import '../../starter.css'
@@ -175,7 +178,7 @@ function Remind({ lang, paused }: { lang: Lang; paused: boolean }) {
         </span>
         <span className="nmp-rem-t">
           <b id="nmp-rem-h">{P.remind}</b>
-          <i>{paused ? P.remindPaused : `${when} · ${P.noPaused}`}</i>
+          <i>{paused ? P.remindPaused : countsApart(`${when} · ${P.noPaused}`, lang)}</i>
         </span>
         <button
           type="button"
@@ -697,6 +700,7 @@ function StepPremium({ step, lang }: { step: NmStep; lang: Lang }) {
               <TextFrame key={id} id={id} lang={lang} tr={tr} />
             ))}
           </div>
+          <ShareAsCard className="pe-btn" testId="nm-cards" make={() => makeStepDeck(step, lang)} />
         </section>
         {links.more.length > 0 && (
           <section aria-labelledby="nm-more-h">

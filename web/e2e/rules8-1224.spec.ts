@@ -260,7 +260,7 @@ for (const lang of ['ar', 'en'])
       await expect(scr).toHaveAttribute('data-light', light)
       await page.waitForTimeout(400)
       const w = (await scr.boundingBox())!.width
-      const want = light === 'night' ? [{ background: "#0f1f45 url('/art/sky-lapis.png') center / cover no-repeat", blend: 'normal' }, ...skyLightLayers('night', 1, rtl)] : paperLightLayers(light, w / 328, rtl)
+      const want = light === 'night' ? [{ background: "#0f1f45 url('/art/lapis3x.webp') center / 384px", blend: 'normal' }, ...skyLightLayers('night', 1, rtl)] : paperLightLayers(light, w / 328, rtl)
       await sameLayers(page, '.dt-light > .tl-pl', want.length ? want : [{ background: 'none', blend: 'normal' }])
       const stars = page.locator('.dt-screen .tl-stars')
       if (light === 'night') expect(Number(await stars.getAttribute('data-count'))).toBeGreaterThan(0)

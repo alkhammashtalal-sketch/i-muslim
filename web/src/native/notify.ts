@@ -18,7 +18,7 @@ import { IOS_PENDING_LIMIT, planAlerts, type AdhkarReminders, type AdhkarTexts, 
 import { CALM as CALM_TONE, interruptionLevelFor, soundFor, type AlertSoundKind, type Ready, type SoundChoice, type TimeSensitiveSetting } from './alert-sounds'
 import { entryChannel } from './android/alert-channels'
 import { anyEventAlert, type MyEvents } from './my-calendar'
-import { anyExtraOn, isReminderKind, REMINDER_KINDS, SEASON_IDS, SEASON_KIND, type ExtraReminders } from './reminders'
+import { anyExtraOn, isReminderKind, REMINDER_KINDS, SEASON_IDS, SEASON_KIND, type EidLate, type ExtraReminders } from './reminders'
 import { isPreKind, type PreAlert } from './pre-prayer'
 import { isPrayer, modeFor, muezzinFor, type AdhanPrefs } from './adhan-prefs'
 import { entrySound, SILENCE_IOS, type Caps } from './adhan-sound'
@@ -27,12 +27,13 @@ import { PUSH_TEXT } from '../daily/notify-text'
 import { timeOf } from '../v2/daily/format'
 import type { Lang } from '../../../shared/api'
 import { anyOccasionOn, OCCASION_IDS, occasionOn, type OccasionPrefs } from './occasions'
+import { NO_EIDS, onceTold, type Eids } from '../occasions/eid-rule'
 import type { WirdReminder } from './wird-reminder'
 import { storyOn, type StoryContent, type StoryPrefs } from './story-notif'
 import type { GoalAlert } from '../daily/goal-reminders'
 import { budgetPlan } from './goal-budget'
 import type { SuhoorAlert } from './suhoor'
-import { MOVE_DAYS, moonNative, moonPlan, type MoonItem, type MoonNative, type MoonServer } from './fasting-moon'
+import { eidsUnder, MOVE_DAYS, moonNative, moonPlan, type MoonItem, type MoonNative, type MoonServer } from './fasting-moon'
 import type { MosquePrefs } from '../daily/saved-mosques'
 import { nmBudget, type NmAlert } from '../starter/new-muslim/premium/nm-reminder'
 import type { QiblaAlert } from '../v2/polish/qibla/qibla-reminder'
@@ -66,6 +67,9 @@ export type AlertContext = {
   adhkarTexts?: AdhkarTexts
   /** The Hijri offset of the calendar and the date card (the user's and the server's), for al-ayyam al-bid. */
   hijriOffset?: number
+  /** What is known of the two Eids (occasions/eid-rule.ts). */
+  eids?: Eids
+  eidLate?: EidLate | null
   /** The prayer alert's sound (add-on 0072-add18 §1) and the downloaded files the phone has verified; and each prayer's
    *  own choice with what the phone's alarm can ring («لكل صلاة صوتها», adhan-prefs.ts, adhan-sound.ts). */
   sound?: { choice: SoundChoice; ready: Ready; adhan?: { prefs: AdhanPrefs; caps: Caps } }
@@ -318,23 +322,26 @@ export type GoalSide = { alerts: GoalAlert[]; alarms?: (wanted: GoalAlert[]) => 
 type CalendarPlanner = { planWithCalendar: (i: PlanInput, cal: { intended?: readonly string[] }) => PlannedAlert[] }
 /** The plan's fasting alerts and their server offsets (fasting-moon.ts): the plan without the calls to fast that wait for
  *  the month's announcement to be read, and the list for the native side. The same planners make the words under each
- *  offset, with every other alert off. */
+ *  offset, with every other alert off. What is known of the Eids goes to them in their input (`eids`, never read from the
+ *  storage by a planner), each time as it is under that offset. */
 function moonOf(all: PlannedAlert[], prefs: AlertPrefs, ctx: AlertContext, input: PlanInput | null, cal: CalendarPlanner | null): { base: PlannedAlert[]; moon: MoonItem[] | null } {
   const intended = prefs.calendar?.intended
   const fasting = !!input && (!!prefs.extra?.fastBid || !!prefs.extra?.fastMonThu || SEASON_IDS.some((k) => prefs.extra?.[k]) || anyOccasionOn(prefs.occasions) || !!intended?.length)
   if (!ctx.moon || !ctx.place || (!fasting && !ctx.suhoor?.some((a) => a.globals) && !ctx.suhoorLater?.length)) return { base: all, moon: null }
   const now = (input?.now ?? new Date()).getTime()
   const end = all.reduce((m, a) => Math.max(m, a.at), now)
-  const alone = (hijriOffset: number): PlanInput => ({
+  const eids = ctx.eids ?? NO_EIDS
+  const alone = (hijriOffset: number, global: number): PlanInput => ({
     ...input!,
     ...{ bells: [], ward: false, adhkar: undefined, pre: undefined, iqama: undefined, wird: undefined, stories: undefined, limit: undefined },
     extra: prefs.extra ? { ...prefs.extra, friday: false, nameDay: false } : undefined,
     days: Math.ceil((end - now) / DAY_MS) + 2 + MOVE_DAYS,
     hijriOffset,
+    eids: eidsUnder(eids, global),
   })
-  const plain = (o: number) => (fasting ? planAlerts(alone(o)) : [])
-  const full = (o: number) => (fasting && cal ? cal.planWithCalendar(alone(o), { intended }) : plain(o))
-  const r = moonPlan(all, { moon: ctx.moon, timeZone: ctx.place.timeZone, now, full, plain, suhoor: ctx.suhoor, suhoorLater: ctx.suhoorLater })
+  const plain = (o: number, g: number) => (fasting ? planAlerts(alone(o, g)) : [])
+  const full = (o: number, g: number) => (fasting && cal ? cal.planWithCalendar(alone(o, g), { intended }) : plain(o, g))
+  const r = moonPlan(all, { moon: ctx.moon, now, eids, full, plain, suhoor: ctx.suhoor, suhoorLater: ctx.suhoorLater })
   return { base: r.base, moon: r.items }
 }
 
@@ -367,7 +374,7 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
     await goals?.alarms?.(goalAlerts.filter((a) => a.style === 'alarm')).catch(() => undefined)
     return 0
   }
-  const input = ctx.place ? { place: ctx.place, bells: prefs.bells, ward: prefs.ward, adhkar: prefs.adhkar, adhkarTexts: ctx.adhkarTexts, extra: prefs.extra, pre: prefs.pre, iqama: prefs.iqama, occasions: prefs.occasions, wird: prefs.wird, stories: prefs.stories, storyContent: ctx.storyContent, hijriOffset: ctx.hijriOffset, method: ctx.method, asr: ctx.asr, adjust: ctx.adjust, lang: ctx.lang, now } : null
+  const input = ctx.place ? { place: ctx.place, bells: prefs.bells, ward: prefs.ward, adhkar: prefs.adhkar, adhkarTexts: ctx.adhkarTexts, extra: prefs.extra, pre: prefs.pre, iqama: prefs.iqama, occasions: prefs.occasions, wird: prefs.wird, stories: prefs.stories, storyContent: ctx.storyContent, hijriOffset: ctx.hijriOffset, eids: ctx.moon && ctx.eids ? onceTold(ctx.eids) : ctx.eids, eidLate: ctx.eidLate, method: ctx.method, asr: ctx.asr, adjust: ctx.adjust, lang: ctx.lang, now } : null
   // One budget (add-on 0072-add280 §4): with no goal reminder, exactly the settings' plan. The suhoor's notifications
   // (where it is not an alarm) in the same budget, after the floor days' prayers; the adhan's alarms below are set from
   // `plan` alone. This is the plan of every build, the premium switches off.

@@ -697,6 +697,14 @@
  "web/src/native/share-text.ts#PLAY_STORE_NAME": {
   "": "Play Store"
  },
+ "web/src/quran/read/strings.ts#READ": {
+  "fromAyah": "Laga bilaabo aayadda {n}",
+  "repeatAyat": "Ku celi aayadaha",
+  "downloadSura": "Soo deji suuradda",
+  "downloadSub": "Si aad u dhegeysato internet la’aan",
+  "fromStart": "Bilowga suuradda",
+  "about": "Ku saabsan daabacaaddan iyo akhriska"
+ },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "Dhegeyso",
   "listenAyah": "Dhegeyso aayadda",
@@ -1094,6 +1102,7 @@
   "dayLabel": "{hijri}, {greg}",
   "fastingLegend": "Maalmaha la jecel yahay in la soomo",
   "courtLine": "Iyadoo la raacayo kalandarka Ummul Qura; Ramadaanka iyo labada Ciid, ku dhawaaqista Maxkamadda Sare ayaa la tixgeliyaa.",
+  "countryLine": "Iyadoo la raacayo kalandarka Ummul Qura; Ramadaanka iyo labada Ciid, ku dhawaaqista dalkaaga ayaa la tixgeliyaa.",
   "adjustDate": "Hagaaji taariikhda ±",
   "offsetTitle": "Hagaaji taariikhda Hijriga",
   "offsetNow": "Hagaajintaada: {n} maalmood",
@@ -1605,7 +1614,7 @@
   "askThis": "Weydii: {q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "La wadaag aqoonta",
+  "make": "La wadaag kaar ahaan",
   "sheetTitle": "La wadaag aqoonta",
   "sheetSub": "Faafi",
   "sections": "Qaybaha",
@@ -1929,9 +1938,11 @@
   "untilRamadan": "Ramadaan wuxuu bilaabmayaa {d} kadib",
   "firstDay": "Maalintiisa koowaad: {date}",
   "dayOf": "Maalinta {n} ee Ramadaanka",
+  "nightOf": "Habeenka {n} ee Ramadaanka",
   "leftIftar": "Waqtiga u haray afurka",
   "leftFajr": "Waqtiga u haray aadaanka Subaxa",
   "fastToday": "Soonka maanta: {d}",
+  "fastTomorrow": "Soonka berri: {d}",
   "tableTitle": "Waqtiyada bisha",
   "colDay": "Maalin",
   "colDate": "Taariikh",
@@ -1941,6 +1952,8 @@
   "tableNote": "Waqtiyadu waa xisaabinta barnaamijka ee meeshaada, habka lagu dejiyay shaashadda waqtiyada salaadda.",
   "aboutSuhoor": "Ku saabsan dhammaadka suxuurka",
   "arabicOnly": "Fatwada oo Carabi ah, sida ay ugu jirto bogga Sheekha.",
+  "fatwaRest": "Inta kale ee fatwada",
+  "sendTable": "Dir jadwalka Ramadaanka",
   "lockStart": "Ku muuji tirinta Shaashadda Quful",
   "lockEnd": "Jooji tirinta",
   "lockOn": "Tirintu hadda waxay ku jirtaa Shaashadda Quful.",
@@ -3705,7 +3718,8 @@
   "alarmTitle": "Suxuur",
   "alarmSub": "Aadaanka Subax {time}",
   "notifBody": "Aadaanka Subax waa {time}, {d} kadib.",
-  "snooze": "Dib u dhig"
+  "snooze": "Dib u dhig",
+  "doubt": "Haddii Ciid lagu dhawaaqay, maanta lama soomo; haddii kale soddon buuxiya."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "Diyaar laga bilaabo furitaanka koowaad",
@@ -3809,8 +3823,8 @@
  "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
   "now": "Hadda",
   "times": "Adkaarta waqtiga",
-  "tabMawaqif": "Adkaarta xilliyada",
-  "tabDuas": "Adkaar iyo ducooyin",
+  "tabMawaqif": "Adkaarta",
+  "tabDuas": "Ducooyin",
   "groupDay": "Maalintaada",
   "groupSky": "Safarka iyo cirka",
   "groupFasting": "Soonka",
@@ -3842,6 +3856,35 @@
   "allLooks": "Dhammaan naqshadaha",
   "buildSub": "Adigu dooro qayb kasta",
   "preview": "Horudhac"
+ },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "Qaabka naqshadda",
+  "newBadge": "Cusub",
+  "ornate": "La qurxiyey",
+  "ornateSub": "Looxyo dahab ah iyo sawirro",
+  "ink": "Khad",
+  "inkSub": "Deggan, qoraalka ayaa udub dhexaad ah",
+  "appearanceTitle": "Muuqaal",
+  "auto": "Si toos ah oo la socota Subax iyo Maqrib",
+  "autoSub": "Maalin laga bilaabo Subax, habeen laga bilaabo Maqrib",
+  "system": "Sida taleefanka loo dejiyey",
+  "day": "Had iyo jeer maalin",
+  "night": "Had iyo jeer habeen",
+  "note": "Isma beddelo inta aad akhrinayso; wuu is beddelaa marka aad furto app-ka ama aad u gudubto shaashad kale.",
+  "credit": "Qaabka Khadku wuxuu cinwaannada iyo qoraalka akhriska ku qoraa Markazi Text, hoos yimaada SIL Open Font License.",
+  "licence": "Qoraalka shatiga",
+  "searchStyle": "qaab, mawduuc, naqshad, muuqaal",
+  "searchAppearance": "muuqaal, mugdi, iftiin, habeen, maalin",
+  "tapDone": "Taabo “{done}” kadib markaad tidhaahdo."
+ },
+ "web/src/v2/occasions-art/strings.ts#OCC_ART": {
+  "look": "Muuqaalka munaasabadaha",
+  "lookHint": "Ramadaanta iyo labada Ciid, bogga hore iyo bogga Ramadaanta waxaa lagu qurxiyaa faynuusyo ama xiddigo laalaada, ka dibna sidoodii hore ayay ku noqdaan.",
+  "nextLine": "Salaadda xigta: {p}, {when}",
+  "suhoorIftar": "Suxuurka iyo afurka",
+  "allTimes": "Dhammaan waqtiyada",
+  "greetMeaning": "Alle ha naga aqbalo annaga iyo adigaba",
+  "eidGuidance": "Hanuunkiisa ﷺ ee maalinta Ciidda"
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Su’aalahaagii ugu dambeeyay",

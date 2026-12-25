@@ -181,7 +181,7 @@ test.describe('in the iPhone app (Capacitor «ios», plugins answered here): all
     await asIosApp(page)
     await setup(page, { time: IN_RAMADAN })
     await page.goto('/today/times?lang=ar')
-    await expect(page.getByTestId('lock-countdown-btn')).toHaveText('اعرض العدّ على شاشة القفل')
+    await expect(page.getByTestId('lock-countdown-btn')).toHaveText('اعرض العدّاد على شاشة القفل')
     await page.goto('/today/ramadan?lang=ar')
     await expect(page.getByTestId('ramadan-lock')).toBeVisible()
     await expect(page.getByTestId('ramadan-suhoor')).toBeVisible()

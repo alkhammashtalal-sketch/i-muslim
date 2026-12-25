@@ -34,8 +34,10 @@ describe('the shared image has the screen\'s times', () => {
     expect(page).toContain('const t = (d: Date) => timeOf(d, lang, tz)')
     expect(page).toContain('...SIX.map((k) => t(r[k]))')
     expect(page).toContain('rows: rows.map(')
-    // the premium table gets the same `rows` object
-    expect(page).toMatch(/<MonthPremium\s+v=\{\{\s+rows,/)
+    // the premium table and «حبر»'s get the same `rows` object
+    expect(page).toMatch(/const v: MonthView = \{\s+rows,/)
+    expect(page).toContain('<MonthPremium v={v} />')
+    expect(page).toContain('<MonthInk v={v} />')
   })
   it('8 cities incl. 69.6 N: every cell of the image equals the engine\'s own day, every day of the month', () => {
     let cells = 0
@@ -82,11 +84,14 @@ describe('words: none new, the existing ones in 32 languages', () => {
 describe('on the device, no network, no new dependency', () => {
   it('share is the system sheet in the apps, the Web Share API with files in a browser, else a download; nothing is fetched', () => {
     const page = read('web/src/v2/daily/month/MonthPage.tsx')
+    const sheet = read('web/src/v2/daily/month/MonthShareSheet.tsx')
     // in the apps the same path as the ayah's card: the cache file and the system sheet (native/share.ts), no web download
     expect(page).toContain('share: rows ?')
-    expect(page).toContain("if (isNative()) return void (await shareImage(await toBlob(got.canvas), fileName, input.title, text))")
-    expect(page).toMatch(/\{!isNative\(\) && \(\s+<button type="button" className="rd-secondary" onClick=\{save\}/)
-    const src = [page, read('web/src/v2/daily/month/month-image.ts'), read('web/src/v2/polish/times/MonthPremium.tsx')].join('\n')
+    expect(page).toContain('<MonthShareSheet open={shareOpen}')
+    expect(sheet).toMatch(/toBlob\(got\.canvas\)\s+\.then\(\(b\) => shareImage\(b, fileName, input\.title, /)
+    expect(sheet).toContain("if (done === 'none') await save()")
+    expect(sheet).toMatch(/\{!isNative\(\) && \(\s+<button type="button" className="rd-secondary" onClick=\{save\}/)
+    const src = [page, sheet, read('web/src/v2/daily/month/month-image.ts'), read('web/src/v2/polish/times/MonthPremium.tsx'), read('web/src/theme/times/MonthInk.tsx')].join('\n')
     expect(src).not.toMatch(/fetch\(|XMLHttpRequest|sendBeacon|WebSocket/)
     expect(read('web/src/v2/polish/times/MonthPremium.tsx')).toContain("data-testid=\"month-share\"")
   })

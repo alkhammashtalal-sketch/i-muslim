@@ -162,3 +162,18 @@ let namer: Namer | null = null
 export const setHijriNamer = (n: Namer) => void (namer = n)
 export const namedHijriParts: Namer['parts'] = (f, at, month) => (namer ? namer.parts(f, at, month) : f.formatToParts(at))
 export const namedHijriFormat: Namer['format'] = (f, at, month) => (namer ? namer.format(f, at, month) : f.format(at))
+
+const dots = new Map<string, boolean>()
+/** A language whose digits are the Arabic script's, whose zero is a dot (Arabic, Urdu, Persian, Pashto, Kurdish). */
+export const dotZero = (lang: string): boolean => {
+  let d = dots.get(lang)
+  if (d === undefined) dots.set(lang, (d = /^arab/.test(numberingSystem(lang))))
+  return d
+}
+/** What parts two numbers, with its space: the Arabic comma in those languages, where «·» reads as a zero («الفرض ٣ · بعدها ٢»:
+ *  ٣٠) and «✦» as a plus («٤ ✦ ٤»: four and four more), as the council of 24 Dec 2026 settled (item 2: «قبلها ٤، الفرض ٤، بعدها ٢»,
+ *  «٦ رجب ١٤٤٨ هـ، ١٥ ديسمبر»); « · » elsewhere. */
+export const countSepOf = (lang: string): string => (dotZero(lang) ? '، ' : ' · ')
+/** A line whose own text (a string of the app's, filled) parts numbers with «·» or «✦»: with that comma in their place, and
+ *  untouched where it has no number. */
+export const countsApart = (line: string, lang: string): string => (dotZero(lang) && /[٠-٩۰-۹]/.test(line) ? line.replace(/ [·✦] /g, '، ') : line)

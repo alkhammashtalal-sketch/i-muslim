@@ -8,8 +8,9 @@ import type { Lang } from '../../../../../shared/api'
 import { useI18n } from '../../../i18n'
 import { ymdIn } from '../../../daily/prayer'
 import { countdownAvailable, countLocale, FastingCountdown } from '../../../native/fasting-countdown'
-import { fatwa } from '../fatwas'
-import { fill, gregorianText, num, timeOf } from '../format'
+import { cut, fatwa } from '../fatwas'
+import { IcChevron } from '../icons'
+import { fill, gregorianText, num, timeOf, unparted } from '../format'
 import { PlaceSheet, usePlace, usePlaceName } from '../place'
 import { useNow } from '../prayer-state'
 import { EVENT as NAV_EVENT } from '../../../quran/route'
@@ -17,11 +18,15 @@ import { Screen } from '../Screen'
 import { StoredText } from '../StoredText'
 import { loadPrayerChoices, prayerOptions, resolvePrayer } from '../store'
 import { TODAY } from '../strings-today'
-import { countdownAt, hoursMinutes, liveFits, monthTable, ramadanShownState, type Countdown, type RamadanState } from './ramadan-model'
+import { courtLine } from '../court-line'
+import { countdownAt, countdownSpan, hoursMinutes, liveFits, monthTable, ramadanShownState, type Countdown, type RamadanState } from './ramadan-model'
+import { useEids } from '../../../occasions/eid-store'
 import { switchHour, timesAt, useOccasion, useOccasionOffset } from '../../../occasions/occasion-store'
-import { RAMADAN } from './strings-ramadan'
+import { ramadanPageOf } from '../../occasions-art/ramadan-page'
+import { RAMADAN, type RamadanStrings } from './strings-ramadan'
 import { RamadanParts, type PartsInput } from './parts/RamadanParts'
 import { timeLeft } from './parts/text'
+import { SendTimetable } from './SendTimetable'
 import './ramadan.css'
 import { daysText, RAMADAN_PATH } from './days-text'
 
@@ -45,6 +50,11 @@ const civilNoon = (d: { y: number; m: number; d: number }) => new Date(Date.UTC(
 // countdown and fatwa.
 const RamadanPremium = import.meta.env.VITE_POLISH_TIMES === 'on' ? lazy(() => import('../../polish/times/RamadanPremium')) : null
 
+// islamic-art-1224.md: the page in its night mihrab (occasions-art/RamadanMihrab.tsx), in a build with VITE_OCC_LANTERNS=on
+// only; off, the literal null, as above. The same state, rows, words, countdown, dhikr and fatwa. Which of the two a
+// reader sees is ramadan-page.ts's one decision: the ornate style keeps the premium page.
+const RamadanMihrab = import.meta.env.VITE_OCC_LANTERNS === 'on' ? lazy(() => import('../../occasions-art/RamadanMihrab')) : null
+
 /** What the premium page (polish/times/RamadanPremium.tsx) draws: this page's own state and rows. */
 export type RamadanView = {
   state: RamadanState | null
@@ -53,9 +63,12 @@ export type RamadanView = {
   rows: ReturnType<typeof monthTable> | null
   countdown: Countdown | null
   methodLine: string
+  /** The day whose Fajr or Maghrib is counted to: its row is shaded. */
   today: { y: number; m: number; d: number }
   now: Date
   tz: string
+  /** The countdown's own span on the mihrab's arc (occasions-art/): from the Fajr to the Maghrib, or the Maghrib to the Fajr. */
+  arc?: { from: Date; to: Date } | null
   openPlace: () => void
   toAdhkar: (e: MouseEvent) => void
   /** What the sections under the head take (parts/RamadanParts.tsx): the same in both designs. */
@@ -79,13 +92,17 @@ export function RamadanPage() {
   const opts = useMemo(() => prayerOptions(prefs), [prefs])
   // occasions-148: the month as the occasions engine shows it (its kill switch, its Maghrib, never under a reading)
   const shown = useOccasion('ramadan')
+  const eids = useEids()
   const minute = Math.floor(now.getTime() / 60_000)
-  const state = useMemo(() => ramadanShownState(now, tz, offset, shown, timesAt(place, opts), switchHour('ramadan')), [todayKey, offset, shown, opts, minute]) // eslint-disable-line
+  const state = useMemo(() => ramadanShownState(now, tz, offset, shown, timesAt(place, opts), switchHour('ramadan'), eids), [todayKey, offset, shown, opts, eids, minute]) // eslint-disable-line
   const rows = useMemo(() => (place && state ? monthTable(place, state.ramadan.days, opts) : null), [place, state, opts])
   const countdown = place && state?.phase === 'ramadan' ? countdownAt(place, now, state.ramadan.days, opts) : null
   const y = state ? num(state.ramadan.year, lang) : ''
 
   const parts: PartsInput = { state, place, now, offset, opts }
+  const placeLine = `${placeName ? `${placeName} · ` : ''}${fill(s.methodLine, { m: s.methods[prefs.method] })}`
+  // the row shaded in the month's table: the day whose Fajr or Maghrib is counted to (after Maghrib, tomorrow's)
+  const row = countdown ? ymdIn(countdown.at, tz) : today
 
   // The place's sheet: the same in both designs.
   const sheets = (
@@ -98,6 +115,29 @@ export function RamadanPage() {
       }}
     />
   )
+  if (import.meta.env.VITE_OCC_LANTERNS === 'on' && RamadanMihrab && ramadanPageOf({ premium: !!RamadanPremium, mihrab: true }) === 'mihrab')
+    return (
+      <Suspense fallback={null}>
+        <RamadanMihrab
+          v={{
+            state,
+            hasPlace: !!place,
+            placeName,
+            rows,
+            countdown,
+            methodLine: fill(s.methodLine, { m: s.methods[prefs.method] }),
+            today: row,
+            now,
+            tz,
+            arc: place && countdown ? countdownSpan(place, countdown, opts) : null,
+            openPlace: () => setSheet(true),
+            toAdhkar,
+            parts,
+            sheets,
+          }}
+        />
+      </Suspense>
+    )
   if (RamadanPremium)
     return (
       <Suspense fallback={null}>
@@ -109,7 +149,7 @@ export function RamadanPage() {
             rows,
             countdown,
             methodLine: fill(s.methodLine, { m: s.methods[prefs.method] }),
-            today,
+            today: row,
             now,
             tz,
             openPlace: () => setSheet(true),
@@ -141,7 +181,7 @@ export function RamadanPage() {
                 <p className="dt-note">{fill(R.firstDay, { date: dateLong(state.ramadan.days[0], lang) })}</p>
               </>
             )}
-            <p className="dt-note">{s.courtLine}</p>
+            <p className="dt-note">{courtLine(lang, tz)}</p>
           </section>
 
           <RamadanParts input={parts} skin="daily" toAdhkar={toAdhkar} />
@@ -184,7 +224,7 @@ export function RamadanPage() {
                     </thead>
                     <tbody>
                       {rows.map((r) => {
-                        const isToday = r.day.y === today.y && r.day.m === today.m && r.day.d === today.d
+                        const isToday = r.day.y === row.y && r.day.m === row.m && r.day.d === row.d
                         const t = (d: Date) => timeOf(d, lang, tz)
                         return (
                           <tr key={r.n} className={isToday ? 'is-today' : undefined} aria-current={isToday ? 'date' : undefined}>
@@ -204,6 +244,9 @@ export function RamadanPage() {
                   </table>
                 </div>
                 <p className="dt-note">{R.tableNote}</p>
+                <div className="dt-btn-row">
+                  <SendTimetable rows={rows} year={state.ramadan.year} placeLine={placeLine} lang={lang} tz={tz} className="dt-btn" />
+                </div>
               </section>
             )
           )}
@@ -221,6 +264,13 @@ export const numLocale = (lang: Lang) => numberLocale(lang)
 
 export const dateLong = (d: { y: number; m: number; d: number }, lang: Lang) =>
   gregorianText(civilNoon(d), lang, { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }, 'UTC')
+
+/** What the fast's length is called: the fast shown is the one whose Fajr or Maghrib is counted to, so from Maghrib to midnight
+ *  it is tomorrow's («مدة صوم الغد»); after midnight it is the day's own. */
+export const fastName = (R: RamadanStrings, countdown: Countdown | null, now: Date, tz: string) => {
+  const at = (d: Date) => Object.values(ymdIn(d, tz)).join('-')
+  return countdown?.kind === 'suhoor' && at(countdown.at) !== at(now) ? R.fastTomorrow : R.fastToday
+}
 
 export function TodayInRamadan({
   state,
@@ -244,25 +294,26 @@ export function TodayInRamadan({
   return (
     <>
       <p className="rm-big" data-testid="ramadan-day">
-        {fill(R.dayOf, { n: num(state.dayN ?? 1, lang) })}
+        {/* from Maghrib to Fajr, by its night: «ليلة ٩ من رمضان» */}
+        {fill(countdown?.kind === 'suhoor' ? R.nightOf : R.dayOf, { n: num(state.dayN ?? 1, lang) })}
       </p>
       {countdown && (
         <div className="rm-count" data-testid="ramadan-countdown" data-kind={countdown.kind}>
           <span className="dt-muted">{countdown.kind === 'iftar' ? R.leftIftar : R.leftFajr}</span>
-          <span className="rm-count-left">{timeLeft(countdown.at.getTime() - now.getTime(), lang, s)}</span>
+          <span className="rm-count-left">{unparted(timeLeft(countdown.at.getTime() - now.getTime(), lang, s))}</span>
           <span className="dt-muted">
             {countdown.kind === 'iftar' ? s.prayers.maghrib : s.prayers.fajr} {timeOf(countdown.at, lang, tz)}
           </span>
         </div>
       )}
-      {rowFast != null && <p className="dt-note">{fill(R.fastToday, { d: timeLeft(rowFast, lang, s) })}</p>}
+      {rowFast != null && <p className="dt-note">{unparted(fill(fastName(R, countdown, now, tz), { d: timeLeft(rowFast, lang, s) }))}</p>}
       {countdown && <LockCountdown countdown={countdown} now={now} lang={lang} tz={tz} placeName={placeName} />}
     </>
   )
 }
 
 /** «اعرض العدّاد على شاشة القفل»: on the iPhone, once the time is within Apple's eight hours. */
-function LockCountdown({ countdown, now, lang, tz, placeName }: { countdown: Countdown; now: Date; lang: Lang; tz: string; placeName: string | null }) {
+export function LockCountdown({ countdown, now, lang, tz, placeName }: { countdown: Countdown; now: Date; lang: Lang; tz: string; placeName: string | null }) {
   const R = RAMADAN[lang]
   const s = TODAY[lang]
   const [ok, setOk] = useState<{ supported: boolean; enabled: boolean } | null>(null)
@@ -327,44 +378,60 @@ function LockCountdown({ countdown, now, lang, tz, placeName }: { countdown: Cou
   )
 }
 
-/** Ibn Baz 11916 «حكم الإمساكيات التي توزع في شهر رمضان», as stored from its page (data/fatwas.json): the question,
- *  the answer and its three footnotes, unedited, then its full link. */
+/** The first sentence of 11916's answer, cut from the stored text (fatwas.ts cut): none shown if it is not there. */
+const ANSWER_11916 = 'لا أعلم لهذا التفصيل أصلًا، بل الذي دل عليه الكتاب والسنة أن الإمساك يكون بطلوع الفجر'
+
+/** Ibn Baz 11916 «حكم الإمساكيات التي توزع في شهر رمضان», as stored from its page (data/fatwas.json): its first sentence, whose
+ *  it is and its full link; the question, the whole answer and its three footnotes, unedited, folded (the council's decision,
+ *  24 December: open, it was a third of the page). */
 export function Fatwa11916({ lang }: { lang: Lang }) {
   const R = RAMADAN[lang]
   const s = TODAY[lang]
   const f = fatwa('11916')
   if (!f) return null
+  const said = cut(f.answer, ANSWER_11916)
   return (
     <section className="dt-card dt-pad" aria-labelledby="rm-fatwa-h" data-testid="ramadan-fatwa">
       <h2 id="rm-fatwa-h">{R.aboutSuhoor}</h2>
-      {lang !== 'ar' && <p className="dt-note">{R.arabicOnly}</p>}
       <article className="dt-fatwa" data-fatwa="11916">
-        <h3 lang="ar" dir="rtl">
-          {f.title}
-        </h3>
-        <p className="dt-row-sub">
-          {fill(s.fatwaOf, { n: num(Number(f.number), lang) })}
-        </p>
-        <p className="dt-label">{s.question}</p>
-        <p className="dt-fatwa-text" lang="ar" dir="rtl">
-          <StoredText text={f.question} />
-        </p>
-        <p className="dt-label">{s.answer}</p>
-        <p className="dt-fatwa-text" lang="ar" dir="rtl">
-          <StoredText text={f.answer} />
-        </p>
-        {f.footnotes && (
-          <ol className="rm-footnotes" lang="ar" dir="rtl">
-            {f.footnotes.map((n, i) => (
-              <li key={i}>
-                <StoredText text={n} />
-              </li>
-            ))}
-          </ol>
+        {said && (
+          <p className="dt-fatwa-text" lang="ar" dir="rtl" data-testid="fatwa-said">
+            «{said} …»
+          </p>
         )}
+        <p className="dt-row-sub">
+          <bdi lang="ar">الشيخ عبد العزيز بن باز رحمه الله</bdi> · {fill(s.fatwaOf, { n: num(Number(f.number), lang) })}
+        </p>
+        {lang !== 'ar' && <p className="dt-note">{R.arabicOnly}</p>}
         <a className="dt-btn" href={f.url} target="_blank" rel="noopener noreferrer">
           {s.openFatwa}
         </a>
+        <details className="rm-fatwa-rest" data-testid="fatwa-rest">
+          <summary>
+            <span>{R.fatwaRest}</span>
+            <IcChevron />
+          </summary>
+          <h3 lang="ar" dir="rtl">
+            {f.title}
+          </h3>
+          <p className="dt-label">{s.question}</p>
+          <p className="dt-fatwa-text" lang="ar" dir="rtl">
+            <StoredText text={f.question} />
+          </p>
+          <p className="dt-label">{s.answer}</p>
+          <p className="dt-fatwa-text" lang="ar" dir="rtl">
+            <StoredText text={f.answer} />
+          </p>
+          {f.footnotes && (
+            <ol className="rm-footnotes" lang="ar" dir="rtl">
+              {f.footnotes.map((n, i) => (
+                <li key={i}>
+                  <StoredText text={n} />
+                </li>
+              ))}
+            </ol>
+          )}
+        </details>
       </article>
     </section>
   )

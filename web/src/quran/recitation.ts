@@ -190,6 +190,7 @@ const set = (s: RecitationState) => {
 const loaded = new Map<string, Timing>() // by read:sura
 const pending = new Map<string, Promise<Timing>>()
 let audio: HTMLAudioElement | null = null
+/** What plays: its start and its end in ms, as the timing file gives them. */
 let range: { start: number; end: number; ayat: [number, number, number][]; words?: Timing['words'] } | null = null
 let frame = 0
 
@@ -232,7 +233,10 @@ function follow() {
   if (!audio || !range || state.status !== 'playing') return
   // The sleep timer, also here: the time updates go on in the background, where a timeout may wait.
   if (options.sleepUntil !== null && Date.now() >= options.sleepUntil) return sleepNow()
-  const now = audio.currentTime * 1000
+  // Never before the ayah it began from. The position can be under the start that was asked for: up to a quarter of a
+  // second where the file was entered early (start() seeks again only past that), and by the rounding alone (1.005 s is
+  // 1004.9999999999999 ms). Taken as it is, it lit the ayah before, and scrolled to it, until the start had passed.
+  const now = Math.max(audio.currentTime * 1000, range.start)
   if (now >= range.end) return ended()
   if (state.whole) return // a whole sura with no timing: its end is the audio's own
   let aya = state.from
@@ -327,13 +331,13 @@ function start(t: Timing, r: Range, quiet = false, at = r.from) {
     const first = t.ayat[at - 1]
     const last = t.ayat[Math.min(r.to, t.ayat.length) - 1]
     if (!first || !last) return set({ ...r, status: 'error' })
-    range = { start: first[1] / 1000, end: last[2], ayat: t.ayat, words: t.words }
+    range = { start: first[1], end: last[2], ayat: t.ayat, words: t.words }
   }
   const a = element()
   const url = audioUrl(r.sura, t)
   // Same recording with its length known: seek. Otherwise a media fragment starts the download at the ayah, and the
   // seek is made again once the length is known (not every browser or server honours the fragment).
-  const sec = range.start
+  const sec = range.start / 1000
   if (a.src.split('#')[0] === url && a.readyState >= 1) a.currentTime = sec
   else {
     a.src = `${url}#t=${sec}`
@@ -610,10 +614,14 @@ export function useOnline() {
   )
 }
 
+/** The ayah of a sura that is lit on its page and brought to its middle; 0 while none is: nothing of it recited, or its
+ *  recording still on its way. Whoever must know that the page is about to move asks the same (read/useReader.ts). */
+export const litAyah = (s: RecitationState, sura: number): number => ((s.status === 'playing' || s.status === 'paused') && s.sura === sura ? s.aya : 0)
+
 /** Lights the ayah being recited on a sura page (a class on its span) and follows it with a calm scroll. */
 export function useRecitationHighlight(sura: number, ready: boolean) {
   const s = useRecitation()
-  const aya = ready && (s.status === 'playing' || s.status === 'paused') && s.sura === sura ? s.aya : 0
+  const aya = ready ? litAyah(s, sura) : 0
   useEffect(() => {
     if (!aya) return
     const el = document.getElementById(`a-${aya}`)

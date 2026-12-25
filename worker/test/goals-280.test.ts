@@ -70,7 +70,7 @@ describe('every kind of repeat and span', () => {
     const r = rem({ repeat: 'weekdays', weekdays: [1, 4] }) // Monday, Thursday
     expect(daysOf(plan([goal('a', r)], now, 'Asia/Riyadh', 14))).toEqual(['2026-12-03', '2026-12-07', '2026-12-10', '2026-12-14'])
   })
-  it('from one date to another, both included; «يوم ويوم» counted from the span’s first day', () => {
+  it('from one date to another, both included; «كل يومين» counted from the span’s first day', () => {
     expect(daysOf(plan([goal('a', rem({ span: { kind: 'range', from: '2026-12-03', to: '2026-12-05' } }))], now))).toEqual(['2026-12-03', '2026-12-04', '2026-12-05'])
     expect(daysOf(plan([goal('a', rem({ repeat: 'alternate', span: { kind: 'range', from: '2026-12-03', to: '2026-12-09' } }))], now))).toEqual(['2026-12-03', '2026-12-05', '2026-12-07', '2026-12-09'])
   })
@@ -115,7 +115,7 @@ describe('midnight, the time zone, the clock', () => {
     // the ids are the day's and the slot's: the same day keeps its id after a flight (the plan replaces it in place)
     expect(ry[0].id).toBe(ld[0].id)
   })
-  it('a clock change: the hour stays the wall-clock hour; a time the clock skips rings the hour after; «يوم ويوم» keeps its rhythm', () => {
+  it('a clock change: the hour stays the wall-clock hour; a time the clock skips rings the hour after; «كل يومين» keeps its rhythm', () => {
     const r = rem({ time: '09:00', repeat: 'alternate', start: '2027-03-26' })
     const a = plan([goal('a', r)], '2027-03-26T00:00:00Z', 'Europe/London', 6)
     expect(daysOf(a)).toEqual(['2027-03-26', '2027-03-28', '2027-03-30'])
@@ -230,12 +230,18 @@ describe('one budget with the prayers (64 on the iPhone)', () => {
           if (b.alerts.length < IOS_PENDING_LIMIT || b.goals.length === 0) expect(kept.has(p.id)).toBe(true)
         }
         for (const g of b.goals) expect(g.at).toBeLessThanOrEqual(NOW.getTime() + GOAL_DAYS * DAY)
-        // when there is room after what comes first (the week's bells and linked adhkar, the settings' other alerts of
-        // the goals' days), the goals get all of it
+        // the room after what comes first (the week's bells and linked adhkar) goes to the goals and the settings' other
+        // alerts of the goals' days together, the nearest first whichever it is: neither ever pushes the other out whole
+        // (until prayers-first-1225 the goals came after the others: with everything on and a full week of bells, none)
         const gEnd = NOW.getTime() + GOAL_DAYS * DAY
-        const first = base.filter((a) => ((isBell(a.kind) || a.kind === 'adhkarMorning' || a.kind === 'adhkarEvening') && a.at <= floor) || a.at <= gEnd).length
-        const near = goals.filter((g) => g.at <= gEnd).length
-        expect(b.goals.length).toBe(Math.min(near, Math.max(0, IOS_PENDING_LIMIT - first)))
+        const early = (a: { kind: string; at: number }) => (isBell(a.kind) || a.kind === 'adhkarMorning' || a.kind === 'adhkarEvening') && a.at <= floor
+        const first = base.filter(early).length
+        const near = goals.filter((g) => g.at <= gEnd)
+        const shared = [...base.filter((a) => !early(a) && a.at <= gEnd), ...near].sort((x, y) => x.at - y.at || x.id - y.id).slice(0, IOS_PENDING_LIMIT - first)
+        const goalIds = new Set(near.map((g) => g.id))
+        expect(b.goals.map((g) => g.id)).toEqual(shared.filter((a) => goalIds.has(a.id)).map((a) => a.id))
+        expect(b.goals.length, 'a goal reminder is never left without a place').toBeGreaterThan(0)
+        for (const a of shared) expect(kept.has(a.id)).toBe(true)
         expect(b.alerts.map((a) => a.at)).toEqual([...b.alerts.map((a) => a.at)].sort((x, y) => x - y))
       })
     }

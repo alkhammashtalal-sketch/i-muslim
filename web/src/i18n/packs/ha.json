@@ -714,6 +714,14 @@
  "web/src/native/share-text.ts#PLAY_STORE_NAME": {
   "": "Play Store"
  },
+ "web/src/quran/read/strings.ts#READ": {
+  "fromAyah": "Daga aya ta {n}",
+  "repeatAyat": "Maimaita ayoyi",
+  "downloadSura": "Sauke surar",
+  "downloadSub": "Don saurare ba tare da intanet ba",
+  "fromStart": "Daga farkon surar",
+  "about": "Game da wannan bugu da karatun"
+ },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "Saurara",
   "listenAyah": "Saurari ayar",
@@ -1111,6 +1119,7 @@
   "dayLabel": "{hijri}, {greg}",
   "fastingLegend": "Ranakun da ake son yin azumi",
   "courtLine": "Bisa kalandar Ummul Ƙura; don Ramadan da Idi biyu, sanarwar Kotun Ƙoli ce abin dogaro.",
+  "countryLine": "Bisa kalandar Ummul Ƙura; don Ramadan da Idi biyu, sanarwar ƙasarku ce abin dogaro.",
   "adjustDate": "Daidaita kwanan wata ±",
   "offsetTitle": "Daidaita kwanan watan Hijira",
   "offsetNow": "Daidaitawarka: kwanaki {n}",
@@ -1622,7 +1631,7 @@
   "askThis": "Tambayi: {q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "Raba ilimi",
+  "make": "Raba a matsayin kati",
   "sheetTitle": "Raba ilimi",
   "sheetSub": "Yaɗa shi",
   "sections": "Sassa",
@@ -1946,9 +1955,11 @@
   "untilRamadan": "Ramadan zai fara cikin {d}",
   "firstDay": "Ranarsa ta farko: {date}",
   "dayOf": "Rana ta {n} ta Ramadan",
+  "nightOf": "Dare na {n} na Ramadan",
   "leftIftar": "Lokacin da ya rage zuwa buɗa baki",
   "leftFajr": "Lokacin da ya rage zuwa kiran sallar Asuba",
   "fastToday": "Azumin yau: {d}",
+  "fastTomorrow": "Azumin gobe: {d}",
   "tableTitle": "Lokutan watan",
   "colDay": "Rana",
   "colDate": "Kwanan wata",
@@ -1958,6 +1969,8 @@
   "tableNote": "Lokutan lissafin manhajar ne na wurinka, da hanyar da aka saita a allon lokutan sallah.",
   "aboutSuhoor": "Game da ƙarshen sahur",
   "arabicOnly": "Fatawar da Larabci, kamar yadda take a shafin Shaikh.",
+  "fatwaRest": "Sauran fatawar",
+  "sendTable": "Aika jadawalin Ramadan",
   "lockStart": "Nuna ƙirgar lokaci a Allon Kulle",
   "lockEnd": "Dakatar da ƙirgar lokaci",
   "lockOn": "Ƙirgar lokaci tana a Allon Kulle yanzu.",
@@ -3722,7 +3735,8 @@
   "alarmTitle": "Sahur",
   "alarmSub": "Kiran sallar Asuba {time}",
   "notifBody": "Kiran sallar Asuba da {time}, bayan {d}.",
-  "snooze": "Jinkirta"
+  "snooze": "Jinkirta",
+  "doubt": "Idan an sanar da Idi, kada ku yi azumi yau. Idan ba a sanar ba, ku cika talatin."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "A shirye tun daga buɗewar farko",
@@ -3826,8 +3840,8 @@
  "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
   "now": "Yanzu",
   "times": "Zikiran lokaci",
-  "tabMawaqif": "Zikiran lokuta",
-  "tabDuas": "Zikirai da addu'o'i",
+  "tabMawaqif": "Zikirai",
+  "tabDuas": "Addu'o'i",
   "groupDay": "Ranarka",
   "groupSky": "Tafiya da sama",
   "groupFasting": "Azumi",
@@ -3859,6 +3873,35 @@
   "allLooks": "Duk zane-zane",
   "buildSub": "Zaɓi kowane sashe da kanka",
   "preview": "Samfoti"
+ },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "Salon zane",
+  "newBadge": "Sabo",
+  "ornate": "Mai ado",
+  "ornateSub": "Firam-firam na zinariya da zane-zane",
+  "ink": "Tawada",
+  "inkSub": "Natsuwa, rubutu ne a gaba",
+  "appearanceTitle": "Kamanni",
+  "auto": "Kai-tsaye tare da Asuba da Magariba",
+  "autoSub": "Rana daga Asuba, dare daga Magariba",
+  "system": "Kamar yadda aka saita a waya",
+  "day": "Kullum rana",
+  "night": "Kullum dare",
+  "note": "Ba ya canjawa yayin da kake karatu; yana canjawa idan ka buɗe manhajar ko ka koma wani allo.",
+  "credit": "Salon Tawada yana rubuta kanun labarai da rubutun karatu da Markazi Text, ƙarƙashin SIL Open Font License.",
+  "licence": "Rubutun lasisi",
+  "searchStyle": "salo, jigo, zane, kama",
+  "searchAppearance": "kamanni, duhu, haske, dare, rana",
+  "tapDone": "Taɓa “{done}” bayan ka faɗe shi."
+ },
+ "web/src/v2/occasions-art/strings.ts#OCC_ART": {
+  "look": "Adon lokuta na musamman",
+  "lookHint": "A watan Ramadan da ranakun Idi biyu, ana ƙawata shafin farko da shafin Ramadan da fitilu ko taurari masu rataye, sannan su koma yadda suke.",
+  "nextLine": "Sallah ta gaba: {p}, {when}",
+  "suhoorIftar": "Sahur da buda baki",
+  "allTimes": "Duk lokuta",
+  "greetMeaning": "Allah Ya karɓa daga gare mu da kuma daga gare ka",
+  "eidGuidance": "Shiriyarsa ﷺ a ranar Idi"
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Tambayoyinka na kwanan nan",

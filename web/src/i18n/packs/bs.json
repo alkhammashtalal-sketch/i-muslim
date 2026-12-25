@@ -687,6 +687,14 @@
  "web/src/native/share-text.ts#PLAY_STORE_NAME": {
   "": "Play Store"
  },
+ "web/src/quran/read/strings.ts#READ": {
+  "fromAyah": "Od ajeta {n}",
+  "repeatAyat": "Ponovi ajete",
+  "downloadSura": "Preuzmi suru",
+  "downloadSub": "Za slušanje bez interneta",
+  "fromStart": "Od početka sure",
+  "about": "O ovom izdanju i učenju"
+ },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "Slušaj",
   "listenAyah": "Slušaj ajet",
@@ -1087,6 +1095,7 @@
   "dayLabel": "{hijri}, {greg}",
   "fastingLegend": "Dani u kojima je preporučen post",
   "courtLine": "Po kalendaru Ummul-Kura; za ramazan i dva bajrama mjerodavna je objava Vrhovnog suda.",
+  "countryLine": "Po kalendaru Ummul-Kura; za ramazan i dva bajrama mjerodavna je objava vaše zemlje.",
   "adjustDate": "Podesi datum ±",
   "offsetTitle": "Podesi hidžretski datum",
   "offsetNow": "Vaše podešavanje: {n} dana",
@@ -1601,7 +1610,7 @@
   "askThis": "Pitajte: {q}"
  },
  "web/src/v2/cards/strings.ts#CARDS": {
-  "make": "Podijeli znanje",
+  "make": "Podijeli kao karticu",
   "sheetTitle": "Podijeli znanje",
   "sheetSub": "Proširi dalje",
   "sections": "Dijelovi",
@@ -1927,9 +1936,11 @@
   "untilRamadan": "Ramazan počinje za {d}",
   "firstDay": "Njegov prvi dan: {date}",
   "dayOf": "{n}. dan ramazana",
+  "nightOf": "{n}. noć ramazana",
   "leftIftar": "Preostalo do iftara",
   "leftFajr": "Preostalo do sabahskog ezana",
   "fastToday": "Današnji post: {d}",
+  "fastTomorrow": "Sutrašnji post: {d}",
   "tableTitle": "Vremena mjeseca",
   "colDay": "Dan",
   "colDate": "Datum",
@@ -1939,6 +1950,8 @@
   "tableNote": "Vremena su vlastito računanje aplikacije za vaše mjesto, metodom postavljenom na ekranu namaskih vremena.",
   "aboutSuhoor": "O kraju sehura",
   "arabicOnly": "Fetva na arapskom, kako je na šejhovoj stranici.",
+  "fatwaRest": "Nastavak fetve",
+  "sendTable": "Pošalji ramazanski raspored",
   "lockStart": "Prikaži odbrojavanje na zaključanom ekranu",
   "lockEnd": "Zaustavi odbrojavanje",
   "lockOn": "Odbrojavanje je sada na zaključanom ekranu.",
@@ -3715,7 +3728,8 @@
   "alarmTitle": "Sehur",
   "alarmSub": "Sabah-ezan u {time}",
   "notifBody": "Sabah-ezan je u {time}, za {d}.",
-  "snooze": "Odgodi"
+  "snooze": "Odgodi",
+  "doubt": "Ako je Bajram objavljen, danas ne postite. Ako nije, upotpunite trideset dana."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "Spremno od prvog otvaranja",
@@ -3819,8 +3833,8 @@
  "web/src/v2/polish/mawaqif/strings-mawaqif-premium.ts#MQ_PREMIUM_TEXT": {
   "now": "Sada",
   "times": "Zikrovi doba dana",
-  "tabMawaqif": "Zikrovi trenutaka",
-  "tabDuas": "Zikrovi i dove",
+  "tabMawaqif": "Zikrovi",
+  "tabDuas": "Dove",
   "groupDay": "Vaš dan",
   "groupSky": "Putovanje i nebo",
   "groupFasting": "Post",
@@ -3853,6 +3867,35 @@
   "allLooks": "Svi dizajni",
   "buildSub": "Sami izaberite svaki dio",
   "preview": "Pregled"
+ },
+ "web/src/theme/strings-ink.ts#INK_TEXT": {
+  "styleTitle": "Stil dizajna",
+  "newBadge": "Novo",
+  "ornate": "Ukrašeni",
+  "ornateSub": "Zlatni okviri i slike",
+  "ink": "Mastilo",
+  "inkSub": "Smiren, pismo u središtu",
+  "appearanceTitle": "Izgled",
+  "auto": "Automatski sa sabahom i akšamom",
+  "autoSub": "Dan od sabaha, noć od akšama",
+  "system": "Prema postavci telefona",
+  "day": "Uvijek dan",
+  "night": "Uvijek noć",
+  "note": "Ne mijenja se dok čitate; mijenja se kad otvorite aplikaciju ili pređete na drugi ekran.",
+  "credit": "Stil Mastilo piše naslove i tekst za čitanje fontom Markazi Text, pod licencom SIL Open Font License.",
+  "licence": "Tekst licence",
+  "searchStyle": "stil, tema, dizajn, izgled",
+  "searchAppearance": "izgled, tamno, svijetlo, noć, dan, tamni način",
+  "tapDone": "Dodirnite „{done}“ kada ga izgovorite."
+ },
+ "web/src/v2/occasions-art/strings.ts#OCC_ART": {
+  "look": "Izgled za posebne dane",
+  "lookHint": "U ramazanu i na dva bajrama početna i ramazanska stranica ukrašene su visećim fenjerima ili zvijezdama, a zatim se vraćaju na staro.",
+  "nextLine": "Sljedeći namaz: {p}, {when}",
+  "suhoorIftar": "Sehur i iftar",
+  "allTimes": "Sva vremena",
+  "greetMeaning": "Neka Allah primi od nas i od vas",
+  "eidGuidance": "Njegova uputa ﷺ za bajram"
  },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Vaša nedavna pitanja",

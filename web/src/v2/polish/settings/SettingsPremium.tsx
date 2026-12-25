@@ -79,8 +79,11 @@ import { reduced } from '../../motion/tokens'
 import type { InkAxes } from '../../ink-centre'
 import { PaintedHeader } from '../header/PaintedHeader'
 import { stopUp } from '../../../components/Sheet'
+import { useInk } from '../../in-style'
 import { Ico, type SpIcon } from './icons'
 import { pieces, searchRows, type Hit, type Ranges, type SearchRow } from './settings-search'
+import type { InkSearch } from '../../../theme/ink-search'
+import type * as SettingsSkin from '../../../theme/settings/skin'
 import { SETTINGS_PREMIUM_TEXT } from './strings-settings-premium'
 import '../../motion/motion.css'
 import './settings-premium.css'
@@ -135,6 +138,56 @@ const AskSettings = import.meta.env.VITE_POLISH_ASK === 'on' ? lazy(() => import
 // «منبّه السحور» and «ضبط التاريخ الهجري» (Ramadan 1.4.0), as SettingsSheet loads them.
 const SuhoorSettings = lazy(() => import('../../../native/SuhoorSettings'))
 const HijriSettings = lazy(() => import('../../daily/HijriAdjust'))
+// «نمط التصميم» and «المظهر» («حبر», relay/w1/topics/settings-premium.md, addendum 15 Dec 07:05): in «عام» after the
+// language, before the three cards, in a build with VITE_THEME_INK=on only, lazily (theme/StyleSettings.tsx, the same
+// block as the old sheet's); off, dead code and no chunk. The search's words for its two rows come with it
+// (theme/ink-search.ts), read as the choice changes.
+const StyleSettings = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../../theme/StyleSettings')) : null
+type InkSearchMod = { inkSearch: (lang: Lang) => InkSearch; onStylePrefs: (f: () => void) => () => void }
+function useInkSearchOn(lang: Lang) {
+  const [mod, setMod] = useState<InkSearchMod | null>(null)
+  const [tick, setTick] = useState(0)
+  useEffect(() => {
+    let off = () => undefined as void
+    let live = true
+    void (import.meta.env.VITE_THEME_INK === 'on' ? import('../../../theme/ink-search') : Promise.resolve(null)).then(
+      (m) => {
+        if (!m || !live) return
+        setMod(m)
+        off = m.onStylePrefs(() => setTick((n) => n + 1))
+      },
+      () => undefined,
+    )
+    return () => {
+      live = false
+      off()
+    }
+  }, [])
+  return useMemo(() => (mod ? mod.inkSearch(lang) : null), [mod, lang, tick])
+}
+const useInkSearch: (lang: Lang) => InkSearch | null = import.meta.env.VITE_THEME_INK === 'on' ? useInkSearchOn : () => null
+
+// The page's dress in «حبر» (theme/settings/skin.tsx, the board settings.png), in a build with VITE_THEME_INK=on only: read
+// while the style is «حبر» (undefined till it comes), null in «مزخرف», and where it could not be read. The page keeps its
+// elements as the style is changed in it, so nothing opened, written or searched is lost.
+type Skin = typeof SettingsSkin
+function useSkinOn(): Skin | null | undefined {
+  const inked = useInk()
+  const [skin, setSkin] = useState<Skin | null>()
+  useEffect(() => {
+    if (!inked || skin) return
+    let live = true
+    void (import.meta.env.VITE_THEME_INK === 'on' ? import('../../../theme/settings/skin') : Promise.reject(new Error())).then(
+      (m) => live && setSkin(m),
+      () => live && setSkin(null),
+    )
+    return () => {
+      live = false
+    }
+  }, [inked, skin])
+  return inked ? skin : null
+}
+const useSkin: () => Skin | null | undefined = import.meta.env.VITE_THEME_INK === 'on' ? useSkinOn : () => null
 
 const SCAN_ICONS: Record<string, SpIcon> = {
   'ak-set-keep': 'save',
@@ -183,6 +236,27 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
 
   const dialog = useRef<HTMLDialogElement>(null)
   const scroller = useRef<HTMLDivElement>(null)
+  // the page opens once its dress is in; «حبر» chosen in the open page: the dress it has stays till the other has come
+  const dress = useSkin()
+  const shown = useRef(false)
+  const skin = dress === undefined && shown.current ? null : dress
+  const ready = skin !== undefined
+  // in «حبر» what scrolls is the page's main, under its head; the place is kept as the style changes, the card just pressed
+  // still under the finger
+  const place = useRef(0)
+  const held = useRef<{ card: Element; top: number } | null>(null)
+  const scrolls = useCallback(() => (skin === null ? scroller.current : (scroller.current?.querySelector<HTMLElement>('.sp-main') ?? null)), [skin])
+  const scrollsNow = useRef(scrolls)
+  useLayoutEffect(() => {
+    scrollsNow.current = scrolls
+    if (!open) place.current = 0
+    const el = scrolls()
+    if (!open || !el) return
+    el.scrollTop = place.current
+    if (held.current?.card.isConnected) el.scrollTop += held.current.card.getBoundingClientRect().top - held.current.top
+    held.current = null
+    return skin?.follow(el)
+  }, [open, scrolls, skin])
   const list = useRef<HTMLDivElement>(null)
   const openRef = useRef(open)
   // the dialog, as Sheet.tsx opens and closes its own: the page takes the focus, Esc closes it, a nested sheet's close
@@ -191,17 +265,18 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
     openRef.current = open
     const d = dialog.current
     if (!d) return
-    if (open && !d.open) {
+    if (open && ready && !d.open) {
       d.showModal()
       d.focus({ preventScroll: true })
     }
     if (!open && d.open) d.close()
+    shown.current = d.open
     if (!open) {
       setQ('')
       setLookOpen(false)
       setSoundOpen(false)
     }
-  }, [open])
+  }, [open, ready])
 
   // every framed word and icon centred by its ink, read lazily once the page is drawn (PremiumPage.tsx's way)
   useEffect(() => {
@@ -210,13 +285,13 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
     let alive = true
     let stop: (() => void) | undefined
     void import('../../ink-nudge').then((m) => {
-      if (alive) stop = m.watchNudge(el, SP_FRAMES)
+      if (alive) stop = m.watchNudge(el, skin ? skin.SETTINGS_FRAMES : SP_FRAMES)
     })
     return () => {
       alive = false
       stop?.()
     }
-  }, [open])
+  }, [open, skin])
 
   const look = homeLookOf(settings.look)
   const mineOn = !!settings.mineOn && !!settings.mine
@@ -257,9 +332,10 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
     return () => mo.disconnect()
   }, [open, native])
   const sound = useMemo(() => ({ value: soundValue, adhan: adhanOffered, open: soundOpen, toggle: () => setSoundOpen((o) => !o), show: () => setSoundOpen(true) }), [soundValue, adhanOffered, soundOpen])
+  const ink = useInkSearch(lang)
   const rows = useMemo(
-    () => buildRows({ lang, t, settings, pins, reciter, native, openLook, setPinFor, update, onLanguage, onBuild, onReciters, onDownloads, onSources, onAbout, onInstall, onClear, onDemo, onClose, sound }),
-    [lang, t, settings, pins, reciter, native, openLook, update, onLanguage, onBuild, onReciters, onDownloads, onSources, onAbout, onInstall, onClear, onDemo, onClose, sound],
+    () => buildRows({ lang, t, settings, pins, reciter, native, openLook, setPinFor, update, onLanguage, onBuild, onReciters, onDownloads, onSources, onAbout, onInstall, onClear, onDemo, onClose, sound, ink }),
+    [lang, t, settings, pins, reciter, native, openLook, update, onLanguage, onBuild, onReciters, onDownloads, onSources, onAbout, onInstall, onClear, onDemo, onClose, sound, ink],
   )
 
   /** A row of the page brought into view, focused, and lit for a moment: a result with no single control, or (opened)
@@ -271,11 +347,11 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
     window.setTimeout(() => {
       if (!(el instanceof HTMLElement)) return
       const behavior: ScrollBehavior = reduced() ? 'auto' : 'smooth'
-      const sc = scroller.current
+      const sc = scrollsNow.current()
       if (opened && sc) {
         const ctl = el.matches('[aria-controls]') ? el : el.querySelector('[aria-controls]')
         const box = ctl ? document.getElementById(ctl.getAttribute('aria-controls')!) : null
-        const head = sc.querySelector('.ph')?.getBoundingClientRect().bottom ?? 0
+        const head = sc.querySelector('.ph')?.getBoundingClientRect().bottom ?? (sc === scroller.current ? 0 : sc.getBoundingClientRect().top)
         const r = el.getBoundingClientRect()
         const top = r.top
         const bottom = Math.max(r.bottom, box?.getBoundingClientRect().bottom ?? 0)
@@ -403,7 +479,7 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
     <dialog
       ref={dialog}
       // the ornate style's root (settings-premium.css, every rule under it): a sibling style takes its own root here
-      className="sp-dialog sp-ornate"
+      className={skin === null ? 'sp-dialog sp-ornate' : 'sp-dialog sp-inked'}
       tabIndex={-1}
       aria-label={t.settings}
       data-testid="settings-premium"
@@ -423,6 +499,13 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
           className="sp"
           data-light={light}
           style={{ '--sp-in': `${rtl ? -24 : 24}px` } as CSSProperties}
+          onScrollCapture={(e) => {
+            if (e.target === scrolls()) place.current = (e.target as HTMLElement).scrollTop
+          }}
+          onClickCapture={(e) => {
+            const card = e.target instanceof Element ? e.target.closest('[data-style-choice]') : null
+            held.current = card && { card, top: card.getBoundingClientRect().top }
+          }}
           onClick={(e: SyntheticEvent) => {
             if (e.target instanceof Element && e.target.closest('.sp-row, .sp-press, .ph-back, .sp-seg button, .v2-appicon')) feel('tap')
           }}
@@ -430,10 +513,10 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
           {/* the drawings of the live previews, made outside the page, one at a time (Thumbs.tsx); the look's whole page
               draws its own while it is open */}
           {thumbPage && !lookOpen && createPortal(<ThumbFactory page={thumbPage} />, document.body)}
-          <TimeLayer part="paper" light={light} rtl={rtl} sticky />
-          <PaintedHeader title={t.settings} light={light} rtl={rtl} backLabel={t.close} onBack={close} />
+          {skin === null && <TimeLayer part="paper" light={light} rtl={rtl} sticky />}
+          {skin === null ? <PaintedHeader title={t.settings} light={light} rtl={rtl} backLabel={t.close} onBack={close} /> : skin && <skin.Head title={t.settings} backLabel={t.close} onBack={close} />}
           <main className="sp-main">
-            {light === 'night' && <TimeLayer part="stars" whole={WHOLE} />}
+            {skin === null && light === 'night' && <TimeLayer part="stars" whole={WHOLE} />}
             <div className="sp-search" role="search">
               <Ico name="search" size={18} className="sp-search-ic" />
               <input
@@ -499,6 +582,16 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
                     </Suspense>
                   </div>
                 </div>
+                {/* «نمط التصميم» then «المظهر» (VITE_THEME_INK): the search finds them by these keys */}
+                {import.meta.env.VITE_THEME_INK === 'on' && StyleSettings ? (
+                  <div className="sp-ink" data-sp-key="style">
+                    <div data-sp-key="appearance">
+                      <Suspense fallback={null}>
+                        <StyleSettings />
+                      </Suspense>
+                    </div>
+                  </div>
+                ) : null}
               </Group>
 
               {/* «مظهر يومك»: the chosen design, drawn live, and «صمّم صفحتك»; «كل التصاميم» opens its whole page */}
@@ -817,6 +910,8 @@ export type RowsInput = Pick<Props, 'settings' | 'update' | 'onLanguage' | 'onBu
   setPinFor: (type: PinType) => void
   /** «صوت تنبيه الصلاة» (the app only): the chosen sound's name, and its panel (the sounds and the adhan's settings) */
   sound?: { value?: string; adhan?: boolean; open: boolean; toggle: () => void; show: () => void }
+  /** «نمط التصميم» and «المظهر» (VITE_THEME_INK, theme/ink-search.ts): their words, or nothing without the flag */
+  ink?: InkSearch | null
 }
 
 /** The page's own rows by key, each with its texts and its tap: the list draws them and the search finds them, so a
@@ -841,6 +936,11 @@ export function buildRows(x: RowsInput): Record<string, SpRow> {
     const r: Record<string, SpRow> = {}
     const add = (key: string, row: Omit<SpRow, 'key'>) => (r[key] = { key, ...row })
     add('language', { group: groups.general, icon: 'globe', title: t.language, value: lng, valueLang: lngTag, end: 'chev', act: onLanguage, testid: 'settings-language' })
+    // «نمط التصميم» and «المظهر» («حبر»): drawn by StyleSettings in «عام»; a result shows the block in its place
+    if (import.meta.env.VITE_THEME_INK === 'on' && x.ink) {
+      add('style', { group: groups.general, icon: 'look', title: x.ink.style.title, value: x.ink.style.value, words: x.ink.style.words, end: 'chev', searchOnly: true })
+      add('appearance', { group: groups.general, icon: 'moon', title: x.ink.appearance.title, value: x.ink.appearance.value, words: x.ink.appearance.words, end: 'chev', searchOnly: true })
+    }
     // «مظهر يومك»: the card and its names (each design's own, «تصميمي», «صمّم صفحتك»)
     add('look', { group: groups.look, icon: 'look', title: sky.section, sub: sky.hint, end: 'chev', act: () => openLook(), testid: 'sp-look-all', searchOnly: true })
     add('build', { group: groups.look, icon: 'look', title: b.title, sub: S.buildSub, end: 'chev', act: onBuild, searchOnly: true })

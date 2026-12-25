@@ -104,7 +104,7 @@ describe('the server’s offset and the alarm stopped (Android)', () => {
     expect(code(`${PKG}/suhoor/SuhoorAlarmPlugin.java`)).toContain('o.put("ramadanOn", ramadanOn.booleanValue());')
     expect(st).toContain('if (g == SuhoorRules.NO_GLOBAL) return;')
     expect(st).toContain('if (!SuhoorRules.fresher(at, sp.getLong("globalAt", -1))) return;')
-    expect(st).toContain('SuhoorRules.wanted(s.optBoolean("on"), slots(s), now, SuhoorRules.DAYS, global(ctx, s), ramadanOn(ctx, s))')
+    expect(st).toContain('SuhoorRules.wanted(s.optBoolean("on"), slots(s), now, SuhoorRules.DAYS, global(ctx, s), ramadanOn(ctx, s), eids(ctx))')
     const sv = code(`${PKG}/suhoor/SuhoorService.java`)
     expect(sv).toContain('if (ACTION_STOP.equals(a)) SuhoorStore.noteStop(this);')
     expect(code(`${PKG}/suhoor/SuhoorAlarmPlugin.java`)).toContain('public void lastStop(PluginCall call)')
@@ -137,6 +137,15 @@ describe('the Android guards', () => {
     expect(s).toContain('long near = first > 0 && !exact(ctx) && mayWake(ctx) ? SuhoorRules.nearAt(now, first) : -1;')
     expect(r).toContain('if (intent.getLongExtra("at", 0) > System.currentTimeMillis() + SuhoorRules.LEAD_MS) SuhoorStore.rearm(ctx);')
   })
+  it('its line is whole when the notification is opened, by both ways of ringing: the thirtieth’s says what to do either way, and is not cut at one line', () => {
+    const n = code(`${PKG}/suhoor/SuhoorNote.java`)
+    const base = n.slice(n.indexOf('static NotificationCompat.Builder base('), n.indexOf('private static String channel('))
+    expect(base).toContain('.setContentText(sub)')
+    expect(base).toContain('.setStyle(new NotificationCompat.BigTextStyle().bigText(sub))')
+    // and nothing puts another style in its place
+    expect(n.match(/\.setStyle\(/g)).toHaveLength(1)
+    expect(code(`${PKG}/suhoor/SuhoorService.java`)).not.toContain('.setStyle(')
+  })
   it('never rung late: an alarm arriving at or after Fajr rings nothing; a restart re-arms without ringing', () => {
     const r = code(`${PKG}/suhoor/SuhoorReceiver.java`)
     expect(r).toContain('if (fajr > 0 && System.currentTimeMillis() >= fajr) return;')
@@ -158,9 +167,18 @@ describe('the Android guards', () => {
     expect(code(`${PKG}/MainActivity.java`)).toContain('registerPlugin(com.alkhammashtalal.imuslim.suhoor.SuhoorAlarmPlugin.class);')
     expect(code(`${PKG}/suhoor/SuhoorAlarmPlugin.java`)).toContain('@CapacitorPlugin(name = "SuhoorAlarm")')
   })
-  it('the adhan’s service is as it was (b1a9715b4); its receiver and plugin changed only for the guards (fix-f4-kb-1221)', () => {
+  it('the adhan’s service is as it was (b1a9715b4) but for what its notification opens (adhan-tap-1224); its receiver and plugin changed only for the guards (fix-f4-kb-1221) and that link', () => {
     const was = execFileSync('git', ['show', `b1a9715b4:${PKG}/adhan/AdhanService.java`], { cwd: ROOT, encoding: 'utf8' })
-    expect(read(`${PKG}/adhan/AdhanService.java`)).toBe(was)
+    // the tap alone: the link with the prayer is made in AdhanAlarmPlugin.openIntent; how it rings and stops is untouched
+    const tap: [string, string][] = [
+      ['import com.alkhammashtalal.imuslim.MainActivity;\n', ''],
+      ['notification(String title, String body, String stop) {\n', 'notification(String title, String body, String stop, String prayer) {\n'],
+      ['        Intent open = new Intent(this, MainActivity.class).setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_SINGLE_TOP);\n        open.setData(android.net.Uri.parse("imuslim://today/times"));\n', ''],
+      ['PendingIntent.getActivity(this, 0, open, ', 'PendingIntent.getActivity(this, 0, AdhanAlarmPlugin.openIntent(this, prayer), '],
+      ['getString(R.string.adhan_stop) : stop);\n', 'getString(R.string.adhan_stop) : stop, intent.getStringExtra("prayer"));\n'],
+    ]
+    for (const [x] of tap) expect(was.split(x), x).toHaveLength(2)
+    expect(read(`${PKG}/adhan/AdhanService.java`)).toBe(tap.reduce((t, [x, y]) => t.replace(x, y), was))
     // the suhoor never reaches the adhan's code (adhan-guard-f4.test.ts pins the guards themselves)
     for (const f of ['adhan/AdhanReceiver.java', 'adhan/AdhanAlarmPlugin.java', 'adhan/AdhanGuardRules.java']) expect(code(`${PKG}/${f}`), f).not.toMatch(/[Ss]uhoor/)
   })

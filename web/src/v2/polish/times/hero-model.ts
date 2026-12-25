@@ -10,6 +10,7 @@
 // No time is computed here: every instant comes from the times screen's own state (prayer-state.ts, daily/prayer.ts).
 // The stars are drawn from a seeded draw, clear of the heading, the crescent and the horizon (§ز 3).
 import type { DayTimes } from '../../../daily/prayer'
+import { starPts } from '../../home/mihrab/geo'
 
 /** The board's frame: gen_rtl.py hero(), W2 728, Hs 330, the path from x 124 to 684, its horizon 30 above the foot and
  *  its height 58. */
@@ -125,21 +126,9 @@ export function nightStars(rtl: boolean, g = BOARD): { sparks: Spark[]; dots: Do
   return { sparks, dots }
 }
 
-/** The four-pointed star (base.py spark). */
-export function sparkPoints(cx: number, cy: number, r: number): string {
-  const k = r * 0.2
-  const p = [
-    [cx, cy - r],
-    [cx + k, cy - k],
-    [cx + r, cy],
-    [cx + k, cy + k],
-    [cx, cy + r],
-    [cx - k, cy + k],
-    [cx - r, cy],
-    [cx - k, cy - k],
-  ]
-  return p.map(([x, y]) => `${x.toFixed(1)},${y.toFixed(1)}`).join(' ')
-}
+/** The app's eight-pointed star in the place of the board's four-pointed one (base.py spark), which small read as a plus (the art
+ *  critic's survey, 24 December): at eight tenths of its reach, the same weight to the eye. */
+export const sparkPoints = (cx: number, cy: number, r: number): string => starPts(cx, cy, r * 0.8)
 
 /** The eight-pointed star (base.py star8). */
 export function star8Points(cx: number, cy: number, r: number): string {

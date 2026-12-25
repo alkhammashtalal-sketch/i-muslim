@@ -2,10 +2,11 @@
 // relay/w1/0072-review-queue/design-audit/mawaqif/models_final.html), read only in a build with VITE_POLISH_EMPTY=on:
 //   1. the three time cards with their paintings (art/t_*.webp: the board's t_dawn, t_dusk, t_night), the one the time
 //      asks for in the lapis with «الآن», by the adhkar page's own function (adhkar-model.ts partNow), nothing new;
-//   2. a switch of two in place of the rows of chips: «أذكار المواقف» and «أذكار وأدعية»;
-//   3. «أذكار المواقف»: the 28 situations in five groups, in the topic's order (mawaqif-premium.ts MQ_GROUPS), each
+//   2. a switch of two in place of the rows of chips: «أذكار», the situations (its name Talal's: DECISIONS.md, reply 0059), and
+//      «أدعية» (two in three of its sections' hadiths ask);
+//   3. «أذكار»: the 28 situations in five groups, in the topic's order (mawaqif-premium.ts MQ_GROUPS), each
 //      card its icon (mawaqif/icons.tsx as it is) in a gold-ringed circle and its name from data/mawaqif.json;
-//   4. «أذكار وأدعية»: HadeethEnc's sections 465, 313, 302, 307, 308 by their current names;
+//   4. «أدعية»: HadeethEnc's sections 465, 313, 302, 307, 308 by their current names;
 //   6. no button for the adhkar page's sections drawn from the situations (travel, sleep, toilet, food, fasting): they
 //      are cards here; their code stays (Adhkar.tsx SectionCards) and an old link to one still opens it;
 //   7. the header shrinks with the scroll and the switch stays in view under it; the page ends above the floating bar.

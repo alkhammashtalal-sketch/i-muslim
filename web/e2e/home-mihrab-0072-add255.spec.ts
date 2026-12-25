@@ -1,6 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
+import { qudsiRoute } from './helpers/worker-data'
 
 // add-on 0072-add255 §1–§2: the home as sections with skins, and the default look «السماء في المحراب» (board
 // HomeFinal2) with the golden Kaaba. Run on the app's own build (vite preview): BASE_URL=http://localhost:<port>.
@@ -18,11 +19,13 @@ const RIYADH = { lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh', source: 'c
 const DAY = '2026-11-20'
 const SHOTS = process.env.SHOTS ?? ''
 
-async function open(page: Page, o: { lang?: string; at?: string; place?: boolean; look?: string; q?: string; heading?: boolean } = {}) {
+async function open(page: Page, o: { lang?: string; at?: string; place?: boolean; look?: string; q?: string; heading?: boolean; qudsi?: boolean } = {}) {
   const lang = o.lang ?? 'ar'
   await page.clock.install({ time: new Date(`${DAY}T${o.at ?? '16:40'}:00+03:00`) })
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
   await page.route(/^https?:\/\/[^/]+\/api\//, (r) => r.abort())
+  // the day's hadith qudsi where the build has none of its files (web/public/qudsi, outside git)
+  if (o.qudsi) await qudsiRoute(page)
   await page.addInitScript(
     ([lang, place, look, heading]) => {
       localStorage.setItem('muslim.welcome.v1', '1')
@@ -232,13 +235,13 @@ test.describe('the golden Kaaba (§2.6): three states, the heading source mocked
     await push(page, bearing, 5, -1)
     await expect(k).toHaveAttribute('data-state', 'off')
     await expect(page.getByTestId('mihrab-kaaba-arrow')).toHaveCount(0)
-    await expect(page.getByTestId('mihrab-kaaba-label')).toHaveText('اضغط لتفعيل القبلة')
+    await expect(page.getByTestId('mihrab-kaaba-label')).toHaveText('اضغط لترى اتجاه القبلة')
   })
-  test('off with no place (no permission): the Kaaba still, «اضغط لتفعيل القبلة»; a tap opens the Qibla page', async ({ page }) => {
+  test('off with no place (no permission): the Kaaba still, «اضغط لترى اتجاه القبلة»; a tap opens the Qibla page', async ({ page }) => {
     await open(page, { heading: true, place: false })
     await expect(page.getByTestId('mihrab-kaaba')).toHaveAttribute('data-state', 'off')
     await expect(page.getByTestId('mihrab-kaaba-arrow')).toHaveCount(0)
-    await expect(page.getByTestId('mihrab-kaaba-label')).toHaveText('اضغط لتفعيل القبلة')
+    await expect(page.getByTestId('mihrab-kaaba-label')).toHaveText('اضغط لترى اتجاه القبلة')
     await shotKaaba(page, 'kaaba-off.png')
     await page.getByTestId('mihrab-kaaba').click()
     await expect(page).toHaveURL(/\/today\/qibla/)
@@ -269,17 +272,17 @@ test.describe('stage C fixes: the hero’s weather, and one title per card', () 
         JSON.stringify({ lat: 24.7, lng: 46.7, fetched: Date.parse('2026-11-20T10:05:00Z'), time, cloud: Array(n).fill(5), precip: Array(n).fill(0), code: Array(n).fill(0), temp: Array(n).fill(27.2) }),
       )
     })
-  test('with weather: «الرياض ✦ صحو ٢٧°», the «°» after the number as on the board', async ({ page }) => {
+  test('with weather: «الرياض، صحو ٢٧°» (no «✦» on the home: 24 December, round 2, item 2), the «°» after the number as on the board', async ({ page }) => {
     await seedWeather(page)
     await open(page, { at: '13:00' })
     const city = page.locator('[data-testid=mihrab-date] .mh-city')
-    await expect(city).toHaveText(/^الرياض ✦ \S+ \u2067٢٧°\u2069$/)
+    await expect(city).toHaveText(/^الرياض، \S+ \u2067٢٧°\u2069$/)
     expect(await degreeSide(page, '[data-testid=mihrab-date] .mh-city')).toBe('left')
   })
-  test('with weather, in English: «Riyadh ✦ … 27°», the «°» right of the number', async ({ page }) => {
+  test('with weather, in English: «Riyadh · … 27°», the «°» right of the number', async ({ page }) => {
     await seedWeather(page)
     await open(page, { lang: 'en', at: '13:00' })
-    await expect(page.locator('[data-testid=mihrab-date] .mh-city')).toHaveText(/ ✦ .+ \u206627°\u2069$/)
+    await expect(page.locator('[data-testid=mihrab-date] .mh-city')).toHaveText(/ · .+ \u206627°\u2069$/)
     expect(await degreeSide(page, '[data-testid=mihrab-date] .mh-city')).toBe('right')
   })
   test('without weather: the city alone', async ({ page }) => {
@@ -288,9 +291,9 @@ test.describe('stage C fixes: the hero’s weather, and one title per card', () 
   })
   test('the day’s cards: the band is the title, drawn once; the count line, the text and the controls stay', async ({ page }) => {
     const errs = errorsOf(page)
-    await open(page, { at: '13:00' })
+    await open(page, { at: '13:00', qudsi: true })
     const sec = page.getByTestId('mihrab-card-qudsi')
-    if (await sec.isHidden()) test.skip(true, 'no qudsi bundle in this build (DATA_DIR)')
+    await expect(sec).toBeVisible()
     const band = (await sec.locator('.mh-band-h').innerText()).trim()
     // every text drawn in the card (ignoring what is kept for screen readers only) holds the title no more
     const drawn = await sec.locator('.yd-frame').evaluate((f) => {

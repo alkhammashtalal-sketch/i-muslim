@@ -1,0 +1,602 @@
+/* «الأذكار» and «أذكار المواقف» in «حبر» (all-pages-1224/screens/adhkar.png and dhikr.png, and their code, models_mqi.py and
+ * models_rest.py under pages.py): what is these screens' own over the kit (theme/kit/kit.css), read with them alone.
+ *   .ai  the home: the three times, the switch, the situations in their stars;
+ *   .al  a list and a situation's page: the adhkar page's own cards (daily/tools.css, adhkar/virtue.css, mawaqif/mawaqif.css)
+ *        between hairlines, no card, no gold frame, no coloured badge; the words to say the largest, in Amiri;
+ *   .af  the reading mode: the chips, one dhikr in the manuscript's frame, the controls at the foot.
+ * Every text, grade, source and count is the page's; nothing here hides one. */
+
+/* ---------- The home ---------- */
+.ai .ik-h {
+  margin: 24px 0 10px;
+}
+.ai-times {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 8px;
+  margin: 8px 0 14px;
+}
+.ai-time {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  min-height: 103px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--muted);
+  font: inherit;
+  cursor: pointer;
+}
+.ai-time .ik-star:not(.is-now) {
+  color: var(--muted);
+}
+.ai-time-t {
+  font-size: 0.9375rem;
+  line-height: 1.4;
+  text-align: center;
+}
+.ai-time.is-now .ai-time-t {
+  font-weight: 600;
+  color: var(--text);
+}
+/* four on a phone; fewer when the words are larger than their column */
+.ai-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(max(4.6rem, 22%), 1fr));
+  gap: 14px 4px;
+  margin: 4px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.ai-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 0;
+  color: var(--text);
+  text-decoration: none;
+}
+.ai-tile-t {
+  max-width: 100%;
+  font-size: 0.84375rem;
+  line-height: 1.35;
+  text-align: center;
+  overflow-wrap: anywhere;
+  /* only a word longer than its column is parted, and never in its first or last letters */
+  hyphens: auto;
+  -webkit-hyphenate-limit-before: 5;
+  -webkit-hyphenate-limit-after: 4;
+  hyphenate-limit-chars: 10 5 4;
+}
+/* the two of fasting: half a line each, between hairlines (mawaqif/ink/ink-2-scrolled.png) */
+.ai-grid.is-wide {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 16px;
+}
+.ai-grid.is-wide li {
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+}
+.ai-grid.is-wide .ai-tile {
+  flex-direction: row;
+  gap: 12px;
+  padding: 7px 0;
+}
+.ai-grid.is-wide .ai-tile-t {
+  font-size: 0.9375rem;
+  font-weight: 500;
+  text-align: start;
+}
+.ai-auto {
+  display: grid;
+  flex: none;
+  width: 40px;
+  place-items: center;
+}
+.ai .mq-order {
+  margin-top: 6px;
+}
+.ai .mq-order summary {
+  min-height: 52px;
+  font-weight: 500;
+}
+.ai .mq-order ol {
+  margin: 0;
+  border: 0;
+  border-top: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+}
+.ai .mq-order-row {
+  padding-inline: 0;
+  border-bottom: 1px solid var(--hair);
+}
+.ai .mq-order-row + .mq-order-row {
+  border-top: 0;
+}
+
+/* ---------- A list, and a situation's page ---------- */
+/* the situation's own wrapper (its swipe), which the ornate sheet lays out where that one is read */
+:root[data-style='ink'] .mq-page-p {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+}
+.al .al-list {
+  gap: 0;
+  padding: 0;
+}
+.al .tool-card {
+  padding: 20px 0 16px;
+  border: 0;
+  border-bottom: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.al .tool-card h2.tool-title {
+  font-weight: 500;
+}
+.al .tool-note {
+  margin: 14px 0 0;
+}
+.al .tool-subhead {
+  margin: 22px 0 0;
+  color: var(--gold-dark);
+}
+.ai .dhikr-intro,
+.ai .mq-intro {
+  margin: 0 0 10px;
+  font-size: 0.90625rem;
+  font-weight: 500;
+  line-height: 1.6;
+  text-align: center;
+  color: var(--gold-dark);
+}
+/* the words to say: the largest on the page, in Amiri, nothing round them but their room */
+.ai .dhikr-box {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  font-family: var(--font-text);
+  font-size: 1.3125rem;
+  font-weight: 700;
+  line-height: 1.95;
+  text-align: center;
+  text-wrap: balance;
+  color: var(--text);
+}
+.as .mq-words {
+  text-wrap: balance;
+}
+/* its lines even; and where the engine can keep a long one's last line from one word («القبر)»), that */
+@supports (text-wrap: pretty) {
+  .ai .dhikr-box,
+  .as .mq-words {
+    text-wrap: pretty;
+  }
+}
+.ai .tool-text {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.ai .tool-text p {
+  color: var(--text);
+}
+/* the words to say inside a whole hadith: shaded, as the page's own note says, by a breath of the gold */
+.ai .tool-text mark {
+  border-radius: 4px;
+  background: rgba(163, 130, 75, 0.14);
+  color: var(--text);
+}
+.ik-page[data-light='night'].ai .tool-text mark {
+  background: rgba(205, 174, 114, 0.16);
+}
+.ai .tool-tr .lbl,
+.ai .dhikr-hisn .lbl,
+.ai .dhikr-virtue .lbl {
+  color: var(--gold-dark);
+}
+/* the grade and the takhrij: one quiet line, as the board */
+.ai .dhikr-src,
+.ai .tool-meta,
+.ai .mq-src {
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2px 12px;
+  margin: 12px 0 0;
+  font-size: 0.8125rem;
+  color: var(--muted);
+}
+/* 3008's morning: our line that the hadith has the evening's words, a line of the source above it */
+.ai .tool-card > .dhikr-composed {
+  margin: 4px 0 0;
+  text-align: center;
+  text-wrap: balance;
+}
+.ai .tool-badge,
+.ai .tool-badge-tr,
+.ai .tool-badge.hasan,
+.ai .tool-badge-tr.hasan {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--text);
+}
+.ai .tool-src-tr {
+  justify-content: center;
+  text-align: center;
+}
+.ai .dhikr-more,
+.ai .mq-full summary,
+.ai .adhkar-times summary {
+  min-height: 48px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--text);
+}
+.ai .tool-source {
+  min-height: 48px;
+}
+.ai .tool-count {
+  justify-content: center;
+}
+.ai .tool-count button {
+  border: 0;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--gold);
+  color: var(--text);
+}
+.ai .adhkar-times {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.ai .dhikr-virtue {
+  margin: 16px 0 0;
+  padding: 14px 0 0;
+  border: 0;
+  border-top: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.ai .dhikr-virtue-words {
+  color: var(--text);
+}
+.ai .dhikr-virtue-explain {
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+/* ---------- A situation's page ---------- */
+.as-star {
+  display: flex;
+  justify-content: center;
+  margin: 4px 0 14px;
+}
+.as .mq-stages {
+  gap: 12px 8px;
+  justify-content: center;
+  margin: 0 0 14px;
+}
+.as .mq-stage {
+  position: relative;
+  min-height: 36px;
+  padding: 5px 14px;
+  border: 0;
+  border-radius: 18px;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  color: var(--muted);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+.as .mq-stage::after,
+.as .mq-nx::after {
+  content: '';
+  position: absolute;
+  inset: -4px 0;
+}
+.as .mq-stage[aria-pressed='true'] {
+  background: transparent;
+  box-shadow: inset 0 0 0 1.5px var(--text);
+  color: var(--text);
+  font-weight: 600;
+}
+.as .mq-card {
+  padding: 4px 0 0;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+/* the manuscript's frame (BoxFrames.tsx), round the situation's words and round the ayat to recite, here and in the reading
+ * mode: its room, as the kit's */
+.as .mq-card .mq-box,
+.as .mq-card .dhikr-quran,
+.as .mq-card .dhikr-suras,
+.af .af-card .dhikr-quran,
+.af .af-card .dhikr-suras {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 220px;
+  box-sizing: border-box;
+  margin: 12px 0 6px;
+  padding: 38px 22px 32px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+/* two long suras to open in the reader: side by side, in the frame's middle */
+.as .mq-card .dhikr-suras,
+.af .af-card .dhikr-suras {
+  flex-direction: row;
+  align-content: center;
+  align-items: center;
+}
+.as .mq-words {
+  position: relative;
+  font-size: 1.3125rem;
+  font-weight: 700;
+  line-height: 1.95;
+}
+.as .mq-aside {
+  opacity: 1;
+}
+.as .mq-wording {
+  padding: 0;
+  text-align: center;
+}
+.as .mq-note {
+  text-align: center;
+}
+.as .mq-full,
+.as .mq-awake {
+  margin-inline: 0;
+}
+.as .mq-full {
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+}
+.as .mq-awake {
+  font-size: 0.8125rem;
+  text-align: center;
+}
+/* what Android adds under a situation (native/android/Mawaqif.tsx), in the controls' edge: the one filled button is the foot's */
+.as .mq-android .mq-nx {
+  position: relative;
+  min-height: 42px;
+  padding: 6px 20px;
+  border: 0;
+  border-radius: 21px;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  color: var(--text);
+  font-size: 0.9375rem;
+  font-weight: 500;
+}
+/* «شارك كبطاقة» under a dhikr of a list or a situation, as the reading mode's: a gold line, never filled */
+.ai .cd-make-row {
+  margin: 14px 0 0;
+}
+.ai .cd-make {
+  position: relative;
+  min-height: 42px;
+  padding: 6px 18px;
+  border: 0;
+  border-radius: 21px;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--gold);
+  color: var(--text);
+  font-size: 0.90625rem;
+  font-weight: 500;
+}
+.ai .cd-make::after {
+  content: '';
+  position: absolute;
+  inset: -4px 0;
+}
+
+/* ---------- The reading mode ---------- */
+.af {
+  /* the names its sheet reads (focus.css), in «حبر»'s own */
+  --fx-lapis: var(--text);
+  --fx-line: var(--hair);
+}
+.af .ik-scroll {
+  touch-action: pan-y;
+}
+.af .ik-chips {
+  margin-top: 6px;
+  touch-action: pan-x pan-y;
+}
+@media (max-width: 385px) {
+  .af .ik-chip {
+    padding-inline: 11px;
+  }
+}
+.af .af-intro {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  margin: 8px 0 0;
+  font-size: 0.90625rem;
+  font-weight: 500;
+  line-height: 1.6;
+  text-align: center;
+  color: var(--gold-dark);
+}
+.af .dhikr-box {
+  font-size: 1.28125rem;
+}
+.af .af-src {
+  margin: 12px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  text-align: center;
+  text-wrap: balance;
+  color: var(--muted);
+}
+.af .af-composed {
+  margin-top: 4px;
+}
+.af-acts {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 16px;
+}
+html[data-fx-move] .af-card,
+html[data-fx-move] .af-end {
+  view-transition-name: fx-card;
+}
+/* before view transitions (iOS 15–17) the dhikr comes in from its side, and with less motion it fades (AdhkarFocus.tsx
+ * `enter`), by the reading mode's own moves (focus.css) */
+.af [data-enter='left'] {
+  animation: fx-in-left var(--motion-slow) var(--ease-enter);
+}
+.af [data-enter='right'] {
+  animation: fx-in-right var(--motion-slow) var(--ease-enter);
+}
+.af [data-enter='fade'] {
+  animation: fx-fade var(--motion-fast) linear;
+}
+@media (prefers-reduced-motion: reduce) {
+  .af [data-enter='left'],
+  .af [data-enter='right'] {
+    animation: none;
+  }
+}
+/* the words that did not come, and «try again»: on the page itself, clear of the chips */
+.af .tool-card {
+  margin-top: 16px;
+  padding: 12px 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  text-align: center;
+}
+.af-of {
+  margin: 0 0 8px;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  text-align: center;
+  color: var(--muted);
+}
+.af-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+/* the two quiet arrows, at the page's sides, and between them the one filled button */
+.af-row > .ik-ib:first-child {
+  margin-inline-start: -12px;
+}
+.af-row > .ik-ib:last-child {
+  margin-inline-end: -12px;
+}
+.af-row > .ik-ib:disabled {
+  opacity: 0.35;
+}
+.af-done {
+  flex: 1 1 0;
+  flex-wrap: wrap;
+  gap: 0 12px;
+  min-width: 0;
+  min-height: 56px;
+  padding: 8px 20px;
+  border-radius: 28px;
+  font-size: 1.125rem;
+}
+/* «٢ من ٣», where the hadith states a number: beside the word, behind a hairline of the button's own words */
+.af-n {
+  padding-inline-start: 12px;
+  border-inline-start: 1px solid;
+  border-inline-start: 1px solid color-mix(in srgb, currentcolor 40%, transparent);
+  font-size: 0.9375rem;
+  font-weight: 400;
+  line-height: 1.4;
+  font-variant-numeric: tabular-nums;
+}
+.af-hint {
+  margin: 8px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  text-align: center;
+  color: var(--muted);
+}
+.af-end {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 64px 0 24px;
+  text-align: center;
+}
+.af-end h2 {
+  margin: 8px 0 0;
+  font-family: var(--font-display);
+  font-size: 1.875rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+[dir='ltr'] .af-end h2 {
+  font-family: var(--font-ui);
+  font-size: 1.5rem;
+}
+.af-end p {
+  margin: 0 0 12px;
+  font-size: 0.9375rem;
+  color: var(--muted);
+}
+/* the sheet: the raised layer, as every sheet of «حبر» */
+.af .fx-sheet {
+  border-radius: 28px 28px 0 0;
+  background: var(--raised);
+  box-shadow: inset 0 1px 0 var(--hair);
+}
+.af .fx-sheet .fx-grab {
+  background: var(--hair);
+}
+.af .fx-sheet .fx-rule {
+  opacity: 0.45;
+}
+.af .fx-sheet .dhikr-virtue:first-child {
+  margin-top: 4px;
+  padding-top: 0;
+  border-top: 0;
+}
+@media (forced-colors: active) {
+  .ai .tool-count button,
+  .ai .cd-make,
+  .as .mq-stage,
+  .as .mq-nx {
+    border: 1px solid ButtonText;
+  }
+  .as .mq-stage[aria-pressed='true'] {
+    outline: 2px solid Highlight;
+  }
+}

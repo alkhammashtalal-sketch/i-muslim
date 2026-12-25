@@ -144,7 +144,8 @@ describe('off by default: nothing changes without VITE_POLISH_NEWMUSLIM=on', () 
       }
     }
     walk('web/src')
-    expect(hits.sort()).toEqual(['web/src/native/device.ts', 'web/src/native/notify.ts'])
+    // and the same page in «حبر», in a chunk of its own behind the same switch and VITE_THEME_INK
+    expect(hits.sort()).toEqual(['web/src/native/device.ts', 'web/src/native/notify.ts', 'web/src/theme/newmuslim/NewMuslimInk.tsx', 'web/src/theme/newmuslim/listen.tsx'])
     expect(code(`${DIR}/NewMuslim.tsx`)).toMatch(/import\('\.\/premium\/NewMuslimPremium'\)/)
   })
   it('the phone’s plan is the same with the reminder’s alerts given and the switch off; on, they are added', async () => {
@@ -465,7 +466,8 @@ describe('«استمع»: the reciter’s voice as the Quran reader plays it, hi
   it('a stop beside it while a recitation is on, as the reader has', () => {
     const src = code(`${PDIR}/NewMuslimPremium.tsx`)
     expect(src).toMatch(/\{on && \(\s*<button type="button" className="pe-btn nmp-act" onClick=\{stop\} data-testid="nm-listen-stop">\s*<IcStopS \/>\s*<span>\{t\.stop\}<\/span>/)
-    expect(read('web/src/quran/Listen.tsx')).toMatch(/\{on && \(\s*<button type="button" className="btn listen-stop" onClick=\{stop\}>/)
+    // the reader's own is in its player at the foot now (24 December 2026, reader-1224)
+    expect(read('web/src/quran/read/ReaderParts.tsx')).toMatch(/\{p\.on && \(\s*<button type="button" className="rdr-btn listen-stop" onClick=\{p\.stop\}/)
   })
   it('online with the sura timed (the server’s render is online): «استمع» beside «افتحها في المصحف»', () => {
     const html = render('ar', h(TextFrame, { id: 'quran:47:19', lang: 'ar', tr: null }))
