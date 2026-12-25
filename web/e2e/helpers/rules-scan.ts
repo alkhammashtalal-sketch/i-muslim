@@ -46,9 +46,9 @@ export function scan(o: { at: number; decor: string; top: number; bottom: number
   }
   type R = { left: number; top: number; right: number; bottom: number }
   const onScreen = (r: R) => r.bottom > o.top && r.top < H - o.bottom && r.right > 0 && r.left < W
-  /** What a control paints: its box when painted, else its text and icons. */
-  const inkOf = (e: Element): R | null => {
-    if (painted(e)) return e.getBoundingClientRect()
+  /** What a control paints: its box when painted, else its text and icons (`words`: those alone). */
+  const inkOf = (e: Element, words = false): R | null => {
+    if (!words && painted(e)) return e.getBoundingClientRect()
     let u: R | null = null
     const add = (r: R) => {
       if (r.right - r.left < 0.5 || r.bottom - r.top < 0.5) return
@@ -73,30 +73,52 @@ export function scan(o: { at: number; decor: string; top: number; bottom: number
     return null // apart on both axes (diagonal), or over each other (overlap-0072-add263's ride)
   }
   const CONTROL = 'button, a[href], [role=button], [role=radio], [role=tab], [role=switch], input:not([type=hidden]), textarea, select, summary'
+  // What rolls beside a part that stands (a page's head, its foot bar) passes it at every distance: the two are compared where the
+  // rolling part stands still, its start under the head and its end over the bar.
+  type At = { e: Element; r: R; w: Element | null }
+  const windowOf = (e: Element): Element | null => {
+    for (let x = e.parentElement; x; x = x.parentElement) if (/(auto|scroll)/.test(getComputedStyle(x).overflowY) && x.scrollHeight > x.clientHeight + 1) return x
+    return null
+  }
+  const passing = (a: At, b: At) => {
+    const rolls = (p: At, q: At) => !!p.w && !p.w.contains(q.e) && (p.r.bottom <= q.r.top + 1 ? p.w.scrollHeight - p.w.clientHeight - p.w.scrollTop > 1 : p.w.scrollTop > 0)
+    return a.w !== b.w && (rolls(a, b) || rolls(b, a))
+  }
+  // The rows of one list, each as wide as the list, with a line between them or none: they touch by design, and what stands apart
+  // is what they show (a row's words from the next row's).
+  const rows = (a: Element, b: Element) => {
+    let [p, q] = [a, b]
+    while (p.parentElement && !p.parentElement.contains(b)) p = p.parentElement
+    while (q.parentElement && !q.parentElement.contains(a)) q = q.parentElement
+    const own = (e: Element) => alpha(getComputedStyle(e).backgroundColor) >= 0.15 || getComputedStyle(e).boxShadow !== 'none' || parseFloat(getComputedStyle(e).borderTopLeftRadius) >= 4
+    const [r, t] = [p.getBoundingClientRect(), q.getBoundingClientRect()]
+    return p.tagName === q.tagName && a.classList[0] === b.classList[0] && Math.abs(r.width - t.width) < 1 && r.width > p.parentElement!.clientWidth * 0.8 && ![a, b, p, q].some(own)
+  }
 
   // near: buttons
   const controls = [...document.querySelectorAll(CONTROL)]
     .filter((e) => !e.parentElement?.closest(CONTROL) && !e.closest(o.decor) && shown(e))
-    .map((e) => ({ e, r: inkOf(e), f: fixed(e) }))
-    .filter((x): x is { e: Element; r: R; f: boolean } => !!x.r && onScreen(x.r))
+    .map((e) => ({ e, r: inkOf(e), f: fixed(e), w: windowOf(e) }))
+    .filter((x): x is { e: Element; r: R; f: boolean; w: Element | null } => !!x.r && onScreen(x.r))
   for (let i = 0; i < controls.length; i++)
     for (let j = i + 1; j < controls.length; j++) {
       const a = controls[i]
       const b = controls[j]
-      if (a.f !== b.f || a.e.contains(b.e) || b.e.contains(a.e)) continue
-      const g = gap(a.r, b.r)
+      if (a.f !== b.f || a.e.contains(b.e) || b.e.contains(a.e) || passing(a, b)) continue
+      const words = rows(a.e, b.e) ? [inkOf(a.e, true), inkOf(b.e, true)] : null
+      const g = words ? (words[0] && words[1] ? gap(words[0], words[1]) : null) : gap(a.r, b.r)
       if (g !== null && g < 8) out.push({ kind: 'near', at: o.at, detail: `${name(a.e)} and ${name(b.e)} ${g.toFixed(1)} px apart` })
     }
   // near: texts of different blocks (a card, a section, a button: one block's own lines are its typography)
   const UNIT = `[data-card], .yd-frame, .wc, .mh-card, section, form, header, nav, footer, li, label, ${CONTROL}`
-  const texts: { el: Element; unit: Element | null; r: R; f: boolean }[] = []
+  const texts: { el: Element; unit: Element | null; r: R; f: boolean; w: Element | null }[] = []
   const tw = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT)
   for (let n = tw.nextNode(); n; n = tw.nextNode()) {
     const el = n.parentElement
     if (!n.textContent?.trim() || !el || el.closest('svg, script, style, .sr-only, [hidden]') || el.closest(o.decor) || !shown(el)) continue
     const rg = document.createRange()
     rg.selectNodeContents(n)
-    for (const r of rg.getClientRects()) if (r.width >= 1 && r.height >= 1 && onScreen(r)) texts.push({ el, unit: el.closest(UNIT), r, f: fixed(el) })
+    for (const r of rg.getClientRects()) if (r.width >= 1 && r.height >= 1 && onScreen(r)) texts.push({ el, unit: el.closest(UNIT), r, f: fixed(el), w: windowOf(el) })
   }
   const outside = texts.filter((t) => !t.el.closest(CONTROL))
   for (let i = 0; i < outside.length; i++)
@@ -104,6 +126,9 @@ export function scan(o: { at: number; decor: string; top: number; bottom: number
       const a = outside[i]
       const b = outside[j]
       if (a.f !== b.f || a.unit === b.unit || (a.unit && b.unit && (a.unit.contains(b.unit) || b.unit.contains(a.unit)))) continue
+      if (passing({ e: a.el, r: a.r, w: a.w }, { e: b.el, r: b.r, w: b.w })) continue
+      // the points of one list are one block, as a paragraph's lines are
+      if (a.unit?.tagName === 'LI' && b.unit?.tagName === 'LI' && a.unit.parentElement === b.unit.parentElement && !painted(a.unit) && !painted(b.unit)) continue
       const g = gap(a.r, b.r)
       if (g !== null && g < 8) out.push({ kind: 'near', at: o.at, detail: `«${a.el.textContent!.trim().slice(0, 16)}» and «${b.el.textContent!.trim().slice(0, 16)}» (${name(a.el)} / ${name(b.el)}) ${g.toFixed(1)} px apart` })
     }
@@ -210,9 +235,11 @@ export const measure = (page: Page, lang: string) =>
     const scope: Element = dlg ?? document.body
     const AR = /[؀-ۿ]/
     const seen = (e: Element) => {
+      // (what a closed fold holds has its boxes all the same, under what follows the fold: no reader sees it)
+      if (!e.checkVisibility()) return false
       const r = e.getBoundingClientRect()
       const s = getComputedStyle(e)
-      return r.width > 0 && r.height > 0 && s.visibility !== 'hidden' && s.display !== 'none' && !e.closest('[inert], [aria-hidden="true"], .sr-only')
+      return r.width > 0 && r.height > 0 && s.visibility !== 'hidden' && !e.closest('[inert], [aria-hidden="true"], .sr-only')
     }
     const name = (e: Element) => {
       const c = typeof e.className === 'string' && e.className ? `.${e.className.trim().split(/\s+/).slice(0, 2).join('.')}` : ''
@@ -241,8 +268,25 @@ export const measure = (page: Page, lang: string) =>
       }
     }
     // glue: what each control paints
-    const box = (e: Element) => {
-      if (painted(e)) return e.getBoundingClientRect()
+    // (as scan has them: what rolls beside a part that stands, and the rows of one list)
+    const windowOf = (e: Element) => {
+      for (let x = e.parentElement; x; x = x.parentElement) if (/(auto|scroll)/.test(getComputedStyle(x).overflowY) && x.scrollHeight > x.clientHeight + 1) return x
+      return null
+    }
+    const rolls = (p: Element, q: Element) => {
+      const w = windowOf(p)
+      return !!w && !w.contains(q) && (p.getBoundingClientRect().bottom <= q.getBoundingClientRect().top + 1 ? w.scrollHeight - w.clientHeight - w.scrollTop > 1 : w.scrollTop > 0)
+    }
+    const rows = (a: Element, b: Element) => {
+      let [p, q] = [a, b]
+      while (p.parentElement && !p.parentElement.contains(b)) p = p.parentElement
+      while (q.parentElement && !q.parentElement.contains(a)) q = q.parentElement
+      const own = (e: Element) => !clear(getComputedStyle(e).backgroundColor) || getComputedStyle(e).boxShadow !== 'none' || parseFloat(getComputedStyle(e).borderTopLeftRadius) >= 4
+      const [r, t] = [p.getBoundingClientRect(), q.getBoundingClientRect()]
+      return p.tagName === q.tagName && a.classList[0] === b.classList[0] && Math.abs(r.width - t.width) < 1 && r.width > p.parentElement!.clientWidth * 0.8 && ![a, b, p, q].some(own)
+    }
+    const box = (e: Element, words = false) => {
+      if (!words && painted(e)) return e.getBoundingClientRect()
       const rs: DOMRect[] = []
       const w = document.createTreeWalker(e, NodeFilter.SHOW_TEXT)
       for (let t = w.nextNode(); t; t = w.nextNode()) if (t.textContent?.trim()) {
@@ -264,8 +308,10 @@ export const measure = (page: Page, lang: string) =>
       .filter((x): x is { e: Element; r: DOMRect } => !!x.r)
     for (let i = 0; i < ctl.length; i++)
       for (let j = i + 1; j < ctl.length; j++) {
-        const a = ctl[i].r
-        const b = ctl[j].r
+        if (rolls(ctl[i].e, ctl[j].e) || rolls(ctl[j].e, ctl[i].e)) continue
+        const words = rows(ctl[i].e, ctl[j].e)
+        const a = (words && box(ctl[i].e, true)) || ctl[i].r
+        const b = (words && box(ctl[j].e, true)) || ctl[j].r
         const vy = Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top)
         const vx = Math.min(a.right, b.right) - Math.max(a.left, b.left)
         let gap: number | null = null

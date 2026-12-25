@@ -16,8 +16,7 @@ import { DECOR, measure, scan, type Finding } from './helpers/rules-scan'
 //   spacing  no letter-spacing on Arabic; no Latin inside an Arabic line;
 //   centre   the framed controls' words centred by their ink (on the Mac alone, with the phone's fonts).
 // The home has its own, in every look (spacing-talal1216.spec.ts, home-top-talal1216.spec.ts), and the top of a page that moves its own
-// (daily-top-1225.spec.ts). A finding known and answered stands in rules-screens-1225-known.json with its reason: what is not there falls,
-// and so does a line there that is no longer found.
+// (daily-top-1225.spec.ts). A finding known and answered stands in rules-screens-1225-known.json with its reason; what is not there falls.
 //   cd web && npx vite --port <p> & BASE_URL=http://localhost:<p> [RULES_ONLY=times,books] [RULES_OUT=<dir>] npx playwright test e2e/rules-screens-1225.spec.ts --project=mobile
 test.skip(/workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never a deployed link')
 test.skip(({ isMobile }) => !isMobile, 'one project: the sizes are set here')

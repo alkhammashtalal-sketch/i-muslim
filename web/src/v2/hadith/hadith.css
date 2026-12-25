@@ -160,6 +160,10 @@
 .hd-source.is-static {
   cursor: default;
 }
+/* …8 points under the button of the cards (CLAUDE.md §8, 16 December), where they stood 4 apart */
+.hd-part > .cd-make-row + .hd-source {
+  margin-top: 8px;
+}
 .hd-source-icon {
   flex: none;
   color: var(--gold-dark);

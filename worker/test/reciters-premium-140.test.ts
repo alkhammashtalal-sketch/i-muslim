@@ -103,12 +103,16 @@ describe('off: «القرّاء» and «التنزيلات» as they were (ramad
     expect(read('web/src/v2/reading/Reciters.tsx').replace("overflowWrap: 'anywhere', wordBreak: 'break-word'", "overflowWrap: 'anywhere'")).toBe(git('show', `${BASE}:web/src/v2/reading/Reciters.tsx`))
     // reading.css but for two things outside the page: the opening words of an ayah, which wrap since the council of 24 Dec
     // 2026 (item 9), and the ayat inside Ibn Kathir's English in the app's Naskh, by the language their paragraphs carry
-    // (gate-rest-1225; arabic-type-talal1216.test.ts)
+    // (gate-rest-1225; arabic-type-talal1216.test.ts); and, by «لا نصّين أو زرّين بينهما أقل من 8pt» (Talal, 16 December, CLAUDE.md §8),
+    // the chips 8 points apart where they were 6, and «اشرح لي بلغتي» 8 under the source's line (rules-screens-1225.spec.ts)
     const css = (s: string) => s.replace(/\/\*(?:(?!\*\/)[\s\S])*\*\/\s*\.rd-first \{[^}]*\}/, '')
     const was = git('show', `${BASE}:web/src/v2/reading/reading.css`)
     const [amiri, naskh] = [".rd-qf p[dir='rtl'] {\n  font-family: 'Amiri', var(--font-ar, serif);", ".rd-qf p[lang='ar'] {\n  font-family: var(--font-text);"]
-    expect(was.split(amiri)).toHaveLength(2)
-    expect(css(read('web/src/v2/reading/reading.css'))).toBe(css(was).replace(amiri, naskh))
+    const [six, eight] = [6, 8].map((n) => `.rd-chips {\n  display: flex;\n  flex-wrap: wrap;\n  gap: ${n}px;\n}`)
+    const source = '/* The source line under every part (V2 rule 1) and its «about the source» facts. */\n'
+    const explain = '/* «Explain in my language» 8 points under the source\'s line, two lines long on a narrow phone (CLAUDE.md §8, 16 December). */\n.rd-section .explain-btn {\n  margin-top: 8px;\n}\n'
+    for (const x of [amiri, six, source]) expect(was.split(x)).toHaveLength(2)
+    expect(css(read('web/src/v2/reading/reading.css'))).toBe(css(was).replace(amiri, naskh).replace(six, eight).replace(source, explain + source))
     expect(import.meta.env.VITE_POLISH_RECITERS).toBeUndefined()
   })
   for (const lang of ['ar', 'en', 'ur'] as Lang[]) {
