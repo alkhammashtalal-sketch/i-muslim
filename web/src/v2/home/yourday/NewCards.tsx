@@ -47,13 +47,13 @@ export function NextPrayerCard() {
   const { now, place, prefs, today } = useDayLine()
   const placeName = usePlaceName(place)
   const state = useMemo(() => (place && today ? prayerState(place, now, prefs, today) : null), [place, now, prefs, today])
-  // no line on the wait on the morning of an Eid announced (occasions-art/look.ts)
+  // no line on the wait, nor Dhuhr's sunnahs, on the morning of an Eid announced (occasions-art/look.ts)
   const eidMorning = import.meta.env.VITE_OCC_LANTERNS === 'on' ? useEidMorning(state) : false // eslint-disable-line react-hooks/rules-of-hooks
   if (!place || !state) return <CompactCard seal={<IcClock size={22} />} title={H.nextPrayer} line={s.setCity} href={TIMES} large={large} testId="yd-nextPrayer" />
   // The widget's prayer card (add-on 0072-add220 §3); the line below as before outside «يومك».
   // The prayer whose time is current, or the wait (add-on 0072-add271 §4).
   const nowText = eidMorning ? undefined : nowShortText(state.now, lang, place.timeZone)
-  if (view) return <PrayerCard today={state.today} next={state.next} now={now} timeZone={place.timeZone} nowText={nowText} testId="yd-nextPrayer" />
+  if (view) return <PrayerCard today={state.today} next={state.next} now={now} timeZone={place.timeZone} nowText={nowText} sunan={!eidMorning} testId="yd-nextPrayer" />
   const at = timeOf(state.next.at, lang, place.timeZone)
   const when = [fill(s.inDuration, { d: duration(state.next.at.getTime() - now.getTime(), lang, s) }), nowText, placeName].filter(Boolean).join(' · ')
   return (

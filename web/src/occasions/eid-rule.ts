@@ -23,7 +23,7 @@
 //     does; the ornaments and the greeting go from the day's Fajr to its Maghrib (engine.ts eidNow).
 //   - The thirtieth of Sha'ban may be the first of Ramadan until the server names the month: in words read on it or the day
 //     before, it is neither called to nor denied («لا يُصام»); it has its name and the line that the announcement decides
-//     (`maybeRamadan`).
+//     (`maybeRamadan`). The count to Ramadan does neither (`mayBeFirst`): «بعد يومين» on the twenty-ninth would deny the day after it.
 // This file alone answers whether a day is an Eid or of Tashreeq, or may be, and whether it still waits for the announcement:
 // the calendar and its lines (fasting-model.ts), the reminders and the seasons, «منبّه السحور» (native/suhoor.ts), the count
 // to iftar and «أيام الصيام» in the widgets (native/widget-iftar.ts `waits`, `undecided` here), and the list the phone keeps with
@@ -164,6 +164,13 @@ export function thirtieth(day: Ymd, offset: number, eids: Eids): 'told' | 'doubt
   if (dayWord(day, offset, eids)?.announced || ramadanDay(day, by) !== 30) return null
   const h = raw(day, by)
   return h?.month === 9 && eids.kingdom !== undefined && eids.named?.includes(monthNumber(h.year, 10)) ? 'told' : 'doubt'
+}
+/** The day after the twenty-ninth of Sha'ban by the Kingdom's calendar (the person's own where its announcements are not theirs),
+ *  whether the calendar calls it «٣٠ شعبان» or «١ رمضان», until the server has said Ramadan's month to this person: it may be the
+ *  first of Ramadan, and nobody has said. */
+export function mayBeFirst(day: Ymd, offset: number, eids: Eids): boolean {
+  const eve = raw(plus(day, -1), eids.kingdom ?? offset)
+  return eve?.month === 8 && eve.day === 29 && !(eids.kingdom !== undefined && eids.named?.includes(monthNumber(eve.year, 9)))
 }
 /** Whether the announcement still decides a day, as far as this phone knows and in words read on the day itself: the thirtieth of
  *  Ramadan or the Eid; the second of Shawwal, or the Eid; a day that is an Eid or of Tashreeq if its month began a day or two

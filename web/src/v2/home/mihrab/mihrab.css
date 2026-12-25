@@ -513,17 +513,27 @@
   color: #13306b;
   text-decoration: none;
 }
-/* on a day with that line it stands in the place of the hint «اضغط لترى اتجاه القبلة» (the medallion is tapped as ever, and the
- * compass, once it is on, says its word there), eight points under the medallion and over the band, so the next prayer's line
- * stands over the app's bar (the sky's foot gives the rest, and its own air: foot.ts); a day without it keeps its own */
-.mh-page[data-line] .mh-qlabel.is-off {
+/* on an occasion's own day its line stands in the place of the hint «اضغط لترى اتجاه القبلة» (the medallion is tapped as ever, and
+ * the compass, once it is on, says its word there), eight points under the medallion and over the band, so the next prayer's line
+ * stands over the app's bar (the sky's foot gives the rest, and its own air: foot.ts). On a day that only counts to one (`counts`)
+ * the hint keeps its place, eight points by its ink under the medallion, and the line is under it as it is under the compass's word;
+ * or under the prayers' table, where the phone has no room for both (foot.ts staysLow) */
+.mh-page[data-line=''] .mh-qlabel.is-off {
   display: none;
 }
-.mh-page[data-line] .mh-occ {
-  margin-top: 0;
+.mh-page[data-line] .mh-qlabel {
+  margin-top: -4px;
 }
-.mh-page[data-line] .mh-qlabel:not(.is-off) + .mh-occ {
+/* (a Malayalam letter and a Chinese one reach a point higher) */
+.mh-page[data-line] .mh-qlabel:lang(ml),
+.mh-page[data-line] .mh-qlabel:lang(zh) {
+  margin-top: -3px;
+}
+.mh-page[data-line] .mh-qlabel + .mh-occ {
   margin-top: 5px;
+}
+.mh-page[data-line=''] .mh-qlabel.is-off + .mh-occ {
+  margin-top: 0;
 }
 /* (the band is drawn 2 px under its box's top: TitleBand.tsx) */
 .mh-page[data-line] .mh-next {
@@ -536,11 +546,11 @@
 /* on a short screen (foot.ts SHORT) all the foot has leaves that band some points behind the app's bar: the line is lower there,
  * with six points over it and six under it, and the band as low as an occasion's (BAND_SHORT) */
 @media (max-height: 699.98px) {
-  .mh-page[data-line] .mh-occ {
+  .mh-page[data-line] .mh-qlabel + .mh-occ {
     min-height: 30px;
     padding-block: 3px;
   }
-  .mh-page[data-line] .mh-qlabel.is-off + .mh-occ {
+  .mh-page[data-line=''] .mh-qlabel.is-off + .mh-occ {
     margin-top: -3px;
   }
   .mh-page[data-line] .mh-next {
@@ -594,6 +604,9 @@
 }
 .mh-band-h {
   position: relative;
+  /* the band is drawn 2 px under its box's top (TitleBand.tsx, the picture's own -2): the title's box on the cartouche as it
+     is seen, so what is centred in it (ink-frames-rules8.ts) is centred there */
+  top: 2px;
   margin: 0 auto;
   width: calc(var(--cw, 150px) - 60px);
   height: 100%;
@@ -640,8 +653,10 @@
   color: #8a5a1c;
 }
 .mh-next-sunan {
-  margin: 0;
+  /* clear of the screen's edges: at Asr the German line was as wide as the iPhone SE */
+  margin: 0 24px;
   text-align: center;
+  text-wrap: balance;
   font: 400 13px var(--mh-plex);
   color: #5b4630;
 }
@@ -1138,7 +1153,7 @@
   color: #13306b;
 }
 .mh-tiles .sc-label {
-  font: 600 14px var(--mh-plex);
+  font: 600 calc(14px * var(--sc-fit, 1)) var(--mh-plex);
   line-height: 1.3;
   color: #2a1e14;
   text-align: center;
@@ -1365,7 +1380,7 @@
   height: 20px;
 }
 .mh-page .mh-tiles .sc-label {
-  font: 600 14px var(--mh-plex);
+  font: 600 calc(14px * var(--sc-fit, 1)) var(--mh-plex);
   line-height: 1.3;
   color: #2a1e14;
   overflow-wrap: anywhere;

@@ -35,6 +35,9 @@ export default function PremiumStars({ eid }: { eid: 'eidFitr' | 'eidAdha' }) {
     const lay = () => {
       // (at the head's full height only: shrunk by the scroll, its title is elsewhere, and the stars are not seen)
       if (parseFloat(el.style.getPropertyValue('--ph-k')) > 0) return
+      // (nor while the title comes in from the side as the page opens (premium-empty.css pe-in): read then, the stars stayed some
+      // 23 px to one side of it, one of them against its letters, or found no room and never came)
+      if (getComputedStyle(title).transform !== 'none') return
       const o = el.getBoundingClientRect()
       const range = document.createRange()
       range.selectNodeContents(title)
@@ -48,11 +51,17 @@ export default function PremiumStars({ eid }: { eid: 'eidFitr' | 'eidAdha' }) {
       setPairs((p) => (JSON.stringify(p) === JSON.stringify(next) ? p : next))
     }
     lay()
-    if (typeof ResizeObserver !== 'function') return
-    const ro = new ResizeObserver(lay)
-    ro.observe(el)
-    ro.observe(title)
-    return () => ro.disconnect()
+    const stands = () => requestAnimationFrame(lay)
+    title.addEventListener('animationend', stands)
+    title.addEventListener('animationcancel', stands)
+    const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(lay) : null
+    ro?.observe(el)
+    ro?.observe(title)
+    return () => {
+      title.removeEventListener('animationend', stands)
+      title.removeEventListener('animationcancel', stands)
+      ro?.disconnect()
+    }
   }, [eid])
   return (
     <>

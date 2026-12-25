@@ -11,6 +11,9 @@ if (!/^https?:\/\//.test(BASE_URL) || /\/\/i-muslim\.alkhammashtalal\.workers\.d
 // The welcome page shows on the first run only (0048-add2): the tests start as a reader who has pressed «ابدأ»;
 // e2e/v2-0048-welcome.spec.ts starts from nothing instead.
 export const WELCOMED = { cookies: [], origins: [{ origin: new URL(BASE_URL).origin, localStorage: [{ name: 'muslim.welcome.v1', value: '1' }] }] }
+// For the painted pages' own specs (`test.use({ storageState: ORNATE })`): «مزخرف» chosen on the phone. In a build with «حبر» it is «حبر»
+// that opens where nothing was chosen (theme/ink-prefs.ts STYLE_DEFAULT), and its page stands in the painted one's place.
+export const ORNATE = { cookies: [], origins: [{ origin: new URL(BASE_URL).origin, localStorage: [{ name: 'muslim.welcome.v1', value: '1' }, { name: 'muslim.style.v1', value: '{"style":"ornate","appearance":"auto"}' }] }] }
 //   ADMIN_TOKEN=… npx playwright test   # skips the daily limit only while the admin routes are open
 export default defineConfig({
   testDir: './e2e',

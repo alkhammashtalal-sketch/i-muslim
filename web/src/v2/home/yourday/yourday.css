@@ -250,7 +250,7 @@ div.yd-kc {
   display: none;
 }
 @media (max-width: 359px) {
-  .sc-grid.is-first-row > :nth-child(n + 4) {
+  .sc-grid.is-first-row:not(.is-wide) > :nth-child(n + 4) {
     display: none;
   }
 }

@@ -11,7 +11,8 @@
 // Arabic-script name of cities15000, cities.json's second field), so nothing an Arabic reader sees changes; and English
 // keeps the list's own name (GeoNames' main name is already its English one, and its «en» rows differ mostly in style).
 // A name equal to the list's own (cities.json's first field), or differing only in its apostrophe, is not written. Each file: { of, count, names: { "<row index>": name } },
-// `of` the first 12 hex digits of the SHA-256 of cities.json, so the app and the test know the indexes are its rows.
+// `of` the first 12 hex digits of the SHA-256 of cities.json's rows without their Arabic names (listId), so the test knows the
+// indexes are its rows, and an Arabic name put right does not write these thirty files again.
 // Rows are matched to GeoNames ids by name, country and coordinates in data/raw/geonames/cities15000.txt (the file the
 // list was built from).
 import { spawn } from 'node:child_process'
@@ -51,7 +52,8 @@ export function inScript(name, lang) {
 }
 
 const apos = (s) => s.replace(/[’‘ʼ`´]/g, "'")
-const sha12 = (buf) => crypto.createHash('sha256').update(buf).digest('hex').slice(0, 12)
+/** What the row indexes stand on: each row's own name, place and country, in their order. */
+export const listId = (rows) => crypto.createHash('sha256').update(JSON.stringify(rows.map((r) => [r[0], r[2], r[3], r[4]]))).digest('hex').slice(0, 12)
 
 /** cities.json's rows with their GeoNames id (by name, country and coordinates at 3 decimals in cities15000.txt). */
 export function rowsWithIds() {
@@ -65,6 +67,10 @@ export function rowsWithIds() {
   }
   return file.rows.map((r, i) => ({ i, name: r[0], id: byKey.get(`${r[0]}|${r[4]}|${r[2]}|${r[3]}`) ?? null }))
 }
+
+/** Names put right by hand, by the list's row: al-Quds, whose name in these three was another word of the source's (the
+ *  coordinator, 25 December 2026, item 22). The Urdu and the Kurdish are to be read by a speaker of each. */
+export const BY_HAND = { fa: { 594: 'قدس' }, ur: { 594: 'القدس', 1413: 'مشرقی القدس' }, ku: { 594: 'قودس' } }
 
 /** One pass over the zip: our cities' rows in our languages' codes, as GeoNames gives them (outside git). */
 async function filter() {
@@ -112,8 +118,7 @@ export function chooseNames(tsv) {
 }
 
 export function build() {
-  const buf = fs.readFileSync(CITIES)
-  const of = sha12(buf)
+  const of = listId(JSON.parse(fs.readFileSync(CITIES, 'utf8')).rows)
   const rows = rowsWithIds()
   const best = chooseNames(fs.readFileSync(OURS, 'utf8'))
   const files = {}
@@ -121,7 +126,8 @@ export function build() {
     const names = {}
     for (const r of rows) {
       const b = r.id && best.get(`${r.id}|${lang}`)
-      if (b && apos(b.name) !== apos(r.name)) names[r.i] = b.name
+      const name = BY_HAND[lang]?.[r.i] ?? (b && b.name)
+      if (name && apos(name) !== apos(r.name)) names[r.i] = name
     }
     files[lang] = { _about: `GeoNames alternate names (alternateNamesV2, CC BY 4.0, https://www.geonames.org/), the ${lang} name of the cities of cities.json by row index where GeoNames has one that differs from the list's own; scripts/daily/city-names.mjs (decision 13).`, of, count: rows.length, names }
   }

@@ -13,6 +13,8 @@
 //  - gap in a flex box (Chrome 84) does nothing there, and aspect-ratio (Chrome 88) is unknown: the rule gets a custom
 //    property Chrome 74 keeps, --gap74 or --ar74 (the ratio and the side to set), and
 //    web/src/native/android/webview74-polyfills.js spaces or sizes the elements it matches.
+//  - overflow-wrap: anywhere (Chrome 80) is dropped, and a long word runs out of its box: break-word before it, unless
+//    the rule says `word-break` or a plain value itself.
 //  - color-mix() (111) of two colours stands as the one that weighs more; a tint over transparent and container units
 //    (105) have no plain equivalent, so those declarations stay as they are.
 
@@ -314,6 +316,8 @@ export function plainDecls(decls: Decl[]): Decl[] {
         const side = has('height') && !has('width') ? 'width' : 'height'
         if (Number.isFinite(ratio) && ratio > 0) out.push({ prop: '--ar74', value: `${+ratio.toFixed(6)} ${side}`, important: false })
       }
+    } else if (d.prop === 'overflow-wrap' && d.value === 'anywhere') {
+      if (!decls.some((o) => o.prop === 'word-break' || (o !== d && o.prop === 'overflow-wrap'))) out.push({ ...d, value: 'break-word' })
     } else if (UNREADABLE.test(d.value) && !own(d)) {
       const plain = plainValue(d.value)
       if (plain !== d.value && !UNREADABLE.test(plain)) {

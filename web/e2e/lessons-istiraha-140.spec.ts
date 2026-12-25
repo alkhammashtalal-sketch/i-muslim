@@ -16,11 +16,12 @@ import data from '../src/lessons/prayer-data.json' with { type: 'json' }
 import batch1 from '../src/lessons/prayer/prayers-batch-1.json' with { type: 'json' }
 import { buildSteps } from '../src/lessons/prayer/prayers.js'
 import { HAVE_DATA, openLesson } from './lesson-helpers'
+import { ORNATE } from '../playwright.config'
 
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never the live link')
 test.skip(!HAVE_DATA, 'the hadith and ayah rows (data/processed) are not on this machine')
 test.beforeEach(({}, info) => test.skip(info.project.name !== 'mobile', 'phone widths: the mobile project'))
-test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', bypassCSP: true })
+test.use({ storageState: ORNATE, serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', bypassCSP: true })
 test.setTimeout(300_000)
 
 type Def = Parameters<typeof buildSteps>[0]

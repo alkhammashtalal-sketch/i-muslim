@@ -63,6 +63,8 @@ case "$MODE" in
     echo "ios-build: $OUT/DerivedData-device/Build/Products/Release-iphoneos/App.app (unsigned)" ;;
   archive | archive-signed | upload)
     ARCHIVE="$OUT/App.xcarchive"
+    # The pictures of «التصاميم الجاهزة» are this code's (a warning on the work branches at GitHub, never here).
+    node "$WEB/scripts/looks-pictures-hash.mjs" --check || exit 1
     if [ "$MODE" != upload ]; then
       # The app carries web/ios/App/App/public, which only `cap sync` refreshes: never archive an older copy (reply 0042:
       # build 1's copy still had the old About page). It must be the native build (its CSP meta) and equal web/dist.
@@ -81,6 +83,11 @@ case "$MODE" in
     if ! grep -q 'name="muslim-flags" content="store"' "$INDEX"; then
       echo "ios-build: not the store's build ($(grep -o 'name="muslim-flags"[^>]*' "$INDEX" || echo 'no mark: built before it')); run npm run build:native && npm run cap:sync" >&2; exit 1
     fi
+    # And it carries this code's pictures (the check above reads the tree alone): an app built and synced before they were drawn
+    # again is the same in web/dist and in App/public, and would take the old ones to the store.
+    for f in "$WEB"/public/looks/*.webp; do
+      cmp -s "$f" "$(dirname "$INDEX")/looks/$(basename "$f")" || { echo "ios-build: the app does not carry this code's $(basename "$f"); run npm run build:native && npm run cap:sync, then archive" >&2; exit 1; }
+    done
     TEAM=Z5XP77C6S7
     AUTH=()
     if [ "$MODE" != archive ]; then

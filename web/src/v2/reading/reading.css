@@ -97,7 +97,7 @@
 .rd-chips {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
+  gap: 8px;
 }
 .rd-chip {
   flex: none;
@@ -528,6 +528,10 @@
   padding: 0;
 }
 
+/* «Explain in my language» 8 points under the source's line, two lines long on a narrow phone (CLAUDE.md §8, 16 December). */
+.rd-section .explain-btn {
+  margin-top: 8px;
+}
 /* The source line under every part (V2 rule 1) and its «about the source» facts. */
 .rd-source {
   display: flex;

@@ -168,15 +168,24 @@ async function measure(page: Page, box: Locator, where: string, lang: string, sc
   const VH = page.viewportSize()!.height
   const slices: { top: number; src: string }[] = []
   for (let y0 = 0; ; y0 += VH - 400) {
-    const top = await box.evaluate((root, y) => {
-      const sc = (root.closest('.scroll') as HTMLElement | null) ?? (document.scrollingElement as HTMLElement)
-      // the box's slice a little under the screen's top, clear of the app's header (sticky over the page)
-      sc.scrollTop += root.getBoundingClientRect().top + y - 160
-      return root.getBoundingClientRect().top
-    }, y0)
-    await page.waitForTimeout(120)
-    const bb = (await box.boundingBox())!
-    const shot = await page.screenshot({ clip: { x: bb.x, y: 0, width: bb.width, height: VH }, animations: 'disabled', scale: 'css' })
+    let top = 0
+    let shot = Buffer.alloc(0)
+    // «اسأل» above turns a suggestion every four seconds and takes its height, so the box may move while its picture is taken (ur at
+    // 200 %: a dark word was read 100 px from its place): the picture is kept only where the box stood still
+    for (let again = 0; ; again++) {
+      top = await box.evaluate((root, y) => {
+        const sc = (root.closest('.scroll') as HTMLElement | null) ?? (document.scrollingElement as HTMLElement)
+        // the box's slice a little under the screen's top, clear of the app's header (sticky over the page)
+        sc.scrollTop += root.getBoundingClientRect().top + y - 160
+        return root.getBoundingClientRect().top
+      }, y0)
+      await page.waitForTimeout(120)
+      const bb = (await box.boundingBox())!
+      shot = await page.screenshot({ clip: { x: bb.x, y: 0, width: bb.width, height: VH }, animations: 'disabled', scale: 'css' })
+      const now = await box.evaluate((root) => root.getBoundingClientRect().top)
+      if (Math.abs(bb.y - top) < 0.5 && Math.abs(now - top) < 0.5) break
+      if (again === 9) throw new Error(`${where} ${lang} ${scale}: the box did not stand still for its picture`)
+    }
     slices.push({ top, src: `data:image/png;base64,${shot.toString('base64')}` })
     if (process.env.WC_SLICES) fs.writeFileSync(path.join(process.env.WC_SLICES, `${where.replace(/\s/g, '-')}-${lang}-${scale.replace('%', '')}-${y0}.png`), shot)
     if (y0 + VH - 400 >= found.height || top + found.height <= VH) break

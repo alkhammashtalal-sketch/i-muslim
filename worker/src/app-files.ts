@@ -5,8 +5,10 @@
 // step, no D1 read. A short cache, so a new Hijri offset or a withdrawn translation reaches the app within minutes.
 // CORS comes from index.ts, as for every /api/* answer.
 //   GET /config/hijri.json              → the same file for the web page (wrangler.jsonc run_worker_first): an Eid's
-// `on: true` leaves the server only from its announcement's hour, by the server's clock (hijri-file.ts), on both paths.
+// `on: true` leaves the server only from its announcement's hour, by the server's clock (hijri-file.ts), on both paths. What
+// was announced this evening is laid over it first (HIJRI_ANNOUNCED, hijri-announced.ts).
 import { appFileOf } from '../../shared/app-files'
+import { withAnnounced } from './hijri-announced'
 import { hijriFileAt } from './hijri-file'
 import type { Env } from './index'
 
@@ -25,6 +27,6 @@ export async function handleAppFiles(request: Request, env: Env, url: URL): Prom
   const res = await env.ASSETS.fetch(new Request(new URL(`/${file}`, url.origin).href))
   // A missing file is answered with the app's index.html (not_found_handling: single-page-application): not JSON.
   if (!res.ok || !/\bjson\b/.test(res.headers.get('content-type') ?? '')) return notFound()
-  const body = file === HIJRI_FILE ? hijriFileAt(await res.text(), Date.now()) : await res.arrayBuffer()
+  const body = file === HIJRI_FILE ? hijriFileAt(withAnnounced(await res.text(), env.HIJRI_ANNOUNCED), Date.now()) : await res.arrayBuffer()
   return new Response(body, { status: 200, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': APP_FILE_CACHE } })
 }

@@ -23,12 +23,13 @@ import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { fakeRecitation } from './helpers/fake-recitation'
 import { workerRoutes } from './helpers/worker-data'
+import { ORNATE } from '../playwright.config'
 import KNOWN from './art-kit-1224-known.json' with { type: 'json' }
 import tasbih from '../../data/tasbih-after-prayer.json' with { type: 'json' }
 
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never the live link')
 test.beforeEach(({}, info) => test.skip(info.project.name !== 'mobile', 'phone widths: the mobile project'))
-test.use({ viewport: { width: 440, height: 956 }, deviceScaleFactor: 3, serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', bypassCSP: true })
+test.use({ storageState: ORNATE, viewport: { width: 440, height: 956 }, deviceScaleFactor: 3, serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', bypassCSP: true })
 test.setTimeout(180_000)
 
 // the gate's premium run builds with the switch on, and the store's build beside it (gate-web.yml, release-flags.json)

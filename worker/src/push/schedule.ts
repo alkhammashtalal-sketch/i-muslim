@@ -26,7 +26,8 @@ export function localInstant(day: { y: number; m: number; d: number }, hhmm: str
   return new Date(t)
 }
 
-/** The next bell strictly after `now` (looking at today and tomorrow in the subscription's zone). */
+/** The next bell strictly after `now`, looking at today and tomorrow in the subscription's zone, and at yesterday: its Isha, and
+ *  the portion after it, may come after the clock's midnight (Reykjavik, the evening of 21 June 2027: Maghrib at 00:04, Isha at 00:28). */
 export function nextBell(sub: SubPrefs, now: Date): { at: number; kind: Kind } | null {
   const enabled = new Set((JSON.parse(sub.prayers) as string[]).filter((p): p is Bell => (BELLS as readonly string[]).includes(p)))
   const opts: PrayerOptions = {
@@ -35,7 +36,7 @@ export function nextBell(sub: SubPrefs, now: Date): { at: number; kind: Kind } |
     adjust: JSON.parse(sub.adjust || '{}'),
   }
   let best: { at: number; kind: Kind } | null = null
-  for (const offset of [0, 1]) {
+  for (const offset of [-1, 0, 1]) {
     const day = ymdIn(new Date(now.getTime() + offset * DAY), sub.tz)
     // (with its zone: near the date line the civil day is the clock's, prayer.ts askedDate)
     const t = dayTimes({ lat: sub.cell_lat, lng: sub.cell_lng, timeZone: sub.tz }, day, opts)

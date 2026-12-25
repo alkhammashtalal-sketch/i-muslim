@@ -66,7 +66,9 @@ export const ramadanIshaApplies = (method: Method) => method === 'UmmAlQura'
 export function methodParams(method: Method, asrSchool: AsrSchool, at?: LatLng) {
   const params = CalculationMethod[method]()
   params.madhab = asrSchool === 'hanafi' ? Madhab.Hanafi : Madhab.Shafi
-  if (at) params.highLatitudeRule = HighLatitudeRule.recommended(new Coordinates(at.lat, at.lng))
+  // adhan asks for a seventh of the night above 48° north alone: as far south (Ushuaia, Punta Arenas) it kept the middle of the night,
+  // whose Isha came after the Fajr that follows it. One rule for one latitude, on either side (the coordinator, 25 December 2026, item 9).
+  if (at) params.highLatitudeRule = HighLatitudeRule.recommended(new Coordinates(Math.abs(at.lat), at.lng))
   params.polarCircleResolution = PolarCircleResolution.AqrabYaum
   return params
 }

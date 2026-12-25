@@ -4,7 +4,7 @@
 // (time-of-day colour, slow clouds, three ridges), the date block, and the sun path from Fajr to Isha in order B.
 // Drawn at the board's 430 × 600 and scaled as a whole to the screen's width; lowered under the safe area so «مسلم»
 // sits at least 8 pt below its top inset (the Dynamic Island never covers it).
-import { useEffect, useId, useLayoutEffect, useMemo, useRef, type ReactNode, type RefObject } from 'react'
+import { Fragment, useEffect, useId, useLayoutEffect, useMemo, useRef, type ReactNode, type RefObject } from 'react'
 import GEO from './geometry.gen.json'
 import { Arch, ArchP, G, G2, GD, GL, LAP, bandD, cartoucheD, crescentD, lattice, starPts, sunRays, type LatticeShape } from './geo'
 import { BOX, KINDS, THEMES, U0, U1, alt, clearOfSun, labelWidth, labelsOf, pathOf, prayerU, sunOf, uOf, xy, type Box, type SkyKey, type Times } from './sunpath'
@@ -154,14 +154,39 @@ const Crescent = ({ x, y, s, color }: { x: number; y: number; s: number; color: 
 /** The halo of the names on the path: soft shades in the sky's own halo colour, as round the date and the city (the council's
  *  second round, item 4), in the place of an outline 3.4 wide, which read as a sticker's. White letters over the pale horizon of
  *  dawn and dusk take a deeper one: with the soft one they were 1.8 to 3.4:1 there, by what stands at the letters' edges. */
-const soft = (c: string) => `0 0 1.6px ${c}, 0 0 1.6px ${c}, 0 0 5px ${c}`
-const deep = (c: string) => [2, 2, 4, 4, 4, 4, 8].map((r) => `0 0 ${r}px ${c}`).join(', ')
-const HALO: Record<SkyKey, string> = {
+type Halo = { shades: readonly number[]; color: string }
+const soft = (color: string): Halo => ({ shades: [1.6, 1.6, 5], color })
+const deep = (color: string): Halo => ({ shades: [2, 2, 4, 4, 4, 4, 8], color })
+const HALO: Record<SkyKey, Halo> = {
   fajr: deep('rgba(10,20,50,.95)'),
   dusk: deep('rgba(20,15,45,.95)'),
   noon: soft(THEMES.noon.halo),
   maghrib: soft(THEMES.maghrib.halo),
   night: soft(THEMES.night.halo),
+}
+const shadowOf = ({ shades, color }: Halo) => shades.map((r) => `0 0 ${r}px ${color}`).join(', ')
+
+/** WebKit (the iPhone, the iPad, Safari) draws the shadow of a word in an SVG by the phone's own pixels, a third as wide where a
+ *  point has three, and of several shades only the last: «العشاء» over the dusk stood there at 1.5 to 1 (the iPhone's pictures of
+ *  25 December 2026). There the same shades are a filter's, on a copy of the word that stands under it. */
+const WEBKIT = typeof CSS !== 'undefined' && !!CSS.supports?.('font', '-apple-system-body')
+function Shades({ id, halo: { shades, color } }: { id: string; halo: Halo }) {
+  const [r, g, b, a] = color.match(/[\d.]+/g)!.map(Number)
+  return (
+    <filter id={id} x="-25%" y="-80%" width="150%" height="260%" colorInterpolationFilters="sRGB">
+      {[...new Set(shades)].map((x) => (
+        <Fragment key={x}>
+          <feGaussianBlur in="SourceAlpha" stdDeviation={x / 2} />
+          <feColorMatrix values={`0 0 0 0 ${r / 255} 0 0 0 0 ${g / 255} 0 0 0 0 ${b / 255} 0 0 0 ${a} 0`} result={`s${x * 10}`} />
+        </Fragment>
+      ))}
+      <feMerge>
+        {shades.map((x, i) => (
+          <feMergeNode key={i} in={`s${x * 10}`} />
+        ))}
+      </feMerge>
+    </filter>
+  )
 }
 
 /** The sun path (gen5.sunpath2 with labels, ltr: order B in every language). `names` and `times` are the language's. */
@@ -185,6 +210,7 @@ function SunPath({ sky, times, now, next, names, at, cut }: { sky: SkyKey; times
           <stop offset=".22" stopColor="#ffdc9c" stopOpacity=".9" />
           <stop offset="1" stopColor="#ffb867" stopOpacity="0" />
         </radialGradient>
+        {WEBKIT && <Shades id={`${id}hl`} halo={HALO[sky]} />}
       </defs>
       <line x1={BOX.x0} y1={BOX.hy} x2={BOX.x1} y2={BOX.hy} stroke={T.hz} strokeWidth="1" />
       <path d={full.d} fill="none" stroke={T.fut} strokeWidth="1.3" strokeDasharray="2.5 4.5" strokeLinecap="round" />
@@ -206,11 +232,21 @@ function SunPath({ sky, times, now, next, names, at, cut }: { sky: SkyKey; times
           <circle cx={sun.x.toFixed(1)} cy={sun.y.toFixed(1)} r={sunR} fill="#fff7e2" />
         </g>
       )}
-      {labels.map((l) => (
-        <text key={l.k} x={l.x.toFixed(1)} y={l.y.toFixed(1)} textAnchor={l.anchor} fontFamily="var(--mh-plex)" fontWeight={type(l).weight} fontSize={type(l).size} fill={l.next ? T.hi : T.lab} style={{ textShadow: HALO[sky] }} data-label={l.k}>
-          {names[l.k]} {at[l.k]}
-        </text>
-      ))}
+      {labels.map((l) => {
+        const word = { x: l.x.toFixed(1), y: l.y.toFixed(1), textAnchor: l.anchor, fontFamily: 'var(--mh-plex)', fontWeight: type(l).weight, fontSize: type(l).size }
+        return (
+          <Fragment key={l.k}>
+            {WEBKIT && (
+              <text {...word} filter={`url(#${id}hl)`} data-halo={l.k}>
+                {names[l.k]} {at[l.k]}
+              </text>
+            )}
+            <text {...word} fill={l.next ? T.hi : T.lab} style={WEBKIT ? undefined : { textShadow: shadowOf(HALO[sky]) }} data-label={l.k}>
+              {names[l.k]} {at[l.k]}
+            </text>
+          </Fragment>
+        )
+      })}
     </svg>
   )
 }

@@ -104,7 +104,7 @@ export function HadithTitle({ h, id }: { h: ToolHadith; id?: string }) {
   if (!title) return null
   const l = tr ? tr.lang : 'ar'
   return (
-    <h2 id={id} className="tool-title" lang={l} dir={l === 'ar' || l === 'ur' ? 'rtl' : 'ltr'}>
+    <h2 id={id} className="tool-title" lang={l} dir={contentDir(l)}>
       {title}
     </h2>
   )
@@ -148,7 +148,7 @@ export function HadithBlock({ h, children, trGrade = false }: { h: ToolHadith; c
         </p>
       </div>
       {tr && (
-        <p className="tool-tr" lang={tr.lang} dir={tr.lang === 'ur' ? 'rtl' : 'ltr'}>
+        <p className="tool-tr" lang={tr.lang} dir={contentDir(tr.lang)}>
           <span className="lbl">{s.translationLabel}</span>
           {tr.text}
         </p>
@@ -168,7 +168,8 @@ export function HadithBlock({ h, children, trGrade = false }: { h: ToolHadith; c
       </div>
       {trGrade && <TrSourceLine tr={withMethod2(h, trSource(h, tr), m2, content)} tier={h.tier} />}
       {children}
-      <SourceLine name={s.hadithSource} detail={fill(s.hadithNo, { n: num(Number(h.id)) })} href={hadeethEncUrl(h.id, lang)}>
+      {/* the page of the row shown: the Encyclopedia has no page of a hadith in a language it has no row of it in (404) */}
+      <SourceLine name={s.hadithSource} detail={fill(s.hadithNo, { n: num(Number(h.id)) })} href={hadeethEncUrl(h.id, tr ? tr.lang : 'ar')}>
         <p className="small">{h.version ? `${s.hadithSource} · ${fill(t.versionLine, { v: versionText(h.version, lang) })}` : s.hadithSource}</p>
       </SourceLine>
     </>
@@ -184,10 +185,11 @@ export function Loading() {
   )
 }
 
-export function Failed({ onRetry }: { onRetry: () => void }) {
+/** `className`: another place than a card of its own, for one text of several on a card (CLAUDE.md §8: one frame a section). */
+export function Failed({ onRetry, className = 'tool-card pad' }: { onRetry: () => void; className?: string }) {
   const { s } = useTools()
   return (
-    <div className="tool-card pad" role="alert">
+    <div className={className} role="alert">
       <p className="tool-note">{s.failed}</p>
       <button type="button" className="tool-btn" onClick={onRetry}>
         {s.retry}

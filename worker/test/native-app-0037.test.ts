@@ -10,6 +10,7 @@ import type { Lang, PassageResponse } from '../../shared/api'
 import { appFileOf, REVIEWED_LANGS } from '../../shared/app-files'
 import { pushMessage } from '../../web/src/daily/notify-text'
 import { STRINGS } from '../../web/src/i18n'
+import { appCopyOf, fromAppCopy } from '../../web/src/native/app-copy'
 import { planAlerts } from '../../web/src/native/bells'
 import { toNotification } from '../../web/src/native/notify'
 import { ASK_ABOVE_BYTES, createOffline, type Kv, type MeaningsStatus } from '../../web/src/native/offline'
@@ -200,6 +201,48 @@ describe('4. /config/hijri.json and the reviewed translations through /api/, the
     // With the connection, a file the server no longer publishes stays withdrawn: 404, not the app's copy.
     const w = mini({ app: { 'explain/en/2_255.json': '{"text":"app copy"}' } })
     expect((await w.get('/api/reviewed/en/2/255')).status).toBe(404)
+  })
+  it('the apps carry a translation’s words once (its sentences) and read it whole: every published file, to the letter', () => {
+    const [twice, wrong]: string[][] = [[], []]
+    let saved = 0
+    for (const [l, f] of published()) {
+      const rel = `explain/${l}/${f}`
+      const whole = fs.readFileSync(path.join(PUBLIC, rel), 'utf8')
+      const copy = appCopyOf(rel, whole)
+      const { text, ...rest } = JSON.parse(whole) as { text: string }
+      const { text: back, ...restBack } = JSON.parse(fromAppCopy(rel, copy)) as { text: string }
+      if (back !== text || JSON.stringify(restBack) !== JSON.stringify(rest)) wrong.push(rel)
+      if ('text' in JSON.parse(copy)) twice.push(rel)
+      saved += Buffer.byteLength(whole) - Buffer.byteLength(copy)
+    }
+    expect(wrong).toEqual([])
+    // a file whose text were not its sentences would be carried as it is (below): today there is none
+    expect(twice).toEqual([])
+    expect(saved).toBeGreaterThan(10_000_000)
+  })
+  it('… and nothing else is touched: another file, a text that is not its sentences, a copy that has its text', () => {
+    const rel = 'explain/en/2_255.json'
+    const own = '{"id":"quran:2:255","text":"One. Two.","sentences":["One.","Two."]}'
+    expect(appCopyOf(rel, own)).toBe('{"id":"quran:2:255","sentences":["One.","Two."]}')
+    for (const t of ['{"text":"One.  Two.","sentences":["One.","Two."]}', '{"text":"One.","sentences":[]}', '{"text":"One."}', '{"text":"1","sentences":[1]}', '{"text":null,"sentences":["One."]}']) {
+      expect(appCopyOf(rel, t), t).toBe(t)
+      expect(fromAppCopy(rel, t), t).toBe(t)
+    }
+    for (const other of ['config/hijri.json', 'sharh/en/65523.json', 'explain/index.json']) {
+      expect(appCopyOf(other, own), other).toBe(own)
+      expect(fromAppCopy(other, '{"sentences":["One."]}'), other).toBe('{"sentences":["One."]}')
+    }
+    // no words at all: nothing is made up
+    expect(fromAppCopy(rel, '{"id":"quran:2:255"}')).toBe('{"id":"quran:2:255"}')
+    // where each is done: the native build's own step, and the app's reading of its copy. The web's build and the Worker
+    // keep the published file (the bytes are compared above)
+    const vite = read('web/vite.config.ts')
+    const native = vite.slice(vite.indexOf("name: 'muslim-native-shell'"), vite.indexOf('__ASK_MOCK__'))
+    expect(vite.split('appCopyOf(').length).toBe(2)
+    expect(native).toContain("const explain = path.resolve(outDir, 'explain')")
+    expect(native).toContain('const copy = appCopyOf(`explain/${l}/${f}`, whole)')
+    expect(vite.match(/\bnative\s*\? nativeShell\b/g)).toHaveLength(1)
+    expect(read('web/src/native/boot.ts')).toContain('return fromAppCopy(rel, text)')
   })
 })
 

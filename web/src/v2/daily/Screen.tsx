@@ -39,8 +39,9 @@ const LIST_PAGE = /^\/today\/(?:calendar|goals|mosques)\/?$/
 /** What the night's stars keep clear of entire, beside every text and control (TimeLayers.tsx PageStars). */
 const STARS_CLEAR = '.dt-card, .dt-head, .dt-placerow, .dt-note, .dt-privacy, dialog'
 
-/** `still`: the language picker, a locked first screen (CLAUDE.md §8, web/e2e/first-screen-lock.json): its edges stay as
- *  they were approved until a word says otherwise. */
+/** `still`: the language picker, a locked first screen (CLAUDE.md §8, web/e2e/first-screen-lock.json): at rest it is as it
+ *  was approved, to the pixel, its foot too. Its top edge melts as every page's does, which is nothing until the page has
+ *  moved (the coordinator's word, 25 Dec 2026, 09:50 §3). */
 export function Screen({ title, children, light, still = false }: { title: string; children: ReactNode; light?: Light; still?: boolean }) {
   const { lang } = useI18n()
   const rtl = langDir(lang) === 'rtl'
@@ -54,7 +55,7 @@ export function Screen({ title, children, light, still = false }: { title: strin
           <TimeLayer part="paper" light={light} rtl={rtl} ground />
         </div>
       )}
-      <div ref={still ? undefined : softTop} className={`dt-screen${still ? '' : ' dt-page'}${light ? ' dt-lit' : ''}`} data-light={light}>
+      <div ref={softTop} className={`dt-screen${still ? '' : ' dt-page'}${light ? ' dt-lit' : ''}`} data-light={light}>
         <header className="dt-head" ref={ink}>
           <button type="button" className="v2-icon-btn" onClick={goBack} aria-label={TODAY[lang].back}>
             <IconChevronBack />

@@ -587,7 +587,7 @@ button.wc {
   box-shadow: none;
 }
 .sc-shortcuts.is-ringed .sc-label {
-  font-size: 0.875rem;
+  font-size: calc(0.875rem * var(--sc-fit, 1));
   font-weight: 600;
   color: var(--text);
 }

@@ -13,6 +13,7 @@ import { expect, test, type Page } from '@playwright/test'
 import { TODAY } from '../src/v2/daily/strings-today'
 import { PRAYER_NOW } from '../src/v2/daily/strings-prayer-now'
 import { pastWelcome } from './past-welcome'
+import { INTERFACE_LANGS } from '../../shared/langs'
 
 test.skip(({ isMobile }) => !isMobile, 'phone-sized only')
 test.use({ serviceWorkers: 'block' })
@@ -178,3 +179,41 @@ for (const lang of ['ar', 'en'] as L[])
     await expect(card).toContainText(s.prayers.dhuhr)
     await expect(card.getByTestId('home-prayer-now').or(card.locator('.dt-nextline-sub')).first()).toContainText(s.prayers.fajr)
   })
+
+// 25 December (the iPhone SE's picture in German at Asr, the longest line): «Asr: bevorzugt bis die Sonne gelb wird, Notwendigkeit
+// bis 17:50» was as wide as the screen, 2 px from each edge
+test('the lines under the home’s next prayer keep clear of the screen’s edges, in every language, at Asr', async ({ page }) => {
+  test.setTimeout(240_000)
+  const bad: string[] = []
+  await page.clock.install({ time: new Date(SCENES[2].at) })
+  await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)|^https?:\/\/[^/]+\/api\//, (r) => r.abort())
+  await pastWelcome(page)
+  for (const lang of INTERFACE_LANGS) {
+    await page.addInitScript(
+      ([p, l]) => {
+        localStorage.setItem('muslim.place.v1', JSON.stringify(p))
+        localStorage.setItem('imuslim.settings.v1', JSON.stringify({ lang: l, content: l, fontSize: 'md', simple: false }))
+      },
+      [TAIF, lang] as const,
+    )
+    await page.setViewportSize({ width: 375, height: 667 })
+    await page.goto('/')
+    await expect(page.getByTestId('home-prayer-now'), lang).toBeAttached({ timeout: 30_000 })
+    await page.evaluate(() => document.fonts.ready)
+    for (const width of [320, 375, 440]) {
+      await page.setViewportSize({ width, height: 844 })
+      const got = await page.evaluate(async () => {
+        await new Promise((ok) => requestAnimationFrame(() => requestAnimationFrame(ok)))
+        return [...document.querySelectorAll('[data-testid=mihrab-next] .mh-next-sunan')].map((el) => {
+          const r = document.createRange()
+          r.selectNodeContents(el)
+          const lines = [...r.getClientRects()].filter((x) => x.width > 0)
+          return { text: (el.textContent ?? '').slice(0, 24), air: Math.min(...lines.map((x) => Math.min(x.left, innerWidth - x.right))) }
+        })
+      })
+      if (!got.length) bad.push(`${lang} ${width}: no line`)
+      for (const g of got) if (g.air < 16) bad.push(`${lang} ${width} «${g.text}»: ${g.air.toFixed(1)} px from the edge`)
+    }
+  }
+  expect(bad).toEqual([])
+})

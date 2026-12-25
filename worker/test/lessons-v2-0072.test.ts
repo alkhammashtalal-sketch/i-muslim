@@ -28,6 +28,35 @@ const steps = wudu.steps as Step[]
 const byKey = (k: string) => steps.find((s) => s.key === k)!
 const ids = (s: Step) => s.how.map((h) => (h as { id?: string }).id)
 
+describe('the lesson’s map (its steps and their texts)', () => {
+  // the lesson's own function over its own data, with a plain object for each element
+  const ar = (n: unknown) => String(n).replace(/\d/g, (d) => '٠١٢٣٤٥٦٧٨٩'[+d])
+  const h = (tag: string, attrs: Record<string, unknown>, ...kids: unknown[]): unknown[] => [{ tag, ...attrs }, ...kids.flat(Infinity)]
+  const map = (lesson: string, data: { steps: unknown[] }, lang: string) => {
+    const js = fs.readFileSync(path.join(ROOT, `web/src/lessons/${lesson}/lesson.js`), 'utf8')
+    const own = js.slice(js.indexOf('function lessonMap() {'), js.indexOf('// ---- render ----'))
+    const label = js.match(/^const refLabel = .*$/m)?.[0] ?? ''
+    const g = { T: { [lang]: { mapH: '', rakahN: (n: number) => `r${n}` } }, state: { lang }, h, STEPS: (data.steps as object[]).map((s, n) => ({ n, ...s })), DATA: data, ar, apart: () => '، ', quranRef: (x: string) => `Q ${x}`, go: () => {}, PRAYER: false }
+    const out = (new Function(...Object.keys(g), `${label}\n${own}\nreturn lessonMap()`)(...Object.values(g)) as unknown[]).flat(Infinity) as { class?: string; text?: string }[]
+    return out.filter((x) => x?.class === 'ids').map((x) => x.text!)
+  }
+  it('each text by its number, its book or its sura: «undefined» stood beside the ears, the order and the counts', async () => {
+    const hajj = (await import('../../web/src/lessons/hajj-data.json')).default
+    for (const [lesson, data] of [['wudu', wudu], ['prayer', prayer], ['hajj', hajj]] as const)
+      for (const lang of ['ar', 'en']) {
+        const lines = map(lesson, data as never, lang)
+        expect(lines, lesson).toHaveLength(data.steps.length)
+        expect(lines.filter((x) => /undefined|null|NaN|\[object/.test(x)), `${lesson} ${lang}`).toEqual([])
+      }
+    const at = (k: string, lang = 'ar') => map('wudu', wudu, lang)[steps.findIndex((s) => s.key === k)]
+    expect(at('ears')).toBe('٣٣١٣، ٨٣٨٠، النسائي ١٠٢')
+    expect(at('ears', 'en')).toBe('3313، 8380، An-Nasa’i 102')
+    expect(at('counts')).toContain('النسائي ١٤٠')
+    // Ibn Baz's fatwa 18827 under the mouth and the nose is not a hadith of the Encyclopedia
+    expect(at('mouth')).not.toContain('١٨٨٢٧')
+  })
+})
+
 describe('the wudu steps, as the hadith describe them (add-on 0072-add156 §3)', () => {
   it('in the order of the descriptions: hands, mouth and nose, face, arms, head, ears, feet', () => {
     expect(steps.map((s) => s.key)).toEqual(['intro', 'niyya', 'tasmiya', 'hands', 'mouth', 'face', 'arms', 'head', 'ears', 'feet', 'order', 'after', 'counts', 'virtue'])

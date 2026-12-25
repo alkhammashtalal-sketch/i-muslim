@@ -17,7 +17,8 @@ import { FIVE, type Five } from '../../daily/prayed'
 import { useI18n } from '../../i18n'
 import { JUZ_KEYS } from '../../quran/mushaf/hifz-keys'
 import { addPages, shiftDue } from '../../quran/mushaf/hifz-store'
-import { mushafPagePath, navigate, quranPath } from '../../quran/route'
+import { openPlace } from '../../quran/read/open-place'
+import { mushafPagePath, navigate } from '../../quran/route'
 import { deviceStorage } from '../../storage/device'
 import { feel } from '../../v2/daily/adhkar/focus/haptics'
 import { fill, gregorianText, hijriWritten, num, plural } from '../../v2/daily/format'
@@ -429,7 +430,7 @@ function Today({ plan }: { plan: Plan }) {
       {P.resume}
     </InkButton>
   ) : portion ? (
-    <InkButton onClick={() => navigate(quranPath(portion.from[0], portion.from[1]))} testId="open-portion">
+    <InkButton onClick={() => openPlace(lang, ...portion.from)} testId="open-portion">
       {W.openPortion}
     </InkButton>
   ) : undefined

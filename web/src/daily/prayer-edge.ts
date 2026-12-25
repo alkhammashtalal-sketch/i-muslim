@@ -11,6 +11,12 @@
 // one that stands where the sun is right stays as the library wrote it, to the bit; any other is put where the same rule puts
 // it: the angle's moment or the high-latitude rule's, whichever the library itself would choose. Then the six are kept in
 // their order inside the polar circle, by moving the later one later, never a prayer before its time.
+//
+// Inside the polar circle the same step misses sunset and sunrise too, on the first and last days that have them: Bodø, 13 July
+// 2027: Maghrib 22:38 with the sun up until 00:41; Tromsø, 15 January: 12:33 for 12:12. Where the sun truly sets, Maghrib is
+// its setting, and where it truly rises, sunrise is its rising (the coordinator's decision, 25 December 2026). Where it does
+// not, the time is an estimate, on which there is more than one opinion: it stays as it was, to the bit, until the reviewer's
+// word (docs/SHARIA_REVIEW_QUEUE.md).
 import { PrayerTimes, type CalculationParameters, type Coordinates } from 'adhan'
 import { sunAt, sunHeight } from './sun'
 
@@ -28,8 +34,21 @@ export const TRUST_MS = 3 * MIN
  *  the next (Reykjavik 15:36, 15:36, 15:41). There it is held to a minute. */
 const ASR_FROM = 55
 
+/** Sunrise and sunset, as the methods and the almanacs have them: the sun's centre 50 minutes of arc under the horizon. */
+const HORIZON = -50 / 60
+
 type At = { lat: number; lng: number }
-type Key = 'fajr' | 'sunrise' | 'dhuhr' | 'asr' | 'maghrib' | 'isha'
+const ORDER = ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'] as const
+type Key = (typeof ORDER)[number]
+
+/** A day's times without the minutes the method and the person add, and the hand that writes one. */
+function hand(pt: PrayerTimes) {
+  const p = pt.calculationParameters
+  const added = (k: Key) => ((p.adjustments[k] || 0) + (p.methodAdjustments[k] || 0)) * MIN
+  const raw = (t: PrayerTimes, k: Key) => t[k].getTime() - added(k)
+  const put = (k: Key, ms: number) => (pt[k] = new Date(Math.round(ms / MIN) * MIN + added(k)))
+  return { raw, put, noon: raw(pt, 'dhuhr') }
+}
 
 /** The moment between noon and `end` (the midnight before it or after it) at which the sun stands at `height`. */
 function moment(at: At, noon: number, end: number, height: number): number {
@@ -61,11 +80,8 @@ function sunDay(at: At, date: Date): number {
 /** The library's times of a day that has its own sunrise and sunset, with the three held against the sun. */
 function held(pt: PrayerTimes, at: At): PrayerTimes {
   const p = pt.calculationParameters
-  const added = (k: Key) => ((p.adjustments[k] || 0) + (p.methodAdjustments[k] || 0)) * MIN
-  const raw = (t: PrayerTimes, k: Key) => t[k].getTime() - added(k)
+  const { raw, put, noon } = hand(pt)
   const right = (k: Key, want: number, trust = TRUST_MS) => Math.abs(raw(pt, k) - want) <= trust
-  const put = (k: Key, ms: number) => (pt[k] = new Date(Math.round(ms / MIN) * MIN + added(k)))
-  const noon = raw(pt, 'dhuhr')
 
   // Asr: an upright thing's shadow is its noon shadow and once its length (twice for the Hanafis)
   const z = Math.abs(at.lat - sunAt(noon).dec)
@@ -93,6 +109,58 @@ function held(pt: PrayerTimes, at: At): PrayerTimes {
   return pt
 }
 
+/** The sun's own rising in the half day before `noon` and its setting in the half day after it; null where there is none. */
+function sunOf(at: At, noon: number): { rise: number | null; set: number | null } {
+  const up = sunHeight(at, noon) > HORIZON
+  const meets = (end: number) => (up && sunHeight(at, end) < HORIZON ? moment(at, noon, end, HORIZON) : null)
+  return { rise: meets(noon - DAY / 2), set: meets(noon + DAY / 2) }
+}
+
+/** The evening the sun truly sets and the morning it truly rises, each at the sun's own moment where the library has it
+ *  elsewhere, with the Isha and the Fajr that are reckoned from it, by the library's own rules. A side of the day on which the
+ *  sun does not set, or does not rise, is not touched. */
+function bySun(pt: PrayerTimes, at: At, { rise, set }: { rise: number | null; set: number | null }): void {
+  const p = pt.calculationParameters
+  const { raw, put, noon } = hand(pt)
+  const lib = { rise: raw(pt, 'sunrise'), set: pt.sunset.getTime(), fajr: raw(pt, 'fajr'), isha: raw(pt, 'isha') }
+  const rises = rise !== null && Math.abs(lib.rise - rise) > MIN
+  const sets = set !== null && Math.abs(lib.set - set) > MIN
+  // the night the rule takes its part of: the one that follows, as the library's; the last before the polar day or night, the
+  // one that went before
+  const after = set !== null ? sunOf(at, noon + DAY).rise : null
+  const before = rise !== null ? sunOf(at, noon - DAY).set : null
+  const night = set !== null && after !== null ? after - set : rise !== null && before !== null ? rise - before : DAY - (set! - rise!)
+  // Fajr's own night is the one it ends. The library takes the next, the same to some minutes but on the first morning after
+  // the polar day, when it is many times longer and its part begins before the sun has set (Harstad, 22 July 2027: the sun
+  // down from 00:53 to 01:08, and Fajr at 00:51).
+  const dawn = before !== null && night > 1.5 * (rise! - before) ? rise! - before : night
+  const reached = (angle: number, end: number) => (sunHeight(at, end) < -angle ? moment(at, noon, end, -angle) : null)
+  // the Moonsighting Committee's: a seventh of the night, or its season's own minutes where they are fewer, with no angle
+  // (never under an hour: a shorter part is of the library's false night)
+  const season = p.method === 'MoonsightingCommittee' && at.lat >= 55
+  const part = (n: number, portion: number, was: number) => (season ? (was < 60 * MIN ? n / 7 : Math.min(n / 7, was)) : n * portion)
+  // A sunrise or a sunset that is right may still have a false Fajr or Isha by it: the library's night is false wherever the
+  // sun does not rise the day after (Cambridge Bay, 19 May 2028: sunrise 01:26, Fajr 01:28). South of the equator the
+  // Moonsighting Committee's are its season's minutes, which are not reckoned here.
+  const off = (was: number, want: number) => (season || p.method !== 'MoonsightingCommittee') && Math.abs(was - want) > TRUST_MS
+  if (rise !== null) {
+    const own = season ? null : reached(p.fajrAngle, noon - DAY / 2)
+    const safe = rise - part(dawn, p.nightPortions().fajr, lib.rise - lib.fajr)
+    const fajr = own === null ? safe : Math.max(own, safe)
+    if (rises) put('sunrise', rise)
+    if (rises || off(lib.fajr, fajr)) put('fajr', fajr)
+  }
+  if (set !== null) {
+    const own = season ? null : reached(p.ishaAngle, noon + DAY / 2)
+    const safe = set + part(night, p.nightPortions().isha, lib.isha - lib.set)
+    const isha = p.ishaInterval > 0 ? set + p.ishaInterval * MIN : own === null ? safe : Math.min(own, safe)
+    // Tehran's Maghrib is by an angle, where the sun reaches it before Isha
+    const dusk = p.maghribAngle ? reached(p.maghribAngle, noon + DAY / 2) : null
+    if (sets) put('maghrib', dusk !== null && dusk < isha ? dusk : set)
+    if (sets || (!p.ishaInterval && off(lib.isha, isha))) put('isha', isha)
+  }
+}
+
 /** adhan's times for one civil day (`date`: a local midnight carrying it), right past FROM_LAT too. */
 export function edgeTimes(c: Coordinates, date: Date, p: CalculationParameters): PrayerTimes {
   const pt = new PrayerTimes(c, date, p)
@@ -100,7 +168,8 @@ export function edgeTimes(c: Coordinates, date: Date, p: CalculationParameters):
   const at = { lat: c.latitude, lng: c.longitude }
   if (Math.abs(c.latitude) < POLAR_LAT) return held(pt, at)
   const k = sunDay(at, date)
-  if (!k) held(pt, at)
+  const sun = sunOf(at, hand(pt).noon)
+  if (!k || (sun.rise !== null && sun.set !== null)) held(pt, at)
   else {
     // the times are the nearest day's own: what is put right on that day is put right here
     const near = new PrayerTimes(c, new Date(date.getFullYear(), date.getMonth(), date.getDate() + k), p)
@@ -108,8 +177,12 @@ export function edgeTimes(c: Coordinates, date: Date, p: CalculationParameters):
     held(near, at)
     for (const x of ['fajr', 'asr', 'maghrib', 'isha'] as const) if (near[x] !== was[x]) pt[x] = new Date(near[x].getTime() - k * DAY)
   }
+  bySun(pt, at, sun)
   // At the edges of the polar day and night a method's own minutes, or the rounding, can pass the next time by: Asr enters two
   // minutes after noon, and Diyanet's Maghrib (seven after sunset) comes after an Isha a seventh of half an hour's night on.
-  for (const [a, b] of [['fajr', 'sunrise'], ['dhuhr', 'asr'], ['maghrib', 'isha']] as const) if (pt[b] <= pt[a]) pt[b] = new Date(pt[a].getTime() + MIN)
+  // On a day whose sun is up for some minutes only (Inuvik, 6 January 2028: twelve), Asr by its shadow comes after the sun has
+  // set: it takes the middle of the time there is.
+  if (pt.asr >= pt.maghrib) pt.asr = new Date(Math.round((pt.dhuhr.getTime() + pt.maghrib.getTime()) / 2 / MIN) * MIN)
+  for (let i = 1; i < ORDER.length; i++) if (pt[ORDER[i]] <= pt[ORDER[i - 1]]) pt[ORDER[i]] = new Date(pt[ORDER[i - 1]].getTime() + MIN)
   return pt
 }

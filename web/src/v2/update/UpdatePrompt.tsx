@@ -65,6 +65,7 @@ export function UpdateScreen({ shown, lang, light: shotLight, onLater, onUpdate 
   return (
     <div
       className={`up-page${night ? ' is-night' : ''}${shown.kind === 'mandatory' ? ' is-must' : ''}`}
+      // (Android's back button asks for this page before all else, and is its «لاحقًا»: native/android/back.ts)
       role="dialog"
       aria-modal="true"
       aria-labelledby="up-title"

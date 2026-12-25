@@ -19,6 +19,7 @@ import { inkCentred, type Ink } from './helpers/ink'
 import { workerRoutes } from './helpers/worker-data'
 import { LBP_TEXT } from '../src/library/premium/strings-library-premium'
 import { LIB } from '../src/library/strings-library'
+import { ORNATE } from '../playwright.config'
 
 type Book = {
   id: string
@@ -36,6 +37,7 @@ const READERS = lib.books.filter((b) => b.reader).map((b) => b.id)
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never the live link')
 test.beforeEach(({}, info) => test.skip(info.project.name !== 'mobile', 'phone widths: the mobile project'))
 test.use({
+  storageState: ORNATE,
   serviceWorkers: 'block',
   timezoneId: 'Asia/Riyadh',
   bypassCSP: true,

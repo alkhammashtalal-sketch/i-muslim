@@ -59,11 +59,7 @@ describe('the Ramadan page under the phone’s clock (CLAUDE.md §8, 16 Dec, 4)'
     const top = lum(rule(".rmh-ground[data-light='night']").match(/at 50% 0, (#[0-9a-f]{6})/)![1])
     expect((top + 0.05) / 0.05).toBeLessThan(3)
     expect(1.05 / (top + 0.05)).toBeGreaterThan(4.5)
-    if (!/export const OVER\b/.test(read('web/src/native/status-bar.ts'))) {
-      expect(page).toMatch(/\n    if \(light !== 'night'\) return\n    clockOver\('night'\)\n    return \(\) => clockOver\('paper'\)\n  \}, \[light\]\)/)
-      return
-    }
-    // where the clock has one owner, a word said to it stands until it is dropped: left as above, the home's clock would be black over
+    // the clock has one owner: a word said to it stands until it is dropped: left as above, the home's clock would be black over
     // its lapis after this page. And the ground's two ends, for an Android web view that stops at the phone's bars
     expect(page).toContain("\n  useEffect(() => clockOver(light === 'night' ? 'night' : 'paper', OVER.page, ENDS[light]).drop, [light])\n")
     const ends = (sel: string) => rule(sel).match(/background: (#[0-9a-f]{6}) .* at 50% 0, (#[0-9a-f]{6})/)!.slice(1)

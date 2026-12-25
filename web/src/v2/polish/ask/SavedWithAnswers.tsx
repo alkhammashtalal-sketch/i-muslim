@@ -54,7 +54,7 @@ export default function SavedWithAnswers() {
               <span className="rd-mark">
                 <IcBookmark filled />
               </span>
-              <ReaderLink to={quranPath(b.sura, b.aya)}>
+              <ReaderLink to={quranPath(b.sura, b.aya)} place={[b.sura, b.aya]}>
                 <span className="rd-row-title">{head(b.sura, b.aya)}</span>
                 {b.first && (
                   <span className="rd-first">

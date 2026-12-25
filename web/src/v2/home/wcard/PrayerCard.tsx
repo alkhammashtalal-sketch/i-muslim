@@ -25,15 +25,16 @@ export function leftText(ms: number, lang: string): string {
   return `${h}:${m}`
 }
 
-/** `nowText` (add-on 0072-add271 §4): the prayer whose time is current, or the wait, as the home's line writes it. */
-export function PrayerCard({ today, next, now, timeZone, nowText, testId }: { today: DayTimes; next: { name: Five; at: Date }; now: Date; timeZone: string; nowText?: string; testId?: string }) {
+/** `nowText` (add-on 0072-add271 §4): the prayer whose time is current, or the wait, as the home's line writes it. `sunan` false:
+ *  the next prayer's sunnahs are not said (the morning of an Eid announced, occasions-art/look.ts useEidMorning). */
+export function PrayerCard({ today, next, now, timeZone, nowText, sunan = true, testId }: { today: DayTimes; next: { name: Five; at: Date }; now: Date; timeZone: string; nowText?: string; sunan?: boolean; testId?: string }) {
   const { lang } = useI18n()
   const s = TODAY[lang]
   const w = WIDGET_STRINGS[lang]
   const friday = new Intl.DateTimeFormat('en-US', { timeZone, weekday: 'short' }).format(now) === 'Fri'
   const at = timeOf(next.at, lang, timeZone)
   const left = leftText(next.at.getTime() - now.getTime(), lang)
-  const rawatib = sunanLine(next.name, lang, friday)
+  const rawatib = sunan ? sunanLine(next.name, lang, friday) : null
   const label = [nowText, w.nextPrayer, `${s.prayers[next.name]} ${at}`, `${w.remaining} ${left}`, rawatib?.spoken].filter(Boolean).join('، ')
   return (
     <a

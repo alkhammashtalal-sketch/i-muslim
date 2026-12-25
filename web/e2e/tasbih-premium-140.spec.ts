@@ -23,11 +23,12 @@ import { cutVerbatim } from '../src/v2/daily/verbatim'
 import data from '../../data/tasbih-after-prayer.json' with { type: 'json' }
 import { TASBIH_PREMIUM_TEXT } from '../src/v2/polish/tasbih/strings-tasbih-premium'
 import { TOOLS } from '../src/v2/daily/strings-tools'
+import { ORNATE } from '../playwright.config'
 
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never the live link')
 test.skip(!HAVE_ROWS, 'the hadith rows (data/processed) are not on this machine')
 test.beforeEach(({}, info) => test.skip(info.project.name !== 'mobile', 'phone widths: the mobile project'))
-test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', bypassCSP: true })
+test.use({ storageState: ORNATE, serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', bypassCSP: true })
 test.setTimeout(240_000)
 
 const SHOTS = process.env.SHOTS ?? ''

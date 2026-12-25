@@ -78,6 +78,21 @@ test('the Quran: a sura, the ayah sheet with al-Muyassar, a mushaf page; the rec
   await noAlert(page)
 })
 
+test('the reviewed explanation of an ayah: its words are in the app once, and the panel shows them whole', async ({ context, page }) => {
+  // src/native/app-copy.ts: the app's file has the sentences alone; the text the panel shows is the published file's
+  const rel = 'explain/en/112_1.json'
+  const inApp = JSON.parse(fs.readFileSync(path.join(DIST, rel), 'utf8')) as Record<string, unknown>
+  const whole = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../public', rel), 'utf8')) as { text: string }
+  expect(Object.keys(inApp)).toContain('sentences')
+  expect(Object.keys(inApp)).not.toContain('text')
+  await nativeApp(context, page, { lang: 'en' })
+  await open(page, '/quran/112/1?lang=en')
+  const sheet = page.locator('dialog.sheet[open]')
+  await sheet.locator('button.explain-btn').click()
+  await expect(sheet.locator('.explain-box p.explanation')).toHaveText(whole.text)
+  await noAlert(page)
+})
+
 test('the library: the aqeedah books and a book’s chapters from the app', async ({ context, page }) => {
   await nativeApp(context, page, { lang: 'fr' })
   await open(page, '/books?lang=fr')

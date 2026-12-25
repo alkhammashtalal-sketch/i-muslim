@@ -6,6 +6,7 @@ import { FOCUS_TEXT } from '../src/v2/daily/adhkar/focus/strings-focus'
 import { HAVE_ROWS, workerRoutes } from './helpers/worker-data'
 import { inkCentred } from './helpers/ink'
 import { openSettings } from './helpers/look'
+import { ORNATE } from '../playwright.config'
 
 // The adhkar's reading mode (relay/w1/topics/adhkar-focus.md G3, G4; Talal 12 Dec 18:57: «لازم يكون اللي بينطقه في نفس
 // الوقت هو اللي جاهز قدامك»), in a browser, on a build with VITE_ADHKAR_FOCUS=1:
@@ -25,7 +26,7 @@ import { openSettings } from './helpers/look'
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never the live link')
 test.skip(!HAVE_ROWS, 'data/processed (the rows D1 is loaded from) is not in this tree')
 test.skip(({ isMobile }) => !isMobile, 'phone widths: the mobile project')
-test.use({ serviceWorkers: 'block' })
+test.use({ storageState: ORNATE, serviceWorkers: 'block' })
 
 const FOCUS = process.env.ADHKAR_FOCUS === '1'
 const SHOTS = process.env.SHOTS ?? ''

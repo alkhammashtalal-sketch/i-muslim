@@ -195,6 +195,8 @@ test('no flip anywhere falls on text: every scaleX(-1) in the stylesheets target
       // (wc-flip and sf-chev are svgs, add220; sv3-chev wraps the viewer's chevron icon alone, add236 §4; cv-chev is the
       // cards viewer's arrow, an svg; rcp-se wraps the downloads' chevron icon alone, and li-back the lesson's in «حبر», held below;
       // sts-look-chev and ik-chev are svgs; ilm-corner is the frame's corner, an img with no words, held below)
+      // (the welcome's right lantern is the left one turned: the picture in its hanging, held below)
+      if (sel === ".wl-occ .oa-hang[data-side='right'] img") continue
       if (!/\bsvg\b/.test(sel) && !/\.(dt-chev|cd-chev|icon-end|icon-back|wc-flip|sf-chev|sv3-chev|cv-chev|rcp-se|li-back|sts-look-chev|ik-chev|ilm-corner)(?![\w-])/.test(sel)) bad.push(`${f}: ${sel}`)
     }
   }
@@ -220,4 +222,9 @@ test('no flip anywhere falls on text: every scaleX(-1) in the stylesheets target
   const corners = tsx.flatMap((f) => [...fs.readFileSync(path.join(root, f), 'utf8').matchAll(/<(\w+)[^>]*\bilm-corner\b[^>]*>/g)].map((m) => m[0]))
   expect(corners.length).toBeGreaterThan(0)
   for (const c of corners) expect(c).toMatch(/^<img [\s\S]* alt=""/)
+  // the hangings of the occasions: every picture in one is a drawing of its own (occasions-art/art), said to no reader
+  const hangings = fs.readFileSync(path.join(root, 'v2/occasions-art/Hangings.tsx'), 'utf8')
+  const pictures = [...hangings.matchAll(/<img\b[^>]*>/g)].map((m) => m[0])
+  expect(pictures.length).toBeGreaterThan(0)
+  for (const c of pictures) expect(c).toMatch(/ alt=""/)
 })

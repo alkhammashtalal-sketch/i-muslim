@@ -29,6 +29,7 @@
 import { lazy, Suspense, useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from 'react'
 import { useI18n } from '../../i18n'
 import type { Lang } from '../../../../shared/api'
+import { orNothing } from '../../lazy-screens'
 import { launchReady } from '../../native/launch'
 import { isAndroid, isNative } from '../../native/platform'
 import { OVER, useClockOver } from '../../native/status-bar'
@@ -106,7 +107,7 @@ const FLOWER = WELCOME_DESIGN === 'flower'
 const CLOUDED = PREMIUM || FLOWER
 /** «المناسبات» on this page (islamic-art-1224.md, approved 24 December 12:03): two lanterns under the cloud and the crescent lit in
  *  Ramadan, two stars and the sun on an Eid announced; the page itself as it is. Nothing without the switch, read lazily with it. */
-const WelcomeOccasion = import.meta.env.VITE_OCC_LANTERNS === 'on' && CLOUDED ? lazy(() => import('../occasions-art/WelcomeOccasion')) : null
+const WelcomeOccasion = import.meta.env.VITE_OCC_LANTERNS === 'on' && CLOUDED ? lazy(orNothing(() => import('../occasions-art/WelcomeOccasion'))) : null
 /** In a browser, ?wltop=chain|rosette chooses the flower arch's top (the launch image and the tests); never in the app. */
 const askedTop = () => (isNative() ? null : new URLSearchParams(window.location.search).get('wltop'))
 const DISC = DESIGN.disc

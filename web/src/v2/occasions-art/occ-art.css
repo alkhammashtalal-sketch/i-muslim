@@ -199,6 +199,10 @@
 .wl:not(.wl-drawn) .wl-occ * {
   animation-play-state: paused;
 }
+/* the lamps' own waking too: its rule above (.oa[data-set] .oa-hang img) is the stronger of the two */
+.wl:not(.wl-drawn) .wl-occ .oa-hang img {
+  animation-play-state: paused;
+}
 /* over the painting's lapis a pale light turns to grey: amber here, and near the lamp. A star has no flame: its light goes no
  * further than itself. */
 .wl-occ .oa-glow {

@@ -103,7 +103,7 @@ export async function build() {
     muezzins: F.muezzins.map((m) => ({ key: m.key, mosque: m.mosque, opening: m.opening.paths.map(clip), fajr: m.fajr.paths.map(clip) })),
     play: cfg.playStoreUrl || null,
     film: {
-      dur: 95.8,
+      dur: 93.2,
       lo: { u: `/film/muslim-${cut}-720.mp4`, t: 'video/mp4; codecs="avc1.64001f,mp4a.40.2"' },
       hi: { u: `/film/muslim-${cut}-1080.mp4`, t: 'video/mp4; codecs="avc1.640032,mp4a.40.2"' },
     },

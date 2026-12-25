@@ -150,6 +150,12 @@ its root, so the first screen is one style sheet again.
 132.2 × 160 / 147.9 = 143.0 MB (Talal wrote «~140»; the ratio is used). These two lines are fixed limits, not
 measured + 3%.
 
+**The two lines held, 25 December 2026** (1.4.0 with the flower-arch welcome, whose two lossless paintings weigh 5.5 MB more
+than the garden's): the folders measured iPhone 162.7 MB and Android 147.5 MB. The published files of the reviewed translations of
+al-Muyassar hold their words twice (the running text, and its sentences); the apps' build now carries the sentences alone
+and the app joins them as it reads (`web/src/native/app-copy.ts`), 10.6 MB less on each phone, no picture touched and no
+word lost: `worker/test/native-app-0037.test.ts` compares every one of the 24,271 files, to the letter.
+
 It also holds the first screen to one style sheet in the order of the two lists, and App.tsx's screens to `lazy()`.
 The folders count what the checkout has (public/'s data built from data/raw); the offline copy (15.0 MB, made from
 data/processed after the build; 15.3 MB since «بلا إنترنت», B11 of 1.3: the four aqeedah books with their chapters and

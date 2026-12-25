@@ -5,6 +5,7 @@
 // (occasions-art/PremiumStars.tsx). The words, the grades and the takhrij are the page's own components, whole.
 import { lazy, Suspense } from 'react'
 import { useI18n } from '../../../i18n'
+import { orNothing } from '../../../lazy-screens'
 import type { EidPage, OccasionId } from '../../../native/occasions'
 import { OneHadith, useOccasionPage } from '../../daily/reminders/OccasionPage'
 import { openToday } from '../../daily/Screen'
@@ -13,7 +14,7 @@ import { PremiumPage } from '../empty/PremiumPage'
 import { useTpInk } from './use-tp-ink'
 import './times-premium.css'
 
-const Stars = import.meta.env.VITE_OCC_LANTERNS === 'on' ? lazy(() => import('../../occasions-art/PremiumStars')) : null
+const Stars = import.meta.env.VITE_OCC_LANTERNS === 'on' ? lazy(orNothing(() => import('../../occasions-art/PremiumStars'))) : null
 
 export default function OccasionPremium({ id }: { id: OccasionId | EidPage }) {
   const { lang } = useI18n()

@@ -1,15 +1,64 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import type { Page } from '@playwright/test'
+import { ACCEPTED } from '../../src/quran/accepted-diffs'
 
 // The mushaf prints as packages in tests (Talal, 5 Nov 2026: optional downloads from Quran Foundation's documented
 // CDN). Nothing is asked of QF's CDN in a test unless REAL_CDN=1: each request to https://verses.quran.foundation gets
 // the same file from web/public/qcf (scripts/qf/mushaf-assets.mjs fetched them there from that CDN, byte for byte; the
-// app's SHA-256 manifest checks them as it would the CDN's). The page words' Content Sync route (not on next yet: its
-// QF_SYNC is off and the route is not deployed) answers either as next does today («sync_off») or, for the offline
-// tests, with next's own page answers (GET /api/qf/page/:n through the dev server's proxy), the same rows.
+// app's SHA-256 manifest checks them as it would the CDN's).
+//
+// The pages' words are never asked of a server either: ours answers «off» for them since 13 December 2026 (QF_PAGES,
+// docs/REMOTE-SWITCHES.md) until the deploy that goes with 1.4.0. They are put together here, in the shape our server
+// gives them (worker/src/qf-extras.ts), from what is on this Mac, outside git: QUL's saved layouts of the 1422 and the
+// 1405 print (data/sources/qul-layouts: each word's place in its ayah, its kind, its line and its glyph code) and the
+// Complex's own words (public/uthmani/hafs.json), with QF's writing where src/quran/accepted-diffs.ts says it differs.
+// The reader then checks every page of them as it checks the server's (qcf-match.ts).
 const PUB = path.resolve(import.meta.dirname, '../../public')
-export const fontsHere = ['qcf/v4/p604.woff2', 'qcf/v2/p604.woff2', 'qcf/v1/p604.woff2', 'qcf/surah-names-v1.woff2', 'mushaf/nashr/QCF4_QBSML.ttf', 'uthmani/hafs.json'].every((f) => fs.existsSync(path.join(PUB, f)))
+const LAYOUTS = path.resolve(import.meta.dirname, '../../../data/sources/qul-layouts')
+const layoutFile = (codes: 'v1' | 'v2', page: number) => path.join(LAYOUTS, `${codes}-pages/p${page}.html`)
+export const fontsHere =
+  ['qcf/v4/p604.woff2', 'qcf/v2/p604.woff2', 'qcf/v1/p604.woff2', 'qcf/surah-names-v1.woff2', 'mushaf/nashr/QCF4_QBSML.ttf', 'uthmani/hafs.json'].every((f) => fs.existsSync(path.join(PUB, f))) &&
+  (['v1', 'v2'] as const).every((codes) => fs.existsSync(layoutFile(codes, 604)))
+
+export type PageWord = { s: number; a: number; p: number; t: string; c: string; l: number; u: string | null; q: string | null }
+let complex: { suras: { ayat: { words: string[] }[] }[] } | null = null
+/** The words of an ayah as QF writes them: the Complex's, but for the rows of accepted-diffs.ts (one word for two of
+ *  the Complex's, two for one, or one written otherwise). */
+function qfWords(sura: number, aya: number): string[] {
+  complex ??= JSON.parse(fs.readFileSync(path.join(PUB, 'uthmani/hafs.json'), 'utf8'))
+  const own = complex!.suras[sura - 1].ayat[aya - 1].words
+  const rows = ACCEPTED.filter((x) => x.print === 'v2' && x.key === `${sura}:${aya}`)
+  const out: string[] = []
+  for (let i = 0; i < own.length; ) {
+    const row = rows.find((x) => x.at === out.length + 1)
+    out.push(...(row ? row.qf : [own[i]]))
+    i += row ? row.complex.length : 1
+  }
+  return out
+}
+const digits = (n: number) => String(n).replace(/\d/g, (d) => String.fromCharCode(0x0660 + Number(d)))
+const LINE_OR_WORD = /<div class="line-container" data-line="(\d+)">|<span class="char\s+(?:[\w-]+\s+)*?char-([\w-]+)\s*"\s+id="word-\d+"\s+data-word-id="\d+"\s+data-location="(\d+):(\d+):(\d+)"[^>]*>\s*<a[^>]*>\s*(.*?)\s*<\/a>/gs
+/** A page of a print as GET /api/qf/page/:n[?v=1] answers it. */
+export function pageWords(codes: 'v1' | 'v2', page: number): PageWord[] {
+  const words: PageWord[] = []
+  let line = 0
+  for (const [, l, t, s, a, p, c] of fs.readFileSync(layoutFile(codes, page), 'utf8').matchAll(LINE_OR_WORD))
+    if (l) line = Number(l)
+    else words.push({ s: Number(s), a: Number(a), p: Number(p), t, c, l: line, u: null, q: null })
+  const of = (w: PageWord) => `${w.s}:${w.a}`
+  // «بعد ما» in three ayat (rows 1, 2 and 4 of accepted-diffs.ts): two words on QUL's page, one word of two glyphs in QF's
+  for (const row of ACCEPTED.filter((x) => x.print === 'v2' && x.page === page && x.qf.length === 1 && x.complex.length === 2)) {
+    const own = words.filter((w) => w.t === 'word' && of(w) === row.key)
+    if (own.length === qfWords(own[0].s, own[0].a).length) continue
+    const [one, two] = [own[row.at - 1], own[row.at]]
+    one.c = `${one.c} ${two.c}`
+    words.splice(words.indexOf(two), 1)
+    for (const w of words) if (of(w) === row.key && w.p > two.p) w.p--
+  }
+  for (const w of words) w.u = w.q = w.t === 'end' ? digits(w.a) : (qfWords(w.s, w.a)[w.p - 1] ?? null)
+  return words
+}
 
 export type Cdn = { urls: string[]; delayMs?: number; swap?: (url: string) => string | null }
 /** QF's CDN, from the local copies. `swap`: answer a URL with another local file (an integrity test). */
@@ -30,28 +79,20 @@ export async function routeCdn(page: Page, o: Cdn = { urls: [] }) {
   return o
 }
 
-const wordsCache = new Map<string, unknown>()
-/** The Content Sync route: 'off' as next answers today, or 'next' (next's page answers, the same rows). */
-export async function routeSync(page: Page, mode: 'off' | 'next') {
-  await page.route(/\/api\/qf\/mushaf\/(v1|v2)\?from=(\d+)&to=(\d+)$/, async (r) => {
+/** The pages' words as our server gives them with its pages on: a page's own answer, and the Content Sync route, 'off'
+ *  («sync_off») or 'on' (the same rows). A spec that answers one of these itself adds its route after this one. */
+export async function routeSync(page: Page, mode: 'off' | 'on') {
+  await page.route(/\/api\/qf\/extras$/, (r) => r.fulfill({ json: { reciters: false, pages: true, sync: mode === 'on' } }))
+  await page.route(/\/api\/qf\/page\/(\d+)(\?v=1)?$/, (r) => {
+    const [, n, v1] = r.request().url().match(/\/page\/(\d+)(\?v=1)?$/)!
+    const codes = v1 ? 'v1' : 'v2'
+    return r.fulfill({ json: { page: Number(n), words: pageWords(codes, Number(n)), font: codes, source: { name: 'Quran Foundation', url: 'https://quran.foundation' } } })
+  })
+  await page.route(/\/api\/qf\/mushaf\/(v1|v2)\?from=(\d+)&to=(\d+)$/, (r) => {
     if (mode === 'off') return r.fulfill({ status: 404, json: { ok: false, error: 'sync_off' } })
     const [, codes, from, to] = r.request().url().match(/\/api\/qf\/mushaf\/(v1|v2)\?from=(\d+)&to=(\d+)$/)!
-    const origin = new URL(r.request().url()).origin
-    const pages: Record<string, unknown> = {}
-    const ns = Array.from({ length: Number(to) - Number(from) + 1 }, (_, i) => Number(from) + i)
-    for (let i = 0; i < ns.length; i += 10)
-      await Promise.all(
-        ns.slice(i, i + 10).map(async (n) => {
-          const k = `${codes}:${n}`
-          if (!wordsCache.has(k)) {
-            const res = await page.request.get(`${origin}/api/qf/page/${n}${codes === 'v1' ? '?v=1' : ''}`)
-            const j = (await res.json()) as { words?: unknown[]; font?: string }
-            if (!res.ok() || j.font !== codes || !j.words?.length) throw new Error(`next page ${n} ${codes}: ${res.status()}`)
-            wordsCache.set(k, j.words)
-          }
-          pages[String(n)] = wordsCache.get(k)
-        }),
-      )
+    const pages: Record<string, PageWord[]> = {}
+    for (let n = Number(from); n <= Number(to); n++) pages[String(n)] = pageWords(codes as 'v1' | 'v2', n)
     return r.fulfill({ json: { codes, resource: { group: 'mushafs', id: codes === 'v1' ? 2 : 1 }, sync_sequence: null, fetched: new Date().toISOString(), pages } })
   })
 }

@@ -2,7 +2,7 @@
 // calculation, read from the parameters the times are computed with (prayer.ts methodParams, adhan 4.4.4), never
 // written from memory: the Fajr and Isha angles (or Isha's minutes after Maghrib), Maghrib at sunset or by its angle,
 // the Asr shadow of the chosen school, the minutes the method itself adds, Umm al-Qura's Ramadan Isha, the seasonal
-// twilight of the Moonsighting Committee's method, and the high-latitude rule where the place is far north. Pure, no
+// twilight of the Moonsighting Committee's method, and the high-latitude rule where the place is far from the equator. Pure, no
 // React: worker/test/times-explain-0072-add174.test.ts.
 import { HighLatitudeRule, Madhab } from 'adhan'
 import { methodParams, ramadanIshaApplies, type AsrSchool, type LatLng, type Method } from './prayer'
@@ -25,7 +25,7 @@ export type MethodFacts = {
   ramadanIsha: boolean
   /** The Moonsighting Committee's method: Fajr and Isha follow the season (adhan's seasonal twilight). */
   seasonal: boolean
-  /** Far north (adhan's recommended rule is the seventh of the night): Fajr and Isha may come from a part of the night. */
+  /** Past 48° north or south (the seventh of the night, prayer.ts): Fajr and Isha may come from a part of the night. */
   highLatitude: boolean
 }
 

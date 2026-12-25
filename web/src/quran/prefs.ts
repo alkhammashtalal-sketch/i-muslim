@@ -33,6 +33,9 @@ export function loadPrefs(): Prefs {
   }
 }
 
+/** By pages or ayah by ayah: as chosen, else by the interface's language. */
+export const readMode = (lang: string): ReadMode => loadPrefs().mode ?? (lang === 'ar' ? 'mushaf' : 'ayah')
+
 export function savePrefs(patch: Prefs) {
   try {
     const cur = loadPrefs()

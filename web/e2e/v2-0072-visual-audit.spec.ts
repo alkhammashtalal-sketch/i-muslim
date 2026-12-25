@@ -232,7 +232,7 @@ for (const lang of LANGS) {
         }
       }
       save(`press-${lang}`, { rows, failures })
-      const bad = rows.filter((r) => (r.effect === 'NO EFFECT' || r.effect.startsWith('covered') || r.effect.startsWith('not pressable') || r.errors.length) && !known(`press ${r.effect} ${r.screen} ${r.control} ${r.errors.join(' ')}`))
+      const bad = rows.filter((r) => (r.effect === 'NO EFFECT' || r.effect === 'could not open' || r.effect.startsWith('covered') || r.effect.startsWith('not pressable') || r.errors.length) && !known(`press ${r.effect} ${r.screen} ${r.control} ${r.errors.join(' ')}`))
       expect(
         bad.map((r) => `${r.screen}: ${r.control} → ${r.effect} ${r.errors.join(' | ')}`),
         `${bad.length} of ${rows.length} presses`,

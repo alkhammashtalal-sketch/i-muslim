@@ -4,7 +4,8 @@
 // the khatma's portion when the reader shows it. No counter and no streak: what is not done today waits.
 import { useMemo } from 'react'
 import { useI18n } from '../../i18n'
-import { mushafPagePath, navigate, quranPath } from '../../quran/route'
+import { mushafPagePath, navigate } from '../../quran/route'
+import { openPlace } from '../../quran/read/open-place'
 import { duePages } from '../../quran/mushaf/hifz-keys'
 import { openToday } from '../daily/Screen'
 import { fill, num } from '../daily/format'
@@ -54,7 +55,7 @@ export function WirdCard() {
 
   if (view?.compact) return <CompactCard seal={<SealBook />} title={W.cardTitle} line={summary} sub={first?.line} testId="wird-card" />
 
-  const primary = due.length && !paused ? { label: W.startReview, go: () => navigate(mushafPagePath(due[0])) } : portion && !portion.marked ? { label: W.openPortion, go: () => navigate(quranPath(portion.from[0], portion.from[1])) } : null
+  const primary = due.length && !paused ? { label: W.startReview, go: () => navigate(mushafPagePath(due[0])) } : portion && !portion.marked ? { label: W.openPortion, go: () => openPlace(lang, ...portion.from) } : null
   return (
     <section className="wd-home dt-card" aria-labelledby="wd-home-h" data-testid="wird-card">
       <div className="wd-head">

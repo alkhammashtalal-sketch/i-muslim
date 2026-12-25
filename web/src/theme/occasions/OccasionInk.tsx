@@ -7,6 +7,7 @@
 //     واحدة»), in a build with VITE_OCC_LANTERNS=on, while the occasions engine shows this Eid and «مظهر المناسبات» is on.
 import { lazy, Suspense, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { useI18n } from '../../i18n'
+import { orNothing } from '../../lazy-screens'
 import type { EidPage, OccasionId } from '../../native/occasions'
 import { OneHadith, useOccasionPage } from '../../v2/daily/reminders/OccasionPage'
 import { openToday } from '../../v2/daily/Screen'
@@ -17,7 +18,7 @@ import { InkButton, InkFramed, InkPage, useInkVariant } from '../kit'
 import { OCCASION_FRAMES } from './frames'
 import './occasions-ink.css'
 
-const Hangings = import.meta.env.VITE_OCC_LANTERNS === 'on' ? lazy(() => import('../../v2/occasions-art/Hangings')) : null
+const Hangings = import.meta.env.VITE_OCC_LANTERNS === 'on' ? lazy(orNothing(() => import('../../v2/occasions-art/Hangings'))) : null
 /** A star comes down from under the bar, its ring (a tenth of its picture) out of sight there; its picture this high at the most, and
  *  none is hung lower than 7 tenths of it. */
 const MOST = 122
@@ -53,8 +54,9 @@ function EidName({ eid, title }: { eid: EidPage; title: string }) {
     ro.observe(b)
     return () => ro.disconnect()
   }, [eid, hung])
+  // (the head is higher only for the stars that hang in it: a long name leaves them no room, and stands as on any other day)
   return (
-    <div ref={scene} className={`oi-eid${hung ? ' is-hung' : ''}`}>
+    <div ref={scene} className={`oi-eid${hung && pairs ? ' is-hung' : ''}`}>
       <h2>
         <b ref={name}>{title}</b>
       </h2>

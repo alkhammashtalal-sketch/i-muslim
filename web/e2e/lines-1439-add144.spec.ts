@@ -2,8 +2,8 @@ import { expect, test, type Page } from '@playwright/test'
 import { fontsHere, installPrints, routeCdn, routeSync } from './helpers/packages'
 
 // The 1439 print on its printed lines (add-on 0072-add144 §1): QF's words and V4 glyphs, QUL's 1441 lines
-// (web/src/quran/mushaf/lines-1439.ts). As reader-build-0072.spec.ts, on the vite dev server with the API proxied to
-// next and the page fonts in web/public (scripts/qf/mushaf-assets.mjs):
+// (web/src/quran/mushaf/lines-1439.ts). As reader-build-0072.spec.ts, on the vite dev server with the page fonts in
+// web/public (scripts/qf/mushaf-assets.mjs) and the pages' words from the layouts saved on this Mac (helpers/packages.ts):
 //   VITE_API_PROXY=https://i-muslim-next.alkhammashtalal.workers.dev npx vite --port 5231 --strictPort
 //   BASE_URL=http://localhost:5231 npx playwright test e2e/lines-1439-add144.spec.ts --project mobile
 // SHOTS=<folder> [LINE_PAGES=7,226,…] also saves each page's picture (the report's before and after).

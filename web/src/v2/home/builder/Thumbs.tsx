@@ -7,7 +7,7 @@
 // its looks of add255, «تصميمي» and the entry card's two pages (sky/LookSettings.tsx), so no look is a picture of text.
 // A ready look is not drawn (Talal 16 Dec §1, the coordinator's decision): its ground is a picture with no word in it,
 // shipped in the app, and its words are set over it live in the reader's language (pictureOf, thumb-text.tsx).
-import { useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore, type CSSProperties, type ReactNode } from 'react'
+import { Suspense, useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore, type CSSProperties, type ReactNode } from 'react'
 import { usePlace } from '../../daily/place'
 import type { LookDef } from '../sections/registry'
 import { langMeta } from '../../../i18n'
@@ -247,7 +247,8 @@ function Drawing({ job, page }: { job: Job; page: (def: LookDef) => ReactNode })
   }, [job.key]) // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <div ref={ref} className="bd-factory bd-page" inert aria-hidden="true">
-      {page(job.def)}
+      {/* the home's own file, where it has not come yet, is waited for here, not by the settings that stand open */}
+      <Suspense fallback={null}>{page(job.def)}</Suspense>
     </div>
   )
 }

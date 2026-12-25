@@ -4,7 +4,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import type { Lang } from '../../../../shared/api'
 import { Sheet } from '../../components/Sheet'
-import { clearPendingPlace, locate, PLACE_EVENT, savedPlace, savePlace, searchCities, type CityRow, type Place } from '../../daily/location'
+import { clearPendingPlace, locate, NAMES_EDITION, PLACE_EVENT, savedPlace, savePlace, searchCities, type CityRow, type Place } from '../../daily/location'
 import { distanceM } from '../../daily/mosques'
 import { useI18n } from '../../i18n'
 import { TODAY } from './strings-today'
@@ -33,7 +33,11 @@ export function usePlace(): [Place | null, (p: Place) => void] {
   return [place, update]
 }
 
-type CityFile = { tz: string[]; rows: [string, string | 0, number, number, string, number][] }
+type CityFile = { tz: string[]; rows: [string, string | 0, number, number, string, number, string?][] }
+/** A row GeoNames puts at another city's place: its «King Faisal Military City», which is by Khamis Mushait, stands in Hafar
+ *  al-Batin. It is that city in every language, so nobody takes its hours for their own (the coordinator, 25 December 2026). */
+const STANDS_IN = { 'King Faisal Military City': 'Hafar Al-Batin' } as Record<string, string>
+const standsIn = new Map<CityRow, CityRow>()
 let cities: Promise<CityRow[]> | null = null
 /** The city list, fetched from our own static file the first time it is needed. */
 export function loadCities(): Promise<CityRow[]> {
@@ -42,7 +46,17 @@ export function loadCities(): Promise<CityRow[]> {
       if (!r.ok) throw new Error(`HTTP ${r.status}`)
       return r.json() as Promise<CityFile>
     })
-    .then((f) => f.rows.map((r): CityRow => [r[0], r[1] || null, r[2], r[3], r[4], f.tz[r[5]], 0]))
+    .then((f) => {
+      const rows = f.rows.map((r): CityRow => [r[0], r[1] || null, r[2], r[3], r[4], f.tz[r[5]], 0, r[6]])
+      for (const r of rows) {
+        const at = r[4] === 'SA' && STANDS_IN[r[0]] && rows.find((o) => o[0] === STANDS_IN[r[0]] && o[4] === 'SA')
+        if (!at) continue
+        r[0] = at[0]
+        r[1] = at[1]
+        standsIn.set(r, at)
+      }
+      return rows
+    })
   cities.catch(() => (cities = null))
   return cities
 }
@@ -70,6 +84,7 @@ export function loadCityNames(lang: Lang): Promise<void> {
       if (f.count !== rows.length) return
       const m = new Map<CityRow, string>()
       for (const [i, n] of Object.entries(f.names)) if (rows[Number(i)]) m.set(rows[Number(i)], n)
+      for (const [r, at] of standsIn) m.set(r, m.get(at) ?? at[0])
       localNames.set(lang, m)
     })
     p.catch(() => namesLoading.delete(lang))
@@ -83,6 +98,16 @@ export const localCityName = (r: CityRow, lang: Lang): string | undefined => loc
 /** The city's name in the interface: the Arabic name GeoNames lists in the Arabic interface; in the other languages its
  *  name in that language where GeoNames has one (decision 13), else its own name. */
 export const cityName = (r: CityRow, lang: Lang) => (lang === 'ar' && r[1] ? r[1] : (localCityName(r, lang) ?? r[0]))
+
+/** What stands under a city's name in the picker: its Latin name where another is shown, and its country's code. Al-Quds has no
+ *  code beside it (the coordinator's decision, 25 December 2026). */
+export const underCity = (r: CityRow, lang: Lang): string =>
+  [r[0] !== cityName(r, lang) && r[0], !/\bJerusalem$/.test(r[0]) && r[4]].filter(Boolean).join(' · ')
+
+/** One entry for one city: rows of the list near each other that this language calls by one name are the first of them, the
+ *  largest (al-Quds, its east and its west in Arabic; the coordinator, 25 December 2026). */
+export const oneEntry = (found: CityRow[], lang: Lang): CityRow[] =>
+  found.filter((r, i) => !found.slice(0, i).some((o) => cityName(o, lang) === cityName(r, lang) && distanceM({ lat: o[2], lng: o[3] }, { lat: r[2], lng: r[3] }) < 15_000))
 
 /** The nearest listed city within 30 km of a position (to name a located place), or null; with a language, its names
  *  in that language are loaded first, so cityName gives them. */
@@ -122,25 +147,33 @@ export function nearRow(rows: CityRow[], p: Place, within = 2000): CityRow | nul
 /** A saved name in Latin letters that the Arabic-script interface shows only once it is looked up (design-audit-1 G1 #4). */
 const latinIn = (lang: Lang, name: string | undefined) => (lang === 'ar' || lang === 'ur') && !!name && /[A-Za-z]/.test(name)
 
+/** A picked city's saved name stands: it was written in this language, and from its names as they are now. */
+const named = (place: Place, lang: Lang) => place.source === 'city' && place.nameLang === lang && (place.nameEd ?? 1) >= (NAMES_EDITION[lang] ?? 1)
+
 /** The place's name in a language (1.3.2 item 2.3, decision 443): a picked city's name was written in the language it was
  *  picked in («Riyadh» picked in English stayed Latin in the Chinese interface); here it is the list's name in this
- *  language where GeoNames has one (cityName), else the name it was saved with. A located place: its nearest city. */
-export async function placeNameIn(place: Place, lang: Lang): Promise<string | null> {
+ *  language where GeoNames has one (cityName), else the name it was saved with. A located place: its nearest city.
+ *  `read`: the list came. A name found without it (the web with no network) is the old one: shown, never kept as this
+ *  language's. */
+export async function findName(place: Place, lang: Lang): Promise<{ name: string | null; read: boolean }> {
+  if (named(place, lang)) return { name: place.name ?? null, read: true }
   if (place.source === 'city') {
-    if (place.nameLang === lang) return place.name ?? null
-    await loadCityNames(lang).catch(() => undefined)
+    let read = true
+    const missing = () => void (read = false)
+    await loadCityNames(lang).catch(missing)
     // a city a little off its row's coordinates finds the row (design-audit-1 G1 #4), with VITE_POLISH_G1=on only
     if (import.meta.env.VITE_POLISH_G1 === 'on') {
-      const rows = await loadCities().catch(() => [] as CityRow[])
+      const rows = await loadCities().catch(() => (missing(), [] as CityRow[]))
       const near = rowOf(rows, place) ?? nearRow(rows, place)
-      return near ? cityName(near, lang) : (place.name ?? null)
+      return { name: near ? cityName(near, lang) : (place.name ?? null), read }
     }
-    const row = rowOf(await loadCities().catch(() => [] as CityRow[]), place)
-    return row ? cityName(row, lang) : (place.name ?? null)
+    const row = rowOf(await loadCities().catch(() => (missing(), [] as CityRow[])), place)
+    return { name: row ? cityName(row, lang) : (place.name ?? null), read }
   }
   const r = await nearestCity(place, lang).catch(() => null)
-  return r ? cityName(r, lang) : null
+  return { name: r ? cityName(r, lang) : null, read: true }
 }
+export const placeNameIn = async (place: Place, lang: Lang): Promise<string | null> => (await findName(place, lang)).name
 
 /** The place's name for the interface: the chosen city in the interface language, or for a located place the nearest city
  *  if any. A picked city's name found again in a new language is kept with the place (savePlace, no event: the place is
@@ -150,12 +183,12 @@ export function usePlaceName(place: Place | null): string | null {
   const [found, setFound] = useState<{ of: Place; lang: Lang; name: string | null } | null>(null)
   useEffect(() => {
     let alive = true
-    if (place && !(place.source === 'city' && place.nameLang === lang))
-      void placeNameIn(place, lang).then((name) => {
+    if (place && !named(place, lang))
+      void findName(place, lang).then(({ name, read }) => {
         if (!alive) return
         setFound({ of: place, lang, name })
         const now = savedPlace()
-        if (place.source === 'city' && name && now && now.source === 'city' && now.lat === place.lat && now.lng === place.lng) savePlace({ ...now, name, nameLang: lang })
+        if (place.source === 'city' && name && read && now && now.source === 'city' && now.lat === place.lat && now.lng === place.lng) savePlace({ ...now, name, nameLang: lang, nameEd: NAMES_EDITION[lang] })
       })
     return () => {
       alive = false
@@ -188,7 +221,7 @@ export function PlaceSheet({ open, onClose, onPick }: { open: boolean; onClose: 
   }, [open, lang])
 
   // searched by its name in the reader's language too (decision 13)
-  const found = useMemo(() => (rows && q.trim() ? searchCities(rows, q, 30, (r) => localCityName(r, lang)) : []), [rows, q, lang])
+  const found = useMemo(() => (rows && q.trim() ? oneEntry(searchCities(rows, q, 30, (r) => localCityName(r, lang)), lang) : []), [rows, q, lang])
 
   const useMine = async () => {
     setBusy(true)
@@ -226,12 +259,13 @@ export function PlaceSheet({ open, onClose, onPick }: { open: boolean; onClose: 
           <ul className="dt-city-list">
             {found.map((r) => (
               <li key={`${r[0]}|${r[2]}|${r[3]}`}>
-                <button type="button" onClick={() => onPick({ lat: r[2], lng: r[3], timeZone: r[5], name: cityName(r, lang), nameLang: lang, source: 'city', country: r[4] })}>
+                <button type="button" onClick={() => onPick({ lat: r[2], lng: r[3], timeZone: r[5], name: cityName(r, lang), nameLang: lang, nameEd: NAMES_EDITION[lang], source: 'city', country: r[4] })}>
                   <span className="dt-city-name">{cityName(r, lang)}</span>
-                  <span className="dt-city-sub" dir="ltr">
-                    {r[0] !== cityName(r, lang) ? `${r[0]} · ` : ''}
-                    {r[4]}
-                  </span>
+                  {underCity(r, lang) && (
+                    <span className="dt-city-sub" dir="ltr">
+                      {underCity(r, lang)}
+                    </span>
+                  )}
                 </button>
               </li>
             ))}

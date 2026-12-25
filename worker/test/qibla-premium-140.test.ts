@@ -136,10 +136,43 @@ describe('off: the screen and the alerts as they were (ramadan-148)', () => {
     expect(strip(read('web/src/v2/daily/Qibla.tsx'))).toBe(base)
   })
   it('daily/qibla.ts and native/heading.ts byte for byte as on ramadan-148', () => {
-    for (const f of ['web/src/daily/qibla.ts', 'web/src/native/heading.ts', 'web/src/native/haptics.ts', 'web/src/v2/daily/place.tsx', 'web/src/v2/daily/strings-today.ts'])
+    for (const f of ['web/src/daily/qibla.ts', 'web/src/native/heading.ts', 'web/src/native/haptics.ts', 'web/src/v2/daily/strings-today.ts'])
       // (strings-today.ts but for one line more, the calendar's note outside the Kingdom: 24 December 2026, item 5; and the words of the
       // reading critic's list, ar-list-1225.ts)
       expect(beforeArList(f, read(f)).replace(/^  countryLine: .*\n/gm, ''), f).toBe(execFileSync('git', ['show', `${BASE}:${f}`], { cwd: ROOT, encoding: 'utf8' }))
+  })
+  it('daily/place.tsx: the place and the sheet that asks for it as on ramadan-148, but for the cities\' own names (al-Quds one entry with no code beside it: 25 December 2026)', () => {
+    const f = 'web/src/v2/daily/place.tsx'
+    const was = execFileSync('git', ['show', `${BASE}:${f}`], { cwd: ROOT, encoding: 'utf8' })
+    const part = (s: string, from: string, to?: string) => {
+      expect(s.split(from).length, from).toBe(2)
+      return s.slice(s.indexOf(from), to ? s.indexOf(to, s.indexOf(from)) : undefined)
+    }
+    const known: [string, string][] = [
+      ['oneEntry(searchCities(rows, q, 30, (r) => localCityName(r, lang)), lang)', 'searchCities(rows, q, 30, (r) => localCityName(r, lang))'],
+      [' nameLang: lang, nameEd: NAMES_EDITION[lang],', ' nameLang: lang,'],
+      [
+        `                  {underCity(r, lang) && (
+                    <span className="dt-city-sub" dir="ltr">
+                      {underCity(r, lang)}
+                    </span>
+                  )}
+`,
+        `                  <span className="dt-city-sub" dir="ltr">
+                    {r[0] !== cityName(r, lang) ? \`\${r[0]} · \` : ''}
+                    {r[4]}
+                  </span>
+`,
+      ],
+    ]
+    let sheet = part(read(f), 'export function PlaceSheet(')
+    for (const [now, before] of known) {
+      expect(sheet.split(now).length, now).toBe(2)
+      sheet = sheet.replace(now, () => before)
+    }
+    expect(sheet).toBe(part(was, 'export function PlaceSheet('))
+    for (const [from, to] of [['const EVENT =', 'type CityFile'], ['export async function nearestCity(', '/** A picked city'], ['export function nearRow(', '/** A saved name in Latin']] as const) expect(part(read(f), from, to), from).toBe(part(was, from, to))
+    expect(read(f)).not.toMatch(/POLISH_QIBLA|polish\/qibla/)
   })
   for (const lang of ['ar', 'en', 'ur'] as Lang[])
     it(`${lang}: the screen renders the same markup as on ramadan-148, with and without a place, the switch saved on`, () => {

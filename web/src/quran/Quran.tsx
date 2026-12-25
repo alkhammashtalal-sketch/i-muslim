@@ -1,7 +1,8 @@
 import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import type { Quote, SuraResponse } from '../../../shared/api'
 import { AyahSheet, type WordStart } from './AyahSheet'
-import { loadPrefs, savePrefs } from './prefs'
+import { loadPrefs, readMode, savePrefs } from './prefs'
+import { placeAsked } from './read/open-place'
 import { lastPlace, rememberPlace } from './read/places'
 import { QuranIndex } from './QuranIndex'
 import { isCurrentPath, navigate, quranPath, useRoute } from './route'
@@ -50,7 +51,9 @@ export function Quran({ sura, aya, onAsk, onReport }: Props) {
   const [openAya, setOpenAya] = useState<number | null>(null)
   // A long press on a word in the reading (add-on 0072-add66 §3): its ayah sheet with the word's sheet over it.
   const [wordStart, setWordStart] = useState<WordStart | null>(null)
-  const [scrollTo, setScrollTo] = useState<number | undefined>(aya)
+  // The ayah an outside link opened, with its sura: a sura opened straight from another (the recitation going on to the
+  // next, a sura found in the phone's search) is not given the other's ayah on its first drawing.
+  const [link, setLink] = useState({ sura, aya })
   const internal = useRef(false)
   const route = useRoute()
   const page = route.view === 'quran' ? route.page : undefined
@@ -65,7 +68,7 @@ export function Quran({ sura, aya, onAsk, onReport }: Props) {
   const ipView = useIndopakPackage()
   const ready = ip ? (indopak().loaded() ? ipView.status === 'ready' : undefined) : edReady
   const { lang } = useI18n()
-  const pageMode = (loadPrefs().mode ?? (lang === 'ar' ? 'mushaf' : 'ayah')) === 'mushaf'
+  const pageMode = readMode(lang) === 'mushaf'
 
   // A route change we did not cause (deep link, back/forward, index search) scrolls to and opens the ayah.
   useEffect(() => {
@@ -73,7 +76,7 @@ export function Quran({ sura, aya, onAsk, onReport }: Props) {
       internal.current = false
       return
     }
-    setScrollTo(aya)
+    setLink((l) => (l.sura === sura && l.aya === aya ? l : { sura, aya }))
     setOpenAya(aya ?? null)
   }, [sura, aya])
 
@@ -88,8 +91,10 @@ export function Quran({ sura, aya, onAsk, onReport }: Props) {
     if (prev?.sura !== sura) savePrefs({ last: { sura, aya: lastPlace(sura) } })
   }, [sura, aya, meta])
 
-  // Read once as the sura opens: the reading then writes it as it goes (read/useReader.ts).
-  const place = useMemo(() => (sura ? lastPlace(sura) : 1), [sura])
+  // Read once as the sura opens: the reading then writes it as it goes (read/useReader.ts). And once more as a print at the sura's
+  // own address gives way to the text («آية آية», «نص المصحف بلا صفحات»): the page it showed has just been kept (read/open-place.ts).
+  const inPrint = !!sura && pageMode && (!!ed || ip) && ready === true
+  const place = useMemo(() => (sura && !inPrint ? lastPlace(sura) : 1), [sura, inPrint])
   const clearWordStart = useCallback(() => setWordStart(null), [])
   const select = (a: number | null) => {
     if (!sura) return
@@ -110,7 +115,7 @@ export function Quran({ sura, aya, onAsk, onReport }: Props) {
   if (!sura) {
     if (mushafPage) {
       // The print cannot be drawn here: the page's sura in the reader as before.
-      return <SuraFromPage page={mushafPage} />
+      return <SuraFromPage key={mushafPage} page={mushafPage} />
     }
     if (page === 'search') return <SearchPage />
     if (page === 'hifz') return <HifzPlan />
@@ -162,7 +167,7 @@ export function Quran({ sura, aya, onAsk, onReport }: Props) {
         key={sura}
         sura={sura}
         selected={openAya ?? undefined}
-        scrollTo={scrollTo}
+        scrollTo={link.sura === sura ? link.aya : aya}
         last={place}
         onOpen={(a) => select(a)}
         onLoaded={loaded}
@@ -193,11 +198,15 @@ export function Quran({ sura, aya, onAsk, onReport }: Props) {
   )
 }
 
-/** /quran/page/N where no print can be drawn: the sura of that page, at its first ayah, in SuraView. */
+/** /quran/page/N where no print can be drawn: the sura of that page in SuraView, its first ayah at the top (or the ayah on it that
+ *  read/open-place.ts asked for), as a place left is opened. A page was asked for («ابدأ المراجعة» of the wird, a memorised page), so no
+ *  ayah's panel stands over it, as a link to an ayah has. */
 function SuraFromPage({ page }: { page: number }) {
+  // (read as it is drawn: the address, and the entry with it, is replaced just below)
+  const [[s, a]] = useState(() => placeAsked(page) ?? PAGES[page - 1] ?? [1, 1])
   useEffect(() => {
-    const [s, a] = PAGES[page - 1] ?? [1, 1]
-    navigate(quranPath(s, a), { replace: true })
-  }, [page])
+    rememberPlace(s, a, false)
+    navigate(quranPath(s), { replace: true })
+  }, [s, a])
   return null
 }

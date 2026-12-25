@@ -40,7 +40,7 @@ type Times = Pick<DayTimes, 'fajr' | 'sunrise' | 'dhuhr' | 'asr' | 'maghrib' | '
 
 const ok = (d: Date | undefined) => !!d && Number.isFinite(d.getTime())
 
-/** The windows from yesterday's Isha to tomorrow's Fajr, in order and without gaps. */
+/** The windows from yesterday's Asr to tomorrow's Fajr, in order and without gaps. */
 export function prayerWindows(yesterday: Times, today: Times, tomorrow: Times): PrayerWindow[] {
   const out: PrayerWindow[] = []
   const prayer = (name: Five, from: Date, to: Date, endReason: EndReason, next: Five, nextAt: Date) => {
@@ -58,6 +58,11 @@ export function prayerWindows(yesterday: Times, today: Times, tomorrow: Times): 
       wait('after_midnight', d.midnight, nextFajr, 'fajr')
     } else prayer('isha', d.isha, nextFajr, 'fajr', 'fajr', nextFajr)
   }
+  // An evening's prayer may enter after the clock's midnight (Vigo, 22 June 2027: Isha at 00:19; Bodø, 14 July: Maghrib at
+  // 00:42): until it does, the one before it is current. Where a method's minutes put Isha past the next Fajr, until Fajr.
+  prayer('asr', yesterday.asr, yesterday.maghrib, 'maghrib', 'maghrib', yesterday.maghrib)
+  if (yesterday.isha < today.fajr) prayer('maghrib', yesterday.maghrib, yesterday.isha, 'isha', 'isha', yesterday.isha)
+  else prayer('maghrib', yesterday.maghrib, today.fajr, 'fajr', 'fajr', today.fajr)
   isha(yesterday, today.fajr)
   prayer('fajr', today.fajr, today.sunrise, 'sunrise', 'dhuhr', today.dhuhr)
   wait('after_sunrise', today.sunrise, today.dhuhr, 'dhuhr')

@@ -109,7 +109,7 @@ export function JuzIndex({ query, initialOpen }: { query: string; initialOpen?: 
                   const info = quarterInfo(x.q)
                   const label = info.part === 0 ? fmt(r.hizbN, { n: num(info.hizb) }) : partLabel[info.part]!
                   return (
-                    <ReaderLink key={x.q} to={quranPath(x.sura, x.aya)} className="rd-row rd-quarter" label={`${label}: ${name(x.sura)} ${num(x.aya)}`}>
+                    <ReaderLink key={x.q} to={quranPath(x.sura, x.aya)} place={[x.sura, x.aya]} className="rd-row rd-quarter" label={`${label}: ${name(x.sura)} ${num(x.aya)}`}>
                       <span className="rd-qmark" aria-hidden="true">
                         {info.part === 0 ? (
                           <>

@@ -66,7 +66,7 @@ test('a file that is not its fingerprint is not kept, and the download says so',
   const card = sheet(page).getByTestId('print-indopak')
   await card.getByTestId('download-indopak').click()
   await expect(card.getByTestId('pkg-indopak')).toHaveAttribute('data-error', 'integrity')
-  await expect(card).toContainText('لا يطابق بصمته')
+  await expect(card).toContainText('وصل ملف لا يطابق أصله، فلم يُحفظ وتوقف التنزيل.')
   expect((await kept(page)).sort()).toEqual(['/__mushaf-packages__/indopak/mushaf/indopak/HafsNastaleeq-Ver10.otf', '/__mushaf-packages__/indopak/state.json'])
 })
 

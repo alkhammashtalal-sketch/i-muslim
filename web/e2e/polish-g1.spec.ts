@@ -22,11 +22,12 @@ import { inkCentred, type Ink } from './helpers/ink'
 import { HAVE_ROWS, workerRoutes } from './helpers/worker-data'
 import { openSettings } from './helpers/look'
 import { pastWelcome } from './past-welcome'
+import { ORNATE } from '../playwright.config'
 
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never the live link')
 test.skip(!HAVE_ROWS, 'data/processed (the rows the adhkar come from) is not in this tree')
 test.beforeEach(({}, info) => test.skip(info.project.name !== 'mobile', 'phone widths: the mobile project'))
-test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', bypassCSP: true })
+test.use({ storageState: ORNATE, serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', bypassCSP: true })
 if (process.env.PW_WEBKIT === '1') test.use({ browserName: 'webkit', channel: '', isMobile: false })
 
 const POLISH = process.env.POLISH_G1 === '1'

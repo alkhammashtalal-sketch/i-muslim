@@ -73,7 +73,12 @@ for (const [how, answer] of Object.entries(DOWN)) {
       ['/today/names', () => expect(main).toContainText('الأحد', soon)],
       ['/quran/112', () => shows(page, () => sura(112), 4)],
       ['/quran/2/255', () => expect(page.getByRole('dialog').getByRole('button', { name: /الميسر/ }).first()).toBeAttached(soon)],
-      ['/quran/page/50', () => expect(page.getByTestId('mushaf-reader')).toBeVisible(soon)],
+      // a print's own pages come from Quran Foundation through our server: a new app reads the Complex's text, and a page of the
+      // mushaf opens its sura there with that page first (Al Imran 1 to 9)
+      ['/quran/page/50', async () => {
+        await expect(page.getByRole('region', { name: 'صفحة ٥٠' })).toBeInViewport({ timeout: 25_000 })
+        await shows(page, () => sura(3).slice(0, 9), 9)
+      }],
       ['/hadith/65351', () => expect(page.locator('.hd-page p[lang="ar"]').first()).toBeVisible(soon)],
     ]
     for (const [url, shown] of screens) {

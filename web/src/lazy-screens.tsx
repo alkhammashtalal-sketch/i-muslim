@@ -1,4 +1,4 @@
-import { Suspense, useState, type ReactNode } from 'react'
+import { Suspense, useState, type ComponentType, type ReactNode } from 'react'
 
 // The screens and sheets App.tsx loads when first opened (add-on 0072-add160 §ب12, docs/PERFORMANCE.md): their code is
 // a file of the app (the native build's own copy, or the service worker's precache on the web), never the network, so
@@ -21,6 +21,13 @@ export function whenOnline<T>(load: () => Promise<T>): () => Promise<T> {
       if (typeof navigator === 'undefined' || navigator.onLine !== false) throw e
       return new Promise<T>((resolve, reject) => window.addEventListener('online', () => void load().then(resolve, reject), { once: true }))
     })
+}
+
+/** An ornament's file: waited for as above, and where it cannot be had (a line that drops, a file gone with an old release) the ornament is
+ *  not drawn, and its page stands. Nothing in the app catches an import that fails: the whole page would go with it, the welcome page of a
+ *  first visit in Ramadan with it. For decoration alone, that says nothing. */
+export function orNothing<T extends { default: ComponentType<never> }>(load: () => Promise<T>): () => Promise<T> {
+  return () => whenOnline(load)().catch(() => ({ default: () => null }) as unknown as T)
 }
 
 /** How long after the first screen the likeliest next screens' files are read ahead (none of it before). */

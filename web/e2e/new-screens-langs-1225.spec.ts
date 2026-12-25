@@ -1,0 +1,178 @@
+import fs from 'node:fs'
+import path from 'node:path'
+import { expect, test } from '@playwright/test'
+import { INTERFACE_LANGS } from '../../shared/langs'
+import { check } from './fit-check'
+import { asPhone } from './helpers/as-phone'
+import { HELPERS, known } from './helpers/audit-screens'
+import { frames } from './helpers/frames'
+import { openSettings } from './helpers/look'
+import { framesInside, tightControls } from './helpers/look-rules'
+import { openOptions } from './helpers/reader-options'
+import { pastWelcome } from './past-welcome'
+
+// The screens 1.4.0 brings, in every language of the interface at three sizes (CLAUDE.md §1 the first rule, §8 «حتى لا يتكرر»; the row 4.3
+// of the delivery's table): each control whole on the screen, 44 points for the finger, with nothing over it; no word cut or past its
+// box, no page wider than the phone; and on the new sections one frame at the most, and 8 points between two things that are pressed.
+//   ramadan   the page an hour before the iftar («عند الإفطار» open), the month's table whole, the khatma's sheet and its plan, the
+//             suhoor's sheet turned on;
+//   seasons   the two Eids' pages, announced, and Arafah's, with their hadiths in the reader's language as the server gives them;
+//   times     how the times are reckoned, where the sun does not set (the new line), and the city's sheet with what a search finds;
+//   others    the settings, and «…» of the reading screen.
+// By day, in the look the store has; the night, the other styles and the larger text have their own specs (ramadan-screens-1224,
+// occasions-art-1224, reader-1224, ink-screens-1224).
+//   cd web && npx vite --port <p> & BASE_URL=http://localhost:<p> [SHOTS=<dir>] npx playwright test e2e/new-screens-langs-1225.spec.ts --project=mobile
+test.skip(/workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never a deployed link')
+test.skip(({ isMobile }) => !isMobile, 'one project: the sizes are set here')
+test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', bypassCSP: true })
+test.describe.configure({ mode: 'parallel' })
+
+const SIZES = [
+  [320, 568],
+  [375, 667],
+  [390, 844],
+] as const
+const SHOTS = process.env.SHOTS ?? ''
+const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city', country: 'SA' }
+const TROMSO = { lat: 69.6496, lng: 18.956, timeZone: 'Europe/Oslo', name: 'Tromsø', source: 'city', country: 'NO' }
+const EIDS = { eidFitr: { on: true, date: '2027-03-09' }, eidAdha: { on: true, date: '2027-05-16' } }
+
+for (const lang of INTERFACE_LANGS)
+  test(`${lang}: nothing cut, covered, glued or off the screen on the new screens`, async ({ page }) => {
+    test.setTimeout(420_000)
+    const found: string[] = []
+    await page.addInitScript({ content: HELPERS })
+    await asPhone(page)
+    await pastWelcome(page)
+    await page.addInitScript(
+      ([l, place]) => {
+        localStorage.setItem('muslim.welcome.v1', '1')
+        localStorage.setItem('imuslim.settings.v1', JSON.stringify({ lang: l, content: l }))
+        if (!localStorage.getItem('muslim.place.v1')) localStorage.setItem('muslim.place.v1', JSON.stringify(place))
+        // (the adhan's sound is asked once where a bell is on: not here)
+        localStorage.setItem('muslim.alertSound.v1', JSON.stringify({ prayer: 'system', asked: true }))
+      },
+      [lang, RIYADH] as const,
+    )
+    await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
+    // the texts are read of the server the dev server stands before; nothing is asked of a model, nothing is written
+    await page.route(
+      (u) => u.pathname.startsWith('/api/'),
+      (r) => (r.request().method() === 'GET' && !/\/api\/(ask|explain)/.test(r.request().url()) ? r.fallback() : r.fulfill({ status: 404, json: { error: 'not_found' } })),
+    )
+    await page.route('**/config/hijri.json', (r) => r.fulfill({ json: { offset: 0, occasions: EIDS } }))
+    await page.route('**/api/config/hijri', (r) => r.fulfill({ json: { offset: 0, occasions: EIDS } }))
+
+    const open = async (route: string, at: string) => {
+      await page.setViewportSize({ width: 390, height: 844 })
+      await page.clock.setFixedTime(new Date(at))
+      await page.goto(`${route}${route.includes('?') ? '&' : '?'}lang=${lang}`)
+      await page.locator('#root > *').first().waitFor()
+      await page.evaluate(() => document.fonts.ready)
+    }
+    /** Looks at the screen as it stands, at the three sizes. `sections`: what holds the rule of one frame and of the 8 points. */
+    const look = async (name: string, sections: string[] = []) => {
+      for (const [width, height] of SIZES) {
+        await page.setViewportSize({ width, height })
+        await page.waitForTimeout(200)
+        await frames(page)
+        const at = `${name} ${width}×${height}`
+        const g = await page.evaluate((l) => (window as unknown as { __va_geometry: (l: string) => string[] }).__va_geometry(l), lang)
+        const f = await page.evaluate(check)
+        const here = [...new Set([...g, ...f])].filter((x) => !known(x)).map((x) => `${at}: ${x}`)
+        const wide = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)
+        if (wide > 0) here.push(`${at}: the page ${wide} px wider than the phone`)
+        for (const q of sections)
+          for (const s of await page.locator(q).all()) {
+            for (const x of await framesInside(s)) here.push(`${at}: a frame in a frame ${x}`)
+            for (const x of await tightControls(s)) here.push(`${at}: glued ${x}`)
+          }
+        found.push(...here)
+        // (the page's own top again: the geometry brings each control to the middle of the screen)
+        if (SHOTS && (width === 390 || here.length)) {
+          await page.evaluate(() => (document.querySelector('dialog[open]') ? null : document.querySelectorAll('.dt-screen, .scroll').forEach((e) => (e.scrollTop = 0))))
+          fs.mkdirSync(SHOTS, { recursive: true })
+          await page.screenshot({ path: path.join(SHOTS, `new-${lang}-${name.replace(/[^a-z]+/gi, '-')}-${width}.png`), animations: 'disabled' })
+        }
+      }
+    }
+    /** A part that cannot be opened is a finding, and the others are looked at all the same. */
+    const part = async (name: string, f: () => Promise<void>) => {
+      try {
+        await f()
+      } catch (e) {
+        found.push(`${name}: could not be opened (${String((e as Error).message).split('\n')[0].slice(0, 160)})`)
+      }
+    }
+    const sheetGone = async () => {
+      await page.keyboard.press('Escape')
+      await expect(page.locator('dialog[open]')).toHaveCount(0)
+    }
+
+    await part('ramadan', async () => {
+      await open('/today/ramadan', '2027-02-20T16:30:00+03:00')
+      await page.getByTestId('khatma-open').waitFor()
+      await expect(page.getByTestId('ramadan-iftar')).toHaveAttribute('data-open', 'true')
+      await look('ramadan', ['[data-testid=ramadan-iftar]', '[data-testid=ramadan-khatma]', 'main'])
+      await page.setViewportSize({ width: 390, height: 844 })
+      await page.getByTestId('ramadan-view-all').click()
+      await look('ramadan table')
+    })
+    await part('khatma', async () => {
+      await page.setViewportSize({ width: 390, height: 844 })
+      await page.getByTestId('khatma-open').click()
+      await page.getByTestId('khatma-start').waitFor()
+      await look('khatma sheet', ['dialog[open]'])
+      await page.setViewportSize({ width: 390, height: 844 })
+      await page.getByTestId('khatma-start').click()
+      await expect(page.getByTestId('ramadan-khatma')).toHaveAttribute('data-kind', 'running')
+      await look('khatma plan', ['[data-testid=ramadan-khatma]'])
+    })
+    await part('suhoor', async () => {
+      await page.setViewportSize({ width: 390, height: 844 })
+      await page.getByTestId('ramadan-suhoor').click()
+      await page.getByTestId('suhoor-switch').click()
+      await page.getByTestId('suhoor-min-45').waitFor()
+      await look('suhoor sheet', ['dialog[open]'])
+      await sheetGone()
+    })
+    for (const [id, at] of [
+      ['eidFitr', '2027-03-09T10:00:00+03:00'],
+      ['eidAdha', '2027-05-16T10:00:00+03:00'],
+      ['arafah', '2027-05-14T20:30:00+03:00'],
+    ] as const)
+      await part(id, async () => {
+        await open(`/today/reminder/${id}`, at)
+        await page.locator('[data-testid^=occasion-hadith-]').first().waitFor()
+        await look(id, ['main'])
+      })
+    await part('settings', async () => {
+      await open('/', '2027-02-20T16:30:00+03:00')
+      await openSettings(page)
+      await page.locator('dialog[open]').waitFor()
+      await look('settings')
+      await sheetGone()
+    })
+    await part('reading options', async () => {
+      await open('/quran/2', '2027-02-20T16:30:00+03:00')
+      await openOptions(page)
+      await look('reading options')
+      await sheetGone()
+    })
+    await part('the times’ explanation', async () => {
+      await page.evaluate((p) => localStorage.setItem('muslim.place.v1', JSON.stringify(p)), TROMSO)
+      await open('/today/times', '2027-06-20T12:00:00+02:00')
+      await page.getByTestId('times-explain-open').click()
+      await page.getByTestId('times-explain').waitFor()
+      await look('times explained')
+      await sheetGone()
+    })
+    await part('the city’s sheet', async () => {
+      await page.setViewportSize({ width: 390, height: 844 })
+      await page.locator('.dt-place-btn').click()
+      await page.locator('dialog[open] input[type=search]').fill('San')
+      await page.locator('.dt-city-list li').nth(2).waitFor()
+      await look('city sheet')
+    })
+    expect(found, `${found.length} found\n${found.slice(0, 60).join('\n')}`).toEqual([])
+  })

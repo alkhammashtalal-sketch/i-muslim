@@ -967,11 +967,11 @@
   "tajweedBy": "Boje tedžvida: QUL (Quranic Universal Library)",
   "meaningBy": "Značenja riječi: QuranWBW, preko QUL",
   "meaningByQf": "Značenja riječi:",
-  "ayahLabel": "Ajet {n} sure {name}, dvaput dodirnite za tefsir",
+  "ayahLabel": "{name}, ajet {n}, dvaput dodirnite za tefsir",
   "switchLabel": "Obojeni tedžvid",
   "switchHint": "Boji „Stranicu“ u Mushafu Hafs i ajet u njegovom listu po pravilima tedžvida. Kada je isključeno, tekst nema boja.",
   "keyTitle": "Ključ boja",
-  "ayahName": "Ajet {n} sure {name}",
+  "ayahName": "{name}, ajet {n}",
   "listenHint": "Da čujete učenje glasom učača, koristite dugme „{listen}“."
  },
  "web/src/v2/daily/strings-today.ts#TODAY": {
@@ -1203,7 +1203,7 @@
   "adds": "Metoda dodaje stalne minute: {list}",
   "listSep": ", ",
   "seasonal": "Ovom metodom sabah i jacija prate godišnja doba",
-  "highLat": "Daleko na sjeveru sunce ljeti možda ne dosegne ovaj ugao, pa se sabah i jacija procjenjuju prema dijelu noći",
+  "highLat": "Daleko od ekvatora sunce ljeti možda ne dosegne ovaj ugao, pa se sabah i jacija procjenjuju prema dijelu noći",
   "whyTitle": "Zašto se vaktija vaše džamije može razlikovati?",
   "whyBody": "Džamija može slijediti drugu metodu ili ugao, dodati nekoliko minuta iz opreza ili navesti vrijeme ikameta umjesto ezana.",
   "cityAsk": "Izgleda da ste u drugom gradu. Da ažuriram vremena?",

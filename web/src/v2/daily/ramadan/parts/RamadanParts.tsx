@@ -22,7 +22,7 @@ import { suhoorText } from '../../../../native/suhoor'
 import { useSuhoorPrefs } from '../../../../native/suhoor-state'
 import { SuhoorControls, suhoorStateText } from '../../../../native/SuhoorSettings'
 import { suhoorNeedText, useSuhoorWay } from '../../../../native/suhoor-way'
-import { navigate, quranPath } from '../../../../quran/route'
+import { openPlace } from '../../../../quran/read/open-place'
 import { watchInk } from '../../../ink-centre'
 import { InkDraw } from '../../../in-style'
 import { READING } from '../../../reading/strings'
@@ -66,8 +66,9 @@ export function useRamadanParts({ state, place, now, offset, opts }: PartsInput)
   const { ward } = useReading()
   // the plan's days are Ramadan's, by the date and the server's switch; offered while the page shows the month, and while nobody has
   // said whether its last day is a day of fasting or the Eid ('off'): the day's pages, and their reminder after Isha, are still there
-  const inMonth = state?.phase === 'ramadan' || state?.phase === 'off'
-  const span: RamadanSpan | null = useMemo(() => (inMonth ? ramadanSpan(today, offset, occasions) : null), [inMonth, today, offset]) // eslint-disable-line
+  const inMonth = state?.phase === 'ramadan' || (state?.phase === 'off' && !state.waits)
+  // (`state` is made again with every word of the server's, which moves the calendar's own days: the plan's last day with it)
+  const span: RamadanSpan | null = useMemo(() => (inMonth ? ramadanSpan(today, offset, occasions) : null), [inMonth, today, offset, state]) // eslint-disable-line
   return { today, tz, times, iftar: iftarOpen(times, now), passed: fastPassed(times, now), span, goals, ward, khatma: khatmaCard(span, goals, ward) }
 }
 
@@ -233,7 +234,7 @@ function KhatmaSection({ card, span, state, goals, today, place, opts }: { card:
       head,
       placed: !!place,
       openSheet,
-      read: () => state.kind !== 'none' && state.portion && navigate(quranPath(state.portion.from[0], state.portion.from[1])),
+      read: () => state.kind !== 'none' && state.portion && openPlace(lang, ...state.portion.from),
       done,
       again: () => setWard({ done: 0 }),
       sheet: (
@@ -277,7 +278,7 @@ function KhatmaSection({ card, span, state, goals, today, place, opts }: { card:
                 {fill(P.portion, { a: num(state.portion.first, lang), b: num(state.portion.last, lang) })}
               </p>
               <div className="dt-btn-row rp-btns">
-                <button type="button" className="dt-btn dt-btn-primary" onClick={() => state.portion && navigate(quranPath(state.portion.from[0], state.portion.from[1]))} data-testid="khatma-read">
+                <button type="button" className="dt-btn dt-btn-primary" onClick={() => state.portion && openPlace(lang, ...state.portion.from)} data-testid="khatma-read">
                   {P.read}
                 </button>
                 <button type="button" className="dt-btn" onClick={openSheet} data-testid="khatma-edit">

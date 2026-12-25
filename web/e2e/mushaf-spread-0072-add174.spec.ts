@@ -4,8 +4,9 @@ import { expect, test, type Page } from '@playwright/test'
 import { fontsHere, installPrints, routeCdn, routeSync } from './helpers/packages'
 
 // The mushaf in two facing pages in landscape (add-on 0072-add174 #11), and the recitation's follow-along in the
-// mushaf (#13's check). Runs as reader-build-0072.spec.ts does: the vite dev server with the API proxied to next, the
-// page fonts and the Complex's materials in web/public (node scripts/qf/mushaf-assets.mjs, outside git):
+// mushaf (#13's check). Runs as reader-build-0072.spec.ts does: the vite dev server, the page fonts and the Complex's
+// materials in web/public (node scripts/qf/mushaf-assets.mjs, outside git), the pages' words from the layouts saved on
+// this Mac (helpers/packages.ts), the rest of the API proxied to next:
 //   VITE_API_PROXY=https://i-muslim-next.alkhammashtalal.workers.dev npx vite --port 5231 --strictPort
 //   BASE_URL=http://localhost:5231 npx playwright test e2e/mushaf-spread-0072-add174.spec.ts --project mobile
 // SHOTS=<dir> writes the screenshots of the review (relay …/research-1.3/shots-11).

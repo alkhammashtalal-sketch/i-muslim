@@ -13,12 +13,15 @@ import { afterFonts, inkBox } from '../ink-centre'
 /** A line: its ink's distance from its box's top, the ink's height, its distance from the box's foot (less than 0 where the
  *  letters reach out of the box). */
 export type Line = { top: number; ink: number; foot: number }
-/** The least air between two lines' ink and the most; and what stays between the last of them and the bar. On a short screen
- *  the first line may stand nearer the medallion, which is no line, and the last nearer the bar. */
-export const AIR = { least: 8, most: 10, end: 4, short: { first: 4, end: 1 } } as const
-/** The least the large line is drawn at, of its size; on a short screen, after the foot has given all it has. */
+/** The least air between two lines' ink and the most; and what stays between the last of them and the bar. The least is the
+ *  eight points and half of one: where a browser gives the letters' measures in whole points (Chrome on Linux) the drawn
+ *  letters stand up to that much nearer than reckoned (7.42 for 8.08 at 390, 25 December). On a short screen the first line
+ *  may stand nearer the medallion, which is no line, and the last nearer the bar. */
+export const AIR = { least: 8.5, most: 10, end: 4, short: { first: 4, end: 1 } } as const
+/** The least the large line is drawn at, of its size; on a short screen, after the foot has given all it has: 20 px, where
+ *  Malayalam's title takes two lines of the band. */
 export const GIVE = 0.8
-export const GIVE_SHORT = 0.7
+export const GIVE_SHORT = 0.65
 
 const inks = (lines: Line[]) => lines.reduce((n, l) => n + l.ink, 0)
 /** The points `lines` lack in `room`, each with the least air over it (0 or less: they fit). Pure. */

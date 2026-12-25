@@ -61,7 +61,7 @@ export function Reciters() {
             )}
             {isWhole(x) && (
               // A long word at large text sizes breaks rather than overflow (the fit check, quran-reader-add60.spec.ts).
-              <span className="rd-row-sub" style={{ overflowWrap: 'anywhere' }}>
+              <span className="rd-row-sub" style={{ overflowWrap: 'anywhere', wordBreak: 'break-word' }}>
                 {RECITATION[lang].wholeOnly}
               </span>
             )}

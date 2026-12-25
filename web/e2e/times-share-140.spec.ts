@@ -5,6 +5,9 @@
 //   cd web && VITE_POLISH_TIMES=on npx vite build --outDir <on> && npx vite preview --outDir <on> --port <p>
 //   BASE_URL=http://localhost:<p> npx playwright test e2e/times-share-140.spec.ts --project=mobile
 import { expect, test, type Page } from '@playwright/test'
+import { ORNATE } from '../playwright.config'
+
+test.use({ storageState: ORNATE })
 
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never the live link')
 test.beforeEach(({}, info) => test.skip(info.project.name !== 'mobile', 'phone widths: the mobile project'))
@@ -53,8 +56,9 @@ for (const width of [390, 320])
         const btn = page.getByTestId('month-share')
         await expect(btn).toBeVisible()
         const box = (await btn.boundingBox())!
-        expect(box.width).toBeGreaterThanOrEqual(44)
-        expect(box.height).toBeGreaterThanOrEqual(44)
+        // (to the thousandth: 44 is told as 43.999998 where the button stands on a part of a pixel)
+        expect(Math.round(box.width * 1000) / 1000).toBeGreaterThanOrEqual(44)
+        expect(Math.round(box.height * 1000) / 1000).toBeGreaterThanOrEqual(44)
         expect(box.x).toBeGreaterThanOrEqual(0)
         expect(box.x + box.width).toBeLessThanOrEqual(width)
         // in the month's header, above the table

@@ -52,7 +52,8 @@ export function useHomeOccasion(art: OccasionArt | null, lang: Lang, place: Plac
   const day = place ? ymdIn(now, place.timeZone) : null
   const key = day ? `${day.y}-${day.m}-${day.d}` : ''
   const ramadan = art?.set === 'ramadan'
-  const month = useMemo(() => (ramadan && day ? ramadanOf(day, offset) : null), [ramadan, key, offset]) // eslint-disable-line react-hooks/exhaustive-deps
+  // (`eids`: another list with every word of the server's, whose months' shifts move the calendar's days themselves)
+  const month = useMemo(() => (ramadan && day ? ramadanOf(day, offset) : null), [ramadan, key, offset, eids]) // eslint-disable-line react-hooks/exhaustive-deps
   if (!art) return null
   if (art.set !== 'ramadan') return { title: HOME[lang].occ.names[art.set === 'eidFitr' ? 'eid_fitr' : 'eid_adha'], big: EID_GREETING, greeting: true, eid: art.set }
   const c = place && month ? countdownAt(place, now, month.days, prayerOptions(prefs)) : null

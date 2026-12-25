@@ -15,7 +15,7 @@
 //   - a text button's underline is part of its ink, as it is drawn in the words' colour.
 // Across, only the frames centred both ways (`both`) move, by their whole ink; the others keep their start and end.
 // Started by useInk (use-ink.ts) on a page or sheet, read lazily with it.
-import { afterFonts, canvas, fontOf, inkBox, lettersOf, svgInk, textInk, union, type Box, type InkAxes } from './ink-centre'
+import { afterFonts, canvas, fontOf, inkBox, lettersOf, readsInk, svgInk, textInk, union, type Box, type InkAxes } from './ink-centre'
 
 /** Each frame and its axes, for every page and sheet that watches (the settings, «أهدافي», a goal's reminder). */
 export const NUDGE_FRAMES: Record<string, InkAxes> = {
@@ -32,6 +32,10 @@ export const NUDGE_FRAMES: Record<string, InkAxes> = {
   '.dt-form .dt-btn': 'y', // «أضف» and «احفظ وأضف تذكيرًا» in «أضف هدفًا» (add286 §5: «أضف» was 4 px low in ar and ur)
   '.dt-textbtn': 'y',
 }
+
+/** «الآن» beside the prayer: a pill 21 px high, moved by steps half as large as the others'. The rest of a whole step
+ *  (0.11 px) was enough for Chrome, which draws a line on a whole pixel, to leave its word a pixel high (320 wide, English). */
+const FINE = new Set(['.dt-now-tag'])
 
 const PADS = ['padding-top', 'padding-right', 'padding-bottom', 'padding-left'] as const
 /** The elements this has written on (their inline padding or translate is this module's own). */
@@ -191,9 +195,9 @@ const write = (p: Plan) => {
  *  after (at most twice, these frames only), and moved by what is left. */
 export function nudgeAll(root: HTMLElement, frames: Record<string, InkAxes> = NUDGE_FRAMES) {
   const g = canvas()
-  if (!g) return
-  const list: [HTMLElement, InkAxes][] = []
-  for (const [sel, axes] of Object.entries(frames)) for (const el of root.querySelectorAll<HTMLElement>(sel)) list.push([el, axes])
+  if (!g || !readsInk(g)) return
+  const list: [HTMLElement, InkAxes, boolean][] = []
+  for (const [sel, axes] of Object.entries(frames)) for (const el of root.querySelectorAll<HTMLElement>(sel)) list.push([el, axes, FINE.has(sel)])
   for (const [el] of list) {
     for (const n of [el, ...el.children] as (HTMLElement | SVGElement)[]) {
       if (!moved.has(n)) continue
@@ -203,8 +207,9 @@ export function nudgeAll(root: HTMLElement, frames: Record<string, InkAxes> = NU
     }
   }
   const step = 1 / (2 * (window.devicePixelRatio || 1))
-  const round = (v: number) => Math.round(v / step) * step
-  const plans = list.map(([el, axes]) => planOf(el, axes, g, round))
+  const by = (s: number) => (v: number) => Math.round(v / s) * s
+  const round = by(step)
+  const plans = list.map(([el, axes, fine]) => planOf(el, axes, g, fine ? by(step / 2) : round))
   for (const p of plans) {
     if (!p) continue
     write(p)

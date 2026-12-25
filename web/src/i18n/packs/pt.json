@@ -1329,7 +1329,7 @@
   "adds": "O método acrescenta minutos fixos: {list}",
   "listSep": ", ",
   "seasonal": "Neste método, o Fajr e o Isha acompanham as estações do ano",
-  "highLat": "Muito ao norte, o sol pode não chegar a este ângulo no verão; por isso o Fajr e o Isha são estimados a partir de uma parte da noite",
+  "highLat": "Muito longe do equador, o sol pode não chegar a este ângulo no verão; por isso o Fajr e o Isha são estimados a partir de uma parte da noite",
   "whyTitle": "Por que a tabela da sua mesquita pode ser diferente?",
   "whyBody": "Uma mesquita pode seguir outro método ou ângulo, acrescentar alguns minutos por precaução, ou indicar a hora da iqama em vez da do adhan.",
   "cityAsk": "Parece que você está em outra cidade. Atualizar os horários?",

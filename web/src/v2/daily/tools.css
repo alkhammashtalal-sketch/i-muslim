@@ -280,7 +280,7 @@
 .tool-chips {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
+  gap: 8px;
 }
 .tool-chip {
   flex: none;

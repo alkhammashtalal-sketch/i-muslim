@@ -390,6 +390,8 @@ export default function SkyWhole({ lang, where, placeName, hijriOffset, onClose 
   }, [centre, now0, where, east])
   const frac = trackFrac(knob, centre)
   const nowFrac = trackFrac(0, centre)
+  // (`left` or `right` by the page's direction: inset-inline-start needs Chrome 87, and the build lowers style sheets alone)
+  const start = dir === 'rtl' ? 'right' : 'left'
   const showNow = knob !== 0 || centre !== 0
   const clockAt = viewerTime(now0, knob)
   const timeText = timeOf(clockAt, lang, where.timeZone)
@@ -491,8 +493,8 @@ export default function SkyWhole({ lang, where, placeName, hijriOffset, onClose 
               data-testid="sky-whole-track"
             >
               <span className="sv3-rail" style={{ background: trackBg }} />
-              {nowFrac > 0 && nowFrac < 1 && <span className="sv3-nowtick" style={{ insetInlineStart: `${nowFrac * 100}%` }} />}
-              <span className="sv3-knob" style={{ insetInlineStart: `${frac * 100}%` }} />
+              {nowFrac > 0 && nowFrac < 1 && <span className="sv3-nowtick" style={{ [start]: `${nowFrac * 100}%` }} />}
+              <span className="sv3-knob" style={{ [start]: `${frac * 100}%` }} />
             </div>
             <button type="button" className="sv3-step" onClick={() => hourStep(1)} data-testid="sky-whole-hour-fwd">
               <bdi>{fill(t.v.hourStep, { n: signed(lang, 1) })}</bdi>

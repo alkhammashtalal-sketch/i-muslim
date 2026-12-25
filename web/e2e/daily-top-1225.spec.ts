@@ -249,19 +249,35 @@ test('in a browser’s tab, no status area: nothing masked', async ({ browser })
   await ctx.close()
 })
 
-test('the language picker, a locked first screen, keeps its edges', async ({ browser }) => {
+test('the language picker, a locked first screen: as approved at rest and at its foot, its top melting once it has moved', async ({ browser }) => {
   const sz = SIZES[0]
   const { ctx, page } = await open(browser, sz, '/today/times', DAY)
   await page.goto('/language')
   await page.locator('.lp-search').waitFor({ timeout: 30_000 })
-  await page.evaluate(() => (document.querySelector<HTMLElement>('.dt-screen')!.scrollTop = 300))
-  await page.waitForTimeout(120)
-  const r = await page.evaluate(() => {
-    const sc = document.querySelector<HTMLElement>('.dt-screen')!
-    return { y: sc.scrollTop, mask: getComputedStyle(sc).maskImage, bottom: sc.getBoundingClientRect().bottom }
-  })
-  expect(r.y).toBeGreaterThan(100)
-  expect(r.mask).toBe('none')
-  expect(r.bottom).toBeCloseTo(sz.h - sz.foot, 0)
+  await page.evaluate(() => document.fonts.ready)
+  const at = async (y: number) => {
+    await page.evaluate((y) => (document.querySelector<HTMLElement>('.dt-screen')!.scrollTop = y), y)
+    await page.waitForTimeout(120)
+    return page.evaluate(() => {
+      const sc = document.querySelector<HTMLElement>('.dt-screen')!
+      return { y: sc.scrollTop, mask: getComputedStyle(sc).maskImage, bottom: sc.getBoundingClientRect().bottom }
+    })
+  }
+  const rest = await at(0)
+  expect(rest.mask, 'nothing over it at rest').toBe('none')
+  const still = await page.screenshot({ animations: 'disabled', caret: 'hide' })
+  const area = await shoot(page, sz, sz.top)
+  const moved = await at(300)
+  expect(moved.y).toBeGreaterThan(100)
+  expect(moved.mask).toMatch(/^linear-gradient\(.*24px\)$/)
+  expect(moved.bottom).toBeCloseTo(sz.h - sz.foot, 0)
+  if (SHOTS) {
+    fs.mkdirSync(SHOTS, { recursive: true })
+    await page.screenshot({ path: path.join(SHOTS, 'daily-390-language-300.png'), animations: 'disabled' })
+  }
+  const d = await rowsApart(page, await shoot(page, sz, sz.top), area, sz.dpr)
+  expect(Math.max(...d.map((x) => x.most)), 'the status area as at rest').toBeLessThanOrEqual(3)
+  expect((await at(0)).mask).toBe('none')
+  expect((await page.screenshot({ animations: 'disabled', caret: 'hide' })).equals(still), 'at rest again, the same picture').toBe(true)
   await ctx.close()
 })

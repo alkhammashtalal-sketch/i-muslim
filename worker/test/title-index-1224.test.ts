@@ -54,6 +54,10 @@ describe('the titles handed to the phone’s search', () => {
       }
     }
   })
+  it('a name whose word may be divided on the home («Масжид|лар», a soft hyphen or a zero-width space) is handed over whole, and found as it is typed', () => {
+    for (const lang of ALL_LANGS as Lang[]) for (const x of all(lang)) expect([x.title, ...x.keywords].filter((w) => /[\u00AD\u200B]/.test(w)), `${lang} ${x.url}`).toEqual([])
+    expect(finds('uz' as Lang, 'Масжидлар')).toContain('imuslim://today/mosques')
+  })
   it('titles alone: a name, never a text (no title or keyword as long as a sentence; no source of texts read)', () => {
     for (const x of [...all('ar'), ...all('en')]) for (const s of [x.title, ...x.keywords]) expect(s.split(/\s+/).length, s).toBeLessThanOrEqual(7)
     const from = [...read('web/src/native/title-index.ts').matchAll(/ from '([^']+)'/g)].map((m) => m[1])

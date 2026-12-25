@@ -35,7 +35,8 @@
   //  - gap in a flex box (Chrome 84; Chrome 74 has it for grids only): --gap74. In the flex boxes its rules match, each
   //    item after the first gets the box's own computed gap as a margin on its start side (on the item before it where
   //    it is text), the top in a column, added to its own margin there (none where that margin is auto); in a wrapping
-  //    row the items that start a line get none, and those on the second line and after the row gap above them.
+  //    row the items that start a line get none, and those on the second line and after the row gap above them. A gap
+  //    written on the element itself has no rule: found by its style (the tasbih's «إعادة», the share sheet's two choices).
   // Again whenever the page, a size or the style sheets change. A web view that has both features never runs this.
   var inPage = typeof document !== 'undefined' && typeof CSS !== 'undefined'
   var hasAspect = !inPage || CSS.supports('aspect-ratio', '1 / 1')
@@ -82,7 +83,7 @@
         if (rules) walk(rules, out)
       }
       ratios = out.ratios
-      gapSelector = out.gaps.join(',')
+      gapSelector = out.gaps.concat('[style*="gap:"]').join(',')
     }
     var size = function (el, o) {
       var cs = getComputedStyle(el)

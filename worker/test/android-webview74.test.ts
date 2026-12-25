@@ -33,6 +33,12 @@ describe('the Android build for WebView 74, apart from the iPhone build', () => 
     expect(sh).toContain(`grep -q '<meta name="muslim-build" content="android-chrome74" />' "$INDEX"`)
     expect(sh).toContain('npm run build:native:android && npm run cap:sync:android')
   })
+  it('no `inset` in a style written on an element: Chrome 74 has no such property, and the CSS pass reads style sheets only', () => {
+    const files = (fs.readdirSync(path.join(WEB, 'src'), { recursive: true }) as string[]).filter((f) => f.endsWith('.tsx'))
+    expect(files.length).toBeGreaterThan(200)
+    // the reading's ground was one (App.tsx #reading-ground): no box, so by night cream letters on the paper (1.09 to 1)
+    expect(files.filter((f) => /[{,]\s*inset\s*:/.test(read(`src/${f}`)))).toEqual([])
+  })
   it('the new build dependency is in the components register', () => {
     expect(fs.readFileSync(path.join(ROOT, 'docs/COMPONENTS.csv'), 'utf8')).toMatch(/^library,@vitejs\/plugin-legacy 8\.2\.3 .*,MIT$/m)
   })
@@ -74,6 +80,10 @@ describe('android-css74.ts', () => {
     expect(css74('.t{aspect-ratio:3/4;height:38vh}')).toBe('.t{--ar74:0.75 width;aspect-ratio:3/4;height:38vh}')
     expect(css74('@media (width>=1px){.f{display:flex;gap:4px}}')).toBe('@media (width>=1px){.f{--gap74:1;display:flex;gap:4px}}')
     expect(css74('.a{color:red;gap:normal}')).toBe('.a{color:red;gap:normal}')
+    // `anywhere` is Chrome 80's: a plain value before it, and none where the rule has its own
+    expect(css74('.w{overflow-wrap:anywhere}')).toBe('.w{overflow-wrap:break-word;overflow-wrap:anywhere}')
+    expect(css74('.w{overflow-wrap:anywhere!important}')).toBe('.w{overflow-wrap:break-word!important;overflow-wrap:anywhere!important}')
+    for (const same of ['.w{word-break:break-word;overflow-wrap:anywhere}', '.w{overflow-wrap:break-word;overflow-wrap:anywhere}', '.w{overflow-wrap:normal}']) expect(css74(same)).toBe(same)
     expect(UA74.startsWith(GATE)).toBe(true)
   })
   // add-on 0072-add141 §1: an inset of calc(… env(…)) was cut at the spaces inside its brackets, which left one open in
@@ -197,6 +207,74 @@ describe('webview74-polyfills.js', () => {
     expect(typeof signal.timeout).toBe('function')
     expect((signal.timeout as (ms: number) => { aborted: boolean })(10).aborted).toBe(true)
     expect(POLYFILLS).not.toMatch(/\?\.|\?\?|=>/)
+  })
+})
+
+describe('webview74-polyfills.js: the gap of a flex box (Chrome 84)', () => {
+  class Box {
+    nodeType = 1
+    nextSibling: Box | null = null
+    offsetTop = 0
+    scrollHeight = 0
+    set: Record<string, string> = {}
+    style = {
+      cssText: '',
+      getPropertyValue: (p: string) => this.set[p] ?? '',
+      setProperty: (p: string, v: string) => void (this.set[p] = v),
+      removeProperty: (p: string) => void delete this.set[p],
+    }
+    constructor(readonly css: Record<string, string>, readonly by: string, readonly kids: Box[] = []) {
+      kids.forEach((k, i) => (k.nextSibling = kids[i + 1] ?? null))
+    }
+    get firstChild() {
+      return this.kids[0] ?? null
+    }
+    appendChild() {}
+    removeChild() {}
+  }
+  /** The polyfill in a page of these boxes, `by` what each is found by: a class in a style sheet, or its own style. */
+  const run = (...boxes: Box[]) => {
+    const rule = { type: 1, selectorText: '.row', style: { getPropertyValue: (p: string) => (p === '--gap74' ? '1' : '') } }
+    vm.runInNewContext(POLYFILLS, {
+      Intl,
+      setTimeout,
+      CSS: { supports: () => false },
+      document: {
+        documentElement: new Box({}, ''),
+        createElement: () => new Box({}, ''),
+        styleSheets: [{ cssRules: [rule] }],
+        querySelectorAll: (sel: string) => boxes.filter((b) => sel.split(',').some((s) => (s.startsWith('[style*=') ? b.by.includes(s.slice(9, -2)) : b.by === s))),
+      },
+      getComputedStyle: (b: Box) => ({ display: 'block', position: 'static', direction: 'rtl', flexDirection: 'row', flexWrap: 'nowrap', getPropertyValue: () => '0px', ...b.css }),
+      ResizeObserver: class {},
+      MutationObserver: class {
+        observe() {}
+      },
+      requestAnimationFrame: (f: () => void) => f(),
+      addEventListener: () => {},
+      innerWidth: 390,
+    })
+  }
+  const two = () => [new Box({}, ''), new Box({}, '')]
+  it('a class’s, and one written on the element itself', () => {
+    const [a, b, c] = [two(), two(), two()]
+    run(
+      new Box({ display: 'flex', columnGap: '6px', rowGap: '6px' }, '.row', a),
+      // the share sheet's two choices, and the tasbih's limits beside «إعادة»
+      new Box({ display: 'flex', flexDirection: 'column', columnGap: '10px', rowGap: '10px' }, 'display: flex; flex-direction: column; gap: 10px; margin-top: 14px;', b),
+      new Box({ display: 'flex', flexWrap: 'wrap', columnGap: '8px', rowGap: '8px' }, 'display: flex; flex-wrap: wrap; gap: 8px;', c),
+    )
+    expect([a, b, c].map((x) => x.map((k) => k.set))).toEqual([
+      [{}, { 'margin-inline-start': '6px' }],
+      [{}, { 'margin-top': '10px' }],
+      [{}, { 'margin-inline-start': '8px' }],
+    ])
+  })
+  it('on a second line, over it alone', () => {
+    const c = two()
+    c[1].offsetTop = 52
+    run(new Box({ display: 'flex', flexWrap: 'wrap', columnGap: '8px', rowGap: '8px' }, 'display: flex; flex-wrap: wrap; gap: 8px;', c))
+    expect(c.map((k) => k.set)).toEqual([{}, { 'margin-top': '8px' }])
   })
 })
 

@@ -30,6 +30,7 @@ import {
   type ShortcutPlace,
 } from './model'
 import { SHORTCUTS } from './strings-shortcuts'
+import { fitNames } from './names-fit'
 import './shortcuts.css'
 import { focusAsk } from '../../home/focus-ask'
 import { isCompact, useCardView } from '../../home/yourday/Card'
@@ -79,7 +80,7 @@ export function ShortcutsSlot({ at }: { at: ShortcutPlace }) {
 }
 
 function Shortcuts({ look, at }: { look: 'emoji' | 'line'; at: ShortcutPlace }) {
-  const { lang } = useI18n()
+  const { lang, packGen } = useI18n()
   const s = SHORTCUTS[lang]
   const [all] = useState(available)
   const [order, setOrder] = useState(() => loadOrder(all))
@@ -117,6 +118,10 @@ function Shortcuts({ look, at }: { look: 'emoji' | 'line'; at: ShortcutPlace }) 
       window.removeEventListener(BLEED_EVENT, fit)
     }
   }, [])
+  const gridRef = useRef<HTMLDivElement>(null)
+  const names = shown.join()
+  // (packGen: a language whose words come after the first screen, App.tsx)
+  useLayoutEffect(() => (gridRef.current ? fitNames(gridRef.current) : undefined), [lang, packGen, arranging, firstRow, names])
   const doneRef = useRef<HTMLButtonElement>(null)
   useEffect(() => {
     const go = () => {
@@ -284,7 +289,7 @@ function Shortcuts({ look, at }: { look: 'emoji' | 'line'; at: ShortcutPlace }) 
       <div id="sc-body">
         {!arranging ? (
           <>
-          <div className={`sc-grid${firstRow ? ' is-first-row' : ''}`}>
+          <div ref={gridRef} className={`sc-grid${firstRow ? ' is-first-row' : ''}`}>
             {shown.map((id) => {
               const label = shortcutLabel(id, lang)
               const maps = id === 'mosques' && isAndroid()

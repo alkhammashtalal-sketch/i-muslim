@@ -520,6 +520,10 @@ export default function AskPremium({ turns, renderRes, online, busy, onAsk, onOp
     const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(on) : null
     ro?.observe(el)
     ro?.observe(box)
+    // what stands over the box settles after the first frame (the page's fonts, the ink's own points): the box moves then with
+    // no change of its own size, and its ground stood 17 px off the page's until the first touch
+    const main = box.parentElement
+    if (main) ro?.observe(main)
     return () => {
       cancelAnimationFrame(raf)
       el.removeEventListener('scroll', on)

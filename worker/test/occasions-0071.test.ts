@@ -142,10 +142,12 @@ describe('add-on 0071-add15 §3: the card’s disc takes the line’s Hijri offs
         const d = at(2026, 6, 16 + i)
         const { disc, occasion } = cardHijri('en', d, off)
         const h = hijriParts(d, off)!
+        // none on one day of the year, the twenty-ninth of Sha'ban: Ramadan may be the next (occasions/eid-rule.ts mayBeFirst)
+        expect(occasion === null, `${off} ${i}`).toBe(h.month === 8 && h.day === 29)
         expect(Number(disc!.day), `${off} ${i}`).toBe(h.day)
         if (!monthName.has(h.month)) monthName.set(h.month, disc!.month)
         expect(disc!.month, `${off} ${i}`).toBe(monthName.get(h.month))
-        if (occasion!.days === 0) expect(holdsOn(occasion!.occasion, h), `${off} ${i}`).toBe(true)
+        if (occasion?.days === 0) expect(holdsOn(occasion.occasion, h), `${off} ${i}`).toBe(true)
         // The offset is really applied to the disc: a day later by the offset is the next day's plain disc.
         if (off === 1) expect(disc).toEqual(hijriDisc('en', at(2026, 6, 17 + i)))
       }

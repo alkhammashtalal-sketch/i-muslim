@@ -514,8 +514,11 @@ export default function App() {
   // never under a reading or a prayer: a new state shows at the launch, at a screen change, or on the way back to the
   // foreground when the home page is at rest (as «يتوفر إصدار جديد» takes it below), outside the prayers' quiet windows.
   const atRest = !welcome && view === 'chat' && route.view === 'chat' && turns.length === 0 && !draft && !homeVoice && sheet === null && !building && aboutSource === null
+  // The welcome page is no reading and no prayer, and what an occasion hangs there comes in softly over a page that does not
+  // move (WelcomeOccasion.tsx): the server's answer shows there too, so an Eid announced since the phone was last opened is
+  // on the first page of its morning, and the home behind it is in the same look before it is seen.
   const atRestRef = useRef(atRest)
-  atRestRef.current = atRest
+  atRestRef.current = atRest || welcomeUp
   const screenKey = `${view}|${location.pathname}|${sheet ?? ''}|${welcome ? 'w' : ''}`
   const firstScreen = useRef(true)
   useEffect(() => {
@@ -741,7 +744,7 @@ export default function App() {
         <div className="column">
           <OrnamentDefs />
           {/* The sky behind the header (V2): tall on the home page, short elsewhere; the reading's own ground. */}
-          {inReading ? <div id="reading-ground" style={{ position: 'absolute', inset: 0, zIndex: 0, pointerEvents: 'none' }} aria-hidden="true" /> : <div className={`v2-sky${view === 'chat' && !inLibrary && !inVerify && !inToday && !inHadith && !inLang && !inStarter && route.view !== 'tools' && turns.length === 0 ? '' : ' is-short'}`} aria-hidden="true" />}
+          {inReading ? <div id="reading-ground" style={{ position: 'absolute', top: 0, right: 0, bottom: 0, left: 0, zIndex: 0, pointerEvents: 'none' }} aria-hidden="true" /> : <div className={`v2-sky${view === 'chat' && !inLibrary && !inVerify && !inToday && !inHadith && !inLang && !inStarter && route.view !== 'tools' && turns.length === 0 ? '' : ' is-short'}`} aria-hidden="true" />}
           {/* the daily tools draw their own one header row with the language and the settings (design-audit-1 G1 #6) */}
           {!inReading && !inToday && !inLang && !inStarter && !premiumWords && !premiumAdhkar && !premiumTasbih && !premiumLibrary && !premiumReciters && !premiumAsk && !(import.meta.env.VITE_POLISH_G1 === 'on' && view === 'chat' && route.view === 'tools') && (
           <header className="topbar v2">

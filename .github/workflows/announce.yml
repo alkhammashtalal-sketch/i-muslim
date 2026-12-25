@@ -1,0 +1,82 @@
+# The Supreme Court's announcement from a phone (QUEUE 24 Dec 2026 23:42 item 8): the same tool as on the Mac,
+# scripts/announce.mjs, run by hand. It shows what the app will say in Riyadh and in Karachi; with the date typed twice it
+# also writes it, and reads the live file after it.
+#
+# There is no key here, by intent: a run that would write stops and says so until Talal decides on one. The key it expects
+# is an account token of Cloudflare limited to the one Worker i-muslim-next (role Editor), kept in the environment
+# «announce» of this repository, never in a file; it reaches neither the frozen live Worker nor a database.
+# While FREEZE_NEXT is in the repository, the guard scripts/wr.sh refuses the writing here as it does on the Mac.
+name: announce
+run-name: "announce ${{ inputs.which }} ${{ inputs.date }}${{ inputs.again == '' && ' (shown only)' || '' }}"
+on:
+  workflow_dispatch:
+    inputs:
+      which:
+        description: 'what was announced, or «undo» and what is taken back'
+        type: choice
+        options: [ramadan, fitr, adha, undo ramadan, undo fitr, undo adha]
+        required: true
+      date:
+        description: 'the day announced: 1 Ramadan, 1 Shawwal or 10 Dhul Hijjah (2027-03-09)'
+        type: string
+        required: true
+      again:
+        description: 'the same date again to write it; empty: shown only'
+        type: string
+        default: ''
+      zones:
+        description: 'an Eid other countries announced for the same day: their time zones (Asia/Kuwait,Asia/Qatar); empty: the Kingdom alone. With «undo»: those countries alone are taken back'
+        type: string
+        default: ''
+      early:
+        description: 'a day before the calendar''s alone, to write it: the word the shown run asks for'
+        type: string
+        default: ''
+permissions:
+  contents: read
+concurrency:
+  group: announce
+  cancel-in-progress: false
+jobs:
+  announce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: announce
+    steps:
+      # GitHub shows the button only for a file on the default branch, and `main` has no tool: there the repository's variable
+      # ANNOUNCE_REF names the release's branch, and the tool is taken from it
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with: { ref: "${{ vars.ANNOUNCE_REF || github.ref }}" }
+      - name: The tool is on this branch
+        run: '[ -f scripts/announce.mjs ] || { echo "ليست الأداة على هذا الفرع. اكتب اسم فرع الإصدار في متغير المستودع ANNOUNCE_REF. لم يُكتب شيء." >&2; exit 1; }'
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with: { node-version: '24', cache: npm, cache-dependency-path: worker/package-lock.json }
+      # say.ts calls the app's own functions, and a few of them import the interface's packages
+      - run: npm ci --silent
+        working-directory: worker
+      - run: npm ci --silent
+        working-directory: web
+      # what was typed reaches the tool as values, never as part of a command
+      - name: The announcement
+        env:
+          WHICH: ${{ inputs.which }}
+          DATE: ${{ inputs.date }}
+          AGAIN: ${{ inputs.again }}
+          ZONES: ${{ inputs.zones }}
+          EARLY: ${{ inputs.early }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_ANNOUNCE_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          WRANGLER_SEND_METRICS: 'false'
+        run: |
+          if [ -n "$AGAIN" ] && [ -z "$CLOUDFLARE_API_TOKEN" ]; then
+            echo "لا مفتاح في هذا المسار بعد، فلن يُكتب شيء. للعرض وحده اترك الخانة الثالثة فارغة." >&2
+            exit 1
+          fi
+          case "$WHICH" in
+            "undo "*) set -- undo "${WHICH#undo }" ;;
+            *) set -- "$WHICH" "$DATE" ;;
+          esac
+          if [ -n "$ZONES" ]; then set -- "$@" --zones "$ZONES"; fi
+          if [ -n "$AGAIN" ]; then set -- "$@" --confirm "$AGAIN"; else set -- "$@" --show; fi
+          if [ -n "$EARLY" ]; then set -- "$@" --early "$EARLY"; fi
+          node scripts/announce.mjs "$@"
