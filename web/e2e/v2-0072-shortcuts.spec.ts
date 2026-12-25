@@ -134,6 +134,51 @@ for (const look of ['emoji', 'line'] as const)
   })
 
 // ---------- T2
+// 25 December: at the phone's larger text sizes four circles to a row broke a name inside its word («سکھائیں» at 200 %)
+for (const look of ['sky', 'khalil'] as const)
+  test(`a name under its circle keeps its words whole at every size of the text, in the look «${look}»`, async ({ page }) => {
+    test.setTimeout(120_000)
+    const bad: string[] = []
+    for (const lang of ['ar', 'en', 'ur', 'de', 'tr']) {
+      await page.addInitScript(
+        ([place, l, k]) => {
+          localStorage.setItem('muslim.welcome.v1', '1')
+          localStorage.setItem('muslim.place.v1', JSON.stringify(place))
+          localStorage.setItem('imuslim.settings.v1', JSON.stringify({ lang: l, content: l, fontSize: 'md', simple: false, look: k }))
+        },
+        [RIYADH, lang, look] as const,
+      )
+      await page.setViewportSize({ width: 390, height: 844 })
+      await page.goto(`${BASE}/?theme=light`)
+      await expect(page.locator('.sc-shortcuts.is-ringed .sc-label').first()).toBeVisible()
+      await page.evaluate(() => document.fonts.ready)
+      for (const [width, usual] of [[390, 4], [320, 3]] as const)
+        for (const text of [100, 135, 200]) {
+          await page.setViewportSize({ width, height: 844 })
+          const got = await page.evaluate(async (text) => {
+            document.documentElement.style.setProperty('font-size', `${text}%`, 'important')
+            await new Promise((ok) => requestAnimationFrame(() => requestAnimationFrame(ok)))
+            const cut: string[] = []
+            for (const el of document.querySelectorAll('.sc-shortcuts.is-ringed .sc-label')) {
+              const n = el.firstChild as Text
+              for (const w of n.data.matchAll(/\S+/g)) {
+                const r = document.createRange()
+                r.setStart(n, w.index)
+                r.setEnd(n, w.index + w[0].length)
+                if (new Set([...r.getClientRects()].filter((x) => x.width > 0).map((x) => Math.round(x.top))).size > 1) cut.push(w[0])
+              }
+            }
+            return { cut, columns: getComputedStyle(document.querySelector('.sc-shortcuts.is-ringed .sc-grid')!).gridTemplateColumns.split(' ').length, wide: document.documentElement.scrollWidth - innerWidth }
+          }, text)
+          const at = `${lang} ${width} at ${text} %`
+          if (got.cut.length) bad.push(`${at}: ${got.cut.join(', ')}`)
+          if (text === 100 && got.columns !== usual) bad.push(`${at}: ${got.columns} to a row`)
+          if (got.wide > 0) bad.push(`${at}: ${got.wide} px past the screen`)
+        }
+    }
+    expect(bad).toEqual([])
+  })
+
 test('each button opens its page; «اسأل» focuses the question box', async ({ page }) => {
   await setup(page)
   const want: Record<string, RegExp> = {

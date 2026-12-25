@@ -210,6 +210,74 @@ describe('webview74-polyfills.js', () => {
   })
 })
 
+describe('webview74-polyfills.js: the gap of a flex box (Chrome 84)', () => {
+  class Box {
+    nodeType = 1
+    nextSibling: Box | null = null
+    offsetTop = 0
+    scrollHeight = 0
+    set: Record<string, string> = {}
+    style = {
+      cssText: '',
+      getPropertyValue: (p: string) => this.set[p] ?? '',
+      setProperty: (p: string, v: string) => void (this.set[p] = v),
+      removeProperty: (p: string) => void delete this.set[p],
+    }
+    constructor(readonly css: Record<string, string>, readonly by: string, readonly kids: Box[] = []) {
+      kids.forEach((k, i) => (k.nextSibling = kids[i + 1] ?? null))
+    }
+    get firstChild() {
+      return this.kids[0] ?? null
+    }
+    appendChild() {}
+    removeChild() {}
+  }
+  /** The polyfill in a page of these boxes, `by` what each is found by: a class in a style sheet, or its own style. */
+  const run = (...boxes: Box[]) => {
+    const rule = { type: 1, selectorText: '.row', style: { getPropertyValue: (p: string) => (p === '--gap74' ? '1' : '') } }
+    vm.runInNewContext(POLYFILLS, {
+      Intl,
+      setTimeout,
+      CSS: { supports: () => false },
+      document: {
+        documentElement: new Box({}, ''),
+        createElement: () => new Box({}, ''),
+        styleSheets: [{ cssRules: [rule] }],
+        querySelectorAll: (sel: string) => boxes.filter((b) => sel.split(',').some((s) => (s.startsWith('[style*=') ? b.by.includes(s.slice(9, -2)) : b.by === s))),
+      },
+      getComputedStyle: (b: Box) => ({ display: 'block', position: 'static', direction: 'rtl', flexDirection: 'row', flexWrap: 'nowrap', getPropertyValue: () => '0px', ...b.css }),
+      ResizeObserver: class {},
+      MutationObserver: class {
+        observe() {}
+      },
+      requestAnimationFrame: (f: () => void) => f(),
+      addEventListener: () => {},
+      innerWidth: 390,
+    })
+  }
+  const two = () => [new Box({}, ''), new Box({}, '')]
+  it('a class’s, and one written on the element itself', () => {
+    const [a, b, c] = [two(), two(), two()]
+    run(
+      new Box({ display: 'flex', columnGap: '6px', rowGap: '6px' }, '.row', a),
+      // the share sheet's two choices, and the tasbih's limits beside «إعادة»
+      new Box({ display: 'flex', flexDirection: 'column', columnGap: '10px', rowGap: '10px' }, 'display: flex; flex-direction: column; gap: 10px; margin-top: 14px;', b),
+      new Box({ display: 'flex', flexWrap: 'wrap', columnGap: '8px', rowGap: '8px' }, 'display: flex; flex-wrap: wrap; gap: 8px;', c),
+    )
+    expect([a, b, c].map((x) => x.map((k) => k.set))).toEqual([
+      [{}, { 'margin-inline-start': '6px' }],
+      [{}, { 'margin-top': '10px' }],
+      [{}, { 'margin-inline-start': '8px' }],
+    ])
+  })
+  it('on a second line, over it alone', () => {
+    const c = two()
+    c[1].offsetTop = 52
+    run(new Box({ display: 'flex', flexWrap: 'wrap', columnGap: '8px', rowGap: '8px' }, 'display: flex; flex-wrap: wrap; gap: 8px;', c))
+    expect(c.map((k) => k.set)).toEqual([{}, { 'margin-top': '8px' }])
+  })
+})
+
 // The cards (src/v2/cards) on Chrome 74: roundRect (Chrome 99), the context's direction and TextMetrics'
 // actualBoundingBox* (Chrome 77), checked against a stand-in canvas that records what it is asked. On the emulator
 // (Android 10, WebView 74) the text drawn with them matched Android 14's WebView 113 to 5 of 255 in every pixel.

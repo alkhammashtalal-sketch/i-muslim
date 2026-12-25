@@ -2,11 +2,13 @@
 // Android app only. Capacitor's own handling goes back in the web view's history, and an ayah or a sheet does not add a
 // step there (Quran.tsx replaces the path), so it left the sura with its ayah open. Here, in order:
 //   - an open sheet (a <dialog>) closes, as Esc closes it: its own close handler updates the app (Sheet.tsx, V2Sheet);
+//   - on «يتوفر إصدار جديد», which stands over whatever else is open, the button is its «لاحقًا» (before 25 Dec the app went
+//     to the background and the page stood there at the return); the update that must be taken has none, and the app goes to
+//     the background, on whatever page it stands: nothing under it closes or goes back unseen;
 //   - what covers the page and is no <dialog> (the sky opened whole and a star's card, the looks' builder, the tasbih's
 //     focus, the tip under a tafsir) closes by its own Esc: each carries data-back. Before 24 Dec the app went to the
-//     background over an open sky, and the tasbih's focus was left with its page. On «يتوفر إصدار جديد» the button is
-//     its «لاحقًا» (the mark names that button; before 25 Dec the app went to the background and the page stood there at
-//     the return). The welcome, the first journey and the update that must be taken have no Esc and no such mark;
+//     background over an open sky, and the tasbih's focus was left with its page. The welcome and the first journey have no
+//     Esc and no such mark;
 //   - on the welcome page, the app goes to the background as Android apps do, kept as it is;
 //   - «حول» (the bar's About, a #about over the page under it): the page before, or that page when it is the first;
 //   - an answer, on the home page's address or on /ask («اسأل» in the premium design): the conversation is cleared, as
@@ -31,9 +33,13 @@ export function installAndroidBack(): () => void {
       if (!ev.defaultPrevented) sheet.close()
       return
     }
+    const update = document.querySelector<HTMLElement>('.up-page')
+    if (update) {
+      const later = update.querySelector<HTMLElement>('.up-later')
+      return later ? later.click() : void App.minimizeApp()
+    }
     const over = [...document.querySelectorAll<HTMLElement>('[data-back]')].pop()
-    // a layer of several steps names its own arrow in the mark (the builder past its first step), and one with a «لاحقًا»
-    // names that: the button does as it
+    // a layer of several steps names its own arrow in the mark (the builder past its first step): the button does as it
     const arrow = over?.dataset?.back?.startsWith('.') ? over.querySelector<HTMLElement>(over.dataset.back) : null
     if (arrow) return arrow.click()
     if (over) return void over.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', bubbles: true, cancelable: true }))

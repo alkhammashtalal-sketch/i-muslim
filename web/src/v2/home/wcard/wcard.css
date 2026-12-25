@@ -591,6 +591,16 @@ button.wc {
   font-weight: 600;
   color: var(--text);
 }
+/* The sky's looks at the phone's larger text sizes: two circles to a row in place of four once a column is narrower than 3.9 rem, so
+ * that a name's longest word is whole under its own (at 200 % «سکھائیں» broke inside itself). A quarter of the row, or a half. */
+:root[data-look] .sc-shortcuts.is-ringed .sc-grid {
+  grid-template-columns: repeat(auto-fill, minmax(max(25% - 6.5px, min(50% - 4.5px, (3.9rem - 25% + 6.5px) * 99)), 1fr));
+}
+@media (max-width: 359px) {
+  :root[data-look] .sc-shortcuts.is-ringed .sc-grid {
+    grid-template-columns: repeat(auto-fill, minmax(max(33.3% - 6px, min(50% - 4.5px, (3.9rem - 33.3% + 6px) * 99)), 1fr));
+  }
+}
 
 /* ── «مسار البداية» (board: lapis 168 px, its text at the reading's start, the shamsa 140 px with «١٠» at its end) ── */
 .wc-starter {
