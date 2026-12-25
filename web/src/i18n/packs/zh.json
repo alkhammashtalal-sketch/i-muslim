@@ -1921,6 +1921,7 @@
   "setHijri": "伊斯兰历日期",
   "todayAfter": "调整后的今天：{date}",
   "appliesTo": "适用于日历、莱麦丹月、封斋饭闹钟和小组件。",
+  "appliesHere": "适用于日历、莱麦丹月和小组件。莱麦丹月里，封斋饭闹钟遵循沙特阿拉伯的日历。",
   "globalNote": "另有最高法院公告后的统一调整：{n}"
  },
  "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {

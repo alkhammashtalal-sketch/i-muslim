@@ -2000,6 +2000,7 @@
   "setHijri": "Tarehe ya Hijria",
   "todayAfter": "Leo baada ya marekebisho: {date}",
   "appliesTo": "Inatumika kwa kalenda, Ramadhani, kengele ya daku na wijeti.",
+  "appliesHere": "Inatumika kwa kalenda, Ramadhani na wijeti. Katika Ramadhani, kengele ya daku inafuata kalenda ya Saudi Arabia.",
   "globalNote": "Pamoja na marekebisho ya jumla baada ya tangazo la Mahakama Kuu: {n}"
  },
  "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {

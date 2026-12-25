@@ -2119,6 +2119,7 @@
   "setHijri": "Data hijri",
   "todayAfter": "Hoje após o ajuste: {date}",
   "appliesTo": "Aplica-se ao calendário, ao Ramadan, ao alarme do suhur e aos widgets.",
+  "appliesHere": "Aplica-se ao calendário, ao Ramadan e aos widgets. No Ramadan, o alarme do suhur segue o calendário da Arábia Saudita.",
   "globalNote": "Com um ajuste geral após o anúncio da Suprema Corte: {n}"
  },
  "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {

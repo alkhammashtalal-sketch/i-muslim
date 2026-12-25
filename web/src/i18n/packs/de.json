@@ -2076,6 +2076,7 @@
   "setHijri": "Hidschra-Datum",
   "todayAfter": "Heute nach der Anpassung: {date}",
   "appliesTo": "Gilt für den Kalender, den Ramadan, den Suhur-Wecker und die Widgets.",
+  "appliesHere": "Gilt für den Kalender, den Ramadan und die Widgets. Im Ramadan folgt der Suhur-Wecker dem Kalender Saudi-Arabiens.",
   "globalNote": "Mit einer allgemeinen Anpassung nach der Bekanntgabe des Obersten Gerichts: {n}"
  },
  "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {

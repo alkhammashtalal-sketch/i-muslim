@@ -1970,6 +1970,7 @@
   "setHijri": "Hicri tarix",
   "todayAfter": "Tənzimləmədən sonra bu gün: {date}",
   "appliesTo": "Təqvimə, Ramazana, sahur zəngli saatına və vidcetlərə tətbiq olunur.",
+  "appliesHere": "Təqvimə, Ramazana və vidcetlərə tətbiq olunur. Ramazanda sahur zəngli saatı Səudiyyə Ərəbistanının təqviminə uyğun işləyir.",
   "globalNote": "Ali Məhkəmənin elanından sonrakı ümumi tənzimləmə ilə birlikdə: {n}"
  },
  "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {

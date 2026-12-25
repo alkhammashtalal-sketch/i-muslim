@@ -1993,6 +1993,7 @@
   "setHijri": "Taariikhda Hijriga",
   "todayAfter": "Maanta hagaajinta ka dib: {date}",
   "appliesTo": "Wuxuu khuseeyaa jadwalka, Ramadaanka, saacadda suxuurka iyo widget-yada.",
+  "appliesHere": "Wuxuu khuseeyaa jadwalka, Ramadaanka iyo widget-yada. Ramadaanka, saacadda suxuurku waxay raacdaa jadwalka Sacuudi Carabiya.",
   "globalNote": "Oo ay weheliso hagaajin guud ka dib ku dhawaaqista Maxkamadda Sare: {n}"
  },
  "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {

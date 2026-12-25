@@ -47,6 +47,7 @@ const en = {
   setHijri: 'Hijri date',
   todayAfter: 'Today after the adjustment: {date}',
   appliesTo: 'Applies to the calendar, Ramadan, the suhoor alarm and the widgets.',
+  appliesHere: 'Applies to the calendar, Ramadan and the widgets. In Ramadan the suhoor alarm follows Saudi Arabia’s calendar.',
   globalNote: 'With a general adjustment after the Supreme Court’s announcement: {n}',
 }
 export type RamadanPartsText = typeof en
@@ -90,6 +91,7 @@ const RAMADAN_PARTS_BASE: Record<BaseLang, RamadanPartsText> = {
     setHijri: 'التاريخ الهجري',
     todayAfter: 'اليوم بعد الضبط: {date}',
     appliesTo: 'يُطبَّق على التقويم ورمضان ومنبّه السحور والودجات.',
+    appliesHere: 'يُطبَّق على التقويم ورمضان والودجات. ومنبّه السحور في رمضان يتبع تقويم السعودية.',
     globalNote: 'ومعه ضبط عام بعد إعلان المحكمة العليا: {n}',
   },
   ur: {
@@ -129,6 +131,7 @@ const RAMADAN_PARTS_BASE: Record<BaseLang, RamadanPartsText> = {
     setHijri: 'ہجری تاریخ',
     todayAfter: 'درستی کے بعد آج: {date}',
     appliesTo: 'کیلنڈر، رمضان، سحری کے الارم اور وجیٹس پر لاگو ہوتا ہے۔',
+    appliesHere: 'کیلنڈر، رمضان اور وجیٹس پر لاگو ہوتا ہے۔ رمضان میں سحری کا الارم سعودی عرب کے کیلنڈر کے مطابق چلتا ہے۔',
     globalNote: 'اس کے ساتھ سپریم کورٹ کے اعلان کے بعد کی عمومی درستی: {n}',
   },
   id: {
@@ -168,6 +171,7 @@ const RAMADAN_PARTS_BASE: Record<BaseLang, RamadanPartsText> = {
     setHijri: 'Tanggal Hijriah',
     todayAfter: 'Hari ini setelah penyesuaian: {date}',
     appliesTo: 'Berlaku untuk kalender, Ramadan, alarm sahur, dan widget.',
+    appliesHere: 'Berlaku untuk kalender, Ramadan, dan widget. Pada bulan Ramadan, alarm sahur mengikuti kalender Arab Saudi.',
     globalNote: 'Ditambah penyesuaian umum setelah pengumuman Mahkamah Agung: {n}',
   },
   ms: {
@@ -207,6 +211,7 @@ const RAMADAN_PARTS_BASE: Record<BaseLang, RamadanPartsText> = {
     setHijri: 'Tarikh Hijrah',
     todayAfter: 'Hari ini selepas pelarasan: {date}',
     appliesTo: 'Digunakan untuk kalendar, Ramadan, penggera sahur dan widget.',
+    appliesHere: 'Digunakan untuk kalendar, Ramadan dan widget. Dalam bulan Ramadan, penggera sahur mengikut kalendar Arab Saudi.',
     globalNote: 'Bersama pelarasan umum selepas pengumuman Mahkamah Agung: {n}',
   },
   tr: {
@@ -246,6 +251,7 @@ const RAMADAN_PARTS_BASE: Record<BaseLang, RamadanPartsText> = {
     setHijri: 'Hicri tarih',
     todayAfter: 'Ayardan sonra bugün: {date}',
     appliesTo: 'Takvime, Ramazan’a, sahur alarmına ve widget’lara uygulanır.',
+    appliesHere: 'Takvime, Ramazan’a ve widget’lara uygulanır. Sahur alarmı Ramazan’da Suudi Arabistan takvimine uyar.',
     globalNote: 'Yüksek Mahkeme’nin duyurusundan sonraki genel ayarla birlikte: {n}',
   },
   fr: {
@@ -285,6 +291,7 @@ const RAMADAN_PARTS_BASE: Record<BaseLang, RamadanPartsText> = {
     setHijri: 'Date hégirienne',
     todayAfter: 'Aujourd’hui après l’ajustement : {date}',
     appliesTo: 'S’applique au calendrier, au Ramadan, à l’alarme du suhour et aux widgets.',
+    appliesHere: 'S’applique au calendrier, au Ramadan et aux widgets. Pendant le Ramadan, l’alarme du suhour suit le calendrier de l’Arabie saoudite.',
     globalNote: 'Avec un ajustement général après l’annonce de la Cour suprême : {n}',
   },
   es: {
@@ -324,6 +331,7 @@ const RAMADAN_PARTS_BASE: Record<BaseLang, RamadanPartsText> = {
     setHijri: 'Fecha hijri',
     todayAfter: 'Hoy después del ajuste: {date}',
     appliesTo: 'Se aplica al calendario, a Ramadán, a la alarma del suhur y a los widgets.',
+    appliesHere: 'Se aplica al calendario, a Ramadán y a los widgets. En Ramadán, la alarma del suhur sigue el calendario de Arabia Saudí.',
     globalNote: 'Con un ajuste general tras el anuncio del Tribunal Supremo: {n}',
   },
   bn: {
@@ -363,6 +371,7 @@ const RAMADAN_PARTS_BASE: Record<BaseLang, RamadanPartsText> = {
     setHijri: 'হিজরি তারিখ',
     todayAfter: 'সমন্বয়ের পর আজ: {date}',
     appliesTo: 'ক্যালেন্ডার, রমজান, সাহরির অ্যালার্ম ও উইজেটে প্রযোজ্য।',
+    appliesHere: 'ক্যালেন্ডার, রমজান ও উইজেটে প্রযোজ্য। রমজানে সাহরির অ্যালার্ম সৌদি আরবের ক্যালেন্ডার মেনে চলে।',
     globalNote: 'সঙ্গে সুপ্রিম কোর্টের ঘোষণার পর সাধারণ সমন্বয়: {n}',
   },
   hi: {
@@ -402,6 +411,7 @@ const RAMADAN_PARTS_BASE: Record<BaseLang, RamadanPartsText> = {
     setHijri: 'हिजरी तारीख़',
     todayAfter: 'समायोजन के बाद आज: {date}',
     appliesTo: 'कैलेंडर, रमज़ान, सहरी के अलार्म और विजेट पर लागू होता है।',
+    appliesHere: 'कैलेंडर, रमज़ान और विजेट पर लागू होता है। रमज़ान में सहरी का अलार्म सऊदी अरब के कैलेंडर के अनुसार चलता है।',
     globalNote: 'साथ में सुप्रीम कोर्ट की घोषणा के बाद का सामान्य समायोजन: {n}',
   },
 }

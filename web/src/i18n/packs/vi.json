@@ -2057,6 +2057,7 @@
   "setHijri": "Ngày Hijri",
   "todayAfter": "Hôm nay sau điều chỉnh: {date}",
   "appliesTo": "Áp dụng cho lịch, Ramadan, báo thức suhoor và tiện ích.",
+  "appliesHere": "Áp dụng cho lịch, Ramadan và tiện ích. Trong Ramadan, báo thức suhoor theo lịch của Ả Rập Xê Út.",
   "globalNote": "Cùng điều chỉnh chung sau thông báo của Tòa án Tối cao: {n}"
  },
  "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {

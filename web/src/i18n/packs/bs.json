@@ -1993,6 +1993,7 @@
   "setHijri": "Hidžretski datum",
   "todayAfter": "Danas nakon podešavanja: {date}",
   "appliesTo": "Primjenjuje se na kalendar, ramazan, alarm za sehur i widgete.",
+  "appliesHere": "Primjenjuje se na kalendar, ramazan i widgete. U ramazanu alarm za sehur slijedi kalendar Saudijske Arabije.",
   "globalNote": "Uz opće podešavanje nakon objave Vrhovnog suda: {n}"
  },
  "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {

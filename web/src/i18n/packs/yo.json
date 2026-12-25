@@ -2032,6 +2032,7 @@
   "setHijri": "Ọjọ Hijrah",
   "todayAfter": "Oni lẹyin atunṣe: {date}",
   "appliesTo": "O kan kalẹnda, Ramadan, itaniji saari ati awọn widget.",
+  "appliesHere": "O kan kalẹnda, Ramadan ati awọn widget. Ni Ramadan, itaniji saari n tẹle kalẹnda Saudi Arabia.",
   "globalNote": "Pẹlu atunṣe gbogbogbo lẹyin ikede Ile-ẹjọ Giga julọ: {n}"
  },
  "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {

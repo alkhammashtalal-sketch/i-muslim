@@ -2052,6 +2052,7 @@
   "setHijri": "Petsang Hijri",
   "todayAfter": "Ngayon pagkatapos ng pagsasaayos: {date}",
   "appliesTo": "Umiiral sa kalendaryo, Ramaḍān, alarma sa suhoor at mga widget.",
+  "appliesHere": "Umiiral sa kalendaryo, Ramaḍān at mga widget. Sa Ramaḍān, sumusunod ang alarma sa suhoor sa kalendaryo ng Saudi Arabia.",
   "globalNote": "Kasama ang pangkalahatang pagsasaayos pagkatapos ng anunsiyo ng Korte Suprema: {n}"
  },
  "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {

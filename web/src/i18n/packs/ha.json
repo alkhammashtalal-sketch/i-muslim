@@ -2010,6 +2010,7 @@
   "setHijri": "Kwanan watan Hijira",
   "todayAfter": "Yau bayan daidaitawa: {date}",
   "appliesTo": "Yana aiki a kan kalanda, Ramadan, ƙararrawar sahur da widget.",
+  "appliesHere": "Yana aiki a kan kalanda, Ramadan da widget. A Ramadan, ƙararrawar sahur tana bin kalandar Saudiyya.",
   "globalNote": "Tare da daidaitawa ta gaba ɗaya bayan sanarwar Kotun Ƙoli: {n}"
  },
  "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
