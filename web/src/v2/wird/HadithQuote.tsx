@@ -21,7 +21,8 @@ export function HadithQuote({ q, text, testId }: { q: Quote; text?: string; test
   return (
     <figure className="wd-hadith dt-hadith" data-testid={testId} data-hadith={q.id}>
       <blockquote className="dt-hadith-text wd-hadith-text" lang="ar" dir="rtl">
-        {adab(shown !== q.text ? `${shown} …` : shown)}
+        {/* (its «…» on its last word's line, so a last line of the two is seen as the one word it is, and is not left alone) */}
+        {adab(shown !== q.text ? `${shown}\u00a0…` : shown)}
       </blockquote>
       {/* the translation only when the whole hadith is shown (a part of it has no translation of its own) */}
       {lang !== 'ar' &&

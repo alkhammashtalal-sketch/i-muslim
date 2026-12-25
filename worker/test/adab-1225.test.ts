@@ -88,7 +88,7 @@ describe('adab: what a line’s end does not part', () => {
       ['web/src/v2/answer/HadithBox.tsx', 'adab(text)'],
       ['web/src/v2/daily/ToolParts.tsx', '<mark key={i}>{adab(p.text)}</mark> : <span key={i}>{adab(p.text)}</span>'],
       ['web/src/v2/wird/Forty.tsx', 'adab(h.text)'],
-      ['web/src/v2/wird/HadithQuote.tsx', 'adab(shown !== q.text ? `${shown} …` : shown)'],
+      ['web/src/v2/wird/HadithQuote.tsx', 'adab(shown !== q.text ? `${shown}\\u00a0…` : shown)'],
       ['web/src/v2/wird/KhatmaHadiths.tsx', 'adab(h.text)'],
       ['web/src/starter/new-muslim/NewMuslim.tsx', 'adab(h.text)'],
       ['web/src/starter/new-muslim/premium/NewMuslimPremium.tsx', 'adab(h.text)'],

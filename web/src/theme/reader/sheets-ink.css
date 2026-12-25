@@ -708,7 +708,10 @@
   margin: 0;
   font-weight: 400;
 }
-/* «مطابق للمصدر» in words, no ring (a ring is a control's), and the way to the source a quiet link */
+/* «مطابق للمصدر» in words, no ring (a ring is a control's), in the frame's middle as the lines over it; and the way to the source a quiet link */
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .rd-ayah-box .quote-meta {
+  justify-content: center;
+}
 :root[data-style='ink']:not([data-ink-home]) dialog.sheet .ayah-sheet .badge-verified {
   min-height: 0;
   padding: 0;
