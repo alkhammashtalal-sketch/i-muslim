@@ -160,6 +160,10 @@ for (const lang of ['ar', 'en'] as const)
     await expect(sheet.getByTestId('pages-off-v2')).toHaveText({ ar: 'صفحات هذه الطبعة لا تصل الآن. يُعرض نص المجمع بخطه.', en: 'This print’s pages cannot be reached now. The Complex’s text is shown in its font.' }[lang])
     await expect(sheet.locator('[data-testid^="download-v"], [data-testid^="preview-btn-v"]')).toHaveCount(0)
     await expect(sheet.getByTestId('download-indopak')).toBeVisible()
+    if (process.env.SHOTS) {
+      await sheet.getByTestId('print-v2').scrollIntoViewIfNeeded()
+      await page.screenshot({ path: `${process.env.SHOTS}/prints-off-${lang}-${test.info().project.name}.png` })
+    }
     for (const on of [true, null]) {
       pages = on
       await open()
