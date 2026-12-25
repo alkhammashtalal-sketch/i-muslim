@@ -38,6 +38,7 @@ import { hadithDeck } from '../cards/decks'
 import type { Deck } from '../cards/model'
 import { ArtFrame, UNBOXED } from '../ornament/ArtKit'
 import { InStyle } from '../in-style'
+import { versionText } from '../update/version-text'
 import { digitsIn } from '../../i18n/digits'
 
 // The page in «حبر» (theme/hadith/, the approved board all-pages-1224/screens/hadith.png), in a build with VITE_THEME_INK=on
@@ -288,8 +289,8 @@ export function HadithPage({ id }: { id: string }) {
   const ex = showTr && tr?.explanation ? tr : ar
   const exLang = ex === tr ? trLang : 'ar'
   const long = (ex.explanation?.length ?? 0) > LONG
-  const version = ar.version?.replace(/^v/, '')
-  const sourceDetail = version ? fmt(s.sourceVersion, { v: digits(version) }) : undefined
+  const version = ar.version ? versionText(ar.version, lang) : undefined
+  const sourceDetail = version ? fmt(s.sourceVersion, { v: version }) : undefined
   const sourceLabel = (name: string) => fmt(s.aboutSource, { name })
   const refs = splitReferences(ar.reference)
   // «تأكد من فهمك»: shown when the row in the quiz's language has benefits and kept questions; until they are known
@@ -553,7 +554,7 @@ export function HadithPage({ id }: { id: string }) {
       <Sheet open={sheet} onClose={() => setSheet(false)} title={s.sourceSheetTitle}>
         <div className="hd-sheet">
           <p className="hd-sheet-name">{s.sourceName}</p>
-          {version && <Row k={s.rowVersion}>{digits(version)}</Row>}
+          {version && <Row k={s.rowVersion}>{version}</Row>}
           <Row k={s.rowVia}>{s.rowVia_value}</Row>
           <Row k={s.rowShow}>{s.rowShow_value}</Row>
           <a className="hd-open" href={(showTr && tr ? tr : ar).url} target="_blank" rel="noopener noreferrer">

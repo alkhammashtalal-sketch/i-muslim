@@ -7,6 +7,7 @@ import { langEntry } from '../../../../shared/langs'
 import type { Strings } from '../../i18n/en'
 import { fmt } from '../../quran/format'
 import { quranEncUrl } from '../../quran/meaning-credit'
+import { versionText } from '../update/version-text'
 import type { AboutTrStrings } from './about-translations-strings'
 import type { AuditCounts, AuditGroup, TranslationsSummary } from './about-translations-data'
 import { sourceById, text, type Source } from './registry'
@@ -29,7 +30,6 @@ export type BarrierField = 'arabicOnly' | 'englishOnly' | 'absent'
 export type Model = { human: Row[]; machine: Row[]; barrier: { field: BarrierField; rows: { group: AuditGroup; n: number }[] }[] | null }
 
 const src = (id: string) => sourceById(id) as Source
-const versionOf = (v: string) => v.replace(/^v/, '')
 
 /** The page's rows for `content` (the language of the translations) read in `lang` (the interface): `c` is the
  *  content language's summary, `l` the interface language's (its reviewed al-Muyassar translation is the interface
@@ -37,7 +37,7 @@ const versionOf = (v: string) => v.replace(/^v/, '')
 export function aboutModel(o: { c: TranslationsSummary | null; l: TranslationsSummary | null; lang: Lang; content: string; s: AboutTrStrings; t: Pick<Strings, 'versionLine' | 'reviewedTitle'>; num: (n: number) => string }): Model {
   const { c, l, lang, content, s, t, num } = o
   const reviewed = !!langEntry(lang)?.reviewed
-  const versionLabel = (v: string) => fmt(t.versionLine, { v: versionOf(v) })
+  const versionLabel = (v: string) => fmt(t.versionLine, { v: versionText(v, lang) })
   const qe = (key: string, version?: string) => ({ href: quranEncUrl(key, lang), label: version ? `${text(src('quranenc').name, lang)} · ${versionLabel(version)}` : text(src('quranenc').name, lang), source: 'quranenc' })
   const site = (id: string, label: string) => ({ href: src(id).site!, label, source: id })
 

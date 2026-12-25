@@ -7,22 +7,14 @@ import { createPortal } from 'react-dom'
 import { Divider, Headpiece, Ring, Star, TextFrame } from '../../v2/ornament'
 
 /** (أ) The rose headpiece, right under the page's head, with the opening words in its clear middle; what is longer goes on
- *  under it. `clear`: the words of a page that writes several lines there, in any language and at any size: each line is as
- *  wide as the vines leave it at its height, 8 points off their leaves (kit.css .ik-vine). */
-export const InkHeadpiece = ({ children, clear = false }: { children: ReactNode; clear?: boolean }) => (
-  <div className={`ik-headpiece${clear ? ' is-clear' : ''}`}>
+ *  under it. The words of a page that writes several lines there stand in a box of their own, `ik-opening`: a block of even
+ *  lines, as wide as the vines leave it at its height, in any language and at any size (kit.css). */
+export const InkHeadpiece = ({ children }: { children: ReactNode }) => (
+  <div className="ik-headpiece">
     <div className="ik-headpiece-art" aria-hidden="true">
       <Headpiece />
     </div>
-    <div className="ik-headpiece-in">
-      {clear && (
-        <>
-          <span className="ik-vine is-l" aria-hidden="true" />
-          <span className="ik-vine is-r" aria-hidden="true" />
-        </>
-      )}
-      {children}
-    </div>
+    <div className="ik-headpiece-in">{children}</div>
   </div>
 )
 

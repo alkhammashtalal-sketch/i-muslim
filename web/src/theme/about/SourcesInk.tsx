@@ -4,13 +4,16 @@
 // opening in the headpiece, then its rows, its groups, what it follows, «وجدت خطأ؟», the fonts' line, the du'a and its sheets.
 import type { ReactNode } from 'react'
 import { InkDivider, InkHeadpiece, InkMarks, InkPage } from '../kit'
+import { tied } from './tied'
 import './sources-ink.css'
 
 export default function SourcesInk({ title, children }: { title: string; children: ReactNode }) {
   const all = children as ReactNode[]
   return (
     <InkPage title={title} testId="sources-ink" className="sri">
-      <InkHeadpiece clear>{all[0]}</InkHeadpiece>
+      <InkHeadpiece>
+        <div className="ik-opening">{tied(all[0])}</div>
+      </InkHeadpiece>
       <InkDivider />
       <InkMarks of=".sr-group-h > h2, .sr-follow h2, .sr-err > h2" className="sri-page">
         {all.slice(1)}

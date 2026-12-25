@@ -98,6 +98,37 @@
   color: var(--gold-dark);
   font-weight: 500;
 }
+/* the grade, a dot and who relates it; where that goes down a line of its own the dot does not stay behind: it is drawn at the start
+ * of what follows, in a strip that the line's own start cuts away */
+.ssi .ss-meta {
+  gap: 2px 0;
+  margin-inline-start: -15px;
+}
+[dir='rtl'] .ssi .ss-meta {
+  -webkit-clip-path: inset(0 15px 0 0);
+  clip-path: inset(0 15px 0 0);
+}
+[dir='ltr'] .ssi .ss-meta {
+  -webkit-clip-path: inset(0 0 0 15px);
+  clip-path: inset(0 0 0 15px);
+}
+.ssi .ss-meta > [aria-hidden] {
+  display: none;
+}
+.ssi .ss-meta > :not([aria-hidden]) {
+  position: relative;
+  padding-inline-start: 15px;
+}
+.ssi .ss-meta > [aria-hidden] + span::before {
+  content: '';
+  position: absolute;
+  top: calc(0.8em - 1.5px);
+  inset-inline-start: 6px;
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: currentColor;
+}
 .ssi .ss-grade {
   font-weight: 500;
   color: var(--text);

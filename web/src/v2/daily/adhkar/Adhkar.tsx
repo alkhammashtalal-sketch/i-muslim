@@ -32,6 +32,7 @@ import type { SayFiles } from '../mawaqif/say-model'
 import { ADHKAR_SPLIT, boxText, CATS, chipsOf, countKey, isPart, loadCounts, MORNING_EVENING, partItems, partNow, saveCounts, widgetItems, type AdhkarChip, type AdhkarItem, type AdhkarPart } from './adhkar-model'
 import { introOf } from './intro'
 import { adab } from '../../hadith/adab'
+import { versionText } from '../../update/version-text'
 import { batch3Shown, DhikrVirtue, TimesPanel, timesOf, useNotes, VirtueBlock, type NotesFile, type TimeKey } from './Virtue'
 import { InStyle } from '../../in-style'
 import { watchInk } from '../../ink-centre'
@@ -270,7 +271,7 @@ export function PartCard({ h, part, say, notes, m2, open }: { h: AdhkarItem; par
 
 /** The hadith in the fold: its text with the highlights, the translation, the encyclopedia's line and number. */
 export function FoldBody({ h }: { h: ToolHadith }) {
-  const { lang, s, num } = useTools()
+  const { lang, s, num, t } = useTools()
   const tr = lang !== 'ar' ? h.translation : undefined
   return (
     <>
@@ -286,7 +287,7 @@ export function FoldBody({ h }: { h: ToolHadith }) {
         </p>
       )}
       <SourceLine name={s.hadithSource} detail={fill(s.hadithNo, { n: num(Number(h.id)) })} href={hadeethEncUrl(h.id, lang)} book="hadeethenc">
-        <p className="small">{h.version ? `${s.hadithSource} · ${h.version}` : s.hadithSource}</p>
+        <p className="small">{h.version ? `${s.hadithSource} · ${fill(t.versionLine, { v: versionText(h.version, lang) })}` : s.hadithSource}</p>
       </SourceLine>
     </>
   )

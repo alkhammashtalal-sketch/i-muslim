@@ -48,7 +48,7 @@ describe('1. the Quran’s reading', () => {
     // no rule on the box itself (Ornaments.tsx Mkp writes its side)
     expect(of(/\.mkp$/)).toEqual([])
     expect(of(/\.mkp > svg$/).flatMap((r) => r.decl)).toEqual([['visibility', 'hidden']])
-    const n = Object.fromEntries(of(/:is\(\.is-reading, \.ayah-sheet, \.rdd-preview, \.mp-fallback\) \.mkp \.mkp-n$/)[0].decl)
+    const n = Object.fromEntries(of(/:is\(\.is-reading, \.ayah-sheet, \.rdd-preview, \.mp-fallback, \.aq-reply\) \.mkp \.mkp-n$/)[0].decl)
     expect(n['font-family']).toMatch(/^'KFGQPC Hafs'/)
     expect(n['font-size']).toBe('calc(28px * var(--rd-quran-scale, 1))')
     expect(read('web/src/components/Ornaments.tsx')).toMatch(/<span className="mkp" style=\{\{ width: size, height: size \}\}>/)

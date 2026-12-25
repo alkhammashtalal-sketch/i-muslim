@@ -13,6 +13,7 @@ import { SITE_LINKS } from '../v2/site/strings'
 import { SOURCES_UI } from '../v2/sources/strings'
 import { showWelcome } from '../v2/welcome/seen'
 import { WELCOME } from '../v2/welcome/strings'
+import { versionText } from '../v2/update/version-text'
 import { OurPromise } from '../trust/OurPromise'
 import { ABOUT, ABOUT_FEATURES } from './about-strings'
 import './about.css'
@@ -167,7 +168,7 @@ export function About() {
         </button>
       </p>
 
-      <p className="small">{fmt(t.versionLine, { v: __APP_VERSION__ })}</p>
+      <p className="small">{fmt(t.versionLine, { v: versionText(__APP_VERSION__, lang) })}</p>
     </main>
   )
   return AboutInk ? <InStyle ink={<AboutInk title={t.about}>{page.props.children}</AboutInk>} ornate={page} /> : page

@@ -4,6 +4,15 @@
  * the page twice; three times where the shared ink sheet (ink-components.css) has a rule of its own. */
 
 /* ---------- The head ---------- */
+.aq-lead {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+/* the way back stands where every page has it, the language after it */
+.aq-lead > .ik-back + .aq-lang {
+  padding-inline-start: 2px;
+}
 .aq-lang {
   display: inline-flex;
   align-items: center;

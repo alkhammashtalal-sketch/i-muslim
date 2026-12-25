@@ -6,11 +6,12 @@
 import { useQfExtras } from '../../quran/qf-extras'
 import { lazy, Suspense, useEffect, useState } from 'react'
 import type { Lang, SourcesStatus } from '../../../../shared/api'
-import { useI18n } from '../../i18n'
+import { useI18n, type Strings } from '../../i18n'
 import { fmt } from '../../quran/format'
 import { IconChevronEnd } from '../answer/icons'
 import { openToday, Screen } from '../daily/Screen'
 import { InStyle } from '../in-style'
+import { isVersion, versionText } from '../update/version-text'
 import { getSourcesStatus } from './api'
 import { GroupIconOf, IconFlag, IconHeart, IconSync } from './icons'
 import { dateText, GROUPS, isProper, SOURCES, takeText, text, type Source } from './registry'
@@ -32,9 +33,10 @@ const InkCredit = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('.
 const SourcesInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../theme/about/SourcesInk')) : null
 
 /** What the row shows at its end: an update waiting, else the version, else the fetch date (no version API). */
-function rowMeta(src: Source, lang: Lang, s: SourcesStrings, status: SourcesStatus | null) {
+function rowMeta(src: Source, lang: Lang, s: SourcesStrings, t: Pick<Strings, 'versionLine'>, status: SourcesStatus | null) {
   if (status?.pending.some((p) => p.source === src.id)) return <span className="sr-badge">{s.pending}</span>
   const v = src.version ?? src.versions?.[lang]
+  if (v && isVersion(v)) return <span className="sr-ver">{fmt(t.versionLine, { v: versionText(v, lang) })}</span>
   if (v)
     return (
       <bdi dir="ltr" className="sr-ver">
@@ -47,9 +49,9 @@ function rowMeta(src: Source, lang: Lang, s: SourcesStrings, status: SourcesStat
 }
 
 function Row({ src, onOpen, status }: { src: Source; onOpen: (s: Source) => void; status: SourcesStatus | null }) {
-  const { lang } = useI18n()
+  const { lang, t } = useI18n()
   const s = SOURCES_UI[lang]
-  const meta = rowMeta(src, lang, s, status)
+  const meta = rowMeta(src, lang, s, t, status)
   return (
     <button type="button" className="sr-row" aria-haspopup="dialog" onClick={() => onOpen(src)} data-source={src.id}>
       {/* The row's grid is on this span, not the button: WebView 74 (Android 10) lays no grid inside a <button>. */}

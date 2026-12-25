@@ -4,6 +4,7 @@ import { useI18n } from '../i18n'
 import { fmt } from './format'
 import { namedTranslator, quranEncUrl } from './meaning-credit'
 import { contentDir } from '../v2/lang/served'
+import { versionText } from '../v2/update/version-text'
 
 /** The meaning of an ayah in the reader's language, with its translator; the Sahih International meaning stays one
  *  press away. From QuranEnc (source ط, reply 0032 A): the line «ترجمة معاني» names the translator, the encyclopedia
@@ -23,7 +24,7 @@ export function MeaningBlock({ meaning, textEn }: { meaning: Meaning; textEn?: s
       {meaning.source_key && (
         <p className="small meaning-credit">
           <a className="text-link" href={quranEncUrl(meaning.source_key, lang)} target="_blank" rel="noopener noreferrer">
-            {fmt(t.quranEncEdition, { v: meaning.version ?? '' })}
+            {fmt(t.quranEncEdition, { v: versionText(meaning.version ?? '', lang) })}
           </a>
         </p>
       )}

@@ -2,11 +2,11 @@
  * under `.sri`, read with this page alone. */
 .sri .sr-intro {
   margin: 0;
-  padding: 62px 16px 0;
+  padding: 0;
   font-family: var(--font-display);
   font-size: 1.375rem;
   line-height: 1.6;
-  text-wrap: pretty;
+  text-wrap: balance;
 }
 [dir='ltr'] .sri .sr-intro {
   font-family: var(--font-ui);

@@ -69,7 +69,7 @@ describe('the tafsir place', () => {
     const src = fs.readFileSync(path.join(ROOT, 'web/src/trust/ReviewedBox.tsx'), 'utf8')
     expect(src).toContain("box(other, 'other-translator-footnotes')")
     expect(src).toMatch(/href=\{quranEncUrl\(f\.source_key, lang\)\}/)
-    expect(src).toContain("fmt(t.quranEncEdition, { v: f.version ?? '' })")
+    expect(src).toContain("fmt(t.quranEncEdition, { v: versionText(f.version ?? '', lang) })")
   })
 })
 

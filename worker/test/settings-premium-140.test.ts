@@ -292,8 +292,11 @@ describe('on: every row of SettingsSheet is in the premium page', () => {
     const src = read('web/src/v2/polish/settings/SettingsPremium.tsx')
     expect(src).toMatch(/<Sheet open=\{lookOpen\} onClose=\{\(\) => setLookOpen\(false\)\} title=\{sky\.section\}>\n\s*<LookSettings\n/)
     expect(src).toMatch(/onClick=\{\(\) => openLook\(\)\} data-testid="sp-look-all"/)
-    expect(execFileSync('git', ['diff', '--stat', BASE, '--', 'web/src/native/AppIconSettings.tsx', 'web/src/native/FajrAlarmSettings.tsx', 'web/src/storage', ':!web/src/storage/erase.ts', 'web/src/trust', ':!web/src/trust/DisputedBadge.tsx', 'web/src/v2/answer', ':!web/src/v2/answer/HadithBox.tsx', ':!web/src/v2/answer/Clarify.tsx', ':!web/src/v2/answer/ReplyAyah.tsx', ':!web/src/v2/answer/TafsirBox.tsx', 'web/src/anylang', ':!web/src/anylang/ready-ui/ko.json', ':!web/src/anylang/WorldSettings.tsx', ':!web/src/anylang/DraftMtNote.tsx', ':!web/src/anylang/anylang.css', ...WORDS.map((f) => `:!${f}`)], { cwd: ROOT, encoding: 'utf8' })).toBe('')
+    expect(execFileSync('git', ['diff', '--stat', BASE, '--', 'web/src/native/AppIconSettings.tsx', 'web/src/native/FajrAlarmSettings.tsx', 'web/src/storage', ':!web/src/storage/erase.ts', 'web/src/trust', ':!web/src/trust/DisputedBadge.tsx', ':!web/src/trust/ReviewedBox.tsx', 'web/src/v2/answer', ':!web/src/v2/answer/HadithBox.tsx', ':!web/src/v2/answer/Clarify.tsx', ':!web/src/v2/answer/ReplyAyah.tsx', ':!web/src/v2/answer/TafsirBox.tsx', 'web/src/anylang', ':!web/src/anylang/ready-ui/ko.json', ':!web/src/anylang/WorldSettings.tsx', ':!web/src/anylang/DraftMtNote.tsx', ':!web/src/anylang/anylang.css', ...WORDS.map((f) => `:!${f}`)], { cwd: ROOT, encoding: 'utf8' })).toBe('')
     for (const f of WORDS) expect(beforeArList(f, read(f)), f).toBe(execFileSync('git', ['show', `${BASE}:${f}`], { cwd: ROOT, encoding: 'utf8' }))
+    // ReviewedBox.tsx differs by how a version is written alone, the one way of every version (25 December 2026, version-text.ts)
+    const reviewed = read('web/src/trust/ReviewedBox.tsx').replace("import { versionText } from '../v2/update/version-text'\n", '').replace(/versionText\((\w+\.version \?\? ''), lang\)/g, '$1')
+    expect(reviewed).toBe(execFileSync('git', ['show', `${BASE}:web/src/trust/ReviewedBox.tsx`], { cwd: ROOT, encoding: 'utf8' }))
     // DisputedBadge.tsx and Clarify.tsx differ by the ayah in «حبر»'s own letters alone (24 December 2026, ReplyAyah.tsx), folding to the base without it
     const folded = read('web/src/trust/DisputedBadge.tsx')
       .replace("import { ReplyAyah } from '../v2/answer/ReplyAyah'\n", '')
@@ -319,10 +322,12 @@ describe('on: every row of SettingsSheet is in the premium page', () => {
       "+  const style = { fontSize: '0.82em', lineHeight: 1.5, opacity: 0.85, ...(Tag === 'span' ? { display: 'block' } : { margin: '0.8em 18px', textAlign: 'center' as const }) }",
     ])
     // HadithBox.tsx differs by the rule of the incomplete hadiths alone (24 December 2026, incomplete-hadiths-140.test.ts):
-    // one line replaced (the explanation open from the start for such a hadith), the rest its own component and import
+    // one line replaced (the explanation open from the start for such a hadith), the rest its own component and import; and by the words
+    // that a line's end does not part (25 December 2026, v2/hadith/adab.tsx: its import, and the text through it)
     const box = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/v2/answer/HadithBox.tsx'], { cwd: ROOT, encoding: 'utf8' }).split('\n')
-    expect(box.filter((l) => /^-(?!--)/.test(l))).toEqual(['-  const [explain, setExplain] = useState(false)'])
-    expect(box.filter((l) => /^\+(?!\+\+)/.test(l))).toHaveLength(32)
+    expect(box.filter((l) => /^-(?!--)/.test(l))).toEqual(['-        {text}', '-  const [explain, setExplain] = useState(false)'])
+    expect(box.filter((l) => /^\+(?!\+\+)/.test(l))).toHaveLength(34)
+    expect(box).toContain('+        {adab(text)}')
     // TafsirBox.tsx differs by the mark of Android's back button on its tip alone (24 December 2026, android-back-1210.test.ts)
     const tip = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/v2/answer/TafsirBox.tsx'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[-+](?![-+]{2})/.test(l))
     expect(tip).toHaveLength(2)

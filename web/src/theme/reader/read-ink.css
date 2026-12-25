@@ -264,10 +264,10 @@
  * marker, one, two or three of them; so the number stays the page's own text and the drawing is its font's. The box is the other
  * look's, 28 points times the reader's size, so no line moves; the ring in it is 0.72 wide and 0.89 high of its size, brought to
  * the box's middle by its outline (0.05 up, 0.01 to the right). */
-:root[data-style='ink']:not([data-ink-home]) :is(.is-reading, .ayah-sheet, .rdd-preview, .mp-fallback) .mkp > svg {
+:root[data-style='ink']:not([data-ink-home]) :is(.is-reading, .ayah-sheet, .rdd-preview, .mp-fallback, .aq-reply) .mkp > svg {
   visibility: hidden;
 }
-:root[data-style='ink']:not([data-ink-home]) :is(.is-reading, .ayah-sheet, .rdd-preview, .mp-fallback) .mkp .mkp-n {
+:root[data-style='ink']:not([data-ink-home]) :is(.is-reading, .ayah-sheet, .rdd-preview, .mp-fallback, .aq-reply) .mkp .mkp-n {
   font-family: 'KFGQPC Hafs', var(--font-ui);
   font-size: calc(28px * var(--rd-quran-scale, 1));
   font-weight: 400;
@@ -275,7 +275,8 @@
   color: var(--gold-dark);
   transform: translate(0.011em, -0.05em);
 }
-:root[data-style='ink']:not([data-ink-home]) .np-ayah .mkp .mkp-n {
+/* (the answer's ayah: the council of 25 December 2026, its marker the reader's own) */
+:root[data-style='ink']:not([data-ink-home]) :is(.np-ayah, .aq-reply) .mkp .mkp-n {
   font-size: 30px;
 }
 :root[data-style='ink']:not([data-ink-home]) .np-ayah-next .mkp .mkp-n {

@@ -7,6 +7,7 @@ import notesConfig from '../src/config/translator-notes.json' with { type: 'json
 import { QIRAAT } from '../src/quran/qiraat-strings'
 import { TODAY } from '../src/v2/daily/strings-today'
 import { openRow } from './helpers/reader-options'
+import { versionText } from '../src/v2/update/version-text'
 // The options of the text reader are the rows of «…» since its new screen (approved by Talal 24 December, reader-1224):
 // what was pressed before the first ayah is opened from there; what each sheet holds is checked as before.
 // Our server's routes only (/api/… at the root): on vite dev a glob «**/api/**» also caught the app's own modules
@@ -163,7 +164,7 @@ test.describe('Swahili: Al-Barwani\'s footnotes in the tafsir\'s place (decision
     expect(await box.locator('p.explanation').evaluate((e) => e.textContent)).toBe(note)
     await expect(box.locator('p.explanation')).toHaveAttribute('lang', 'sw')
     await expect(box.locator('.explain-title')).toHaveText(`${strings.meaningFootnotes} · ${sw.translator}`)
-    await expect(box.getByRole('link')).toHaveText(strings.quranEncEdition.replace('{v}', sw.version))
+    await expect(box.getByRole('link')).toHaveText(strings.quranEncEdition.replace('{v}', versionText(sw.version, 'sw')))
     await expect(box.getByRole('link')).toHaveAttribute('href', /quranenc\.com\/en\/browse\/swahili_barawani$/)
     await expect(sheet.getByTestId('translator-footnotes')).toHaveCount(0) // Rowad has none on 2:255
     await box.scrollIntoViewIfNeeded()

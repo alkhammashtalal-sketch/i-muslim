@@ -12,6 +12,7 @@ import { getSaadiTranslation, type SaadiTranslation } from '../quran/saadi-trans
 import { contentDir } from '../v2/lang/served'
 import { READING } from '../v2/reading/strings'
 import { TOOLS, fill } from '../v2/daily/strings-tools'
+import { versionText } from '../v2/update/version-text'
 import './trust.css'
 import { numberLocale } from '../i18n/digits'
 
@@ -80,7 +81,7 @@ export function ReviewedBox({ id, sourceUrl, meaning }: { id: string; sourceUrl?
       </p>
       {mx.source === 'quranenc' && mx.source_key ? (
         <a className="text-link" href={quranEncUrl(mx.source_key, lang)} target="_blank" rel="noopener noreferrer">
-          {t.mukhtasarPublisher} · {fmt(t.quranEncEdition, { v: mx.version ?? '' })}
+          {t.mukhtasarPublisher} · {fmt(t.quranEncEdition, { v: versionText(mx.version ?? '', lang) })}
         </a>
       ) : (
         <a className="text-link" href="https://mokhtasr.com" target="_blank" rel="noopener noreferrer">
@@ -99,7 +100,7 @@ export function ReviewedBox({ id, sourceUrl, meaning }: { id: string; sourceUrl?
         {sx.text}
       </p>
       <a className="text-link" href={quranEncUrl(sx.source_key, lang)} target="_blank" rel="noopener noreferrer">
-        {fmt(t.quranEncEdition, { v: sx.version ?? '' })}
+        {fmt(t.quranEncEdition, { v: versionText(sx.version ?? '', lang) })}
       </a>
     </section>
   )
@@ -112,7 +113,7 @@ export function ReviewedBox({ id, sourceUrl, meaning }: { id: string; sourceUrl?
         {f.text}
       </p>
       <a className="text-link" href={quranEncUrl(f.source_key, lang)} target="_blank" rel="noopener noreferrer">
-        {fmt(t.quranEncEdition, { v: f.version ?? '' })}
+        {fmt(t.quranEncEdition, { v: versionText(f.version ?? '', lang) })}
       </a>
     </section>
   )

@@ -9,6 +9,7 @@ import { countSepOf } from '../../i18n/digits'
 import { fmt } from '../../quran/format'
 import { IconExternalV2 } from '../answer/icons'
 import { V2Sheet } from '../answer/SourceSheets'
+import { isVersion, versionText } from '../update/version-text'
 import { GroupIconOf } from './icons'
 import { LatinRuns } from './latin-runs'
 import { dateText, GROUPS, isProper, langName, takeText, text, type Source } from './registry'
@@ -35,24 +36,27 @@ function LangValue({ tpl, code, value, lang }: { tpl: string; code: string; valu
   )
 }
 
-const ltr = (v: string) => (
-  <bdi dir="ltr" className="sr-ver">
-    {v}
-  </bdi>
-)
+const ltr = (v: string, lang: Lang) =>
+  isVersion(v) ? (
+    <bdi className="sr-ver">{versionText(v, lang)}</bdi>
+  ) : (
+    <bdi dir="ltr" className="sr-ver">
+      {v}
+    </bdi>
+  )
 
 /** The version row's content, or null when the source has none to show. */
 function versionOf(src: Source, lang: Lang, s: SourcesStrings, status: SourcesStatus | null): ReactNode {
-  if (src.version) return ltr(src.version)
+  if (src.version) return ltr(src.version, lang)
   if (src.versions) {
     const mine = src.versions[lang]
     const ar = src.versions.ar
     return (
       <>
-        {mine && <span className="sr-line">{lang === 'ar' ? ltr(mine) : <LangValue tpl={s.langValue} code={lang} value={ltr(mine)} lang={lang} />}</span>}
+        {mine && <span className="sr-line">{lang === 'ar' ? ltr(mine, lang) : <LangValue tpl={s.langValue} code={lang} value={ltr(mine, lang)} lang={lang} />}</span>}
         {lang !== 'ar' && ar && (
           <span className="sr-line">
-            <LangValue tpl={s.langValue} code="ar" value={ltr(ar)} lang={lang} />
+            <LangValue tpl={s.langValue} code="ar" value={ltr(ar, lang)} lang={lang} />
           </span>
         )}
       </>
@@ -66,13 +70,13 @@ function versionOf(src: Source, lang: Lang, s: SourcesStrings, status: SourcesSt
       <>
         {mine?.version ? (
           <span className="sr-line">
-            <LangValue tpl={s.langValue} code={lang} value={ltr(mine.version)} lang={lang} />
+            <LangValue tpl={s.langValue} code={lang} value={ltr(mine.version, lang)} lang={lang} />
           </span>
         ) : (
           <span className="sr-line">{src.versionFrom === 'meanings' ? s.versionEach : s.versionEachTafsir}</span>
         )}
         {minePending?.theirs ? (
-          <span className="sr-line sr-pending-line">{fmt(s.pendingVersion, { v: minePending.theirs })}</span>
+          <span className="sr-line sr-pending-line">{fmt(s.pendingVersion, { v: versionText(minePending.theirs, lang) })}</span>
         ) : pending.length > 0 ? (
           <span className="sr-line sr-pending-line">{s.pendingSome}</span>
         ) : null}

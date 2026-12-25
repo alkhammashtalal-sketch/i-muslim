@@ -15,7 +15,7 @@
 //   5 «مزخرف» as it was: with OLD_URL (the same server on the commit before), the same DOM and the same pixels;
 //   6–16 the review of the first screens; 17 the tasbih's number in the middle of its dial at every length; 18 a press counted
 //     once, and where it should be; 34 the Quran's words on the lines, of the size and in the place that they have in «مزخرف»; 35 a
-//     passage's own address; 36 the frame round the reading; 37 the words of the qibla's dial by their ink.
+//     passage's own address; 36 the frame round the reading; 37 the words of the qibla's dial by their ink; 38 the way back from a reply.
 // The rest of §8 (a card in a card, 8 points between controls, letter-spacing, Latin) is ink-rules-140.spec.ts's.
 // The letters of the reading mode, dhikr by dhikr in every language, are worker/test/ink-screens-1224.test.ts's.
 //   cd web && VITE_THEME_INK=on VITE_ADHKAR_FOCUS=1 VITE_POLISH_TIMES=on VITE_POLISH_EMPTY=on … npx vite --port <p>
@@ -790,13 +790,41 @@ test('11. «المواقف» from the reading mode, then back: the same list at 
   await expect(page.getByTestId('focus-of')).toHaveText(was)
 })
 
-test('12. the head’s words 8 and more from the vines, by the ink: with no city yet, and with a long one', async ({ page }) => {
+test('12. the head’s words 8 and more from the vines, by the ink: with no city yet, and with a long one; the openings of «عن التطبيق» and «المصادر», in even lines, 22 over the divider, at a large text too', async ({ page }) => {
   const bad: string[] = []
+  const OPENS = ['about', 'sources'].map((k) => SCREENS.find((x) => x.key === k)!)
   for (const lang of ['ar', 'en', 'de', 'ur', 'bn'])
-    for (const place of [false, true]) {
-      await open(page, SCREENS[0], { style: 'ink', lang, place })
-      if (place) await page.locator('.ti-city').evaluate((e) => (e.textContent = 'المدينة المنورة'))
+    for (const [x, o] of [
+      [SCREENS[0], { place: false }],
+      [SCREENS[0], { place: true }],
+      ...OPENS.flatMap((x) => [[x, {}], [x, { w: 320, h: 568, safe: 20, bottom: 0, text: 1.5 }]] as const),
+    ] as [Screen, { place?: boolean; w?: number; h?: number; safe?: number; bottom?: number; text?: number }][]) {
+      const what = x === SCREENS[0] ? (o.place ? 'a long name' : 'no city') : `${x.key}${o.text ? ' ×1.5' : ''}`
+      await open(page, x, { style: 'ink', lang, ...o })
+      if (o.place) await page.locator('.ti-city').evaluate((e) => (e.textContent = 'المدينة المنورة'))
+      if (x !== SCREENS[0]) {
+        const r = await page.evaluate(async () => {
+          const { inkBox } = (await import('/src/v2/ink-centre.ts' as string)) as typeof import('../src/v2/ink-centre')
+          const box = document.querySelector('.ik-opening')!
+          const words = box.lastElementChild!
+          // the words of each line, by the place of each word
+          const lines = new Map<number, number>()
+          const walk = document.createTreeWalker(words, NodeFilter.SHOW_TEXT)
+          for (let n = walk.nextNode(); n; n = walk.nextNode())
+            for (const m of n.textContent!.matchAll(/\S+/g)) {
+              const range = document.createRange()
+              range.setStart(n, m.index)
+              range.setEnd(n, m.index + m[0].length)
+              const at = Math.round(range.getBoundingClientRect().top / 8)
+              lines.set(at, (lines.get(at) ?? 0) + 1)
+            }
+          return { gap: document.querySelector('.ik-headpiece + .ik-divider')!.getBoundingClientRect().top - inkBox(words as HTMLElement)!.bottom, last: [...lines.entries()].sort((a, b) => a[0] - b[0]).at(-1)![1], lines: lines.size }
+        })
+        if (!o.text && Math.abs(r.gap - 23) > 4) bad.push(`${lang} ${what}: ${r.gap.toFixed(1)} over the divider`)
+        if (r.lines > 1 && r.last < 2) bad.push(`${lang} ${what}: its last line is one word`)
+      }
       const clip = (await page.locator('.ik-headpiece').boundingBox())!
+      clip.height = Math.min(clip.height, (o.h ?? 844) - clip.y)
       // the art alone, the words alone, and neither: what differs from the last is each one's ink
       const shot = async (css: string) => {
         const tag = await page.addStyleTag({ content: `.ink-light { display: none !important } ${css}` })
@@ -845,7 +873,7 @@ test('12. the head’s words 8 and more from the vines, by the ink: with no city
         },
         [await shot(NO_WORDS), await shot(NO_ART), await shot(`${NO_WORDS} ${NO_ART}`)],
       )
-      if (near < 8) bad.push(`${lang} ${place ? 'a long name' : 'no city'}: ${near.toFixed(1)}`)
+      if (near < 8) bad.push(`${lang} ${what}: ${near.toFixed(1)}`)
     }
   expect(bad).toEqual([])
 })
@@ -1684,4 +1712,20 @@ test('37. the qibla’s dial: the words of its heart in the middle by their ink,
       }
     }
   expect(bad).toEqual([])
+})
+test('38. from a reply, of any kind, the way back is the first thing in the head and goes to the start of «اسأل», as the pen does; at the start there is none', async ({ page }) => {
+  test.skip(!!ONLY.length && !ONLY.includes('answer'), 'not the answer')
+  for (const [key, lang] of [['answer', 'ar'], ['referral', 'en'], ['abstain', 'ur']] as const) {
+    await open(page, SCREENS.find((x) => x.key === key)!, { style: 'ink', lang })
+    const [back, tongue, title] = await Promise.all(['aq-back', 'aq-lang', 'ik-head'].map(async (id) => (await page.getByTestId(id).boundingBox())!))
+    expect(Math.min(back.width, back.height), key).toBeGreaterThanOrEqual(44)
+    if (lang === 'en') expect(back.x + back.width, key).toBeLessThanOrEqual(tongue.x + 1)
+    else expect(tongue.x + tongue.width, key).toBeLessThanOrEqual(back.x + 1)
+    // «اسأل» still in the middle of the screen
+    const h = (await page.locator('.ik-head .ik-title').boundingBox())!
+    expect(Math.abs(h.x + h.width / 2 - (title.x + title.width / 2)), key).toBeLessThan(1)
+    await page.getByTestId('aq-back').click()
+    await expect(page.getByTestId('aq-start')).toBeVisible()
+    await expect(page.getByTestId('aq-back')).toHaveCount(0)
+  }
 })

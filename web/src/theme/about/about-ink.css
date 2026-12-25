@@ -1,8 +1,5 @@
 /* «عن التطبيق» in «حبر» (rest/ink/ink-about.png and its code, models_rest.py): the page's own elements (components/about.css,
  * trust/promise.css) dressed under `.abi`, read with this page alone. */
-.abi-top {
-  padding: 58px 16px 0;
-}
 .abi-top > h1 {
   margin: 0;
   font-family: var(--font-display);
@@ -17,14 +14,13 @@
   font-size: min(1.375rem, 6.6vw);
   line-height: 1.35;
 }
-/* as wide as the vines leave it at each line's height (kit.css .ik-vine); beside them only `pretty` keeps a last line from
- * being one word */
+/* (lower than the title, where the vines leave it more room) */
 .abi-top > .about-lead {
   margin: 10px 0 0;
   font-family: var(--font-display);
   font-size: 1.375rem;
   line-height: 1.6;
-  text-wrap: pretty;
+  text-wrap: balance;
 }
 [dir='ltr'] .abi-top > .about-lead {
   font-family: var(--font-ui);

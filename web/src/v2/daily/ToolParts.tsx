@@ -17,6 +17,7 @@ import { adab } from '../hadith/adab'
 import { fill, TOOLS } from './strings-tools'
 import { trSource, withMethod2, type TrSource } from './tr-source'
 import { useMethod2 } from '../method2/m2-load'
+import { versionText } from '../update/version-text'
 import { M2Mark } from '../method2/M2Mark'
 import { highlightParts } from './verbatim'
 
@@ -135,7 +136,7 @@ export function TrSourceLine({ tr, tier }: { tr: TrSource | null; tier?: string 
 
 /** `trGrade`: the language row's grade and takhrij beside the Arabic (the adhkar, add-on 0072-add160). */
 export function HadithBlock({ h, children, trGrade = false }: { h: ToolHadith; children?: ReactNode; trGrade?: boolean }) {
-  const { lang, s, num } = useTools()
+  const { lang, s, num, t } = useTools()
   const { content } = useI18n()
   const m2 = useMethod2(trGrade && lang !== 'ar' ? content : 'ar')
   const tr = lang !== 'ar' ? h.translation : undefined
@@ -168,7 +169,7 @@ export function HadithBlock({ h, children, trGrade = false }: { h: ToolHadith; c
       {trGrade && <TrSourceLine tr={withMethod2(h, trSource(h, tr), m2, content)} tier={h.tier} />}
       {children}
       <SourceLine name={s.hadithSource} detail={fill(s.hadithNo, { n: num(Number(h.id)) })} href={hadeethEncUrl(h.id, lang)}>
-        <p className="small">{h.version ? `${s.hadithSource} · ${h.version}` : s.hadithSource}</p>
+        <p className="small">{h.version ? `${s.hadithSource} · ${fill(t.versionLine, { v: versionText(h.version, lang) })}` : s.hadithSource}</p>
       </SourceLine>
     </>
   )

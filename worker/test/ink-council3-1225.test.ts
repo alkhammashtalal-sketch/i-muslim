@@ -3,7 +3,9 @@
 //     flowers of five petals, the app's own drawing of the Kaaba, the mark that covers nothing, the small raised «°»; the bearing, the
 //     turn, the arc and the facing as the page gives them;
 //   و no word of the downloads that may be read of the Revelation, «تابع» written; the names soon, their order and their book at the
-//     end; the reciters' photos on paper by night.
+//     end; the reciters' photos on paper by night;
+//   ز the way back from a reply; the answer's ayah with the reader's marker, its reference said once; no mark left hanging at a line's end; a
+//     version written one way wherever it is; the openings of «عن التطبيق» and «المصادر».
 // The look itself is web/e2e/ink-screens-1224.spec.ts (37: the words by their ink).
 import fs from 'node:fs'
 import path from 'node:path'
@@ -157,5 +159,46 @@ describe('و. the downloads, the names, the reciters', () => {
     expect(of(night)).toMatch(/isolation: isolate;\s+background: #f4efe5;/)
     expect(of(`${night} > img`)).toContain('mix-blend-mode: multiply;')
     expect(css).not.toMatch(/data-ink='day'\][^{]*rd-avatar/)
+  })
+})
+
+describe('ز. the answer, the sources, the hanging marks', () => {
+  it('from a reply the way back stands first in the head, before the language, and goes where the pen does; the pen stays', () => {
+    const src = read('web/src/theme/ask/AskInk.tsx')
+    expect(src).toMatch(/\{last && \(\s+<InkIconButton className="ik-back" label=\{TODAY\[lang\]\.back\} onClick=\{p\.newChat\} testId="aq-back">[\s\S]{0,120}<\/InkIconButton>\s+\)\}\s+<button type="button" className="aq-lang ik-tap"/)
+    expect(src).toContain('<InkIconButton label={t.newChat} onClick={p.newChat} testId="aq-new">')
+  })
+  it('the answer’s ayah has the reader’s own marker; under the frame its reference is not said a second time, where its tab says it', () => {
+    const css = read('web/src/theme/reader/read-ink.css')
+    expect(css.match(/:is\(\.is-reading, \.ayah-sheet, \.rdd-preview, \.mp-fallback, \.aq-reply\) \.mkp/g)).toHaveLength(2)
+    expect(read('web/src/components/Cards.tsx')).toMatch(/\{!\(import\.meta\.env\.VITE_THEME_INK === 'on' && up && many && q\.kind === 'ayah'\) && \(\s+<span className="ref" lang="ar">/)
+  })
+  it('a version is written one way, in the language’s digits and with no «v»: «الإصدار ١٫٧٫٠»', async () => {
+    const { isVersion, versionText } = await import('../../web/src/v2/update/version-text')
+    expect([versionText('v1.7.0', 'ar'), versionText('1.0.0', 'ar'), versionText('V1.36.0', 'ur'), versionText('v1.25.0', 'en')]).toEqual(['١٫٧٫٠', '١٫٠٫٠', '۱٫۳۶٫۰', '1.25.0'])
+    expect(['v1.7.0', '4.1', '4.4.4'].every(isVersion)).toBe(true)
+    expect(['WMM2025', 'en24v5.0 - 04/10/2026', '7'].some(isVersion)).toBe(false)
+    // every place that writes one goes through it
+    for (const f of ['v2/sources/Sources', 'v2/sources/SourceInfoSheet', 'v2/sources/ReportError', 'v2/hadith/HadithPage', 'v2/hadith/SharhM2', 'v2/daily/ToolParts', 'v2/daily/adhkar/Adhkar', 'quran/Meaning', 'quran/SuraView', 'trust/ReviewedBox', 'components/About'])
+      expect(read(`web/src/${f}.tsx`), f).toMatch(/import \{ (isVersion, )?versionText \} from '[./]*(v2\/)?update\/version-text'/)
+    for (const f of ['v2/sources/about-translations-model.ts', 'v2/cards/decks.ts']) expect(read(`web/src/${f}`), f).toContain("import { versionText } from '../update/version-text'")
+    const said = [...'web/src/v2/sources/Sources.tsx web/src/v2/hadith/HadithPage.tsx web/src/quran/Meaning.tsx web/src/quran/SuraView.tsx web/src/trust/ReviewedBox.tsx web/src/components/About.tsx'.split(' ')].flatMap((f) => [...read(f).matchAll(/(?:versionLine|quranEncEdition), \{ v: ([^}]+) \}/g)].map((m) => `${f}: ${m[1]}`))
+    expect(said.length).toBeGreaterThan(5)
+    for (const x of said) expect(x).toMatch(/: versionText\(/)
+  })
+  it('no dot is left at a line’s end after a story’s grade, and no arrow stands in the midst of a virtue’s source line', () => {
+    const step = read('web/src/theme/starter/step-ink.css')
+    expect(step).toMatch(/\.ssi \.ss-meta > \[aria-hidden\] \{\s+display: none;/)
+    expect(step).toMatch(/\[dir='rtl'\] \.ssi \.ss-meta \{\s+-webkit-clip-path: inset\(0 15px 0 0\);/)
+    const all = read('web/src/theme/ink-components.css')
+    expect(all).toMatch(/\.dhikr-virtue \.src::after,\n:root[^\n]*\.adhkar-times \.src::after \{\s+content: '';\s+display: inline-block;/)
+    // the line whole is what is pressed
+    expect(all).toMatch(/\.adhkar-times \.src > a::after \{\s+top: 0;\s+right: 0;\s+bottom: 0;\s+left: 0;/)
+  })
+  it('the openings: even lines, and never one word on the last', async () => {
+    for (const f of ['about/about-ink.css', 'about/sources-ink.css']) expect(read(`web/src/theme/${f}`), f).toMatch(/text-wrap: balance;/)
+    const { tied } = await import('../../web/src/theme/about/tied')
+    expect(renderToStaticMarkup(tied(h('p', { className: 'x' }, 'ومعها ما يعينك في يومك.')) as never)).toBe('<p class="x">ومعها ما يعينك في\u00a0يومك.</p>')
+    expect(tied(h('p', null, h('b', null, 'أ ب')))).toMatchObject({ props: { children: { type: 'b' } } })
   })
 })
