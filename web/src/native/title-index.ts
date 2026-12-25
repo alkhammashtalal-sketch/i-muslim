@@ -11,9 +11,7 @@ import type { Lang, SuraSummary } from '../../../shared/api'
 import mawaqifData from '../../../data/mawaqif.json'
 import { STRINGS } from '../i18n'
 import { localizeData } from '../i18n/pack-core'
-import { META as HAJJ } from '../lessons/hajj/meta'
-import { META as PRAYER } from '../lessons/prayer/meta'
-import { META as WUDU } from '../lessons/wudu/meta'
+import { LESSONS } from '../lessons/registry' // the entry's own; their meta.ts named here made a file of its own that every home page loaded
 import { getSuras } from '../quran/api'
 import { fmt, foldArabic, numFmt } from '../quran/format'
 import { MAWAQIF } from '../v2/daily/mawaqif/strings-mawaqif'
@@ -41,9 +39,9 @@ export function pageItems(lang: Lang): TitleItem[] {
     [link('quran'), (l) => SHORTCUTS[l].quran],
     [link('books'), (l) => STRINGS[l].navLibrary],
     [ASK_LINK, (l) => SHORTCUTS[l].ask],
-    [link('today/lesson/prayer'), (l) => PRAYER.title[l]],
-    [link('today/lesson/wudu'), (l) => WUDU.title[l]],
-    [link('today/lesson/hajj'), (l) => HAJJ.title[l]],
+    [link('today/lesson/prayer'), (l) => LESSONS.prayer.title[l]],
+    [link('today/lesson/wudu'), (l) => LESSONS.wudu.title[l]],
+    [link('today/lesson/hajj'), (l) => LESSONS.hajj.title[l]],
     [link('today/ramadan'), (l) => RAMADAN[l].title],
     ...(Object.keys(TODAY.en.tools) as (keyof typeof TODAY.en.tools)[]).map((k): [string, (l: Lang) => string] => [link(`today/${k}`), (l) => TODAY[l].tools[k]]),
   ]

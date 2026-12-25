@@ -130,6 +130,26 @@ function contrast(): string[] {
     const a = fg[3] ?? 1
     return [0, 1, 2].map((i) => fg[i] * a + bg[i] * (1 - a))
   }
+  /** A layer of its own behind a box: a sibling drawn before it, held to the whole of it (the hour's light behind the
+   *  daily pages and the reader's paper, which their pages scroll over): the colour it lies on, or only a picture. */
+  const behind = (a: Element): { colour: number[] | null } | null => {
+    const box = a.getBoundingClientRect()
+    for (let b = a.previousElementSibling; b; b = b.previousElementSibling) {
+      if (!/absolute|fixed/.test(getComputedStyle(b).position)) continue
+      let colour: number[] | null = null
+      let picture = false
+      for (const l of [b, ...b.querySelectorAll('*')]) {
+        const q = l.getBoundingClientRect()
+        const s = getComputedStyle(l)
+        if (s.visibility === 'hidden' || parseFloat(s.opacity) < 0.1 || q.left > box.left + 1 || q.right < box.right - 1 || q.top > box.top + 1 || q.bottom < box.bottom - 1) continue
+        const c = rgba(s.backgroundColor)
+        if ((c[3] ?? 1) >= 0.99) colour = c
+        else if (s.backgroundImage !== 'none') picture = true
+      }
+      if (colour || picture) return { colour }
+    }
+    return null
+  }
   const root = document.querySelector('dialog[open]') ?? document.body
   for (const e of root.querySelectorAll('*')) {
     if (e.closest('svg, .sr-only, canvas')) continue
@@ -138,7 +158,8 @@ function contrast(): string[] {
     if (r.width < 1 || r.height < 1) continue
     const cs = getComputedStyle(e)
     if (cs.visibility === 'hidden' || e.closest('[aria-hidden="true"]')) continue
-    // The background: the first ancestor with an opaque colour; a picture or gradient on the way leaves it to the pixel specs.
+    // The background: the first ancestor with an opaque colour, or the colour of the layer drawn behind one; a picture or
+    // gradient on the way leaves it to the pixel specs.
     let bg: number[] | null = null
     let opacity = 1
     let painted = false
@@ -152,6 +173,12 @@ function contrast(): string[] {
       const c = rgba(acs.backgroundColor)
       if ((c[3] ?? 1) >= 0.99) {
         bg = c
+        break
+      }
+      const layer = behind(a)
+      if (layer) {
+        bg = layer.colour
+        painted = !bg
         break
       }
       if ((c[3] ?? 1) > 0 && a === document.documentElement) bg = c
