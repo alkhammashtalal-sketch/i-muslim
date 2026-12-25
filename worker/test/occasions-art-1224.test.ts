@@ -379,7 +379,8 @@ describe('the air under the belt, by the lines’ ink (occ-air.ts)', () => {
 
   it('never under 8 (the council, 24 December: 3, 4.5 and 3.5 were found), never more than 10, whatever the room', async () => {
     const { AIR, airOf } = await import('../../web/src/v2/occasions-art/occ-air')
-    expect([AIR.least, AIR.most]).toEqual([8, 10])
+    // the eight points, and the half that a browser with whole-point measures leaves out
+    expect([AIR.least, AIR.most]).toEqual([8.5, 10])
     expect(airOf(400, lines)).toBe(AIR.most)
     for (const room of [115 + 4 * AIR.least + AIR.end, 115, 90, -40]) expect(airOf(room, lines)).toBe(AIR.least)
   })
