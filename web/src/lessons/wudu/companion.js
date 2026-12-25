@@ -693,7 +693,8 @@ export function createCompanion(canvas, opts = {}) {
   scene.add(rim)
 
   const mat = (c, rough = 0.86) => (Q ? qualityMat(c, rough) : new THREE.MeshStandardMaterial({ color: c, roughness: rough, metalness: 0 }))
-  const robeM = mat(0xffffff, 0.9), skinM = mat(0xffffff, 0.62), hairM = mat(0xffffff, 0.95), capM = mat(0xffffff, 0.9)
+  const robeM = mat(0xffffff, 0.9), skinM = mat(0xffffff, 0.62), capM = mat(0xffffff, 0.9)
+  const hairM = new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 0.95, metalness: 0 }) // the head is bare here: hair, without the sheen of cloth
   // the ears a shade warmer than the skin around them, as ears are, so the hand at the ear reads against them
   const earM = mat(0xffffff, 0.6)
 
