@@ -8,9 +8,9 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 // @ts-expect-error a plain script, no types
-import { args, changed, run, SERVERS } from '../../scripts/announce.mjs'
+import { args, changed, itsWords, run, SERVERS } from '../../scripts/announce.mjs'
 // @ts-expect-error a plain script, no types
-import { announcement, check, knownZone, leftOut, WHICH, zoneText } from '../../scripts/announce/rule.mjs'
+import { announcement, check, knownZone, leftOut, namesOf, WHICH, zoneText } from '../../scripts/announce/rule.mjs'
 import { announcedOf, announcedZones } from '../../shared/hijri-announced'
 import { handleAppFiles } from '../src/app-files'
 import { withAnnounced } from '../src/hijri-announced'
@@ -32,6 +32,15 @@ describe('the dates of the three announcements of 1448', () => {
   it('keeps to the same announcement through its own night, the day itself and three days after it, then goes to next year’s', () => {
     for (const t of ['2027-03-08T23:50', '2027-03-09T04:00', '2027-03-12T23:00']) expect(announcement('fitr', at(t)).key, t).toBe(FITR)
     expect(announcement('fitr', at('2027-03-13T00:10')).key).toBe('1449-10-01')
+  })
+
+  it('and Ramadan’s to the month’s end: its line numbers every day of it, and one typed wrong is put right or taken back on any of them', async () => {
+    for (const t of ['2027-02-12T00:01', '2027-02-20T20:00', '2027-03-08T23:00']) {
+      expect(announcement('ramadan', at(t)).key, t).toBe(RAMADAN)
+      expect((await tool(['undo', 'ramadan'], { now: t, announced: { [RAMADAN]: '2027-02-09' }, typed: '2027-02-09' })).wrote, t).toEqual([{ env: 'next', value: {} }])
+      expect((await tool(['ramadan', '2027-02-08'], { now: t, announced: { [RAMADAN]: '2027-02-09' }, typed: '2027-02-08' })).wrote, t).toEqual([{ env: 'next', value: { [RAMADAN]: '2027-02-08' } }])
+    }
+    expect(announcement('ramadan', at('2027-03-10T00:10')).key).toBe('1449-09-01')
   })
 
   it('takes the calendar’s day or the next, and no other', () => {
@@ -128,6 +137,9 @@ describe('the tool', () => {
     expect(r.code).toBe(0)
     expect(r.wrote).toEqual([{ env: 'next', value: { [RAMADAN]: '2027-02-08' } }])
     expect(await tool(['undo', 'fitr'], { announced: both, typed: '2027-03-10' })).toMatchObject({ code: 1, wrote: [] })
+    // the button's confirmation, given beforehand, is held to the date that goes
+    expect(await tool(['undo', 'fitr', '--confirm', '2027-03-10'], { announced: both })).toMatchObject({ code: 1, wrote: [] })
+    expect((await tool(['undo', 'fitr', '--confirm', '2027-03-09'], { announced: both, typed: null })).wrote).toHaveLength(1)
     expect(await tool(['undo', 'fitr'])).toMatchObject({ code: 1, wrote: [] })
   })
 
@@ -144,9 +156,19 @@ describe('the tool', () => {
     expect(late.out).toMatch(/لم يتغير بعد دقيقتين[\s\S]*undo fitr/)
   })
 
+  it('says the command’s error and not whose account it is: the runs on GitHub are read by anyone', () => {
+    // (wrangler 4.147 on a refused key: the error, then «whoami»)
+    const said = 'X [ERROR] A request to the Cloudflare API failed.\n  Authentication error [code: 10000]\n\nGetting User settings...\nYou are logged in with an Account API Token, associated with the account someone@example.com’s Account.\n'
+    expect(itsWords(said)).toBe('X [ERROR] A request to the Cloudflare API failed.\n  Authentication error [code: 10000]')
+    expect(itsWords('REFUSE: next is frozen (FREEZE_NEXT)\n')).toBe('REFUSE: next is frozen (FREEZE_NEXT)')
+  })
+
   it('reaches the two servers it names and no other, the frozen live one never', async () => {
     expect(SERVERS).toEqual({ next: 'https://i-muslim-next.alkhammashtalal.workers.dev', v11: 'https://i-muslim-v11.alkhammashtalal.workers.dev' })
     expect((await tool(['fitr', '2027-03-09', '--env', 'v11'])).wrote[0].env).toBe('v11')
+    // and it writes through the guard alone, which refuses next while it is frozen
+    const src = fs.readFileSync(path.resolve(import.meta.dirname, '../../scripts/announce.mjs'), 'utf8')
+    expect(src).toContain("spawnSync('bash', [path.join(ROOT, 'scripts/wr.sh'), 'secret', 'put', SECRET, '--env', env]")
     for (const bad of [['fitr', '2027-03-09', '--env', 'live'], ['fitr', '2027-03-09', '--env'], ['fitr', '2027-03-09', '--yes'], ['fitr'], [], ['undo'], ['fitr', '2027-03-09', 'x']]) expect(await tool(bad), bad.join(' ')).toMatchObject({ code: 2, wrote: [], reads: [] })
   })
 
@@ -179,10 +201,25 @@ describe('other countries whose own authority announced the same day (--zones, Q
     // shown alone, on any day, as if the Kingdom's were written
     expect(await tool([...ZONES, '--show'], { now: '2026-12-25T00:10' })).toMatchObject({ code: 0, wrote: [] })
   })
-  it('a zone Intl does not know, an offset, a clock of no place, Ramadan, an empty list and «undo» with countries: refused before the server is asked', async () => {
+  it('a country put by mistake is taken back alone, by either of its names, and what it will read is shown; the Kingdom’s stays, and the others', async () => {
+    const held = { ...KINGDOM, [FITR]: { date: '2027-03-09', zones: ['Asia/Kuwait', 'Asia/Dhaka', 'Asia/Kolkata', 'Asia/Calcutta'] } }
+    const r = await tool(['undo', 'fitr', '--zones', 'Asia/Dhaka,Asia/Calcutta'], { announced: held })
+    expect(r).toMatchObject({ code: 0, wrote: [{ env: 'next', value: { [RAMADAN]: '2027-02-08', [FITR]: { date: '2027-03-09', zones: ['Asia/Kuwait'] } } }] })
+    expect(r.out).toContain('IN Asia/Dhaka')
+    // the last of them: the Kingdom's alone, as it was written first
+    expect((await tool(['undo', 'fitr', '--zones', 'Asia/Kuwait'], { announced: r.wrote[0].value })).wrote[0].value).toEqual(KINGDOM)
+    // one that is not there, another date typed, nothing announced: nothing is written
+    expect(await tool(['undo', 'fitr', '--zones', 'Asia/Qatar'], { announced: held })).toMatchObject({ code: 1, wrote: [] })
+    expect(await tool(['undo', 'fitr', '--zones', 'Asia/Kuwait'], { announced: held, typed: '2027-03-10' })).toMatchObject({ code: 1, wrote: [] })
+    expect(await tool(['undo', 'fitr', '--zones', 'Asia/Kuwait'], { announced: {} })).toMatchObject({ code: 1, wrote: [] })
+    // and the way back printed after they were added is theirs, not the Kingdom's
+    expect((await tool(ZONES, { announced: KINGDOM })).out).toContain('undo fitr --zones Asia/Kuwait,Asia/Qatar')
+  })
+  it('a zone Intl does not know, an offset, a clock of no place, Ramadan and an empty list: refused before the server is asked', async () => {
     for (const z of ['Asia/Kuwaitt', 'Asia/Kuwait,+03:00', 'UTC', 'EST', 'Etc/GMT-3', 'asia/kuwait', 'Kuwait', 'Asia/KUWAIT']) expect(await tool(['fitr', '2027-03-09', '--zones', z], { announced: KINGDOM }), z).toMatchObject({ code: 1, wrote: [], reads: [] })
     expect(await tool(['ramadan', '2027-02-08', '--zones', 'Asia/Kuwait'], { now: '2027-02-06T19:00' })).toMatchObject({ code: 1, wrote: [], reads: [] })
-    for (const l of [['fitr', '2027-03-09', '--zones'], ['fitr', '2027-03-09', '--zones', ','], ['undo', 'fitr', '--zones', 'Asia/Kuwait']]) expect(await tool(l, { announced: KINGDOM }), l.join(' ')).toMatchObject({ code: 2, wrote: [], reads: [] })
+    expect(await tool(['undo', 'ramadan', '--zones', 'Asia/Kuwait'], { now: '2027-02-08T19:00', announced: KINGDOM })).toMatchObject({ code: 1, wrote: [], reads: [] })
+    for (const l of [['fitr', '2027-03-09', '--zones'], ['fitr', '2027-03-09', '--zones', ','], ['undo', 'fitr', '--zones']]) expect(await tool(l, { announced: KINGDOM }), l.join(' ')).toMatchObject({ code: 2, wrote: [], reads: [] })
   })
   it('the Kingdom’s command again keeps them; corrected to another day it is the Kingdom’s alone, and says so; «undo» takes all back', async () => {
     const held = { ...KINGDOM, [FITR]: { date: '2027-03-09', zones: ['Asia/Kuwait'] } }
@@ -199,6 +236,11 @@ describe('other countries whose own authority announced the same day (--zones, Q
     expect(r.out).not.toMatch(/تنبيه: الهند/)
     expect(leftOut(['Asia/Kuwait', 'Asia/Gaza'])).toEqual([{ name: expect.any(String), zones: ['Asia/Hebron'] }])
     expect([zoneText('Asia/Kuwait'), zoneText('Asia/Kolkata')]).toEqual(['Asia/Kuwait (الكويت)', 'Asia/Kolkata (الهند)'])
+  })
+  it('every place of the app’s list by the name a phone may answer with, which Intl gives here', () => {
+    const { tz } = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../../web/public/geo/cities.json'), 'utf8')) as { tz: string[] }
+    expect(tz.length).toBeGreaterThan(200)
+    expect(tz.filter((z) => !namesOf(z).includes(new Intl.DateTimeFormat('en', { timeZone: z }).resolvedOptions().timeZone))).toEqual([])
   })
   it('the tool and the server know the same zones', () => {
     for (const z of [...Intl.supportedValuesOf('timeZone'), 'Asia/Kolkata', 'Asia/Yangon', 'Europe/Kyiv', 'Asia/Kuwaitt', '+03:00', 'UTC', 'Etc/GMT-3', 'asia/kuwait', 'EST', '']) if (z !== 'Asia/Riyadh') expect([z, announcedZones([z]).length === 1]).toEqual([z, knownZone(z)])
@@ -342,6 +384,9 @@ describe('the way from a phone (.github/workflows/announce.yml)', () => {
 
   it('runs by hand alone, reads the code alone, and holds no key', () => {
     expect(yml).toMatch(/^on:\n {2}workflow_dispatch:\n/m)
+    // the button shows for a file on `main`, where there is no tool: the tool is taken from the branch the variable names
+    expect(yml).toContain('ref: "${{ vars.ANNOUNCE_REF || github.ref }}"')
+    expect(yml.indexOf('[ -f scripts/announce.mjs ]')).toBeGreaterThan(yml.indexOf('ANNOUNCE_REF ||'))
     expect(yml).not.toMatch(/^ {2}(push|pull_request|pull_request_target|schedule|issue_comment|repository_dispatch):/m)
     expect(yml).toMatch(/^permissions:\n {2}contents: read\n/m)
     // nothing typed is written into a command

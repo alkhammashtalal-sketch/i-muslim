@@ -6,6 +6,7 @@
 //   node scripts/announce.mjs <fitr|adha> <the Kingdom's day> --zones Asia/Kuwait,Asia/Qatar    other countries whose own
 //                    authority announced the same day, added to the Kingdom's announcement once that is written
 //   node scripts/announce.mjs undo <ramadan|fitr|adha>              takes the announcement back
+//   node scripts/announce.mjs undo <fitr|adha> --zones Asia/Dhaka   takes those countries alone back: the Kingdom's and the others stay
 //   --env v11        the test server in place of the app's (i-muslim-next)
 //   --confirm <date> the confirmation given beforehand (.github/workflows/announce.yml), in place of the question
 //
@@ -22,7 +23,7 @@ import { announcement, check, dateText, knownZone, leftOut, namesOf, WHICH, zone
 const ROOT = path.resolve(import.meta.dirname, '..')
 export const SERVERS = { next: 'https://i-muslim-next.alkhammashtalal.workers.dev', v11: 'https://i-muslim-v11.alkhammashtalal.workers.dev' }
 export const SECRET = 'HIJRI_ANNOUNCED'
-const USAGE = 'node scripts/announce.mjs <ramadan|fitr|adha> <YYYY-MM-DD> [--zones Asia/Kuwait,Asia/Qatar] [--show]، أو undo <ramadan|fitr|adha>'
+const USAGE = 'node scripts/announce.mjs <ramadan|fitr|adha> <YYYY-MM-DD> [--zones Asia/Kuwait,Asia/Qatar] [--show]، أو undo <ramadan|fitr|adha> [--zones Asia/Dhaka]'
 
 /** The arguments: the words, and the options with a value or without; null for an option it does not know. */
 export function args(list) {
@@ -49,6 +50,9 @@ export function changed(live, key, said) {
 }
 const dayOf = (said) => (typeof said === 'string' ? said : (said?.date ?? null))
 const zonesOf = (said) => (Array.isArray(said?.zones) ? said.zones : [])
+/** What the command said, without whose account it is: where a key is refused wrangler goes on to the account's name and its owner's
+ *  e-mail, and the runs of a public repository are read by anyone. */
+export const itsWords = (text) => text.split('Getting User settings')[0].trim()
 const same = (a, b) => JSON.stringify(changed(a, '', null)) === JSON.stringify(changed(b, '', null))
 
 /** The whole of it. `d`: the clock and what reaches outside (the live file, the app's words, the question, the writing),
@@ -59,8 +63,8 @@ export async function run(list, d) {
   const url = o && SERVERS[o.env]
   const undo = o?.words[0] === 'undo'
   const which = undo ? o.words[1] : o?.words[0]
-  if (!url || !WHICH[which] || o.words.length !== 2 || (o.zones && (undo || !o.zones.length))) return stop(USAGE, 2)
-  const date = undo ? null : o.words[1]
+  if (!url || !WHICH[which] || o.words.length !== 2 || (o.zones && !o.zones.length)) return stop(USAGE, 2)
+  let date = undo ? null : o.words[1]
   const { ar } = WHICH[which]
   if (o.zones && which === 'ramadan') return stop('البلدان للعيدين وحدهما: رمضان يُكتب شهرًا في تقويم المملكة.')
   const strange = (o.zones ?? []).filter((z) => !knownZone(z))
@@ -79,11 +83,18 @@ export async function run(list, d) {
   if (!before || typeof before !== 'object') return stop('الخادم الحي لا يعرف الإعلان بعد: يُنشر خادم 1.4.0 أولًا. لم أكتب شيئًا.')
   if (undo && !before[of.key]) return stop(`لا إعلان مكتوب لـ${ar}.`)
   const [held, others] = [dayOf(before[of.key]), zonesOf(before[of.key])]
+  // a country put by mistake is taken back alone: the day stays the one written
+  if (undo && o.zones) {
+    const absent = o.zones.filter((z) => !namesOf(z).some((n) => others.includes(n)))
+    if (absent.length) return stop(`ليس في المكتوب: ${absent.map(zoneText).join('، ')}. ${others.length ? `والمكتوب مع المملكة: ${others.map(zoneText).join('، ')}` : 'والمكتوب إعلان المملكة وحدها'}.`)
+    date = held
+  }
   // the countries are added to the Kingdom's announcement of the same day; shown alone, as if that were written
   if (o.zones && !held && !o.show) return stop(`إعلان المملكة لم يُكتب بعد. يُكتب أولًا: node scripts/announce.mjs ${which} ${date}`)
   if (o.zones && held && held !== date) return stop(`المكتوب على الخادم إعلان المملكة ليوم ${dateText(held)}، ولا تُضاف بلدان ليوم غيره. والمكتوب هنا ${dateText(date)}.`)
   // the same day again says nothing new of the countries; another day is the Kingdom's alone, and theirs were of the day before it
-  const zones = held === date ? [...new Set([...others, ...(o.zones ?? []).flatMap(namesOf)])].filter((z) => z !== 'Asia/Riyadh') : (o.zones ?? []).flatMap(namesOf).filter((z) => z !== 'Asia/Riyadh')
+  const typedZones = (o.zones ?? []).flatMap(namesOf).filter((z) => z !== 'Asia/Riyadh')
+  const zones = undo ? others.filter((z) => !typedZones.includes(z)) : [...new Set([...(held === date ? others : []), ...typedZones])]
   const after = changed(before, of.key, date && (zones.length ? { date, zones } : date))
   const want = date ?? held
   const places = (list) => (list.length ? `، ومعها ${list.map(zoneText).join('، ')}` : '')
@@ -102,12 +113,13 @@ export async function run(list, d) {
   if (o.show) return (d.print('\nعرض فقط: لم أكتب شيئًا.'), 0)
   if (same(before, after)) return (d.print('\nهذا هو المكتوب على الخادم، فلا شيء يُغيَّر.'), 0)
 
-  const typed = o.confirm ?? (await d.ask(`\nللتأكيد اكتب التاريخ ${undo ? 'الذي سيُزال' : 'مرة أخرى'}: `))
+  const typed = o.confirm ?? (await d.ask(`\nللتأكيد اكتب التاريخ ${date ? 'مرة أخرى' : 'الذي سيُزال'}: `))
   if (typed?.trim() !== want) return stop('التأكيد لا يطابق التاريخ، فلم أكتب شيئًا.')
   const w = await d.write(o.env, after)
   if (!w.ok) return stop(`لم يُكتب شيء. ما قاله الأمر:\n${w.text}`)
   d.print('\nكُتب. أقرأ الملف الحي…')
-  const back = `node scripts/announce.mjs undo ${which}${o.env === 'next' ? '' : ` --env ${o.env}`}`
+  // (after countries were added, the way back is theirs alone)
+  const back = `node scripts/announce.mjs undo ${which}${o.zones && !undo ? ` --zones ${o.zones.join(',')}` : ''}${o.env === 'next' ? '' : ` --env ${o.env}`}`
   for (let i = 0; i < 24; i++) {
     await d.wait(i ? 5_000 : 2_000)
     const f = await d.live(url).catch(() => null)
@@ -156,7 +168,7 @@ const real = {
   /** The value on the Worker, through the guard: it refuses next while FREEZE_NEXT exists. */
   write(env, value) {
     const r = spawnSync('bash', [path.join(ROOT, 'scripts/wr.sh'), 'secret', 'put', SECRET, '--env', env], { cwd: path.join(ROOT, 'worker'), input: JSON.stringify(value), encoding: 'utf8' })
-    return { ok: r.status === 0, text: `${r.stdout ?? ''}${r.stderr ?? ''}`.trim() }
+    return { ok: r.status === 0, text: [r.stderr, r.stdout].map((x) => itsWords(x ?? '')).filter(Boolean).join('\n') }
   },
 }
 
