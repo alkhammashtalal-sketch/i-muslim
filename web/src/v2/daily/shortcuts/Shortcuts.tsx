@@ -80,7 +80,7 @@ export function ShortcutsSlot({ at }: { at: ShortcutPlace }) {
 }
 
 function Shortcuts({ look, at }: { look: 'emoji' | 'line'; at: ShortcutPlace }) {
-  const { lang } = useI18n()
+  const { lang, packGen } = useI18n()
   const s = SHORTCUTS[lang]
   const [all] = useState(available)
   const [order, setOrder] = useState(() => loadOrder(all))
@@ -120,7 +120,8 @@ function Shortcuts({ look, at }: { look: 'emoji' | 'line'; at: ShortcutPlace }) 
   }, [])
   const gridRef = useRef<HTMLDivElement>(null)
   const names = shown.join()
-  useLayoutEffect(() => (gridRef.current ? fitNames(gridRef.current) : undefined), [lang, arranging, firstRow, names])
+  // (packGen: a language whose words come after the first screen, App.tsx)
+  useLayoutEffect(() => (gridRef.current ? fitNames(gridRef.current) : undefined), [lang, packGen, arranging, firstRow, names])
   const doneRef = useRef<HTMLButtonElement>(null)
   useEffect(() => {
     const go = () => {

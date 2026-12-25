@@ -32,6 +32,8 @@ const TIMES = ['morning', 'evening', 'night'] as const
 const words = (...w: string[]) =>
   [...new Set(w.map((x) => x.trim()).flatMap((x) => [x, foldArabic(x), ...(/^[اأإآٱ]ل/.test(x) ? [`ال${foldArabic(x)}`] : [])]))].filter(Boolean)
 const link = (path: string) => `imuslim://${path}`
+/** A name without the marks of where its words may be divided on the home's circles (U+00AD, U+200B): typed whole, it is found. */
+const whole = (s: string) => s.replace(/[\u00AD\u200B]/g, '')
 
 /** The app's pages, by the names their own buttons and heads carry. */
 export function pageItems(lang: Lang): TitleItem[] {
@@ -47,7 +49,7 @@ export function pageItems(lang: Lang): TitleItem[] {
   ]
   return pages.map(([url, name]) => ({
     url,
-    title: name(lang),
+    title: whole(name(lang)),
     // «أذكار الصباح», «أذكار المساء», «أذكار الليل» find the adhkar's page, which opens on the list of the time
     keywords: words(name('ar'), name('en'), ...(url === link('today/adhkar') ? TIMES.flatMap((k) => (['ar', 'en', lang] as Lang[]).map((l) => `${MAWAQIF[l].title} ${VIRTUE_TEXT[l].timeName[k]}`)) : [])),
   }))
@@ -58,7 +60,7 @@ export function adhkarItems(lang: Lang): TitleItem[] {
   const situations = (localizeData('data/mawaqif.json', mawaqifData) as unknown as { situations: { id: string; name: Record<Lang, string> }[] }).situations
   const item = (url: string, name: (l: Lang) => string): TitleItem => ({
     url,
-    title: `${MAWAQIF[lang].title}${DOT}${name(lang)}`,
+    title: whole(`${MAWAQIF[lang].title}${DOT}${name(lang)}`),
     keywords: words(`${MAWAQIF.ar.title} ${name('ar')}`, `${name('en')} ${MAWAQIF.en.title}`),
   })
   return situations.map((s) => item(link(`mawaqif/${s.id}`), (l) => s.name[l]))

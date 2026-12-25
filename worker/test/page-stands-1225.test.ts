@@ -154,6 +154,16 @@ describe('the app’s last stand', () => {
     expect(asked).toHaveLength(3)
   })
 
+  it('a line that answers nothing at all: the card stands after two seconds, not an empty page', async () => {
+    vi.stubGlobal('fetch', () => new Promise(() => undefined))
+    const p = await mount(await lost(), 'en')
+    await p.draw()
+    expect(p.wrote()).toEqual([])
+    const { act } = await import('../../web/node_modules/react')
+    await act(() => new Promise<void>((r) => setTimeout(r, 2100)))
+    expect(p.wrote()).toContain(STRINGS.en.errConnection)
+  })
+
   it('any way to another page opens that one: Back, a changed address, a notification’s press', async () => {
     for (const way of ['popstate', 'hashchange', EVENT]) {
       let bad = true

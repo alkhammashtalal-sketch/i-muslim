@@ -14,7 +14,7 @@ class Target {
 }
 const node = (nodeType: number, nodeName: string) => Object.assign(new Target(), { nodeType, nodeName, tagName: nodeName, namespaceURI: 'http://www.w3.org/1999/xhtml', textContent: '' })
 const HEAD = 200 // the sura's head over its first ayah
-const AYAH = 150 // three lines of fifty
+let AYAH = 150 // three lines of fifty
 const VIEW = 800
 class Column extends Target {
   dataset: Record<string, string> = {}
@@ -47,10 +47,17 @@ class Column extends Target {
   }
 }
 const col = new Column()
+/** Those told when the text takes another size. */
+const sized = new Set<(e: unknown[]) => void>()
+class Sizes {
+  constructor(readonly f: (e: unknown[]) => void) {}
+  observe() { sized.add(this.f), this.f([{ contentRect: { width: win.innerWidth } }]) }
+  disconnect() { sized.delete(this.f) }
+}
 const doc = Object.assign(node(9, '#document'), { documentElement: Object.assign(node(1, 'HTML'), { style: { setProperty: () => undefined, removeProperty: () => undefined }, dataset: {}, dir: 'rtl' }), body: node(1, 'BODY'), activeElement: null, visibilityState: 'visible', querySelector: () => null, getElementById: (id: string) => (id === 'main' ? col : (col.ayah(Number(/^a-(\d+)$/.exec(id)?.[1])) as unknown)) })
 const at = { href: '', pathname: '/', search: '', hash: '', origin: 'https://example.invalid' }
 const go = (_: unknown, __: string, url: string) => void Object.assign(at, { pathname: url.split('?')[0] })
-const win = Object.assign(new Target(), { document: doc, HTMLIFrameElement: class {}, matchMedia: () => ({ matches: true, addEventListener: () => undefined, removeEventListener: () => undefined }) })
+const win = Object.assign(new Target(), { innerWidth: 390, document: doc, HTMLIFrameElement: class {}, matchMedia: () => ({ matches: true, addEventListener: () => undefined, removeEventListener: () => undefined }) })
 const store = new Map<string, string>()
 const mem = { getItem: (k: string) => store.get(k) ?? null, setItem: (k: string, v: string) => void store.set(k, String(v)), removeItem: (k: string) => void store.delete(k), clear: () => store.clear(), key: (i: number) => [...store.keys()][i] ?? null, get length() { return store.size } }
 vi.useFakeTimers({ toFake: ['setTimeout', 'clearTimeout', 'Date'] })
@@ -58,7 +65,7 @@ vi.useFakeTimers({ toFake: ['setTimeout', 'clearTimeout', 'Date'] })
 const turns: (() => void)[] = []
 const clock = { at: 0, slow: 0 }
 for (const [k, v] of Object.entries({
-  window: Object.assign(win, { setTimeout: (f: () => void, ms: number) => setTimeout(f, ms), clearTimeout: (t: never) => clearTimeout(t) }),
+  ResizeObserver: Sizes, window: Object.assign(win, { setTimeout: (f: () => void, ms: number) => setTimeout(f, ms), clearTimeout: (t: never) => clearTimeout(t) }),
   document: doc, location: at, history: { pushState: go, replaceState: go, state: null }, navigator: { onLine: true, language: 'ar', userAgent: '' }, localStorage: mem, sessionStorage: mem,
   getComputedStyle: () => ({ scrollPaddingTop: '75px' }), requestAnimationFrame: (f: () => void) => setTimeout(f, 16), cancelAnimationFrame: (t: never) => clearTimeout(t), setImmediate: (f: () => void) => turns.push(f), performance: { now: () => Date.now() + clock.at }, fetch: async () => ({ ok: false, status: 404 }), __ASK_MOCK__: false, IS_REACT_ACT_ENVIRONMENT: true,
 })) vi.stubGlobal(k, v)
@@ -135,6 +142,8 @@ beforeEach(async () => {
   store.clear()
   at.pathname = '/quran'
   seen.wait = 0
+  win.innerWidth = 390
+  AYAH = 150
   col.draw(0)
   before = [col.heard(), win.heard()]
   root = createRoot(Object.assign(node(1, 'DIV'), { ownerDocument: doc }) as never) as never
@@ -169,6 +178,36 @@ describe('where a sura opens', () => {
     expect(at.pathname).toBe('/quran/2')
     await to(`/quran/${sura}`)
     expect([top(), live()]).toEqual([want, want])
+  })
+})
+
+describe('a phone turned while a sura is read (Android; an iPad)', () => {
+  /** The text wider, its ayat of `ayah` px. In the HTML standard's order: «resize», where the app measures its page
+   *  (components/bleed.ts), so that the browser takes the column back to what it now has; that scroll; a frame; and only then
+   *  the text's new size. */
+  const turn = async (width: number, ayah: number) => {
+    await act(async () => {
+      win.innerWidth = width
+      AYAH = ayah
+      const was = col.at
+      win.dispatchEvent({ type: 'resize' })
+      col.scrollTop = was
+      clearTimeout(col.tell)
+      if (col.at !== was) col.dispatchEvent({ type: 'scroll' })
+      await vi.advanceTimersByTimeAsync(16)
+      for (const f of [...sized]) f([{ contentRect: { width } }])
+    })
+    await wait(100)
+  }
+  it.each([40, 140, 200, 250])('ayah %i of al-Baqara stays at the top, there and back, and is the place kept', async (n) => {
+    await to('/quran/2')
+    await read(n)
+    await turn(844, 75)
+    expect([top(), live()]).toEqual([n, n])
+    await turn(390, 150)
+    expect([top(), live()]).toEqual([n, n])
+    await wait(1300)
+    expect(lastPlace(2)).toBe(n)
   })
 })
 

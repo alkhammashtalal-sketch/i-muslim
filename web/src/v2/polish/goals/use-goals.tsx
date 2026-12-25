@@ -196,7 +196,8 @@ export function useGoalsPage() {
             onClose={() => setRemindFor(null)}
             onChange={(g) => update(goals.map((x) => (x.id === g.id ? g : x)))}
           />
-          {goals.some((g) => g.adhkar && g.reminder) && <GoalConflict goals={goals} onChange={(g) => update(goals.map((x) => (x.id === g.id ? g : x)), true)} />}
+          {/* waited for by itself: it comes with the first such reminder, while the sheet above it is open (Goals.tsx) */}
+          <Suspense fallback={null}>{goals.some((g) => g.adhkar && g.reminder) && <GoalConflict goals={goals} onChange={(g) => update(goals.map((x) => (x.id === g.id ? g : x)), true)} />}</Suspense>
         </Suspense>
       )}
 
