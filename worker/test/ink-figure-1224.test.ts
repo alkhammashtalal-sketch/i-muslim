@@ -189,6 +189,24 @@ describe('the scene', () => {
   })
 })
 
+describe('the wudu’s painted court in the current look', () => {
+  it('is seen from the first frame, with reduced motion perhaps the only one: the canvas over it is cleared to nothing, where three.js begins with opaque black', async () => {
+    const canvas = stage()
+    const { createCompanion } = await import('../../web/src/lessons/wudu/companion.js')
+    const c = canvas(), gl = c.getContext('webgl2') as unknown as Record<string, unknown>
+    let colour = [0, 0, 0, 0], buffer: unknown = null
+    const cleared: number[] = []
+    gl.clearColor = (...x: number[]) => void (colour = x)
+    gl.bindFramebuffer = (_: number, b: unknown) => void (buffer = b)
+    gl.clear = () => void (buffer || cleared.push(colour[3]))
+    const w = createCompanion(c, { still: true, rug: false, quality: true, stage: 'painted' })
+    w.setPose('ready', { instant: true })
+    w.renderNow()
+    expect(cleared.length).toBeGreaterThan(0)
+    expect(cleared.every((alpha) => alpha === 0), cleared.join()).toBe(true)
+  })
+})
+
 describe('the wiping of the head (al-Ma’ida 6, hadith 3444), in both looks', () => {
   type Hand = { palmC: THREE.Vector3; d: THREE.Vector3; fingers: THREE.Vector3[][]; thumb: THREE.Vector3[] }
   type Hair = { x: number; y: number; front: number; back: number; nape: number }
