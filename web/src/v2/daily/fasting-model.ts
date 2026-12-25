@@ -21,7 +21,7 @@
 import data from '../../../../data/fasting-days.json'
 import type { Ymd } from '../../daily/prayer'
 import { addDays } from '../../native/add-days'
-import { civilOf, dayWord, NO_EIDS, type DayWord, type Eids } from '../../occasions/eid-rule'
+import { civilOf, dayWord, forbidden, NO_EIDS, type DayWord, type Eids } from '../../occasions/eid-rule'
 import { eventsOf, FASTING, neverMarked } from './calendar-model'
 
 export type HDay = { day: number; month: number }
@@ -95,10 +95,13 @@ export function fastDay(at: (k: number) => Of | null, weekday: number): FastDay 
   // Friday hint.
   if (!d || !w || weekday !== 5 || d.kind === 'not' || w.h.month === 9 || w.noFast || w.unsure || neverMarked(w.h)) return d
   if (d.kind === 'recommended') {
-    // Fasted with Thursday or Saturday of the same season: no flag.
+    // Fasted with Thursday or Saturday of the same season: no flag. Nor beside one left without a mark only because it may yet
+    // be a day of Tashreeq or an Eid (the fourteenth of Dhul-Hijjah before its word): the Friday is fasted for its own season,
+    // and «recommended» with «disliked alone» on one day would tell the reader two things.
+    const left = (k: number) => ((x) => !!x && x.noFast && !forbidden(x.h))(wordOf(at(k)))
     const thu = base((k) => at(k - 1), 4)
     const sat = base((k) => at(k + 1), 6)
-    if (seasonal(thu) || seasonal(sat)) return d
+    if (seasonal(thu) || seasonal(sat) || left(-1) || left(1)) return d
     return { ...d, reasons: [...d.reasons, 'friday'] }
   }
   return { kind: 'single', reasons: ['friday'], sighting: false }

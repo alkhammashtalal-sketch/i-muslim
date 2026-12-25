@@ -13,7 +13,7 @@ import { capital, nameOf, statusOf, tomorrowLine } from '../../web/src/v2/daily/
 import { fastDay, fastDayLocal, fastDayYmd, hadithsOf, type FastDay } from '../../web/src/v2/daily/fasting-model'
 import { FAST } from '../../web/src/v2/daily/strings-fasting'
 import { SUHOOR_TEXT } from '../../web/src/native/suhoor-strings'
-import { NO_EIDS } from '../../web/src/occasions/eid-rule'
+import { eidsOf, NO_EIDS } from '../../web/src/occasions/eid-rule'
 import { hadithLinesOf } from './hadith-data'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
@@ -154,6 +154,14 @@ describe('the year 1448, day by day', () => {
     const plain = Y.filter((r) => r.wd === 5 && ![1, 8, 9, 10, 12].includes(r.h.month) && ![13, 14, 15].includes(r.h.day) && !(r.h.month === 3 && r.h.day === 12) && !(r.h.month === 7 && r.h.day === 27))
     expect(plain.length).toBeGreaterThan(20)
     for (const r of plain) expect(r.f, r.iso).toEqual({ kind: 'single', reasons: ['friday'], sighting: false })
+  })
+  it('nor is one disliked alone beside a day left without a mark for the announcement alone: the fifteenth of Dhul-Hijjah, before its word and after', () => {
+    // Friday 21 May 2027 is a white day; Thursday the fourteenth may still be Tashreeq while nobody has read the month's word
+    const fri = { y: 2027, m: 5, d: 21 }
+    const of = (at: number | null) => fastDayYmd(fri, 0, eidsOf({ offset: 0, occasions: {}, at }, ['Asia/Riyadh', 'Asia/Riyadh']), { y: 2027, m: 5, d: 12 })
+    for (const at of [null, Date.UTC(2027, 4, 11)]) expect(of(at), `${at}`).toEqual({ kind: 'recommended', reasons: ['white_days'], sighting: false })
+    // and a Friday alone, of no season, is still said to be disliked alone
+    expect(fastDayYmd({ y: 2027, m: 5, d: 28 }, 0, eidsOf({ offset: 0, occasions: {}, at: null }, ['Asia/Riyadh', 'Asia/Riyadh']), { y: 2027, m: 5, d: 12 })).toMatchObject({ kind: 'single', reasons: ['friday'] })
   })
 
   it('Saturday is never marked for being Saturday', () => {
