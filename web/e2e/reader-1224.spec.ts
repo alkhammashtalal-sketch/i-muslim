@@ -3,6 +3,7 @@ import path from 'node:path'
 import { expect, test, webkit, type CDPSession, type Page } from '@playwright/test'
 import { fakeRecitation } from './helpers/fake-recitation'
 import { inkCentred } from './helpers/ink'
+import { fontsHere, installPrints, routeCdn, routeSync } from './helpers/packages'
 import { chooseMode, closeSheet, openOptions, openRow } from './helpers/reader-options'
 import { HAVE_ROWS, suraOut, workerRoutes } from './helpers/worker-data'
 import WORDS from '../src/i18n/ar'
@@ -989,6 +990,21 @@ test.describe('from one sura to another, and away (the independent review of 25 
     await page.waitForTimeout(800)
     expect(Math.abs((await firstUnder(page))!.aya - was)).toBeLessThanOrEqual(1)
   })
+  // past the middle the wider text ends before the place the page stood at, and the browser takes the page back to its new end
+  test('the phone turned late in a long sura: the same ayah there too, and it is the place kept', async ({ page }) => {
+    await open(page, '/quran/2', { size: [390, 844] })
+    await readOn(page, await page.locator('#main').evaluate((el) => (el.scrollHeight - el.clientHeight) * 0.86))
+    const was = (await firstUnder(page))!.aya
+    expect(was, 'late in the sura').toBeGreaterThan(200)
+    for (const size of [{ width: 844, height: 390 }, { width: 390, height: 844 }]) {
+      await page.setViewportSize(size)
+      await page.waitForTimeout(800)
+      expect(Math.abs((await firstUnder(page))!.aya - was), `${size.width} wide`).toBeLessThanOrEqual(1)
+    }
+    await page.waitForTimeout(1500)
+    await go(page, '/quran/2?lang=ar')
+    expect(Math.abs((await firstUnder(page))!.aya - was), 'opened again').toBeLessThanOrEqual(1)
+  })
 })
 
 test.describe('in WebKit, the iPhone’s engine', () => {
@@ -1030,6 +1046,36 @@ test.describe('in WebKit, the iPhone’s engine', () => {
   })
   inWebKit('every line of the page begins at its margin, those with an ayah’s end in them too; so does each of another riwaya', linesAtTheMargin)
   inWebKit('the focus after the ayah’s panel is closed: on the ayah it was opened from', focusComesBack)
+  // (the number in the sura's text is a button, which a press does not focus here; an ayah's end in a print's page is a span)
+  inWebKit('an ayah’s end pressed in a mushaf’s page: no ring round it once its panel is closed; opened by a key, its ring is back', async (page) => {
+    test.skip(!fontsHere, 'needs the page fonts and the Complex’s words, outside git')
+    await open(page, '/quran/2')
+    await routeCdn(page)
+    await routeSync(page, 'off')
+    expect((await installPrints(page, ['v4'])).map((v) => v.status)).toEqual(['ready'])
+    await page.evaluate(() => localStorage.setItem('imuslim.reader.v1', JSON.stringify({ edition: 'v4', mode: 'mushaf' })))
+    await page.goto('/quran/page/50?lang=ar')
+    const end = page.locator('section.mp[data-page="50"] .mw-end').first()
+    const sheet = page.locator('dialog.sheet[open]')
+    const ring = () => end.evaluate((e) => getComputedStyle(e).outlineStyle)
+    for (const by of ['×', 'Escape'] as const) {
+      await end.click({ timeout: 30_000 })
+      await expect(sheet).toBeVisible()
+      if (by === '×') await sheet.locator('.sheet-head .icon-btn').click()
+      else await page.keyboard.press('Escape')
+      await expect(sheet).toHaveCount(0)
+      await expect(end).toBeFocused()
+      expect(await ring(), by).toBe('none')
+    }
+    await page.evaluate(() => (document.activeElement as HTMLElement).blur())
+    await page.keyboard.press('Tab')
+    await end.focus()
+    await page.keyboard.press('Enter')
+    await expect(sheet).toBeVisible()
+    await page.keyboard.press('Escape')
+    await expect(sheet).toHaveCount(0)
+    expect(await ring(), 'a key’s').toBe('solid')
+  })
   inWebKit('a line that opens with «۞» begins at its margin too, on the page coloured by the tajweed', async (page) => {
     // the colours' file is made outside git: one letter of each ayah coloured here, and never the first of its line
     const a = Object.fromEntries(Array.from({ length: 286 }, (_, i) => [i + 1, [[1, 1, 2, 0]]]))

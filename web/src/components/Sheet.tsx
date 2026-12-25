@@ -8,18 +8,37 @@ type Props = { open: boolean; onClose: () => void; title: string; /** A small li
 /** Stops a React event at the sheet: React passes a portal's and a dialog's events up its own tree, not the page's. */
 export const stopUp = (e: SyntheticEvent) => e.stopPropagation()
 
+/** What a sheet is opened from, where it has the focus with no ring: a finger's press, not a key's. */
+function pressed(): HTMLElement | null {
+  const el = document.activeElement as HTMLElement | null
+  try {
+    return el && (el.style.outlineStyle === 'none' || !el.matches(':focus-visible')) ? el : null
+  } catch {
+    return null // (an engine without `:focus-visible` draws no ring)
+  }
+}
+/** The browser gives it the focus back as the sheet closes, and WebKit then rings it as if a key had: on the iPhone a ring stayed round
+ *  the ayah's end pressed in a page of the mushaf. It has none until the focus leaves it. */
+function unringed(el: HTMLElement | null) {
+  if (!el || document.activeElement !== el) return
+  el.style.outlineStyle = 'none'
+  el.addEventListener('blur', () => (el.style.outlineStyle = ''), { once: true })
+}
+
 export function Sheet({ open, onClose, title, sub, children }: Props) {
   const ref = useRef<HTMLDialogElement>(null)
   const titleId = useId()
   const { t } = useI18n()
 
   const openRef = useRef(open)
+  const from = useRef<HTMLElement | null>(null)
 
   const show = () => {
     openRef.current = open
     const d = ref.current
     if (!d) return
     if (open && !d.open) {
+      from.current = pressed()
       d.showModal()
       // The sheet itself takes the focus, not its first button (0058 §2): WebKit draws a focus-visible ring around a
       // button focused on opening, even after a tap. The modal dialog keeps the focus inside it, and Tab reaches «×»,
@@ -27,6 +46,7 @@ export function Sheet({ open, onClose, title, sub, children }: Props) {
       d.focus({ preventScroll: true })
     }
     if (!open && d.open) d.close()
+    if (!open) unringed(from.current)
   }
   useEffect(show, [open]) // eslint-disable-line react-hooks/exhaustive-deps
   // One that leaves the page with its owner while it is open (the ayah's panel) is closed first: the browser gives the
@@ -41,6 +61,7 @@ export function Sheet({ open, onClose, title, sub, children }: Props) {
       undone.current = true
       openRef.current = false
       if (d?.open) d.close()
+      unringed(from.current)
     }
   }, []) // eslint-disable-line react-hooks/exhaustive-deps
 

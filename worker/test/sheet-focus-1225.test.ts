@@ -9,8 +9,11 @@ let told: (() => void)[] = []
 class El {
   nodeType = 1
   namespaceURI = 'http://www.w3.org/1999/xhtml'
-  style = { setProperty: () => undefined }
+  style: Record<string, unknown> = { setProperty: () => undefined, outlineStyle: '' }
   open = false
+  /** Whether the browser would ring it now: a key's focus, and in WebKit any that a script or a closing dialog gives. */
+  ring = false
+  onblurred: (() => void)[] = []
   was: El | null = null
   parentNode: El | null = null
   kids: El[] = []
@@ -18,7 +21,11 @@ class El {
   constructor(readonly nodeName: string) {}
   get tagName() { return this.nodeName }
   get ownerDocument() { return doc }
-  addEventListener(type: string, fn: (e: unknown) => void) { if (type === 'close') this.onclosed.push(fn) }
+  addEventListener(type: string, fn: (e: unknown) => void) {
+    if (type === 'close') this.onclosed.push(fn)
+    if (type === 'blur') this.onblurred.push(fn as () => void)
+  }
+  matches(sel: string) { if (sel !== ':focus-visible') throw new Error(sel); return this.ring }
   removeEventListener() {}
   setAttribute() {}
   removeAttribute() {}
@@ -32,11 +39,12 @@ class El {
     return c
   }
   contains(x: El | null) { for (let p = x; p; p = p.parentNode) if (p === this) return true; return false }
-  focus() { doc.activeElement = this }
-  showModal() { this.open = true; this.was = doc.activeElement }
+  focus() { doc.activeElement?.leave(); doc.activeElement = this }
+  leave() { for (const fn of this.onblurred.splice(0)) fn() }
+  showModal() { this.open = true; this.was = doc.activeElement; this.was?.leave() }
   close() {
     this.open = false
-    if (this.was && body.contains(this.was)) doc.activeElement = this.was
+    if (this.was && body.contains(this.was)) (doc.activeElement = this.was).ring = true
     told.push(() => this.onclosed.forEach((fn) => fn({ type: 'close', target: this })))
   }
 }
@@ -113,4 +121,26 @@ it('a sheet open in a page that waits for a late part of it is open again when t
   await later()
   expect(closed).toHaveBeenCalledTimes(1)
   await act(async () => root.render(null))
+})
+
+// WebKit rings whatever a closing dialog gives the focus back to, after a finger as after a key (run in Playwright's WebKit, 25
+// December 2026): the ayah's end in a mushaf's page is a span, which a press focuses there.
+it('what a finger opened the sheet from has no ring when it closes, until the focus leaves it; what a key opened it from has its own', async () => {
+  const end = body.appendChild(new El('SPAN'))
+  const root = createRoot(body.appendChild(new El('DIV')) as never)
+  const draw = (open: boolean | null) => act(async () => root.render(open === null ? null : h(StrictMode, null, h(Sheet, { open, onClose: () => undefined, title: 'آية ٢', children: null }))))
+  for (const by of ['finger', 'key'] as const)
+    for (const gone of [false, null]) {
+      // closed where it stands, or taken off the page with its owner
+      end.focus()
+      end.ring = by === 'key'
+      await draw(true)
+      expect(doc.activeElement?.nodeName).toBe('DIALOG')
+      await draw(gone)
+      expect(doc.activeElement, by).toBe(end)
+      expect(end.style.outlineStyle, `${by} ${gone}`).toBe(by === 'finger' ? 'none' : '')
+      body.focus()
+      expect(end.style.outlineStyle).toBe('')
+      await draw(null)
+    }
 })
