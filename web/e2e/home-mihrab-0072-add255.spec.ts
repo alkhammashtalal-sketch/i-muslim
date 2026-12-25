@@ -56,7 +56,7 @@ async function open(page: Page, o: { lang?: string; at?: string; place?: boolean
 async function shotKaaba(page: Page, name: string) {
   if (!SHOTS) return
   const m = (await page.getByTestId('mihrab-kaaba').boundingBox())!
-  // (its words are not drawn where a day's line takes their place: mihrab.css .mh-page[data-line] .mh-qlabel.is-off)
+  // (its words are not drawn on a day whose home has a line of its own: mihrab.css .mh-page[data-line] .mh-qlabel.is-off)
   const l = (await page.getByTestId('mihrab-kaaba-label').boundingBox()) ?? m
   const x = Math.max(0, m.x + m.width / 2 - 100)
   await page.screenshot({ path: path.join(SHOTS, name), clip: { x, y: m.y - 4, width: 200, height: l.y + l.height + 8 - (m.y - 4) } })
