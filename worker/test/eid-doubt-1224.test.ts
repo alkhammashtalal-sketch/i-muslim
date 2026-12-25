@@ -748,7 +748,8 @@ describe('the scenarios of the recheck, 1449 and the other zones', () => {
       const s = p.says()
       seen.push([s.date, s.line, s.occasions.filter((k) => k.startsWith('eid')).join()])
     }
-    expect(seen).toEqual([['٢٩ رمضان', 'white_days 13', ''], ['٢٩ رمضان', 'eid_fitr 1', ''], ['١ شوال', 'eid_fitr 0', 'eidFitr'], ['١ شوال', 'eid_fitr 0', ''], ['٢ شوال', 'white_days 11', '']])
+    // (the day a thirtieth or the Eid may follow counts to nothing: «الأيام البيض بعد ١٣ يومًا» would say that Shawwal begins tomorrow)
+    expect(seen).toEqual([['٢٩ رمضان', 'announcement', ''], ['٢٩ رمضان', 'eid_fitr 1', ''], ['١ شوال', 'eid_fitr 0', 'eidFitr'], ['١ شوال', 'eid_fitr 0', ''], ['٢ شوال', 'white_days 11', '']])
     p = await phone()
     net.file = file({ fitr: '2028-02-27' })
     at('2028-02-26', '12:00')
