@@ -7,6 +7,8 @@ import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { READING } from '../../web/src/v2/reading/strings'
 import { RECITATION } from '../../web/src/quran/recitation-strings'
+// @ts-expect-error a plain module of the scripts, with no types
+import { ARABIC_LETTERS, cleanName, isName, sameArabicName } from '../../scripts/ingest/reciter-name-rule.mjs'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const read = (p: string) => fs.readFileSync(path.join(ROOT, p), 'utf8')
@@ -123,6 +125,33 @@ describe('names in the reader’s language', () => {
     // al-Shuraim and al-Minshawi in every list mp3quran has
     for (const l of ['fr', 'ru', 'de', 'es', 'tr', 'zh', 'th', 'ur', 'bn', 'bs', 'fa', 'ml', 'tl', 'id', 'pt', 'ha', 'sw'])
       for (const id of [SHURAIM, MINSHAWI]) expect(names[l][String(id)], `${l}:${id}`).toBeTruthy()
+  })
+  // 25 December 2026: mp3quran's lists hold search words in a name's place, slips of the keys, and in Urdu and Persian
+  // names put into the language by their meaning (scripts/ingest/reciter-name-rule.mjs).
+  it('every one of them a name, in every language: no search words, no digit, no stray sign', () => {
+    const bad: string[] = []
+    for (const [l, m] of Object.entries(names)) for (const [id, n] of Object.entries(m)) if (!isName(n) || cleanName(n) !== n) bad.push(`${l}:${id} «${n}»`)
+    expect(bad).toEqual([])
+    for (const n of ['Coran,Audio,Library,MP3,Coran,Omar,Al,Darweez', 'قرآن,کریم,آڈیو,لائبریری,MP3,قرآن,عبدالرشید,صوفی', 'Mustafa Ra1d al-Azzawi', 'Yusuf asy syuwai;iy', ''])
+      expect(isName(n), n).toBe(false)
+    for (const n of ["Akram al 'alaaqmiy", 'Nâssir Al Usfûr', '艾哈迈德·阿米尔', 'محمد عثمان‌خان', 'ഹയ്സം ദഖീന്\u200d', 'Аhmed b. Ali El-Dzemi']) expect(isName(n), n).toBe(true)
+  })
+  it('Urdu and Persian: the reciter’s own name, never what its words mean, nor another’s', () => {
+    const all = [...config.reciters, ...more.reciters]
+    for (const l of ARABIC_LETTERS) for (const r of all) expect(sameArabicName(names[l][String(r.read)], r.name.ar), `${l}:${r.read} «${names[l][String(r.read)]}», ${r.name.ar}`).toBe(true)
+    // What the lists of November 2026 hold, and one written as Urdu writes it
+    for (const [n, ar] of [['رات کو بندر', 'بندر بليله'], ['بندر در شب', 'بندر بليله'], ['احسان کی نعمت', 'نعمة الحسان'], ['عبداللہ گھائل', 'عبدالله غيلان'], ['عبد اللہ بن عون', 'عبدالإله بن عون'], ['عبدالعزیرزہرانى', 'عبدالعزيز الزهراني']])
+      expect(sameArabicName(n, ar), n).toBe(false)
+    for (const [n, ar] of [['عماد زہیر حافظ', 'عماد زهير حافظ'], ['عبد الباسط عبدالصمد', 'عبدالباسط عبدالصمد'], ['ناصرقطامی', 'ناصر القطامي'], ['هانی بن عبدالرحمن الرفاعی', 'هاني الرفاعي']])
+      expect(sameArabicName(n, ar), n).toBe(true)
+  })
+  it('one name for one reciter: no two of them called the same in any language', () => {
+    const who = new Map([...config.reciters, ...more.reciters].map((r) => [String(r.read), r.name.ar.trim()]))
+    for (const [l, m] of Object.entries(names)) {
+      const by = new Map<string, Set<string>>()
+      for (const [id, n] of Object.entries(m)) by.set(n, (by.get(n) ?? new Set()).add(who.get(id)!))
+      expect([...by].filter(([, s]) => s.size > 1).map(([n, s]) => `${l} «${n}»: ${[...s].join(' / ')}`)).toEqual([])
+    }
   })
 })
 
