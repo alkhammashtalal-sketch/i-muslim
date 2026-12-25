@@ -2,6 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import registry from '../../data/sources.json' with { type: 'json' }
+import FLAGS from '../release-flags.json' with { type: 'json' }
 import kaaba from './fixtures/answer-kaaba.json' with { type: 'json' }
 import { noTip } from './helpers/no-tip'
 import { TODAY } from '../src/v2/daily/strings-today'
@@ -82,8 +83,11 @@ async function compare(page: Page, board: string, ours: string) {
 // The sources of the search by root's data the server here was built with: what vite.config.ts reads for __ROOTS_DATA__.
 const ROOTS_FILE = path.resolve(import.meta.dirname, '../public/roots/roots.json')
 const ROOTS_FROM: string[] = fs.existsSync(ROOTS_FILE) ? ((JSON.parse(fs.readFileSync(ROOTS_FILE, 'utf8')) as { sources?: string[] }).sources ?? []) : []
+// The new calendar's library is credited where that calendar is (VITE_POLISH_CALENDAR; feb970481, B16): the switch of the
+// set the server here was started with (web/release-flags.json: off in the store's).
+const CALENDAR = FLAGS[process.env.RELEASE_FLAGS === 'premium' ? 'premium' : 'store'].VITE_POLISH_CALENDAR === 'on'
 const shownHere = (flag?: string) =>
-  flag === 'roots' ? ROOTS_FROM.includes('qul') : flag === 'roots-qac' ? ROOTS_FROM.includes('qac-0.4') : flag !== 'qf'
+  flag === 'calendar' ? CALENDAR : flag === 'roots' ? ROOTS_FROM.includes('qul') : flag === 'roots-qac' ? ROOTS_FROM.includes('qac-0.4') : flag !== 'qf'
 
 test.describe('the page', () => {
   test('ar, day: every registry source in its group, counts from the data, the last check from the Worker, the du\'a', async ({ page }) => {
