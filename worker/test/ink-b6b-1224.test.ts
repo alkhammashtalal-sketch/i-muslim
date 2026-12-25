@@ -426,6 +426,21 @@ describe('4. the style sheets', () => {
   })
 })
 
+describe('4b. seen in the pictures', () => {
+  it('a fold points down when closed and up when open, from left to right as from right to left', () => {
+    const css = read('web/src/theme/ramadan/ramadan-ink.css')
+    // named under the page's own class, over the daily screens' mirrored chevron ([dir='ltr'] .dt-chev, today.css)
+    expect(css).toMatch(/\.ri-fatwa \.rm-fatwa-rest > summary > svg \{\n {2}transform: rotate\(-90deg\)/)
+    expect(css).toMatch(/\.ri-fatwa \.rm-fatwa-rest\[open\] > summary > svg \{\n {2}transform: rotate\(90deg\)/)
+    const adhkar = read('web/src/theme/adhkar/adhkar-ink.css')
+    expect(adhkar).toMatch(/\.ai \.mq-full > summary::after \{[^}]*transform: rotate\(45deg\)/)
+    expect(adhkar).toMatch(/\.ai \.mq-full\[open\] > summary::after \{[^}]*transform: rotate\(-135deg\)/)
+  })
+  it('the Complex’s Hafs has a mark of its own at the ye of Urdu: that name is in the app’s letters there', () => {
+    expect(read('web/src/theme/display/display-ink.css')).toMatch(/\[lang='ur'\] \.di \.rdd-font-hafs \{\n {2}font-family: var\(--font-ui\)/)
+  })
+})
+
 describe('5. the one way in', () => {
   it('each page beside its ornate drawing, lazily, its switches written in the line', () => {
     const TIMES = "import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_TIMES === 'on'"

@@ -456,6 +456,13 @@
 .ri-fatwa .rm-fatwa-rest > summary svg {
   color: var(--muted);
 }
+/* down when folded and up when open, as the page's other fold, from left to right too */
+.ri-fatwa .rm-fatwa-rest > summary > svg {
+  transform: rotate(-90deg);
+}
+.ri-fatwa .rm-fatwa-rest[open] > summary > svg {
+  transform: rotate(90deg);
+}
 .ri-fatwa .dt-label {
   font-weight: 500;
   color: var(--gold-dark);
