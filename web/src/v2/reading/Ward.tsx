@@ -3,6 +3,7 @@ import { useI18n } from '../../i18n'
 import { getAyah } from '../../quran/api'
 import { arabicDigits, fmt, numFmt } from '../../quran/format'
 import { navigate, quranPath } from '../../quran/route'
+import { waqfTied } from '../../quran/waqf'
 import { IcBook } from './icons'
 import { firstWords, pageOf, portions } from './meta'
 import { savedPlace } from '../../daily/location'
@@ -150,7 +151,7 @@ export function Ward() {
       {first?.key === key && (
         <div className="rd-first rd-muted" style={{ margin: '10px 0 12px' }}>
           <span lang="ar" dir="rtl">
-            {first.cut}
+            {waqfTied(first.cut)}
             {first.more ? ' …' : ''}
           </span>
         </div>

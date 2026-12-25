@@ -299,7 +299,7 @@ describe('1–3. nothing missing, nothing new: «المسلم الجديد»', (
       const x = AYAT[id as keyof typeof AYAT]
       const html = render('ar', h(HafsAyah, { sura: x.sura, aya: x.aya, text: x.text }))
       const marks = x.text.match(/ [\u06D6-\u06DC]+(?=\s|$)/g)?.length ?? 0
-      expect(html.match(/<span class="ni-one">\S+ [\u06D6-\u06DC]+<\/span>/g)?.length ?? 0, id).toBe(marks)
+      expect(html.match(/<span style="white-space:nowrap">\S+ [\u06D6-\u06DC]+<\/span>/g)?.length ?? 0, id).toBe(marks)
       expect(decode(html.replace(/<[^>]+>/g, '')), id).toBe(x.text)
     }
     const src = read('web/src/theme/newmuslim/HafsAyah.tsx')

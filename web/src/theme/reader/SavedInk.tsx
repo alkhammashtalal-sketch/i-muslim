@@ -8,10 +8,12 @@ import { useI18n } from '../../i18n'
 import { countSepOf } from '../../i18n/digits'
 import { arabicDigits, fmt, numFmt } from '../../quran/format'
 import { navigate, quranPath } from '../../quran/route'
+import { waqfTied } from '../../quran/waqf'
 import * as S from '../../v2/polish/ask/ask-store'
 import { ASK_PREMIUM_TEXT } from '../../v2/polish/ask/strings-ask-premium'
 import { whenOf } from '../../v2/polish/ask/when'
 import { pageOf } from '../../v2/reading/meta'
+import { useOpenings } from '../../v2/reading/openings'
 import { removeBookmark, useReading } from '../../v2/reading/store'
 import { useReadingStrings, whenLabel } from '../../v2/reading/ui'
 import { isolate, useSuras } from '../../v2/reading/useSuraNames'
@@ -35,13 +37,14 @@ function useKept() {
 /** A tab's name without its number («（{n}）» in Chinese and Japanese), for its list. */
 const listName = (tab: string) => tab.replace(/\s*[(（]\{n\}[)）]/, '')
 
-/** An ayah's first words as they were kept, and that they go on. */
-const First = ({ x }: { x: { first: string; more?: boolean } }) => (
-  <span className="svi-first" lang="ar" dir="rtl">
-    {x.first}
-    {x.more ? ' …' : ''}
-  </span>
-)
+/** An ayah's first words as they were kept, and that they go on; nothing where the words kept were cut (openings.ts). */
+const First = ({ x }: { x: { first: string; more?: boolean } }) =>
+  x.first ? (
+    <span className="svi-first" lang="ar" dir="rtl">
+      {waqfTied(x.first)}
+      {x.more ? ' …' : ''}
+    </span>
+  ) : null
 
 export default function SavedInk() {
   const { lang } = useI18n()
@@ -49,6 +52,7 @@ export default function SavedInk() {
   const s = ASK_PREMIUM_TEXT[lang]
   const num = lang === 'ar' ? arabicDigits : numFmt(lang)
   const { bookmarks, notes } = useReading()
+  useOpenings()
   const kept = useKept()
   // the offline card's «إجاباتك المحفوظة» opens this page on the answers (ask-store.ts wantSavedAnswers)
   const [tab, setTab] = useState<Tab>(() => (S.takeSavedAnswers() ? 'answers' : 'bookmarks'))

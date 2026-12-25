@@ -3,6 +3,7 @@
 // 0072-add174 §5); never sent to our server; no accounts. A small external store so every screen stays in step.
 import { useSyncExternalStore } from 'react'
 import { deviceStorage } from '../../storage/device'
+import { endsAtStop } from './meta'
 
 export type Bookmark = { sura: number; aya: number; first: string; more: boolean; at: string }
 export type Note = { sura: number; aya: number; text: string; first: string; more: boolean; at: string }
@@ -23,13 +24,18 @@ function wardOf(w: Partial<Ward> | undefined): Ward {
   return Number.isFinite(v.days) && v.days >= 3 ? v : { ...v, days: 3 }
 }
 
+/** Opening words kept before 1.4.0 were cut after four words, wherever that fell: «اللَّهُ لَا إِلَٰهَ إِلَّا …» of 2:255 (the
+ *  council's sharia critic, 25 December 2026). Such words are never shown: the bookmark and the note keep their sura and
+ *  number, and «محفوظاتي» writes the words anew from the ayah (openings.ts). */
+const wellCut = <T extends { first: string; more: boolean }>(x: T): T => (typeof x.first === 'string' && (!x.more || endsAtStop(x.first)) ? x : { ...x, first: '', more: false })
+
 function read(): ReadingData {
   try {
     const d = JSON.parse(deviceStorage.getItem(KEY) ?? 'null') as Partial<ReadingData> | null
     if (!d || typeof d !== 'object') return EMPTY
     return {
-      bookmarks: Array.isArray(d.bookmarks) ? d.bookmarks.filter((b) => Number.isInteger(b?.sura) && Number.isInteger(b?.aya)) : [],
-      notes: Array.isArray(d.notes) ? d.notes.filter((n) => Number.isInteger(n?.sura) && typeof n?.text === 'string') : [],
+      bookmarks: Array.isArray(d.bookmarks) ? d.bookmarks.filter((b) => Number.isInteger(b?.sura) && Number.isInteger(b?.aya)).map(wellCut) : [],
+      notes: Array.isArray(d.notes) ? d.notes.filter((n) => Number.isInteger(n?.sura) && typeof n?.text === 'string').map(wellCut) : [],
       ward: wardOf(d.ward),
       favReciters: Array.isArray(d.favReciters) ? d.favReciters.filter(Number.isInteger) : [],
     }
@@ -82,6 +88,12 @@ export function saveNote(sura: number, aya: number, text: string, first: { cut: 
   write({ ...data, notes: t ? [{ sura, aya, text: t.slice(0, 2000), first: first.cut, more: first.more, at: now() }, ...rest] : rest })
 }
 export const deleteNote = (sura: number, aya: number) => write({ ...data, notes: data.notes.filter((n) => !same(sura, aya)(n)) })
+
+/** The opening words of an ayah whose own were not kept (wellCut): its bookmark's and its note's, their time as it was. */
+export function setOpening(sura: number, aya: number, first: { cut: string; more: boolean }) {
+  const fill = <T extends { sura: number; aya: number; first: string }>(x: T): T => (same(sura, aya)(x) && !x.first ? { ...x, first: first.cut, more: first.more } : x)
+  write({ ...data, bookmarks: data.bookmarks.map(fill), notes: data.notes.map(fill) })
+}
 
 /** The khatma as it is now. */
 export const wardNow = (): Ward => data.ward

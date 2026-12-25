@@ -5,6 +5,7 @@ import { ReaderLink } from '../../quran/QuranIndex'
 import { navigate, quranPath } from '../../quran/route'
 import { IcBookmark, IcLock } from './icons'
 import { pageOf } from './meta'
+import { useOpenings } from './openings'
 import { removeBookmark, useReading } from './store'
 import { PageHead, Tabs, useReadingStrings, whenLabel } from './ui'
 import { isolate, useSuras } from './useSuraNames'
@@ -17,6 +18,7 @@ export function Saved() {
   const r = useReadingStrings()
   const num = lang === 'ar' ? arabicDigits : numFmt(lang)
   const { bookmarks, notes } = useReading()
+  useOpenings()
   const [tab, setTab] = useState<'bookmarks' | 'notes'>('bookmarks')
   const suras = useSuras()
   const name = (n: number) => isolate(suras?.find((s) => s.n === n)?.name ?? num(n))
@@ -43,12 +45,14 @@ export function Saved() {
               </span>
               <ReaderLink to={quranPath(b.sura, b.aya)}>
                 <span className="rd-row-title">{head(b.sura, b.aya)}</span>
-                <span className="rd-first">
-                  <span lang="ar" dir="rtl">
-                    {b.first}
-                    {b.more ? ' …' : ''}
+                {b.first && (
+                  <span className="rd-first">
+                    <span lang="ar" dir="rtl">
+                      {b.first}
+                      {b.more ? ' …' : ''}
+                    </span>
                   </span>
-                </span>
+                )}
               </ReaderLink>
               <span className="rd-saved-when">{whenLabel(b.at, r, num, lang)}</span>
               <button type="button" className="rd-star" aria-label={`${r.removeBookmark}: ${name(b.sura)} ${num(b.aya)}`} onClick={() => removeBookmark(b.sura, b.aya)}>
@@ -68,11 +72,15 @@ export function Saved() {
                   {name(n.sura)}
                   {countSepOf(lang)}
                   {num(n.aya)}
-                  {countSepOf(lang)}
-                  <span lang="ar" dir="rtl">
-                    {n.first}
-                    {n.more ? ' …' : ''}
-                  </span>
+                  {n.first && (
+                    <>
+                      {countSepOf(lang)}
+                      <span lang="ar" dir="rtl">
+                        {n.first}
+                        {n.more ? ' …' : ''}
+                      </span>
+                    </>
+                  )}
                 </span>
               </ReaderLink>
             </div>

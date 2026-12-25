@@ -39,7 +39,8 @@ describe('§5 the font and sizes', () => {
     expect(pkg.dependencies['@fontsource/amiri-quran']).toBe('^5.3.0')
     expect(read('docs/COMPONENTS.csv')).toMatch(/^font,Amiri Quran \(@fontsource\/amiri-quran 5\.3\.0\),.*SIL Open Font License 1\.1$/m)
     const css = read('web/src/quran/quran.css')
-    expect(css).toContain("url('../../node_modules/@fontsource/amiri-quran/files/amiri-quran-arabic-400-normal.woff2')")
+    // the package's own file but for its pause marks, brought down to their word (waqf-marks-1225.test.ts)
+    expect(css).toContain("url('./fonts/amiri-quran-400-waqf.woff2')")
     // The Complex's font is the one other face (reader-hafs-font.test.ts); no other Quran font in the CSS. Quran
     // Foundation's QCF page fonts (add-on 0072-add71 §2) are loaded per page at run time (web/src/quran/qcf.ts), never
     // declared here.

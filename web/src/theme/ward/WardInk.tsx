@@ -14,6 +14,7 @@
 import { useId } from 'react'
 import { useI18n } from '../../i18n'
 import { arabicDigits, fmt, numFmt } from '../../quran/format'
+import { waqfTied } from '../../quran/waqf'
 import { num } from '../../v2/daily/format'
 import type { WardView } from '../../v2/reading/Ward'
 import { useReadingStrings } from '../../v2/reading/ui'
@@ -47,7 +48,7 @@ export default function WardInk({ v }: { v: WardView }) {
             <p className="wi-range">{today.range}</p>
             {today.first && (
               <p className="wi-first" lang="ar" dir="rtl" data-testid="ward-first">
-                {today.first.cut}
+                {waqfTied(today.first.cut)}
                 {today.first.more ? ' …' : ''}
               </p>
             )}

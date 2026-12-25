@@ -7,6 +7,7 @@ import { useI18n } from '../../i18n'
 import { countSepOf } from '../../i18n/digits'
 import { getAyah } from '../../quran/api'
 import { plan as hifzPlan, reviewAgain } from '../../quran/mushaf/hifz-store'
+import { waqfTied } from '../../quran/waqf'
 import { Screen } from '../daily/Screen'
 import { num } from '../daily/format'
 import { InStyle } from '../in-style'
@@ -55,7 +56,7 @@ function AyahBox({ a, label }: { a: Ayah; label: string }) {
   return (
     <figure className="wd-ayah-box">
       <blockquote className="wd-ayah" lang="ar" dir="rtl">
-        {a.text}
+        {waqfTied(a.text)}
       </blockquote>
       <figcaption className="dt-row-sub">{label}</figcaption>
     </figure>

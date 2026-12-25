@@ -183,18 +183,20 @@ describe('off by default: nothing changes without VITE_POLISH_NEWMUSLIM=on', () 
 })
 
 describe('the texts byte for byte, in the premium frames', () => {
+  // a word and the pause mark after it are one for the line (quran/waqf.tsx): their spans apart, the text is the data's
+  const ayahOf = (html: string) => html.replace(/<span style="white-space:nowrap">([^<]*)<\/span>/g, '$1')
   it('every ayah of every step: its text, al-Muyassar (Arabic) and its reference, as our data has them', () => {
     for (const s of D.NM_STEPS)
       for (const id of s.texts.filter(X.isAyah)) {
         const a = X.AYAT[id]
-        const html = decode(render('ar', h(TextFrame, { id, lang: 'ar', tr: null })))
+        const html = ayahOf(decode(render('ar', h(TextFrame, { id, lang: 'ar', tr: null }))))
         expect(html, id).toContain(`>${a.text}</blockquote>`)
         expect(html, id).toContain(`>${a.muyassar}</p>`)
         expect(html, id).toContain(`القرآن الكريم · ${a.sura_name}: `)
         // the same text the current page shows
-        expect(decode(render('ar', h(TextCard, { id, lang: 'ar', tr: null }))), id).toContain(`>${a.text}</blockquote>`)
+        expect(ayahOf(decode(render('ar', h(TextCard, { id, lang: 'ar', tr: null })))), id).toContain(`>${a.text}</blockquote>`)
         // English: the ayah in Arabic, its English meaning (Sahih International) beside it
-        const en = decode(render('en', h(TextFrame, { id, lang: 'en', tr: null })))
+        const en = ayahOf(decode(render('en', h(TextFrame, { id, lang: 'en', tr: null }))))
         expect(en, id).toContain(`>${a.text}</blockquote>`)
         expect(en, id).toContain(a.text_en)
       }
@@ -211,7 +213,7 @@ describe('the texts byte for byte, in the premium frames', () => {
   })
   it('no text of an ayah or a hadith is written in the premium files: they read ../texts.ts alone', () => {
     const src = code(`${PDIR}/NewMuslimPremium.tsx`)
-    expect(src).toMatch(/\{a\.text\}/)
+    expect(src).toMatch(/\{waqfTied\(a\.text\)\}/)
     expect(src).toMatch(/\{h\.text\}/)
     expect(src).toMatch(/\{h\.grade\}/)
     expect(src).toMatch(/\{h\.attribution\}/)

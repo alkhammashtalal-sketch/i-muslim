@@ -19,6 +19,7 @@ import type { Lang, PassageResponse, SuraSummary } from '../../../../../shared/a
 import names from '../../../../../data/names.json'
 import { Sheet } from '../../../components/Sheet'
 import { navigate } from '../../../quran/route'
+import { waqfTied } from '../../../quran/waqf'
 import { getPassage, getSuras, getToolHadith, type ToolHadith } from '../api'
 import { Failed, HadithBlock, Loading, SourceLine, ToolHead, useTools } from '../ToolParts'
 import { fill } from '../strings-tools'
@@ -104,13 +105,13 @@ export function NameSheet({ n, onClose, suras }: { n: Name | null; onClose: () =
                         ink={<HafsAyah sura={ayah.ayah.sura} aya={ayah.ayah.aya} text={ayah.text} />}
                         ornate={
                           <p lang="ar" dir="rtl" style={{ textAlign: 'center', fontSize: '1.3125rem' }}>
-                            {ayah.text}
+                            {waqfTied(ayah.text)}
                           </p>
                         }
                       />
                     ) : (
                       <p lang="ar" dir="rtl" style={{ textAlign: 'center', fontSize: '1.3125rem' }}>
-                        {ayah.text}
+                        {waqfTied(ayah.text)}
                       </p>
                     )}
                   </div>

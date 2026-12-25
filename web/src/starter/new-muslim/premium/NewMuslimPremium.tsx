@@ -22,6 +22,7 @@ import { hasRecitation, pause, play, playableOffline, prime, resume, stop, useOn
 import { RECITATION } from '../../../quran/recitation-strings'
 import { useDownloads } from '../../../quran/downloads'
 import { hadithPath, navigate, quranPath } from '../../../quran/route'
+import { waqfTied } from '../../../quran/waqf'
 import { hasLesson, lessonPath, LESSONS } from '../../../lessons/registry'
 import { platform } from '../../../native/platform'
 import { contentDir } from '../../../v2/lang/served'
@@ -568,7 +569,7 @@ export function TextFrame({ id, lang, tr }: { id: string; lang: Lang; tr: LangTe
     return (
       <figure className="pe-frame nmp-text" data-text={id}>
         <blockquote className="nmp-ayah" lang="ar" dir="rtl" data-testid="nm-ayah">
-          {a.text}
+          {waqfTied(a.text)}
         </blockquote>
         <figcaption className="nmp-ref">{fill(S.ayahRef, { ref })}</figcaption>
         <div className="nmp-acts">

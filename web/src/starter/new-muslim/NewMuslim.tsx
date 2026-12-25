@@ -11,6 +11,7 @@ import { islamHouseLinks } from './islamhouse'
 import { machineUi, useI18n } from '../../i18n'
 import { MeaningBlock } from '../../quran/Meaning'
 import { hadithPath, navigate, quranPath, starterPath } from '../../quran/route'
+import { waqfTied } from '../../quran/waqf'
 import { contentDir } from '../../v2/lang/served'
 import { fill, num } from '../../v2/daily/format'
 import { IcBook, IcCheckBadge, IcChevron } from '../../v2/daily/icons'
@@ -76,7 +77,7 @@ export function TextCard({ id, lang, tr }: { id: string; lang: Lang; tr: LangTex
     return (
       <figure className="nm-text nm-ayah-box" data-text={id}>
         <blockquote className="nm-ayah" lang="ar" dir="rtl">
-          {a.text}
+          {waqfTied(a.text)}
         </blockquote>
         <figcaption className="nm-ref">{fill(S.ayahRef, { ref })}</figcaption>
         {lang === 'ar' ? (
