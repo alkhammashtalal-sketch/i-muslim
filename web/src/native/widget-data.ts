@@ -43,7 +43,7 @@ import { sayLine } from '../v2/daily/mawaqif/say-model'
 import countsData from '../../../data/adhkar-counts.json'
 import { isAndroid, platform } from './platform'
 import { WIDGET_STRINGS, type WidgetKind } from './widget-strings'
-import { quoteNote } from '../v2/daily/arabic-marks'
+import { joinOf, quoteNote } from '../v2/daily/arabic-marks'
 import { ayahMeaning, nameWidgetDays, salafWidgetDays, type WidgetMeaning, type WidgetNameDay, type WidgetSalafDay } from './widget-names'
 import { SKY_OF, type SkyState } from '../v2/home/sky-state'
 import { deviceStorage } from '../storage/device'
@@ -421,7 +421,7 @@ export function occasionOf(lang: Lang, noon: Date, offset: number, eids: Eids = 
     // the line that the announcement decides, so it is not named, today, tomorrow or in some days (occasions/eid-rule.ts `unsure`)
     if (occ?.occasion.key === 'arafah' && dayWord(addDays(civilOf(noon), occ.days), offset, eids)?.unsure) return {}
     const s = (HOME[lang] ?? HOME.en).occ
-    return occ ? { occasion: `${s.names[occ.occasion.key]} · ${occasionWhen(occ.days, s, lang)}` } : {}
+    return occ ? { occasion: joinOf(s.names[occ.occasion.key], occasionWhen(occ.days, s, lang)) } : {}
   } catch {
     return {}
   }

@@ -6,15 +6,8 @@
   flex: 1 1 0;
   min-width: 0;
 }
-:root[data-style='ink'] .sqi .field {
-  width: 100%;
-  min-height: 44px;
-  margin: 0;
-  padding: 0;
-  border: 0;
-  border-radius: 0;
-  background: transparent;
-  box-shadow: none;
+/* the Arabic typed a little larger than the kit's field */
+.sqi .ik-search > input {
   font-size: 1.0625rem;
 }
 .sqi p.small {

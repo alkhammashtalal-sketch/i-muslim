@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import { Sheet } from '../../components/Sheet'
 import { useI18n } from '../../i18n'
+import { countSepOf } from '../../i18n/digits'
 import { arabicDigits, fmt } from '../../quran/format'
 import { IcDownload, IcShare } from './icons'
 import { drawAyahImage, toBlob, type Look, type Shape } from './share-image'
@@ -16,7 +17,7 @@ type Props = { open: boolean; onClose: () => void; sura: number; aya: number; su
 export function ShareSheet({ open, onClose, sura, aya, suraName, text }: Props) {
   const { lang } = useI18n()
   const r = useReadingStrings()
-  const ref = `${suraName} · ${arabicDigits(aya)}`
+  const ref = `${suraName}${countSepOf('ar')}${arabicDigits(aya)}`
   // The image keeps the Mushaf's language: the sura's name, the reference and the source line in Arabic, whatever the
   // interface language; at its foot the app's line in the interface's language and the store's QR code (add-on
   // 0072-add26 §3, store-mark.ts).

@@ -3,6 +3,7 @@
 // eight tools, with «اسم من أسماء الله» under it (reply 0071 §4.2). The home page (part B) renders these two.
 import { useMemo, type MouseEvent, type ReactNode } from 'react'
 import { useI18n } from '../../i18n'
+import { countsApart } from '../../i18n/digits'
 import { fill, duration, timeOf } from './format'
 import { IcBook, IcCalendar, IcChevron, IcClock, IcMosque, IcQibla, IcStar, IcTarget, IcTasbih } from './icons'
 import { useDayLine } from './day-clock'
@@ -61,7 +62,7 @@ export function NextPrayerLine() {
   const when = fill(s.inDuration, { d: duration(state.next.at.getTime() - now.getTime(), lang, s) })
   // The prayer whose time is current, or the wait (add-on 0072-add271 §4), in the sub-line before the place.
   const nowText = nowShortText(state.now, lang, place.timeZone)
-  const sub = [when, nowText, placeName].filter(Boolean).join(' · ')
+  const sub = countsApart([when, nowText, placeName].filter(Boolean).join(' · '), lang)
   return (
     <a
       className="dt-nextline"
