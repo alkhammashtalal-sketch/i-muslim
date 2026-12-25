@@ -51,6 +51,7 @@ for (const lang of ['ar', 'en'] as const)
 
 test('and in WebKit, the iPhone’s engine', async ({}, info) => {
   test.skip(info.project.name !== 'mobile', 'one project')
+  test.skip(process.platform === 'linux', 'Playwright’s WebKit is the Mac’s here')
   const b = await webkit.launch().catch(() => null)
   test.skip(!b, 'Playwright’s WebKit is not installed here (npx playwright install webkit)')
   const c = await b!.newContext({ baseURL: info.project.use.baseURL, storageState: WELCOMED, serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', viewport: { width: 390, height: 844 } })
