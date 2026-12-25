@@ -577,8 +577,11 @@
   flex: none;
   display: grid;
   place-items: center;
-  width: 30px;
-  height: 30px;
+  /* the circle grows with the phone's text: at the largest the number was past its edge */
+  width: 1.6em;
+  height: 1.6em;
+  min-width: 30px;
+  min-height: 30px;
   border: 1.2px solid var(--pe-gold);
   border-radius: 50%;
   color: var(--pe-gold-d);

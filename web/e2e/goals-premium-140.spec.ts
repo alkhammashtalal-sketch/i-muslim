@@ -19,7 +19,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { inkCentred, type Ink } from './helpers/ink'
-import { workerRoutes } from './helpers/worker-data'
+import { HAVE_ROWS, surasOut, workerRoutes } from './helpers/worker-data'
 import { GOALS_PREMIUM_TEXT } from '../src/v2/polish/goals/strings-goals-premium'
 
 // The plan's days counted here on their own from the 1439 print's lines (src/quran/mushaf/lines-1439.json: the first
@@ -111,6 +111,8 @@ async function open(page: Page, d: Device, lang: string, at: keyof typeof TIMES,
   await page.clock.setFixedTime(new Date(TIMES[at]))
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
   await workerRoutes(page, ['sura'], { samples: true })
+  // GitHub has the repository's samples alone, with no ayah of al-Mulk: its name here as the reader's data has it
+  if (!HAVE_ROWS) await page.route(/\/api\/suras(\?|$)/, (r) => r.fulfill({ json: [...surasOut(), { n: 67, name: 'الملك', ayat: 30, page: 562 }] }))
   await page.addInitScript(
     ([l, s]) => {
       // once a tab and a seed: a page opened again keeps what the test did
