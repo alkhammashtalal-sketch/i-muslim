@@ -31,6 +31,8 @@ case "$MODE" in
     ls -l "$ANDROID/app/build/outputs/apk/debug/app-debug.apk"
     ;;
   release)
+    # The pictures of «التصاميم الجاهزة» are this code's (a warning on the work branches at GitHub, never here).
+    node "$WEB/scripts/looks-pictures-hash.mjs" --check || exit 1
     # Only the store's own build is released: vite writes in index.html which one it is (web/release-flags.ts).
     if ! grep -q 'name="muslim-flags" content="store"' "$INDEX"; then
       echo "android-build: not the store's build ($(grep -o 'name="muslim-flags"[^>]*' "$INDEX" || echo 'no mark: built before it')); run npm run build:native:android && npm run cap:sync:android" >&2; exit 1

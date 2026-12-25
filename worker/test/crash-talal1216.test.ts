@@ -163,8 +163,10 @@ describe('Thumbs: a ready look is its ground (one picture with no word, in the a
   const slots = (n: Node): string[] => [...(n.s ? [n.s] : []), ...(n.k ?? []).flatMap(slots)]
   const count = (n: Node): number => 1 + (n.k ?? []).reduce((a, k) => a + count(k), 0)
   it('the pictures were drawn from this code: every file of a look’s ground or of its words’ places (the unit suite’s own check)', async () => {
-    const { sourcesHash, groundFiles, GROUND } = await import('../../web/scripts/looks-pictures-hash.mjs')
-    expect(pics.sources, 'draw them again: BASE_URL=… npx tsx web/scripts/looks-pictures.ts (web/scripts/looks-pictures.ts)').toBe(sourcesHash())
+    const { sourcesHash, groundFiles, GROUND, warnsOnly } = await import('../../web/scripts/looks-pictures-hash.mjs')
+    // on a work branch at GitHub they are told of, and drawn once at the end; everywhere else they must be this code's
+    if (warnsOnly() && pics.sources !== sourcesHash()) console.log('::warning title=The looks’ pictures wait to be drawn::They were drawn from other code. Before any store build: BASE_URL=… npx tsx web/scripts/looks-pictures.ts')
+    else expect(pics.sources, 'draw them again: BASE_URL=… npx tsx web/scripts/looks-pictures.ts (web/scripts/looks-pictures.ts)').toBe(sourcesHash())
     // wider than the home's code: the shell's styles, the shared parts, and the art and the sky's pictures
     for (const g of ['src/v2/home', 'src/styles', 'src/components/BrandMarks.tsx', 'src/components/Ornaments.tsx', 'public/art', 'public/sky']) expect(GROUND).toContain(g)
     const files = (groundFiles() as string[]).map((f) => path.relative(path.join(ROOT, 'web'), f))
@@ -179,6 +181,23 @@ describe('Thumbs: a ready look is its ground (one picture with no word, in the a
     }
     // the previews' own files draw nothing of a page
     for (const f of ['src/v2/home/builder/Thumbs.tsx', 'src/v2/home/builder/thumb-text.tsx', 'src/v2/home/builder/pictures.json']) expect(files).not.toContain(f)
+  })
+  it('pictures drawn from other code are a warning on a work branch at GitHub alone; a release’s branch and both stores’ builds refuse them', async () => {
+    const { warnsOnly } = await import('../../web/scripts/looks-pictures-hash.mjs')
+    const on = (LOOKS_REF?: string) => warnsOnly({ GITHUB_ACTIONS: 'true', LOOKS_REF })
+    for (const b of ['fin-1225', 'tree-1225', 'city-names-1225', 'ink-foundation-140', 'widget-144', 'ramadan-rest-1224', 'rnd-02', 'qf-pages']) expect(on(b), b).toBe(true)
+    for (const b of ['ramadan-148', 'main', 'next', 'hotfix-1216', 'release-134', 'rel-1.4.0', 'candidate-20', '12/merge', '584c43e68ef29aaa410ebb704038f552f01d30fb', '', undefined]) expect(on(b), String(b)).toBe(false)
+    expect(warnsOnly({ LOOKS_REF: 'tree-1225' })).toBe(false) // this Mac
+    expect(read('.github/workflows/gate-web.yml')).toContain("LOOKS_REF: '${{ inputs.ref || github.base_ref || github.ref_name }}'")
+    // the store's builds, before anything is compiled
+    const ios = read('web/scripts/ios-build.sh')
+    const stores = ios.slice(ios.indexOf('  archive | archive-signed | upload)'))
+    expect(stores.indexOf('node "$WEB/scripts/looks-pictures-hash.mjs" --check || exit 1')).toBeGreaterThan(0)
+    expect(stores.indexOf('looks-pictures-hash.mjs')).toBeLessThan(stores.indexOf('xcodebuild'))
+    const android = read('web/scripts/android-build.sh')
+    const release = android.slice(android.indexOf('  release)'))
+    expect(release.indexOf('node "$WEB/scripts/looks-pictures-hash.mjs" --check || exit 1')).toBeGreaterThan(0)
+    expect(release.indexOf('looks-pictures-hash.mjs')).toBeLessThan(release.indexOf('bundleRelease'))
   })
   it('one picture per ready look and reading direction, no more, small, in the app; only looks of the app, with their parts', async () => {
     const { HOME_LOOKS, NEW_LOOKS } = await import('../../web/src/v2/home/sky/look')

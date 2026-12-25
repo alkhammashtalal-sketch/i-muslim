@@ -4,7 +4,10 @@
 // and draw nothing of the page), the shared parts it draws with (the shell's styles and fonts, the ornaments, the brand
 // marks, the ink centring), and the pictures it lays (web/public/art, the sky's clouds and grounds). It is kept in
 // pictures.json when they are drawn; the unit suite (worker/test/crash-talal1216.test.ts) and the memory gate
-// (scripts/ios-memory-gate.sh) refuse pictures drawn from other code, so a changed look is never shown by an old one.
+// (scripts/ios-memory-gate.sh) refuse pictures drawn from other code, so a changed look is never shown by an old one; and
+// so do both stores' builds (ios-build.sh archive…, android-build.sh release).
+// On a work branch at GitHub it is a warning (warnsOnly): there the home changes every day and the pictures are drawn once,
+// at the end, and a suite that is always red for them hides what really fell (the coordinator, 25 December 2026, item 19).
 //   node web/scripts/looks-pictures-hash.mjs           # prints the fingerprint
 //   node web/scripts/looks-pictures-hash.mjs --check   # exit 1 if pictures.json was drawn from other code
 import crypto from 'node:crypto'
@@ -72,6 +75,12 @@ export function sourcesHash(alter = (rel, b) => b) {
   }
   return h.digest('hex').slice(0, 16)
 }
+
+/** The branches work is done on, as gate-web.yml names them; never a release's own (ramadan-148, hotfix-1216, release-…). */
+const WORK = /^(?!(?:hotfix|release|rel|candidate)-)(?:.+-(?:140|144|12\d\d)|(?:rnd|qf)-.+)$/
+/** Whether old pictures are only told of here: on GitHub, on a work branch named by the job (LOOKS_REF, gate-web.yml). All
+ * else, this Mac, a commit given by its number and a branch not known here included, refuses them. */
+export const warnsOnly = (env = process.env) => env.GITHUB_ACTIONS === 'true' && WORK.test(env.LOOKS_REF ?? '')
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const now = sourcesHash()

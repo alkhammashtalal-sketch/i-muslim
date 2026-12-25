@@ -73,7 +73,9 @@ jobs:
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with: { node-version: '24' }
       - run: cd web && npm ci && npx tsc -b
+      # LOOKS_REF: on a work branch the looks' pictures drawn from other code are a warning (looks-pictures-hash.mjs)
       - run: cd worker && npm ci && npm run typecheck && npx vitest run
+        env: { LOOKS_REF: '${{ inputs.ref || github.base_ref || github.ref_name }}' }
   # Jobs of up to 350 minutes (GitHub's limit is 6 hours a job). Playwright's own split put the phone's tests in the first
   # half and the desktop's, skipped by most specs, in the last (run 51572378105), so each has its own jobs; and it gives
   # each job as many tests as the next, though one language's lessons take 7 minutes and most tests a second: the lessons,
