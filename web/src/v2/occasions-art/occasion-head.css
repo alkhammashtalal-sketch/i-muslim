@@ -39,12 +39,23 @@
   color: #8a5a1c;
 }
 .oh-next {
+  position: relative;
   display: block;
   margin: var(--oa-next, var(--occ-gap, 4px)) 24px 8px;
   text-align: center;
   font: 400 0.84375rem/1.26 var(--mh-plex);
   color: #5b4630;
   text-decoration: none;
+}
+/* a finger's height on the line too (17 px alone), which opens the prayer times as the next prayer's large name does on every other
+ * day: over the air under it, and under the Eid's guidance, which keeps its own */
+.oh-next::before {
+  content: '';
+  position: absolute;
+  top: -4px;
+  right: 0;
+  left: 0;
+  height: 44px;
 }
 .oh-meaning + .oh-next {
   font-size: 0.8125rem;
@@ -63,6 +74,7 @@
   inset: calc((100% - 48px) / 2) -12px;
 }
 .oh-guide {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: center;

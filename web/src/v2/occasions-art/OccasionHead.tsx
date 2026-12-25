@@ -26,7 +26,7 @@ function Line({ children }: { children: string }) {
 /** The way to a page of the app. */
 const to = (path: string, open: (p: string) => void) => ({ href: path, onClick: (e: MouseEvent) => (e.preventDefault(), open(path)) })
 
-/** `next`: the next prayer's name and when. */
+/** `next`: the next prayer's name and when: its wait, or its hour where the count above runs to it (MihrabHome.tsx). */
 export default function OccasionHead({ o, lang, next, onOpen, onFoot }: { o: HomeOccasion; lang: Lang; next: { prayer: string; when: string }; onOpen: (path: string) => void; onFoot?: (cut: number) => void }) {
   const big = useRef<HTMLParagraphElement>(null)
   // a layout effect after the lines' own (a child's come first): their sizes are set
