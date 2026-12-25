@@ -1,23 +1,23 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
-import { installPrints, routeCdn, routeSync } from './helpers/packages'
+import { fontsHere, installPrints, routeCdn, routeSync } from './helpers/packages'
 import { closeSheet, openOptions, openRow } from './helpers/reader-options'
 // The options of the text reader are the rows of «…» since its new screen (approved by Talal 24 December, reader-1224):
 // what was pressed before the first ayah is opened from there; what each sheet holds is checked as before.
 
 // The new reader (add-ons 0072-add129, 0072-add130 §1, 0072-add132). Runs on the vite dev server with the API proxied
-// to next (its QF pages on), with the page fonts and the Complex's materials fetched by scripts/qf/mushaf-assets.mjs
-// (outside git), file names before --project mobile:
+// to next, with the page fonts and the Complex's materials fetched by scripts/qf/mushaf-assets.mjs (outside git), file
+// names before --project mobile:
 //   VITE_API_PROXY=https://i-muslim-next.alkhammashtalal.workers.dev npx vite --port 5231 --strictPort
 //   BASE_URL=http://localhost:5231 npx playwright test e2e/reader-build-0072.spec.ts --project mobile
 // Since Talal's decision of 5 Nov 2026 the prints are downloads: each test starts with the 1439 print downloaded
 // through the app's own package manager (QF's CDN answered from web/public/qcf, helpers/packages.ts) and chosen; the
-// tests of the 1422 and 1405 prints download those too. The page words come from next as today (its Content Sync is
-// not on): reader-packages-0072.spec.ts has the packages' own tests.
+// tests of the 1422 and 1405 prints download those too. The page words are helpers/packages.ts's, from the layouts
+// saved on this Mac (the server's pages are off until 1.4.0's deploy), its Content Sync not on:
+// reader-packages-0072.spec.ts has the packages' own tests.
 const PUB = path.resolve(import.meta.dirname, '../public')
-const here = ['qcf/v4/p604.woff2', 'qcf/v2/p604.woff2', 'qcf/v1/p604.woff2', 'qcf/surah-names-v1.woff2', 'mushaf/nashr/QCF4_QBSML.ttf', 'uthmani/hafs.json'].every((f) => fs.existsSync(path.join(PUB, f)))
-test.skip(!here, 'needs the page fonts and the Complex materials (node scripts/qf/mushaf-assets.mjs) and the Uthmanic layer')
+test.skip(!fontsHere, 'needs the page fonts and the Complex materials (node scripts/qf/mushaf-assets.mjs) and the Uthmanic layer')
 test.use({ serviceWorkers: 'block' })
 const SHOTS = process.env.SHOTS
 
@@ -210,7 +210,7 @@ test('the 1405 print: listed, chosen, and page 50 drawn in its own QCF V1 font f
   await page.locator('.mr-tool', { hasText: 'المصاحف' }).click()
   const v1 = page.getByTestId('print-v1')
   await expect(v1).toBeVisible()
-  // next answers ?v=1 with the 1405 print's own codes since 4 Nov (531c25fa); before that, see the next test.
+  // the server answers ?v=1 with the 1405 print's own codes since 4 Nov (531c25fa); before that, see the next test.
   const codes = await page.evaluate(async () => (await (await fetch('/api/qf/page/50?v=1')).json()).font)
   test.skip(codes !== 'v1', 'this server has no 1405 codes')
   await expect(v1.locator('.mp')).toBeVisible({ timeout: 30_000 })

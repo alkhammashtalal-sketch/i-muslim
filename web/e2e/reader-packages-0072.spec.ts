@@ -6,7 +6,7 @@ import { openRow } from './helpers/reader-options'
 
 // The prints as optional downloads (Talal, 5 Nov 2026, relay/w1/0072-talal-final-1.2.md «القارئ ١ الحجم», «QCF في
 // بلا صفحات», «المعلّم», decision 8). Vite dev with the API proxied to next; QF's CDN answered from web/public/qcf
-// (helpers/packages.ts), REAL_CDN=1 for the real one:
+// (helpers/packages.ts), REAL_CDN=1 for the real one, and the pages' words from the layouts saved on this Mac:
 //   VITE_API_PROXY=https://i-muslim-next.alkhammashtalal.workers.dev npx vite --port 5241 --strictPort
 //   BASE_URL=http://localhost:5241 npx playwright test e2e/reader-packages-0072.spec.ts --project mobile
 test.skip(!fontsHere, 'needs web/public/qcf and the Complex materials (node scripts/qf/mushaf-assets.mjs)')
@@ -52,6 +52,7 @@ test('the English sheet', async ({ page }) => {
 
 test('the online preview: a page in the print\'s own font from QF\'s CDN, checked, nothing kept', async ({ page }) => {
   const cdn = await routeCdn(page)
+  await routeSync(page, 'off')
   await openSheet(page)
   const card = sheet(page).getByTestId('print-v4')
   await card.getByTestId('preview-btn-v4').click()
@@ -90,7 +91,7 @@ test('download: the progress, a stop that keeps what came, the resume to 604 of 
   expect(new Set(cdn.urls).size).toBe(605)
   expect(cdn.urls.length).toBeLessThanOrEqual(605 + 4)
   expect(asked).toBeLessThan(605)
-  // next has no Content Sync yet: the print is whole and reads its words online, and says so.
+  // no Content Sync: the print is whole and reads its words online, and says so.
   await expect(row).toHaveAttribute('data-words', 'unavailable')
   await expect(row).toContainText('تصل من خادمنا مع الاتصال')
   await card.locator('.ms-pick').click()
@@ -102,7 +103,7 @@ test('download: the progress, a stop that keeps what came, the resume to 604 of 
 test('a downloaded print with its words works with no connection: a page never opened draws from the device', async ({ page, context }) => {
   test.setTimeout(300_000)
   await routeCdn(page)
-  await routeSync(page, 'next')
+  await routeSync(page, 'on')
   await page.goto('/quran/2?lang=ar')
   const [v] = await installPrints(page, ['v4'])
   // 604 fonts, the Complex's frame and QCF4_QBSML, its five «هذا المصحف الكريم» pages.
@@ -185,6 +186,7 @@ test('where colour fonts or their palettes are not drawn, the 1439 print is not 
 
 test('«نص المصحف بلا صفحات» in the 1422 glyphs is a choice: off, the Complex\'s text as before; on, the same words in QCF V2 where they match', async ({ page }) => {
   await routeCdn(page)
+  await routeSync(page, 'off')
   await page.goto('/quran/1?lang=ar')
   await expect(page.locator('.mushaf[data-mushaf=hafs]')).toBeVisible({ timeout: 30_000 })
   await expect(page.locator('.qcf-page')).toHaveCount(0)
