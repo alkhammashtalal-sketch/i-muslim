@@ -1,9 +1,11 @@
 // A screen whose file cannot be had never leaves an empty page (web/src/components/PageStands.tsx; the independent review of
 // occ-store-1225, 25 December, finding 1). The web app as it is built, on a first visit: the service worker holds nothing yet.
 //   cd web && npm run build && npx vite preview --port <p> & BASE_URL=http://localhost:<p> [SHOTS=<dir>] npx playwright test e2e/page-stands-1225.spec.ts --project=mobile --workers=1
+import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, webkit, type Page } from '@playwright/test'
 import { WELCOMED } from '../playwright.config'
+import { TOOLS } from '../src/v2/daily/strings-tools'
 
 const SHOTS = process.env.SHOTS
 const WORDS = {
@@ -55,9 +57,8 @@ test('a file that a release took away is a fault of ours, and Back from the card
   await page.route(/\/assets\/Books-[^/]+\.js$/, (r) => r.fulfill({ status: 200, contentType: 'text/html; charset=utf-8', body: '<!doctype html><title>muslim</title>' }))
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
   await page.goto('/today/tasbih?lang=ar')
-  const before = page.locator('.dt-head h1')
-  await expect(before).toContainText(/\S/, { timeout: 30_000 })
-  const words = await before.innerText()
+  const before = page.getByRole('heading', { level: 1, name: TOOLS.ar.tasbihTitle })
+  await expect(before).toBeVisible({ timeout: 30_000 })
   // the app's own way to the library, in the same document
   await page.evaluate(() => {
     history.pushState(null, '', '/books')
@@ -68,8 +69,35 @@ test('a file that a release took away is a fault of ours, and Back from the card
   await page.goBack()
   await expect(card).toHaveCount(0)
   await expect(page).toHaveURL(/\/today\/tasbih/)
-  await expect(before).toHaveText(words)
+  await expect(before).toBeVisible()
 })
+
+// The qudsi hadith a notification names is read from the site's own files (v2/home/qudsi/bundle.ts); on the phone they are the
+// app's. The book's first hadith stands for them, of the repository's samples.
+for (const lang of ['ar', 'en'] as const)
+  test(`the qudsi hadith whose text did not arrive: the page says so, and reads it again when asked (${lang})`, async ({ page }, info) => {
+    test.skip(info.project.name !== 'mobile', 'one project: the size is set here')
+    const row = (JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../../data/samples/qudsi-1.3.sample.json'), 'utf8')) as { rows: { n: number; text: string; grade: string }[] }).rows[0]
+    let gone = true
+    await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
+    await page.route((u) => u.pathname.startsWith('/api/'), (r) => r.abort())
+    // (the Arabic's file, and a language's own: its numbers and its translations, here none)
+    const files: Record<string, object> = {
+      ar: { v: 1, m: 164, epoch: '2026-11-20', source: { name: '', url: '', note: '' }, items: [{ n: row.n, text: row.text, grade: row.grade, takhrij: '', narrator: null, more: [] }], he: {} },
+      en: { v: 1, lang: 'en', numbers: [], tr: {} },
+    }
+    await page.route((u) => u.pathname.startsWith('/qudsi/'), (r) => (gone ? r.abort('internetdisconnected') : r.fulfill({ json: files[/(\w+)\.json$/.exec(new URL(r.request().url()).pathname)![1]] })))
+    await page.goto(`/today/qudsi/1?lang=${lang}`)
+    const said = page.getByTestId('qudsi-page').getByRole('alert')
+    await expect(said).toContainText(TOOLS[lang].failed, { timeout: 30_000 })
+    if (SHOTS) await page.screenshot({ path: path.join(SHOTS, `qudsi-lost-${lang}.png`) })
+    gone = false
+    await said.getByRole('button', { name: TOOLS[lang].retry }).click()
+    // in Arabic the hadith whole; in English this one has no translation in that file: the page's own line, never the Arabic alone
+    if (lang === 'ar') await expect(page.getByTestId('qudsi-text').first()).toContainText(row.text.slice(0, 24), { timeout: 30_000 })
+    else await expect(page.getByTestId('qudsi-none')).toBeVisible({ timeout: 30_000 })
+    await expect(said).toHaveCount(0)
+  })
 
 test('and in WebKit, the iPhone’s engine', async ({}, info) => {
   test.skip(info.project.name !== 'mobile', 'one project')

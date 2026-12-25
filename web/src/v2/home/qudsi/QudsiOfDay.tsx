@@ -23,7 +23,7 @@
 // where there is one, and HadeethEnc's name and link where it has the hadith) through the system's sheet
 // (../../../native/share.ts: in the app, then the app's line and the App Store link); with no sheet it is copied. In
 // «يومك» the same text goes with the image (QudsiShareSheet).
-import { useEffect, useId, useState } from 'react'
+import { useEffect, useId, useState, type ReactNode } from 'react'
 import { webOrigin } from '../../../api/base'
 import { useI18n } from '../../../i18n'
 import { shareLink } from '../../../native/share'
@@ -53,21 +53,23 @@ import './qudsi.css'
  *  `why`: the qudsi page only. Where the language rule hides the hadith (no HadeethEnc translation and no reviewed
  *  «معناه» in the reader's language), one calm line says so instead of a blank page, once the lookups have finished
  *  (never while they load). The rule is the same: no Arabic hadith without its meaning, no machine translation. The
- *  home card keeps hiding itself. */
-export function QudsiOfDay({ n, why = false }: { n?: number; why?: boolean } = {}) {
+ *  home card keeps hiding itself.
+ *  `lost`: the page's as well: what it says when the text did not arrive (the web with no connection), in place of a
+ *  title with nothing under it. */
+export function QudsiOfDay({ n, why = false, lost = null }: { n?: number; why?: boolean; lost?: ReactNode } = {}) {
   const { t, lang, content } = useI18n()
   const s = QUDSI[lang]
   const h = HADITH[lang]
   const view = useCardView()
   const titleId = useId()
-  const [got, setGot] = useState<{ content: string; day: QudsiDay } | null>(null)
+  const [got, setGot] = useState<{ content: string; day: QudsiDay | null } | null>(null)
   const [m2, setM2] = useState<{ id: string; file: SharhFile | null } | null>(null)
   const [copied, setCopied] = useState(false)
   useEffect(() => {
     let alive = true
     ;(n ? getQudsiNumber(content, n) : getQudsiToday(content)).then(
       (day) => alive && setGot({ content, day }),
-      () => undefined,
+      () => alive && setGot({ content, day: null }),
     )
     return () => {
       alive = false
@@ -85,7 +87,8 @@ export function QudsiOfDay({ n, why = false }: { n?: number; why?: boolean } = {
       alive = false
     }
   }, [needM2, he, content])
-  if (!day) return null
+  // no file and no server's answer (a day with no number of hadith is the bundle's word for no file, ./api.ts)
+  if (!day || (n !== undefined && !day.m)) return got?.content === content ? lost : null
   // The page's line where the language cannot show this hadith: only for a number the book has (a build without the
   // files gives m 0, and a number past the book is no hadith at all), and never in Arabic, which always shows it.
   const hiddenLine =
