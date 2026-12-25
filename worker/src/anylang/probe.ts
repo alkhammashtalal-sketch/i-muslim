@@ -50,6 +50,6 @@ export async function handleProbe(request: Request, env: Env, url: URL): Promise
               ? translateContentMessages(target, items)
               : null
   if (!messages) return json({ ok: false, error: 'bad task' }, 400)
-  const r = await runModel(env.AI, model, messages)
+  const r = await runModel(env, model, messages)
   return json(r)
 }

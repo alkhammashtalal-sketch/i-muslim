@@ -53,7 +53,11 @@ describe('Hafs is unchanged from 1.2 (9a44ce3f)', () => {
     expect(u).toContain("export const READER_MUSHAF: MushafKey = 'hafs'")
     const sv = fs.readFileSync(path.join(ROOT, 'web/src/quran/SuraView.tsx'), 'utf8')
     expect(sv).toContain("const QiraatSheets = lazy(() => import('./QiraatSheets'))")
-    expect(sv).toContain('data-testid="open-qiraat"')
+    // its button is a row of the reading's «…» now (the reading screen of 24 December 2026, reader-1224): the row «القراءات»,
+    // whose press opens the same sheets (`data-testid="open-qiraat"`, written from the row's id)
+    expect(sv).toContain("if (id === 'qiraat') setQiraat(true)")
+    expect(fs.readFileSync(path.join(ROOT, 'web/src/quran/read/model.ts'), 'utf8')).toContain("row('qiraat'),")
+    expect(fs.readFileSync(path.join(ROOT, 'web/src/quran/read/ReaderParts.tsx'), 'utf8')).toContain('data-testid={`open-${x.id}`}')
     // the sheets mount only once the button was pressed
     expect(sv).toMatch(/\{qiraat !== null && \(\s*<Suspense/)
   })

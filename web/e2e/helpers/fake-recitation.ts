@@ -8,9 +8,11 @@ const SILENCE = fs.readFileSync(path.resolve(import.meta.dirname, '../fixtures/s
 
 export async function fakeRecitation(
   page: Page,
-  o: { timing?: (sura: number) => [number, number, number][]; audio?: 'ok' | 'missing' } = {},
+  /** `recording`: another silent file than the eight seconds, for a test whose ayat need their own times. */
+  o: { timing?: (sura: number) => [number, number, number][]; audio?: 'ok' | 'missing'; recording?: { body: Buffer; type: string } } = {},
 ): Promise<string[]> {
   const requested: string[] = []
+  const { body, type } = o.recording ?? { body: SILENCE, type: 'audio/mpeg' }
   const timing = o.timing ?? (() => Array.from({ length: 300 }, (_, i): [number, number, number] => [i + 1, 500, 1000]))
   await page.route(/\/recitation\/(\d+)\/(\d+)\.json$/, (r) => {
     const [, read, sura] = r.request().url().match(/\/recitation\/(\d+)\/(\d+)\.json$/)!.map(Number)
@@ -20,14 +22,14 @@ export async function fakeRecitation(
     requested.push(r.request().url())
     if (o.audio === 'missing') return r.fulfill({ status: 404, body: '' })
     const m = (r.request().headers()['range'] ?? '').match(/bytes=(\d+)-(\d*)/)
-    if (!m) return r.fulfill({ status: 200, contentType: 'audio/mpeg', headers: { 'accept-ranges': 'bytes' }, body: SILENCE })
+    if (!m) return r.fulfill({ status: 200, contentType: type, headers: { 'accept-ranges': 'bytes' }, body })
     const from = Number(m[1])
-    const to = m[2] ? Math.min(Number(m[2]), SILENCE.length - 1) : SILENCE.length - 1
+    const to = m[2] ? Math.min(Number(m[2]), body.length - 1) : body.length - 1
     return r.fulfill({
       status: 206,
-      contentType: 'audio/mpeg',
-      headers: { 'accept-ranges': 'bytes', 'content-range': `bytes ${from}-${to}/${SILENCE.length}` },
-      body: SILENCE.subarray(from, to + 1),
+      contentType: type,
+      headers: { 'accept-ranges': 'bytes', 'content-range': `bytes ${from}-${to}/${body.length}` },
+      body: body.subarray(from, to + 1),
     })
   })
   return requested

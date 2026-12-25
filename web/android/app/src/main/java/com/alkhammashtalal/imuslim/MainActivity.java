@@ -52,6 +52,10 @@ public class MainActivity extends BridgeActivity {
         registerPlugin(com.alkhammashtalal.imuslim.suhoor.SuhoorAlarmPlugin.class);
         // «حفظ فيديو» of «شارك العلم» (add-on 0072-add169 §٢; video/): MediaCodec and MediaMuxer, to the gallery.
         registerPlugin(com.alkhammashtalal.imuslim.video.CardsVideoPlugin.class);
+        // The system ended the app in the background, and gives its screen back with the intent that first opened it: a
+        // tapped notification, widget or link is answered once, not again at every such return.
+        if (savedInstanceState != null || (getIntent().getFlags() & Intent.FLAG_ACTIVITY_LAUNCHED_FROM_HISTORY) != 0)
+            setIntent(new Intent(Intent.ACTION_MAIN).setClass(this, MainActivity.class));
         asLink(getIntent());
         super.onCreate(savedInstanceState);
         // Transparent bars with no scrim of the system's, in the light app's style (dark icons; the welcome page turns them

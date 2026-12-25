@@ -714,6 +714,14 @@
  "web/src/native/share-text.ts#PLAY_STORE_NAME": {
   "": "Play Store"
  },
+ "web/src/quran/read/strings.ts#READ": {
+  "fromAyah": "Daga aya ta {n}",
+  "repeatAyat": "Maimaita ayoyi",
+  "downloadSura": "Sauke surar",
+  "downloadSub": "Don saurare ba tare da intanet ba",
+  "fromStart": "Daga farkon surar",
+  "about": "Game da wannan bugu da karatun"
+ },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "Saurara",
   "listenAyah": "Saurari ayar",

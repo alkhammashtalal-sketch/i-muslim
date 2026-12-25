@@ -148,7 +148,16 @@ for (const s of STEPS)
     await expect(off).toContainText('مع أساس السماء')
     expect(Number(await off.locator('.bd-opt-pic').evaluate((e) => getComputedStyle(e).opacity))).toBeCloseTo(0.45, 2)
     expect((await stored(page)).draft.d[s.step]).toBe(s.pick)
-    await page.locator(`[data-testid=builder-opt-${s.pick}] [data-thumb=ready]`).waitFor({ timeout: 20_000 })
+    await page
+      .locator(`[data-testid=builder-opt-${s.pick}] [data-thumb=ready]`)
+      .waitFor({ timeout: 20_000 })
+      .catch(async (e: Error) => {
+        const at = await page.evaluate(() => ({
+          options: [...document.querySelectorAll<HTMLElement>('[data-testid^=builder-opt-]')].map((o) => `${o.dataset.testid} ${o.querySelector('[data-thumb]')?.getAttribute('data-thumb')} at ${Math.round(o.getBoundingClientRect().left)}`),
+          drawing: [...document.querySelectorAll('.bd-factory .mh-page')].map((p) => p.className),
+        }))
+        throw new Error(`${e.message}\n${JSON.stringify(at, null, 1)}`)
+      })
     await shot(page, `4-${s.step}-ar`)
   })
 

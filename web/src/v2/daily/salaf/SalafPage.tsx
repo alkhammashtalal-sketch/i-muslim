@@ -1,7 +1,9 @@
 // /today/salaf/<n>/share: the widget «من أقوال السلف»'s «شارك» (imuslim://today/salaf/<n>/share, add-on 0072-add10 §2):
 // the saying's card with its share image already open. /today/salaf/<n>: the same card without it (a «قصة وفائدة»
 // notification's tap, add-on 0072-add246 §4.3). The card is Arabic, as on the home page; the widget that links
-// here says «بالعربية» in its gallery. A number not in the list shows the home's link instead.
+// here says «بالعربية» in its gallery. A number not in the list (one since taken out of it) shows the day's saying,
+// never a lone link on an empty page (final-review-1224 أ4.5), and does not open the share image: it was asked for
+// another saying.
 import { lazy, Suspense, useMemo, useState } from 'react'
 import { langMeta, useI18n } from '../../../i18n'
 import { quoteNote } from '../arabic-marks'
@@ -33,10 +35,11 @@ export function SalafPage() {
 }
 
 function SalafPageBefore() {
-  const [card] = useState(() => salafOfPath(location.pathname))
+  const [named] = useState(() => salafOfPath(location.pathname))
+  const [card] = useState(() => named ?? salafOfDay())
   // The date goes on the image only when it is this Riyadh day's saying.
   const [day] = useState(() => (card && salafOfDay()?.n === card.n ? salafDay() : null))
-  const [sharing, setSharing] = useState(() => /\/share\/?$/.test(location.pathname))
+  const [sharing, setSharing] = useState(() => !!named && /\/share\/?$/.test(location.pathname))
   const [cards, setCards] = useState(false)
   const { lang } = useI18n()
   // Outside Arabic (the widget's «شارك» from any interface): «النص بالعربية» above the card, which stays Arabic, never

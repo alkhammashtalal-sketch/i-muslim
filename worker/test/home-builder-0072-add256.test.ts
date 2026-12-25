@@ -152,4 +152,17 @@ describe('«مظهر يومك»: the new looks drawn live (thumbs255)', () => {
     expect(t).toMatch(/import '\.\/thumbs\.css'/)
     expect(src('src/v2/home/builder/thumbs.css')).toMatch(/\.bd-factory \{/)
   })
+  // the gate of 25 Dec 2026: the question box's measuring copy was absolute at −10,000 px, so in a right-to-left page every
+  // drawing of a page with that box made the page 10,000 px wide, and the builder's row of choices jumped back to its start
+  it('nothing kept off the screen’s left widens the page: a box at −10,000 px is fixed (an absolute one counts in the page’s width)', () => {
+    const all = (dir: string): string[] =>
+      fs.readdirSync(path.join(WEB, dir), { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? all(`${dir}/${e.name}`) : /\.(tsx?|jsx?|css)$/.test(e.name) ? [`${dir}/${e.name}`] : []))
+    const far = all('src').flatMap((f) => {
+      const t = src(f)
+      // the block the offset stands in: from the brace before it to the brace after it
+      return [...t.matchAll(/-\d{4,}px/g)].map((m) => ({ f, block: t.slice(t.lastIndexOf('{', m.index), t.indexOf('}', m.index)) }))
+    })
+    expect(far.map((x) => x.f).sort()).toEqual(['src/v2/home/AskCard.tsx', 'src/v2/home/builder/thumbs.css'])
+    for (const x of far) expect(x.block, x.f).toMatch(/position: '?fixed/)
+  })
 })

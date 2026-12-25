@@ -6,6 +6,7 @@ import data from '../wudu-data.json'
 import { LessonHost } from '../lesson-host'
 import { mountLesson } from './lesson.js'
 import '../lesson-app.css'
+import '../lesson-buttons.css'
 import './lesson.css'
 
 export default function WuduLesson({ lang }: { lang: Lang }) {

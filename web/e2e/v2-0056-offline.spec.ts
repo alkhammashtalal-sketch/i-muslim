@@ -2,12 +2,16 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { DOWNLOADS } from '../src/quran/download-strings'
+import { RECITATION } from '../src/quran/recitation-strings'
 import { OFFLINE_SEARCH } from '../src/offline-search/strings'
 import { OFFLINE_LINE } from '../src/offline-line/strings'
 import offlineSearch from '../src/config/offline-search.json' with { type: 'json' }
 import AR from '../src/i18n/ar'
 import { fakeRecitation } from './helpers/fake-recitation'
 import { workerRoutes } from './helpers/worker-data'
+import { closeSheet, openOptions } from './helpers/reader-options'
+// The options of the text reader are the rows of «…» since its new screen (approved by Talal 24 December, reader-1224):
+// what was pressed before the first ayah is opened from there; what each sheet holds is checked as before.
 
 // Reply 0056 on a preview of next (never the live link): (أ) a sura downloaded from «استمع», played with no
 // connection, listed in «التنزيلات» with its size, and deleted; the whole Mushaf asked first, then paused; (ب) «اسأل»
@@ -44,20 +48,22 @@ test.describe('(أ) a downloaded recitation', () => {
     await fakeCdn(page)
     const t = DOWNLOADS.ar
     await page.goto('/quran/112?lang=ar')
-    const dl = page.getByTestId('sura-download')
+    const options = await openOptions(page)
+    const dl = options.getByTestId('sura-download')
     await expect(dl).toContainText('تنزيل (')
     await dl.click()
-    await expect(page.getByTestId('sura-downloaded')).toHaveText(t.downloaded)
-    if (SHOTS) await page.locator('.listen-bar').screenshot({ path: path.join(SHOTS, 'sura-downloaded-ar.png') })
-    // No connection: «استمع» still plays this sura, from the device; no «غير متصل» line under it.
+    await expect(options.getByTestId('sura-downloaded')).toHaveText(t.downloaded)
+    if (SHOTS) await options.screenshot({ path: path.join(SHOTS, 'sura-downloaded-ar.png') })
+    await closeSheet(page)
+    // No connection: «استمع» still plays this sura, from the device; the player's line never says why it could not.
     await context.setOffline(true)
     await page.evaluate(() => window.dispatchEvent(new Event('offline')))
     const listen = page.locator('.listen-bar .listen-main')
     await expect(listen).toBeEnabled()
-    await expect(page.locator('.listen-bar .listen-note')).toHaveCount(0)
+    await expect(page.locator('#reading-line')).not.toHaveText(RECITATION.ar.offline)
     await listen.click()
     await expect(page.locator('.listen-bar .listen-stop')).toBeVisible()
-    await expect(page.locator('.listen-bar .listen-note')).toHaveCount(0)
+    await expect(page.locator('#reading-line')).not.toHaveText(RECITATION.ar.offline)
     await page.locator('.listen-bar .listen-stop').click()
     await context.setOffline(false)
     await page.goto('/quran/downloads?lang=ar')
@@ -69,7 +75,7 @@ test.describe('(أ) a downloaded recitation', () => {
     await card.locator('[data-testid^="downloads-delete-"]').click()
     await expect(page.locator('.rd-empty')).toHaveText(t.empty)
     await page.goto('/quran/112?lang=ar')
-    await expect(page.getByTestId('sura-download')).toBeVisible()
+    await expect((await openOptions(page)).getByTestId('sura-download')).toBeVisible()
   })
 
   test('the whole Mushaf: its size, asked first, then sura by sura, paused and resumed', async ({ page }) => {

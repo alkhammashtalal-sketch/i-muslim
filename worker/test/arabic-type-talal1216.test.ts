@@ -169,3 +169,39 @@ describe('guard, §7 rule 6: the hamza letters in the display fonts', () => {
     expect(fs.readFileSync(path.join(WEB, 'src/v2/home/mihrab/mihrab.css'), 'utf8')).toMatch(/--mh-amiri: 'Amiri Arabic',/)
   })
 })
+
+// The app's Naskh is registered as «Amiri Arabic» (styles/amiri-text.css); no face is named «Amiri» alone. A rule that asks
+// for the bare name draws its text in the phone's own serif (Geeza Pro on the iPhone, another on Android, another on
+// GitHub), and until 25 December 2026 that was a hadith, the rain's, with the texts a share card quotes and the ayat quoted
+// in Ibn Kathir's English (CLAUDE.md §8: ayat and hadiths in Amiri).
+/** Titles that still name it, as seen on the phones so far: another face changes their look, so it is asked, not done
+ *  (relay/w1/0072-review-queue/gate-rest-1225). */
+const BARE_TITLES = [
+  'src/v2/cards/cards-fan.css|.cd-card-title',
+  'src/v2/cards/cards-fan.css|.cd-pick-title',
+  'src/v2/home/builder/builder.css|.bd-confirm-t',
+  'src/v2/home/builder/builder.css|.bd-h',
+  'src/v2/home/builder/builder.css|.bd-title',
+  'src/v2/home/sky/look-settings.css|.v2-build-title',
+  'src/v2/home/sky/sky-top.css|.sky-viewer-head h2',
+]
+
+describe('guard: the texts of the sources in the face the app has', () => {
+  const rules = walk(path.join(WEB, 'src'))
+    .filter((f) => f.endsWith('.css'))
+    .flatMap((f) =>
+      [...fs.readFileSync(f, 'utf8').replace(/\/\*[\s\S]*?\*\//g, '').matchAll(/([^{}]+)\{([^{}]*)\}/g)].map((m) => ({
+        at: `${path.relative(WEB, f)}|${m[1].trim().replace(/\s+/g, ' ')}`,
+        faces: (m[2].match(/(?:^|[;\s])font-family:\s*([^;]+)/)?.[1] ?? '').split(',').map((x) => x.trim().replace(/^['"]|['"]$/g, '')),
+      })),
+    )
+  it('no rule names «Amiri» alone, but the titles that are asked about', () => {
+    const bare = rules.filter((r) => r.faces.includes('Amiri') && !r.faces.slice(0, r.faces.indexOf('Amiri')).includes('Amiri Arabic'))
+    expect(bare.map((r) => r.at).sort()).toEqual(BARE_TITLES)
+  })
+  it('the rain’s hadith, a card’s quoted text and ayah, and the ayat in Ibn Kathir’s English: --font-text', () => {
+    for (const at of ['src/v2/home/sky/sky-top.css|.sky-rain-text', 'src/v2/cards/cards-fan.css|.cd-card-quote', "src/v2/reading/reading.css|.rd-qf p[dir='rtl']"])
+      expect(rules.find((r) => r.at === at)?.faces, at).toEqual(['var(--font-text)'])
+    expect(rules.find((r) => r.at === 'src/v2/cards/cards-fan.css|.cd-card-ayah')?.faces).toEqual(['Cards Hafs', 'var(--font-text)'])
+  })
+})

@@ -9,7 +9,10 @@ import { load, setup, type Screen } from './helpers/audit-screens'
 // the sheets «رتّب يومك» and the source sheet), in Arabic and English, at 390 px: every interactive element is brought to
 // the middle of the screen and its hit box measured. The hit box is what answers a touch: the element's own box, or
 // more where an invisible extension (padding with a negative margin, a pseudo-element) reaches past it, found by asking
-// what is under the points 22 px either side of its centre (the method of e2e/visual-audit-check.ts `geometry`).
+// what is under the points 22 px either side of its centre (the method of e2e/visual-audit-check.ts `geometry`). Chrome
+// answers for a point with the pixel to its right and below it, so the first and the last pixel of the 44 are asked at −22
+// and at +21; at ±21.5 the second reached half a pixel past them, into the next button's own 44 (the question's three in a
+// left-to-right language, each whole).
 // Exempt, as WCAG 2.5.8: an inline control among the words of its sentence (a link in a paragraph).
 //   BASE_URL=http://127.0.0.1:<port> npx playwright test e2e/touch-44-0072-add252.spec.ts --project=mobile
 //   TOUCH44_OUT=<folder> writes each screen's findings as JSON.
@@ -125,14 +128,17 @@ function small(): string[] {
     const c0 = cs.display === 'inline' && rects.length > 1 ? rects[0] : r
     const cx = Math.min(Math.max(c0.left + c0.width / 2, 0), vw - 1)
     const cy = Math.min(Math.max(c0.top + Math.min(c0.height, vh) / 2, 0), vh - 1)
-    const answers = (x: number, y: number) => {
-      if (x < 0 || y < 0 || x >= vw || y >= vh) return false
-      const h = document.elementFromPoint(x, y)
-      return !!h && (h === e || e.contains(h) || (h.tagName === 'LABEL' && h.contains(e)))
+    // what answers in its place, on each side it does not reach, is said beside it
+    const lost: string[] = []
+    const answers = (side: string, x: number, y: number) => {
+      const h = x < 0 || y < 0 || x >= vw || y >= vh ? null : document.elementFromPoint(x, y)
+      const ok = !!h && (h === e || e.contains(h) || (h.tagName === 'LABEL' && h.contains(e)))
+      if (!ok) lost.push(`${side} at ${x.toFixed(1)},${y.toFixed(1)}: ${h ? label(h) : 'off the screen'}`)
+      return ok
     }
-    const tall = r.height >= 43.5 || (answers(cx, cy - 21.5) && answers(cx, cy + 21.5))
-    const wide = r.width >= 43.5 || (answers(cx - 21.5, cy) && answers(cx + 21.5, cy))
-    if (!tall || !wide) out.push(`${Math.round(r.width)}×${Math.round(r.height)} ${label(e)}`)
+    const tall = r.height >= 43.5 || [answers('above', cx, cy - 22), answers('below', cx, cy + 21)].every(Boolean)
+    const wide = r.width >= 43.5 || [answers('left', cx - 22, cy), answers('right', cx + 21, cy)].every(Boolean)
+    if (!tall || !wide) out.push(`${Math.round(r.width)}×${Math.round(r.height)} ${label(e)} (${lost.join('; ')})`)
   }
   return [...new Set(out)]
 }

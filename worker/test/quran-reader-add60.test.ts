@@ -150,7 +150,8 @@ describe('§6 a range of suras', () => {
     expect(dl.rangeSuras(4, 2)).toEqual([2, 3, 4])
     expect(dl.rangeSuras(0, 200)).toHaveLength(114)
   })
-  it('its size before it starts: the bytes of its suras not on the device yet', () => {
+  it('its size before it starts: the bytes of its suras not on the device yet', async () => {
+    await dl.readSizes() // as the page has read them (Downloads.tsx useSizes)
     const r = dl.rangeLeft(54, 112, 114)
     expect(r.suras).toEqual([112, 113, 114])
     expect(r.bytes).toBe(dl.suraBytes(54, 112) + dl.suraBytes(54, 113) + dl.suraBytes(54, 114))

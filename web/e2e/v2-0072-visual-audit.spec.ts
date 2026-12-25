@@ -198,7 +198,12 @@ for (const lang of LANGS) {
           const clicked = await target
             .click({ timeout: 6000 })
             .then(() => '')
-            .catch((e: Error) => (/intercepts pointer events/.test(e.message) ? 'covered: ' + (e.message.match(/<[^>]+>/)?.[0] ?? '') : 'not pressable: ' + e.message.split('\n')[0].slice(0, 100)))
+            .catch((e: Error) => {
+              if (/intercepts pointer events/.test(e.message)) return 'covered: ' + (e.message.match(/<[^>]+>/)?.[0] ?? '')
+              // with the last thing it waited for: «Timeout exceeded» alone does not say why
+              const log = e.message.split('\n').map((x) => x.trim()).filter(Boolean)
+              return `not pressable: ${log[0].slice(0, 100)}${log.length > 1 ? ` (${log[log.length - 1].slice(0, 100)})` : ''}`
+            })
           await page.waitForTimeout(600)
           const opened = await popup
           const state = { chosen, field, focused: await target.evaluate((e) => document.activeElement === e, undefined, { timeout: 1000 }).catch(() => false) }

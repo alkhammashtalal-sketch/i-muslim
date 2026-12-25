@@ -167,9 +167,18 @@ describe('the Android guards', () => {
     expect(code(`${PKG}/MainActivity.java`)).toContain('registerPlugin(com.alkhammashtalal.imuslim.suhoor.SuhoorAlarmPlugin.class);')
     expect(code(`${PKG}/suhoor/SuhoorAlarmPlugin.java`)).toContain('@CapacitorPlugin(name = "SuhoorAlarm")')
   })
-  it('the adhan’s service is as it was (b1a9715b4); its receiver and plugin changed only for the guards (fix-f4-kb-1221)', () => {
+  it('the adhan’s service is as it was (b1a9715b4) but for what its notification opens (adhan-tap-1224); its receiver and plugin changed only for the guards (fix-f4-kb-1221) and that link', () => {
     const was = execFileSync('git', ['show', `b1a9715b4:${PKG}/adhan/AdhanService.java`], { cwd: ROOT, encoding: 'utf8' })
-    expect(read(`${PKG}/adhan/AdhanService.java`)).toBe(was)
+    // the tap alone: the link with the prayer is made in AdhanAlarmPlugin.openIntent; how it rings and stops is untouched
+    const tap: [string, string][] = [
+      ['import com.alkhammashtalal.imuslim.MainActivity;\n', ''],
+      ['notification(String title, String body, String stop) {\n', 'notification(String title, String body, String stop, String prayer) {\n'],
+      ['        Intent open = new Intent(this, MainActivity.class).setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_SINGLE_TOP);\n        open.setData(android.net.Uri.parse("imuslim://today/times"));\n', ''],
+      ['PendingIntent.getActivity(this, 0, open, ', 'PendingIntent.getActivity(this, 0, AdhanAlarmPlugin.openIntent(this, prayer), '],
+      ['getString(R.string.adhan_stop) : stop);\n', 'getString(R.string.adhan_stop) : stop, intent.getStringExtra("prayer"));\n'],
+    ]
+    for (const [x] of tap) expect(was.split(x), x).toHaveLength(2)
+    expect(read(`${PKG}/adhan/AdhanService.java`)).toBe(tap.reduce((t, [x, y]) => t.replace(x, y), was))
     // the suhoor never reaches the adhan's code (adhan-guard-f4.test.ts pins the guards themselves)
     for (const f of ['adhan/AdhanReceiver.java', 'adhan/AdhanAlarmPlugin.java', 'adhan/AdhanGuardRules.java']) expect(code(`${PKG}/${f}`), f).not.toMatch(/[Ss]uhoor/)
   })

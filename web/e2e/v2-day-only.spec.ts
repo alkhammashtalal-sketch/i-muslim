@@ -1,4 +1,4 @@
-import { expect, test, type Browser } from '@playwright/test'
+import { expect, test, type Browser, type Page, type Request } from '@playwright/test'
 
 // Reply 0043-add7 (Talal, 13 October): the first version is day only. With the phone on dark, the main pages are the
 // day pages pixel for pixel. One context per setting, warmed once so the fonts and pictures are cached, a fixed clock
@@ -6,6 +6,22 @@ import { expect, test, type Browser } from '@playwright/test'
 test.use({ serviceWorkers: 'block' })
 const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }
 const PAGES = ['/?lang=ar', '/?lang=en', '/today?lang=ar', '/today/qibla?lang=ar', '/today/times?lang=ar', '/sources?lang=ar', '/language?lang=ar', '/quran?lang=ar']
+
+/** The page opened and its network quiet, its late pieces in. A page whose network is never quiet says which requests are
+ *  still open and which were asked last, in half a minute: on GitHub «المصادر» stood so till the test's own end, four
+ *  tries of four, without a word of what it waited for (runs 51572378105, 51573848995). */
+async function openQuiet(page: Page, url: string) {
+  const open = new Set<Request>()
+  const asked: string[] = []
+  const name = (r: Request) => `${r.method()} ${r.url()}`
+  page.on('request', (r) => (open.add(r), asked.push(name(r))))
+  page.on('requestfinished', (r) => open.delete(r))
+  page.on('requestfailed', (r) => open.delete(r))
+  await page.goto(url)
+  await page.waitForLoadState('networkidle', { timeout: 30_000 }).catch(() => {
+    throw new Error(`${url}: the network is never quiet; still open: ${[...open].map(name).join(', ') || 'none'}; of ${asked.length} asked the last: ${asked.slice(-5).join(', ')}`)
+  })
+}
 
 async function captureAll(browser: Browser, baseURL: string, colorScheme: 'light' | 'dark') {
   const ctx = await browser.newContext({ baseURL, viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, colorScheme, reducedMotion: 'reduce', serviceWorkers: 'block' })
@@ -21,7 +37,7 @@ async function captureAll(browser: Browser, baseURL: string, colorScheme: 'light
   for (const url of ['/?lang=ar', ...PAGES]) {
     const page = await ctx.newPage()
     await page.clock.setFixedTime(new Date('2026-10-13T20:00:00Z'))
-    await page.goto(url, { waitUntil: 'networkidle' })
+    await openQuiet(page, url)
     await page.evaluate(() => document.fonts.ready)
     await page.waitForTimeout(800)
     // the page settled: on a busy machine the default look's sky was still being drawn 800 ms in, and the day and night

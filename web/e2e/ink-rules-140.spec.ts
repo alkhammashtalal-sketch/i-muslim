@@ -53,7 +53,7 @@ async function open(page: Page, d: (typeof DEVICES)[number], lang: string, at: k
   await cdp.send('Emulation.setSafeAreaInsetsOverride' as never, { insets: { top: d.safe, bottom: d.bottom, left: 0, right: 0 } } as never)
   await page.clock.setFixedTime(new Date(TIMES[at]))
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
-  await page.route('**/api/**', (r) => r.abort())
+  await page.route(/^https?:\/\/[^/]+\/api\//, (r) => r.abort())
   const store: Record<string, string> = {
     'muslim.welcome.v1': '1',
     'imuslim.settings.v1': JSON.stringify({ lang, content: lang, fontSize: 'md', simple: false }),

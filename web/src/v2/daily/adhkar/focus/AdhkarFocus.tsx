@@ -36,6 +36,7 @@ import { ShareFailed, useShareCards } from '../../../cards/ShareAsCard'
 import { shareable } from '../../../cards/shareable'
 import { listDeck } from '../../mawaqif/share-dhikr'
 import { watchInk } from '../../../ink-centre'
+import { wholeWords } from '../../../longest-word'
 import { countKey, loadCounts, saveCounts, type AdhkarItem, type AdhkarPart } from '../adhkar-model'
 import { FoldBody, SayBox } from '../Adhkar'
 import { VirtueBlock, type NotesFile } from '../Virtue'
@@ -177,6 +178,8 @@ export default function AdhkarFocus({ part, items, error, onRetry, opened, say, 
   // the CSS entrance where document.startViewTransition is missing (iOS 15–17), or the fade with less motion
   const [enter, setEnter] = useState<'left' | 'right' | 'fade' | null>(null)
   const root = useRef<HTMLDivElement>(null)
+  const title = useRef<HTMLHeadingElement>(null)
+  useLayoutEffect(() => (title.current ? wholeWords(title.current) : undefined), [part, lang])
   const stage = useRef<HTMLElement>(null)
   const card = useRef<HTMLElement>(null)
   const moreBtn = useRef<HTMLButtonElement>(null)
@@ -435,7 +438,9 @@ export default function AdhkarFocus({ part, items, error, onRetry, opened, say, 
         <button type="button" className="fx-ib" aria-label={t.back} onClick={back}>
           <IconChevronBack size={22} />
         </button>
-        <h1 className="fx-title">{s.cat[part]}</h1>
+        <h1 ref={title} className="fx-title">
+          {s.cat[part]}
+        </h1>
         <button type="button" className="fx-pill" onClick={onList} data-testid="focus-list">
           <span className="fx-pill-in">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true" focusable="false">

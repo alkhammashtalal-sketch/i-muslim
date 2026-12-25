@@ -55,9 +55,8 @@ for (const width of [390, 320]) {
       const total = await scroller.evaluate((e) => e.scrollHeight)
       for (let y = 0; y <= total; y += 600) {
         await scroller.evaluate((e, top) => e.scrollTo(0, top), y)
-        const o = await overflow(page)
-        expect(o.scroll, `${lang} ${width}: horizontal scroll at ${y}`).toBe(false)
-        expect(o.out, `${lang} ${width}: past the edge at ${y}`).toEqual([])
+        // both at once: what runs past the edge named beside the scroll it makes
+        expect(await overflow(page), `${lang} ${width}: past the edge, or a horizontal scroll, at ${y}`).toEqual({ out: [], scroll: false })
       }
     })
   }

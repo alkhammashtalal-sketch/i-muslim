@@ -6,6 +6,9 @@ import linksDown from '../src/config/links-down.json' with { type: 'json' }
 import notesConfig from '../src/config/translator-notes.json' with { type: 'json' }
 import { QIRAAT } from '../src/quran/qiraat-strings'
 import { TODAY } from '../src/v2/daily/strings-today'
+import { openRow } from './helpers/reader-options'
+// The options of the text reader are the rows of «…» since its new screen (approved by Talal 24 December, reader-1224):
+// what was pressed before the first ayah is opened from there; what each sheet holds is checked as before.
 // Our server's routes only (/api/… at the root): on vite dev a glob «**/api/**» also caught the app's own modules
 // under /src/api/ and the page never started (release 1.3's e2e pass).
 const API = /^https?:\/\/[^/]+\/api\//
@@ -62,7 +65,7 @@ test.describe('«القراءات» (decisions 5 and 7)', () => {
     page.on('request', (r) => /mp3quran/.test(r.url()) && audio.push(r.url()))
     await page.addInitScript(() => localStorage.getItem('imuslim.reader.v1') || localStorage.setItem('imuslim.reader.v1', JSON.stringify({ mode: 'mushaf' })))
     await page.goto('/quran/1?lang=ar')
-    await page.getByTestId('open-qiraat').click()
+    await openRow(page, 'qiraat')
     const sheet = page.getByTestId('qiraat-sheet')
     await expect(sheet).toBeVisible()
 
@@ -106,11 +109,11 @@ test.describe('«القراءات» (decisions 5 and 7)', () => {
       localStorage.getItem('imuslim.reader.v1') || localStorage.setItem('imuslim.reader.v1', JSON.stringify({ mode: 'mushaf' }))
     })
     await page.goto('/quran/1?lang=en')
-    await page.getByTestId('open-qiraat').click()
+    await openRow(page, 'qiraat')
     await expect(page.getByTestId('qiraa-audio-3')).toContainText('A recitation in this narration; the text shown is Hafs')
     await page.getByTestId('qiraa-warsh').click()
     await expect(page.locator('.mushaf[data-mushaf=warsh]')).toBeVisible()
-    await page.getByTestId('open-qiraat').click()
+    await openRow(page, 'qiraat')
     await expect(page.getByTestId('qiraa-audio-3')).toContainText('the text shown is Warsh')
     await page.getByTestId('qiraa-audio-3').scrollIntoViewIfNeeded()
     await shot(page, 'd7-en-audio-only-warsh-390.png')

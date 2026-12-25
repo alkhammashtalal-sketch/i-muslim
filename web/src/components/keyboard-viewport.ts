@@ -18,6 +18,9 @@ const KEYBOARD_PX = 120
 const BAR_ROOM_PX = 60
 /** Between the field and the keyboard. */
 const EDGE_PX = 12
+/** The same on iOS 26, whose keyboard's bar («تم») is a glass capsule over the page's last 24 pt (the 17 Pro Max: the page
+ *  ends at 576.7, the capsule begins at 553.3); before it the bar was the keyboard's own, outside the page. */
+const EDGE_GLASS_PX = 36
 /** WebKit on the iPhone enlarges the whole page to a tapped field whose letters are under this (16/its size): the library's
  *  search (15px), and every field at the app's «صغير». The page is then wider than the screen and its edge is cut (the
  *  language button, a card, the field's own frame; cloud run 51630045008). Such a field's letters are this size while it
@@ -25,6 +28,9 @@ const EDGE_PX = 12
 const FIELD_PX = 16
 
 const typing = (el: Element | null): el is HTMLElement => el instanceof HTMLTextAreaElement || (el instanceof HTMLInputElement && !/^(button|checkbox|radio|range|submit|reset|file|color|image|hidden)$/.test(el.type)) || (el instanceof HTMLElement && el.isContentEditable)
+
+/** What WebKit enlarges the page for when it takes the focus: a field, and a list to choose from. */
+const zooms = (el: Element | null): el is HTMLElement => typing(el) || el instanceof HTMLSelectElement
 
 /** In the column's flow: inside .column, with no fixed ancestor (a sheet, a dialog, a bar) on the way. */
 export function inColumnFlow(el: HTMLElement): boolean {
@@ -37,6 +43,10 @@ export function watchKeyboardViewport(win: Window = window): () => void {
   const vv = win.visualViewport
   if (!vv) return () => {}
   const root = win.document.documentElement
+  // -webkit-touch-callout: WebKit on the iPhone and the iPad alone; no other engine enlarges the page by itself. Anchor
+  // positioning came to it with iOS 26, as the glass did.
+  const enlarges = typeof CSS !== 'undefined' && CSS.supports('-webkit-touch-callout', 'none')
+  const edge = enlarges && CSS.supports('anchor-name', '--a') ? EDGE_GLASS_PX : EDGE_PX
   /** The column held, while the keyboard is up; null with it down. */
   let col: HTMLElement | null = null
   let h = -1
@@ -46,18 +56,18 @@ export function watchKeyboardViewport(win: Window = window): () => void {
    *  iPhone (innerHeight with it, measured in the simulator: 363 of the SE's 667, lifted by 304), the column does not. */
   let full = 0
   /** The page's end room for the floating bar (v2-shell.css, about 104 px) is empty over the keyboard, which covers the
-   *  bar: cut to EDGE_PX while typing, so a short screen keeps its field in sight (the reciters' search on the SE). */
+   *  bar: cut to `edge` while typing, so a short screen keeps its field in sight (the reciters' search on the SE). */
   const cut = (el: HTMLElement) => {
     const p = el.closest<HTMLElement>('.scroll')
     if (p === page) return
     page?.style.removeProperty('padding-bottom')
     page = p && parseFloat(getComputedStyle(p).paddingBottom) > BAR_ROOM_PX ? p : null
-    page?.style.setProperty('padding-bottom', `${EDGE_PX}px`)
+    page?.style.setProperty('padding-bottom', `${edge}px`)
   }
   /** The field just over the keyboard, whole: at the end of its scroller, as a sticky head may cover the top. */
   const show = (el: HTMLElement) =>
     void win.requestAnimationFrame(() => {
-      el.style.setProperty('scroll-margin-bottom', `${EDGE_PX}px`)
+      el.style.setProperty('scroll-margin-bottom', `${edge}px`)
       el.scrollIntoView?.({ block: 'end' })
       el.style.removeProperty('scroll-margin-bottom')
     })
@@ -104,8 +114,6 @@ export function watchKeyboardViewport(win: Window = window): () => void {
     if (win.scrollY !== 0) win.scrollTo(0, 0)
   }
   const later = () => win.setTimeout(update, 60)
-  // -webkit-touch-callout: WebKit on the iPhone and the iPad alone; no other engine enlarges the page by itself
-  const enlarges = typeof CSS !== 'undefined' && CSS.supports('-webkit-touch-callout', 'none')
   let raised: HTMLElement | null = null
   const lower = () => {
     raised?.style.removeProperty('font-size')
@@ -113,19 +121,20 @@ export function watchKeyboardViewport(win: Window = window): () => void {
   }
   // the field left, not the one pressed next (its press comes before this one's blur)
   const left = (e: Event) => void (e.target === raised && lower())
-  // on the press, before the focus: WebKit reads the field's size as it takes the focus. A press on a label is its field's.
+  // on the press, before the focus: WebKit reads the field's size as it takes the focus, after «focus» and before «focusin»
+  // (a field the page itself focuses, the keyboard's arrows). A press on a label is its field's.
   const raise = (e: Event) => {
     const t = e.target instanceof HTMLElement ? e.target : null
     const el = (t?.closest('label') as HTMLLabelElement | null)?.control ?? t
     if (el === raised) return
     lower()
-    if (!typing(el) || el.style.fontSize || !(parseFloat(getComputedStyle(el).fontSize) < FIELD_PX)) return
+    if (!zooms(el) || el.style.fontSize || !(parseFloat(getComputedStyle(el).fontSize) < FIELD_PX)) return
     el.style.setProperty('font-size', `${FIELD_PX}px`)
     raised = el
   }
   if (enlarges) {
     win.document.addEventListener('mousedown', raise, true)
-    win.document.addEventListener('focusin', raise)
+    win.document.addEventListener('focus', raise, true)
     win.document.addEventListener('focusout', left)
   }
   vv.addEventListener('resize', update)
@@ -140,7 +149,7 @@ export function watchKeyboardViewport(win: Window = window): () => void {
     win.document.removeEventListener('focusin', later)
     win.document.removeEventListener('focusout', later)
     win.document.removeEventListener('mousedown', raise, true)
-    win.document.removeEventListener('focusin', raise)
+    win.document.removeEventListener('focus', raise, true)
     win.document.removeEventListener('focusout', left)
     lower()
   }

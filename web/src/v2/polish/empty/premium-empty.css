@@ -34,6 +34,13 @@
 .pe[data-light='night'] {
   background: #0f1f45 url('/art/lapis3x.webp') center top / 384px;
 }
+/* the same ground under the floating bar (polish/start.ts layGround): the two rules above, on a box of the page's size */
+.polish-ground {
+  background: #f3e9d2 url('./art/paper2.webp') 0 0 / 360px;
+}
+.polish-ground[data-light='night'] {
+  background: #0f1f45 url('/art/sky-lapis.png') center top / cover no-repeat;
+}
 
 /* ── The head: polish/header/painted-header.css; the pill and the tag on its bar ── */
 .pe-pill,
@@ -132,6 +139,18 @@
   color: #1e3a6b;
   text-align: center;
 }
+/* Words taller than its clear window (a name on two lines, the phone's larger text; whole-words.ts fitCart): the same
+ * piece in nine slices, its bands as thick as at its usual height and its ends as wide, only its middle taller, so no
+ * line of the words lies on the pattern. */
+.pe-cart.is-tall {
+  padding-top: 17px;
+  padding-bottom: 17px;
+  background: none;
+  border-image: url('./art/cartouche.png') 54 200 fill / 15.6px 20% / 0 stretch;
+}
+.pe[data-light='night'] .pe-cart.is-tall {
+  background: linear-gradient(#f6eedb, #f6eedb) center / 74% calc(100% - 24px) no-repeat;
+}
 .pe-sub {
   margin: -8px 0 14px;
   font-size: 0.875rem;
@@ -173,6 +192,11 @@
   line-height: 1.9;
   text-align: center;
   color: #1a1610;
+}
+/* under its topic's tag, which grows with the phone's text (10 at the usual one, as above) */
+.pe-ttag ~ blockquote .pe-saying {
+  margin-top: 10px;
+  margin-top: max(10px, calc(1rem - 6px));
 }
 .pe-saying .sl-gloss {
   font-weight: 400;
@@ -325,9 +349,17 @@
   mix-blend-mode: normal;
 }
 .pe-cnt {
+  white-space: nowrap;
   font-size: 0.8125rem;
   font-weight: 500;
   color: var(--pe-muted);
+}
+
+/* A field's hint whole in its field (v2/fit-hint.ts): set only where the hint at its own size is wider than the field */
+.pe input[style*='--hint']::placeholder,
+.pe textarea[style*='--hint']::placeholder {
+  font-size: var(--hint);
+  line-height: var(--hint-line);
 }
 
 /* The topics: one row that scrolls across */

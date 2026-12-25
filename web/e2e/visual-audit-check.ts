@@ -81,13 +81,22 @@ export function geometry(lang: string): string[] {
     }
     return ownText(e)
   }
+  // The floating bar out of the screen on purpose: it steps aside while «بعد الصلاة» stands in its place (the tasbih, item 7
+  // of its design: src/v2/nav/useBarAutoHide.ts COVER_ALWAYS), and tasbih-inapp-140.spec.ts holds it to that. Its links
+  // are measured on every other screen; anywhere else a bar out of the screen is a finding.
+  const aside = (e: Element) => !!e.closest('.v2-nav.is-hidden') && !!document.querySelector('.tasbih-after, .tb-after')
   for (const e of els) {
+    if (aside(e)) continue
     const he = e as HTMLElement
     he.scrollIntoView({ block: 'center', inline: 'nearest', behavior: 'instant' as ScrollBehavior })
     const r = e.getBoundingClientRect()
     const L = A.label(e)
-    // Whole on the screen.
-    if (r.left < -1 || r.right > vw + 1 || (r.height <= vh && (r.top < -1 || r.bottom > vh + 1)))
+    // Whole on the screen. A question of the strip under the box is whole on one line and dragged sideways (add-on
+    // 0072-add271, 2 December): one longer than the strip itself cannot be, so there the strip is asked to be, and
+    // fit-check.ts, run on the same screen, asks that the drag reaches all of the question.
+    const strip = e.closest('.mh-strip')
+    const q = strip && r.width > strip.clientWidth ? strip.getBoundingClientRect() : r
+    if (q.left < -1 || q.right > vw + 1 || (r.height <= vh && (r.top < -1 || r.bottom > vh + 1)))
       out.push(`off-screen ${Math.round(r.left)},${Math.round(r.top)}..${Math.round(r.right)},${Math.round(r.bottom)} of ${vw}×${vh} ${L}`)
     // Not covered: what is under its centre is itself, inside it, or the label it belongs to. (A link that wraps over
     // two lines: the centre of its first line, since the middle of its box may fall between the words.)
@@ -103,9 +112,9 @@ export function geometry(lang: string): string[] {
     // An icon-only control: its icon in its middle.
     const icons = [...e.querySelectorAll('svg, img')].filter((x) => !x.parentElement?.closest('svg') && x.getBoundingClientRect().width > 2)
     if (icons.length === 1 && !visibleText(e)) {
-      const q = icons[0].getBoundingClientRect()
-      const dx = q.left + q.width / 2 - (r.left + r.width / 2)
-      const dy = q.top + q.height / 2 - (r.top + r.height / 2)
+      const i = icons[0].getBoundingClientRect()
+      const dx = i.left + i.width / 2 - (r.left + r.width / 2)
+      const dy = i.top + i.height / 2 - (r.top + r.height / 2)
       if (Math.abs(dx) > 1.5 || Math.abs(dy) > 1.5) out.push(`icon-off ${dx.toFixed(1)},${dy.toFixed(1)} ${L}`)
     }
     // The touch area.
@@ -114,14 +123,16 @@ export function geometry(lang: string): string[] {
     // in a paragraph or an ayah's number in its text.
     const inline = cs.display.startsWith('inline') && !!e.parentElement && (e.parentElement.textContent ?? '').trim().length > (e.textContent ?? '').trim().length + 2
     // The area that answers a touch: the box, or more where an invisible extension (a pseudo-element) reaches past it,
-    // found by asking what is under the points 22 px either side of its centre.
+    // found by asking what is under the points 22 px either side of its centre: the first and the last pixel of the 44, at
+    // −22 and at +21, since Chrome answers for a point with the pixel to its right and below it (at ±21.5 the second was
+    // half a pixel past the 44, in the next button's own).
     const answers = (x: number, y: number) => {
       if (x < 0 || y < 0 || x >= vw || y >= vh) return false
       const h = document.elementFromPoint(x, y)
       return !!h && (h === e || e.contains(h))
     }
-    const tall = r.height >= 43.5 || (answers(cx, cy - 21.5) && answers(cx, cy + 21.5))
-    const wide = r.width >= 43.5 || (answers(cx - 21.5, cy) && answers(cx + 21.5, cy))
+    const tall = r.height >= 43.5 || (answers(cx, cy - 22) && answers(cx, cy + 21))
+    const wide = r.width >= 43.5 || (answers(cx - 22, cy) && answers(cx + 21, cy))
     if (!inline && (!tall || !wide)) out.push(`small ${Math.round(r.width)}×${Math.round(r.height)} ${L}`)
     // Text that runs out of it: an element of its own text, wider than its box (and not a box that scrolls).
     for (const t of [e, ...e.querySelectorAll('*')]) {
@@ -159,10 +170,27 @@ export function geometry(lang: string): string[] {
     return document.documentElement
   }
   const layers = new Map(els.map((e) => [e, layer(e)]))
+  // What a control takes of the page: its box; of a text field that draws nothing of its own (no border, no ground, no
+  // shadow) the box of its text, without its empty padding: the home's question field is moved whole by its ink to the
+  // middle of the capsule (add-on 0072-add286 §3; the capsule is the form's), so 4 px of its padding pass under the row
+  // of buttons, which are drawn and touched over it.
+  const place = (e: Element) => {
+    const r = e.getBoundingClientRect()
+    if (!e.matches('textarea, input')) return r
+    const cs = getComputedStyle(e)
+    const px = (k: string) => parseFloat(cs.getPropertyValue(k)) || 0
+    const drawn =
+      ['top', 'right', 'bottom', 'left'].some((k) => px(`border-${k}-width`) > 0) ||
+      !/^(transparent|rgba\(0, 0, 0, 0\))$/.test(cs.backgroundColor) ||
+      cs.backgroundImage !== 'none' ||
+      cs.boxShadow !== 'none'
+    if (drawn) return r
+    return new DOMRect(r.left + px('padding-left'), r.top + px('padding-top'), r.width - px('padding-left') - px('padding-right'), r.height - px('padding-top') - px('padding-bottom'))
+  }
   const pass = () => {
     const rs = els
       .filter((e) => layers.get(e))
-      .map((e) => ({ e, r: e.getBoundingClientRect() }))
+      .map((e) => ({ e, r: place(e) }))
       .filter(({ r }) => r.bottom > 0 && r.top < vh && r.width > 0)
     for (let i = 0; i < rs.length; i++)
       for (let j = i + 1; j < rs.length; j++) {

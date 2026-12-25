@@ -12,3 +12,9 @@
     padding-left: 2px;
   }
 }
+/* The search's hint, whole in its field at a large text (index-fit.ts): its size and its line, set only when the hint at
+ * the field's own size is wider than the field; the letters typed keep the field's size. */
+.reader-search input::placeholder {
+  font-size: var(--hint, 1em);
+  line-height: var(--hint-line, inherit);
+}

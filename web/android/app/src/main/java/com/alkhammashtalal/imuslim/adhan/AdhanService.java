@@ -17,7 +17,6 @@ import android.os.Build;
 import android.os.IBinder;
 import androidx.core.app.NotificationCompat;
 import androidx.core.app.ServiceCompat;
-import com.alkhammashtalal.imuslim.MainActivity;
 import com.alkhammashtalal.imuslim.R;
 import java.io.File;
 
@@ -81,10 +80,8 @@ public class AdhanService extends Service {
         nm.createNotificationChannel(c);
     }
 
-    private Notification notification(String title, String body, String stop) {
-        Intent open = new Intent(this, MainActivity.class).setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_SINGLE_TOP);
-        open.setData(android.net.Uri.parse("imuslim://today/times"));
-        PendingIntent tap = PendingIntent.getActivity(this, 0, open, PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
+    private Notification notification(String title, String body, String stop, String prayer) {
+        PendingIntent tap = PendingIntent.getActivity(this, 0, AdhanAlarmPlugin.openIntent(this, prayer), PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
         PendingIntent end = PendingIntent.getService(this, 1, new Intent(this, AdhanService.class).setAction(ACTION_STOP), PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
         return new NotificationCompat.Builder(this, CHANNEL)
             .setSmallIcon(R.drawable.ic_stat_muslim)
@@ -113,7 +110,7 @@ public class AdhanService extends Service {
         String stop = intent.getStringExtra("stop");
         float volume = intent.getFloatExtra("volume", 1f);
         channel(intent.getStringExtra("channel"));
-        Notification n = notification(title == null ? "" : title, body == null ? "" : body, stop == null ? getString(R.string.adhan_stop) : stop);
+        Notification n = notification(title == null ? "" : title, body == null ? "" : body, stop == null ? getString(R.string.adhan_stop) : stop, intent.getStringExtra("prayer"));
         int type = Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q ? ServiceInfo.FOREGROUND_SERVICE_TYPE_MEDIA_PLAYBACK : 0;
         ServiceCompat.startForeground(this, NOTIFICATION, n, type);
         File f = file == null ? null : new File(soundsDir(this), file);

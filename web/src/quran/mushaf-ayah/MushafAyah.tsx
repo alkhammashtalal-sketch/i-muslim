@@ -99,11 +99,18 @@ type AyahProps = {
    *  place of the drawn words; left out, the drawn text itself. */
   srText?: string
   /** A span (shown as a block) where a paragraph cannot stand (inside a lesson's ayah button). */
+  /** 'p' under a sura's head (the day's card, the answers); 'span' where there is none (a lesson's ayah button). */
   as?: 'p' | 'span'
   /** Under the ayah where it is drawn from the Complex's file (its Hafs text, or its page's glyphs matched to it): the
    *  Complex's source line, where the place's own source line names (أ). */
   complexSource?: boolean
 }
+
+/** The room above an ayah drawn in the text font (Amiri) under a sura's head (SuraFrameHead): its waqf marks stand 1.815em
+ *  over the baseline (all the Quran's 20,002 words measured), 0.47em to 0.57em of it above the first line's box, and lay on
+ *  «آياتها ٢٨٦» (2:5, 2:255; final-review-1224 أ4.3). 8 px stay between them. The Complex's fonts keep their marks inside
+ *  the line and need none. Written here, not in a style sheet: the first screen's has no byte left (budget-0072-add160). */
+export const UNDER_HEAD: CSSProperties = { paddingTop: 'calc(0.57em + 2px)' }
 
 const defaultMark = (n: string) => <Mkp n={n} size={26} />
 
@@ -166,7 +173,7 @@ function AyahFace({ sura, aya, fallback, srHidden, className = '', mark = defaul
       </Tag>
     )
   return (
-    <Tag className={`ma ma-text ${className}`.trim()} lang="ar" dir="rtl" data-face="text" {...attrs}>
+    <Tag className={`ma ma-text ${className}`.trim()} lang="ar" dir="rtl" data-face="text" style={Tag === 'p' ? UNDER_HEAD : undefined} {...attrs}>
       <AyahEnd text={text} hidden={srHidden || !!own}>
         {own ? <span aria-hidden="true">{mark(n)}</span> : mark(n)}
       </AyahEnd>

@@ -85,6 +85,18 @@ export function placeAt(step: Step, frame: number): number {
   return step.from + ease((frame + 1) / (step.frames + 1))
 }
 
+/** The fan's place at each frame of a clip, in order. */
+export const placesOf = (clip: Clip): number[] => clip.steps.flatMap((s) => Array.from({ length: s.frames }, (_, f) => placeAt(s, f)))
+
+/** The frame after `f` for a recorder in real time, `ms` into the clip (`places.length`: the clip's end): the next one, or
+ *  on a machine that paints fewer than 30 a second the one due now, those whose time has passed left out, so that each card
+ *  still has its 3 s and a clip its 60 s at most. Never past a card's first frame at rest: every card is shown, however
+ *  slow the machine. */
+export function nextFrame(places: number[], f: number, ms: number): number {
+  const rest = places.findIndex((p, i) => i > f && Number.isInteger(p) && p !== places[i - 1])
+  return Math.min(Math.max(f + 1, Math.floor((ms * VIDEO.fps) / 1000)), rest < 0 ? places.length : rest)
+}
+
 /** The distinct pictures of a clip, in order, each with how many frames it lasts: a hold is one picture for all its
  *  frames, a turn one picture a frame. What the native writers are given (CardsVideo plugins). */
 export function shotsOf(clip: Clip): { place: number; frames: number }[] {

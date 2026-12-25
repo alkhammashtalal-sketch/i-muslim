@@ -38,6 +38,7 @@ import { useDaySky } from '../../daily/day-clock'
 import { TimeLayer } from '../../daily/names/time-layers-lazy'
 import { lightOf } from '../../home/wcard/wcard-model'
 import { InkDraw } from '../../in-style'
+import { useWholeWords } from '../../whole-words'
 import { PE_FRAMES } from '../empty/PremiumPage'
 import { markBack, pressTap, slideFrom, takeWay } from '../empty/motion-empty'
 import { loadQiblaRemind, saveQiblaRemind, useQiblaRemind } from './qibla-remind-prefs'
@@ -198,6 +199,7 @@ export default function QiblaPremium() {
   // The page: its way in, a press's light tap, and its framed texts centred by their ink (as PremiumPage.tsx).
   const root = useRef<HTMLDivElement>(null)
   const [from] = useState(() => slideFrom(takeWay(), rtl))
+  useWholeWords(root)
   useEffect(() => {
     const el = root.current
     if (!el) return

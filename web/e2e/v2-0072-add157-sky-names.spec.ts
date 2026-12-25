@@ -49,10 +49,12 @@ async function siriusCard(page: Page) {
   return sc
 }
 
+// spelt by the one rule set of the Names, the adhkar and the sky (shared/pron-schemes.ts) since decision 410 (Talal,
+// 1 December; built and accepted in 414): the ʿayn and the long vowels written, the article's capital, the sun letter doubled
 const CASES = [
-  { lang: 'en', pron: "ash-Shi'ra al-Yamaniyya", script: /[A-Za-z]/, cons: 'الكلب الأكبر · al-Kalb al-Akbar' },
-  { lang: 'hi', pron: 'अश-शिरा अल-यमानिय्या', script: /[ऀ-ॿ]/, cons: 'الكلب الأكبر · अल-कल्ब अल-अक्बर' },
-  { lang: 'ja', pron: 'アシュ・シラー・アル・ヤマーニッヤ', script: /[゠-ヿ]/, cons: 'الكلب الأكبر · アル・カルブ・アル・アクバル' },
+  { lang: 'en', pron: 'Ash-Shiʿrā al-Yamāniyya', script: /[A-Za-z]/, cons: 'الكلب الأكبر · Al-Kalb al-Akbar' },
+  { lang: 'hi', pron: 'अश-शिअरा अल-यमानिय्या', script: /[ऀ-ॿ]/, cons: 'الكلب الأكبر · अल-कल्ब अल-अक्बर' },
+  { lang: 'ja', pron: 'アッ・シラー・アル・ヤマーニイヤ', script: /[゠-ヿ]/, cons: 'الكلب الأكبر · アル・カルブ・アル・アクバル' },
 ]
 
 for (const c of CASES) {

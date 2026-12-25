@@ -31,6 +31,7 @@ import { lightOf } from '../../home/wcard/wcard-model'
 import { InStyle } from '../../in-style'
 import { IcGlobeSmall } from '../../lang/icons'
 import type { InkAxes } from '../../ink-centre'
+import { useWholeWords } from '../../whole-words'
 import { PaintedHeader } from '../header/PaintedHeader'
 import { markBack, pressTap, slideFrom, takeWay } from '../empty/motion-empty'
 import { Medal, PE_FRAMES } from '../empty/PremiumPage'
@@ -246,7 +247,8 @@ function OfflineExtras() {
 }
 
 /** welcomeTitle on one line (19:15): the largest size up to Amiri 27 that fits, down to 15 px; a longer title (a language
- *  whose words run longer than the screen at 15 px) wraps, balanced. */
+ *  whose words run longer than the screen at 15 px) wraps, balanced. At a larger text of the phone the 15 grows with it, so
+ *  the title is never smaller than the lines under it. */
 function useOneLine() {
   const ref = useRef<HTMLHeadingElement>(null)
   useLayoutEffect(() => {
@@ -256,7 +258,7 @@ function useOneLine() {
       el.style.removeProperty('font-size')
       el.classList.remove('is-wrap')
       const max = parseFloat(getComputedStyle(el).fontSize) || 27
-      const min = Math.min(max, 15)
+      const min = Math.min(max, 15 * Math.max(1, (parseFloat(getComputedStyle(document.documentElement).fontSize) || 16) / 16))
       let size = max
       while (el.scrollWidth > el.clientWidth + 0.5 && size > min) {
         size -= 0.5
@@ -411,6 +413,7 @@ export default function AskPremium({ turns, renderRes, online, busy, onAsk, onOp
   const light = lightOf(useDaySky().state)
   const root = useRef<HTMLDivElement>(null)
   const [from] = useState(() => slideFrom(takeWay(), rtl))
+  useWholeWords(root)
   const start = turns.length === 0
   const open = useCallback(
     (q: string, raw: string) => {
@@ -487,6 +490,8 @@ export default function AskPremium({ turns, renderRes, online, busy, onAsk, onOp
   // The page under the start screen's held box (ask-premium.css .ak-under): the page's screen-high paper and light, its
   // foot kept on the screen's foot (--ak-d: how far the box's foot stands above it, 0 while held, more at the page's
   // end) and its height the page's (--ak-h), set on the box itself, never through React (one rAF per frame of scroll).
+  // With the keyboard up the box stands over the start screen's head: its ornament, half under the box's edge, goes whole
+  // (.is-under); the words there are covered whole, or read whole over the box.
   useEffect(() => {
     const el = root.current
     const box = el?.querySelector<HTMLElement>('.ak-composer')
@@ -497,6 +502,12 @@ export default function AskPremium({ turns, renderRes, online, busy, onAsk, onOp
       const d = Math.max(0, el.getBoundingClientRect().bottom - box.getBoundingClientRect().bottom)
       box.style.setProperty('--ak-d', `${Math.round(d * 100) / 100}px`)
       box.style.setProperty('--ak-h', `${el.clientHeight}px`)
+      const orn = el.querySelector('.ak-orn')
+      if (orn) {
+        const o = orn.getBoundingClientRect()
+        const b = box.getBoundingClientRect()
+        orn.classList.toggle('is-under', o.bottom > b.top && o.top < b.bottom)
+      }
     }
     const on = () => {
       if (!raf) raf = requestAnimationFrame(set)

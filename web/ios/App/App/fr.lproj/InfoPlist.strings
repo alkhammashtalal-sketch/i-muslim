@@ -14,4 +14,4 @@
 "NSCalendarsWriteOnlyAccessUsageDescription" = "Utilisé seulement quand vous choisissez d’ajouter un événement ou les occasions à votre calendrier. L’app peut ajouter des événements mais ne peut pas lire votre calendrier.";
 
 /* L’alarme du Fajr (0072-add34 §ب6) */
-"NSAlarmKitUsageDescription" = "Pour que l’adhan de chaque prière s’entende à son heure avec la voix du muezzin choisi, même téléphone en silencieux ou en Concentration, et pour l’alarme du Fajr si vous l’activez. Vous pouvez le désactiver à tout moment dans les réglages de l’adhan.";
+"NSAlarmKitUsageDescription" = "Pour que l’adhan de chaque prière s’entende à son heure avec la voix du muezzin choisi, même téléphone en silencieux ou en Concentration, et pour l’alarme du Fajr, l’alarme du suhour et les alarmes de vos objectifs si vous les activez. Vous pouvez désactiver chacun d’eux dans l’app à tout moment.";

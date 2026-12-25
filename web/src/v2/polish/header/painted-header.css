@@ -12,6 +12,10 @@
   /* (to where the painting's foot melts: --ph-melt) */
   background: linear-gradient(180deg, #16305f calc(100% - var(--ph-melt, 16px)), transparent calc(100% - var(--ph-melt, 16px)));
   overflow: hidden;
+  /* Small, its foot melts into the page over 14 px, and what passes under it with it: no hard edge under the title
+   * (CLAUDE.md §8 «حتى لا يتكرر» 4). Big, nothing: the painting's own cream meets the paper, the night's mask the sky. */
+  -webkit-mask-image: linear-gradient(180deg, #000 calc(100% - 14px * var(--ph-k, 0)), transparent);
+  mask-image: linear-gradient(180deg, #000 calc(100% - 14px * var(--ph-k, 0)), transparent);
 }
 /* the big painting: covering the big header, anchored at its bottom centre; cut from below as the header shrinks */
 .ph-big {
@@ -107,9 +111,14 @@
   margin: 0;
   font-family: var(--font-text);
   font-weight: 700;
-  font-size: calc(1.875rem - 0.375rem * var(--ph-k, 0));
+  /* 1.875 big, 1.5 small; each less only where the title would not be whole (PaintedHeader.tsx fitTitle) */
+  font-size: calc(1.875rem * var(--ph-f0, 1) * (1 - var(--ph-k, 0)) + 1.5rem * var(--ph-f1, 1) * var(--ph-k, 0));
   line-height: 1.5;
+  overflow-wrap: normal;
   text-align: center;
+  /* small, at a larger text: its letters in the middle of the room under the bar (fitTitle; 0 at the usual text) */
+  position: relative;
+  top: calc(var(--ph-ti, 0px) * var(--ph-k, 0));
   color: #fbf0d2;
   text-shadow:
     0 2px 6px rgba(5, 12, 35, 0.75),

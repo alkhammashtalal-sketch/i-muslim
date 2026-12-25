@@ -746,6 +746,14 @@
  "web/src/native/share-text.ts#PLAY_STORE_NAME": {
   "": "Play Store"
  },
+ "web/src/quran/read/strings.ts#READ": {
+  "fromAyah": "Lati aaya {n}",
+  "repeatAyat": "Tun awọn aaya ka",
+  "downloadSura": "Gba suura naa silẹ",
+  "downloadSub": "Lati gbọ laisi intanẹẹti",
+  "fromStart": "Lati ibẹrẹ suura naa",
+  "about": "Nipa itẹjade yii ati kika naa"
+ },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "Tẹti si i",
   "listenAyah": "Tẹti si aaya naa",

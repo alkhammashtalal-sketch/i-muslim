@@ -657,6 +657,14 @@
  "web/src/native/share-text.ts#PLAY_STORE_NAME": {
   "": "Play Маркет"
  },
+ "web/src/quran/read/strings.ts#READ": {
+  "fromAyah": "С аята {n}",
+  "repeatAyat": "Повторять аяты",
+  "downloadSura": "Скачать суру",
+  "downloadSub": "Чтобы слушать без интернета",
+  "fromStart": "С начала суры",
+  "about": "Об этом издании и чтении"
+ },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "Слушать",
   "listenAyah": "Слушать аят",

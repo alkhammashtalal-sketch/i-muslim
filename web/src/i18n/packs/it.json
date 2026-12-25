@@ -804,6 +804,14 @@
  "web/src/native/share-text.ts#PLAY_STORE_NAME": {
   "": "Play Store"
  },
+ "web/src/quran/read/strings.ts#READ": {
+  "fromAyah": "Dal versetto {n}",
+  "repeatAyat": "Ripeti i versetti",
+  "downloadSura": "Scarica la sura",
+  "downloadSub": "Per ascoltarla senza connessione",
+  "fromStart": "Dall’inizio della sura",
+  "about": "Informazioni su questa edizione e sulla recitazione"
+ },
  "web/src/quran/recitation-strings.ts#RECITATION": {
   "listen": "Ascolta",
   "listenAyah": "Ascolta il versetto",

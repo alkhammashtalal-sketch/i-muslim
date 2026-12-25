@@ -82,7 +82,10 @@ async function open(page: Page, lang: string, drawn = true) {
  * The gates inside the boxes `scopes` (CSS selectors): every element with its own text, and every button.
  * - clipped: its text wider than its box (overflow not visible, so an ellipsis counts), or taller under a clip/clamp;
  * - cut: a line of its text outside the nearest ancestor that clips;
- * - outside: a line of its text outside its own button, link, pill, chip, card or toast, or outside the screen;
+ * - outside: a line of its text outside its own button, link, pill, chip, card or toast, or outside the screen; in a
+ *   frame the app centres by its letters' ink (src/v2/ink-nudge.ts writes the padding on it), up and down the letters as
+ *   drawn, wholly inside with no pixel of grace: the font's line box stands off the middle there by design (CLAUDE.md §8
+ *   «القياس بالحبر الفعلي للحروف لا بصندوق السطر»), and at 200 % it is taller than the 44 px pill whose letters fill 30;
  * - small: a button, a radio or a bar link under 44 × 44;
  * - over: two lines of the sky's date block over each other.
  */
@@ -99,6 +102,15 @@ async function gates(page: Page, scopes: string[], where: string) {
       const say = (e: Element) => (e.textContent ?? '').trim().replace(/\s+/g, ' ').slice(0, 40)
       const BOX = 'button, a, [role=button], [role=radio], [role=status], .sf-pill, .sf-offline, .sf-qibla-label, .v2-look-prev, .look-toast, .v2-look, nav.v2-nav a'
       const W = innerWidth
+      const pen = document.createElement('canvas').getContext('2d')!
+      /** A line's letters as drawn, up and down: from the baseline of its line box, by the font's own measure of its words. */
+      const inkOf = (text: string, cs: CSSStyleDeclaration, q: DOMRect) => {
+        pen.font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`
+        pen.direction = cs.direction as CanvasDirection
+        const m = pen.measureText(text.trim())
+        const base = q.top + (q.height * m.fontBoundingBoxAscent) / (m.fontBoundingBoxAscent + m.fontBoundingBoxDescent)
+        return { top: base - m.actualBoundingBoxAscent, bottom: base + m.actualBoundingBoxDescent }
+      }
       for (const sel of scopes)
         for (const root of document.querySelectorAll(sel)) {
           if (!vis(root)) continue
@@ -130,7 +142,9 @@ async function gates(page: Page, scopes: string[], where: string) {
                 for (const q of range.getClientRects()) {
                   if (q.width < 1) continue
                   if (q.left < -1 || q.right > W + 1) bad.push(`${where} outside the screen: ${name(e)} «${say(e)}» (${Math.round(q.left)}–${Math.round(q.right)} of 0–${W})`)
-                  if (b && (q.left < b.left - 1 || q.right > b.right + 1 || q.top < b.top - 2 || q.bottom > b.bottom + 2))
+                  // (a frame with ink-nudge.ts's padding on it, one line of words)
+                  const ink = (box as HTMLElement | null)?.style.paddingTop && range.getClientRects().length === 1 ? inkOf(n.textContent!, cs, q) : null
+                  if (b && (q.left < b.left - 1 || q.right > b.right + 1 || (ink ? ink.top < b.top || ink.bottom > b.bottom : q.top < b.top - 2 || q.bottom > b.bottom + 2)))
                     bad.push(`${where} outside its box ${name(box!)}: «${say(e)}» (${Math.round(q.left)},${Math.round(q.top)}–${Math.round(q.right)},${Math.round(q.bottom)} of ${Math.round(b.left)},${Math.round(b.top)}–${Math.round(b.right)},${Math.round(b.bottom)})`)
                   if (c && ((cutX && (q.left < c.left - 1 || q.right > c.right + 1)) || (cutY && (q.top < c.top - 2 || q.bottom > c.bottom + 2))))
                     bad.push(`${where} cut by ${name(clip!)}: «${say(e)}»`)

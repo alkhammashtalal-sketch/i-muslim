@@ -238,7 +238,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "تا اذان هر نماز در وقتش با صدای مؤذنی که برگزیده‌اید شنیده شود، حتی اگر گوشی بی‌صدا یا در تمرکز باشد، و برای زنگ صبح اگر روشنش کنید. هر زمان بخواهید می‌توانید آن را از تنظیمات اذان خاموش کنید.",
+   "t": "تا اذان هر نماز در وقتش با صدای مؤذنی که برگزیده‌اید شنیده شود، حتی اگر گوشی بی‌صدا یا در تمرکز باشد، و برای زنگ فجر، هشدار سحری و زنگ‌های هشدار اهدافتان اگر روشنشان کنید. هر زمان بخواهید می‌توانید هر یک را از برنامه خاموش کنید.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -714,7 +714,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "Чтобы азан каждой молитвы звучал в своё время голосом выбранного вами муэдзина, даже когда телефон в бесшумном режиме или в режиме фокусирования, а также для будильника на фаджр, если вы его включите. Отключить это можно в настройках азана в любое время.",
+   "t": "Чтобы азан каждой молитвы звучал в своё время голосом выбранного вами муэдзина, даже когда телефон в бесшумном режиме или в режиме фокусирования, а также для будильника на Фаджр, будильника сухура и будильников ваших целей, если вы их включите. Любой из них можно отключить в приложении в любое время.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -1190,7 +1190,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "让每次礼拜的宣礼在其时间以您所选宣礼员的声音响起，即使手机静音或处于专注模式；若您开启晨礼闹钟，也用于它。您可随时在宣礼设置中关闭。",
+   "t": "让每次礼拜的宣礼在其时间以您所选宣礼员的声音响起，即使手机静音或处于专注模式；若您开启晨礼闹钟、封斋饭闹钟或目标闹钟，也用于它们。您可随时在应用中关闭其中任何一项。",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -1666,7 +1666,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "Ili adhana ya kila swala isikike kwa wakati wake kwa sauti ya muadhini uliyemchagua, hata simu ikiwa kimya au kwenye Umakini, na kwa kengele ya Alfajiri ukiiwasha. Unaweza kuizima kwenye mipangilio ya adhana wakati wowote.",
+   "t": "Ili adhana ya kila swala isikike kwa wakati wake kwa sauti ya muadhini uliyemchagua, hata simu ikiwa kimya au kwenye Umakini, na kwa kengele ya Alfajiri, kengele ya daku na kengele za malengo yako ukiziwasha. Unaweza kuzima yoyote kati yake kwenye programu wakati wowote.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -2142,7 +2142,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "Domin a ji kiran sallar kowace salla a lokacinta da muryar ladanin da ka zaɓa, ko waya na shiru ko a Mayar da hankali, da kuma ƙararrawar Asuba idan ka kunna ta. Kana iya kashe shi a saitunan kiran salla a kowane lokaci.",
+   "t": "Domin a ji kiran sallar kowace salla a lokacinta da muryar ladanin da ka zaɓa, ko waya na shiru ko a Mayar da hankali, da kuma ƙararrawar Asuba, ƙararrawar sahur da ƙararrawar burinka idan ka kunna su. Kana iya kashe kowannensu a manhajar a kowane lokaci.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -2618,7 +2618,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "Damit der Adhan jedes Gebets zu seiner Zeit mit der Stimme des gewählten Muezzins zu hören ist, auch im Stummmodus oder Fokus, und für den Fadschr-Wecker, wenn Sie ihn einschalten. Sie können es jederzeit in den Adhan-Einstellungen ausschalten.",
+   "t": "Damit der Adhan jedes Gebets zu seiner Zeit mit der Stimme des gewählten Muezzins zu hören ist, auch im Stummmodus oder Fokus, und für den Fadschr-Wecker, den Suhur-Wecker und die Wecker Ihrer Ziele, wenn Sie sie einschalten. Sie können jeden davon jederzeit in der App ausschalten.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -3094,7 +3094,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "څو د هر لمانځه اذان په خپل وخت ستاسو د غوره کړي مؤذن په غږ واورېدل شي، که څه هم تلیفون چوپ یا په تمرکز کې وي، او د سهار الارم لپاره که یې روښانه کړئ. هر وخت یې د اذان له تنظیماتو بندولی شئ.",
+   "t": "څو د هر لمانځه اذان په خپل وخت ستاسو د غوره کړي مؤذن په غږ واورېدل شي، که څه هم تلیفون چوپ یا په تمرکز کې وي، او د سهار زنګ، د پېشمني الارم او ستاسو د موخو د زنګونو لپاره که یې روښانه کړئ. هر یو یې هر وخت له اپلیکېشن څخه بندولی شئ.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -3570,7 +3570,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "Ҳар бир намоз азони ўз вақтида сиз танлаган муаззин овозида эшитилиши учун, телефон жимжит ёки Фокусда бўлса ҳам, ва бомдод будильнигини ёқсангиз, у учун ҳам. Уни истаган пайт азон созламаларидан ўчириб қўйишингиз мумкин.",
+   "t": "Ҳар бир намоз азони ўз вақтида сиз танлаган муаззин овозида эшитилиши учун, телефон жимжит ёки Фокусда бўлса ҳам, ва бомдод будильнигини, саҳарлик будильнигини ёки мақсадларингиз будильникларини ёқсангиз, улар учун ҳам. Ҳар бирини истаган пайт иловадан ўчириб қўйишингиз мумкин.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -4046,7 +4046,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "Da se ezan svakog namaza čuje u svoje vrijeme glasom mujezina kojeg ste odabrali, i kad je telefon na nečujnom ili u Fokusu, te za alarm sabaha ako ga uključite. Možete ga isključiti u postavkama ezana u bilo koje vrijeme.",
+   "t": "Da se ezan svakog namaza čuje u svoje vrijeme glasom mujezina kojeg ste odabrali, i kad je telefon na nečujnom ili u Fokusu, te za alarm za sabah, alarm za sehur i alarme vaših ciljeva ako ih uključite. Svaki od njih možete isključiti u aplikaciji u bilo koje vrijeme.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -4522,7 +4522,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "Si aadaanka salaad kasta loogu maqlo waqtigeeda codka mu’adinka aad dooratay, xataa haddii taleefanku aamusan yahay ama Diiradda ku jiro, iyo saacad-toosinta Subax haddii aad shiddo. Waad ka dami kartaa dejinta aadaanka goor kasta.",
+   "t": "Si aadaanka salaad kasta loogu maqlo waqtigeeda codka mu’adinka aad dooratay, xataa haddii taleefanku aamusan yahay ama Diiradda ku jiro, iyo digniinta Subaxa, saacadda kicinta suxuurka iyo saacad-toosiyayaasha yoolalkaaga haddii aad shiddo. Mid kasta waad ka dami kartaa barnaamijka goor kasta.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -4998,7 +4998,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "የእያንዳንዱ ሶላት አዛን ስልኩ በጸጥታ ወይም በትኩረት ላይ ቢሆንም በሰዓቱ በመረጡት ሙአዚን ድምፅ እንዲሰማ፣ እንዲሁም የፈጅር ማንቂያን ካበሩት ለሱ። በማንኛውም ጊዜ ከአዛን ቅንብሮች ማጥፋት ይችላሉ።",
+   "t": "የእያንዳንዱ ሶላት አዛን ስልኩ በጸጥታ ወይም በትኩረት ላይ ቢሆንም በሰዓቱ በመረጡት ሙአዚን ድምፅ እንዲሰማ፣ እንዲሁም የፈጅር ማንቂያን፣ የሱሑር ማንቂያን እና የግቦችዎን ደወሎች ካበሩ ለእነሱ። እያንዳንዱን በማንኛውም ጊዜ ከመተግበሪያው ማጥፋት ይችላሉ።",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -5474,7 +5474,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "Kí ìpè ìrun kọ̀ọ̀kan lè gbọ́ ní àkókò rẹ̀ ní ohùn mùéssìn tí o yàn, kódà bí fóònù bá wà ní ìpalọ́lọ́ tàbí Ìfojúsùn, àti fún aago Àfẹ̀mọ́júmọ́ bí o bá tàn án. O lè pa á nínú ètò ìpè ìrun nígbàkígbà.",
+   "t": "Kí ìpè ìrun kọ̀ọ̀kan lè gbọ́ ní àkókò rẹ̀ ní ohùn mùéssìn tí o yàn, kódà bí fóònù bá wà ní ìpalọ́lọ́ tàbí Ìfojúsùn, àti fún itaniji Subhi, aago itaniji saari àti aago àwọn àfojúsùn rẹ bí o bá tàn wọ́n. O lè pa èyíkéyìí nínú wọn nínú ohun èlò náà nígbàkígbà.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -5950,7 +5950,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "Para marinig ang adhan ng bawat ṣalāh sa oras nito sa boses ng muezzin na pinili mo, kahit naka-silent o nasa Focus ang telepono, at para sa alarm ng Fajr kung bubuksan mo ito. Maaari mo itong patayin sa settings ng adhan anumang oras.",
+   "t": "Para marinig ang adhan ng bawat ṣalāh sa oras nito sa boses ng muezzin na pinili mo, kahit naka-silent o nasa Focus ang telepono, at para sa alarma sa Fajr, alarma sa suhoor at mga alarma ng iyong mga layunin kung bubuksan mo ang mga ito. Maaari mong patayin ang alinman sa mga ito sa app anumang oras.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -6426,7 +6426,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "ஒவ்வொரு தொழுகையின் பாங்கும் உரிய நேரத்தில் நீங்கள் தேர்ந்த முஅத்தினின் குரலில், போன் அமைதி அல்லது கவன நிலையில் இருந்தாலும் கேட்க; ஃபஜ்ர் அலாரத்தை இயக்கினால் அதற்கும். பாங்கு அமைப்புகளில் எப்போது வேண்டுமானாலும் நிறுத்தலாம்.",
+   "t": "ஒவ்வொரு தொழுகையின் பாங்கும் உரிய நேரத்தில் நீங்கள் தேர்ந்த முஅத்தினின் குரலில், போன் அமைதி அல்லது கவன நிலையில் இருந்தாலும் கேட்க; ஃபஜ்ர் அலாரம், ஸஹர் அலாரம், உங்கள் இலக்குகளின் அலாரங்கள் ஆகியவற்றை இயக்கினால் அவற்றுக்கும். இவற்றில் எதையும் செயலியில் எப்போது வேண்டுமானாலும் நிறுத்தலாம்.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -6902,7 +6902,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "ഓരോ നമസ്കാരത്തിന്റെയും ബാങ്ക് സമയത്ത് നിങ്ങൾ തിരഞ്ഞെടുത്ത മുഅദ്ദിന്റെ ശബ്ദത്തിൽ, ഫോൺ സൈലന്റിലോ ഫോക്കസിലോ ആയാലും കേൾക്കാൻ; ഫജ്ർ അലാറം ഓണാക്കിയാൽ അതിനും. ബാങ്ക് ക്രമീകരണങ്ങളിൽ എപ്പോൾ വേണമെങ്കിലും ഓഫാക്കാം.",
+   "t": "ഓരോ നമസ്കാരത്തിന്റെയും ബാങ്ക് സമയത്ത് നിങ്ങൾ തിരഞ്ഞെടുത്ത മുഅദ്ദിന്റെ ശബ്ദത്തിൽ, ഫോൺ സൈലന്റിലോ ഫോക്കസിലോ ആയാലും കേൾക്കാൻ; ഫജ്ർ അലാറം, അത്താഴ അലാറം, നിങ്ങളുടെ ലക്ഷ്യങ്ങളുടെ അലാറങ്ങൾ എന്നിവ ഓണാക്കിയാൽ അവയ്ക്കും. ഇവയിൽ ഏതും ആപ്പിൽ എപ്പോൾ വേണമെങ്കിലും ഓഫാക്കാം.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -7378,7 +7378,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "بۆ ئەوەی بانگی هەر نوێژێک لە کاتی خۆیدا بە دەنگی ئەو بانگبێژەی هەڵتبژاردووە ببیسترێت، تەنانەت ئەگەر مۆبایل بێدەنگ یان لە تەرکیزدا بێت، و بۆ زەنگی بەیانی ئەگەر هەڵیبکەیت. هەر کاتێک بتەوێت دەتوانیت لە ڕێکخستنەکانی بانگ بیکوژێنیتەوە.",
+   "t": "بۆ ئەوەی بانگی هەر نوێژێک لە کاتی خۆیدا بە دەنگی ئەو بانگبێژەی هەڵتبژاردووە ببیسترێت، تەنانەت ئەگەر مۆبایل بێدەنگ یان لە تەرکیزدا بێت، و بۆ زەنگی بەیانی و ئاگادارکەرەوەی پارشێو و زەنگی ئامانجەکانت ئەگەر هەڵیانبکەیت. هەر کاتێک بتەوێت دەتوانیت هەریەکەیان لە ئەپەکەدا بکوژێنیتەوە.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -7854,7 +7854,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "เพื่อให้ได้ยินอะซานของแต่ละเวลาละหมาดตรงเวลาด้วยเสียงมุอัซซินที่คุณเลือก แม้โทรศัพท์อยู่ในโหมดเงียบหรือโฟกัส และสำหรับนาฬิกาปลุกซุบฮีหากคุณเปิดไว้ คุณปิดได้ทุกเมื่อในการตั้งค่าอะซาน",
+   "t": "เพื่อให้ได้ยินอะซานของแต่ละเวลาละหมาดตรงเวลาด้วยเสียงมุอัซซินที่คุณเลือก แม้โทรศัพท์อยู่ในโหมดเงียบหรือโฟกัส และสำหรับปลุกเวลาศุบฮิ นาฬิกาปลุกสุหูร และนาฬิกาปลุกของเป้าหมายของคุณ หากคุณเปิดไว้ คุณปิดแต่ละรายการได้ทุกเมื่อในแอป",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -8330,7 +8330,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "Để Adhan của mỗi giờ Salah vang đúng giờ bằng giọng muezzin bạn chọn, kể cả khi điện thoại im lặng hay ở chế độ Tập trung, và cho báo thức Fajr nếu bạn bật. Bạn có thể tắt trong cài đặt Adhan bất cứ lúc nào.",
+   "t": "Để Adhan của mỗi giờ Salah vang đúng giờ bằng giọng muezzin bạn chọn, kể cả khi điện thoại im lặng hay ở chế độ Tập trung, và cho báo thức Fajr, báo thức suhoor cùng báo thức của các mục tiêu nếu bạn bật. Bạn có thể tắt từng mục trong ứng dụng bất cứ lúc nào.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -8806,7 +8806,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "各礼拝のアザーンが、電話が消音や集中モードでも、選んだムアッジンの声で時刻どおりに聞こえるように使います。ファジュルのアラームを有効にした場合にも使います。アザーンの設定からいつでもオフにできます。",
+   "t": "各礼拝のアザーンが、電話が消音や集中モードでも、選んだムアッジンの声で時刻どおりに聞こえるように使います。ファジュルのアラーム、スフールのアラーム、目標のアラームを有効にした場合にも使います。それぞれアプリでいつでもオフにできます。",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -9282,7 +9282,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "Para que o adhan de cada oração seja ouvido na hora com a voz do muezim que você escolheu, mesmo com o telefone no silencioso ou em Foco, e para o alarme do Fajr se você o ativar. Você pode desativar nos ajustes do adhan a qualquer momento.",
+   "t": "Para que o adhan de cada oração seja ouvido na hora com a voz do muezim que você escolheu, mesmo com o telefone no silencioso ou em Foco, e para o despertador do Fajr, o alarme do suhur e os alarmes das suas metas se você os ativar. Você pode desativar cada um deles no app a qualquer momento.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -9758,7 +9758,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "Perché l’adhan di ogni preghiera si senta alla sua ora con la voce del muezzin scelto, anche col telefono in silenzioso o in Full immersion, e per la sveglia del Fajr se la attivi. Puoi disattivarlo nelle impostazioni dell’adhan in qualsiasi momento.",
+   "t": "Perché l’adhan di ogni preghiera si senta alla sua ora con la voce del muezzin scelto, anche col telefono in silenzioso o in Full immersion, e per la sveglia del Fajr, la sveglia del suhur e le sveglie dei tuoi obiettivi se le attivi. Puoi disattivare ciascuno di essi nell’app in qualsiasi momento.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {
@@ -10234,7 +10234,7 @@
    "from": "machine"
   },
   "ios:InfoPlist.strings#NSAlarmKitUsageDescription": {
-   "t": "Hər namazın azanı, telefon səssizdə və ya Fokusda olsa belə, seçdiyiniz müəzzinin səsi ilə vaxtında eşidilsin deyə; sübh zəngli saatını açsanız, onun üçün də. İstənilən vaxt azan ayarlarından söndürə bilərsiniz.",
+   "t": "Hər namazın azanı, telefon səssizdə və ya Fokusda olsa belə, seçdiyiniz müəzzinin səsi ilə vaxtında eşidilsin deyə; sübh zəngini, sahur zəngli saatını və ya hədəflərinizin zəngli saatlarını açsanız, onlar üçün də. Hər birini istənilən vaxt tətbiqdən söndürə bilərsiniz.",
    "from": "machine"
   },
   "ios:Localizable.strings#mawaqif.type": {

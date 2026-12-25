@@ -1,5 +1,13 @@
 /* «أذكار المواقف» (reply 0050; board out/design-v2/mawaqif, values from its mock.html): the auto card in the sky's
  * lapis, a grid of four, a situation on paper with its stages, our line in gold-dark, the words in a framed box. */
+/* A situation's page: its frame scrolls inside this wrapper (Mawaqif.tsx: it carries the swipe), as every daily page.
+ * Without a height of its own the whole document moved instead, and the text passed raw behind the phone's clock. */
+.mq-page {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+}
 .mq-auto {
   display: flex;
   align-items: center;

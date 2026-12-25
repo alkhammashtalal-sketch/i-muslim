@@ -74,7 +74,8 @@ async function layer(page: Page, show: string, kind: "ink" | "cream"): Promise<B
 const centre = (b: Box) => [(b[0] + b[2]) / 2, (b[1] + b[3]) / 2];
 
 for (const scale of [1, 2])
-  test(`under the app's CSP: the ayah's ink centred on the cream within 1.5 px, ar and en, three widths, text at ${scale * 100}%`, async ({ page }) => {
+  test(`under the app's CSP: the ayah's ink centred on the cream within 1.5 px, ar and en, three widths, text at ${scale * 100}%`, async ({ page, request }) => {
+    test.skip(!/http-equiv="Content-Security-Policy"/.test(await (await request.get("/")).text()), "the native build only (npm run build:native)");
     test.setTimeout(240_000);
     const refused: string[] = [];
     page.on("console", (m) => {

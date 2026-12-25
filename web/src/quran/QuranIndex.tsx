@@ -1,4 +1,4 @@
-import { useContext, useEffect, useMemo, useState, type ReactNode } from 'react'
+import { useContext, useEffect, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import type { SuraSummary } from '../../../shared/api'
 import { useI18n } from '../i18n'
 import { getSuras } from './api'
@@ -6,6 +6,7 @@ import { arabicDigits, fmt, foldArabic, numFmt } from './format'
 import { Mkp } from '../components/Ornaments'
 import { loadPrefs } from './prefs'
 import { navigate, quranPath } from './route'
+import { lastPlace } from './read/places'
 import { LibraryTabs } from '../library/LibraryTabs'
 import { IcBook, IcBookmark, IcChevron, IcMic } from '../v2/reading/icons'
 import { JuzIndex } from '../v2/reading/JuzIndex'
@@ -20,6 +21,7 @@ import { TajweedLessonsLink } from '../lessons/TajweedLessonsLink'
 import { countSepOf, toWesternDigits } from '../i18n/digits'
 import { PremiumIndex } from '../library/premium/premium-index'
 import { ArtDivider } from '../v2/ornament/ArtKit'
+import { fitIndex } from './index-fit'
 import { QURAN_INK } from '../v2/ink-frames-rules8'
 import { InkDraw } from '../v2/in-style'
 
@@ -113,6 +115,9 @@ export function QuranIndex() {
   // Suras or juz and quarters (reply 0032 C-1); the choice lasts for the visit.
   const [by, setBy] = useState<'suras' | 'juz'>(() => (sessionStorage.getItem('muslim.index.by') === 'juz' ? 'juz' : 'suras'))
   const last = loadPrefs().last
+  // at a large text: the search's hint whole in its field, the premium tiles' words whole (index-fit.ts)
+  const root = useRef<HTMLDivElement>(null)
+  useLayoutEffect(() => (root.current ? fitIndex(root.current) : undefined), [by, lang, P])
 
   useEffect(() => {
     let alive = true
@@ -169,7 +174,7 @@ export function QuranIndex() {
     })
 
   return (
-    <div className="reader-index">
+    <div className="reader-index" ref={root}>
       {import.meta.env.VITE_ART_KIT === 'on' && !P && <ArtDivider />}
       {!P && <LibraryTabs current="quran" />}
       {badLink && (
@@ -179,7 +184,9 @@ export function QuranIndex() {
       )}
       {last && (
         <section className="rd-card">
-          <ReaderLink to={quranPath(last.sura, last.aya)} className="rd-row continue-card">
+          {/* The sura opens at its last place by itself (read/places.ts), with no ayah's panel over the reading; one read to
+              its end opens from its start, so its last ayah is named. */}
+          <ReaderLink to={quranPath(last.sura, lastPlace(last.sura) === last.aya ? undefined : last.aya)} className="rd-row continue-card">
             <span className="rd-tile">
               <IcBook />
             </span>
