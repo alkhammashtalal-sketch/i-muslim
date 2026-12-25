@@ -22,6 +22,9 @@
 :root[data-style='ink']:not([data-ink-home]) dialog.sheet .rd-section-title {
   font-weight: 500;
 }
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .section-label {
+  font-size: 0.8125rem;
+}
 /* a choice of one among a few: the kit's chips, 36 drawn and 44 to touch */
 :root[data-style='ink']:not([data-ink-home]) :is(dialog.sheet, .di) .rd-chips {
   gap: 12px 8px;
