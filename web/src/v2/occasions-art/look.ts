@@ -40,6 +40,9 @@ export function useOccasionArt(): OccasionArt | null {
 /** An Eid announced, on its day, whatever «مظهر المناسبات» says: that switch turns the ornaments off, not the day. For what the home
  *  does not say on that morning (MihrabHome.tsx). */
 export const useEidDay = (): boolean => !!artOf(useOccasions(), true)?.set.startsWith('eid')
+/** The morning of an Eid announced, from sunrise to Dhuhr, when its own prayer is prayed: no home says there that no prayer is due now,
+ *  nor Dhuhr's sunnahs (the council, 24 December). `s`: the prayers' state the home draws from. */
+export const useEidMorning = (s: { now: { current?: string | null }; next: { name: string } } | null): boolean => useEidDay() && !!s && !s.now.current && s.next.name === 'dhuhr'
 
 /** The Eid's gold falls once a day: true for the first asking of a day (and the day is kept). */
 export const GLITTER_KEY = 'muslim.occasions.glitter.v1'

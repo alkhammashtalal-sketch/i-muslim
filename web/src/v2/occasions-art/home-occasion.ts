@@ -22,8 +22,8 @@ import type { OccasionArt } from './model'
  *  never translated here. */
 export const EID_GREETING = 'تقبل الله منا ومنك'
 
-/** `eid`: which of the two, for its page (native/occasions.ts EID_PAGES). */
-export type HomeOccasion = { title: string; big: string; greeting: boolean; eid?: 'eidFitr' | 'eidAdha' }
+/** `eid`: which of the two, for its page (native/occasions.ts EID_PAGES). `at`: when the count ends (ms). */
+export type HomeOccasion = { title: string; big: string; greeting: boolean; eid?: 'eidFitr' | 'eidAdha'; at?: number }
 
 const can = (prop: string, value: string) => typeof CSS !== 'undefined' && !!CSS.supports?.(prop, value)
 /** The air between the lines under the belt while an occasion is shown (the medallion, its label, the band, the count or
@@ -54,5 +54,5 @@ export function useHomeOccasion(art: OccasionArt | null, lang: Lang, place: Plac
   const c = place && month ? countdownAt(place, now, month.days, prayerOptions(prefs)) : null
   if (!c) return null
   const R = RAMADAN[lang]
-  return { title: c.kind === 'iftar' ? R.leftIftar : R.leftFajr, big: unparted(timeLeft(c.at.getTime() - now.getTime(), lang, TODAY[lang])), greeting: false }
+  return { title: c.kind === 'iftar' ? R.leftIftar : R.leftFajr, big: unparted(timeLeft(c.at.getTime() - now.getTime(), lang, TODAY[lang])), greeting: false, at: c.at.getTime() }
 }

@@ -126,6 +126,20 @@ describe('an Eid’s morning with «مظهر المناسبات» off', () => {
     expect(l.occasionLook()).toBe(look)
     return renderToStaticMarkup(h(() => h('i', null, String(l.useEidDay()))))
   }
+  /** The same for the morning's hook, with the prayers' state at that moment, as every home gives it. */
+  const eidMorning = async (iso: string, eidFitr: object | undefined) => {
+    await eidDay(iso, eidFitr, false)
+    const { createElement: h } = await import('../../web/node_modules/react')
+    const { renderToStaticMarkup } = await import('../../web/node_modules/react-dom/server')
+    const { dayTimes, ymdIn } = await import('../../web/src/daily/prayer')
+    const { prayerState } = await import('../../web/src/v2/daily/prayer-state')
+    const { loadPrayerPrefs, prayerOptions } = await import('../../web/src/v2/daily/store')
+    const { useEidMorning } = await import('../../web/src/v2/occasions-art/look')
+    const prefs = loadPrayerPrefs(RIYADH as never)
+    const now = new Date(iso)
+    const state = prayerState(RIYADH as never, now, prefs, dayTimes(RIYADH, ymdIn(now, RIYADH.timeZone), prayerOptions(prefs)))
+    return renderToStaticMarkup(h(() => h('i', null, `${useEidMorning(state)} ${state.now.period}`)))
+  }
   const SAID = { on: true, date: '2027-03-09', zones: ['Asia/Riyadh'] }
 
   it('it is the Eid all the same: the home still leaves out that no prayer is due now, and Dhuhr’s sunnahs', async () => {
@@ -134,13 +148,85 @@ describe('an Eid’s morning with «مظهر المناسبات» off', () => {
     // the day before, and the calendar's own first of Shawwal with nothing announced
     expect(await eidDay('2027-03-08T10:00:00+03:00', SAID, false)).toBe('<i>false</i>')
     expect(await eidDay('2027-03-09T10:00:00+03:00', undefined, false)).toBe('<i>false</i>')
-    const home = read('web/src/v2/home/mihrab/MihrabHome.tsx')
-    expect(home).toContain("const eidDay = import.meta.env.VITE_OCC_LANTERNS === 'on' ? useEidDay() : false")
-    expect(home).toContain("const eidMorning = import.meta.env.VITE_OCC_LANTERNS === 'on' && eidDay && !state.now.current && next === 'dhuhr'")
+  })
+  it('from the Eid’s sunrise to its Dhuhr alone, by the announcement', async () => {
+    expect(await eidMorning('2027-03-09T10:00:00+03:00', SAID)).toBe('<i>true after_sunrise</i>')
+    // its Fajr's own time, and from Dhuhr on: the ordinary lines
+    expect(await eidMorning('2027-03-09T05:30:00+03:00', SAID)).toBe('<i>false prayer</i>')
+    expect(await eidMorning('2027-03-09T13:00:00+03:00', SAID)).toBe('<i>false prayer</i>')
+    // the same hour of an ordinary day, and of the calendar's own Eid with nothing announced
+    expect(await eidMorning('2027-03-10T10:00:00+03:00', SAID)).toBe('<i>false after_sunrise</i>')
+    expect(await eidMorning('2027-03-09T10:00:00+03:00', undefined)).toBe('<i>false after_sunrise</i>')
+  })
+  it('every home that has the line of the current prayer asks the same', () => {
+    const src = path.join(ROOT, 'web/src')
+    const withLine = (fs.readdirSync(src, { recursive: true }) as string[]).filter((f) => f.endsWith('.tsx') && read(`web/src/${f}`).includes('nowShortText(state.now')).sort()
+    // the builder's small pictures (thumb-text.tsx) are of an ordinary day
+    expect(withLine).toEqual(['v2/daily/HomeSlots.tsx', 'v2/home/builder/thumb-text.tsx', 'v2/home/codex/Codex1.tsx', 'v2/home/glass/Sky1.tsx', 'v2/home/glass/Sky2.tsx', 'v2/home/glass/Sky3.tsx', 'v2/home/mihrab/MihrabHome.tsx', 'v2/home/yourday/NewCards.tsx'])
+    for (const f of withLine.filter((x) => !x.includes('thumb-text'))) {
+      const t = read(`web/src/${f}`)
+      expect(t, f).toContain("const eidMorning = import.meta.env.VITE_OCC_LANTERNS === 'on' ? useEidMorning(state) : false")
+      // the line is drawn, or written, only where it is not that morning
+      expect(t, f).toMatch(/!eidMorning && \(\s*<(?:p|span) [^>]*data-testid="home-prayer-now">\s*\{nowShortText\(|eidMorning \? (?:null|undefined) : nowShortText\(/)
+      if (t.includes('sunan &&')) expect(t, f).toMatch(/\{sunan && !eidMorning && </)
+    }
+  })
+  it('the widgets’ line for those hours is the Eid’s name, on the day announced alone', async () => {
+    vi.resetModules()
+    const { dayTimes } = await import('../../web/src/daily/prayer')
+    const { windowsOfDay } = await import('../../web/src/native/widget-data')
+    const { TODAY } = await import('../../web/src/v2/daily/strings-today')
+    const { HOME } = await import('../../web/src/v2/home/strings')
+    const { loadPrayerPrefs, prayerOptions } = await import('../../web/src/v2/daily/store')
+    const o = prayerOptions(loadPrayerPrefs(RIYADH as never))
+    const [y, d, n] = [8, 9, 10].map((x) => dayTimes(RIYADH, { y: 2027, m: 3, d: x }, o))
+    const at = (x: string) => Date.parse(`2027-03-${x}T00:00:00+03:00`)
+    const name = HOME.ar.occ.names.eid_fitr
+    const eid = windowsOfDay(at('09'), at('10'), y, d, n, 'ar', RIYADH.timeZone, name)
+    const plain = windowsOfDay(at('09'), at('10'), y, d, n, 'ar', RIYADH.timeZone)
+    const wait = (w: typeof eid) => w.filter((x) => x.line === TODAY.ar.afterSunriseShort)
+    expect(name).toBe('عيد الفطر')
+    expect(wait(plain)).toHaveLength(1)
+    expect(wait(eid)).toHaveLength(0)
+    // nothing else of the day's windows is another
+    expect(eid.map((x) => (x.line === name ? { ...x, line: TODAY.ar.afterSunriseShort } : x))).toEqual(plain)
+    expect(eid.filter((x) => x.line === name)).toEqual([expect.objectContaining({ from: d.sunrise.getTime(), to: d.dhuhr.getTime() })])
+    expect(read('web/src/native/widget-data.ts')).toContain('eid?.announced && eid.eid ? HOME[lang].occ.names[eid.eid] : null')
   })
 })
 
 describe('the home’s lines under an occasion', () => {
+  it('the wait is given once: where the count runs to the next prayer itself, the line under it gives that prayer’s hour', async () => {
+    vi.stubEnv('VITE_OCC_LANTERNS', 'on')
+    vi.resetModules()
+    vi.useFakeTimers({ toFake: ['Date'] })
+    const place = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city', country: 'SA' } as never as { lat: number; lng: number; timeZone: string }
+    mem.set('muslim.place.v1', JSON.stringify(place))
+    const { createElement: h } = await import('../../web/node_modules/react')
+    const { renderToStaticMarkup } = await import('../../web/node_modules/react-dom/server')
+    const { dayTimes, ymdIn } = await import('../../web/src/daily/prayer')
+    const { prayerState } = await import('../../web/src/v2/daily/prayer-state')
+    const { loadPrayerPrefs, prayerOptions } = await import('../../web/src/v2/daily/store')
+    const { useHomeOccasion } = await import('../../web/src/v2/occasions-art/home-occasion')
+    const at = (iso: string) => {
+      vi.setSystemTime(new Date(iso))
+      const now = new Date(iso)
+      const prefs = loadPrayerPrefs(place as never)
+      const next = prayerState(place as never, now, prefs, dayTimes(place, ymdIn(now, place.timeZone), prayerOptions(prefs))).next
+      let end: number | undefined
+      renderToStaticMarkup(h(() => ((end = useHomeOccasion({ set: 'ramadan', lastTen: false } as never, 'ar', place as never, prefs, now)?.at), null)))
+      return { same: end === next.at.getTime(), next: next.name, end }
+    }
+    // 8 Ramadan 1448: after Isha the count runs to Fajr, from Asr to iftar
+    expect(at('2027-02-15T21:00:00+03:00')).toMatchObject({ same: true, next: 'fajr' })
+    expect(at('2027-02-15T16:30:00+03:00')).toMatchObject({ same: true, next: 'maghrib' })
+    // at ten in the morning it runs to iftar, and the next prayer is Dhuhr: its own wait
+    expect(at('2027-02-15T10:00:00+03:00')).toMatchObject({ same: false, next: 'dhuhr' })
+    expect(at('2027-02-15T10:00:00+03:00').end).toBeGreaterThan(0)
+    const home = read('web/src/v2/home/mihrab/MihrabHome.tsx')
+    expect(home).toContain("const under = import.meta.env.VITE_OCC_LANTERNS === 'on' && occ?.at === state.next.at.getTime() ? timeOf(state.next.at, lang as never, place.timeZone) : when")
+    expect(home).toContain('next={{ prayer: tt.prayers[next], when: under }}')
+  })
   it('the next prayer’s line opens the prayer times under a finger, 44 high, and takes nothing of the guidance’s below it', () => {
     const rule = rules('web/src/v2/occasions-art/occasion-head.css')
     expect(rule('.oh-next')).toMatch(/position: relative;/)
