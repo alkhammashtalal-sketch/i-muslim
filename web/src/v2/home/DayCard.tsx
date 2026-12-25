@@ -40,7 +40,7 @@ import { Badge, CardBody, CardButton, FoldButton, HeadRow, OpenMark, Pill, useOn
 import { countLine, foldedHadith, wholeAyah } from './wcard/wcard-model'
 import { glimpse } from './yourday/glimpse'
 import { HOME_CARDS } from './yourday/strings'
-import { joinOf } from '../daily/arabic-marks'
+import { countSepOf, joinOf, sepOf } from '../daily/arabic-marks'
 import { isWeak } from '../hadith/api'
 import './home.css'
 
@@ -128,7 +128,7 @@ export function DayCards({ afterDate }: { afterDate?: ReactNode } = {}) {
   const gShort = new Intl.DateTimeFormat(locale, { day: 'numeric', month: 'short', year: 'numeric' }).format(now)
   // In the corners while the year's longest weekday and date fit there, else one line under the card (corner-fit.ts).
   const corners = useCornerMode(dateCard, locale, now.getFullYear())
-  const dateLabel = [weekday, hijri?.full, gDate].filter(Boolean).join(' · ')
+  const dateLabel = [weekday, hijri?.full, gDate].filter(Boolean).join(countSepOf(lang))
   return (
     <>
       <article ref={dateCard} className="day-date" data-sky={sky.state ?? undefined} data-corners={corners} aria-label={fmt(s.cardLabel, { title: WIDGET_STRINGS[lang].names.date.name, date: dateLabel })}>
@@ -155,7 +155,9 @@ export function DayCards({ afterDate }: { afterDate?: ReactNode } = {}) {
           occasion's line. */}
       {corners === 'under' && (
         <p className="dd-under" aria-hidden="true">
-          {weekday} · {gDate}
+          {weekday}
+          {countSepOf(lang)}
+          {gDate}
         </p>
       )}
       {/* The next occasion (add-on 0071-add13 §3). Not in the sky: its only free places are the two lower corners,
@@ -171,8 +173,10 @@ export function DayCards({ afterDate }: { afterDate?: ReactNode } = {}) {
         >
           <span className="sr-only">{s.occ.label}: </span>
           <span className="dc-occ-text">
-            {/* A no-break space before «·»: a wrapped line never begins with it. */}
-            {s.occ.names[occ.occasion.key]}{' ·'} <span className="dc-occ-when">{occasionWhen(occ.days, s.occ, lang)}</span>
+            {/* A no-break space before «·»: a wrapped line never begins with it. (Where the count comes first, «۱۱ دن بعد», the comma.) */}
+            {s.occ.names[occ.occasion.key]}
+            {sepOf('', occasionWhen(occ.days, s.occ, lang)).replace(' ·', '\u00a0·')}
+            <span className="dc-occ-when">{occasionWhen(occ.days, s.occ, lang)}</span>
           </span>
           <span className="sr-only">. {s.occ.opens}</span>
           <IcChevron size={16} />
@@ -252,7 +256,7 @@ export function AyahOfDay() {
   const num = numFmt(lang)
   const type = a ? SURA_TYPE[a.sura] : null
   const refLine = a
-    ? [lang === 'ar' ? a.suraName : fmt(t.suraNum, { n: num(a.sura) }), lang === 'ar' ? arabicDigits(a.aya) : num(a.aya), type ? r[type] : null].filter(Boolean).join(' · ')
+    ? [lang === 'ar' ? a.suraName : fmt(t.suraNum, { n: num(a.sura) }), lang === 'ar' ? arabicDigits(a.aya) : num(a.aya), type ? r[type] : null].filter(Boolean).join(countSepOf(lang))
     : ''
   // The card waits for the Complex's file as it waits for the ayah, so the ayah never shows in one face and then another.
   if (!a || !ayah || complex === undefined) return wModeOf(view) === 'folded' && !ayah ? <Waiting title={s.ayahDayTitle} failed={failed} online={online} /> : null
@@ -308,7 +312,7 @@ export function AyahOfDay() {
         {/* The ayah's words are not read by the machine voice (CLAUDE.md §11, add-on 0072-add150 §3): the link is named
             by its reference, the line shown under the ayah (WCAG 2.5.3), and the recitation is under «استمع». */}
         <MushafAyah sura={a.sura} aya={a.aya} id={ayah.id} fallback={ayah.text} srHidden className="dc-ayah" />
-        <span className="dc-place">{[fmt(t.pageMark, { n: num(page) }), fmt(r.juzN, { n: num(juzOf(a.sura, a.aya)) })].join(' · ')}</span>
+        <span className="dc-place">{[fmt(t.pageMark, { n: num(page) }), fmt(r.juzN, { n: num(juzOf(a.sura, a.aya)) })].join(countSepOf(lang))}</span>
         <span className="dc-ref">{refLine}</span>
       </a>
       {/* The listen button under the ayah, at its lines' start (add-on 0072-add14): the reciter's recording, and

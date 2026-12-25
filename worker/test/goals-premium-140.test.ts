@@ -104,9 +104,9 @@ describe('off: the two screens as they were (ramadan-148)', () => {
       expect(src, f).toMatch(/if \(import\.meta\.env\.VITE_POLISH_GOALS === 'on' && Premium\)/)
       expect(src, f).not.toMatch(/^import [^\n]*polish\/goals/m)
     }
-    // nothing else of the app reaches the premium modules but the page's drawing in «حبر», itself lazy behind both switches
+    // nothing else of the app reaches the premium modules but the two pages' drawings in «حبر», themselves lazy behind both switches
     const hits = execFileSync('git', ['grep', '-l', 'polish/goals', '--', 'web/src'], { cwd: ROOT, encoding: 'utf8' }).trim().split('\n')
-    expect(hits.filter((f) => /\.tsx?$/.test(f) && !f.startsWith('web/src/v2/polish/goals/')).sort()).toEqual(['web/src/theme/goals/GoalsInk.tsx', 'web/src/v2/daily/Goals.tsx', 'web/src/v2/wird/WirdPlan.tsx'])
+    expect(hits.filter((f) => /\.tsx?$/.test(f) && !f.startsWith('web/src/v2/polish/goals/')).sort()).toEqual(['web/src/theme/goals/GoalsInk.tsx', 'web/src/theme/plan/PlanInk.tsx', 'web/src/v2/daily/Goals.tsx', 'web/src/v2/wird/WirdPlan.tsx'])
   })
   it('the base files differ only by the branch and by exports (Prayed.tsx by exports alone)', () => {
     const strip = (s: string) =>
@@ -115,7 +115,7 @@ describe('off: the two screens as they were (ramadan-148)', () => {
         .replace(/import \{ lazy, Suspense, useId/, 'import { useId')
         // the comma for the dot beside a number, in every build (the council of 24 Dec 2026, item 2)
         .replace("import { countSepOf } from '../../i18n/digits'\n", '')
-        .replace(/\}\n\s*\{countSepOf\(lang\)\}\n\s*\{/, '} · {')
+        .replace(/\}\n\s*\{countSepOf\(lang\)\}\n\s*\{/g, '} · {')
         // the one line that names v2/in-style.tsx («حبر»'s drawing beside this one), which does nothing by being read
         .replace("import { InStyle } from '../in-style'\n", '')
         // a goal's starting number, thirty in every build (that council's item 23, and its second list, item 2)

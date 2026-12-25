@@ -2033,7 +2033,7 @@
   "before": "Bago ang adhan ng Fajr",
   "next": "Tutunog {day} sa {time}; ang adhan ng Fajr ay sa {fajr}.",
   "other": "Iba pang araw ng pag-aayuno",
-  "otherNote": "Hindi ito tumutunog sa mga araw na minarkahan ng kalendaryo na hindi pinag-aayunuhan.",
+  "otherNote": "Hindi ito tumutunog sa dalawang ʿĪd at sa mga araw ng Tashrīq.",
   "monThu": "Lunes at Huwebes",
   "snoozeNote": "Sampung minuto ang snooze, at hindi kailanman lalampas sa adhan ng Fajr.",
   "gentle": "Banayad na tunog",
@@ -2060,6 +2060,7 @@
   "setHijri": "Petsang Hijri",
   "todayAfter": "Ngayon pagkatapos ng pagsasaayos: {date}",
   "appliesTo": "Umiiral sa kalendaryo, Ramaḍān, alarma sa suhoor at mga widget.",
+  "appliesHere": "Umiiral sa kalendaryo, Ramaḍān at mga widget. Sa Ramaḍān, sumusunod ang alarma sa suhoor sa kalendaryo ng Saudi Arabia.",
   "globalNote": "Kasama ang pangkalahatang pagsasaayos pagkatapos ng anunsiyo ng Korte Suprema: {n}"
  },
  "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
@@ -2123,7 +2124,7 @@
   "status.recSix": "itinatagubilin ang pag-aayuno ng anim sa mga araw nito",
   "status.recMore": "itinatagubilin ang madalas na pag-aayuno rito",
   "status.not": "hindi ito araw ng pag-aayuno",
-  "status.notHabit": "hindi ito inaayunuhan, maliban sa sinumang tumapat dito ang kinagawiang pag-aayuno",
+  "status.notHabit": "nakagawian, pambayad o panata lamang ang pag-aayuno",
   "status.single": "hindi kanais-nais ang pag-aayuno rito nang mag-isa, maliban kung may kasamang araw bago o pagkatapos nito",
   "names.mon": "Lunes",
   "names.thu": "Huwebes",
@@ -3778,7 +3779,9 @@
   "alarmSub": "Adhan ng Fajr sa {time}",
   "notifBody": "Ang adhan ng Fajr ay sa {time}, sa loob ng {d}.",
   "snooze": "I-snooze",
-  "doubt": "Kung may anunsiyo ng ʿĪd, walang ayuno ngayon; kung wala, buuin ang tatlumpu."
+  "doubt": "Kung may anunsiyo ng ʿĪd, walang ayuno ngayon; kung wala, buuin ang tatlumpu.",
+  "thirtieth": "Kung inanunsiyo na ang Ramaḍān, ngayon ang unang araw nito; kung hindi, nakagawian, pambayad o panata lamang ang pag-aayuno.",
+  "before": "Nakagawian, pambayad o panata lamang ang pag-aayuno ngayon."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "Handa mula sa unang pagbukas",

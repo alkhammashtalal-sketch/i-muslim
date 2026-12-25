@@ -51,7 +51,8 @@ describe('the grep: no «Google Play» or «جوجل بلاي» shown anywhere',
   it('the site: every page, its styles and scripts, comments too; no badge file', () => {
     const pages = walk('site/public', (f) => /\.(html|css|js|json|txt|webmanifest|svg)$/.test(f) || f.endsWith('_headers') || f.endsWith('_redirects'))
     expect(pages.length).toBeGreaterThan(15)
-    expect(hits(pages, OLD)).toEqual([])
+    // (the live card's script carries the languages' table, whose key `googlePlay` no page shows: shared/langs.ts `store`)
+    expect(hits(pages, OLD, (x) => x.replace(/\bgooglePlay:/g, ''))).toEqual([])
     expect(hits(walk('site/src', (f) => /\.(js|mjs|ts)$/.test(f)), OLD_SHOWN, uncommented)).toEqual([])
     expect(hits(walk('site/scripts', (f) => /\.(js|mjs|ts)$/.test(f)), OLD_SHOWN, uncommented)).toEqual([])
     expect(walk('site/public', (f) => BADGE.test(path.basename(f)))).toEqual([])

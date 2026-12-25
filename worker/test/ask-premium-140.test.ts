@@ -84,8 +84,9 @@ beforeEach(() => store.clear())
 describe('off: «اسأل» as it was (ramadan-148)', () => {
   it('every branch reads VITE_POLISH_ASK === "on" where it is written; the premium modules only lazily, from three files', () => {
     const hits = execFileSync('git', ['grep', '-lE', "(from |import\\()'[./]+(v2/)?polish/ask/", '--', 'web/src'], { cwd: ROOT, encoding: 'utf8' }).trim().split('\n')
-    // (and the same page in «حبر», a chunk that AskPremium.tsx alone asks for, behind VITE_THEME_INK)
-    expect(hits.filter((f) => !f.startsWith('web/src/v2/polish/ask/')).sort()).toEqual(['web/src/App.tsx', 'web/src/components/Sheets.tsx', 'web/src/quran/Quran.tsx', 'web/src/theme/ask/AskInk.tsx'])
+    // (and the same page in «حبر», a chunk that AskPremium.tsx alone asks for, behind VITE_THEME_INK; and «محفوظاتي»'s, whose
+    // answers it draws from the same store, a chunk that Quran.tsx alone asks for, behind both switches)
+    expect(hits.filter((f) => !f.startsWith('web/src/v2/polish/ask/')).sort()).toEqual(['web/src/App.tsx', 'web/src/components/Sheets.tsx', 'web/src/quran/Quran.tsx', 'web/src/theme/ask/AskInk.tsx', 'web/src/theme/reader/SavedInk.tsx'])
     for (const f of ['web/src/App.tsx', 'web/src/components/Sheets.tsx', 'web/src/quran/Quran.tsx']) {
       const src = read(f)
       expect(src, f).not.toMatch(/^import [^\n]*polish\/ask/m)
@@ -118,9 +119,10 @@ describe('off: «اسأل» as it was (ramadan-148)', () => {
     ]
     const changed = execFileSync('git', ['diff', '--name-only', BASE, '--', 'worker/src', 'shared'], { cwd: ROOT, encoding: 'utf8' }).trim().split('\n').filter(Boolean)
     // …and what the ask path never reads (24 December 2026): the Hijri file as the server sends it, and the hadiths no new
-    // «شارك كبطاقة» offers
-    const APART = ['shared/hijri-months.ts', 'worker/src/app-files.ts', 'worker/src/hijri-file.ts', 'shared/unshared-hadiths.json', 'shared/unshared-hadiths.ts']
-    for (const f of ['ask', 'retrieve', 'hadith', 'hadith-quiz']) expect(read(`worker/src/${f}.ts`), f).not.toMatch(/hijri-months|hijri-file|app-files|unshared-hadiths/)
+    // «شارك كبطاقة» offers; and the site's own push, which gives a prayer's day its zone (25 December, times-dateline-1225)
+    // and the night's announcement, laid over the Hijri file (HIJRI_ANNOUNCED; announce-1224.test.ts)
+    const APART = ['shared/hijri-announced.ts', 'shared/hijri-months.ts', 'worker/src/app-files.ts', 'worker/src/hijri-announced.ts', 'worker/src/hijri-file.ts', 'worker/src/push/schedule.ts', 'shared/unshared-hadiths.json', 'shared/unshared-hadiths.ts']
+    for (const f of ['ask', 'retrieve', 'hadith', 'hadith-quiz']) expect(read(`worker/src/${f}.ts`), f).not.toMatch(/hijri-months|hijri-file|hijri-announced|app-files|push\/|unshared-hadiths/)
     expect(changed.filter((f) => ![...ALLOWED, ...RULE, ...RULE_IN, ...APART, ...SWAP].includes(f))).toEqual([])
     const lines = (f: string) => execFileSync('git', ['diff', '-U0', BASE, '--', f], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[-+](?![-+])/.test(l))
     expect(lines('worker/src/index.ts')).toEqual([
@@ -128,6 +130,8 @@ describe('off: «اسأل» as it was (ramadan-148)', () => {
       '+  LLM_MODEL?: string',
       '+  LLM_MODEL_PRICE?: string',
       '+  REVIEW_MODEL?: string',
+      "+  /** The Supreme Court's announcements, written in their evening by scripts/announce.mjs (src/hijri-announced.ts). */",
+      '+  HIJRI_ANNOUNCED?: string',
       "+  /** 'off': the QCF pages alone off (QUEUE F1; src/qf-extras.ts), the reciters and their sync as they are. Unset: as before. */",
       '+  QF_PAGES?: string',
     ])

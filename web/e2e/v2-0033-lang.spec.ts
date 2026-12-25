@@ -238,7 +238,7 @@ test.describe('search (LangSearch)', () => {
     await expect(first.locator('.lp-sub')).toHaveText('Arabic · ar')
     await expect(first).toHaveAttribute('aria-pressed', 'true')
     await expect(page.locator('.lp-row')).toHaveCount(1) // «صربي» is not offered for a word found as written
-    await expect(page.locator('.lp-note')).toContainText('ونتحمّل الأخطاء الإملائية')
+    await expect(page.locator('.lp-note')).toContainText('ونفهم الأخطاء الإملائية')
     await expect(page.getByRole('button', { name: AR.clear })).toBeVisible()
     await shot(page, 'LangSearch')
     await pageCheck(page)

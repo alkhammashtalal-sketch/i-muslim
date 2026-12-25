@@ -9,6 +9,7 @@ import { useI18n } from '../../i18n'
 import { navigate, quranPath } from '../../quran/route'
 import { addPages, shiftDue } from '../../quran/mushaf/hifz-store'
 import { Privacy, Screen, openToday } from '../daily/Screen'
+import { InStyle } from '../in-style'
 import { fill, gregorianText, hijriWritten, num } from '../daily/format'
 import { TODAY } from '../daily/strings-today'
 import { pageOf } from '../reading/meta'
@@ -118,7 +119,9 @@ function Setup() {
             <select value={sn} onChange={(e) => setSn(Number(e.target.value))} data-testid="sura-select">
               {Array.from({ length: 114 }, (_, i) => i + 1).map((s) => (
                 <option key={s} value={s}>
-                  {n(s)} · {suras?.find((x) => x.n === s)?.name ?? ''}
+                  {n(s)}
+                  {countSepOf(lang)}
+                  {suras?.find((x) => x.n === s)?.name ?? ''}
                 </option>
               ))}
             </select>
@@ -360,14 +363,19 @@ function Current({ plan }: { plan: Plan }) {
 // preview of the plan, the pickers in sheets, the daily face (polish/goals/WirdPlanPremium.tsx). Off, the branch is dead
 // code and its chunk is not in the build (as VITE_POLISH_G1, polish/flag.ts); the plan, its storage and its words are the same.
 const Premium = import.meta.env.VITE_POLISH_GOALS === 'on' ? lazy(() => import('../polish/goals/WirdPlanPremium')) : null
+// The plan in «حبر» (theme/plan/PlanInk.tsx, the approved boards goals/ink/ink-1 and ink-2), beside it in a build with
+// VITE_THEME_INK=on as well; in any other it is null (v2/in-style.tsx).
+const PlanInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_GOALS === 'on' ? lazy(() => import('../../theme/plan/PlanInk')) : null
 
 export function WirdPlan() {
-  if (import.meta.env.VITE_POLISH_GOALS === 'on' && Premium)
-    return (
+  if (import.meta.env.VITE_POLISH_GOALS === 'on' && Premium) {
+    const page = (
       <Suspense fallback={null}>
         <Premium />
       </Suspense>
     )
+    return PlanInk ? <InStyle ink={<PlanInk />} ornate={page} /> : page
+  }
   return <WirdPlanBefore />
 }
 

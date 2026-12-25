@@ -291,11 +291,14 @@ export function insetLonghands(value: string): Decl[] {
 
 /** The declarations with a plain one before each Chrome 74 would drop and has a plain equivalent for, and the
  *  aspect-ratio as --ar74 ("<width/height> height|width": the side web/src/native/android/webview74-polyfills.js sets),
- *  and --gap74 on a rule with a gap (the polyfill spaces the flex boxes it matches). */
+ *  and --gap74 on a rule with a gap (the polyfill spaces the flex boxes it matches). Where the rule has a plain size of its
+ *  own before it, that one stands: it was written for these web views, and the one made here would win over it. A colour's
+ *  is the day's alone (#f3ebd9 under an ayah being recited); the one made here is the page's own, by night too. */
 export function plainDecls(decls: Decl[]): Decl[] {
   const out: Decl[] = []
   if (decls.some((d) => /^(gap|row-gap|column-gap)$/.test(d.prop) && d.value !== 'normal')) out.push({ prop: '--gap74', value: '1', important: false })
   const has = (p: string) => decls.some((d) => d.prop === p && d.value !== 'auto')
+  const own = (d: Decl) => !/color-mix\(/.test(d.value) && decls.slice(0, decls.indexOf(d)).some((o) => o.prop === d.prop && o.important === d.important && !UNREADABLE.test(o.value))
   for (const d of decls) {
     if (d.prop.startsWith('--')) {
       out.push(d)
@@ -311,7 +314,7 @@ export function plainDecls(decls: Decl[]): Decl[] {
         const side = has('height') && !has('width') ? 'width' : 'height'
         if (Number.isFinite(ratio) && ratio > 0) out.push({ prop: '--ar74', value: `${+ratio.toFixed(6)} ${side}`, important: false })
       }
-    } else if (UNREADABLE.test(d.value)) {
+    } else if (UNREADABLE.test(d.value) && !own(d)) {
       const plain = plainValue(d.value)
       if (plain !== d.value && !UNREADABLE.test(plain)) {
         out.push({ ...d, value: plain })

@@ -114,8 +114,8 @@ const withCalendar = (p: AlertPrefs): AlertPrefs => (import.meta.env.VITE_POLISH
 
 type Ctx = Awaited<ReturnType<typeof ctxOf>>
 /** After the notifications: the full adhan's alarms from the same plan (Android: the adhan service; iOS 26: AlarmKit
- *  for the chosen prayers whose bell is on). Never asks for a permission here. */
-const alarmsAfter = (ctx: Ctx) => async (plan: PlannedAlert[]) => {
+ *  for the chosen prayers whose bell is on). Never asks for a permission here. `bell`: from a tap on a bell. */
+const alarmsAfter = (ctx: Ctx, bell = false) => async (plan: PlannedAlert[]) => {
   const a = ctx.sound.adhan
   if (ctx.platform === 'android') {
     const { adhanItems, scheduleAdhan, withGuards } = await import('./android/adhan-alarm')
@@ -137,9 +137,12 @@ const alarmsAfter = (ctx: Ctx) => async (plan: PlannedAlert[]) => {
       const fajrAlarm = (await import('./fajr-alarm')).loadAlarmPrefs().on
       // The alarms take their times from the widgets' file: written first, so they are this plan's times (a new place
       // or day), and the native side's «no adhan twice» matches each notification to its alarm. Twice: a write already
-      // running when the plan changed is followed by one that started after it.
-      await syncWidgets().catch(() => undefined)
-      await syncWidgets().catch(() => undefined)
+      // running when the plan changed is followed by one that started after it. A bell moves no time: its tap goes by the
+      // file the open, or the change before it in the queue, has written, so the alarm goes or comes with no wait for it.
+      if (!bell) {
+        await syncWidgets().catch(() => undefined)
+        await syncWidgets().catch(() => undefined)
+      }
       await configureAlarmItems(alwaysAlarmItems(a.prefs, ctx.sound.choice, bells, fajrAlarm), stop, false)
       return
     }
@@ -157,13 +160,18 @@ const notifyApi = () => (platform() === 'ios' ? iosNotifyApi(LocalNotifications)
 
 /** One tap through the plan (notify.ts applyLocal), with the saved choice before it (an off is saved at once, C2) and
  *  on Android the adhan service's alarms from the same plan as an open (the empty plan too, C1). Read when its turn in
- *  the queue comes. */
-const tapLocal = async (next: AlertPrefs, ctx: Ctx, save: (p: AlertPrefs) => void, lang: string) =>
-  applyLocal(notifyApi(), next, ctx, save, await goalSide(lang), { was: prefsOf(loadPushPrefs(), loadAdhkarReminders()), onPlan: androidTapPlan(alarmsAfter(ctx)) })
+ *  the queue comes. `alarms`: what the plan hands the alarms; the taps that change no prayer's alarm leave the iPhone's as
+ *  they are. */
+const tapLocal = async (next: AlertPrefs, ctx: Ctx, save: (p: AlertPrefs) => void, lang: string, alarms = androidTapPlan(alarmsAfter(ctx))) =>
+  applyLocal(notifyApi(), next, ctx, save, await goalSide(lang), { was: prefsOf(loadPushPrefs(), loadAdhkarReminders()), onPlan: alarms })
 
-/** A tap on a bell or on the reminder switch. */
+/** A tap on a bell or on the reminder switch. The prayers' alarms follow it on the iPhone too (the coordinator, 25 December): with
+ *  AlarmKit (iOS 26) the alarm of a bell turned off used to stay until the app was opened again, and rang. */
 export function applyNativeAlerts(next: PushPrefs, place: Place | null, lang: string): Promise<ApplyResult> {
-  return queue.tap(async () => tapLocal(prefsOf(next, loadAdhkarReminders()), await ctxOf(place, lang), (p) => savePushPrefs({ bells: p.bells as PushPrefs['bells'], ward: p.ward }), lang))
+  return queue.tap(async () => {
+    const ctx = await ctxOf(place, lang)
+    return tapLocal(prefsOf(next, loadAdhkarReminders()), ctx, (p) => savePushPrefs({ bells: p.bells as PushPrefs['bells'], ward: p.ward }), lang, alarmsAfter(ctx, true))
+  })
 }
 
 /** A tap on an adhkar reminder's switch or its minutes (add-on 0072-add18 §2): asks for the permission only when one
@@ -372,7 +380,7 @@ export function onAlertTap(go: (path: string) => void) {
     if (typeof url === 'string' && url.startsWith('/')) {
       const server = lastServerHijri()
       const tz = savedPlace()?.timeZone ?? Intl.DateTimeFormat().resolvedOptions().timeZone
-      go(tapUrl(url, extra?.kind, ymdIn(new Date(), tz), totalOffset(loadHijriOffset(), server.offset), server.occasions))
+      go(tapUrl(url, extra?.kind, ymdIn(new Date(), tz), totalOffset(loadHijriOffset(), server.offset), server.occasions, knownEids(server)))
     }
     // «الأذان كاملًا» where no alarm rings it (add-on 0072-add248 §2.2): the tap plays it inside the app (adhan-try.ts).
     if (platform() === 'ios') {

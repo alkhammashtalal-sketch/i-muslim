@@ -2098,7 +2098,7 @@
   "before": "Antes do adhan do Fajr",
   "next": "Toca {day} às {time}; o adhan do Fajr é às {fajr}.",
   "other": "Outros dias de jejum",
-  "otherNote": "Não toca nos dias que o calendário marca como sem jejum.",
+  "otherNote": "Não toca nos dois Eids nem nos dias de Tashriq.",
   "monThu": "Segunda e quinta-feira",
   "snoozeNote": "O adiamento é de dez minutos, nunca além do adhan do Fajr.",
   "gentle": "Um som suave",
@@ -2127,6 +2127,7 @@
   "setHijri": "Data hijri",
   "todayAfter": "Hoje após o ajuste: {date}",
   "appliesTo": "Aplica-se ao calendário, ao Ramadan, ao alarme do suhur e aos widgets.",
+  "appliesHere": "Aplica-se ao calendário, ao Ramadan e aos widgets. No Ramadan, o alarme do suhur segue o calendário da Arábia Saudita.",
   "globalNote": "Com um ajuste geral após o anúncio da Suprema Corte: {n}"
  },
  "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
@@ -2192,7 +2193,7 @@
   "status.recSix": "jejuar seis dos seus dias é recomendado",
   "status.recMore": "jejuar muito nele é recomendado",
   "status.not": "não é dia de jejum",
-  "status.notHabit": "não se jejua, exceto quem tem nele o seu jejum habitual",
+  "status.notHabit": "só se jejua por hábito, reposição ou voto",
   "status.single": "jejuar só nele é desaconselhado, exceto com um dia antes ou depois",
   "names.mon": "Segunda-feira",
   "names.thu": "Quinta-feira",
@@ -3855,7 +3856,9 @@
   "alarmSub": "Adhan do Fajr às {time}",
   "notifBody": "O adhan do Fajr é às {time}, daqui a {d}.",
   "snooze": "Adiar",
-  "doubt": "Se o Eid foi anunciado, não jejue hoje. Caso contrário, complete os trinta dias."
+  "doubt": "Se o Eid foi anunciado, não jejue hoje. Caso contrário, complete os trinta dias.",
+  "thirtieth": "Se o Ramadan foi anunciado, hoje é o seu primeiro dia. Se não, hoje só se jejua por hábito, reposição ou voto.",
+  "before": "Hoje só se jejua por hábito, reposição ou voto."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "Pronto desde a primeira abertura",

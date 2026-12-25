@@ -4,6 +4,7 @@
 // In Sha'ban: the days left; in Ramadan: the day of the month and, with a place, today's iftar. Opens /today/ramadan.
 import { useMemo, type MouseEvent } from 'react'
 import { useI18n } from '../../../i18n'
+import { countSepOf } from '../../../i18n/digits'
 import { savedPlace } from '../../../daily/location'
 import { dayTimes, ymdIn } from '../../../daily/prayer'
 import { fill, num, timeOf } from '../format'
@@ -44,7 +45,7 @@ export function RamadanCard() {
     // from its Maghrib to its Fajr the day is said by its night («ليلة ٩ من رمضان»), the home's date being the civil day's
     const fajr = place ? dayTimes(place, state.today, { ...prayerOptions(loadPrayerPrefs(place)), ramadan: true }).fajr : null
     line = fill(fajr && now < fajr ? R.nightOf : R.dayOf, { n: num(state.dayN ?? 1, lang) })
-    if (place) line += ` · ${s.iftar} ${timeOf(dayTimes(place, state.today, { ...prayerOptions(loadPrayerPrefs(place)), ramadan: true }).maghrib, lang, place.timeZone)}`
+    if (place) line += `${countSepOf(lang)}${s.iftar} ${timeOf(dayTimes(place, state.today, { ...prayerOptions(loadPrayerPrefs(place)), ramadan: true }).maghrib, lang, place.timeZone)}`
   }
   // «يومك» compact (add-on 0072-add161 §2): the same title and line on the ivory card; it opens its page as before.
   if (isCompact(view)) return <CompactCard seal={<SealMoon />} title={fill(R.yearTitle, { y: num(state.ramadan.year, lang) })} line={line} href={RAMADAN_PATH} testId="home-ramadan" />

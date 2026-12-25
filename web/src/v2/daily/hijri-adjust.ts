@@ -5,6 +5,7 @@
 // («muslim:hijri», NativeDevice.tsx), so the suhoor's days (suhoor.ts) and the Ramadan page move with it.
 // Pure: worker/test/hijri-adjust-148.test.ts.
 import { hijriText, totalOffset } from '../../daily/hijri'
+import type { Eids } from '../../occasions/eid-rule'
 
 /** The person's offset goes from −HIJRI_RANGE to +HIJRI_RANGE by one day (Q8: ±2, Talal approved recs-1212 no. 13 on 12 Dec 18:00;
  *  one line to change). */
@@ -21,6 +22,10 @@ export function offsetChoices(user: number): OffsetChoice[] {
     { key: 'plus', value: user + 1, disabled: !ok(user + 1) },
   ]
 }
+
+/** What the adjustment applies to, by where the person is: in the Kingdom the suhoor alarm's Ramadan is by its calendar, whatever they
+ *  set here (native/suhoor.ts ramadanFast); elsewhere it follows, and nothing is said to them of the Kingdom. */
+export const appliesTo = (eids: Eids): 'appliesHere' | 'appliesTo' => (eids.kingdom === undefined ? 'appliesTo' : 'appliesHere')
 
 export type HijriRow = { user: number; global: number; total: number; todayAfter: string | null }
 

@@ -49,7 +49,7 @@
 #lsn-hajj .stage canvas { display: block; width: 100%; height: 100%; }
 #lsn-hajj .stage .cap { position: absolute; inset-inline-start: 12px; top: 12px; padding: 4px 10px; border-radius: 999px; background: var(--card); color: var(--text); font-size: 0.8125rem; font-weight: 500; box-shadow: 0 1px 2px var(--sh1); }
 #lsn-hajj .stage .replay { position: absolute; inset-inline-end: 8px; top: 6px; }
-#lsn-hajj .stage .replay button { min-width: 44px; min-height: 44px; border-radius: 999px; border: 0; background: transparent; display: grid; place-items: center; cursor: pointer; }
+#lsn-hajj .stage .replay button { min-width: 44px; min-height: 44px; border-radius: 999px; border: 0; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer; }
 #lsn-hajj .stage .replay span { width: 34px; height: 34px; border-radius: 999px; background: var(--card); display: grid; place-items: center; box-shadow: 0 1px 2px var(--sh1); color: var(--azure); }
 #lsn-hajj .stage .replay svg { width: 18px; height: 18px; }
 #lsn-hajj .stage .noface { position: absolute; inset-inline-start: 12px; bottom: 10px; padding: 3px 10px; border-radius: 999px; background: var(--card); color: var(--muted); font-size: 0.8125rem; }

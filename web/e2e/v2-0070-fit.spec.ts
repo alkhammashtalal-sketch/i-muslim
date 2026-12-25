@@ -193,8 +193,9 @@ test('no flip anywhere falls on text: every scaleX(-1) in the stylesheets target
       }
       // An svg selector, or a class only svgs carry (checked in the components below).
       // (wc-flip and sf-chev are svgs, add220; sv3-chev wraps the viewer's chevron icon alone, add236 §4; cv-chev is the
-      // cards viewer's arrow, an svg; rcp-se wraps the downloads' chevron icon alone, held below)
-      if (!/\bsvg\b/.test(sel) && !/\.(dt-chev|cd-chev|icon-end|icon-back|wc-flip|sf-chev|sv3-chev|cv-chev|rcp-se)(?![\w-])/.test(sel)) bad.push(`${f}: ${sel}`)
+      // cards viewer's arrow, an svg; rcp-se wraps the downloads' chevron icon alone, and li-back the lesson's in «حبر», held below;
+      // sts-look-chev and ik-chev are svgs; ilm-corner is the frame's corner, an img with no words, held below)
+      if (!/\bsvg\b/.test(sel) && !/\.(dt-chev|cd-chev|icon-end|icon-back|wc-flip|sf-chev|sv3-chev|cv-chev|rcp-se|li-back|sts-look-chev|ik-chev|ilm-corner)(?![\w-])/.test(sel)) bad.push(`${f}: ${sel}`)
     }
   }
   expect(bad).toEqual([])
@@ -205,11 +206,18 @@ test('no flip anywhere falls on text: every scaleX(-1) in the stylesheets target
   const onOther: string[] = []
   for (const f of tsx) {
     const src = fs.readFileSync(path.join(root, f), 'utf8')
-    for (const m of src.matchAll(/<(\w+)[^>]*className="(?:[^"]*\s)?(dt-chev|cd-chev|icon-end|icon-back|dt-dir|wc-flip|sf-chev|cv-chev)(?:\s[^"]*)?"/g)) if (!/^(svg|Svg)$/.test(m[1])) onOther.push(`${f}: <${m[1]}> .${m[2]}`)
+    for (const m of src.matchAll(/<(\w+)[^>]*className="(?:[^"]*\s)?(dt-chev|cd-chev|icon-end|icon-back|dt-dir|wc-flip|sf-chev|cv-chev|sts-look-chev|ik-chev)(?:\s[^"]*)?"/g)) if (!/^(svg|Svg)$/.test(m[1])) onOther.push(`${f}: <${m[1]}> .${m[2]}`)
   }
   expect(onOther).toEqual([])
   // rcp-se holds an icon component and nothing else, wherever it is drawn
   const wraps = tsx.flatMap((f) => [...fs.readFileSync(path.join(root, f), 'utf8').matchAll(/<span className="rcp-se"[^>]*>([\s\S]*?)<\/span>/g)].map((m) => m[1].trim()))
   expect(wraps.length).toBeGreaterThan(0)
   for (const w of wraps) expect(w).toMatch(/^<Ic\w+ [^<>]*\/>$/)
+  // li-back holds «حبر»'s chevron and nothing else, and ilm-corner is a picture with no words
+  const backs = tsx.flatMap((f) => [...fs.readFileSync(path.join(root, f), 'utf8').matchAll(/<(\w+) className="li-back"[^>]*>([\s\S]*?)<\/\1>/g)].map((m) => m[2].trim()))
+  expect(backs.length).toBeGreaterThan(0)
+  for (const w of backs) expect(w).toMatch(/^<InkChevron [^<>]*\/>$/)
+  const corners = tsx.flatMap((f) => [...fs.readFileSync(path.join(root, f), 'utf8').matchAll(/<(\w+)[^>]*\bilm-corner\b[^>]*>/g)].map((m) => m[0]))
+  expect(corners.length).toBeGreaterThan(0)
+  for (const c of corners) expect(c).toMatch(/^<img [\s\S]* alt=""/)
 })

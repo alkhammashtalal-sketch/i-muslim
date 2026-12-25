@@ -73,6 +73,9 @@ describe('the headings, whole, in the 32 languages', () => {
 
   it('the sets of the legibility checks (./cards-harness.ts), whose headings one line holds, are drawn as they were: at every design, shape and size', async () => {
     let n = 0
+    // where the hadith is the real one (the Mac's data), «Encyclopedia of Translated Prophetic Hadiths» over it is longer than
+    // its line in «simple»: whole on two lines, and never where one line holds it
+    const longer = new Set<string>()
     for (const kind of KINDS)
       for (const lang of CHECKED) {
         const d = deckOf(kind, lang)
@@ -82,10 +85,21 @@ describe('the headings, whole, in the 32 languages', () => {
             for (const size of ['normal', 'large', 'larger'] as const)
               for (const h of [...d.sections.map((x) => x.heading), ...(style === 'simple' && d.kicker ? [d.kicker] : [])]) {
                 const x = draw.headOf(d, h, shape, style, { size, urdu: 'naskh' })
-                if (x) n++, expect([x.lines, x.more], `${kind} ${lang} ${style} ${shape} ${size}`).toEqual([[h], 0])
+                if (!x) continue
+                n++
+                const at = `${kind} ${lang} ${style} ${shape} ${size}`
+                const whole = x.widths.reduce((a, b) => a + b, 0) + (x.lines.length - 1) * x.px * 0.25
+                if (whole <= x.room + 0.5) expect([x.lines, x.more], at).toEqual([[h], 0])
+                else {
+                  longer.add(`${kind} ${style} ${h}`)
+                  expect([x.lines.length, x.lines.join(' ')], at).toEqual([2, h])
+                  expect(x.more, at).toBeGreaterThan(0)
+                  expect(Math.max(...x.widths), at).toBeLessThanOrEqual(x.room + 0.5)
+                }
               }
       }
     expect(n).toBeGreaterThan(8000)
+    expect([...longer].filter((x) => !x.startsWith('hadith simple '))).toEqual([])
   }, 300_000)
 
   for (const style of ['manuscript', 'paper', 'geometry', 'tadhhib', 'goldleaf', 'tashjir', 'mamluk', 'zellige', 'iznik2', 'iznik', 'kufic', 'roshan', 'ruqaa', 'night', 'mihrab', 'marble', 'desert', 'simple', 'dawn', 'oasis', 'nastaliq', 'andalus', 'madinah'] as const)

@@ -9,6 +9,7 @@
 import { createContext, Suspense, useSyncExternalStore, type ReactNode } from 'react'
 import type { fitShelves } from '../library/premium/Shelves'
 import type { QuranIndexView } from '../quran/QuranIndex'
+import type { FastingDraw, IftarDraw, KhatmaDraw } from './daily/ramadan/parts/RamadanParts'
 import type { CalendarPage } from './polish/calendar/CalendarPremium'
 import type { MosquesPage } from './polish/mosques/MosquesPremium'
 import type { QiblaPage } from './polish/qibla/QiblaPremium'
@@ -31,13 +32,13 @@ export const useInkNight = () => useSyncExternalStore(subscribe, isInkNight, () 
 export const useInk = () => useSyncExternalStore(subscribe, isInk, isInk)
 
 const isInkPage = () => isInk() && !document.documentElement.hasAttribute('data-ink-home')
-
 /** `locked`: a screen that is also one of the locked first screens (CLAUDE.md §8), the language picker the welcome opens: it
  *  keeps its look there, where the root carries the home's mark (theme/ink-runtime.ts). */
-export function InStyle({ ink, ornate, locked }: { ink: ReactNode; ornate: ReactNode; locked?: boolean }) {
+export function InStyle({ ink, ornate, locked, part }: { ink: ReactNode; ornate: ReactNode; locked?: boolean; part?: boolean }) {
   const shown = locked ? isInkPage : isInk
-  // the empty scroller keeps the page's place while «حبر»'s chunk is read, as the adhkar's own frame does
-  return useSyncExternalStore(subscribe, shown, shown) ? <Suspense fallback={<div className="dt-screen" />}>{ink}</Suspense> : ornate
+  // the empty scroller keeps the page's place while «حبر»'s chunk is read, as the adhkar's own frame does; for a part of a page
+  // (`part`), its ornate drawing keeps it
+  return useSyncExternalStore(subscribe, shown, shown) ? <Suspense fallback={part ? ornate : <div className="dt-screen" />}>{ink}</Suspense> : ornate
 }
 
 /** For a screen whose state lives in its ornate component: that component stays the one that keeps the state, and where it is
@@ -53,5 +54,9 @@ export type InkDrawings = {
   suras: (v: QuranIndexView) => ReactNode
   /** The books' spines sized for their other look (their titles, colours and order the shelves' own). */
   shelves: fitShelves
+  /** «رمضان»'s sections, each of which keeps its own state (daily/ramadan/parts/RamadanParts.tsx). */
+  iftar: (v: IftarDraw) => ReactNode
+  fasting: (v: FastingDraw) => ReactNode
+  khatma: (v: KhatmaDraw) => ReactNode
 }
 export const InkDraw = /* @__PURE__ */ createContext<Partial<InkDrawings>>({})

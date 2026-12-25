@@ -1,0 +1,62 @@
+/* The one hadith of «خطتي» and of «جلسة خمس دقائق» as its card has it (v2/wird/HadithQuote.tsx: today.css, wird.css), in «حبر»: its
+ * words alone in the manuscript's frame (kit InkFramed), the rest of its card under them on the page itself. */
+.wqi .wd-hadith {
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+.wqi .wd-hadith-text {
+  font-size: 1.25rem;
+  font-weight: 700;
+  line-height: 1.9;
+}
+.wqi .wd-hadith > .wd-note {
+  margin: 8px 0 0;
+  text-align: center;
+}
+.wqi .dt-hadith-tr {
+  margin: 12px 0 0;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+.wqi .dt-hadith-meta {
+  justify-content: center;
+  gap: 2px 12px;
+  margin-top: 12px;
+}
+.wqi .dt-grade {
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-weight: 500;
+  color: var(--text);
+}
+.wqi .dt-grade > svg {
+  display: none;
+}
+/* its source: a line, its arrow after its last word, on whichever line that stands */
+.wqi .wd-hadith > .dt-source {
+  display: block;
+  box-sizing: border-box;
+  padding: 12px 0;
+  text-align: center;
+  text-wrap: balance;
+  font-size: 0.8125rem;
+  line-height: 1.55;
+}
+.wqi .wd-hadith .dt-source-ic {
+  display: none;
+}
+.wqi .wd-hadith .dt-source-text {
+  line-height: inherit;
+}
+.wqi .wd-hadith > .dt-source > svg {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  margin-inline-start: 6px;
+  vertical-align: -2px;
+}

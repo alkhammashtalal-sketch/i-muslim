@@ -385,7 +385,8 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
   const { goals: chosen } = budget
   // Then the premium features, one after the other, in what that plan leaves (the coordinator's rule of 15 Dec, after
   // the chain review): every adhan alert, every suhoor alert and every goal of it stays, unchanged, at any horizon; a new
-  // alert takes only the place of the plan's farthest other alert, within the 64 less the goals:
+  // alert takes only the place of the plan's farthest other alert, within the 64 less the goals (but the suhoor of a day
+  // intended, which may take the farthest adhan's a week away: calendar-plan.ts b2, 25 Dec):
   //   1. «مسجدي»'s leave alerts and the Friday mosque's line (B18, v2/polish/mosques/leave-plan.ts), loaded only in a
   //      build with VITE_POLISH_MOSQUES=on and only with something saved;
   //   2. the occasions, the intended days (their evening and their suhoor) and the seasons (B16, calendar-plan.ts), only
@@ -454,8 +455,8 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
 }
 
 /** A tap's own side: `was`, the saved choice before it (C2: a change that only turns things off is saved at once); and
- *  `onPlan`, what the plan hands the alarms (Android's adhan service, android/notify-android.ts androidTapPlan; none on
- *  the iPhone, as before). */
+ *  `onPlan`, what the plan hands the alarms (Android's adhan service, android/notify-android.ts androidTapPlan; on the
+ *  iPhone AlarmKit's from a tap on a bell alone, device.ts applyNativeAlerts). */
 export type TapSide = { was?: AlertPrefs; onPlan?: (plan: PlannedAlert[]) => Promise<unknown> }
 
 /**

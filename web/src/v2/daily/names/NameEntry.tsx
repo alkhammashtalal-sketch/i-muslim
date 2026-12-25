@@ -12,6 +12,7 @@
 import { Fragment } from 'react'
 import type { PassageResponse } from '../../../../../shared/api'
 import { useI18n } from '../../../i18n'
+import { digitsIn } from '../../../i18n/digits'
 import { MeaningBlock } from '../../../quran/Meaning'
 import { navigate } from '../../../quran/route'
 import { getToolHadith, type ToolHadith } from '../api'
@@ -77,15 +78,18 @@ export function AyahMeaning({ p }: { p: PassageResponse }) {
 
 /** A reading's words, its citations by number as links to the ayah's or the hadith's page (add-on 0071-add5 §2). */
 export function Cited({ t }: { t: string }) {
+  // in the Arabic interface an ayah's number in Arabic digits, as every number of a source (the council of 24 Dec 2026, item 12)
+  const { lang } = useI18n()
+  const digits = (x: string) => (lang === 'ar' ? digitsIn(x, 'ar') : x)
   return (
     <>
       {readingPieces(t).map((x, i) =>
         x.path ? (
           <a key={i} className="nd-cite" href={x.path} data-cite={x.id} onClick={(e) => (e.preventDefault(), navigate(x.path!))}>
-            {x.text}
+            {digits(x.text)}
           </a>
         ) : (
-          <Fragment key={i}>{x.text}</Fragment>
+          <Fragment key={i}>{digits(x.text)}</Fragment>
         ),
       )}
     </>

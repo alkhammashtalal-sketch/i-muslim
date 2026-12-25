@@ -3,7 +3,7 @@
 // gold frame, with HadeethEnc's translation in the reader's language when it has one, the grade and the takhrij as the
 // source writes them, and the source line whose sheet holds the link to HadeethEnc (ToolParts HadithBlock); then the
 // way on: Surat al-Kahf, the name's page, the calendar. The hadith shows only while REMINDER_VIRTUE is on (reminders.ts). No reminder kind in the address: the home's link instead.
-import { useCallback, useEffect, useState } from 'react'
+import { lazy, useCallback, useEffect, useState } from 'react'
 import { useI18n } from '../../../i18n'
 import { quranPath } from '../../../quran/route'
 import { REMINDER_TEXT } from '../../../native/reminder-strings'
@@ -18,8 +18,12 @@ import { NameGloss, useNamesI18n } from '../names/NameGloss'
 import { ShareAsCard } from '../../cards/ShareAsCard'
 import { shareable } from '../../cards/shareable'
 import { ShareHadith } from '../ShareHadith'
+import { InStyle } from '../../in-style'
 import '../tools.css'
 import './reminders.css'
+
+// the same page in «حبر» (theme/occasions/ReminderInk.tsx), in a build with VITE_THEME_INK=on, while the reader's style is that one
+const ReminderInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../../theme/occasions/ReminderInk')) : null
 
 export const reminderOfPath = (path: string): ReminderKind | null => {
   const k = path.match(/^\/today\/reminder\/([a-zA-Z]{3,12})\/?$/)?.[1]
@@ -69,7 +73,7 @@ function OptionalReminderPage() {
   const name = kind === 'nameDay' ? nameOfRiyadhDay(riyadhDay(Date.now())) : null
   // add-on 0072-add266: outside Arabic, the name's pronunciation and meaning under it, as on the name's own card
   const gloss = useNamesI18n()
-  return (
+  const page = (
     <Screen title={title}>
       <section className="tool-card pad" data-testid="reminder-page" aria-label={title}>
         {line && <p className="tool-note reminder-line">{line}</p>}
@@ -159,4 +163,6 @@ function OptionalReminderPage() {
       </section>
     </Screen>
   )
+  // the frame of a daily screen or the ink's, round the one section
+  return ReminderInk ? <InStyle ink={<ReminderInk title={title}>{page.props.children}</ReminderInk>} ornate={page} /> : page
 }

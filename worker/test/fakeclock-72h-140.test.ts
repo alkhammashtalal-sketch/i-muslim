@@ -977,7 +977,7 @@ class World {
   }
   async background() {
     if (!this.ios) return
-    await this.ios.call({ op: 'refresh', reason: 'background', ...(S.noNetwork ? {} : { global: S.serverGlobal }), ramadanOn: (S.serverOccasions as { ramadan?: { on?: boolean } } | undefined)?.ramadan?.on !== false })
+    await this.ios.call({ op: 'refresh', reason: 'background', ...(S.noNetwork ? {} : { global: S.serverGlobal, answer: JSON.stringify({ offset: S.serverGlobal, occasions: S.serverOccasions }) }), ramadanOn: (S.serverOccasions as { ramadan?: { on?: boolean } } | undefined)?.ramadan?.on !== false })
   }
   async setServer(g: number) {
     S.serverGlobal = g
@@ -1711,6 +1711,17 @@ const everySeason = (o: { days?: string[]; only?: boolean } = {}) => async (w: W
   await w.open('every fasting reminder and the seasons on')
 }
 const moonTo = (m: number, g: number) => ({ m, name: `server offset ${g}`, run: (w: World) => w.setServer(g) })
+/** A tap on a prayer's bell (the times page's toggleBell), with nothing after it; and the prayers' and the suhoor's alarms the iPhone holds
+ *  before and after it. */
+const bellTap = async (w: World, prayer: string) => {
+  const alarms = async () => (w.ios ? ((await w.ios.call({ op: 'state' })).alarms as O[]).map((a) => `${a.kind} ${a.prayer} ${a.day} ${a.at} ${a.sound}`).sort() : [])
+  const place = w.place()!
+  const pp = w.page.store.loadPrayerPrefs(place)
+  const before = await alarms()
+  const { r, next } = await w.page.push.tapBell(prayer as never, { place, method: pp.method, asr: pp.asr, adjust: pp.adjust, lang: LANG } as never)
+  w.log(`${prayer}’s bell tapped: ${r}; on now: ${next.bells.join(', ')}`)
+  return { before, after: await alarms() }
+}
 function occScenario(id: string, os: OsK, title: string, o: { t0: number; hours: number; server?: number; calendar?: boolean; setup?: (w: World) => Promise<void>; events?: Sc['events']; noOpens?: Sc['noOpens']; closed?: boolean }): Sc {
   return {
     id: `${id}-${os === 'ios26' ? '26' : os === 'ios18' ? '18' : 'A'}`,
@@ -1785,6 +1796,37 @@ const OCC_SCENARIOS: Sc[] = OSES.flatMap((os) => [
   occScenario('O14', os, '27 Rajab 1448 (4–5 Jan 2027): nothing turns, nothing said', { t0: riyadh(2027, 1, 4, 20), hours: 48, calendar: true, setup: everyFast }),
   occScenario('O15', os, 'The Hijri new year 1449 (6 Jun 2027): nothing turns, nothing said', { t0: riyadh(2027, 6, 5, 20), hours: 48, calendar: true, setup: everyFast }),
   occScenario('O16', os, '12 Rabi’ al-Awwal 1449 (Aug 2027): nothing turns, nothing said', { t0: riyadh(2027, 8, 13, 20), hours: 48, calendar: true, setup: everyFast }),
+  // DELIVERY-1.4 1.27 (w1; the coordinator, 25 Dec): Asr's bell turned off inside the app on a day of Ramadan at 14:00, and the app
+  // closed. On iOS 26 its AlarmKit alarm stayed until the next open and rang. Turned on again two days later, closed again: Asr's
+  // next one rings. No open from the first tap to the end.
+  occScenario('B1', os, 'Asr’s bell off by a tap at 14:00 on 10 Feb and on again at 14:00 on 12 Feb; the app closed after each, never opened', {
+    t0: riyadh(2027, 2, 9, 20),
+    hours: 96,
+    closed: true,
+    noOpens: [[at(18), at(97)]],
+    events: [
+      { m: at(18), name: 'Asr’s bell tapped off, the app closed', run: async (w) => void (w.marks.off = await bellTap(w, 'asr')) },
+      { m: at(66), name: 'Asr’s bell tapped on, the app closed', run: async (w) => void (w.marks.on = await bellTap(w, 'asr')) },
+    ],
+  }),
+  // The coordinator, 25 Dec: five adhans on and no other reminder, the day after tomorrow intended (Tuesday 12 October 2027). Before
+  // iOS 26 its suhoor is one of the 64, and takes the farthest adhan's place (native/calendar-plan.ts b2); that adhan is back by the
+  // opens after it. No open from hour 72, so what rings at the end is what the last open planned.
+  occScenario('N1', os, 'five adhans and nothing else, the day after tomorrow intended; the app closed from hour 72', {
+    t0: riyadh(2027, 10, 10, 20),
+    hours: 13 * 24,
+    calendar: true,
+    closed: true,
+    noOpens: [[at(72), at(13 * 24 + 1)]],
+    setup: async (w) => {
+      const pend = async () => (w.ios ? ((await w.ios.call({ op: 'state' })).pending as O[]).map((p) => ({ id: String(p.id), kind: String(p.kind), at: Number(p.at) })) : [])
+      w.marks.before = await pend()
+      await w.page.device.applySuhoor({ on: false, minutes: 45, monThu: false, white: false, sound: 'default', days: ['2027-10-12'] } as never, LANG)
+      await w.open('one day intended')
+      w.marks.intended = await pend()
+    },
+    events: [{ m: at(71, 59), name: 'what the last open left pending', run: async (w) => void (w.marks.last = w.ios ? ((await w.ios.call({ op: 'state' })).pending as O[]).map((p) => ({ id: String(p.id), kind: String(p.kind), at: Number(p.at) })) : []) }],
+  }),
   // The review of 24 Dec (review-hijri-year-1224.md §3): the date announced after the last open, the app closed since.
   occScenario('M1', os, 'Eid al-Fitr a day late: −1 at 21:00 on 8 Mar, the app closed from then on', { t0: riyadh(2027, 3, 7, 20), hours: 73, calendar: true, closed: true, setup: everySeason(), events: [moonTo(at(25), -1)], noOpens: [[at(25), at(74)]] }),
   occScenario('M2', os, 'Dhul-Hijjah a day late: −1 at 21:00 on 17 May, closed: 20 May is a day of Tashreeq', { t0: riyadh(2027, 5, 17, 20), hours: 73, calendar: true, closed: true, setup: everySeason(), events: [moonTo(at(1), -1)], noOpens: [[at(1), at(74)]] }),
@@ -2185,6 +2227,39 @@ async function perScenario(w: World, r: Result): Promise<Check[]> {
   const shownN = (from: number, to: number) => D.filter((d) => d.shown && d.at >= from && d.at < to)
   if (r.id.startsWith('M')) {
     out.push(...moonChecks(r.id, r.deliveries, S.words, ymdOf))
+    return out
+  }
+  if (r.id.startsWith('B1')) {
+    const days = ['2027-02-10', '2027-02-11', '2027-02-12', '2027-02-13']
+    const rang = (p: string) => [...new Set(D.filter((d) => d.prayer === p && (d.shown || d.sounded) && d.at > T0).map((d) => ymdOf(d.at)))].sort()
+    out.push({ name: 'Asr rings on neither day its bell is off, and on both after it is on again', pass: rang('asr').join() === days.slice(2).join(), detail: rang('asr').join(', ') || 'none' })
+    const others = FIVE.filter((p) => p !== 'asr')
+    out.push({ name: 'the other four ring every day', pass: others.every((p) => days.every((d) => rang(p).includes(d))), detail: others.map((p) => `${p} ${rang(p).length}`).join(', ') })
+    const sh = [...new Set(D.filter((d) => d.kind === 'suhoor').map((d) => ymdOf(d.at)))].sort()
+    out.push({ name: '«منبّه السحور» rings every day of them', pass: sh.join() === days.join(), detail: sh.join(', ') })
+    if (r.id === 'B1-26') {
+      const { off, on } = w.marks as { off: { before: string[]; after: string[] }; on: { before: string[]; after: string[] } }
+      const isAsr = (x: string) => x.startsWith('adhan asr ')
+      // with four prayers for five the native side sets the four two days farther (PrayerPlan.adhanDays), as it does at an open
+      const [adhan, other] = [(xs: string[]) => xs.filter((x) => x.startsWith('adhan ') && !isAsr(x)), (xs: string[]) => xs.filter((x) => !x.startsWith('adhan '))]
+      out.push({ name: 'AlarmKit once the bell is off: nothing of Asr; the other prayers’ alarms all there, the suhoor’s and the goals’ exactly as they were', pass: off.before.some(isAsr) && !off.after.some(isAsr) && adhan(off.before).every((x) => off.after.includes(x)) && other(off.after).join() === other(off.before).join(), detail: `Asr’s ${off.before.filter(isAsr).length} then ${off.after.filter(isAsr).length}; the other prayers’ ${adhan(off.before).length} then ${adhan(off.after).length}; the suhoor’s and the rest ${other(off.before).length} then ${other(off.after).length}` })
+      out.push({ name: '…and on again: Asr’s are back', pass: on.after.some(isAsr), detail: `Asr’s ${on.before.filter(isAsr).length} then ${on.after.filter(isAsr).length}` })
+    }
+    return out
+  }
+  if (r.id.startsWith('N1')) {
+    const sh = D.filter((d) => d.kind === 'suhoor')
+    out.push({ name: 'the day intended rings once at its suhoor, and no other day', pass: sh.length === 1 && ymdOf(sh[0].at) === '2027-10-12' && sh[0].shown, detail: sh.map((d) => `${d.type} ${stamp(d.at)}`).join(', ') || 'none' })
+    if (r.id === 'N1-18') {
+      type P = { id: string; kind: string; at: number }
+      const [before, intended, last] = [w.marks.before, w.marks.intended, w.marks.last] as P[][]
+      const adhan = (p: P) => (FIVE as readonly string[]).includes(p.kind)
+      const gave = before.filter((p) => adhan(p) && !intended.some((q) => q.id === p.id))
+      const farthest = before.filter(adhan).sort((a, b) => b.at - a.at)[0]
+      out.push({ name: 'one adhan gave its place: the farthest of the plan, a week away or more', pass: gave.length === 1 && gave[0].id === farthest.id && gave[0].at >= T0 + 7 * 24 * HOUR, detail: `${gave.map((p) => `${p.kind} ${stamp(p.at)}`).join(', ') || 'none'}; pending ${before.length} then ${intended.length}` })
+      out.push({ name: 'the opens after it: that adhan is pending again', pass: gave.length > 0 && gave.every((p) => last.some((q) => q.id === p.id)), detail: `pending at hour 72: ${last.length}` })
+      out.push({ name: '…and rings at its time', pass: gave.length > 0 && gave.every((p) => D.some((d) => d.prayer === p.kind && d.sounded && Math.abs(d.at - p.at) < MIN)), detail: gave.map((p) => D.filter((d) => d.prayer === p.kind && Math.abs(d.at - p.at) < 12 * HOUR).map((d) => stamp(d.at)).join(', ')).join('; ') || 'none' })
+    }
     return out
   }
   if (r.id.startsWith('O')) {

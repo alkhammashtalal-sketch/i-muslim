@@ -333,7 +333,7 @@ describe('5. the recitation on the lock screen', () => {
       const set = (s: Record<string, unknown>) => ((state = s), subs.forEach((f) => f()))
       set({ status: 'playing', sura: 2, from: 1, to: 286, aya: 255 })
       await vi.advanceTimersByTimeAsync(0)
-      expect(updates.at(-1)).toMatchObject({ state: 'playing', title: 'سورة البقرة · ٢٥٥', artist: 'القارئ' })
+      expect(updates.at(-1)).toMatchObject({ state: 'playing', title: 'سورة البقرة، ٢٥٥', artist: 'القارئ' })
       // Between two suras the player is idle a moment: the session stays.
       set({ status: 'idle' })
       await vi.advanceTimersByTimeAsync(IDLE_END_MS - 1000)

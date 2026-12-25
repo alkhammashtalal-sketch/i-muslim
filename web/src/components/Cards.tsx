@@ -3,6 +3,7 @@ import { worldLang } from '../../../shared/world-langs'
 import type { AbstainResponse, AnswerResponse, Cite, FatwaQuote, Quote, ReferralResponse, Sentence } from '../../../shared/api'
 import { ALIFTA_URL, USE_MOCK } from '../api/client'
 import { digitsIn, LANGS, levelLabel, numberLocale, useI18n } from '../i18n'
+import { countSepOf } from '../i18n/digits'
 import { IconExternal, IconLock } from './Icons'
 import { DisputedBadge, DisputedQuotes } from '../trust/DisputedBadge'
 import { ExplainBox } from '../trust/ExplainBox'
@@ -43,6 +44,7 @@ import type { Deck } from '../v2/cards/model'
 import { incompleteHadith } from '../../../shared/incomplete-hadiths'
 import { getHadith } from '../v2/hadith/api'
 import { MoreHelp } from '../v2/answer/MoreHelp'
+import { useInk } from '../v2/in-style'
 import { ClarifyParts, type ClarifyAsk } from '../v2/answer/Clarify'
 import { clarifyView } from '../v2/answer/clarify-model'
 
@@ -191,6 +193,9 @@ export function AnswerCard({ res, question, anchor, onFullText, onReport, onHowF
   // The quoted text's place goes with it, for «أبلغ عن خطأ» at the sheet's foot (reply 0033 §أ3).
   const openSource = (key: SourceKey, name?: string, url?: string, q?: Quote) => setSrc({ key, name, url, loc: q && placeOfQuote(q, key, lang) })
   const shownQuote = res.quotes[many ? sel : 0]
+  // «شارك كبطاقة» in «حبر» (the approved board of the answer, answer.png): in the row right under the text shown, beside «استمع»
+  // eslint-disable-next-line react-hooks/rules-of-hooks -- the condition is the build's constant, the same on every render
+  const up = import.meta.env.VITE_THEME_INK === 'on' ? useInk() && res.quotes.length > 0 : false
 
   return (
     <>
@@ -335,7 +340,16 @@ export function AnswerCard({ res, question, anchor, onFullText, onReport, onHowF
                   </div>
                 </div>
                 <SourceLine source={source} name={source === 'book239' || source === 'tawhid' || source === 'riyad' ? bookTitle(q.ref) : undefined} onOpen={(s, n) => openSource(s, n, q.url, q)} />
-                {q.hadith && <HadithBox q={q} />}
+                {import.meta.env.VITE_THEME_INK === 'on' && up && q === shownQuote ? (
+                  <>
+                    <div className="cd-make-row">
+                      <MakeCardsButton onClick={() => setCards(answerCards(res, question, lang, content, t))} />
+                    </div>
+                    {q.hadith && <HadithBox q={q} />}
+                  </>
+                ) : (
+                  q.hadith && <HadithBox q={q} />
+                )}
                 {q.riyad && <RiyadQuoteBox q={q} />}
                 {q.meaning && <MeaningBlock meaning={q.meaning} textEn={q.text_en} />}
                 {showEnglish && !q.meaning && !q.hadith && q.text_en && (
@@ -383,7 +397,7 @@ export function AnswerCard({ res, question, anchor, onFullText, onReport, onHowF
                   {t.tafsirFrom}:{' '}
                   {res.tafsir.map((x, i) => (
                     <span key={`${i}-${x.ref}`}>
-                      {i > 0 && ' · '}
+                      {i > 0 && countSepOf(lang)}
                       <a href={x.url} target="_blank" rel="noopener noreferrer">
                         {displayRef(x.ref, lang)}
                       </a>
@@ -400,9 +414,11 @@ export function AnswerCard({ res, question, anchor, onFullText, onReport, onHowF
           <MoreHelp />
 
           {/* «اصنع كروت» (add-on 0072-add30 §1): the answer's texts as a set of cards. */}
-          <div className="cd-make-row">
-            <MakeCardsButton onClick={() => setCards(answerCards(res, question, lang, content, t))} />
-          </div>
+          {!(import.meta.env.VITE_THEME_INK === 'on' && up) && (
+            <div className="cd-make-row">
+              <MakeCardsButton onClick={() => setCards(answerCards(res, question, lang, content, t))} />
+            </div>
+          )}
 
           <div className="v2-actions-row">
             {P ? (

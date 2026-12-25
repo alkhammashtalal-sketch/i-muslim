@@ -32,8 +32,10 @@ async function setup(page: Page, opts: { key: boolean; permission?: 'granted' | 
 test('push: no bells while the server has no key', async ({ page }) => {
   await setup(page, { key: false })
   await page.goto('/today/times?lang=ar')
-  // the prayer's own row: after Isha a folded saying above it names the Fajr too
-  await expect(page.getByText('الفجر', { exact: true }).first()).toBeVisible()
+  // the prayer's own row, at any hour: after Isha a folded saying above it names the Fajr too, and from Fajr on its name
+  // carries «الآن»
+  await expect(page.locator('[data-row-name="fajr"]').first()).toBeVisible()
+  await expect(page.locator('[data-row-name="fajr"]').first()).toContainText('الفجر')
   await expect(page.getByRole('button', { name: 'تنبيه الفجر' })).toHaveCount(0)
 })
 

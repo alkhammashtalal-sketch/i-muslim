@@ -1,8 +1,9 @@
-import { createContext, useContext, useEffect, useState, type KeyboardEvent, type ReactNode } from 'react'
+import { createContext, lazy, useContext, useEffect, useState, type KeyboardEvent, type ReactNode } from 'react'
 import type { PassageResponse } from '../../../../shared/api'
 import { Sheet } from '../../components/Sheet'
 import { Mkp } from '../../components/Ornaments'
 import { numberLocale, useI18n } from '../../i18n'
+import { countSepOf } from '../../i18n/digits'
 import { getAyah } from '../../quran/api'
 import { AyahEnd } from '../../quran/AyahEnd'
 import { ayahOf, fmt } from '../../quran/format'
@@ -20,6 +21,7 @@ import {
   type QuranFont,
   type ReaderDisplay,
 } from '../../quran/reader-display'
+import { InStyle } from '../in-style'
 import { contentDir } from '../lang/served'
 import { formatBytes } from '../../quran/downloads'
 import { MUSHAFS, setMushaf, useLayerPresent, useMushafKey } from '../../quran/uthmani'
@@ -28,6 +30,9 @@ import { QUL_INDEX, RULES, setTajweedColors, useTajweedColors, useTajweedServed 
 import { WORD } from '../../quran/word-strings'
 import { Chips, PageHead } from './ui'
 import './display.css'
+
+// the page of the panel in «حبر» (theme/display/DisplayInk.tsx), in a build with VITE_THEME_INK=on, while the reader's style is that one
+const DisplayInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../theme/display/DisplayInk')) : null
 
 /** The icon of «الخط والحجم»: a large and a small letter-stroke, drawn like the reader's icons (no script of its own). */
 export const IcTextSize = ({ size = 22 }: { size?: number }) => (
@@ -106,7 +111,9 @@ function MushafChoice() {
               {arabic ? m.riwaya.ar : m.riwaya.latn}
             </span>
             <span className="rdd-mushaf-sub small">
-              {fmt(s.mushafEdition, { v: arabic ? m.edition.ar.replace(/.*الإصدار /, '') : m.version })} · {fmt(s.mushafSize, { size: formatBytes(m.bytes, lang) })}
+              {fmt(s.mushafEdition, { v: arabic ? m.edition.ar.replace(/.*الإصدار /, '') : m.version })}
+              {countSepOf(lang)}
+              {fmt(s.mushafSize, { size: formatBytes(m.bytes, lang) })}
             </span>
           </button>
         ))}
@@ -304,7 +311,7 @@ export function ReaderDisplaySheet({ open, onClose, sura, aya }: { open: boolean
 /** The panel as a page of the reader, /quran/display (from the index's shortcuts). */
 export function ReaderDisplayPage() {
   const { lang } = useI18n()
-  return (
+  const page = (
     <div className="rd-page">
       <PageHead title={DISPLAY[lang].title} onBack={() => (history.state?.muslimToday ? history.back() : navigate('/quran'))} />
       <TitleLevel.Provider value={2}>
@@ -312,4 +319,6 @@ export function ReaderDisplayPage() {
       </TitleLevel.Provider>
     </div>
   )
+  // the head and the frame are the ink's, the panel is the same
+  return DisplayInk ? <InStyle ink={<DisplayInk title={DISPLAY[lang].title}>{page.props.children[1]}</DisplayInk>} ornate={page} /> : page
 }

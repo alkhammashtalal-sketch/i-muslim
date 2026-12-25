@@ -907,7 +907,8 @@ describe('6. the frames, and the one way in', () => {
       ['web/src/v2/polish/ask/AskPremium.tsx', /const AskInk = import\.meta\.env\.VITE_THEME_INK === 'on' \? lazy\(\(\) => import\('\.\.\/\.\.\/\.\.\/theme\/ask\/AskInk'\)\) : null/],
       // (its file is itself behind VITE_POLISH_LIBRARY, App.tsx)
       ['web/src/library/premium/LibraryPremium.tsx', /const LibraryInk = import\.meta\.env\.VITE_THEME_INK === 'on' \? lazy\(\(\) => import\('\.\.\/\.\.\/theme\/library\/LibraryInk'\)\) : null/],
-      ['web/src/v2/daily/mawaqif/Mawaqif.tsx', /const SitInk = import\.meta\.env\.VITE_THEME_INK === 'on' && import\.meta\.env\.VITE_POLISH_EMPTY === 'on' \? lazy/],
+      // (its foot reads the adhkar's focus words, so that one's own switch too: its value is '1')
+      ['web/src/v2/daily/mawaqif/Mawaqif.tsx', /const SitInk = import\.meta\.env\.VITE_THEME_INK === 'on' && import\.meta\.env\.VITE_POLISH_EMPTY === 'on' && import\.meta\.env\.VITE_ADHKAR_FOCUS === '1' \? lazy/],
     ]
     for (const [f, re] of lazyOf) expect(read(f), f).toMatch(re)
     // a state handed over through the context: asked for behind the switch alone, so nothing of it is left without it

@@ -44,7 +44,7 @@ type RowProps = {
   lead?: ReactNode
   /** The arrow after the value (a row that opens something has it by itself, unless a control stands in `end`). */
   chevron?: boolean
-  onClick?: () => void
+  onClick?: (e: MouseEvent) => void
   /** Where the row goes: the whole of it is then a link, and `onClick` its move inside the app. A press that asks for
    *  another tab (a key held, the middle button) stays the browser's, as on the app's other links (BookLink.tsx). */
   href?: string
@@ -73,7 +73,7 @@ export function InkRow({ title, titleId, sub, value, lead, chevron, onClick, hre
   const go = (e: MouseEvent) => {
     if (!onClick || e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return
     e.preventDefault()
-    onClick()
+    onClick(e)
   }
   const press = (className: string) =>
     href ? (
@@ -261,4 +261,15 @@ export const InkTabs = ({ label, tabs, testId }: { label: string; tabs: readonly
       </a>
     ))}
   </nav>
+)
+
+/** The search box round a field that a page draws and keeps by itself (the Quran's search, «هو الله»): the kit's pill and its glass. */
+export const InkSearchBox = ({ role, children }: { role?: 'search'; children: ReactNode }) => (
+  <div className="ik-search" role={role}>
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" aria-hidden="true" focusable="false">
+      <circle cx="11" cy="11" r="6" />
+      <path d="M20 20l-4.5-4.5" />
+    </svg>
+    {children}
+  </div>
 )

@@ -2040,7 +2040,7 @@
   "before": "Trước adhan Fajr",
   "next": "Đổ chuông {day} lúc {time}; adhan Fajr lúc {fajr}.",
   "other": "Các ngày nhịn chay khác",
-  "otherNote": "Không đổ chuông vào những ngày lịch đánh dấu là không nhịn chay.",
+  "otherNote": "Không đổ chuông vào hai ngày Eid và những ngày Tashriq.",
   "monThu": "Thứ Hai và thứ Năm",
   "snoozeNote": "Báo lại sau mười phút, không bao giờ quá adhan Fajr.",
   "gentle": "Âm thanh dịu nhẹ",
@@ -2065,6 +2065,7 @@
   "setHijri": "Ngày Hijri",
   "todayAfter": "Hôm nay sau điều chỉnh: {date}",
   "appliesTo": "Áp dụng cho lịch, Ramadan, báo thức suhoor và tiện ích.",
+  "appliesHere": "Áp dụng cho lịch, Ramadan và tiện ích. Trong Ramadan, báo thức suhoor theo lịch của Ả Rập Xê Út.",
   "globalNote": "Cùng điều chỉnh chung sau thông báo của Tòa án Tối cao: {n}"
  },
  "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
@@ -2126,7 +2127,7 @@
   "status.recSix": "nhịn chay sáu ngày trong tháng này được khuyến khích",
   "status.recMore": "nhịn chay nhiều trong tháng này được khuyến khích",
   "status.not": "không phải là ngày nhịn chay",
-  "status.notHabit": "không nhịn chay, trừ người có ngày nhịn chay thường lệ rơi vào ngày đó",
+  "status.notHabit": "chỉ nhịn chay theo thói quen, nhịn bù hoặc vì lời nguyện",
   "status.single": "nhịn chay riêng ngày này là điều không nên, trừ khi kèm một ngày trước hoặc sau",
   "names.mon": "Thứ Hai",
   "names.thu": "Thứ Năm",
@@ -3773,7 +3774,9 @@
   "alarmSub": "Adhan Fajr lúc {time}",
   "notifBody": "Adhan Fajr lúc {time}, còn {d}.",
   "snooze": "Báo lại",
-  "doubt": "Nếu đã công bố Eid, hôm nay xin đừng nhịn chay; nếu chưa, xin đủ ba mươi ngày."
+  "doubt": "Nếu đã công bố Eid, hôm nay xin đừng nhịn chay; nếu chưa, xin đủ ba mươi ngày.",
+  "thirtieth": "Nếu đã công bố Ramadan, hôm nay là ngày đầu tiên; nếu chưa, hôm nay chỉ nhịn chay theo thói quen, nhịn bù hoặc vì lời nguyện.",
+  "before": "Hôm nay chỉ nhịn chay theo thói quen, nhịn bù hoặc vì lời nguyện."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "Sẵn sàng ngay từ lần mở đầu tiên",

@@ -1,11 +1,13 @@
-import { useEffect, useMemo, useState } from 'react'
+import { lazy, useEffect, useMemo, useState } from 'react'
 import { useI18n } from '../../i18n'
+import { countSepOf } from '../../i18n/digits'
 import { fmt, numFmt } from '../format'
 import { navigate, mushafPagePath } from '../route'
 import { addMushafFont, loadMushaf, mushafFamily, mushafInfo, type MushafData } from '../uthmani'
 import { IcSearch } from '../../v2/reading/icons'
 import { PageHead } from '../../v2/reading/ui'
 import { useSuras } from '../../v2/reading/useSuraNames'
+import { InStyle } from '../../v2/in-style'
 import { ROOTS } from './root-strings'
 import { loadRoots, rootLabel, type RootsData } from './roots'
 import { searchRoot, searchWords, setLit, type Hit } from './search'
@@ -17,6 +19,10 @@ import { MORE, MUSHAF } from './strings'
 // here it says it waits for it, as before, and the search by word is unchanged. Its data comes from QUL alone today
 // (add-on 0072-add147 §2), so the line under the results names QUL and its link, and the ayat whose words QUL splits
 // differently (some words with no root here); a build with the corpus's file names the corpus, as add144 §2 built it.
+
+// The page in «حبر» (theme/reader/SearchInk.tsx), in a build with VITE_THEME_INK=on only; in any other it is null
+// (v2/in-style.tsx).
+const SearchInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../theme/reader/SearchInk')) : null
 
 const CORPUS_SITE = 'https://corpus.quran.com'
 const QUL_SITE = 'https://qul.tarteel.ai/resources/morphology/76'
@@ -67,9 +73,7 @@ export function SearchPage() {
         return (
           <li key={`${h.sura}:${h.aya}`}>
             <button type="button" className="ms-result" onClick={() => open(h)}>
-              <span className="small">
-                {lang === 'ar' ? `سورة ${name(h.sura)}` : fmt(s.headerLabel, { name: name(h.sura) })} · {num(h.aya)} · {fmt(s.pageN, { n: num(h.page) })}
-              </span>
+              <span className="small">{[lang === 'ar' ? `سورة ${name(h.sura)}` : fmt(s.headerLabel, { name: name(h.sura) }), num(h.aya), fmt(s.pageN, { n: num(h.page) })].join(countSepOf(lang))}</span>
               <span className="ms-ayah" lang="ar" dir="rtl" style={{ fontFamily: `'${mushafFamily('hafs')}'` }} aria-hidden="true">
                 {a.words.map((w, i) => (
                   <span key={i}>
@@ -92,7 +96,7 @@ export function SearchPage() {
       })}
     </ol>
   )
-  return (
+  const page = (
     <div className="rd-page mushaf-search">
       <PageHead title={m.searchTitle} onBack={() => navigate('/quran')} />
       <div className="segmented" role="radiogroup" aria-label={m.searchTitle}>
@@ -174,5 +178,17 @@ export function SearchPage() {
         )
       )}
     </div>
+  )
+  return SearchInk ? (
+    <InStyle
+      ink={
+        <SearchInk title={m.searchTitle} onBack={() => navigate('/quran')}>
+          {page.props.children}
+        </SearchInk>
+      }
+      ornate={page}
+    />
+  ) : (
+    page
   )
 }

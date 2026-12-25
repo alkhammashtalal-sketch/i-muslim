@@ -15,6 +15,7 @@ import { transcribe } from './useRecorder'
 import { VOICE_MODE } from './voicemode-strings'
 import { VoiceMissing } from '../native/android/VoiceMissing'
 import { useVoiceMissing } from '../native/android/voice-missing'
+import { OVER, useClockOver } from '../native/status-bar'
 import { encodeWav, toMono16k } from './wav'
 import './voicemode.css'
 
@@ -287,6 +288,8 @@ export function VoiceMode({
 }) {
   const { t, lang } = useI18n()
   const v = VOICE_MODE[lang]
+  // the phone's clock over this dark page
+  useClockOver('night', OVER.layer)
   const dlg = useRef<HTMLDialogElement>(null)
   const art = useRef<HTMLSpanElement>(null)
   const ring = useRef<SVGCircleElement>(null)

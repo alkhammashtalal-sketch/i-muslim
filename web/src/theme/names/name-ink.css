@@ -1,0 +1,357 @@
+/* A name of «هو الله» in «حبر»: its card's own elements (v2/daily/names/name-card.css, name-day.css, listen/listen.css, and the
+ * light of the time, time-light.css, whose rules name the light, so these do) dressed under `.nci`, read with this page alone.
+ * No panel, no paper, no sky behind it: the medallion alone keeps its picture. */
+.nci .nc[data-light] {
+  --nc-sky: var(--text);
+  --nc-field: transparent;
+  --nc-gold: var(--gold);
+  --nc-gold2: var(--gold-dark);
+  --nc-gold-line: var(--gold);
+  --nc-paper: transparent;
+  --nc-leaf: transparent;
+  --text: inherit;
+  --muted: inherit;
+  --gold-dark: inherit;
+  --border: inherit;
+  --soft-box: transparent;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  color: var(--text);
+}
+.nci .nc[data-light] .nc-body,
+.nci .nc[data-light] .nc-foot {
+  --text: inherit;
+  --muted: inherit;
+  --gold: inherit;
+  --gold-dark: inherit;
+  --primary: inherit;
+  --azure: inherit;
+  --border: inherit;
+  --hairline: inherit;
+  --card: transparent;
+  --soft-box: transparent;
+  --nc-leaf: transparent;
+  --nc-gold-line: var(--gold);
+  --nd-made: transparent;
+  --nd-made-line: var(--edge);
+  --nd-made-ink: var(--muted);
+  padding: 0;
+}
+.nci .nc[data-light] .nc-head .nc-title,
+.nci .nc[data-light] .nc-head .nc-line,
+.nci .nc[data-light] .nc-head .ng {
+  width: auto;
+  max-width: none;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.nci .nc[data-light] .tl-pl,
+.nci .nc[data-light] .tl-stars,
+.nci .nc-hl,
+.nci .nc-stars,
+.nci .nc-frame,
+.nci .nc-div {
+  display: none;
+}
+
+/* ---------- The medallion, the name, its line ---------- */
+.nci .nc[data-light] .nc-head {
+  padding: 10px 0 0;
+  background: transparent;
+}
+.nci .nc-head::after {
+  content: none;
+}
+/* the page's name is the card's: heard, not written twice; its line stays */
+.nci .nc-title {
+  margin: 0 0 12px;
+}
+.nci .nc-title > b {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.nci .nc-sub {
+  font-weight: 500;
+  line-height: 1.7;
+}
+.nci .nc-shamsa {
+  width: min(250px, 74%);
+  margin: 0 auto;
+  box-sizing: border-box;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  overflow: hidden;
+}
+.nci .nc-shamsa-art {
+  -webkit-mask-image: none;
+  mask-image: none;
+}
+.nci .nc-line {
+  margin: 14px 0 0;
+  font-weight: 500;
+  line-height: 1.7;
+}
+.nci .nc-head .ng {
+  margin: 14px 0 0;
+}
+.nci .nc-head .ng-pron {
+  font-weight: 600;
+  letter-spacing: normal;
+  color: var(--text);
+}
+.nci .nc-head .ng-mean {
+  font-weight: 400;
+  color: var(--text);
+}
+.nci .nc-head .ng .m2-mark,
+.nci .nc-head .ng-src {
+  border-color: var(--edge);
+  color: var(--muted);
+}
+/* the parts of a line by the comma, not by a star between two numbers */
+.nci .nc-sep {
+  display: inline;
+  margin: 0;
+}
+.nci .nc-sep > .nc-star {
+  display: none;
+}
+.nci .nc-sep-say {
+  font-size: 0.8125rem;
+  white-space: pre;
+}
+.nci .nc-line .nc-sep-say {
+  font-size: 0.875rem;
+}
+.nci .nc-head .nc-listen {
+  --hear-ink: var(--text);
+  --hear-icon: var(--text);
+  --hear-line: var(--edge);
+  --hear-bg: transparent;
+  --hear-on: var(--gold);
+  margin-top: 8px;
+  color: var(--muted);
+}
+.nci .nc-body .nc-listen {
+  --hear-ink: var(--text);
+  --hear-icon: var(--text);
+  --hear-line: var(--edge);
+  --hear-bg: transparent;
+  --hear-on: var(--gold);
+}
+
+/* ---------- The sections ---------- */
+.nci .nc-h {
+  justify-content: flex-start;
+  gap: 10px;
+  margin: 30px 0 8px;
+  font-size: 0.90625rem;
+  font-weight: 500;
+  text-align: start;
+}
+.nci .nc-h > .nc-star {
+  width: 13px;
+  height: 13px;
+}
+.nci .nc-h > .nc-star:last-child {
+  display: none;
+}
+.nci .nc-note {
+  margin: 0 0 8px;
+  text-align: start;
+}
+.nci .nc-label {
+  margin: 10px 0 0;
+  font-weight: 500;
+}
+.nci .nc-item + .nc-item,
+.nci .nc-sec > div + div > .nc-item {
+  margin-top: 20px;
+  padding-top: 14px;
+  border-top: 1px solid var(--hair);
+}
+.nci .nd-ayah,
+.nci .nc-item > .ma {
+  margin: 12px 0 6px;
+  font-size: 1.625rem;
+  line-height: 2.1;
+}
+.nci .ma-text {
+  font-family: var(--font-text);
+}
+.nci .rd-source {
+  justify-content: center;
+  text-align: center;
+}
+.nci .rd-source-icon {
+  display: none;
+}
+.nci .nc-quote-box {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+}
+.nci .nc-quote-text {
+  font-size: 1.25rem;
+}
+.nci .nc-quote + .nc-quote,
+.nci .nc-qpart > .nc-quote + .nc-quote,
+.nci .nc-tr + .nc-quote {
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--hair);
+}
+.nci .nc-sayer {
+  font-weight: 500;
+  color: var(--gold-dark);
+}
+.nci .nc-link,
+.nci .nc-context-link,
+.nci .nc-ar-link {
+  color: inherit;
+  text-decoration-color: var(--edge);
+  text-underline-offset: 5px;
+}
+.nci .nc-context {
+  border-bottom: 1px solid var(--hair);
+  font-weight: 500;
+}
+/* our own words apart from what is quoted: their dashed line stays, with no ground */
+.nci .nd-made {
+  border-color: var(--edge);
+  border-radius: 18px;
+  background: transparent;
+  color: var(--text);
+}
+.nci .nd-made .nd-made-h,
+.nci .nd-made .nd-made-lang {
+  font-weight: 500;
+  color: var(--muted);
+}
+.nci .nd-made .nd-cite {
+  text-decoration-color: var(--edge);
+}
+.nci .nc-pair,
+.nci .nc-khilaf,
+.nci .nb {
+  padding: 14px 0;
+  border: 0;
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+}
+.nci .nc-khilaf-badge {
+  padding: 0;
+  border: 0;
+  font-weight: 500;
+  color: var(--gold-dark);
+}
+.nci .nc-view + .nc-view {
+  border-top: 1px solid var(--hair);
+}
+.nci .nc-fold {
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+}
+.nci .nc-of + .nc-fold {
+  border-top: 1px solid var(--hair);
+}
+.nci .nc-fold + .nc-fold {
+  margin-top: 0;
+}
+.nci .nc-fold > summary {
+  min-height: 58px;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text);
+}
+.nci .nc-fold > summary > .nc-down {
+  color: var(--muted);
+}
+.nci .nc-fold[open] > summary {
+  border-bottom: 0;
+}
+.nci .nd-tafsir[dir='rtl'] {
+  font-family: var(--font-display);
+  font-size: 1.3125rem;
+  line-height: 1.65;
+}
+.nci .nc-more {
+  border: 0;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  color: var(--text);
+  font-weight: 500;
+}
+
+/* ---------- The foot: what may be done, the names before and after ---------- */
+.nci .nc-actions {
+  gap: 10px;
+  margin-top: 30px;
+}
+.nci .nc-btn {
+  min-height: 44px;
+  border: 0;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  color: var(--text);
+  font-size: 0.90625rem;
+  font-weight: 500;
+}
+.nci .nc-nav {
+  gap: 0;
+  margin-top: 26px;
+  border-top: 1px solid var(--hair);
+}
+.nci .nd-nav {
+  gap: 0;
+  border-bottom: 1px solid var(--hair);
+}
+.nci .nd-nav a,
+.nci a.nd-all {
+  min-height: 58px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+/* the two on one line, their words and their names (the card centres each in a frame of its own, name-card-ink.css) */
+.nci .nc[data-light] .nd-nav a {
+  padding: 10px 0;
+}
+.nci .nd-nav a + a {
+  border-inline-start: 1px solid var(--hair);
+}
+.nci .nd-nav-name {
+  color: var(--text);
+}
+.nci a.nd-all {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--hair);
+  color: var(--text);
+  font-weight: 500;
+}
+.nci a.nd-all > svg {
+  color: var(--muted);
+}
+.nci .name-big {
+  color: var(--text);
+}
+@media (forced-colors: active) {
+  .nci .nc-btn,
+  .nci .nc-more {
+    border: 1px solid ButtonText;
+  }
+}

@@ -105,6 +105,9 @@ const plus = (d: Ymd, k: number): Ymd => {
   return { y: t.getUTCFullYear(), m: t.getUTCMonth() + 1, d: t.getUTCDate() }
 }
 const DOUBT = 'إن أُعلن العيد فلا صيام اليوم، وإلا فأكمل الثلاثين'
+// a day intended near Ramadan, in the critic's words (25 December)
+const THIRTIETH = 'إن أُعلن رمضان فهو أوله، وإلا فلا يُصام إلا لعادة أو قضاء أو نذر.'
+const BEFORE = 'لا يُصام إلا لعادة أو قضاء أو نذر.'
 const PREFS = { on: true, minutes: 45, monThu: true, white: true, sound: 'default', days: [] } as const
 
 /** What the app shows and plans now, by the functions its screens and planners call. `prefs`: the suhoor alarm's choice. */
@@ -118,7 +121,7 @@ function says(m: Phone, prefs: object = PREFS) {
   const card = m.home.cardHijri('ar', now, offset, eids)
   const opts = m.store.prayerOptions(m.store.loadPrayerPrefs(m.place as never))
   const keys = m.occ.wantedOccasions(server, now)
-  const ramadan = m.ram.ramadanShownState(now, m.place.timeZone, offset, keys.includes('ramadan'), m.occ.timesAt(m.place, opts))
+  const ramadan = m.ram.ramadanShownState(now, m.place.timeZone, offset, keys.includes('ramadan'), m.occ.timesAt(m.place, opts), 'maghrib', eids)
   const count = keys.includes('ramadan') && ramadan ? m.ram.countdownAt(m.place, now, ramadan.ramadan.days, opts) : null
   const line = (d: Ymd) => m.line.tomorrowLine(m.fast.fastDayYmd(d, offset, eids, today), new Date(Date.UTC(d.y, d.m - 1, d.d, 12)).getUTCDay(), 'ar')?.text ?? null
   const extra = { ...m.rem.EXTRA_DEFAULTS, fastBid: true, fastMonThu: true, fastArafah: true, fastShawwal: true, fastDhulHijjah: true }
@@ -139,8 +142,8 @@ function says(m: Phone, prefs: object = PREFS) {
     tomorrow: line(plus(today, 1)),
     /** The notifications ahead, each with the evening it comes on. */
     alerts: m.plan.planWithCalendar(input as never, { intended: [] }).map((a) => `${iso(local(a.at)).slice(5)} ${a.body.split('\n')[0]}`),
-    /** The suhoor's days, «?» on one in doubt. */
-    suhoor: slots.map((s) => `${s.day.slice(5)} ${s.reason}${s.doubt ? '?' : ''}`),
+    /** The suhoor's days, «?» on one in doubt, and what is said of one intended near Ramadan. */
+    suhoor: slots.map((s) => `${s.day.slice(5)} ${s.reason}${s.doubt ? '?' : ''}${s.eve ? ` ${s.eve}` : ''}`),
     notes: m.suhoor.suhoorAlerts(slots, prefs as never, 'ar', m.place.timeZone, () => 1).map((a) => a.body),
     widgets: [0, 1, 2].map((k) => m.widget.occasionOf('ar', new Date(today.y, today.m - 1, today.d + k, 12), offset, eids).occasion ?? null),
     list: m.more.fastingDays(Array.from({ length: 7 }, (_, k) => ({ date: iso(plus(today, k)), start: 0 })), offset, 'ar', server.at, 31, eids).map((x) => `${x.date.slice(5)} ${x.name}: ${x.status}`),
@@ -179,15 +182,16 @@ beforeAll(() => {
   execFileSync('xcrun', ['swiftc', '-o', path.join(built, 'iphone'), path.join(ROOT, 'web/ios/App/App/SuhoorPlanCore.swift'), path.join(built, 'main/main.swift')], { stdio: 'pipe' })
 }, 600_000)
 afterAll(() => void (built && fs.rmSync(built, { recursive: true, force: true })))
-/** The alarms set with the app closed since `n` was handed over: by what the page read, or by the server's answer the phone reads now.
- *  Android's rules (javac), and where there is a Swift compiler the iPhone's, which must say the same. */
+/** The alarms set with the app closed since `n` was handed over, each with its line's mark: by what the page read, or by the server's
+ *  answer the phone reads now. Android's rules (javac), and where there is a Swift compiler the iPhone's, which must say the same. */
+const MARKS: Record<string, string> = { [DOUBT]: '?', [THIRTIETH]: ' thirtieth', [BEFORE]: ' before' }
 function closed(n: Said['native'], read: boolean, zones: string[] = ['Asia/Riyadh', 'Asia/Riyadh']): string[] {
   if (!n.on) return []
   const body = read ? hijriFileAt(net.file, Date.now()) : '-'
   const rows = n.slots.map((s) => [s.day, s.at, s.fajr, (s.globals ?? []).join(';'), s.ramadan ? 'r' : '-', s.sub].join('\t'))
   const input = [Date.now(), body.replaceAll('\n', ' '), n.global ?? 0, `${n.eids?.fitr ?? '-'} ${n.eids?.adha ?? '-'}`, ...rows].join('\n')
   const days = (cmd: string, args: string[]) =>
-    execFileSync(cmd, args, { input, encoding: 'utf8' }).trim().split('\n').filter(Boolean).map((x) => { const [day, sub] = x.split('\t'); return `${day.slice(5)}${sub === DOUBT ? '?' : ''}` })
+    execFileSync(cmd, args, { input, encoding: 'utf8' }).trim().split('\n').filter(Boolean).map((x) => { const [day, sub] = x.split('\t'); return `${day.slice(5)}${MARKS[sub] ?? ''}` })
   const android = days('java', ['-cp', built, 'EidDoubtMain', ...zones])
   if (swiftc) expect(days(path.join(built, 'iphone'), zones), 'the iPhone’s rules').toEqual(android)
   return android
@@ -397,10 +401,10 @@ describe('2. «منبّه السحور» on the thirtieth', () => {
         for (const x of s.native.slots.filter((y) => y.ramadan)) expect(x.day <= last, `${JSON.stringify(months)} «${user}» ${x.day} under ${x.globals}`).toBe(true)
       }
   }, LONG)
-  it('elsewhere the person’s own calendar: the calendar’s Eid is silent as before, its thirtieth in doubt whatever the Kingdom’s word', async () => {
+  it('elsewhere the person’s own calendar: its thirtieth in doubt whatever the Kingdom’s word, by a calendar of twenty-nine days as by one of thirty', async () => {
     for (const where of ['jakarta', 'karachi', 'london', 'newyork', 'istanbul'] as const) {
       const s = (await cutOff({ where })).says()
-      expect(s.suhoor.filter((x) => x < '03-11' && x > '03-08 z'), where).toEqual([])
+      expect(s.suhoor.filter((x) => x < '03-11' && x > '03-08 z'), where).toEqual(['03-09 ramadan?'])
       expect([calls(s, '03-09'), calls(s, '03-10'), eidWords(s)], where).toEqual([[], [], []])
     }
     // a day later by their own hand, in a year of thirty: their thirtieth
@@ -429,7 +433,7 @@ describe('2. «منبّه السحور» on the thirtieth', () => {
     expect(iso(p.state.suhoorNextNow(p.suhoor.loadSuhoorPrefs())!.day)).toBe('2027-05-24')
     expect(p.says().suhoor[0]).toBe('05-24 monThu')
   }, LONG)
-  it('the line in the 32 languages: its own words, both halves, two lines of a phone at the most', async () => {
+  it('the lines in the 32 languages: each its own words, the doubt with both halves in two lines of a phone at the most', async () => {
     const { SUHOOR_TEXT } = await import('../../web/src/native/suhoor-strings')
     const { LANG_REGISTRY } = await import('../../shared/langs')
     const { registerPack } = await import('../../web/src/i18n/pack-core')
@@ -445,6 +449,16 @@ describe('2. «منبّه السحور» on the thirtieth', () => {
       expect(t, l).toMatch(l === 'th' ? /\S \S/ : /[،؛;,.；，、。፤।]/)
       expect(t, l).not.toMatch(/[{}!0-9]/)
       expect(t.length, l).toBeLessThanOrEqual(['ja', 'zh'].includes(l) ? 36 : 84)
+    }
+    // a day intended near Ramadan (2c): the critic's words, and the same said of the thirtieth after its first half
+    expect([SUHOOR_TEXT.ar.thirtieth, SUHOOR_TEXT.ar.before]).toEqual([THIRTIETH, BEFORE])
+    for (const k of ['thirtieth', 'before'] as const) expect(new Set(built.map((l) => SUHOOR_TEXT[l][k])).size, k).toBe(32)
+    for (const l of built) {
+      const [t, b] = [SUHOOR_TEXT[l].thirtieth, SUHOOR_TEXT[l].before]
+      expect(t, l).toMatch(l === 'th' ? /\S \S/ : /[،؛;,.；，、。፤।]/)
+      expect(`${t}${b}`, l).not.toMatch(/[{}!0-9]/)
+      expect(t.length, l).toBeGreaterThan(b.length)
+      expect([t.length, b.length], l).toEqual([Math.min(t.length, ['ja', 'zh'].includes(l) ? 50 : 126), Math.min(b.length, 72)])
     }
   })
 })
@@ -524,8 +538,8 @@ describe('2b. «منبّه السحور» on the first of Ramadan: in the Kingdo
 describe('2c. «منبّه السحور» on the thirtieth of Sha’ban: «إلا رجل كان يصوم صومًا فليصمه» (HadeethEnc 4508)', () => {
   const NONE = { on: true, minutes: 45, monThu: false, white: false, sound: 'default', days: [] as string[] }
   const EVERY = ([[-1, '−1'], [0, '0'], [1, '+1']] as const).flatMap(([user, own]) => [{ user, own, typed: undefined, month: 'not announced yet' }, { user, own, typed: 0, month: 'announced' }])
-  /** The two days, the thirtieth and the first of Ramadan, as the alarm has them: on the page, and by Android's rules with the app
-   *  closed since, offline and by the answer read that night; and the widget's count. */
+  /** The two days, the thirtieth and the first of Ramadan, as the alarm has them: on the page, and by the phones' own rules with the
+   *  app closed since, offline and by the answer read that night; and the widget's count. */
   async function days(o: { year: number; day: string; user: number; typed?: number; prefs: typeof NONE; where?: Place }) {
     const [y, m, d] = o.day.split('-').map(Number)
     const [eve, first] = [iso(plus({ y, m, d }, -1)), iso(plus({ y, m, d }, 1))]
@@ -543,10 +557,12 @@ describe('2c. «منبّه السحور» on the thirtieth of Sha’ban: «إل�
     }
     return out
   }
-  const both = (day: string, why: string, first: string, ramadan = true) => {
-    const list = [day, ...(ramadan ? [first] : [])]
-    return { page: [`${day} ${why}`, ...(ramadan ? [`${first} ramadan`] : [])], offline: javac ? list : null, read: javac ? list : null, iftar: [day, first] }
+  const both = (day: string, why: string, first: string, ramadan = true, line = '') => {
+    const list = [`${day}${line}`, ...(ramadan ? [first] : [])]
+    return { page: [`${day} ${why}${line}`, ...(ramadan ? [`${first} ramadan`] : [])], offline: javac ? list : null, read: javac ? list : null, iftar: [day, first] }
   }
+  // (what is said of a day intended, which the app does not know the reason of; of a Monday or a Thursday chosen, nothing)
+  const line = (c: { typed?: number }) => (c.typed === undefined ? ' thirtieth' : ' before')
   it.each(EVERY)('1449, a Thursday, 27 January 2028, Mondays and Thursdays chosen: it rings («±» $own, Ramadan $month)', async (c) => {
     expect(await days({ year: 1449, day: '2028-01-27', user: c.user, typed: c.typed, prefs: { ...NONE, monThu: true } })).toEqual(both('01-27', 'monThu', '01-28'))
   }, LONG)
@@ -554,10 +570,10 @@ describe('2c. «منبّه السحور» on the thirtieth of Sha’ban: «إل�
     expect(await days({ year: 1450, day: '2029-01-15', user: c.user, typed: c.typed, prefs: { ...NONE, monThu: true } })).toEqual(both('01-15', 'monThu', '01-16'))
   }, LONG)
   it.each(EVERY)('1448, a Sunday, 7 February 2027, intended, the alarm’s own switch on: it rings («±» $own, Ramadan $month)', async (c) => {
-    expect(await days({ year: 1448, day: '2027-02-07', user: c.user, typed: c.typed, prefs: { ...NONE, days: ['2027-02-07'] } })).toEqual(both('02-07', 'intended', '02-08'))
+    expect(await days({ year: 1448, day: '2027-02-07', user: c.user, typed: c.typed, prefs: { ...NONE, days: ['2027-02-07'] } })).toEqual(both('02-07', 'intended', '02-08', true, line(c)))
   }, LONG)
   it.each(EVERY)('1448, intended, the alarm’s own switch off: that day rings, and it alone («±» $own, Ramadan $month)', async (c) => {
-    expect(await days({ year: 1448, day: '2027-02-07', user: c.user, typed: c.typed, prefs: { ...NONE, on: false, days: ['2027-02-07'] } })).toEqual(both('02-07', 'intended', '02-08', false))
+    expect(await days({ year: 1448, day: '2027-02-07', user: c.user, typed: c.typed, prefs: { ...NONE, on: false, days: ['2027-02-07'] } })).toEqual(both('02-07', 'intended', '02-08', false, line(c)))
   }, LONG)
   it('two days before Ramadan too, as the hadith says: Thursday 3 January 2030, the 28th of a Sha’ban of twenty-nine', async () => {
     for (const user of [-1, 0, 1]) {
@@ -569,8 +585,48 @@ describe('2c. «منبّه السحور» on the thirtieth of Sha’ban: «إل�
       if (javac) expect([user, closed(s.native, false).filter(upTo('01-05'))]).toEqual([user, ['01-03', '01-05']])
     }
   }, LONG)
-  it('elsewhere by the person’s own calendar, the same: Karachi, 27 January 2028', async () => {
+  it('elsewhere by the person’s own calendar, the same: Karachi, 27 January 2028; the Kingdom’s word of the month is not theirs', async () => {
     expect(await days({ year: 1449, day: '2028-01-27', user: 0, where: 'karachi', prefs: { ...NONE, monThu: true } })).toEqual(both('01-27', 'monThu', '01-28'))
+    for (const typed of [undefined, 0]) expect(await days({ year: 1449, day: '2028-01-27', user: 0, typed, where: 'karachi', prefs: { ...NONE, days: ['2028-01-27'] } })).toEqual(both('01-27', 'intended', '01-28', true, ' thirtieth'))
+  }, LONG)
+  it('a day intended a day or two before Ramadan has the line of no doubt; three days before, and a Thursday chosen, the Fajr’s alone', async () => {
+    for (const user of [-1, 0, 1]) {
+      // 1448: Sha'ban of thirty, its 28th to its 30th; 1451: of twenty-nine, its 27th to its 29th
+      for (const [now, list, said] of [
+        ['2027-02-04', ['2027-02-05', '2027-02-06', '2027-02-07'], ['02-05 intended', '02-06 intended before', '02-07 intended thirtieth', '02-08 ramadan']],
+        ['2030-01-01', ['2030-01-02', '2030-01-03', '2030-01-04'], ['01-02 intended', '01-03 intended before', '01-04 intended before', '01-05 ramadan']],
+      ] as const) {
+        const p = await phone('riyadh', user)
+        at(now, '20:00')
+        await p.open()
+        const s = p.says({ ...NONE, days: list })
+        expect([user, s.suhoor.slice(0, 4)]).toEqual([user, said])
+        if (javac) expect([user, closed(s.native, false).slice(0, 4)]).toEqual([user, said.map((x) => x.replace(/ (intended|ramadan)/, ''))])
+        // before iOS 26, the notification: that first, then the Fajr's own line
+        expect(s.notes[1].split('\n')).toEqual([BEFORE, expect.stringMatching(/^أذان الفجر .+، بعد ٤٥ دقيقة\.$/)])
+        expect(s.notes[0]).toMatch(/^أذان الفجر .+، بعد ٤٥ دقيقة\.$/)
+      }
+    }
+    // both chosen and intended: the choice says why; with the switch off there is only the intention
+    const p = await phone()
+    at('2028-01-26', '20:00')
+    await p.open()
+    expect([true, false].map((on) => p.says({ ...NONE, on, monThu: true, days: ['2028-01-27'] }).suhoor[0])).toEqual(['01-27 monThu', '01-27 intended thirtieth'])
+  }, LONG)
+  it('intended, and announced that night as the first of Ramadan with the app closed: its Fajr’s line alone', async () => {
+    for (const on of [true, false]) {
+      const p = await phone()
+      net.file = file()
+      at('2027-02-05', '15:00')
+      await p.open()
+      const n = p.says({ ...NONE, on, days: ['2027-02-07'] }).native
+      expect(n.slots.filter((x) => x.day === '2027-02-07').map((x) => [x.globals!.join(), x.sub === THIRTIETH ? 'thirtieth' : x.sub === BEFORE ? 'before' : ''])).toEqual(expect.arrayContaining([['0', 'thirtieth'], ['-1', 'before'], ['-2,1,2', '']]))
+      if (!javac) continue
+      at('2027-02-06', '22:07')
+      expect(closed(n, true)[0]).toBe('02-07 thirtieth')
+      net.file = file({ months: { '1448-09': 1 } })
+      expect(closed(n, true)[0]).toBe('02-07')
+    }
   }, LONG)
   it.each([-1, 0, 1])('nothing chosen: nothing rings, nor does the widget count, in 1448, 1449 and 1450 (their «±» %i)', async (user) => {
     for (const [year, day, first] of [[1448, '2027-02-07', '02-08'], [1449, '2028-01-27', '01-28'], [1450, '2029-01-15', '01-16']] as const)

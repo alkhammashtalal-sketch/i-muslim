@@ -108,6 +108,7 @@ export function reflection() {
       for (const o of scene.children) if (o !== fig && o.visible && !o.isLight) (o.visible = false, hidden.push(o))
       const was = scene.overrideMaterial, auto = renderer.autoClear, shadows = renderer.shadowMap.autoUpdate
       renderer.autoClear = false
+      renderer.setClearColor(0x000000, 0) // to nothing: three.js begins with opaque black, and the first frame, with reduced motion perhaps the only one, hid the painting
       renderer.clear()
       scene.overrideMaterial = ghost
       renderer.shadowMap.autoUpdate = false

@@ -1,11 +1,12 @@
 // «جلسة خمس دقائق» (board B8; add-on 0072-add154 §٣): three steps from the reader's own portion (review a page that is
 // due, hold today's new lines, listen to them twice), the time approximate and never counted down. Above them, the one
 // hadith of this screen: «أدومها وإن قل» as HadeethEnc 66227 has it, up to these words.
-import { useMemo } from 'react'
+import { lazy, useMemo } from 'react'
 import { useI18n } from '../../i18n'
 import { mushafPagePath, navigate, quranPath } from '../../quran/route'
 import { duePages } from '../../quran/mushaf/hifz-keys'
 import { Screen } from '../daily/Screen'
+import { InStyle } from '../in-style'
 import { fill, num } from '../daily/format'
 import { IcChevron } from '../daily/icons'
 import { pageOf } from '../reading/meta'
@@ -16,6 +17,10 @@ import { planStore } from './stores'
 import { WIRD_PLAN } from './strings-plan'
 import { WIRD } from './strings'
 import './wird.css'
+
+// The session in «حبر» (theme/plan/FiveInk.tsx), in a build with VITE_THEME_INK=on only; in any other it is null
+// (v2/in-style.tsx).
+const FiveInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../theme/plan/FiveInk')) : null
 
 /** The portion the session holds: today's, or the last one memorised. */
 function heldPortion(plan: Plan | null, today: string) {
@@ -41,7 +46,7 @@ export function FiveMinutes() {
     held && { time: P.aboutTwo, title: P.stepHold, go: () => navigate(quranPath(held.from[0], held.from[1])) },
     held && { time: P.aboutOne, title: P.stepListen, go: () => navigate(quranPath(held.from[0], held.from[1])) },
   ].filter(Boolean) as { time: string; title: string; go: () => void }[]
-  return (
+  const page = (
     <Screen title={W.fiveTitle}>
       <div className="wd-screen" data-testid="wird-five">
         {/* the one hadith of this screen (add-on 0072-add154 §٣), cut from the row at the end of the answer */}
@@ -71,4 +76,5 @@ export function FiveMinutes() {
       </div>
     </Screen>
   )
+  return FiveInk ? <InStyle ink={<FiveInk title={W.fiveTitle}>{page.props.children}</FiveInk>} ornate={page} /> : page
 }

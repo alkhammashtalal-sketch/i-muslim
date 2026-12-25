@@ -4,11 +4,20 @@
 import { arcPath, arcPoint, arcRound, ARC, CRESCENT, labelAt, MOON_GAP, type ArcKey, type DayArc } from './day-arc'
 import './kit.css'
 
-type Props = { arc: DayArc; rtl: boolean; /** The next prayer, its name in the text gold where the arc has it. */ next: ArcKey; nameOf: (k: ArcKey) => string }
+type Props = {
+  arc: DayArc
+  rtl: boolean
+  /** The next prayer, its name in the text gold where the arc has it. */
+  next: ArcKey
+  nameOf: (k: ArcKey) => string
+  /** The way and its two ends alone, no horizon and no name: for a page that writes in the arc itself, and the two ends with
+   *  their times under it («رمضان»). */
+  bare?: boolean
+}
 
 const pct = (v: number) => `${(v * 100).toFixed(2)}%`
 
-export function InkDayArc({ arc, rtl, next, nameOf }: Props) {
+export function InkDayArc({ arc, rtl, next, nameOf, bare = false }: Props) {
   const g = ARC
   const now = arcPoint(arc.now, rtl)
   const mark = arc.marks.find((m) => m.key === next && !m.past)
@@ -26,7 +35,7 @@ export function InkDayArc({ arc, rtl, next, nameOf }: Props) {
     <div className={`ik-arc${arc.night ? ' is-night' : ''}`} aria-hidden="true" data-testid="ik-arc" data-night={arc.night ? '' : undefined} data-now={arc.now.toFixed(4)}>
       <div className="ik-arc-box">
         <svg viewBox={`0 0 ${g.w} ${g.h}`} focusable="false">
-          <path className="ik-arc-line" d={`M6 ${g.cy}H${g.w - 6}`} />
+          {!bare && <path className="ik-arc-line" d={`M6 ${g.cy}H${g.w - 6}`} />}
           {rest && <path className="ik-arc-rest" d={arcPath(rest[0], rest[1], rtl)} />}
           {glow && <path className="ik-arc-glow" d={arcPath(glow[0], glow[1], rtl)} />}
           {gone && <path className="ik-arc-gone" d={arcPath(gone[0], gone[1], rtl)} />}
@@ -39,16 +48,18 @@ export function InkDayArc({ arc, rtl, next, nameOf }: Props) {
           <circle className="ik-arc-halo" cx={now.x} cy={now.y} r={arc.night ? 16 : 15} />
           {arc.night ? <path className="ik-arc-now" d={CRESCENT} transform={`translate(${now.x.toFixed(2)} ${now.y.toFixed(2)})`} /> : <circle className="ik-arc-now" cx={now.x} cy={now.y} r="7.5" />}
         </svg>
-        {at && (
+        {at && !bare && (
           <span className={`ik-arc-name is-next${at.under ? ' is-under' : ''}`} style={{ left: pct(at.x), top: pct(at.y) }}>
             {nameOf(mark.key)}
           </span>
         )}
       </div>
-      <div className="ik-arc-ends">
-        <span>{nameOf(arc.from)}</span>
-        <span className={arc.to === next ? 'is-next' : undefined}>{nameOf(arc.to)}</span>
-      </div>
+      {!bare && (
+        <div className="ik-arc-ends">
+          <span>{nameOf(arc.from)}</span>
+          <span className={arc.to === next ? 'is-next' : undefined}>{nameOf(arc.to)}</span>
+        </div>
+      )}
     </div>
   )
 }

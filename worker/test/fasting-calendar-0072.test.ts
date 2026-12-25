@@ -12,7 +12,8 @@ import { EXTRA_DEFAULTS, fastNotice, remindersOfDay, type ExtraReminders, type R
 import { capital, nameOf, statusOf, tomorrowLine } from '../../web/src/v2/daily/fasting-line'
 import { fastDay, fastDayLocal, fastDayYmd, hadithsOf, type FastDay } from '../../web/src/v2/daily/fasting-model'
 import { FAST } from '../../web/src/v2/daily/strings-fasting'
-import { NO_EIDS } from '../../web/src/occasions/eid-rule'
+import { SUHOOR_TEXT } from '../../web/src/native/suhoor-strings'
+import { eidsOf, NO_EIDS } from '../../web/src/occasions/eid-rule'
 import { hadithLinesOf } from './hadith-data'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
@@ -100,7 +101,7 @@ describe('the year 1448, day by day', () => {
     expect(at(8, 29).f).toEqual({ kind: 'not', reasons: ['before_ramadan'], sighting: true, beforeRamadan: 2 })
     expect(at(8, 30).f).toEqual({ kind: 'not', reasons: ['doubt', 'before_ramadan'], sighting: true, beforeRamadan: 1 })
     expect(statusOf(at(8, 29).f)).toBe('notHabit')
-    expect(statusOf(at(8, 30).f)).toBe('not')
+    expect(statusOf(at(8, 30).f)).toBe('notHabit')
   })
 
   it('Ramadan: no mark on any day (its fast is the obligation); its first and last day say «بحسب التقويم، والعبرة بإعلان الرؤية»', () => {
@@ -153,6 +154,14 @@ describe('the year 1448, day by day', () => {
     const plain = Y.filter((r) => r.wd === 5 && ![1, 8, 9, 10, 12].includes(r.h.month) && ![13, 14, 15].includes(r.h.day) && !(r.h.month === 3 && r.h.day === 12) && !(r.h.month === 7 && r.h.day === 27))
     expect(plain.length).toBeGreaterThan(20)
     for (const r of plain) expect(r.f, r.iso).toEqual({ kind: 'single', reasons: ['friday'], sighting: false })
+  })
+  it('nor is one disliked alone beside a day left without a mark for the announcement alone: the fifteenth of Dhul-Hijjah, before its word and after', () => {
+    // Friday 21 May 2027 is a white day; Thursday the fourteenth may still be Tashreeq while nobody has read the month's word
+    const fri = { y: 2027, m: 5, d: 21 }
+    const of = (at: number | null) => fastDayYmd(fri, 0, eidsOf({ offset: 0, occasions: {}, at }, ['Asia/Riyadh', 'Asia/Riyadh']), { y: 2027, m: 5, d: 12 })
+    for (const at of [null, Date.UTC(2027, 4, 11)]) expect(of(at), `${at}`).toEqual({ kind: 'recommended', reasons: ['white_days'], sighting: false })
+    // and a Friday alone, of no season, is still said to be disliked alone
+    expect(fastDayYmd({ y: 2027, m: 5, d: 28 }, 0, eidsOf({ offset: 0, occasions: {}, at: null }, ['Asia/Riyadh', 'Asia/Riyadh']), { y: 2027, m: 5, d: 12 })).toMatchObject({ kind: 'single', reasons: ['friday'] })
   })
 
   it('Saturday is never marked for being Saturday', () => {
@@ -223,8 +232,11 @@ describe('the «غدًا» line: never an order, never blame', () => {
     expect(line(at(12, 3).f, at(12, 3).wd)!.text).toBe('غدًا من عشر ذي الحجة: يُستحب صيامه')
     expect(line(at(12, 10).f, 0)!.text).toBe('غدًا عيد الأضحى: لا يُصام')
     expect(line(at(12, 13).f, 3)).toEqual({ text: 'غدًا من أيام التشريق: لا يُصام' })
-    expect(line(at(8, 29).f, 6)!.text).toBe('غدًا قبل رمضان بيومين: لا يُصام إلا لمن وافق صومًا اعتاده')
-    expect(line(at(8, 30).f, 0)!.text).toBe('غدًا الثلاثون من شعبان: لا يُصام')
+    expect(line(at(8, 29).f, 6)!.text).toBe('غدًا قبل رمضان بيومين: لا يُصام إلا لعادة أو قضاء أو نذر')
+    // (the council's Sharia critic, 25 December; the suhoor alarm says the same of a day intended, suhoor-strings.ts `before`)
+    expect(`${FAST.ar.status.notHabit}.`).toBe(SUHOOR_TEXT.ar.before)
+    // the thirtieth of Sha'ban, once Ramadan is announced: the same ruling and the same sentence (HadeethEnc 4508)
+    expect(line(at(8, 30).f, 0)!.text).toBe('غدًا الثلاثون من شعبان: لا يُصام إلا لعادة أو قضاء أو نذر')
     expect(line(at(9, 1).f, 1)).toEqual({ text: 'غدًا أول رمضان: بحسب التقويم، والعبرة بإعلان الرؤية' })
     expect(line(at(9, 29).f, 1)).toEqual({ text: 'غدًا آخر رمضان: بحسب التقويم، والعبرة بإعلان الرؤية' })
     expect(line(at(2, 3).f, 5)!.text).toBe('غدًا الجمعة: يُكره إفراده بالصيام، إلا مع يوم قبله أو بعده')

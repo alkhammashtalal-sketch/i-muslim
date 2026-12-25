@@ -26,11 +26,12 @@
 //   not drawn, while the button is not in the build or has nothing to say.
 import { BookLink } from '../../../library/BookLink'
 import { bookIdOfShamela, bookIdOfTitle } from '../../../library/library-path'
-import { Fragment, useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type MouseEvent, type ReactNode } from 'react'
+import { Fragment, lazy, useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type MouseEvent, type ReactNode } from 'react'
 import type { PassageResponse, TafsirText } from '../../../../../shared/api'
 import { Mkp } from '../../../components/Ornaments'
 import { placeStars, starPath, STAR_GOLD, STAR_HEART, STAR_HEART_RATIO, STAR_LETTER, type SkyClear, type SkyStar } from './sky-stars'
 import { useI18n } from '../../../i18n'
+import { countSepOf } from '../../../i18n/digits'
 import { AyahEnd } from '../../../quran/AyahEnd'
 import { getKatheerEn, type QfTafsir } from '../../../quran/api'
 import { arabicBlockLang, arabicDigits, fmt, numFmt } from '../../../quran/format'
@@ -74,7 +75,12 @@ import { NameMore } from './NameMore'
 import { CardsSheet } from '../../cards/LazyCardsSheet'
 import { MakeCardsButton } from '../../cards/MakeCardsButton'
 import { nameDeck } from '../../cards/decks'
+import { InStyle } from '../../in-style'
 import './name-card.css'
+
+// On a page of «حبر» (never on the home, which keeps its look) an ayah stands in the Complex's Hafs text and font, as on every
+// one of them (theme/newmuslim/HafsAyah.tsx); in a build without VITE_THEME_INK it is null.
+const HafsAyah = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../../theme/newmuslim/HafsAyah').then((m) => ({ default: m.HafsAyah }))) : null
 
 /** The shamsa: the widgets' picture (660 × 660), its light disc 150 px of radius at its centre. */
 export const SHAMSA_SRC = '/art/medallion.png'
@@ -310,17 +316,32 @@ function AyahQuote({ part, label }: { part: Extract<Loaded, { kind: 'ayah' }>; l
   const p = part.p
   const a = p.ayah!
   const refParts = refOf(a)
-  const refLine = refParts.join(' · ')
+  const refLine = refParts.join(countSepOf(lang))
   const byKind = lang !== 'ar' ? meaningSource(p.meaning) : undefined
   const loc: ReportLoc = { type: 'ayah', id: `${a.sura}:${a.aya}`, lang, source: 'ksu', label: refLine, ...(byKind ? { byKind } : {}) }
   return (
     <div className="nd-part nc-item" data-part="ayah" data-id={p.id}>
       {label && <p className="nd-label nc-label">{label}</p>}
-      <p className="nd-ayah" lang="ar" dir="rtl">
-        <AyahEnd text={p.text}>
-          <Mkp n={arabicDigits(a.aya)} size={26} />
-        </AyahEnd>
-      </p>
+      {HafsAyah ? (
+        <InStyle
+          locked
+          part
+          ink={<HafsAyah sura={a.sura} aya={a.aya} text={p.text} />}
+          ornate={
+            <p className="nd-ayah" lang="ar" dir="rtl">
+              <AyahEnd text={p.text}>
+                <Mkp n={arabicDigits(a.aya)} size={26} />
+              </AyahEnd>
+            </p>
+          }
+        />
+      ) : (
+        <p className="nd-ayah" lang="ar" dir="rtl">
+          <AyahEnd text={p.text}>
+            <Mkp n={arabicDigits(a.aya)} size={26} />
+          </AyahEnd>
+        </p>
+      )}
       <p className="nd-ref">
         <Parts parts={refParts} />
       </p>
@@ -547,7 +568,7 @@ function TafsirFolds({ part }: { part: Extract<Loaded, { kind: 'ayah' }> }) {
       alive = false
     }
   }, [lang, a.sura, a.aya])
-  const loc: ReportLoc = { type: 'ayah', id: `${a.sura}:${a.aya}`, lang, source: 'ksu', label: refOf(a).join(' · ') }
+  const loc: ReportLoc = { type: 'ayah', id: `${a.sura}:${a.aya}`, lang, source: 'ksu', label: refOf(a).join(countSepOf(lang)) }
   return (
     <>
       <p className="nd-ref nc-of">

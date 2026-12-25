@@ -17,7 +17,7 @@
 //   useInitials()     the first letters of the reciters with no photo, each in the middle of its circle by its ink
 export { InkPage } from './Page'
 export { InkDivider, InkFrame, InkFramed, InkHeadpiece, InkMark, InkMarks, InkRing, InkStar } from './art'
-export { InkButton, InkChevron, InkChip, InkChips, InkIconButton, InkList, InkRow, InkSearch, InkSection, InkSegments, InkSub, InkSwitch, InkTabList, InkTabs, InkTime } from './parts'
+export { InkButton, InkChevron, InkChip, InkChips, InkIconButton, InkList, InkRow, InkSearch, InkSearchBox, InkSection, InkSegments, InkSub, InkSwitch, InkTabList, InkTabs, InkTime } from './parts'
 export { InkDayArc } from './DayArc'
 export { dayArc, type ArcDay, type ArcKey, type DayArc } from './day-arc'
 export { useInkVariant } from './use-variant'

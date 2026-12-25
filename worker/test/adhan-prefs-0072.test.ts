@@ -311,7 +311,7 @@ describe('the strings', () => {
       ADHAN_TEXT.ar,
       'ar',
     )
-    expect(got.map((v) => v.label)).toEqual(['رجل ١', 'امرأة ١ · محسّن', 'رجل ٢ · محسّن'])
+    expect(got.map((v) => v.label)).toEqual(['رجل ١', 'امرأة ١، محسّن', 'رجل ٢، محسّن'])
     for (const v of got) expect(v.label).not.toMatch(/Maged|Laila|Tarik/)
   })
 })

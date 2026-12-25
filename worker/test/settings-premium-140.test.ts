@@ -6,7 +6,7 @@
 //   - on, every row of the base SettingsSheet is in the premium page (the inventory), in a browser and in the app;
 //   - the search folds Arabic (diacritics, hamza forms, ta marbuta), Urdu and Persian letters, Latin accents; it marks
 //     the letters as written;
-//   - the count's Arabic forms (نتيجة، نتيجتان، ٣ نتائج، ١١ نتيجة …);
+//   - the count's Arabic forms (نتيجة واحدة، نتيجتان، ٣ نتائج، ١١ نتيجة …);
 //   - every result of the page's own rows taps its row's very function, and that function does the row's work; the
 //     suggestions find their row in all 32 languages; the new words in all 32.
 import { execFileSync } from 'node:child_process'
@@ -404,9 +404,9 @@ describe('the search', () => {
     const [x] = Q.searchRows([{ key: 'look', group: 'مظهر يومك', title: 'مظهر يومك', words: ['السماء في المحراب', 'العنكبوت المغربي'] }], 'المغربي')
     expect(x.word).toBe('العنكبوت المغربي')
   })
-  it('the count in Arabic: نتيجة، نتيجتان، ٣ نتائج، ١٠ نتائج، ١١ نتيجة، ١٠٠ نتيجة; none is «لا نتيجة»', () => {
+  it('the count in Arabic: نتيجة واحدة، نتيجتان، ٣ نتائج، ١٠ نتائج، ١١ نتيجة، ١٠٠ نتيجة; none is «لا نتيجة»', () => {
     const c = SETTINGS_PREMIUM_TEXT.ar.count
-    expect([1, 2, 3, 10, 11, 99, 100, 102].map((n) => plural(c, n, 'ar'))).toEqual(['نتيجة', 'نتيجتان', '٣ نتائج', '١٠ نتائج', '١١ نتيجة', '٩٩ نتيجة', '١٠٠ نتيجة', '١٠٢ نتيجة'])
+    expect([1, 2, 3, 10, 11, 99, 100, 102].map((n) => plural(c, n, 'ar'))).toEqual(['نتيجة واحدة', 'نتيجتان', '٣ نتائج', '١٠ نتائج', '١١ نتيجة', '٩٩ نتيجة', '١٠٠ نتيجة', '١٠٢ نتيجة'])
     expect(plural(c, 0, 'ar')).toBe('لا نتيجة')
     expect(SETTINGS_PREMIUM_TEXT.ar.none).toBe('لا نتيجة')
     expect([1, 2].map((n) => plural(SETTINGS_PREMIUM_TEXT.en.count, n, 'en'))).toEqual(['1 result', '2 results'])

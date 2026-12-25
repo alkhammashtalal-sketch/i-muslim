@@ -191,14 +191,14 @@ describe('4. the thirtieth of Sha’ban, before Ramadan is announced', () => {
     // (its suhoor is Ramadan's: the alarm goes by the Kingdom's calendar at the month's beginning too, the coordinator, 25 December)
     expect(look(late, '2027-02-08', '2027-02-07')).toEqual({ tomorrow: { text: `غدًا الثلاثون من شعبان: ${SIGHTING}` }, widget: [`الثلاثون من شعبان: ${SIGHTING}`], notice: null, call: {}, suhoor: 'ramadan' })
   }, LONG)
-  it('Ramadan named by the server as the 8th: the 7th is the thirtieth without a doubt, and «لا يُصام» stands; the 29th always', async () => {
+  it('Ramadan named by the server as the 8th: the 7th is the thirtieth without a doubt, and what is fasted on it is said; the 29th always', async () => {
     const p = await phone()
     net.file = file({ months: { '1448-09': 0 } })
     await p.open('2027-02-06', '20:00')
-    expect(look(p, '2027-02-07', '2027-02-06').widget).toEqual(['الثلاثون من شعبان: لا يُصام'])
+    expect(look(p, '2027-02-07', '2027-02-06').widget).toEqual(['الثلاثون من شعبان: لا يُصام إلا لعادة أو قضاء أو نذر'])
     net.file = file()
     await p.open('2027-02-05', '15:00')
-    expect(look(p, '2027-02-06', '2027-02-05').widget).toEqual(['قبل رمضان بيومين: لا يُصام إلا لمن وافق صومًا اعتاده'])
+    expect(look(p, '2027-02-06', '2027-02-05').widget).toEqual(['قبل رمضان بيومين: لا يُصام إلا لعادة أو قضاء أو نذر'])
   }, LONG)
 })
 
@@ -216,7 +216,7 @@ describe('5. the ten places that name an Eid or end Ramadan', () => {
       ['v2/home/sky/full/SkyFull.tsx', /const eids = useEids\(\)[\s\S]*cardHijri\(lang, now, offset, eids\)[\s\S]*unsaid \? \(/],
       ['v2/home/mihrab/MihrabHome.tsx', /const eids = useEids\(\)[\s\S]*cardHijri\(lang, now, offset, eids\)[\s\S]*unsaid \? \(/],
       ['v2/home/builder/thumb-text.tsx', /const eids = useEids\(\)[\s\S]*cardHijri\(lang, now, offset, eids\)/],
-      ['v2/polish/calendar/CalendarPremium.tsx', /fastDayLocal\(tomorrow, offset, eids, today\)[\s\S]*upcoming\(today, offset, eids\)[\s\S]*word=\{dayWord\(civilOf\(sheetDay\.date\), offset, eids, civilOf\(today\)\)\}/],
+      ['v2/polish/calendar/CalendarPremium.tsx', /fastDayLocal\(tomorrow, offset, eids, today\)[\s\S]*upcoming\(today, offset, eids\)[\s\S]*word=\{dayWord\(civilOf\(sheetDay\.date\), offset, eids, civilOf\(today\)\)\}[\s\S]*inRamadan=\{ramadanOn\(sheetDay\.date, offset, eids\)\}/],
       ['v2/polish/calendar/MyCalendar.tsx', /!word\?\.noFast && !word\?\.unsure[\s\S]*canIntend\(date, today, fast, inRamadan, word\)/],
       ['native/widget-data.ts', /const eids = knownEids\(server, place\?\.timeZone\)[\s\S]*occasionOf\(lang, noon, hijriOffset, eids\)[\s\S]*cardHijri\(lang, noon, offset, eids\)/],
       ['v2/daily/ramadan/ramadan-model.ts', /ramadanMayGoOn\(d, offset, eids\)/],
@@ -259,17 +259,55 @@ describe('5. the ten places that name an Eid or end Ramadan', () => {
     await k.open('2027-03-10', '12:00')
     expect(page(k).slice(0, 2)).toEqual(['before', 1449])
   }, LONG)
+  /** Whether the calendar's sheet offers «نويتُ صيامه» on a day, read on `today` (CalendarPremium.tsx DayExtras). */
+  const offered = (p: Phone, day: string, today: string) => {
+    const { offset, eids } = p.knows()
+    const [d, t] = [noon(day), noon(today)]
+    return p.mine.canIntend(d, t, p.fast.fastDayLocal(d, offset, eids, t), p.mine.ramadanOn(d, offset, eids), p.rule.dayWord(ymd(day), offset, eids, ymd(today)))
+  }
   it('«نويتُ صيامه» is not offered on a day that may be an Eid: the 9th and the 10th of March unannounced', async () => {
     const p = await phone()
     await p.open('2027-03-08', '12:00')
-    const offered = (day: string, today: string) => {
-      const { offset, eids } = p.knows()
-      const [d, t] = [noon(day), noon(today)]
-      return p.mine.canIntend(d, t, p.fast.fastDayLocal(d, offset, eids, t), p.hijri.hijriParts(d, offset)?.month === 9, p.rule.dayWord(ymd(day), offset, eids, ymd(today)))
-    }
-    expect(['2027-03-09', '2027-03-10', '2027-03-15'].map((d) => offered(d, '2027-03-08'))).toEqual([false, false, true])
+    expect(['2027-03-09', '2027-03-10', '2027-03-15'].map((d) => offered(p, d, '2027-03-08'))).toEqual([false, false, true])
     net.file = file({ fitr: '2027-03-09' })
     await p.open('2027-03-08', '19:30')
-    expect(['2027-03-09', '2027-03-10'].map((d) => offered(d, '2027-03-08'))).toEqual([false, true])
+    expect(['2027-03-09', '2027-03-10'].map((d) => offered(p, d, '2027-03-08'))).toEqual([false, true])
+  }, LONG)
+  it('«نويتُ صيامه» at the end of Sha’ban, for a habit, a fast made up or a vow (HadeethEnc 4508): before Ramadan’s word and after it, never on a day of Ramadan; and what is offered rings', async () => {
+    const seen = async (p: Phone, day: string, hour: string, days: string[]) => {
+      await p.open(day, hour)
+      const { offset, eids, server } = p.knows()
+      return days.map((d) => {
+        const on = offered(p, d, day)
+        // the alarm of a day intended, its own switch off (native/suhoor.ts)
+        if (on) expect([d, p.suhoor.suhoorReason(ymd(d), offset, { on: false, monThu: false, white: false, days: [d] }, server.occasions, eids)]).toEqual([d, 'intended'])
+        return on
+      })
+    }
+    const END = ['2027-02-06', '2027-02-07', '2027-02-08', '2027-02-09'] // the 29th and the 30th of Sha'ban 1448, the 1st and the 2nd of Ramadan
+    const p = await phone()
+    expect(await seen(p, '2027-02-01', '12:00', END)).toEqual([true, true, false, false])
+    // on the eve, nobody having spoken; completed to thirty; and begun a day early, so the 7th is of Ramadan
+    expect(await seen(p, '2027-02-06', '12:00', END.slice(1))).toEqual([true, false, false])
+    net.file = file({ months: { '1448-09': 0 } })
+    expect(await seen(p, '2027-02-06', '20:00', END.slice(1))).toEqual([true, false, false])
+    net.file = file({ months: { '1448-09': 1 } })
+    expect(await seen(p, '2027-02-06', '20:00', END.slice(1))).toEqual([false, false, false])
+    // a Sha'ban of twenty-nine, then the court completes it: its thirtieth
+    net.file = file()
+    const LATE = ['2030-01-03', '2030-01-04', '2030-01-05', '2030-01-06']
+    const q = await phone()
+    expect(await seen(q, '2030-01-01', '12:00', LATE)).toEqual([true, true, false, false])
+    net.file = file({ months: { '1451-09': -1 } })
+    expect(await seen(q, '2030-01-04', '20:00', LATE.slice(2))).toEqual([true, false])
+    // their own «−1»: the 8th is a thirtieth of Sha'ban on their calendar. In the Kingdom it is Ramadan's first; elsewhere it is theirs
+    net.file = file()
+    const r = await phone('riyadh', -1)
+    expect(await seen(r, '2027-02-01', '12:00', END)).toEqual([true, true, false, false])
+    net.file = file({ months: { '1448-09': 0 } })
+    expect((await seen(r, '2027-02-07', '20:00', END.slice(2)))).toEqual([false, false])
+    net.file = file()
+    const k = await phone('karachi', -1)
+    expect(await seen(k, '2027-02-01', '12:00', END)).toEqual([true, true, true, false])
   }, LONG)
 })

@@ -134,10 +134,12 @@ test('iPhone: the occasions for three years, all day, a reminder a day before; t
   const d = DEVCAL.en
   await page.getByRole('button', { name: d.addOccasions }).click()
   const s = sheet(page)
-  await expect(s.locator('.dt-devcal-occ')).toHaveCount(12)
+  // the two Eids are not computed: with none announced they have no day to add, so they are not offered (occasions/eid-rule.ts)
+  await expect(s.locator('.dt-devcal-occ')).toHaveCount(10)
+  await expect(s.locator('input[value=eid_fitr], input[value=eid_adha]')).toHaveCount(0)
   await expect(s.getByText(d.willAdd.zero!)).toBeVisible()
   await s.locator('input[value=ramadan]').check()
-  await s.locator('input[value=eid_fitr]').check()
+  await s.locator('input[value=arafah]').check()
   await s.getByLabel(d.remDayBefore).check()
   await expect(s.getByText('6 events will be added')).toBeVisible()
   // With +1 the page's Ramadan begins a day earlier: Sunday 7 February 2027.
@@ -149,11 +151,11 @@ test('iPhone: the occasions for three years, all day, a reminder a day before; t
   const ev = (c.options as { events: { title: string; start: unknown; end: unknown; allDay: boolean; alarms: number[]; notes: string }[] }).events
   expect(ev.map((e) => [e.title, e.start, e.end])).toEqual([
     ['Ramadan', { y: 2027, m: 2, d: 7 }, { y: 2027, m: 3, d: 7 }],
-    ['Eid al-Fitr', { y: 2027, m: 3, d: 8 }, { y: 2027, m: 3, d: 8 }],
+    [TODAY.en.events.arafah, { y: 2027, m: 5, d: 14 }, { y: 2027, m: 5, d: 14 }],
     ['Ramadan', { y: 2028, m: 1, d: 27 }, { y: 2028, m: 2, d: 24 }],
-    ['Eid al-Fitr', { y: 2028, m: 2, d: 25 }, { y: 2028, m: 2, d: 25 }],
+    [TODAY.en.events.arafah, { y: 2028, m: 5, d: 3 }, { y: 2028, m: 5, d: 3 }],
     ['Ramadan', { y: 2029, m: 1, d: 15 }, { y: 2029, m: 2, d: 12 }],
-    ['Eid al-Fitr', { y: 2029, m: 2, d: 13 }, { y: 2029, m: 2, d: 13 }],
+    [TODAY.en.events.arafah, { y: 2029, m: 4, d: 22 }, { y: 2029, m: 4, d: 22 }],
   ])
   for (const e of ev) expect(e).toMatchObject({ allDay: true, alarms: [-54000] })
   expect(ev[0].notes).toBe(`Ramadan 1, 1448 AH – Ramadan 29, 1448 AH\n${TODAY.en.courtLine}`)

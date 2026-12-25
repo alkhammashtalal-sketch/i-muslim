@@ -5,8 +5,8 @@
 //   «يُستحب»       the recommended days of data/calendar-events.json (the same days the calendar dotted before), unless
 //                  the day is also one of the days below;
 //   «لا يُصام»     the two Eids, the days of Tashreeq (the 13th of Dhul-Hijjah with them, though a white day), the day or
-//                  two before 1 Ramadan (but for one whose habitual fast falls on it, as the hadith says) and the 30th of
-//                  Sha'ban, the day of doubt;
+//                  two before 1 Ramadan and the 30th of Sha'ban, the day of doubt (but for a fast of habit, one made up or a
+//                  vow, as the hadith and its explanation say: fasting-line.ts `notHabit`);
 //   «يُكره إفراده» Friday alone, «إلا مع يوم قبله أو بعده». A Friday that is itself a recommended day next to another
 //                  day of the same season (the 15th with the 14th on Thursday, Ashura with Tasu'a) is fasted with it, so
 //                  it is not flagged; the weekly Monday-Thursday alone does not count, or no Friday would ever be.
@@ -21,7 +21,7 @@
 import data from '../../../../data/fasting-days.json'
 import type { Ymd } from '../../daily/prayer'
 import { addDays } from '../../native/add-days'
-import { civilOf, dayWord, NO_EIDS, type DayWord, type Eids } from '../../occasions/eid-rule'
+import { civilOf, dayWord, forbidden, NO_EIDS, type DayWord, type Eids } from '../../occasions/eid-rule'
 import { eventsOf, FASTING, neverMarked } from './calendar-model'
 
 export type HDay = { day: number; month: number }
@@ -95,10 +95,13 @@ export function fastDay(at: (k: number) => Of | null, weekday: number): FastDay 
   // Friday hint.
   if (!d || !w || weekday !== 5 || d.kind === 'not' || w.h.month === 9 || w.noFast || w.unsure || neverMarked(w.h)) return d
   if (d.kind === 'recommended') {
-    // Fasted with Thursday or Saturday of the same season: no flag.
+    // Fasted with Thursday or Saturday of the same season: no flag. Nor beside one left without a mark only because it may yet
+    // be a day of Tashreeq or an Eid (the fourteenth of Dhul-Hijjah before its word): the Friday is fasted for its own season,
+    // and «recommended» with «disliked alone» on one day would tell the reader two things.
+    const left = (k: number) => ((x) => !!x && x.noFast && !forbidden(x.h))(wordOf(at(k)))
     const thu = base((k) => at(k - 1), 4)
     const sat = base((k) => at(k + 1), 6)
-    if (seasonal(thu) || seasonal(sat)) return d
+    if (seasonal(thu) || seasonal(sat) || left(-1) || left(1)) return d
     return { ...d, reasons: [...d.reasons, 'friday'] }
   }
   return { kind: 'single', reasons: ['friday'], sighting: false }

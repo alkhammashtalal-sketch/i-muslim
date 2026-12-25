@@ -212,7 +212,7 @@
 .ik-page.aq .aq-reply .v2-quote > * {
   box-sizing: border-box;
   flex: 0 0 100%;
-  order: 5;
+  order: 7;
   min-width: 0;
 }
 .ik-page.aq .aq-reply .v2-quote > .frame {
@@ -312,14 +312,19 @@
 .ik-page.aq .aq-reply .v2-quote > .v2-srcline {
   order: 3;
 }
-/* «استمع» and the ways to the text itself on one line where they fit it, as the board's row */
+/* «استمع», «شارك كبطاقة» and the ways to the text itself, right under it, as the board's row */
 .ik-page.aq .aq-reply .v2-quote > .frame-listen-row {
   flex: 0 1 auto;
   order: 4;
 }
+.ik-page.aq .aq-reply .v2-quote > .cd-make-row {
+  flex: 0 1 auto;
+  order: 5;
+  margin: 0;
+}
 .ik-page.aq .aq-reply .v2-quote > .quote-meta > .quote-links {
   flex: 0 1 auto;
-  order: 4;
+  order: 6;
   justify-content: center;
   gap: 0 20px;
 }
@@ -346,6 +351,7 @@
 }
 .ik-page.aq .aq-reply .hear-notes {
   align-items: center;
+  padding-bottom: 8px;
 }
 .ik-page.aq .aq-reply .hear-btn {
   --hear-ink: var(--text);
@@ -571,10 +577,10 @@
 }
 .ik-page.aq .aq-reply .v2-quote > .hd-ans > .hd-ans-ex,
 .ik-page.aq .aq-reply .v2-quote > .hd-ans > .hd-ans-page {
-  order: 4;
+  order: 6;
 }
 .ik-page.aq .aq-reply .v2-quote > .hd-ans > .section {
-  order: 5;
+  order: 7;
 }
 .ik-page.aq .aq-reply .hd-ans-grade {
   justify-content: center;
@@ -689,15 +695,21 @@
   margin-top: 20px;
 }
 .ik-page.aq .aq-reply .cd-make {
-  min-height: 44px;
-  padding: 0 20px;
+  position: relative;
+  min-height: 38px;
+  padding: 0 18px;
   border: 0;
-  border-radius: 22px;
+  border-radius: 19px;
   background: transparent;
   box-shadow: inset 0 0 0 1px var(--edge);
   color: var(--text);
-  font-size: 0.9375rem;
+  font-size: 0.875rem;
   font-weight: 500;
+}
+.ik-page.aq .aq-reply .cd-make::after {
+  content: '';
+  position: absolute;
+  inset: -3px 0;
 }
 .ik-page.aq .aq-reply .v2-actions-row {
   gap: 0 8px;
@@ -1031,8 +1043,9 @@
 .ik-page.aq .ik-foot .composer .mic-btn::after {
   border-color: var(--edge);
 }
-.ik-page.aq .ik-foot .composer .mic {
-  gap: 8px;
+/* (its ring widens inside the button's own line, over neither neighbour) */
+.ik-page.aq .ik-foot .composer .mic-btn.is-recording::after {
+  inset: 6px;
 }
 .ik-page.aq .ik-foot .composer .mic-cancel {
   position: static;
@@ -1044,19 +1057,38 @@
   color: var(--text);
   font-size: 1.5rem;
 }
-/* what the voice says stands over the box itself, whatever the question's lines: on the sheets' layer, its buttons as the page's */
+/* what the voice says has a line of its own in the box, over the question: over the box it covered the page's words («امسحها»: the
+ * review of 25 Dec). The box grows by it and the page ends above, so nothing is covered; its buttons as the page's */
 .ik-page.aq .ik-foot .composer form {
-  position: relative;
+  flex-wrap: wrap;
 }
 .ik-page.aq .ik-foot .composer :is(.voice, .voice-mic, .mic) {
-  position: static;
+  display: contents;
 }
-.ik-page.aq .ik-foot .mic-status,
+.ik-page.aq .ik-foot .mic-status {
+  display: none;
+}
+.ik-page.aq .ik-foot .mic-status.is-visible,
 .ik-page.aq .ik-foot .voice-bar {
-  inset-inline-end: 14px;
-  border-color: var(--hair);
-  border-radius: 14px;
-  background: var(--raised);
+  position: static;
+  box-sizing: border-box;
+  flex: 0 0 100%;
+  order: -1;
+  width: auto;
+  max-width: none;
+  margin: 0 0 5px;
+  padding: 5px 16px 8px;
+  border: 0;
+  border-bottom: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+  text-align: start;
+}
+.ik-page.aq .ik-foot .mic-status.is-visible {
+  display: block;
+}
+.ik-page.aq .ik-foot .voice-bar {
+  justify-content: space-between;
 }
 .ik-page.aq .ik-foot .mic-status.is-error,
 .ik-page.aq .ik-foot .voice-bar.is-note {
@@ -1076,4 +1108,88 @@
   .ik-page.aq .aq-turn .aq-reply .btn {
     border: 1px solid ButtonText;
   }
+}
+
+/* ---------- With no connection, what the words are found in (offline-search/OfflineCard.tsx): the answer's own pieces, each result
+ * its kind, its text, where it is from and the way to it ---------- */
+.ik-page.aq .aq-reply .off-line {
+  margin: 14px 0 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  font-size: 0.9375rem;
+  line-height: 1.7;
+}
+.ik-page.aq .aq-reply .off-places {
+  gap: 12px 8px;
+  margin-top: 14px;
+}
+.ik-page.aq .aq-reply .off-place {
+  position: relative;
+  min-height: 36px;
+  padding: 5px 14px;
+  border: 0;
+  border-radius: 18px;
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  color: var(--text);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+.ik-page.aq .aq-reply .off-place::after {
+  content: '';
+  position: absolute;
+  inset: -4px 0;
+}
+.ik-page.aq .aq-reply .off-results {
+  gap: 0;
+  margin-top: 18px;
+}
+.ik-page.aq .aq-reply .off-quote {
+  padding: 16px 0 8px;
+  border-top: 1px solid var(--hair);
+}
+.ik-page.aq .aq-reply .off-quote > * {
+  order: 1;
+}
+.ik-page.aq .aq-reply .off-quote > .off-kind {
+  order: 0;
+  margin: 0;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  text-align: center;
+  color: var(--gold-dark);
+}
+.ik-page.aq .aq-reply .off-quote > .sacred {
+  margin: 8px 0 0;
+  text-align: center;
+}
+/* the sura's name over its ayah as one quiet line, as the answer's (.ma-head) */
+.ik-page.aq .aq-reply .off-quote .cartouche {
+  position: static;
+  display: block;
+  width: auto;
+  height: auto;
+  margin: 0 0 6px;
+  transform: none;
+}
+.ik-page.aq .aq-reply .off-quote .cartouche > svg {
+  display: none;
+}
+.ik-page.aq .aq-reply .off-quote .cartouche-name {
+  position: static;
+  display: block;
+  padding: 0;
+  font-family: var(--font-ui);
+  font-size: 0.84375rem;
+  font-weight: 500;
+  line-height: 1.6;
+  text-align: center;
+  color: var(--text);
+}
+.ik-page.aq .aq-reply .off-none {
+  margin-top: 14px;
+  font-size: 0.9375rem;
+  line-height: 1.7;
 }

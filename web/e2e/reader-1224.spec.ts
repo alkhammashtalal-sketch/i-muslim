@@ -5,6 +5,8 @@ import { fakeRecitation } from './helpers/fake-recitation'
 import { inkCentred } from './helpers/ink'
 import { chooseMode, closeSheet, openOptions, openRow } from './helpers/reader-options'
 import { HAVE_ROWS, suraOut, workerRoutes } from './helpers/worker-data'
+import WORDS from '../src/i18n/ar'
+import { RECITATION } from '../src/quran/recitation-strings'
 
 // The Quran reading screen (approved by Talal 24 December 2026, final-review-1224/reader-ink; the table of the old
 // controls and their places: relay reader-1224-table.md), touch by touch, in the present look:
@@ -264,6 +266,52 @@ async function skyPainted(page: Page) {
     })
     .toBeGreaterThan(60)
 }
+/** How far inside the margin each line of a page of the sura (its first, unless it is said) begins, by its ink, of those on
+ *  the screen clear of the player: a line that is justified begins at the margin itself (up to 2 px of that is the letter's
+ *  own shape). */
+async function lineStarts(page: Page, p = page.locator('.mushaf-text').first()) {
+  const { x, y, width, height: whole } = (await p.boundingBox())!
+  const line = await p.evaluate((el) => parseFloat(getComputedStyle(el).lineHeight))
+  const height = line * Math.min(Math.round(whole / line), Math.floor((page.viewportSize()!.height - 110 - y) / line))
+  const b = (await page.screenshot({ clip: { x: 0, y, width: page.viewportSize()!.width, height }, animations: 'disabled' })).toString('base64')
+  return page.evaluate(
+    async ([b, margin, height, line]) => {
+      const im = new Image()
+      im.src = `data:image/png;base64,${b}`
+      await im.decode()
+      const g = Object.assign(document.createElement('canvas'), { width: im.width, height: im.height }).getContext('2d')!
+      g.drawImage(im, 0, 0)
+      const k = im.height / height
+      const out: number[] = []
+      for (let top = 0; top + line <= height + 1; top += line) {
+        const h = Math.round((line - 12) * k)
+        const d = g.getImageData(0, Math.round((top + 6) * k), im.width, h).data
+        let right = 0
+        for (let i = 0; i < d.length; i += 4) if (0.299 * d[i] + 0.587 * d[i + 1] + 0.114 * d[i + 2] < 110) right = Math.max(right, (i / 4) % im.width)
+        out.push(+(margin - (right + 1) / k).toFixed(1))
+      }
+      return out
+    },
+    [b, x + width, height, line] as const,
+  )
+}
+/** Every line on the first screen begins at the margin, the printed mushaf's and then another riwaya's, at three widths. */
+async function linesAtTheMargin(page: Page) {
+  for (const size of [SIZES.mini, [390, 844], SIZES.max] as const) {
+    await open(page, '/quran/2', { size })
+    const starts = await lineStarts(page)
+    expect(starts.length, `${size[0]}`).toBeGreaterThanOrEqual(5)
+    expect(Math.max(...starts), `${size[0]}: ${starts.join(' ')}`).toBeLessThanOrEqual(2.5)
+    await openRow(page, 'qiraat')
+    await page.getByTestId('qiraa-warsh').click()
+    await expect(page.locator('.mushaf[data-mushaf=warsh]')).toBeVisible()
+    await expect(page.locator('dialog[open]')).toHaveCount(0)
+    await page.evaluate(() => document.fonts.ready.then(() => undefined))
+    const other = await lineStarts(page)
+    expect(other.length, `${size[0]}, Warsh`).toBeGreaterThanOrEqual(5)
+    expect(Math.max(...other), `${size[0]}, Warsh: ${other.join(' ')}`).toBeLessThanOrEqual(2.5)
+  }
+}
 /** Read down 300 and then 800 px, the ground behind the clock is as it was at rest. */
 async function stillTop(page: Page, what: string) {
   const rest = await strip(page)
@@ -404,7 +452,8 @@ test.describe('the player', () => {
     const from = /[٠-٩]+/.exec(await line(page).innerText())![0]
     expect(from).not.toBe('١')
     const main = player(page).locator('.listen-main')
-    await expect(main).toHaveAccessibleName('استمع')
+    const { listen, pause, resume } = RECITATION.ar // the button's own words, as the app has them
+    await expect(main).toHaveAccessibleName(listen)
     await expect(main).toHaveAccessibleDescription(`من الآية ${from}`)
     // every ayah lit from the press on: the one it names is the first, never the one before it for a frame
     await page.evaluate(() => {
@@ -417,7 +466,7 @@ test.describe('the player', () => {
       }).observe(document.querySelector('.sura')!, { subtree: true, attributes: true, attributeFilter: ['class'] })
     })
     await main.click()
-    await expect(main).toHaveAccessibleName('إيقاف مؤقت')
+    await expect(main).toHaveAccessibleName(pause)
     const lit = page.locator('.ayah.is-reciting')
     await expect(lit).toHaveCount(1)
     expect(ar(Number(await lit.getAttribute('data-aya')))).toBe(from)
@@ -427,10 +476,10 @@ test.describe('the player', () => {
     await shot(page, 'player-on-ar')
     expect(await tight(page, '.rdr-top, .rdr-foot')).toEqual([])
     await main.click()
-    await expect(main).toHaveAccessibleName('متابعة')
+    await expect(main).toHaveAccessibleName(resume)
     await player(page).locator('.listen-stop').click()
     await expect(page.locator('.ayah.is-reciting')).toHaveCount(0)
-    await expect(main).toHaveAccessibleName('استمع')
+    await expect(main).toHaveAccessibleName(listen)
   })
   test('the bookmark marks the ayah at the top, and is taken off; «محفوظاتي» has it', async ({ page }) => {
     await open(page, '/quran/2')
@@ -557,7 +606,7 @@ test.describe('«…»', () => {
     await expect(page.locator('.ayah-list')).toBeVisible()
     await expect(line(page)).toHaveText(from)
     const sheet = await openOptions(page)
-    await expect(sheet.getByTestId('open-mode').locator('.rdr-row-value')).toHaveText('آيات')
+    await expect(sheet.getByTestId('open-mode').locator('.rdr-row-value')).toHaveText(WORDS.modeAyah) // as the app has it: «آية آية» since the names were made one
     const sw = sheet.getByTestId('translit-toggle')
     await expect(sw).not.toBeChecked()
     await sw.check()
@@ -652,7 +701,7 @@ test.describe('the bars', () => {
     await readOn(page, 500)
     expect(await hidden(page)).toBe(true)
     // still in the accessibility tree while away
-    await expect(page.getByRole('button', { name: 'استمع', exact: true })).toHaveCount(1)
+    await expect(page.getByRole('button', { name: RECITATION.ar.listen, exact: true })).toHaveCount(1)
     await page.getByTestId('reading-options').focus()
     expect(await hidden(page)).toBe(false)
     await readOn(page, 300)
@@ -772,6 +821,7 @@ test.describe('the last place', () => {
 })
 
 test.describe('the look', () => {
+  test('every line of the page begins at its margin, those with an ayah’s end in them too', async ({ page }) => linesAtTheMargin(page))
   test('centred by the ink: the bar, the player, the options’ rows (ar, en, ur, fr)', async ({ page }) => {
     test.setTimeout(240_000)
     for (const lang of LANGS) {
@@ -871,6 +921,26 @@ test.describe('in WebKit, the iPhone’s engine', () => {
         await shot(page, `wk-open-${name}-${lang}-${lang === 'en' ? 'night' : 'day'}`)
       }
   })
+  inWebKit('every line of the page begins at its margin, those with an ayah’s end in them too; so does each of another riwaya', linesAtTheMargin)
+  inWebKit('a line that opens with «۞» begins at its margin too, on the page coloured by the tajweed', async (page) => {
+    // the colours' file is made outside git: one letter of each ayah coloured here, and never the first of its line
+    const a = Object.fromEntries(Array.from({ length: 286 }, (_, i) => [i + 1, [[1, 1, 2, 0]]]))
+    await page.route(/\/qul\/tajweed\/2\.json/, (r) => r.fulfill({ json: { s: 2, a } }))
+    for (const size of [SIZES.mini, [390, 844], SIZES.max] as const) {
+      await open(page, '/quran/2', { size, store: { 'imuslim.reader.v1': { mode: 'mushaf', tajweed: true } } })
+      await expect(page.locator('#a-142 [aria-hidden]').first()).toHaveText('۞') // word by word, the mark the first of its page
+      const p = page.locator('.mushaf-text', { has: page.locator('#a-142') })
+      await p.evaluate((el) => {
+        ;(el as HTMLElement).style.scrollMarginTop = '150px' // clear of the bar
+        el.scrollIntoView({ block: 'start' })
+      })
+      await page.waitForTimeout(400)
+      const starts = await lineStarts(page, p)
+      expect(starts.length, `${size[0]}`).toBeGreaterThanOrEqual(5)
+      expect(Math.max(...starts), `${size[0]}: ${starts.join(' ')}`).toBeLessThanOrEqual(2.5)
+      await shot(page, `wk-hizb-tajweed-${size[0]}`)
+    }
+  })
   inWebKit('the ground behind the clock never changes, day and night; the bars away and back', async (page) => {
     for (const at of [NOON, NIGHT]) {
       await open(page, '/quran/2', { at })
@@ -883,8 +953,9 @@ test.describe('in WebKit, the iPhone’s engine', () => {
       await shot(page, `wk-back-${at === NOON ? 'day' : 'night'}`)
     }
   })
-  inWebKit('centred by the ink: the bar, the player, the options’ rows, the line of «no connection» (ar, en, ur, fr)', async (page) => {
-    for (const lang of LANGS) {
+  // (a test to a language: WebKit takes a minute and a half to measure one, and the four together ran out of a test's time)
+  for (const lang of LANGS)
+    inWebKit(`centred by the ink: the bar, the player, the options’ rows, the line of «no connection» (${lang})`, async (page) => {
       await open(page, '/quran/2', { lang })
       await barsCentred(page, lang)
       await openOptions(page)
@@ -893,9 +964,8 @@ test.describe('in WebKit, the iPhone’s engine', () => {
       await closeSheet(page)
       await connect(page, false)
       await expect.poll(async () => (await inkCentred(page, top(page).locator('.banner'), 'y')).bad, { message: lang }).toEqual([])
-      if (lang === 'ar') await shot(page, 'wk-offline-ar')
-    }
-  })
+      await shot(page, `wk-offline-${lang}`)
+    })
   inWebKit('the player while it plays, on the narrowest phone, and at twice the text: every word whole, nothing on nothing', async (page) => {
     for (const [name, size] of [['narrow', SIZES.narrow], ['se', SIZES.se]] as const)
       for (const lang of LANGS) {

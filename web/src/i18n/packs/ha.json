@@ -1991,7 +1991,7 @@
   "before": "Kafin kiran sallar Asuba",
   "next": "Za ta yi ƙara {day} da ƙarfe {time}; kiran sallar Asuba da ƙarfe {fajr}.",
   "other": "Sauran ranakun azumi",
-  "otherNote": "Ba ta ƙara a ranakun da kalanda ta nuna ba a azumi a cikinsu.",
+  "otherNote": "Ba ta ƙara a Idi biyu da ranakun Tashriƙ.",
   "monThu": "Litinin da Alhamis",
   "snoozeNote": "Jinkirin minti goma ne, ba ya wuce kiran sallar Asuba.",
   "gentle": "Sauti mai laushi",
@@ -2018,6 +2018,7 @@
   "setHijri": "Kwanan watan Hijira",
   "todayAfter": "Yau bayan daidaitawa: {date}",
   "appliesTo": "Yana aiki a kan kalanda, Ramadan, ƙararrawar sahur da widget.",
+  "appliesHere": "Yana aiki a kan kalanda, Ramadan da widget. A Ramadan, ƙararrawar sahur tana bin kalandar Saudiyya.",
   "globalNote": "Tare da daidaitawa ta gaba ɗaya bayan sanarwar Kotun Ƙoli: {n}"
  },
  "web/src/native/widget-iftar.ts#IFTAR_WIDGET": {
@@ -2081,7 +2082,7 @@
   "status.recSix": "azumin kwanaki shida daga cikinsa mustahabbi ne",
   "status.recMore": "yawaita azumi a cikinsa mustahabbi ne",
   "status.not": "ba ranar azumi ba ce",
-  "status.notHabit": "ba a azumi a cikinta, sai wanda azuminsa na al'ada ya faɗo a kanta",
+  "status.notHabit": "ba a azumi a cikinta sai na al'ada, ramuwa ko bakance",
   "status.single": "keɓe ta ita kaɗai da azumi makruhi ne, sai tare da rana kafinta ko bayanta",
   "names.mon": "Litinin",
   "names.thu": "Alhamis",
@@ -3736,7 +3737,9 @@
   "alarmSub": "Kiran sallar Asuba {time}",
   "notifBody": "Kiran sallar Asuba da {time}, bayan {d}.",
   "snooze": "Jinkirta",
-  "doubt": "Idan an sanar da Idi, kada ku yi azumi yau. Idan ba a sanar ba, ku cika talatin."
+  "doubt": "Idan an sanar da Idi, kada ku yi azumi yau. Idan ba a sanar ba, ku cika talatin.",
+  "thirtieth": "Idan an sanar da Ramadan, yau ce ranarsa ta farko. Idan ba a sanar ba, ba a azumi yau sai na al'ada, ramuwa ko bakance.",
+  "before": "Ba a azumi yau sai na al'ada, ramuwa ko bakance."
  },
  "web/src/native/journey-strings.ts#JOURNEY_TEXT": {
   "title": "A shirye tun daga buɗewar farko",

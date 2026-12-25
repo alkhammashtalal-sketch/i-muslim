@@ -23,6 +23,7 @@ import { useI18n } from '../../../i18n'
 import { KaabaArt } from '../../daily/Qibla'
 import { fill, num } from '../../daily/format'
 import { TODAY } from '../../daily/strings-today'
+import { useInk } from '../../in-style'
 import { QIBLA_PREMIUM_TEXT } from './strings-qibla-premium'
 
 const C = 180
@@ -33,6 +34,10 @@ const UP_OK = 9
 const rad = (d: number) => (d * Math.PI) / 180
 const pol = (r: number, a: number): [number, number] => [C + r * Math.sin(rad(a)), C - r * Math.cos(rad(a))]
 const f = (n: number) => n.toFixed(2)
+/** «حبر» (the review of 25 Dec): the mark covers nothing. Within so many degrees of it a number of the ring is not drawn, and a
+ *  side's letter stands this far from the middle, inside the mark. */
+const UNDER = 14
+const LETTER_IN = 110
 const PLEX = 'IBM Plex Sans Arabic'
 const AMIRI = 'Amiri Arabic, Amiri, serif'
 
@@ -66,6 +71,9 @@ export function QiblaDial({ bearing, heading, live, aligned }: { bearing: number
   const P = QIBLA_PREMIUM_TEXT[lang]
   const id = `qd${useId().replace(/[^a-zA-Z0-9]/g, '')}`
   const ghost = bearing == null
+  // eslint-disable-next-line react-hooks/rules-of-hooks -- the condition is the build's constant, the same on every render
+  const ink = import.meta.env.VITE_THEME_INK === 'on' ? useInk() : false
+  const under = (a: number, by = UNDER) => bearing != null && Math.abs(((a - bearing + 540) % 360) - 180) < by
   const h = live ? heading : 0
   // the qibla's angle on the screen, from the top
   const t = ghost ? 0 : turnBy(h, bearing)
@@ -73,7 +81,8 @@ export function QiblaDial({ bearing, heading, live, aligned }: { bearing: number
   const labels = s.compass
   const gold = `url(#${id}gold)`
   const [mx, my] = pol(158, t)
-  const [lx, ly] = pol(150, t)
+  // in «حبر» its line ends before a side's letter that stands in its way
+  const [lx, ly] = pol(import.meta.env.VITE_THEME_INK === 'on' && ink && [0, 90, 180, 270].some((a) => under(a, 9)) ? LETTER_IN - 18 : 150, t)
   const arc = (() => {
     if (ghost || !live || aligned || Math.abs(t) <= 1) return null
     const [sx, sy] = pol(158, 0)
@@ -122,7 +131,8 @@ export function QiblaDial({ bearing, heading, live, aligned }: { bearing: number
         </g>
         {Array.from({ length: 12 }, (_, k) => {
           const a = k * 30
-          const [x, y] = pol(138, a - h)
+          if (import.meta.env.VITE_THEME_INK === 'on' && ink && a % 90 !== 0 && under(a)) return null
+          const [x, y] = pol(import.meta.env.VITE_THEME_INK === 'on' && ink && under(a) ? LETTER_IN : 138, a - h)
           if (a % 90 === 0) {
             const lab = a === 0 ? labels.n : a === 90 ? labels.e : a === 180 ? labels.s : labels.w
             return (

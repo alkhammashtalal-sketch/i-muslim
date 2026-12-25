@@ -5,13 +5,14 @@
 // weak hadith. Hadith 41 («حتى يكون هواه تبعًا») with Ibn Rajab's words on its grade, from «جامع العلوم والحكم» with
 // the page's link (add-on 0072-add163 §٢.5; ./pending.ts).
 // Each hadith: its text hidden or shown, added to the reader's review (FSRS), and opened in the app.
-import { useEffect, useState } from 'react'
+import { lazy, useEffect, useState } from 'react'
 import { useI18n } from '../../i18n'
 import { MORE } from '../../quran/mushaf/strings'
 import { GRADES } from '../../quran/mushaf/hifz-store'
 import { hadithPath, navigate } from '../../quran/route'
 import { contentDir } from '../lang/served'
 import { Screen } from '../daily/Screen'
+import { InStyle } from '../in-style'
 import { fill, num } from '../daily/format'
 import { IcCheckBadge } from '../daily/icons'
 import { addHadith, inReview, isDue, rateHadith, useFortyCards } from './forty-store'
@@ -22,6 +23,10 @@ import { WIRD_PLAN } from './strings-plan'
 import { FortyMeaning, useFortyMeanings } from './forty-meanings'
 import type { FortyFile } from './forty-meanings-model'
 import './wird.css'
+
+// The page in «حبر» (theme/hadith/FortyInk.tsx), in a build with VITE_THEME_INK=on only; in any other it is null
+// (v2/in-style.tsx).
+const FortyInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../theme/hadith/FortyInk')) : null
 
 function Item({ h, book }: { h: FortyItem; book: FortyFile | null }) {
   const { lang } = useI18n()
@@ -138,7 +143,7 @@ export function Forty() {
   }, [])
   const agreed = list?.filter((h) => h.part === 'agreed') ?? []
   const others = list?.filter((h) => h.part === 'others') ?? []
-  return (
+  const page = (
     <Screen title={P.fortyTitle}>
       <div className="wd-screen" data-testid="forty">
         <p className="dt-intro">{P.fortyIntro}</p>
@@ -171,4 +176,5 @@ export function Forty() {
       </div>
     </Screen>
   )
+  return FortyInk ? <InStyle ink={<FortyInk title={P.fortyTitle}>{page.props.children}</FortyInk>} ornate={page} /> : page
 }

@@ -342,7 +342,7 @@ function Focus({ v, still, rtl }: { v: TasbihView; still: boolean; rtl: boolean 
   }
   const limit = v.limit ? num(v.limit) : s.limitNone
   return (
-    <div ref={ref} className="sb sb-focus" dir={rtl ? 'rtl' : 'ltr'} role="dialog" aria-modal="true" aria-label={P.focus} tabIndex={-1} data-testid="tasbih-focus" onKeyDown={onKey} onClick={(e) => focusCounts(e.target as Element) && v.tap()}>
+    <div ref={ref} className="sb sb-focus" data-back dir={rtl ? 'rtl' : 'ltr'} role="dialog" aria-modal="true" aria-label={P.focus} tabIndex={-1} data-testid="tasbih-focus" onKeyDown={onKey} onClick={(e) => focusCounts(e.target as Element) && v.tap()}>
       <div className="sb-fm">
         <p className="sb-word" lang="ar" dir="rtl">
           {v.current || '\u00a0'}

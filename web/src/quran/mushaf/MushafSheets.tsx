@@ -16,7 +16,7 @@ import { deleteIndopak, indopak, INDOPAK, IP_BYTES, ipNumbersDrawn, useIndopakBu
 import { IP_STRINGS } from './indopak-strings'
 import { IndopakPage } from './IndopakPage'
 import { DISPLAY } from '../../v2/reading/display-strings'
-import { digitsIn } from '../../i18n/digits'
+import { countsApart, digitsIn } from '../../i18n/digits'
 
 // The reader's sheets (add-on 0072-add129 §4–§6): «المصاحف» with each print as an optional package (Talal, 5 Nov
 // 2026: its size before it downloads, an online preview first, progress and stop, resume, delete, and a print chosen
@@ -150,7 +150,7 @@ function PrintCard({ e, chosen, onAbout, onTajweed, onChoose }: { e: Edition; ch
   const ready = useEditionReady(e)
   const [preview, setPreview] = useState(false)
   const downloaded = v.status === 'ready'
-  const line = `${s.riwayaHafs}${v.totalBytes ? ` · ${fmt(p.size, { size: mb(v.totalBytes, lang) })}` : ''}`
+  const line = countsApart(`${s.riwayaHafs}${v.totalBytes ? ` · ${fmt(p.size, { size: mb(v.totalBytes, lang) })}` : ''}`, lang)
   return (
     <div className="ms-print" aria-current={chosen} data-testid={`print-${e.key}`}>
       {/* The name holds the two lines shown (WCAG 2.5.3 «Label in Name»). */}
@@ -226,7 +226,7 @@ function IndopakCard({ chosen, onChoose }: { chosen: boolean; onChoose: () => vo
   const [preview, setPreview] = useState(false)
   const downloaded = v.status === 'ready'
   const ops = { id: INDOPAK, name: ip.name, start: () => void indopak().download(), cancel: () => indopak().cancel(), remove: () => deleteIndopak() }
-  const line = `${ip.line} · ${fmt(p.size, { size: mb(IP_BYTES, lang) })}`
+  const line = countsApart(`${ip.line} · ${fmt(p.size, { size: mb(IP_BYTES, lang) })}`, lang)
   return (
     <div className="ms-print" aria-current={chosen} data-testid="print-indopak">
       <button type="button" className="ms-pick" onClick={onChoose} disabled={!downloaded} aria-pressed={chosen} aria-label={fmt(s.choose, { name: `${ip.name} ${line}` })}>
