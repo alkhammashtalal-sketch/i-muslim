@@ -24,8 +24,15 @@ describe('the window keeps its padding when the bars’ colours change', () => {
   it('when the phone’s theme has changed the bars’ room is asked for again, twice, after the change (Android 14 left the page under its gesture bar, once in eight)', () => {
     const at = plugin.slice(plugin.indexOf('protected void handleOnConfigurationChanged'), plugin.indexOf('private void apply()'))
     expect(at).toMatch(/web\.post\(this::apply\);/)
-    expect(at).toMatch(/for \(int ms : new int\[\] \{ 400, 1500 \}\) web\.postDelayed\(this::askRoom, ms\);/)
+    expect(at).toMatch(/web\.post\(this::apply\);[^}]*\s+askRoomAtRest\(\);\s+\}/)
+    expect(at).toMatch(/private void askRoomAtRest\(\) \{\s+for \(int ms : new int\[\] \{ 400, 1500 \}\) getBridge\(\)\.getWebView\(\)\.postDelayed\(this::askRoom, ms\);/)
     expect(at).toMatch(/private void askRoom\(\) \{\s+if \(getActivity\(\) != null\) ViewCompat\.requestApplyInsets\(getActivity\(\)\.getWindow\(\)\.getDecorView\(\)\);/)
+  })
+  it('and when that background is first set, at the app’s opening (Android 10 left the page 24 points too tall, once in seven)', () => {
+    const once = plugin.slice(plugin.indexOf('private void apply()'), plugin.indexOf('private static final class Ground'))
+    expect(once).toMatch(/decor\.setPadding\(left, top, right, bottom\);\s+ViewCompat\.requestApplyInsets\(decor\);(\s+\/\/[^\n]*)+\s+askRoomAtRest\(\);\s+\}/)
+    // recoloured in place, nothing is asked: the page does not move
+    expect(once.slice(0, once.indexOf('return;', once.indexOf('instanceof Ground')))).not.toContain('askRoom')
   })
   it('nothing else of ours replaces the window’s background', () => {
     const files = fs.readdirSync(path.join(ROOT, JAVA), { recursive: true }).map(String).filter((f) => /\.(java|kt)$/.test(f))

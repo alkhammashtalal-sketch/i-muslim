@@ -96,7 +96,12 @@ public class AndroidBarsPlugin extends Plugin {
         // When the phone's own theme changes, Android takes its gesture bar away and brings it back. Once in four, on Android 14, the
         // page was left with the room it had in between, its foot under that bar (the run of 25 Dec 2026): so the bars' room is asked
         // for again when the change is over.
-        for (int ms : new int[] { 400, 1500 }) web.postDelayed(this::askRoom, ms);
+        askRoomAtRest();
+    }
+
+    /** The bars' room asked for again once the window is at rest: in less than half a second, and after it should that be too soon. */
+    private void askRoomAtRest() {
+        for (int ms : new int[] { 400, 1500 }) getBridge().getWebView().postDelayed(this::askRoom, ms);
     }
 
     private void askRoom() {
@@ -120,6 +125,9 @@ public class AndroidBarsPlugin extends Plugin {
         decor.setBackground(ground);
         decor.setPadding(left, top, right, bottom);
         ViewCompat.requestApplyInsets(decor);
+        // and at rest: at the app's opening on Android 10, once in seven, the page was 24 points too tall (its foot under the bar) when
+        // the first answer came before the window had its bars (the run of 25 Dec 2026)
+        askRoomAtRest();
     }
 
     /**
