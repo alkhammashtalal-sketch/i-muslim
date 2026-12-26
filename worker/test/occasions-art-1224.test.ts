@@ -516,15 +516,21 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
     expect([staysLow(bar - 3 + FOOT_MOST * s, bar, s, false, 3), staysLow(bar - 2 + FOOT_MOST * s, bar, s, false, 3)]).toEqual([false, true])
     // two places that measure otherwise do not send it to and fro for ever: the third turn, under the table, is the last (round
     // 51995730940: the English home was gone at the phone's largest text); another page, or another window, begins anew
-    const { mayTurn, TURNS } = await import('../../web/src/v2/home/mihrab/foot')
-    const t = { of: '', n: 0 }
+    const { mayTurn, TURNS, NO_TURNS } = await import('../../web/src/v2/home/mihrab/foot')
+    const t = { ...NO_TURNS }
     let [low, turned] = [false, 0]
-    for (let i = 0; i < 60; i++) if (mayTurn(t, 'a', !low)) [low, turned] = [!low, turned + 1]
+    for (let i = 0; i < 60; i++) if (mayTurn(t, 'a', !low, 5000 + i * 17)) [low, turned] = [!low, turned + 1]
     expect([low, turned]).toEqual([true, TURNS])
-    expect(mayTurn(t, 'b', false)).toBe(true)
+    // (held for as long as the page is this one)
+    expect(mayTurn(t, 'a', false, 900_000)).toBe(false)
+    expect(mayTurn(t, 'b', false, 900_000)).toBe(true)
     // begun under the table, it still ends there
-    for (let i = 0; i < 60; i++) if (mayTurn(t, 'c', !low)) [low, turned] = [!low, turned + 1]
+    for (let i = 0; i < 60; i++) if (mayTurn(t, 'c', !low, 910_000 + i)) [low, turned] = [!low, turned + 1]
     expect([low, turned]).toEqual([true, TURNS + 4])
+    // the page's own changes, at rest between them (its fonts come, its text made larger and small again), are never counted together
+    for (let i = 0; i < 12; i++) expect(mayTurn(t, 'd', i % 2 === 0, 920_000 + i * 1500), `${i}`).toBe(true)
+    // and the home left for an answer begins anew: an SE's line came back under the table (run 52014634249, 320 by 640)
+    expect(read('web/src/v2/home/mihrab/foot.ts')).toMatch(/if \(!on\) \{[^}]*turns\.current = \{ \.\.\.NO_TURNS \}/)
     const css = read('web/src/v2/home/mihrab/mihrab.css')
     // the row the line stands in is no higher than the line at the phone's largest text, in both its places
     expect(css).toMatch(/\.mh-body-top,\n\.mh-occ-low \{[^}]*font-size: 16px;\n\}/)

@@ -121,13 +121,17 @@ export const staysLow = (foot: number, bar: number, s: number, low: boolean, cle
 /** The line's place, held after TURNS turns of the same page (`of`: its words, its scale and its window): two places that measure otherwise
  *  would send it to and fro for ever, and React ends a page that draws itself again without rest (in English at the phone's largest text
  *  the whole home was gone: round 51995730940). The third turn is the one under the table, where nothing is behind the app's bar.
- *  Whether it may turn; pure but for `t`, the page's own count. */
+ *  Turns with a second's rest between them are the page's own changes, its fonts come or its text made larger, and are not counted
+ *  together; a line that is held stays so. Whether it may turn at `now`; pure but for `t`, the page's own count. */
 export const TURNS = 3
-export type Turns = { of: string; n: number }
-export function mayTurn(t: Turns, of: string, to: boolean): boolean {
-  if (t.of !== of) [t.of, t.n] = [of, 0]
+const REST = 1000
+export type Turns = { of: string; n: number; at: number }
+export const NO_TURNS: Readonly<Turns> = { of: '', n: 0, at: 0 }
+export function mayTurn(t: Turns, of: string, to: boolean, now: number): boolean {
+  if (t.of !== of || (t.n < TURNS && now - t.at > REST)) [t.of, t.n] = [of, 0]
   if (t.n >= TURNS && !to) return false
   t.n++
+  t.at = now
   return true
 }
 
@@ -208,9 +212,14 @@ export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasi
   const [cut, set] = useState(0)
   // whether that was decided before the page's fonts were in: then it is decided anew with them
   const early = useRef(false)
-  const turns = useRef<Turns>({ of: '', n: 0 })
+  const turns = useRef<Turns>({ ...NO_TURNS })
   useLayoutEffect(() => {
-    if (!on) return set(0)
+    if (!on) {
+      // the page left, for an answer or another look: it is laid anew when it is back (the first measures of a page are of parts not yet
+      // at their size, and take two turns of the three each time)
+      turns.current = { ...NO_TURNS }
+      return set(0)
+    }
     if (occasion) return
     const page = hero.current?.closest<HTMLElement>('.mh-page')
     if (!page) return
@@ -237,7 +246,7 @@ export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasi
         const end = short ? page.querySelector('.mh-next .mh-band-svg > rect')?.getBoundingClientRect().bottom : least ? least.lowest() : city()
         const to = end !== undefined && staysLow(end + y + given + (under ? under.offsetHeight + UNDER_WORD : 0), bar, s, !!under && !early.current, short ? BAND_CLEAR : 8)
         early.current = document.fonts?.status === 'loading'
-        if (to !== !!under && mayTurn(turns.current, `${key} ${s} ${window.innerWidth} ${restHeight()}`, to)) return setLow(to)
+        if (to !== !!under && mayTurn(turns.current, `${key} ${s} ${window.innerWidth} ${restHeight()}`, to, performance.now())) return setLow(to)
       }
       const foot = line.getBoundingClientRect().bottom
       let next = setLine(page)
