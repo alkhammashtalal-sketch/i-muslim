@@ -493,7 +493,7 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
     const home = read('web/src/v2/home/mihrab/MihrabHome.tsx')
     expect(home).toMatch(/data-testid="mihrab-set-city">[\s\S]{0,120}<\/button>\s*\{after\}/)
     // (and once another city is, by its day's Maghrib), and the line's words are fitted to their place before the foot measures them
-    expect(home).toMatch(/\n  useFit\(occRef, undefined, \[occ\?\.occasion\.key, lang, lowState\[0\]\]\)\n[^\n]*\n  const \[cut, setCut, low\] = useFoot\([^\n]* \$\{line\.today\?\.maghrib\.getTime\(\) \?\? ''\}`, lowState\)/)
+    expect(home).toMatch(/\n  useFit\(occRef, undefined, \[occ\?\.occasion\.key, occ\?\.days, unsaid, lang, lowState\[0\], home, footOn, onItsDay\]\)\n[^\n]*\n  const \[cut, setCut, low\] = useFoot\(outer, footOn, onItsDay, [^\n]* \$\{line\.today\?\.maghrib\.getTime\(\) \?\? ''\}`, lowState\)/)
     // «بعد ٨ ساعات و١٦ دقيقة» beside «الفجر»: a little smaller; an English one, to its own row at its own size; a longer one no
     // wider than the row, and never under the least
     expect(whenSize(342, 98, 14, 235)).toBe(0.978)

@@ -502,7 +502,7 @@ test('an occasion’s own day, 390 by 844: its line stands in the place of the m
 // names the next occasion every day, so on a day that only counts to it the hint stands and the line is under it, or under the
 // prayers' table where the phone has no room for both; the next prayer's line over the app's bar on every phone.
 for (const [w, h, top, bottom, langs, both] of [
-  [390, 844, 47, 34, ALL, ['ar', 'en', 'ur', 'id', 'tr', 'fr', 'es', 'bn', 'hi', 'az', 'bs', 'de', 'fa', 'it', 'ku', 'ps', 'pt', 'ru', 'th', 'zh']],
+  [390, 844, 47, 34, ALL, ['ar', 'en', 'ur', 'id', 'tr', 'fr', 'es', 'bn', 'hi', 'az', 'bs', 'de', 'fa', 'it', 'ku', 'ps', 'pt', 'ru', 'th', 'uz', 'zh']],
   [440, 956, 62, 34, ['ar', 'en', 'ur', 'de', 'tr', 'ta'], ['ar', 'en', 'ur', 'de', 'tr', 'ta']],
   [375, 812, 50, 34, ALL, ['ar', 'ur']],
   [360, 740, 0, 0, ['ar', 'en', 'ur', 'de', 'tr', 'ta', 'ml', 'fr'], []],
@@ -549,6 +549,64 @@ for (const [w, h, top, bottom, langs, both] of [
       const at = under.filter((x) => x.startsWith(`${lang} `))
       expect([0, 3], `${lang}: ${at.join(', ')}`).toContain(at.length)
     }
+  })
+
+// The line's words are made to fit their pill as it is put on the page (fit.ts); an answer left for the home puts it there anew, under
+// the hint or under the prayers' table (review-ink-1226.md, seventh reading, 2). 320 points wide: many lines are longer than the pill.
+for (const h of [640, 844])
+  test(`the next occasion’s line, 320 by ${h}: fitted to its pill as the home comes, and again once an answer is left for it`, async ({ page }) => {
+    test.setTimeout(300_000)
+    await phone(page, [320, h, 20])
+    const line = () =>
+      page.evaluate(() => {
+        const f = document.querySelector<HTMLElement>('[data-testid=mihrab-occasion] .mh-fit')
+        if (!f) return null
+        const p = f.parentElement!
+        const cs = getComputedStyle(p)
+        const room = p.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight)
+        return { fit: f.style.getPropertyValue('--fit'), wrap: 'wrap' in f.dataset, low: !!p.closest('.mh-occ-low'), over: Math.max(0, Math.round(f.scrollWidth - room)), old: 'old' in f.dataset }
+      })
+    const out: string[] = []
+    let [fitted, low] = [0, 0]
+    for (const lang of ['ar', 'en', 'es', 'fr', 'ms', 'de', 'pt', 'ru', 'ta', 'vi']) {
+      await open(page, 'normal', `/?lang=${lang}`, { runs: true })
+      await page.waitForSelector('[data-testid=mihrab-occasion]')
+      await page.evaluate(() => document.fonts.ready)
+      await page.waitForTimeout(700)
+      const first = (await line())!
+      if (first.over) out.push(`${lang}: out of its pill as the home comes ${JSON.stringify(first)}`)
+      if (first.low) low++
+      // that this sees a line not fitted: the same words with nothing done to them
+      const bare = await page.evaluate(() => {
+        const f = document.querySelector<HTMLElement>('[data-testid=mihrab-occasion] .mh-fit')!
+        f.dataset.old = ''
+        const [fit, wrap] = [f.style.getPropertyValue('--fit'), 'wrap' in f.dataset]
+        f.style.removeProperty('--fit')
+        delete f.dataset.wrap
+        const wide = f.scrollWidth
+        if (fit) f.style.setProperty('--fit', fit)
+        if (wrap) f.dataset.wrap = ''
+        return { wide, room: f.parentElement!.clientWidth - 32 }
+      })
+      if (first.fit) {
+        fitted++
+        expect(bare.wide, `${lang} ${JSON.stringify(bare)}`).toBeGreaterThan(bare.room)
+      }
+      const field = page.locator('main textarea').first()
+      await field.fill('zakat')
+      await field.press('Enter')
+      await expect(page.locator('[data-testid=mihrab-occasion]'), lang).toHaveCount(0)
+      // the answer left, as Android's Back leaves it (App.tsx)
+      await page.evaluate(() => window.dispatchEvent(new Event('muslim:answer-back')))
+      await page.waitForSelector('[data-testid=mihrab-occasion]')
+      await page.waitForTimeout(700)
+      const again = (await line())!
+      expect(again.old, `${lang}: a line put on the page anew`).toBe(false)
+      if (JSON.stringify(again) !== JSON.stringify(first)) out.push(`${lang}: ${JSON.stringify(first)}, and after an answer ${JSON.stringify(again)}`)
+    }
+    console.log('FITTED', h, fitted, 'under the table', low)
+    expect(out).toEqual([])
+    expect(fitted, 'lines longer than their pill').toBeGreaterThan(1)
   })
 
 // Android 17's keyboard makes the window shorter: the hero went from 574 to 511 under the reader's finger, and back
