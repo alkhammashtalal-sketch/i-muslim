@@ -215,6 +215,18 @@ describe('Chrome 74 (the web view Android 10 came with)', () => {
     }
   })
 
+  // the review of the last leftovers, 25 December 2026: the minifier keeps the last of two values in one rule, so the plain one was lost
+  it('two tiles side by side where min() is not known: «اسأل»’s suggestions, the new Muslim’s pictures', () => {
+    for (const [file, sel] of [
+      ['v2/polish/ask/ask-premium.css', '.ak-sgs'],
+      ['starter/new-muslim/premium/nm-premium.css', '.nmp-tiles'],
+    ]) {
+      const css = sheet(file)
+      expect(values(css, sel, 'grid-template-columns'), file).toEqual(['1fr 1fr'])
+      expect(values(css, sel, 'grid-template-columns', '@supports (width: min(1px, 2px))'), file).toEqual(['repeat(auto-fit, minmax(min(100%, max(8.4rem, calc(50% - 4px))), 1fr))'])
+    }
+  })
+
   it('the painting beside Ramadan’s table has a size of its own where clamp() is not known', () => {
     const css = sheet('v2/polish/times/times-premium.css')
     const known = '@supports (width: clamp(0px, 1px, 2px))'

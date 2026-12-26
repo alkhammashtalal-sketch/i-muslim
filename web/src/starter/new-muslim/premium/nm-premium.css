@@ -511,9 +511,14 @@
 .nmp-tiles {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  /* one under the other where a word does not fit in half the width (the phone's larger text) */
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, max(8.4rem, calc(50% - 4px))), 1fr));
   gap: 8px;
+}
+/* one under the other where a word does not fit in half the width (the phone's larger text). Apart from the rule above: of two values in
+ * one rule the minifier keeps the last, and Android 10's web view, which reads no min(), stood them one under the other at every size */
+@supports (width: min(1px, 2px)) {
+  .nmp-tiles {
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, max(8.4rem, calc(50% - 4px))), 1fr));
+  }
 }
 .nmp-tile {
   display: flex;
