@@ -231,8 +231,12 @@ describe('what the check of every screen and the council’s last look found (26
     const saved = read('web/src/theme/reader/SavedInk.tsx')
     expect(saved).toContain('href={quranPath(b.sura, b.aya)} onClick={to(() => openAyahPlace(lang, b.sura, b.aya))}')
     expect(read('web/src/quran/Quran.tsx')).toContain('setOpenAya(aya === undefined || (sura && openedAsPlace(sura, aya)) ? null : aya)')
-    // «استمع إليها مرتين» of the five minutes opens at its place too
-    expect(read('web/src/v2/wird/FiveMinutes.tsx')).toMatch(/P\.stepListen, go: \(\) => openPlace\(lang, \.\.\.held\.from\)/)
+    // («جلسة خمس دقائق»: to keep it is the reading, to listen to it the ayah's panel, where the listening is: the coordinator, 26 December
+    // 2026 22:30, 3)
+    const five = read('web/src/v2/wird/FiveMinutes.tsx')
+    const goes = (step: string) => five.match(new RegExp(`title: P\\.${step}, go: \\(\\) => ([^\\n]*?) \\},\\n`))?.[1]
+    expect(goes('stepHold')).toBe('openPlace(lang, ...held.from)')
+    expect(goes('stepListen')).toBe('navigate(quranPath(held.from[0], held.from[1]))')
   })
   it('no box in a box: the download in the reciter’s card, the count in Ramadan’s, the sample of the text’s size', () => {
     for (const [f, sel] of [

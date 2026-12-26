@@ -206,7 +206,7 @@ describe('the texts byte for byte, in the premium frames', () => {
       for (const id of s.texts.filter((x) => !X.isAyah(x))) {
         const hd = X.HADITH[X.hadithIdOf(id)!]
         // (the words that a line's end does not part are a box each in a text, v2/hadith/adab.tsx: taken off, every letter compared)
-        const html = decode(render('ar', h(TextFrame, { id, lang: 'ar', tr: null })).replace(/<span style="display:inline-block;max-width:100%">([^<]*)<\/span>/g, '$1').replace(/<span>([^<]*)<\/span><\/blockquote>/g, '$1</blockquote>'))
+        const html = decode(render('ar', h(TextFrame, { id, lang: 'ar', tr: null })).replace(/<span style="display:inline-block;max-width:100%">([^<]*)<\/span>/g, '$1').replace(/<span role="text">([^<]*)<\/span><\/blockquote>/g, '$1</blockquote>'))
         expect(html, id).toContain(`>${hd.text}</blockquote>`)
         expect(html, id).toMatch(new RegExp(`data-testid="nm-grade">(<svg[\\s\\S]*?</svg>)${hd.grade.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}</span>`))
         expect(html, id).toContain(`data-testid="nm-attribution">${hd.attribution}</span>`)

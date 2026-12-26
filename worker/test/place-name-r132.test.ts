@@ -2,7 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { afterAll, beforeAll, describe, expect, it, vi } from 'vitest'
 import { NAMES_EDITION, searchCities, type Place } from '../../web/src/daily/location'
-import { cityName, findName, loadCities, localCityName, oneEntry, placeNameIn } from '../../web/src/v2/daily/place'
+import { cityName, findName, loadCities, localCityName, oneEntry, placeNameIn, typedNames, underCity } from '../../web/src/v2/daily/place'
 import type { Lang } from '../../shared/api'
 
 // 1.3.2 item 2.3 (decision 443; rescued by add-on 0072-add287 §1 from r132-ui 3fd3bfb64): a city picked in one language
@@ -85,6 +85,18 @@ describe('al-Quds', () => {
       expect(fs.readFileSync(path.join(GEO, 'names', `${lang}.json`), 'utf8'), lang).not.toContain(was)
     }
     expect(await placeNameIn(east, 'ur' as Lang)).toBe('مشرقی القدس')
+  })
+  it('the names Persian and Urdu readers may still type find it, under the name that is shown, and no other city', async () => {
+    const rows = await loadCities()
+    for (const [lang, typed, shown] of [['fa', 'اورشلیم', 'قدس'], ['ur', 'یروشلم', 'القدس']] as const) {
+      await placeNameIn(quds, lang as Lang) // its names are in
+      const found = oneEntry(searchCities(rows, typed, 30, (r) => typedNames(r, lang as Lang)), lang as Lang)
+      expect(found.map((r) => cityName(r, lang as Lang)), lang).toEqual([shown])
+      expect(underCity(found[0], lang as Lang), lang).toBe('Jerusalem')
+    }
+    // in no other language, and by no other row
+    expect(searchCities(rows, 'یروشلم', 30, (r) => typedNames(r, 'fa' as Lang))).toEqual([])
+    expect(searchCities(rows, 'یروشلم', 30, (r) => typedNames(r, 'ar'))).toEqual([])
   })
   it('two cities of one name far from each other stay two entries', async () => {
     const rows = await loadCities()

@@ -318,14 +318,14 @@ export function startGpsRefresh(delayMs = 2000): () => void {
 
 const fold = (s: string) => s.normalize('NFKD').replace(/[̀-ًͯ-ٰٟ]/g, '').replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي').toLowerCase().trim()
 
-/** Cities whose name (Latin or Arabic, or the Arabic one they had before) starts with the query, the most populous first. */
-export function searchCities(rows: CityRow[], q: string, limit = 20, local?: (r: CityRow) => string | undefined): CityRow[] {
+/** Cities whose name (Latin or Arabic, or the Arabic one they had before) starts with the query, the most populous first. `local`: its
+ *  name in the reader's language, or the names to look it up by there. */
+export function searchCities(rows: CityRow[], q: string, limit = 20, local?: (r: CityRow) => string | undefined | readonly (string | undefined)[]): CityRow[] {
   const f = fold(q)
   if (!f) return []
   const out: CityRow[] = []
   for (const r of rows) {
-    const l = local?.(r)
-    if ([r[0], r[1], l, r[7]].some((n) => n && fold(n).startsWith(f))) out.push(r)
+    if ([r[0], r[1], r[7]].concat(local?.(r) ?? []).some((n) => n && fold(n).startsWith(f))) out.push(r)
     if (out.length >= limit) break
   }
   return out

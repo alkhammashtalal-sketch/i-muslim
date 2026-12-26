@@ -3,7 +3,8 @@
  * whole (--s, the column's width over 430); the body is the board's flow at the real width. Motion: transform, opacity
  * and stroke-dashoffset only; none with reduced motion; the clouds paused at rest and off screen. */
 .mh-page {
-  --mh-amiri: 'Amiri Arabic', 'Amiri', 'IBM Plex Sans Arabic', serif;
+  /* (a letter neither has, a Russian or a Turkish one, in the interface's own face: it was drawn in a Times) */
+  --mh-amiri: 'Amiri Arabic', 'Amiri', var(--font-ui);
   --mh-plex: 'IBM Plex Sans Arabic', system-ui, sans-serif;
   --mh-extra: max(0px, calc(env(safe-area-inset-top, 0px) + 8px - 50px * var(--s, 1)));
   position: relative;

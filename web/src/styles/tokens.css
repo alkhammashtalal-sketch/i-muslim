@@ -85,7 +85,7 @@
   --ink-line: var(--border);
 
   --font-ui: 'IBM Plex Sans Arabic', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --font-text: 'Amiri Arabic', 'IBM Plex Sans Arabic', serif;
+  --font-text: 'Amiri Arabic', var(--font-ui);
   --radius: 26px;
   --radius-sm: 18px;
   --col: 480px;

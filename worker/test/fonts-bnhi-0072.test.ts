@@ -71,7 +71,10 @@ describe('the interface stacks', () => {
     const sels = [...strip(CSS).matchAll(/(^|})\s*([^{}@]+?)\s*{/g)].map((m) => m[2].trim())
     expect(sels).toEqual([':root:lang(bn)', ':root:lang(hi)'])
     expect(fontUi(ruleOf(TOKENS, ':root'))).toBe(UI_STACK)
-    expect(ruleOf(TOKENS, ':root')).toMatch(/--font-text: 'Amiri Arabic', 'IBM Plex Sans Arabic', serif;/)
+    // and after Amiri a title's letters are the interface's: a Russian title, or a Turkish «ğ», was drawn in a Times (the coordinator, 26
+    // December 2026 22:30, 6; Arabic and English to the pixel as they were: web/e2e/titles-face-1226.spec.ts)
+    expect(ruleOf(TOKENS, ':root')).toMatch(/--font-text: 'Amiri Arabic', var\(--font-ui\);/)
+    expect(read('web/src/v2/home/mihrab/mihrab.css')).toMatch(/--mh-amiri: 'Amiri Arabic', 'Amiri', var\(--font-ui\);/)
     expect(read('web/src/styles/amiri-text.css')).not.toMatch(/Noto/)
   })
   it('the welcome page keeps its own fonts: no Noto there (the first-screen lock, CLAUDE.md §8)', () => {

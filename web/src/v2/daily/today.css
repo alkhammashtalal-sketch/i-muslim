@@ -1245,6 +1245,8 @@
 }
 .dt-grade {
   white-space: pre-line;
+  /* a grade of two lines or more keeps each of its words whole (a word is broken only where it is wider than the line) */
+  overflow-wrap: break-word;
 }
 .dt-sources {
   list-style: none;
