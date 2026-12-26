@@ -16,7 +16,8 @@
 //   6–16 the review of the first screens; 17 the tasbih's number in the middle of its dial at every length; 18 a press counted
 //     once, and where it should be; 34 the Quran's words on the lines, of the size and in the place that they have in «مزخرف»; 35 a
 //     passage's own address; 36 the frame round the reading; 37 the words of the qibla's dial by their ink; 38 the way back from a reply; 39 what the day's portion opens;
-//     40 «تراجع» after a bookmark taken off and a count begun again; 41 the sheets of «مزخرف» by night.
+//     40 «تراجع» after a bookmark taken off and a count begun again; 41 the sheets of «مزخرف» by night;
+//     42 the touch of two buttons, 8 and more apart where the check of 25 December found less.
 // The rest of §8 (a card in a card, 8 points between controls, letter-spacing, Latin) is ink-rules-140.spec.ts's.
 // The letters of the reading mode, dhikr by dhikr in every language, are worker/test/ink-screens-1224.test.ts's.
 //   cd web && VITE_THEME_INK=on VITE_ADHKAR_FOCUS=1 VITE_POLISH_TIMES=on VITE_POLISH_EMPTY=on … npx vite --port <p>
@@ -1858,4 +1859,44 @@ test('41. by night a sheet opened from a page of «مزخرف» is read as by da
     // (a button that cannot be pressed yet is exempt, WCAG 1.4.3: «أضف» with no name written)
     expect(said.filter((t) => t.ratio < 4.5 && !t.off).map((t) => `${t.text} ${t.ratio.toFixed(2)}`), `${key} ${presses}`).toEqual([])
   }
+})
+test('42. from the touch of a button to the next one’s 8 and more, where they stood nearer (25 December 2026), at four widths', async ({ page }) => {
+  // (the rows of a list, with a hairline between them, touch by design: the reciters’, the riwayat’s)
+  const rows = [
+    ['name', '.nd-nav a, a.nd-all'],
+    ['reciters', '.rci-row:nth-of-type(-n + 4) > button'],
+    ['situation', '.mq-stage'],
+    ['dhikr', '.af-acts button'],
+    ['wudu', '.li-bare .src a, .li-bare summary'],
+    ['mosques', '.mo-row .mo-star, .mo-row .mo-go'],
+  ] as const
+  const bad: string[] = []
+  for (const [key, of] of rows.filter(([key]) => !ONLY.length || ONLY.includes(key)))
+    for (const lang of ['ar', 'en']) {
+      await open(page, SCREENS.find((x) => x.key === key)!, { style: 'ink', lang })
+      for (const w of [320, 360, 390, 440]) {
+        await page.setViewportSize({ width: w, height: 844 })
+        await page.waitForTimeout(300)
+        const near = await page.evaluate((of) => {
+          const all = [...document.querySelectorAll(of)].filter((e) => e.checkVisibility()).map((e) => {
+            const [r, own, s] = [e.getBoundingClientRect(), getComputedStyle(e), getComputedStyle(e, '::after')]
+            // what a pseudo-element adds round it is its touch too
+            const more = s.content !== 'none' && s.position === 'absolute' && s.pointerEvents !== 'none' && own.position !== 'static'
+            const [x, y] = more ? [parseFloat(s.left), parseFloat(s.top)] : [0, 0]
+            return { e, l: Math.min(r.left, r.left + x), t: Math.min(r.top, r.top + y), r: Math.max(r.right, r.left + x + (more ? parseFloat(s.width) : 0)), b: Math.max(r.bottom, r.top + y + (more ? parseFloat(s.height) : 0)) }
+          })
+          const out: string[] = []
+          for (const [i, a] of all.entries())
+            for (const b of all.slice(i + 1)) {
+              if (a.e.className === b.e.className && a.e.matches('.rci-pick')) continue
+              const [dx, dy] = [Math.max(a.l - b.r, b.l - a.r), Math.max(a.t - b.b, b.t - a.b)]
+              if (Math.max(dx, dy) < 7.95) out.push(`${a.e.className || a.e.tagName} | ${b.e.className || b.e.tagName}: ${Math.max(dx, dy).toFixed(1)}`)
+            }
+          return { n: all.length, out }
+        }, of)
+        expect(near.n, `${key} ${lang}`).toBeGreaterThan(1)
+        bad.push(...near.out.map((x) => `${key} ${lang} ${w} ${x}`))
+      }
+    }
+  expect(bad).toEqual([])
 })

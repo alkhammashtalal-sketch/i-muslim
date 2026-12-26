@@ -452,7 +452,10 @@
 .li #main .lsn .none {
   color: var(--muted);
 }
+/* its touch, 44 high (the lesson's own sheet), goes up over the words of its source: the text's fold under it was in it by 3.5 */
 .li #main .lsn .src a {
+  margin-block: -23px 0;
+  padding-block: 23px 0;
   color: var(--muted);
   text-decoration-color: var(--edge);
   text-underline-offset: 4px;

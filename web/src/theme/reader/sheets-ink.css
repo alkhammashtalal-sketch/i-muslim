@@ -580,7 +580,7 @@
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 4px 22px;
+  gap: 8px 22px;
   padding: 10px 0 12px;
   border-bottom: 1px solid var(--hair);
   border-radius: 0;
@@ -591,11 +591,15 @@
   flex: 1 0 100%;
 }
 :root[data-style='ink']:not([data-ink-home]) dialog.sheet .ms-print > .ms-preview {
-  margin: 4px 0 6px;
+  margin: 0 0 2px;
 }
 :root[data-style='ink']:not([data-ink-home]) dialog.sheet .ms-acts,
 :root[data-style='ink']:not([data-ink-home]) dialog.sheet .ms-offline {
-  gap: 4px 22px;
+  gap: 8px 22px;
+}
+/* right under a print's name, whose letters come past their line */
+:root[data-style='ink']:not([data-ink-home]) dialog.sheet .ms-print > .ms-pick + :is(.ms-acts, .ms-offline) {
+  margin-top: 4px;
 }
 :root[data-style='ink']:not([data-ink-home]) dialog.sheet :is(.ms-row, .ms-opt),
 :root[data-style='ink']:not([data-ink-home]) dialog.sheet .ms-row[aria-pressed='true'],

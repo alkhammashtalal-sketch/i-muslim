@@ -323,8 +323,9 @@
   justify-content: center;
   margin: 4px 0 14px;
 }
+/* (a button's touch is 4 past its line above and under: 8 between two rows of them) */
 .as .mq-stages {
-  gap: 12px 8px;
+  gap: 16px 8px;
   justify-content: center;
   margin: 0 0 14px;
 }
@@ -510,7 +511,7 @@
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 12px;
+  gap: 16px 12px;
   margin-top: 16px;
 }
 html[data-fx-move] .af-card,

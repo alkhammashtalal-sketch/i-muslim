@@ -370,7 +370,7 @@
 .mo-row {
   flex-wrap: wrap;
   justify-content: flex-end;
-  gap: 8px 10px;
+  gap: 10px;
 }
 
 /* ---------- The hadith ---------- */

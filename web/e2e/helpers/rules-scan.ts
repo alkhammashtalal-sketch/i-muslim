@@ -80,6 +80,13 @@ export function scan(o: { at: number; decor: string; top: number; bottom: number
     for (let x = e.parentElement; x; x = x.parentElement) if (/(auto|scroll)/.test(getComputedStyle(x).overflowY) && x.scrollHeight > x.clientHeight + 1) return x
     return null
   }
+  // and what lies under its own window's edge (a page's words under its foot bar) is painted nowhere: only the part in the window counts
+  const inWindow = (r: R | null, w: Element | null): R | null => {
+    const c = w?.getBoundingClientRect()
+    if (!r || !c) return r
+    const u = { left: r.left, right: r.right, top: Math.max(r.top, c.top), bottom: Math.min(r.bottom, c.bottom) }
+    return u.bottom - u.top > 0.5 ? u : null
+  }
   const passing = (a: At, b: At) => {
     const rolls = (p: At, q: At) => !!p.w && !p.w.contains(q.e) && (p.r.bottom <= q.r.top + 1 ? p.w.scrollHeight - p.w.clientHeight - p.w.scrollTop > 1 : p.w.scrollTop > 0)
     return a.w !== b.w && (rolls(a, b) || rolls(b, a))
@@ -98,7 +105,7 @@ export function scan(o: { at: number; decor: string; top: number; bottom: number
   // near: buttons
   const controls = [...document.querySelectorAll(CONTROL)]
     .filter((e) => !e.parentElement?.closest(CONTROL) && !e.closest(o.decor) && shown(e))
-    .map((e) => ({ e, r: inkOf(e), f: fixed(e), w: windowOf(e) }))
+    .map((e) => ({ e, r: inWindow(inkOf(e), windowOf(e)), f: fixed(e), w: windowOf(e) }))
     .filter((x): x is { e: Element; r: R; f: boolean; w: Element | null } => !!x.r && onScreen(x.r))
   for (let i = 0; i < controls.length; i++)
     for (let j = i + 1; j < controls.length; j++) {
@@ -118,7 +125,11 @@ export function scan(o: { at: number; decor: string; top: number; bottom: number
     if (!n.textContent?.trim() || !el || el.closest('svg, script, style, .sr-only, [hidden]') || el.closest(o.decor) || !shown(el)) continue
     const rg = document.createRange()
     rg.selectNodeContents(n)
-    for (const r of rg.getClientRects()) if (r.width >= 1 && r.height >= 1 && onScreen(r)) texts.push({ el, unit: el.closest(UNIT), r, f: fixed(el), w: windowOf(el) })
+    const w = windowOf(el)
+    for (const q of rg.getClientRects()) {
+      const r = q.width >= 1 && q.height >= 1 ? inWindow(q, w) : null
+      if (r && onScreen(r)) texts.push({ el, unit: el.closest(UNIT), r, f: fixed(el), w })
+    }
   }
   const outside = texts.filter((t) => !t.el.closest(CONTROL))
   for (let i = 0; i < outside.length; i++)
@@ -304,7 +315,13 @@ export const measure = (page: Page, lang: string) =>
     const ctl = [...scope.querySelectorAll('a[href], button, [role="button"], [role="switch"], [role="radio"], [role="tab"], summary')]
       .filter((e) => seen(e) && !e.closest('.v2-nav'))
       .filter((e, _, all) => !all.some((o) => o !== e && o.contains(e)))
-      .map((e) => ({ e, r: box(e) }))
+      // (only the part of it in its own window: what is under a page's foot bar is painted nowhere)
+      .map((e) => {
+        const [r, c] = [box(e), windowOf(e)?.getBoundingClientRect()]
+        if (!r || !c) return { e, r }
+        const [top, bottom] = [Math.max(r.top, c.top), Math.min(r.bottom, c.bottom)]
+        return { e, r: bottom - top > 0.5 ? new DOMRect(r.left, top, r.width, bottom - top) : null }
+      })
       .filter((x): x is { e: Element; r: DOMRect } => !!x.r)
     for (let i = 0; i < ctl.length; i++)
       for (let j = i + 1; j < ctl.length; j++) {
