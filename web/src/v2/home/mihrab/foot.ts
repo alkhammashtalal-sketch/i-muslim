@@ -57,7 +57,8 @@ export function whenSize(room: number, name: number, gap: number, when: number):
   return k >= 1 ? 1 : Math.floor(k * 1000) / 1000
 }
 /** The least the prayer's own name is drawn at, of its size, where the foot has no more to give (a Turkish «Öğle», a Malayalam
- *  name: their letters reach far up and down). «When» on a row of its own keeps its proportion to it, down to WHEN_LEAST. */
+ *  name: their letters reach far up and down). «When» on a row of its own keeps its proportion to it down to there: at 0.78 of its own
+ *  a Russian day («Магриб» over «через 2 часа 59 минут») lacked 1.7 points at 390, and its occasion's line went under the table. */
 export const NAME_LEAST = 0.7
 
 /** The air between the medallion's word (its hint, or the compass's) and the occasion's line under it: mihrab.css. */
@@ -74,7 +75,7 @@ export type Reach = { wide: number; up: number; down: number }
 export function whenLaid(room: number, name: number, gap: number, when: number, size: number): { k: number; own: boolean } {
   const own = (room - name - gap) / when < WHEN_LEAST
   const k = whenSize(room, name, gap, when)
-  return { k: own ? Math.min(k, Math.max(WHEN_LEAST, size)) : k, own }
+  return { k: own ? Math.min(k, Math.max(NAME_LEAST, size)) : k, own }
 }
 /** The room a day's next prayer line takes under the band at its most, eight points of air with it: of the five prayers' names at
  *  `size`, each with the longest wait for it, laid as setLine lays this hour's. Pure. */
@@ -135,7 +136,7 @@ function setLine(page: HTMLElement, size = 1): { foot: number; gives: number; lo
     })
     return lines.length ? band.bottom + dayLine(lines, row[0], row[2], size) : foot
   }
-  return { foot, gives: n.bottom - n.top + (under && size > WHEN_LEAST ? w.bottom - w.top : 0), lowest }
+  return { foot, gives: n.bottom - n.top + (under && size > NAME_LEAST ? w.bottom - w.top : 0), lowest }
 }
 
 /** The foot on a day of no occasion, and whether the line of the next one stands under the prayers' table. An occasion's own foot is

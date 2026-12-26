@@ -532,19 +532,21 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
     const name = (wide: number, up = 32, down = 9) => ({ wide, up, down })
     const wait = (wide: number, up = 21, down = 6) => ({ wide, up, down })
     // «when» beside the name where it fits from WHEN_LEAST of its size, and else on a row of its own, there no larger than the
-    // name's own proportion and never under WHEN_LEAST for that
+    // name's own proportion, down to the name's least (at 0.78 a Russian day lacked 1.7 points at 390, on GitHub, 26 December)
     expect(whenLaid(342, 98, 14, 200, NAME_LEAST)).toEqual({ k: 1, own: false })
     expect(whenLaid(342, 98, 14, 235, NAME_LEAST)).toEqual({ k: 0.978, own: false })
     expect(whenLaid(342, 160, 14, 262, 1)).toEqual({ k: 1, own: true })
     expect(whenLaid(342, 160, 14, 262, 0.9)).toEqual({ k: 0.9, own: true })
-    expect(whenLaid(342, 160, 14, 262, NAME_LEAST)).toEqual({ k: WHEN_LEAST, own: true })
+    expect(whenLaid(342, 160, 14, 262, NAME_LEAST)).toEqual({ k: NAME_LEAST, own: true })
+    expect(NAME_LEAST).toBeLessThan(WHEN_LEAST)
     // (one that must be smaller still to be no wider than the row stays so)
-    expect(whenLaid(342, 160, 14, 480, NAME_LEAST)).toEqual({ k: 0.712, own: true })
+    expect(whenLaid(342, 160, 14, 480, 1)).toEqual({ k: 0.712, own: true })
+    expect(whenLaid(342, 160, 14, 500, NAME_LEAST)).toEqual({ k: 0.684, own: true })
     // the room under the band: one row, the taller letters of the two and eight points; two rows, both and sixteen
     expect(dayLine([{ name: name(98), wait: wait(200) }], 342, 14, 1)).toBe(8 + 32 + 9)
     expect(dayLine([{ name: name(98, 20, 2), wait: wait(200) }], 342, 14, 1)).toBe(8 + 21 + 6)
     expect(dayLine([{ name: name(160), wait: wait(262) }], 342, 14, 1)).toBe(16 + 41 + 27)
-    expect(dayLine([{ name: name(160), wait: wait(262) }], 342, 14, NAME_LEAST)).toBeCloseTo(16 + 41 + 27 * WHEN_LEAST, 5)
+    expect(dayLine([{ name: name(160), wait: wait(262) }], 342, 14, NAME_LEAST)).toBeCloseTo(16 + 41 + 27 * NAME_LEAST, 5)
     // and of the day's prayers the one that takes most, wherever it stands among them: the same at every hour
     const day = [[70, 200], [98, 235], [90, 200], [160, 262], [98, 200]].map(([n, w]) => ({ name: name(n), wait: wait(w) }))
     for (let i = 0; i < 5; i++) expect(dayLine([...day.slice(i), ...day.slice(0, i)], 342, 14, 1)).toBe(16 + 41 + 27)
