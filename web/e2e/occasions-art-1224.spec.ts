@@ -868,3 +868,51 @@ test('an Eid’s page in «حبر»: two stars where its name leaves them room, 
     if (process.env.SHOTS) await page.screenshot({ path: `${process.env.SHOTS}/eid-ink-${lang}.png` })
   }
 })
+
+// The phone's largest text (round 51995730940: in English at 200 % the home's own settings button did not come at all, on the build with
+// every premium screen on). The home comes to rest at each hour: no error, its button there, and nothing going to and fro.
+for (const lang of ['ar', 'en', 'ru', 'ta'])
+  test(`the phone's largest text, ${lang}: the home comes to rest at every hour, its settings button there`, async ({ page }) => {
+    test.setTimeout(300_000)
+    await phone(page, [390, 844, 47], 34)
+    const errors: string[] = []
+    page.on('pageerror', (e) => errors.push(`${e.message.slice(0, 300)}`))
+    page.on('console', (m) => m.type() === 'error' && !/ERR_FAILED|Failed to load resource/.test(m.text()) && errors.push(m.text().slice(0, 300)))
+    await page.addInitScript(() => {
+      const apply = () => !!document.documentElement && (document.documentElement.style.setProperty('font-size', '200%', 'important'), true)
+      if (!apply()) new MutationObserver((_, o) => apply() && o.disconnect()).observe(document, { childList: true, subtree: true })
+    })
+    const out: string[] = []
+    for (const at of ['2026-12-15T04:40', '2026-12-15T09:00', '2026-12-15T12:30', '2026-12-15T15:20', '2026-12-15T17:30', '2026-12-15T22:00', '2026-12-26T12:30', '2027-02-04T12:30']) {
+      errors.length = 0
+      await page.clock.setFixedTime(new Date(`${at}:00+03:00`))
+      await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
+      await page.unroute('**/config/hijri.json')
+      await page.route('**/config/hijri.json', (r) => r.fulfill({ json: { offset: 0, occasions: EIDS } }))
+      await page.addInitScript((p) => {
+        localStorage.setItem('muslim.place.v1', JSON.stringify(p))
+        localStorage.setItem('muslim.welcome.v1', '1')
+      }, RIYADH)
+      await page.goto(`/?lang=${lang}`)
+      const button = page.locator('[data-testid=mihrab-settings]')
+      const came = await button.waitFor({ timeout: 15_000 }).then(() => true, () => false)
+      await page.evaluate(() => document.fonts.ready)
+      await page.waitForTimeout(900)
+      // what the page draws again with nobody touching it
+      const moves = came
+        ? await page.evaluate(
+            () =>
+              new Promise<number>((r) => {
+                let n = 0
+                const o = new MutationObserver((l) => (n += l.filter((m) => m.type === 'childList' || (m.target as Element).matches?.('.mh-page, .mh-hero')).length))
+                o.observe(document.querySelector('.mh-page')!, { childList: true, subtree: true, attributes: true, attributeFilter: ['style', 'class', 'data-line'] })
+                setTimeout(() => (o.disconnect(), r(n)), 1000)
+              }),
+          )
+        : -1
+      if (!came || errors.length || moves > 6) out.push(`${at}: ${came ? '' : 'no button; '}${moves} changes at rest; ${[...new Set(errors)].join(' | ')}`)
+      if (process.env.SHOTS && (!came || moves > 6)) await page.screenshot({ path: `${process.env.SHOTS}/largest-${lang}-${at.replace(/\W/g, '-')}.png` })
+    }
+    console.log('LARGEST', lang, JSON.stringify(out))
+    expect(out).toEqual([])
+  })

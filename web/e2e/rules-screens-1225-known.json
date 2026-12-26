@@ -126,6 +126,13 @@
  },
  {
   "kind": "edge: ",
+  "page": "words",
+  "style": "ink",
+  "has": "section.wdi-panel[words-panel]",
+  "why": "The same panel in «حبر»: the word chosen, on the foot of the screen, side to side as every sheet (its board)."
+ },
+ {
+  "kind": "edge: ",
   "page": "qibla",
   "has": "section.qp-sheet[qp-sheet]",
   "why": "The qibla’s sheet on the foot of the screen, side to side as every sheet."

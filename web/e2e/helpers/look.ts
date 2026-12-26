@@ -58,5 +58,6 @@ export async function openSettings(page: Page) {
     }
     await page.waitForTimeout(150)
   }
-  throw new Error('no settings button settled on the page')
+  const there = await buttons.evaluateAll((l) => l.map((e) => `${e.getAttribute('data-testid') ?? 'the bar’s'}${e.checkVisibility() ? '' : ' (hidden)'}`))
+  throw new Error(`no settings button settled on the page (${there.join(', ') || 'none there'}; the page: ${await page.evaluate(() => [...document.querySelectorAll('main, .mh-page, [role=alert], .error')].map((e) => `${e.tagName}.${e.className}`).join(' > ') || document.body.innerText.slice(0, 200))})`)
 }
