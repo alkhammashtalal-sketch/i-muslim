@@ -1,6 +1,5 @@
 import kaabaAnswer from './fixtures/answer-kaaba.json' with { type: 'json' }
 import { expect, test, type Page } from '@playwright/test'
-import kaabaAnswer from './fixtures/answer-kaaba.json' with { type: 'json' }
 import { ORNATE } from '../playwright.config'
 
 // «معلّقات» of the occasions (relay islamic-art-1224.md; web/src/v2/occasions-art/), in a build with VITE_OCC_LANTERNS=on:
