@@ -100,7 +100,7 @@
 .pe[data-light='night'] .mq-segwrap {
   background: none;
 }
-/* held under the header (AdhkarPremium.tsx data-stuck): the night's band, so what scrolls under it does not show */
+/* held under the header (held-switch.ts data-stuck): the night's band, so what scrolls under it does not show */
 .pe[data-light='night'] .mq-segwrap[data-stuck] {
   background: rgba(13, 28, 64, 0.97);
 }

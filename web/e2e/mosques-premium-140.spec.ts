@@ -205,6 +205,19 @@ for (const d of DEVICES)
         expect(await inkAll(page, tag), `${tag}: centred by ink`).toEqual([])
       })
 
+      if (at === 'night')
+        test(`1b the switch held ${tag}: it has the night's band under it, and none before it is held`, async ({ page }) => {
+          await open(page, d, lang, at, 'ok', { saved: 'both' })
+          const wrap = page.locator('.mp-segwrap')
+          await expect(page.getByTestId('mp-row')).toHaveCount(24)
+          await expect(wrap).not.toHaveAttribute('data-stuck', '')
+          await page.locator('.pe').first().evaluate((e) => e.scrollTo({ top: 900 }))
+          await expect(wrap).toHaveAttribute('data-stuck', '')
+          await settle(page)
+          await expect(wrap).toHaveCSS('background-color', 'rgba(13, 28, 64, 0.97)')
+          await shot(page, `list-${tag}-7-held`)
+        })
+
       test(`2 «حولك» ${tag}: the disc, the rings, the letters, the Qibla, a mosque's card`, async ({ page }) => {
         await open(page, d, lang, at, 'ok', { saved: 'both' })
         await page.getByTestId('mp-tab-around').click()

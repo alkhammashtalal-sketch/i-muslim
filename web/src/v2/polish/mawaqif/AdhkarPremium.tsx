@@ -30,6 +30,7 @@ import { DUAS_CATS, DUAS_HOME, groupsOf, MQ_HOME, TIME_PARTS, type DuasCat, type
 import { MQ_PREMIUM_TEXT } from './strings-mawaqif-premium'
 import { markGlowed, openSituation, shouldGlow } from './motion-mawaqif'
 import { MQ_FRAMES, MQ_WHOLE } from './frames'
+import { heldSwitch } from './held-switch'
 import { feel } from '../../daily/adhkar/focus/haptics'
 import dawn from './art/t_dawn.webp'
 import dusk from './art/t_dusk.webp'
@@ -55,27 +56,6 @@ export function AdhkarHome({ choice, onChoice, onOpen }: { choice: HomeChoice; o
   const [now] = useState(() => nowPart())
   const [glow] = useState(shouldGlow)
   useEffect(() => markGlowed(), [])
-  // the switch's band is drawn only while it is held under the header (by night a solid band over the lapis would show
-  // as a seam where nothing passes under it)
-  const wrap = useRef<HTMLDivElement>(null)
-  useEffect(() => {
-    const el = wrap.current
-    const sc = el?.closest('.pe')
-    if (!el || !sc) return
-    let raf = 0
-    const look = () => {
-      raf = 0
-      const stuck = el.getBoundingClientRect().top - sc.getBoundingClientRect().top <= parseFloat(getComputedStyle(el).top) + 1
-      if (stuck !== el.hasAttribute('data-stuck')) el.toggleAttribute('data-stuck', stuck)
-    }
-    const on = () => void (raf ||= requestAnimationFrame(look))
-    look()
-    sc.addEventListener('scroll', on, { passive: true })
-    return () => {
-      sc.removeEventListener('scroll', on)
-      cancelAnimationFrame(raf)
-    }
-  }, [])
   const groups = groupsOf(situations())
   return (
     <PremiumPage title={s.adhkarTitle} testId="adhkar-premium" className="mq-p" whole={MQ_WHOLE} frames={MQ_FRAMES}>
@@ -99,7 +79,7 @@ export function AdhkarHome({ choice, onChoice, onOpen }: { choice: HomeChoice; o
           </button>
         ))}
       </div>
-      <div className="mq-segwrap" ref={wrap}>
+      <div className="mq-segwrap" ref={heldSwitch}>
         <div role="group" aria-label={s.categories} className={`mq-seg${choice === DUAS_HOME ? ' is-second' : ''}`} data-testid="mq-switch">
           <span className="mq-seg-pill" aria-hidden="true" />
           <button type="button" aria-pressed={choice === MQ_HOME} onClick={() => (feel('tap'), onChoice(MQ_HOME))} data-testid="mq-tab-mawaqif">

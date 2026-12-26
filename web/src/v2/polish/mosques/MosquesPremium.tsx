@@ -47,6 +47,7 @@ import jumuaReady from './jumua-ready.json'
 import hero from './art/ms_hero.jpg'
 import heroNight from './art/ms_hero_night.jpg'
 import { MP_FRAMES, MP_WHOLE } from './frames'
+import { heldSwitch } from '../mawaqif/held-switch'
 import { countsApart, countSepOf, dotZero } from '../../../i18n/digits'
 import { adab } from '../../hadith/adab'
 import '../mawaqif/mawaqif-premium.css'
@@ -748,7 +749,7 @@ export default function MosquesPremium() {
         </section>
       ) : (
         <>
-          <div className="mq-segwrap mp-segwrap">
+          <div ref={heldSwitch} className="mq-segwrap mp-segwrap">
             <div role="group" aria-label={s.mosquesTitle} className={`mq-seg${tab === 'around' ? ' is-second' : ''}`} data-testid="mp-switch">
               <span className="mq-seg-pill" aria-hidden="true" />
               <button type="button" aria-pressed={tab === 'list'} onClick={() => (feel('tap'), setTab('list'))} data-testid="mp-tab-list">
