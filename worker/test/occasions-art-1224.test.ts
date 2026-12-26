@@ -525,6 +525,8 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
     for (let i = 0; i < 60; i++) if (mayTurn(t, 'c', !low)) [low, turned] = [!low, turned + 1]
     expect([low, turned]).toEqual([true, TURNS + 4])
     const css = read('web/src/v2/home/mihrab/mihrab.css')
+    // the row the line stands in is no higher than the line at the phone's largest text, in both its places
+    expect(css).toMatch(/\.mh-body-top,\n\.mh-occ-low \{[^}]*font-size: 16px;\n\}/)
     // the hint leaves on an occasion's own day alone, and the air between the two is what the measure counts
     expect(css).toMatch(/\.mh-page\[data-line=''\] \.mh-qlabel\.is-off \{\s*display: none;/)
     expect(css).not.toMatch(/\[data-line\] \.mh-qlabel\.is-off \{/)

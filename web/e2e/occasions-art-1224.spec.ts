@@ -351,14 +351,15 @@ test('390 by 844: the lines under the belt clear of each other, the title in its
       await expect.poll(async () => off(await lines(page)), { message: `${lang} ${when}: the title in the middle`, timeout: 8000 }).toBeLessThanOrEqual(1)
       // and read at rest: the page sets its lines once more when its title's size is known, within a third of a second (run 52008556064:
       // 7 points in English at first and 9 from then on, with either list of faces)
-      let l = await lines(page)
-      for (let [i, same] = [0, 0]; same < 2 && i < 25; i++) {
+      let [l, same] = [await lines(page), 0]
+      for (let i = 0; same < 2 && i < 25; i++) {
         await page.waitForTimeout(200)
         const next = await lines(page)
         same = JSON.stringify(next) === JSON.stringify(l) ? same + 1 : 0
         l = next
       }
       const at = `${lang} ${when} ${JSON.stringify(l)}`
+      expect(same, `at rest: ${at}`).toBe(2)
       const down = [l.medal, l.label, l.band, l.big, ...(l.meaning ? [l.meaning] : []), l.next, l.bar]
       // eight points of ink between every two of them (the council, item 14); the last over the app's bar
       for (let i = 1; i < down.length; i++) {
@@ -501,7 +502,7 @@ test('an occasion’s own day, 390 by 844: its line stands in the place of the m
 // names the next occasion every day, so on a day that only counts to it the hint stands and the line is under it, or under the
 // prayers' table where the phone has no room for both; the next prayer's line over the app's bar on every phone.
 for (const [w, h, top, bottom, langs, both] of [
-  [390, 844, 47, 34, ALL, ['ar', 'en', 'ur', 'id', 'tr', 'fr', 'es', 'bn', 'hi', 'bs', 'de', 'fa', 'it', 'ku', 'ps', 'pt', 'ru', 'th', 'zh']],
+  [390, 844, 47, 34, ALL, ['ar', 'en', 'ur', 'id', 'tr', 'fr', 'es', 'bn', 'hi', 'az', 'bs', 'de', 'fa', 'it', 'ku', 'ps', 'pt', 'ru', 'th', 'zh']],
   [440, 956, 62, 34, ['ar', 'en', 'ur', 'de', 'tr', 'ta'], ['ar', 'en', 'ur', 'de', 'tr', 'ta']],
   [375, 812, 50, 34, ALL, ['ar', 'ur']],
   [360, 740, 0, 0, ['ar', 'en', 'ur', 'de', 'tr', 'ta', 'ml', 'fr'], []],

@@ -535,10 +535,10 @@ function useYourDaySkin(lang: string, def: LookDef): YourDaySkin | null {
 /** Today's pieces, for a section whose skin is today's own (any skin is selectable per section, registry.ts). */
 export type LegacyParts = { hero: ReactNode; next: ReactNode }
 
-/** The languages whose prayers' names have letters of the phone's own face, a Russian word's all of them and the Azerbaijani «ə»: they are
- *  taller for their size than the Times that stood there. At 0.92 (mihrab.css) they are as high as those were, and a day that counts to
+/** The languages whose prayers' names have letters of the phone's own face, a Russian or an Uzbek word's all of them and the Azerbaijani
+ *  «ə»: they are taller for their size than the Times that stood there. At 0.92 (mihrab.css) they are as high as those were, and a day that counts to
  *  an occasion keeps its line under the medallion's hint at 390 (foot.ts staysLow). */
-const SYSTEM_LETTERS = new Set(['ru', 'az'])
+const SYSTEM_LETTERS = new Set(['ru', 'uz', 'az'])
 
 /** `preview`: «صمّم صفحتك»'s live preview and thumbnails (add-on 0072-add256 §2, §4): the same page, drawn beside the
  *  home; it leaves the document's look marks alone, and marks each section (data-bsec, a box with no layout of its own)
@@ -685,10 +685,12 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
   }, [home, ready, def.skins.hero])
 
   const [kaaba, setKaaba] = useState<{ state: KaabaState; text: string } | null>(null)
-  // the hero's foot, shorter where the app's bar would cover what is first under the belt (foot.ts)
-  const [cut, setCut, low] = useFoot(outer, home && !preview && S.hero.startsWith('mihrab-') && S.band === 'band-kaaba', import.meta.env.VITE_OCC_LANTERNS === 'on' && !!occNow, s430, `${occ?.occasion.key ?? ''} ${occ?.days ?? ''} ${unsaid} ${lang} ${kaaba?.state ?? ''} ${line.today ? 1 : 0}`)
+  // the next occasion's line, fitted to its place before the foot measures it there: useFit's effect is the first of the two
+  const lowState = useState(false)
   const occRef = useRef<HTMLSpanElement>(null)
-  useFit(occRef, undefined, [occ?.occasion.key, lang, low])
+  useFit(occRef, undefined, [occ?.occasion.key, lang, lowState[0]])
+  // the hero's foot, shorter where the app's bar would cover what is first under the belt (foot.ts)
+  const [cut, setCut, low] = useFoot(outer, home && !preview && S.hero.startsWith('mihrab-') && S.band === 'band-kaaba', import.meta.env.VITE_OCC_LANTERNS === 'on' && !!occNow, s430, `${occ?.occasion.key ?? ''} ${occ?.days ?? ''} ${unsaid} ${lang} ${kaaba?.state ?? ''} ${line.today?.maghrib.getTime() ?? ''}`, lowState)
   // the occasion's words centred in their pill by their ink (CLAUDE.md §8; ink-frames-rules8.ts)
   const occInk = useInk(true, OCC_INK)
 

@@ -1010,8 +1010,8 @@
   align-items: center;
   gap: 5px;
   min-height: 28px;
-  /* (its last line's dots stay off the edge in large text; at the app's own sizes the least height is more than this) */
-  padding: 0.17em 10px 0.17em 9px;
+  /* (from letters over 15.5px, larger than any of the app's own sizes, its last line's dots are kept off the edge) */
+  padding: min(0.17em, max(0px, 1em - 15.5px)) 10px min(0.17em, max(0px, 1em - 15.5px)) 9px;
   white-space: pre-line;
   /* a grade of two lines or more keeps each of its words whole (a word is broken only where it is wider than the line) */
   overflow-wrap: break-word;

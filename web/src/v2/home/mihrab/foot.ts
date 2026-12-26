@@ -202,10 +202,10 @@ function setLine(page: HTMLElement, size = 1): { foot: number; gives: number; lo
 }
 
 /** The foot on a day of no occasion, and whether the line of the next one stands under the prayers' table. An occasion's own foot is
- *  told by occ-air.ts (`set`). `on`: the mihrab's hero, on the page itself and not in a preview. */
-export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasion: boolean, s: number, key: string): [number, (n: number) => void, boolean] {
+ *  told by occ-air.ts (`set`). `[low, setLow]`: that place, the page's own state, since the line's words are fitted to it before this
+ *  measures them (a long line stands on two rows; measured on one it went to and fro at the usual text size too). `on`: the mihrab's hero, on the page itself and not in a preview. */
+export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasion: boolean, s: number, key: string, [low, setLow]: [boolean, (low: boolean) => void]): [number, (n: number) => void, boolean] {
   const [cut, set] = useState(0)
-  const [low, setLow] = useState(false)
   // whether that was decided before the page's fonts were in: then it is decided anew with them
   const early = useRef(false)
   const turns = useRef<Turns>({ of: '', n: 0 })
