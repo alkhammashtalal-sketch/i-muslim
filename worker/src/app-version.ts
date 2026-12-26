@@ -2,7 +2,7 @@
 // screen is us, not the store alone. One small file, config/app-version.json, for both platforms: `latest`, `minimum`
 // (the mandatory kind, only on Talal's word: null by default), `prompt_from` (a staged rollout reaches everyone before
 // the screen invites them) and the store's page; and «ما الجديد» by version and language.
-//   GET /api/app-version → { ios, android, notes }
+//   GET /api/app-version → { ios, android, notes, share }
 // The request carries nothing about the person: no parameter is read (a query is ignored), no cookie, no header, and
 // nothing is logged or stored; every device gets the same reply and compares its own version with it
 // (web/src/native/update-rules.ts, whose parseReply also checks the file here, so both read one shape).

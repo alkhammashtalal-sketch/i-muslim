@@ -30,10 +30,12 @@ const ROOT = path.resolve(__dirname, '../..')
 const read = (p: string) => fs.readFileSync(path.join(ROOT, p), 'utf8')
 const DAY = 86_400_000
 const LANGS = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'] as const
+// the site's stable link, which every code of the app opens (Talal's rule of 1 November; store-mark.ts qrTarget)
+const GET = 'https://i-muslim-site.alkhammashtalal.workers.dev/get'
 
 describe('§3 the foot of the share images', () => {
   it('the line in the ten languages: «مسلم» · App Store, «·» in every language, never the letter i before the name', () => {
-    expect(storeMark('ar', false)).toEqual({ line: '«مسلم» · App Store', rtl: true, url: 'https://apps.apple.com/app/id6822315551' })
+    expect(storeMark('ar', false)).toEqual({ line: '«مسلم» · App Store', rtl: true, url: GET })
     expect(storeMark('en', false).line).toBe('Muslim · App Store')
     expect(storeMark('ur', false)).toMatchObject({ line: 'مسلم · App Store', rtl: true })
     expect(storeMark('hi', false).line).toBe('मुस्लिम · App Store')
@@ -43,34 +45,37 @@ describe('§3 the foot of the share images', () => {
       expect(m.line.startsWith(APP_NAME_ON_IMAGE[l])).toBe(true)
       expect(m.line).not.toMatch(/i\s*(Muslim|مسلم)|iMuslim/)
       expect(m.rtl).toBe(l === 'ar' || l === 'ur')
-      expect(m.url).toBe(APP_STORE_URL)
+      expect(m.url).toBe(GET)
     }
     // an unknown language: the Arabic line
     expect(storeMark('xx', false).line).toBe('«مسلم» · App Store')
   })
 
-  it('Android: the App Store link until a Play Store link exists, then the Play Store by its name (add-on 0072-add179 §3)', () => {
-    expect(PLAY_STORE_URL).toBeNull()
-    expect(storeLink(true)).toEqual({ url: APP_STORE_URL, store: 'App Store' })
-    expect(storeMark('ar', true).line).toBe('«مسلم» · App Store')
+  it('Android: the Play Store by its name and its listing (add-on 0072-add179 §3; the listing is set since 27 Dec 2026)', () => {
     const play = 'https://play.google.com/store/apps/details?id=com.alkhammashtalal.imuslim'
+    expect(PLAY_STORE_URL).toBe(play)
+    expect(storeLink(true)).toEqual({ url: play, store: 'Play Store' })
+    expect(storeLink(true, null)).toEqual({ url: APP_STORE_URL, store: 'App Store' })
+    expect(storeMark('ar', true).line).toBe('«مسلم» · بلاي ستور')
     expect(storeLink(true, play)).toEqual({ url: play, store: 'Play Store' })
     expect(storeLink(false, play)).toEqual({ url: APP_STORE_URL, store: 'App Store' })
-    expect(storeMark('ar', true, play)).toEqual({ line: '«مسلم» · بلاي ستور', rtl: true, url: play })
+    expect(storeMark('ar', true, play)).toEqual({ line: '«مسلم» · بلاي ستور', rtl: true, url: GET })
     expect(storeMark('en', true, play).line).toBe('Muslim · Play Store')
     expect(storeMark('ur', true, play).line).toBe('مسلم · پلے اسٹور')
   })
 
-  it('the QR code: version 3 (29 modules) for the App Store link, inside the frame with its quiet zone, by day and night', () => {
-    const rows = qrModules(APP_STORE_URL)
-    expect(rows.length).toBe(29)
-    expect(rows.every((r) => r.length === 29)).toBe(true)
-    expect(qrSide(APP_STORE_URL, 5)).toBe(145)
+  it('the QR code: version 4 (33 modules) for the site’s /get, inside the frame with its quiet zone, by day and night', () => {
+    const rows = qrModules(GET)
+    expect(rows.length).toBe(33)
+    expect(rows.every((r) => r.length === 33)).toBe(true)
+    expect(qrSide(GET, 5)).toBe(165)
+    // the longest link the server may give (update-rules.ts: 60 characters) is drawn in the same square
+    expect(qrModules(`https://${'m'.repeat(40)}.example/get`).length).toBe(33)
     // one module, importable by any picture (the closing card of add-on 0072-add30 §1)
     expect(read('web/src/v2/reading/store-qr.ts')).toMatch(/export function drawQr\(ctx: CanvasRenderingContext2D, url: string, s: QrStyle\)/)
     expect(read('web/src/v2/reading/share-image.ts')).not.toMatch(/from 'lean-qr'/)
     // the three finder patterns' dark corners
-    for (const [x, y] of [[0, 0], [28, 0], [0, 28]]) expect(rows[y][x]).toBe(true)
+    for (const [x, y] of [[0, 0], [32, 0], [0, 32]]) expect(rows[y][x]).toBe(true)
     for (const [story, H] of [[true, 1920], [false, 1080]] as const) {
       const b = storeQrBox(H, story)
       // four modules of quiet zone, then the inner rule of the frame (56 px from the edge)

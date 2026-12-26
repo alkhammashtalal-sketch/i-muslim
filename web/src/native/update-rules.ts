@@ -30,7 +30,8 @@ export const NOTE_CHARS = 140
 
 export type Platform = 'ios' | 'android'
 export type PlatformInfo = { latest: string | null; minimum: string | null; prompt_from: string | null; store: string | null }
-export type AppVersionReply = { ios: PlatformInfo; android: PlatformInfo; notes: Record<string, Record<string, string[]>> }
+/** `share`: the app's link in shared texts and codes (share-served.ts), when it is no longer the store's own; null: the app's own choice. */
+export type AppVersionReply = { ios: PlatformInfo; android: PlatformInfo; notes: Record<string, Record<string, string[]>>; share: string | null }
 
 const VERSION = /^(\d{1,4})\.(\d{1,4})\.(\d{1,4})$/
 
@@ -51,6 +52,9 @@ export function compareVersions(a: unknown, b: unknown): number | null {
 
 const isDate = (v: unknown): v is string => typeof v === 'string' && Number.isFinite(Date.parse(v))
 const storeUrl = (v: unknown): string | null => (typeof v === 'string' && /^(https:\/\/|market:\/\/|itms-apps:\/\/)[^\s]+$/.test(v) ? v : null)
+
+/** An https address of at most 60 characters: what a code of the share pictures holds at the size it is drawn (33 modules). */
+const shareUrl = (v: unknown): string | null => (typeof v === 'string' && v.length <= 60 && /^https:\/\/[a-z0-9-]+(\.[a-z0-9-]+)+(\/[A-Za-z0-9/_-]*)?$/.test(v) ? v : null)
 
 function platformInfo(v: unknown): PlatformInfo {
   const o = (v && typeof v === 'object' ? v : {}) as Record<string, unknown>
@@ -80,7 +84,7 @@ export function parseReply(raw: unknown): AppVersionReply | null {
       notes[ver] = langs
     }
   }
-  return { ios: platformInfo(o.ios), android: platformInfo(o.android), notes }
+  return { ios: platformInfo(o.ios), android: platformInfo(o.android), notes, share: shareUrl(o.share) }
 }
 
 /** «ما الجديد» of a version in the reader's language only: no other language's lines in its place (none: no lines). */

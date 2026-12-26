@@ -1,25 +1,30 @@
 // What the iOS/Android app puts in the share sheet (reply 0037 §3.3), the pure part (no Capacitor: tested in
 // worker/test/native-app-0037.test.ts). Inside the app nothing shared points at our server (its workers.dev address
 // carries a personal name): the shared text is the text with its reference, as the caller writes it, then one line
-// naming the app, then the App Store link. No URL is handed to the sheet. The web build keeps its own sharing (the
+// naming the app, then its store's link (or the one the server gives, shareLinkOf). No URL is handed to the sheet. The web build keeps its own sharing (the
 // text and the link to the page), unchanged; the ayah's image is shared as it is (web/src/native/share.ts shareImage).
 import type { Lang } from '../../../shared/api'
 import { withPacks } from '../i18n/pack-core'
 import type { BaseLang } from '../../../shared/langs'
 
-/** The app's page on the App Store (reply 0037 §3.3). Android is paused (reply 0034): when it resumes, its own store
- *  link is decided then; until that, the app shares this one on both. */
+/** The app's page on the App Store (reply 0037 §3.3). */
 export const APP_STORE_URL = 'https://apps.apple.com/app/id6822315551'
 
-/** The Android app's page on the Play Store (add-on 0072-add26 §3): none yet. When the Android app is published there,
- *  its address goes here, and the Android app's share images then carry «بلاي ستور» and this link; iOS never uses it. */
-export const PLAY_STORE_URL: string | null = null
+/** The Android app's page on the Play Store (add-on 0072-add26 §3; Talal, 20 Dec 17:07), with no `hl`, so it opens in the
+ *  device's language. Written before the page is public, since 1.4.0 lives months with no update after it (27 Dec 01:10): whoever has
+ *  1.4.0 for Android from the store has that page. The Android app's share images and texts carry «بلاي ستور»; iOS never does. */
+export const PLAY_STORE_URL: string | null = 'https://play.google.com/store/apps/details?id=com.alkhammashtalal.imuslim'
 
 /** The store a share image points to: the App Store, and in the Android app (isAndroid(), store-mark.ts) the Play Store
  *  once PLAY_STORE_URL exists; until then the App Store on both. `store` names which; the name shown is storeName's. */
 export type StoreLink = { url: string; store: 'App Store' | 'Play Store' }
 export const storeLink = (android: boolean, play: string | null = PLAY_STORE_URL): StoreLink =>
   android && play ? { url: play, store: 'Play Store' } : { url: APP_STORE_URL, store: 'App Store' }
+
+/** The link a shared text ends with: the one the server gives (GET /api/app-version `share`: Talal's own domain, once there is one,
+ *  reaches the apps with no update), else the store's. Never the site's present address in a text people read: it carries a
+ *  personal name (reply 0037 §3.3); a code nobody reads may (store-mark.ts qrTarget). */
+export const shareLinkOf = (android: boolean, served: string | null = null, play: string | null = PLAY_STORE_URL): string => served ?? storeLink(android, play).url
 
 /** Google's store by the name its readers know it (add-on 0072-add179 §3, Talal 17 November 10:42): «بلاي ستور» in
  *  Arabic and «Play Store» in English, and in each language its own established name, in its own script where it is
@@ -68,20 +73,18 @@ export type ShareData = { title?: string; text?: string; url?: string }
 /** What the app shares instead of the web's text and link: the text with its reference, in the interface language. */
 export type AppShare = { text: string; lang: string }
 
-/** The shared text in the app: the text with its reference, the app's line, the App Store link, one per line. */
-export function appShareText(text: string, lang: string): string {
+/** The shared text in the app: the text with its reference, the app's line, the link (shareLinkOf), one per line. */
+export function appShareText(text: string, lang: string, link: string = APP_STORE_URL): string {
   const s = SHARE_STRINGS[lang as Lang] ?? SHARE_STRINGS.ar
-  return [text.trim(), s.fromApp, APP_STORE_URL].filter(Boolean).join('\n')
+  return [text.trim(), s.fromApp, link].filter(Boolean).join('\n')
 }
 
 /** The share sheet's content in the app: the title (the sheet's heading) and that text; never a URL of ours. */
-export const appShareData = (title: string | undefined, app: AppShare): ShareData => ({
+export const appShareData = (title: string | undefined, app: AppShare, link: string = APP_STORE_URL): ShareData => ({
   ...(title ? { title } : {}),
-  text: appShareText(app.text, app.lang),
+  text: appShareText(app.text, app.lang, link),
 })
 
 /** «شارك تطبيق مسلم» (add-on 0072-add179 §2): the invitation in the interface language (HOME_CARDS.shareInvite), then
- *  the store's link, one per line: the App Store, or in the Android app the Play Store once it has one. Never a link to
- *  our server. */
-export const appInviteText = (invite: string, android = false, play: string | null = PLAY_STORE_URL): string =>
-  [invite.trim(), storeLink(android, play).url].filter(Boolean).join('\n')
+ *  the link (shareLinkOf), one per line. */
+export const appInviteText = (invite: string, link: string = APP_STORE_URL): string => [invite.trim(), link].filter(Boolean).join('\n')

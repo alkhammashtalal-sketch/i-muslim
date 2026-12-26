@@ -15,9 +15,11 @@ export const REVIEWED_LANGS: readonly string[] = ['en', 'ur', 'id', 'ms', 'tr', 
 
 /** The languages «معناه» is published in (item A2 of 1.3): the 23 reviewed languages of method 2 (shared/langs.ts
  *  EXPLAIN_LANGS) but Arabic, then the seven of the eight drafts whose rows passed the Opus translation and the Sonnet
- *  crossCheck of decision 169 and were published (1.3.1: am, ha, ml, ps, so, ta, yo; Kurdish has none yet). Written out: this
- *  file is read by the Worker and the app alike, with no import. */
-export const SHARH_LANGS: readonly string[] = ['en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi', 'fa', 'ru', 'zh', 'sw', 'de', 'uz', 'bs', 'tl', 'th', 'vi', 'ja', 'pt', 'it', 'az', 'am', 'ha', 'ml', 'ps', 'so', 'ta', 'yo']
+ *  crossCheck of decision 169 and were published (1.3.1: am, ha, ml, ps, so, ta, yo), and Kurdish, which has none yet: the app
+ *  asks the server only for a language named here (web/src/v2/hadith/sharh-m2.ts), and 1.4.0 lives months with no update, so what is
+ *  published later for Kurdish readers must find its way open. Written out: this file is read by the Worker and the app alike,
+ *  with no import. */
+export const SHARH_LANGS: readonly string[] = ['en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi', 'fa', 'ru', 'zh', 'sw', 'de', 'uz', 'bs', 'tl', 'th', 'vi', 'ja', 'pt', 'it', 'az', 'am', 'ha', 'ml', 'ps', 'so', 'ta', 'yo', 'ku']
 
 const n = (s: string, max: number) => {
   const v = Number(s)

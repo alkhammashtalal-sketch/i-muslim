@@ -7,7 +7,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { ALL_LANGS, langEntry, PACK_LANGS } from '../../shared/langs'
-import { APP_STORE_URL, appInviteText } from '../../web/src/native/share-text'
+import { APP_STORE_URL, appInviteText, PLAY_STORE_URL, shareLinkOf } from '../../web/src/native/share-text'
 import { CARD_IDS, defaultLayout, normalizeLayout, TOOL_CARDS } from '../../web/src/v2/home/yourday/model'
 import { HOME_CARDS } from '../../web/src/v2/home/yourday/strings'
 import { CARDS } from '../../web/src/v2/cards/strings'
@@ -85,13 +85,15 @@ describe('its words, in the 32 languages', () => {
 describe('what it shares', () => {
   it('«شارك تطبيق مسلم»: the invitation, then the App Store link (the Play Store’s on Android once it exists); never our server', () => {
     for (const l of ALL_LANGS) {
-      const t = appInviteText(words(l).shareInvite)
-      expect(t.split('\n'), l).toEqual([words(l).shareInvite, APP_STORE_URL])
-      expect(t, l).not.toMatch(/workers\.dev|i-muslim/)
+      for (const [android, link] of [[false, APP_STORE_URL], [true, PLAY_STORE_URL]] as const) {
+        const t = appInviteText(words(l).shareInvite, shareLinkOf(android))
+        expect(t.split('\n'), l).toEqual([words(l).shareInvite, link])
+        expect(t, l).not.toMatch(/workers\.dev|i-muslim/)
+      }
     }
     const share = read('web/src/native/share.ts')
     const fn = share.slice(share.indexOf('export async function shareApp'))
-    expect(fn).toContain('const text = appInviteText(invite, isNative() && isAndroid())')
+    expect(fn).toContain('const text = appInviteText(invite, shareLinkOf(isNative() && isAndroid(), servedShare()))')
     expect(fn).toContain('await Share.share({ title, text, dialogTitle: title })')
     expect(fn).toContain('await navigator.share({ title, text })')
     expect(fn).not.toMatch(/\burl\b/)
