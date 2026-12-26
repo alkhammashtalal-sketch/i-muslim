@@ -925,10 +925,22 @@
 .gp-st.is-left .gp-st-label {
   right: 42px;
 }
+/* Fajr's stands at an eighth of the sky from its edge, and the sky cuts what leaves it: its name is centred under it in twice
+   that room, and one longer than the room (Japanese on a small phone) ends at the room's edge and goes on inward. The two
+   empty parts at its sides share what is left and vanish when nothing is */
 .gp-st.is-below .gp-st-label {
   top: 42px;
   left: 50%;
+  display: flex;
+  justify-content: flex-end;
+  width: calc((100vw - 104px) * 0.248 - 6px);
+  max-width: 110px;
   transform: translateX(-50%);
+}
+.gp-st.is-below .gp-st-label::before,
+.gp-st.is-below .gp-st-label::after {
+  content: '';
+  flex: 1 1 0;
 }
 .pe[data-light='night'] .gp-st-label {
   color: #fbf0d2;

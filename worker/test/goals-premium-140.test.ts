@@ -335,6 +335,7 @@ describe('the sun path', () => {
     expect(css).toMatch(/\.gp-st\.is-right \.gp-st-label \{\s+left: 42px;/)
     expect(css).toMatch(/\.gp-st\.is-below \.gp-st-label \{\s+top: 42px;/)
     expect(css).toMatch(/\.gp-sky \{[^}]*height: 15\.5rem;/)
+    expect(css).toMatch(/\.gp-st\.is-below \.gp-st-label \{[^}]*justify-content: flex-end;\s+width: calc\(\(100vw - 104px\) \* 0\.248 - 6px\);\s+max-width: 110px;/)
     const H = 248
     const five = prayed.FIVE.map((p) => ({ p, ...M.onPath(p) }))
     // the sky's width on a phone of 320, 360, 375, 390, 412 and 440 points: the phone less 104
@@ -349,10 +350,17 @@ describe('the sun path', () => {
           expect(d - 32, `${phone}: ${a.p} and ${b.p}`).toBeGreaterThanOrEqual(8)
           expect(d - 34.5, `${phone}: ${a.p} and ${b.p}, one of them the next`).toBeGreaterThanOrEqual(8)
         }
-      // the longest short name of a prayer at this size (Bosnian «Ikindija», 4 em) beside each station, clear of the others' circles
+      // each prayer's widest name of the 32 languages, in ems of the bold interface font (measured 26 December 2026: Japanese
+      // «ファジュル» 4.81, Swahili «Adhuhuri» 4.35, Hausa «La'asar» 3.40, Swahili «Magharibi» 4.59, Pashto «ماسخوتن» 3.93),
+      // beside its station: clear of the others' circles, and whole within the sky
       for (const a of at) {
         const below = M.LABEL_SIDE[a.p] === 'below'
-        const l = below ? { x0: a.x - 2 * size, x1: a.x + 2 * size, y0: a.y + 20, y1: a.y + 20 + 2 * half } : { x0: a.x + 20, x1: a.x + 20 + 4 * size, y0: a.y - half, y1: a.y + half }
+        const wide = { fajr: 5, dhuhr: 4.4, asr: 3.5, maghrib: 4.65, isha: 4 }[a.p] * size
+        // (under its station the name ends no farther out than its room, 3 px from the sky's edge: goals-premium.css)
+        const end = below ? Math.min(a.x + wide / 2, a.x + Math.min(w * 0.248 - 6, 110) / 2) : a.x + 20 + wide
+        const l = below ? { x0: end - wide, x1: end, y0: a.y + 20, y1: a.y + 20 + 2 * half } : { x0: a.x + 20, x1: end, y0: a.y - half, y1: a.y + half }
+        expect(w - l.x1, `${phone}: the name of ${a.p} within the sky`).toBeGreaterThanOrEqual(1.5)
+        expect(l.x0, `${phone}: the name of ${a.p} within the sky`).toBeGreaterThanOrEqual(1.5)
         for (const b of at) {
           if (a === b) continue
           const dx = Math.max(l.x0 - b.x, b.x - l.x1, 0)

@@ -215,8 +215,11 @@ async function fits(page: Page) {
     for (const sky of document.querySelectorAll<HTMLElement>('.gp-sky')) {
       const s = sky.getBoundingClientRect()
       for (const l of sky.querySelectorAll<HTMLElement>('.gp-st-label')) {
-        const b = l.getBoundingClientRect()
-        if (b.left < s.left - 0.5 || b.right > s.right + 0.5) wide.push(`label out of the sky «${l.textContent}»`)
+        // (the word itself: Fajr's stands in a box of its own, whose room it may pass)
+        const word = document.createRange()
+        word.selectNodeContents(l)
+        const b = word.getBoundingClientRect()
+        if (b.left < s.left + 1 || b.right > s.right - 1) wide.push(`label out of the sky «${l.textContent}»`)
       }
     }
     return wide.slice(0, 12)
@@ -397,7 +400,8 @@ for (const d of DEVICES)
 
 // 4 widths 320 and 390 in ar, en, ur and the three longest; 5 the largest text
 for (const w of [320, 390])
-  for (const lang of ['ar', 'en', 'ur', ...LONGEST]) {
+  // (and Japanese, whose name for Fajr is the widest under the sun's path)
+  for (const lang of new Set(['ar', 'en', 'ur', ...LONGEST, 'ja'] as const)) {
     const d: Device = { key: `w${w}`, w, h: 800, safe: 47, bottom: 34 }
     test(`4 width ${w} ${lang}: the setting, the daily face and «أهدافي» fit`, async ({ page }) => {
       await open(page, d, lang, 'day', '/today/wird', { plan: true, goals: true }, 'wird-plan-premium')
