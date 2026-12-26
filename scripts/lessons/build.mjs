@@ -192,9 +192,20 @@ function buildCss(file, id) {
    there the lesson keeps the app's base styles under its own rules (seen on im29, add-on 0072-add151) */
 ${root} :where(*:not(svg, svg *)) { all: revert; }
 `
-  // a title's letter that Amiri has not (a Russian one, a Turkish «ğ») in the interface's face, as in styles/tokens.css
-  return head + withFallbacks(scopeBlock(css, root)).replace(/\n{3,}/g, '\n\n').replace(/(--font-text: 'Amiri Arabic', )'IBM Plex Sans Arabic', serif;/, '$1var(--font-ui);')
+  let out = head + withFallbacks(scopeBlock(css, root)).replace(/\n{3,}/g, '\n\n')
+  for (const [was, now] of APP_CSS) {
+    if (!out.includes(was)) throw new Error(`${id}: the page's sheet has no «${was}»`)
+    out = out.replace(was, now)
+  }
+  return out
 }
+// What the app has otherwise than the reviewed page's sheet: a title's letter that Amiri has not (a Russian one, a Turkish «ğ») in the
+// interface's face, as in styles/tokens.css; no button that is a grid (Android 10's web view); eight points between two folds.
+const APP_CSS = [
+  ["--font-text: 'Amiri Arabic', 'IBM Plex Sans Arabic', serif;", "--font-text: 'Amiri Arabic', var(--font-ui);"],
+  ['background: transparent; display: grid; place-items: center; cursor: pointer;', 'background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer;'],
+  ['details.full { margin-top: 4px; }', 'details.full { margin-top: 8px; }'],
+]
 
 // A colour of the «سماء» tokens over transparent, as WebView 74 and Safari 15 read it (they drop color-mix(): web/
 // stylelint-fallback-first.mjs, add-on 0072-add151 §2): each such declaration gets a plain one before it.

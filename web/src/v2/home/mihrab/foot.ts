@@ -16,15 +16,16 @@ export const SHORT = 700
  *  belt (Hero.tsx heroFoot). */
 export const FOOT_MOST = 76
 
-/** How long a phone's keyboard takes to go down, and the window to be whole again; and the least it takes off the window. */
+/** How long a phone's keyboard takes to go down, and the window to be whole again. */
 const KEYBOARD_GOES = 500
-const KEYBOARD_PX = 100
 let [restW, restH] = [0, 0]
 /** The window's height with the keyboard down: while a field is typed in and the keyboard has made the window short, the height it had
- *  before. (A field may keep the focus with the keyboard put away, by Android's Back: the window is then whole, and is read as it is.) */
+ *  before, whatever steps it comes in. (A field may keep the focus with the keyboard put away, by Android's Back: the window is then
+ *  whole, and is read as it is.) And under two fingers that enlarge the page, on the site in Safari: its window's height follows them. */
 export function restHeight(): number {
   const [w, h] = [window.innerWidth, window.innerHeight]
-  if (w === restW && h < restH - KEYBOARD_PX && typing(document.activeElement)) return restH
+  if (restH && (window.visualViewport?.scale ?? 1) > 1.01) return restH
+  if (w === restW && h < restH && typing(document.activeElement)) return restH
   ;[restW, restH] = [w, h]
   return h
 }
@@ -33,18 +34,18 @@ export function restHeight(): number {
  *  place under the finger (Android 17: the hero went from 574 to 511 and back). Run once when the keyboard is down, whether the field
  *  is left or not; and at once for another width (the phone turned). With what ends it. */
 export function notWhileTyping(page: HTMLElement, run: () => void): [again: () => void, end: () => void] {
-  let [held, wait, at] = [false, 0, window.innerHeight]
-  restHeight()
+  let [held, wait, at] = [false, 0, restHeight()]
   const again = () => {
-    held = window.innerHeight < restHeight() && page.contains(document.activeElement)
+    const rest = restHeight()
+    held = window.innerHeight < rest && page.contains(document.activeElement)
     if (held) return
-    at = window.innerHeight
+    at = rest
     run()
   }
   // what was measured in a window that is another height now: the iPhone may say it to the visual viewport alone, and a keyboard still
   // going down when its field is left (or its sheet closed) is measured under
   const other = () => {
-    if (held || window.innerHeight !== at) again()
+    if (held || restHeight() !== at) again()
   }
   const left = () => {
     window.clearTimeout(wait)
