@@ -21,7 +21,23 @@ ID=com.alkhammashtalal.imuslim
 BIN=$APP/web/ios/App/build/DerivedData-sim/Build/Products/Debug-iphonesimulator/App.app
 PLACE='{"lat":24.6877,"lng":46.7219,"timeZone":"Asia/Riyadh","name":"الرياض","source":"city"}'
 mkdir -p "$OUT" "$WORK"; RES=$OUT/result.txt
-sim() { xcrun simctl "$@"; }
+# a command of its own time: ended after that many seconds (macOS has no `timeout`)
+within() { # <seconds> <command…>
+  local s=$1 p w r; shift
+  "$@" < /dev/null & p=$!
+  (sleep "$s"; kill -9 "$p") > /dev/null 2>&1 & w=$!
+  wait "$p" 2> /dev/null; r=$?
+  kill "$w" 2> /dev/null; wait "$w" 2> /dev/null
+  return $r
+}
+# the simulator may stop answering for good (run 51994597025, iOS 27: two hours at one command, and its pictures lost with the machine)
+sim() {
+  local s=120 r
+  case "$1" in boot | bootstatus | create | install) s=1200 ;; esac
+  within $s xcrun simctl "$@"; r=$?
+  [ $r = 137 ] && echo "no answer in $s s: simctl $1" >> "$RES"
+  return $r
+}
 
 build() {
   export VITE_SKY_TEST=1 RELEASE_FLAGS=${RELEASE_FLAGS:-store}

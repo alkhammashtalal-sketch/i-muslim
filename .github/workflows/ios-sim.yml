@@ -87,6 +87,8 @@ jobs:
         if: ${{ inputs.check != 'looks' }}
         run: bash ci/scripts/ios-sim/cloud.sh build
       - name: Check
+        # (under the job's own limit, so what there is of its pictures is uploaded)
+        timeout-minutes: 90
         run: bash ci/scripts/ios-sim/cloud.sh "$CHECK"
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         if: always()
