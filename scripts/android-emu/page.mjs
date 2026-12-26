@@ -483,9 +483,19 @@ async function bars() {
       for (const to of PAGES) (await go(to), await sleep(1600))
       await same('through the pages')
       await go('/')
+      // (twice of four on 26 December, on Android 10, the settings were not open 30 s after the press, with nothing in the log: so each
+      // opening and closing of a sheet is noted, and a press that brought nothing is told with what the page holds, then made again)
+      await js(`(() => { if (window.__dl) return; const t0 = performance.now(), P = HTMLDialogElement.prototype; window.__dl = []; for (const k of ['showModal', 'close']) { const was = P[k]; P[k] = function (...a) { window.__dl.push(Math.round(performance.now() - t0) + ' ' + k + ' ' + this.className); return was.apply(this, a) } } addEventListener('click', (e) => window.__dl.push(Math.round(performance.now() - t0) + ' click ' + (e.target.closest && e.target.closest('button') || e.target).className), true); addEventListener('error', (e) => window.__dl.push('error ' + e.message)); addEventListener('unhandledrejection', (e) => window.__dl.push('refused ' + (e.reason && e.reason.message))) })()`)
       await tap('[data-testid=mihrab-settings]')
       // (open before Back is pressed: on a slow machine Back came first and sent the app away)
-      await until('the settings open', `document.querySelector('dialog[open]')`)
+      await until('the settings open', `document.querySelector('dialog[open]')`).catch(async (e) => {
+        const held = () => js(`JSON.stringify({ at: location.pathname, sheets: [...document.querySelectorAll('dialog')].map((d) => d.className + (d.open ? ' open' : ' shut') + ' ' + d.childElementCount), files: performance.getEntriesByType('resource').map((r) => r.name.split('/').pop()).filter((n) => /Sheet|Settings/i.test(n)).slice(0, 6), buttons: document.querySelectorAll('[data-testid=mihrab-settings]').length, noted: window.__dl })`)
+        say(`      after the press: ${await held()}`)
+        await tap('[data-testid=mihrab-settings]')
+        await until('open', `document.querySelector('dialog[open]')`, 10_000).then(() => say('      pressed again: open'), () => say('      pressed again: still shut'))
+        say(`      and then: ${await held()}`)
+        throw e
+      })
       await sleep(1500)
       await same('the settings over the home')
       await back()
