@@ -14,6 +14,7 @@ import { isNative } from './native/platform'
 import { watchKeyboardViewport } from './components/keyboard-viewport'
 import { PageStands } from './components/PageStands'
 import { initialLang, initialWorld } from './settings'
+import { langDir } from '../../shared/langs'
 import { activateWorld } from './anylang/overlay'
 import { loadReadyUi, readyUi } from './anylang/ready-ui'
 import './styles/amiri-text.css'
@@ -42,6 +43,10 @@ else
 // The status area keeps the page's own paper or sky while the keyboard is up (CLAUDE.md §8 «حتى لا يتكرر» 4;
 // components/keyboard-viewport.ts): the column follows the visual viewport, the document is never lifted under the clock.
 watchKeyboardViewport()
+
+// The interface's faces asked for as the app begins, not once its first words are laid out: in by the first drawing, no line
+// changes its height under the reader («مواقيت الصلاة» on a first visit stood a line lower until they came). Nothing waits for them.
+for (const w of [400, 500, 600]) void document.fonts?.load(`${w} 16px 'IBM Plex Sans Arabic'`, langDir(initialLang()) === 'rtl' ? 'ا a' : 'a').catch(() => undefined)
 
 const start = () =>
   createRoot(document.getElementById('root')!).render(

@@ -187,7 +187,7 @@ for (const s of SCENES) {
       ...(await measure(page, `${scene} goals`, [
         ['goal-tick', page.locator('.dt-goal-tick'), 'both'],
         ['goal-remind', page.locator('.dt-goal-remind'), 'both'],
-        ['goal-wide', page.locator('.dt-btn-wide'), 'y'],
+        ['goal-wide', page.locator('.dt-btn-wide'), 'both'],
         ['goal-text', page.locator('.dt-textbtn'), 'y'],
       ])),
     )

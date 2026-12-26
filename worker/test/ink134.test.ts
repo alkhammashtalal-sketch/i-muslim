@@ -60,7 +60,8 @@ describe('ink134: what is watched', () => {
       '.gr-remove': 'both',
       '.dt-goal-tick': 'both',
       '.dt-goal-remind': 'both', // «أضف تذكيرًا» under each goal (add286 §5), in place of the bell
-      '.dt-btn-wide': 'y',
+      '.dt-btn-wide': 'both', // as DAILY_INK's '.dt-btn' on the same page (the next test)
+      '.dt-form .dt-btn': 'both',
       '.dt-textbtn': 'y',
     })
     const spec = read('web/e2e/qa134-ink.spec.ts')
@@ -70,6 +71,32 @@ describe('ink134: what is watched', () => {
     expect(read('web/src/native/AdhanSettings.tsx')).toMatch(/className="text-link" disabled=\{trying\} data-testid="adhan-try"/)
     expect(read('web/src/native/AdhanCheck.tsx')).toMatch(/className="text-link" disabled=\{busy\} data-testid="adhan-check-again"/)
     expect(read('web/src/v2/daily/GoalReminderSheet.tsx')).toMatch(/className=\{`dt-goal-remind/)
+  })
+
+  it('a frame two lists hold is centred the same way by both: one control never stands in two places', () => {
+    // «أضف هدفًا» on the goals page: both ways by the day's screens (DAILY_INK '.dt-btn') and up and down alone by the page's own
+    // list ('.dt-btn-wide'): its words stood in one place or 1.5 px beside it, whichever watch ran last (26 December, seen by
+    // e2e/art-kit-1224.spec.ts, two openings of one page)
+    const lists = files('web/src').flatMap((p) => {
+      const s = read(p)
+      return /InkAxes|_FRAMES|_INK/.test(s) ? [...s.matchAll(/'([^'\n]+)': '(both|y)'/g)].map((m) => ({ p, sel: m[1], axes: m[2] })) : []
+    })
+    expect(lists.length).toBeGreaterThan(100)
+    // two pages' own lists, for a part the settings' list names too: that list is watched on the settings and the goals alone
+    const APART = ['.rp-pick .sound-pick', '.ak .how-found-link']
+    const general = files('web/src').filter((p) => /import \{ useInk \} from '[./v2]*\/use-ink'/.test(read(p)) && /useInk\((?:true|false)?\)/.test(read(p)))
+    expect(general.sort()).toEqual(['web/src/components/Sheets.tsx', 'web/src/v2/daily/Goals.tsx'])
+    // the classes of a selector's own element (its last part), as the page's markup writes them
+    const own = lists.filter((l) => !APART.includes(l.sel)).map((l) => ({ ...l, classes: [...l.sel.trim().split(/[\s>]+/).pop()!.replace(/:not\([^)]*\)|\[[^\]]*\]/g, '').matchAll(/\.([\w-]+)/g)].map((m) => m[1]) })).filter((l) => l.classes.length)
+    const clash = new Set<string>()
+    for (const p of files('web/src').filter((x) => x.endsWith('.tsx')))
+      for (const m of read(p).matchAll(/className=(?:"([^"]*)"|\{`([^`]*)`)/g)) {
+        const has = new Set((m[1] ?? m[2].replace(/\$\{[^}]*\}/g, ' ')).split(/\s+/))
+        const held = own.filter((l) => l.classes.every((c) => has.has(c)))
+        const [both, y] = [held.filter((l) => l.axes === 'both'), held.filter((l) => l.axes === 'y')]
+        if (both.length && y.length) clash.add(`${[...has].join('.')} (${p}): both ways by ${both.map((l) => l.sel)}, up and down by ${y.map((l) => l.sel)}`)
+      }
+    expect([...clash]).toEqual([])
   })
 
   it('the settings sheet and «أهدافي» (with its reminder sheet inside its page) watch their frames', () => {
