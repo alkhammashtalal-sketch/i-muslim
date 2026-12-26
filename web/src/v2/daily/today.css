@@ -1247,6 +1247,9 @@
   white-space: pre-line;
   /* a grade of two lines or more keeps each of its words whole (a word is broken only where it is wider than the line) */
   overflow-wrap: break-word;
+  /* and its last line's dots stay off the edge in large text; at the app's own sizes the least height is more than this */
+  padding-top: 0.17em;
+  padding-bottom: 0.17em;
 }
 .dt-sources {
   list-style: none;

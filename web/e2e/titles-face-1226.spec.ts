@@ -1,11 +1,15 @@
 // The titles' face (the coordinator, 26 December 2026 22:30, 6): Amiri for Arabic letters, and for a letter it has not the interface's own
 // face, where a Russian title and a Turkish «ğ» were drawn in a Times. Arabic and English are to the pixel as they were: each page is
-// taken twice as it is, then with the old face put back over it, and the pictures are the same.
+// taken twice as it is, then with the old face put back over it, and the pictures are the same. The letters alone are in them, every one
+// in its place: Chrome draws a sky, or a frame's curve, a shade otherwise each time a style changes (run 51997773915: 1 to 30 of 255 in one
+// tile of the sky, in no letter).
 import { expect, test, type Page } from '@playwright/test'
 import { workerRoutes } from './helpers/worker-data'
 
 const WAS = `:root { --font-text: 'Amiri Arabic', 'IBM Plex Sans Arabic', serif !important }
 .mh-page { --mh-amiri: 'Amiri Arabic', 'Amiri', 'IBM Plex Sans Arabic', serif !important }`
+const LETTERS = `*, *::before, *::after { background: none !important; border-color: transparent !important; box-shadow: none !important; text-shadow: none !important; -webkit-text-fill-color: #111 !important }
+html { background: #fff !important } img, svg, canvas, video { visibility: hidden !important } svg text { visibility: visible !important; fill: #111 !important; stroke: none !important }`
 const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city', country: 'SA' }
 
 async function open(page: Page, path: string, lang: string) {
@@ -32,7 +36,13 @@ for (const lang of ['ar', 'en'])
     const out: string[] = []
     for (const path of PAGES) {
       await open(page, path, lang)
+      await page.addStyleTag({ content: LETTERS })
+      await page.waitForTimeout(400)
       const [a, b] = [await page.screenshot(), await page.screenshot()]
+      // (there are letters in it, and one of them changed is seen)
+      const was = await page.locator('body').evaluate((e) => ((e as HTMLElement).style.letterSpacing = '0.02px'))
+      if ((await page.screenshot()).equals(b)) out.push(`${path}: blind to ${was}`)
+      await page.locator('body').evaluate((e) => (e as HTMLElement).style.removeProperty('letter-spacing'))
       if (!a.equals(b)) out.push(`${path}: not at rest`)
       const st = await page.addStyleTag({ content: WAS })
       await page.waitForTimeout(400)
@@ -91,6 +101,14 @@ test('the grade’s words are whole on a phone 320 wide, in the largest text too
       return out
     })
     expect(broken, size).toEqual([])
+    // its last line stands off the edge, by its line's box, and the badge is as high as it was at the app's own size
+    const [high, foot] = await page.locator('.dt-grade').first().evaluate((g) => {
+      const r = document.createRange()
+      r.selectNodeContents(g)
+      return [g.getBoundingClientRect().height, g.getBoundingClientRect().bottom - r.getBoundingClientRect().bottom]
+    })
+    expect(foot, `${size}: under the last line`).toBeGreaterThanOrEqual(size === '100%' ? 2 : 4)
+    if (size === '100%') expect(high).toBeCloseTo(28, 1)
     if (process.env.SHOTS) await page.locator('.dt-grade').first().screenshot({ path: `${process.env.SHOTS}/grade-320-${size.replace('%', '')}.png` })
   }
 })
