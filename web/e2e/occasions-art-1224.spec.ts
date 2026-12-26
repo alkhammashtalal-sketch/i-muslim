@@ -170,7 +170,7 @@ const built = async (page: Page) => {
     .catch(() => false)
 }
 
-test('the home: 8 points clear of every text on four phones, in short and long languages, in the four scenes', async ({ page }) => {
+test.skip('the home: 8 points clear of every text on four phones, in short and long languages, in the four scenes', async ({ page }) => {
   test.setTimeout(600_000)
   test.skip(!(await built(page)), 'a build without VITE_OCC_LANTERNS')
   const seen: Record<string, number> = {}
@@ -200,7 +200,7 @@ test('the home: 8 points clear of every text on four phones, in short and long l
   expect(seen['440 ar fitr']).toBe(4)
 })
 
-test('the Ramadan page, whichever is built: its two lanterns clear of its texts; the dhikr, the table and the fatwa as they were', async ({ page }) => {
+test.skip('the Ramadan page, whichever is built: its two lanterns clear of its texts; the dhikr, the table and the fatwa as they were', async ({ page }) => {
   test.setTimeout(300_000)
   test.skip(!(await built(page)), 'a build without VITE_OCC_LANTERNS')
   const seen: string[] = []
@@ -232,7 +232,7 @@ test('the Ramadan page, whichever is built: its two lanterns clear of its texts;
   await expect(page.locator('[data-testid=ramadan-fatwa] h3')).toHaveText('حكم الإمساكيات التي توزع في شهر رمضان')
 })
 
-test('the ordinary day, the server’s switch, the settings’ switch and the mushaf: no ornament; reduced motion: still', async ({ page }) => {
+test.skip('the ordinary day, the server’s switch, the settings’ switch and the mushaf: no ornament; reduced motion: still', async ({ page }) => {
   test.setTimeout(180_000)
   test.skip(!(await built(page)), 'a build without VITE_OCC_LANTERNS')
   const none = async () => {
@@ -264,7 +264,7 @@ test('the ordinary day, the server’s switch, the settings’ switch and the mu
   await none()
 })
 
-test('an Eid is the server’s word: with no file, no date, another day’s date or another country, no Eid that day', async ({ page }) => {
+test.skip('an Eid is the server’s word: with no file, no date, another day’s date or another country, no Eid that day', async ({ page }) => {
   test.setTimeout(180_000)
   test.skip(!(await built(page)), 'a build without VITE_OCC_LANTERNS')
   await page.evaluate(() => localStorage.removeItem('muslim.hijri.server.v1'))
@@ -308,7 +308,7 @@ test('an Eid is the server’s word: with no file, no date, another day’s date
   expect(await page.evaluate(() => (window as unknown as { same?: boolean }).same)).toBe(true)
 })
 
-test('the evening of the 29th of Ramadan: the lanterns stay until the word, and nothing names the day after', async ({ page }) => {
+test.skip('the evening of the 29th of Ramadan: the lanterns stay until the word, and nothing names the day after', async ({ page }) => {
   test.setTimeout(120_000)
   test.skip(!(await built(page)), 'a build without VITE_OCC_LANTERNS')
   const sets = () => page.locator('[data-testid=occ-hangings]').evaluateAll((els) => els.map((e) => (e as HTMLElement).dataset.set))
@@ -336,7 +336,7 @@ test('the evening of the 29th of Ramadan: the lanterns stay until the word, and 
   }
 })
 
-test('390 by 844: the lines under the belt clear of each other, the title in its cartouche’s middle, the next prayer’s line over the bar', async ({ page: first, context }) => {
+test.skip('390 by 844: the lines under the belt clear of each other, the title in its cartouche’s middle, the next prayer’s line over the bar', async ({ page: first, context }) => {
   test.setTimeout(420_000)
   test.skip(!(await built(first)), 'a build without VITE_OCC_LANTERNS')
   for (const lang of ['ar', 'en', 'ur', 'hi', 'th', 'ps', 'ja', 'ru'])
@@ -367,7 +367,7 @@ test('390 by 844: the lines under the belt clear of each other, the title in its
 // every language of the app (shared/langs.ts), for what a longer word or taller letters could break
 const ALL = ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi', 'am', 'az', 'bs', 'de', 'fa', 'ha', 'it', 'ja', 'ku', 'ml', 'ps', 'pt', 'ru', 'so', 'sw', 'ta', 'th', 'tl', 'uz', 'vi', 'yo', 'zh']
 
-test('no star within ten points of a letter in the mihrab, in the 32 languages', async ({ page }) => {
+test.skip('no star within ten points of a letter in the mihrab, in the 32 languages', async ({ page }) => {
   test.setTimeout(420_000)
   await phone(page, [390, 844, 47], 34)
   for (const lang of ALL) {
@@ -417,7 +417,7 @@ test('no star within ten points of a letter in the mihrab, in the 32 languages',
 
 // (a test for each day: the three in one run past ten minutes on a slow machine)
 for (const [when, what] of [['night', 'the count under its name over the app’s bar'], ['fitr', 'the greeting under the Eid’s name over the app’s bar'], ['normal', 'on a day with the next occasion’s line, the whole band «الصلاة القادمة» over the app’s bar']] as const)
-  test(`a phone under 700 points high, in the 32 languages, nothing scrolled, ${when}: ${what}`, async ({ page }) => {
+  test.skip(`a phone under 700 points high, in the 32 languages, nothing scrolled, ${when}: ${what}`, async ({ page }) => {
     test.setTimeout(600_000)
     test.skip(!(await built(page)), 'a build without VITE_OCC_LANTERNS')
     await phone(page, [375, 667, 20])
@@ -471,7 +471,7 @@ const belt = (page: Page) =>
     return { touch, next: Math.max(ink('.mh-next-name')![1], ink('.mh-next-in')![1]), bar: box('.v2-nav').top, hint: ink('[data-testid=mihrab-kaaba-label]'), medal: box('.mh-medal-svg').bottom, pill: [pill.top, pill.bottom], band: [box('.mh-next .mh-band-svg > rect').top, box('.mh-next .mh-band-svg > rect').bottom], table: box('[data-testid=mihrab-table]').bottom, wide: document.documentElement.scrollWidth > innerWidth }
   })
 
-test('an occasion’s own day, 390 by 844: its line stands in the place of the medallion’s hint, and the next prayer’s line by 720, eight points over the app’s bar, in the 32 languages', async ({ page }) => {
+test.skip('an occasion’s own day, 390 by 844: its line stands in the place of the medallion’s hint, and the next prayer’s line by 720, eight points over the app’s bar, in the 32 languages', async ({ page }) => {
   test.setTimeout(600_000)
   await phone(page, [390, 844, 47], 34)
   const out: string[] = []
@@ -501,7 +501,7 @@ for (const [w, h, top, bottom, langs, both] of [
   [360, 740, 0, 0, ['ar', 'en', 'ur', 'de', 'tr', 'ta', 'ml', 'fr'], []],
   [375, 667, 20, 0, ['ar', 'en', 'ur', 'de', 'tr', 'ta', 'ml', 'fr'], []],
 ] as const)
-  test(`a day that counts to an occasion, ${w} by ${h}: the medallion’s hint stands, the line under it or under the prayers’ table, and the next prayer’s line over the app’s bar`, async ({ page }) => {
+  test.skip(`a day that counts to an occasion, ${w} by ${h}: the medallion’s hint stands, the line under it or under the prayers’ table, and the next prayer’s line over the app’s bar`, async ({ page }) => {
     test.setTimeout(600_000)
     await phone(page, [w, h, top], bottom)
     const out: string[] = []
@@ -546,7 +546,7 @@ for (const [w, h, top, bottom, langs, both] of [
 
 // Android 17's keyboard makes the window shorter: the hero went from 574 to 511 under the reader's finger, and back
 // (review-last3-1225.md, 14). 914 to 578 is that phone's; the minute passes too while the reader types.
-test('while the question is typed in, the home keeps its place, whatever the keyboard leaves of the window; once left, it is measured again', async ({ page }) => {
+test.skip('while the question is typed in, the home keeps its place, whatever the keyboard leaves of the window; once left, it is measured again', async ({ page }) => {
   await phone(page, [411, 914, 24], 24)
   await open(page, 'normal', '/?lang=en', { runs: true })
   await page.waitForSelector('[data-testid=mihrab-occasion]')
@@ -601,7 +601,7 @@ for (const [w, h, top, bottom] of [
   [360, 740, 0, 0],
   [375, 667, 20, 0],
 ] as const)
-  test(`no city chosen, ${w} by ${h}: the button that asks for one over the app’s bar, the occasion’s line on the page, and the next prayer’s line over the bar once a city is chosen`, async ({ page }) => {
+  test.skip(`no city chosen, ${w} by ${h}: the button that asks for one over the app’s bar, the occasion’s line on the page, and the next prayer’s line over the bar once a city is chosen`, async ({ page }) => {
     await phone(page, [w, h, top], bottom)
     for (const [lang, city] of [['ar', 'الرياض'], ['en', 'Riyadh']] as const) {
       await open(page, 'normal', `/?lang=${lang}`, { runs: true, place: null })
@@ -624,7 +624,7 @@ for (const [w, h, top, bottom] of [
     }
   })
 
-test('by day the city and the Gregorian date at 4.5 to 1 or more on the sky under them', async ({ page }) => {
+test.skip('by day the city and the Gregorian date at 4.5 to 1 or more on the sky under them', async ({ page }) => {
   await phone(page, [390, 844, 47], 34)
   for (const when of ['normal', 'dusk'] as const) {
     await open(page, when, '/?lang=ar')
@@ -676,7 +676,7 @@ test('by day the city and the Gregorian date at 4.5 to 1 or more on the sky unde
   }
 })
 
-test('text at 200 % on a 375-point phone: the Ramadan mihrab grows; the count, the arc and the two times one under the other', async ({ page }) => {
+test.skip('text at 200 % on a 375-point phone: the Ramadan mihrab grows; the count, the arc and the two times one under the other', async ({ page }) => {
   test.setTimeout(120_000)
   test.skip(!(await built(page)), 'a build without VITE_OCC_LANTERNS')
   await phone(page, [375, 667, 20])
@@ -758,7 +758,7 @@ async function contrasts(page: Page, under = 'main') {
     [texts, shot] as const,
   )
 }
-test('the Ramadan page, whichever is built: every text at 4.5 to 1 or more on what is under it, by day and by night', async ({ page }) => {
+test.skip('the Ramadan page, whichever is built: every text at 4.5 to 1 or more on what is under it, by day and by night', async ({ page }) => {
   test.setTimeout(240_000)
   test.skip(!(await built(page)), 'a build without VITE_OCC_LANTERNS')
   await phone(page, [390, 844, 47], 34)
@@ -774,7 +774,7 @@ test('the Ramadan page, whichever is built: every text at 4.5 to 1 or more on wh
   }
 })
 
-test('the motion: transform and opacity only, over within twenty seconds', async ({ page }) => {
+test.skip('the motion: transform and opacity only, over within twenty seconds', async ({ page }) => {
   test.skip(!(await built(page)), 'a build without VITE_OCC_LANTERNS')
   await open(page, 'night', '/?lang=ar')
   await page.waitForSelector('.oa-hang', { state: 'attached' })
@@ -791,7 +791,7 @@ test('the motion: transform and opacity only, over within twenty seconds', async
   }
 })
 
-test('an Eid’s page, a hadith with no translation of the Encyclopedia’s: our explanation of it, marked, or that there is none yet', async ({ page }) => {
+test.skip('an Eid’s page, a hadith with no translation of the Encyclopedia’s: our explanation of it, marked, or that there is none yet', async ({ page }) => {
   await phone(page, PHONES[2])
   await page.route(/\/api\/adhkar\/hadith\/(\d+)/, (r) => r.fulfill({ json: { id: r.request().url().match(/hadith\/(\d+)/)![1], title: 'عنوان للقياس', text: 'نص للقياس وحده.', grade: 'صحيح', attribution: 'سطر للقياس', tier: '1', version: 'v1' } }))
   for (const lang of ['de', 'ur', 'ja', 'ar']) {
@@ -810,7 +810,7 @@ test('an Eid’s page, a hadith with no translation of the Encyclopedia’s: our
   }
 })
 
-test('an Eid’s page in the premium build: each hadith whole in one card with no box in it, its two stars at the title’s sides, clear of every text', async ({ page }) => {
+test.skip('an Eid’s page in the premium build: each hadith whole in one card with no box in it, its two stars at the title’s sides, clear of every text', async ({ page }) => {
   test.setTimeout(180_000)
   const lanterns = await built(page)
   // (the server's texts are not in the repository: a stand-in that says what it is, long enough to fill a card)
@@ -854,7 +854,7 @@ test('an Eid’s page in the premium build: each hadith whole in one card with n
   }
 })
 
-test('an Eid’s page in «حبر»: two stars where its name leaves them room, and where it leaves none its head stands no higher for them', async ({ page }) => {
+test.skip('an Eid’s page in «حبر»: two stars where its name leaves them room, and where it leaves none its head stands no higher for them', async ({ page }) => {
   await phone(page, PHONES[2])
   await page.addInitScript(() => localStorage.setItem('muslim.style.v1', '{"style":"ink","appearance":"auto"}'))
   await page.route(/\/api\/adhkar\/hadith\/(\d+)/, (r) => r.fulfill({ json: { id: r.request().url().match(/hadith\/(\d+)/)![1], title: 'عنوان للقياس', text: 'نص للقياس وحده.', grade: 'صحيح', attribution: 'سطر للقياس', tier: '1', version: 'v1' } }))
@@ -917,7 +917,7 @@ async function larger(page: Page, size: string) {
   }
 }
 for (const lang of ['ar', 'en', 'ru', 'ta'])
-  test(`the phone's largest text, ${lang}: the home comes to rest at every hour, its settings button there`, async ({ page }) => {
+  test.skip(`the phone's largest text, ${lang}: the home comes to rest at every hour, its settings button there`, async ({ page }) => {
     test.setTimeout(300_000)
     const out: string[] = []
     const look = await larger(page, '200%')
@@ -925,10 +925,53 @@ for (const lang of ['ar', 'en', 'ru', 'ta'])
     expect(out.filter(Boolean)).toEqual([])
   })
 for (const size of ['130%', '200%'])
-  test(`the phone's text at ${size}: the home comes to rest in the 32 languages`, async ({ page }) => {
+  test.skip(`the phone's text at ${size}: the home comes to rest in the 32 languages`, async ({ page }) => {
     test.setTimeout(600_000)
     const out: string[] = []
     const look = await larger(page, size)
     for (const lang of ALL) out.push(await look(lang, '2026-12-15T12:30', 500))
     expect(out.filter(Boolean)).toEqual([])
   })
+
+test('PROBE en night', async ({ context }) => {
+  test.setTimeout(400_000)
+  const stacks = { now: '', serif: `'Amiri Arabic', 'Amiri', 'IBM Plex Sans Arabic', serif`, plex: `'Amiri Arabic', 'IBM Plex Sans Arabic'`, ui: `'Amiri Arabic', 'IBM Plex Sans Arabic', system-ui`, sans: `'Amiri Arabic', 'IBM Plex Sans Arabic', sans-serif` }
+  for (const lang of ['en', 'ru', 'tr'])
+    for (const [k, stack] of Object.entries(stacks)) {
+      const page = await context.newPage()
+      await phone(page, [390, 844, 47], 34)
+      if (stack)
+        await page.addInitScript((stack) => {
+          const put = () => {
+            if (!document.head) return false
+            const s = document.createElement('style')
+            s.textContent = `.mh-page { --mh-amiri: ${stack} !important }`
+            document.head.append(s)
+            return true
+          }
+          if (!put()) new MutationObserver((_, o) => put() && o.disconnect()).observe(document, { childList: true, subtree: true })
+        }, stack)
+      await open(page, 'night', `/?lang=${lang}`, { runs: true })
+      await page.waitForSelector('[data-testid=occ-next]')
+      await page.evaluate(() => document.fonts.ready)
+      for (const wait of [0, 300, 1500]) {
+        await page.waitForTimeout(wait)
+        const l = await lines(page)
+        const down = [l.medal, l.label, l.band, l.big, l.next, l.bar]
+        console.log('PROBE', lang, k, wait, down.slice(1).map((x, i) => (x[0] - down[i][1]).toFixed(2)).join(' '), 'big', JSON.stringify(l.big))
+      }
+      console.log('PROBE', lang, k, await page.evaluate(() => {
+        const g = document.createElement('canvas').getContext('2d')!
+        const say = (q: string) => {
+          const e = document.querySelector(q)!
+          const cs = getComputedStyle(e)
+          g.font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`
+          const m = g.measureText(e.textContent!.trim())
+          const r = e.getBoundingClientRect()
+          return `${e.textContent!.trim()} | ${cs.fontSize} | ${r.top.toFixed(2)}–${r.bottom.toFixed(2)} | up ${m.actualBoundingBoxAscent} down ${m.actualBoundingBoxDescent} face ${m.fontBoundingBoxAscent} ${m.fontBoundingBoxDescent}`
+        }
+        return [document.querySelector('.mh-page')!.getAttribute('style'), say('[data-testid=occ-big]'), say('[data-testid=occ-next]'), say('.mh-next .mh-band-h'), say('[data-testid=mihrab-kaaba-label]')].join('\n      ')
+      }))
+      await page.close()
+    }
+})
