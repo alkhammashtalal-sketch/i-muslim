@@ -85,9 +85,9 @@ describe('the words of the lists and titles, whole in the 32 languages (the scan
   })
 })
 
-describe('the foot of the library and of «عن التطبيق», and the space over a row of buttons', () => {
-  it('both reach the phone’s bottom edge, their room under the floating bar grown by the home indicator’s; a sura being read does not', () => {
-    expect(rule(read('styles/v2-shell.css'), '.has-v2-nav .scroll.reader:not(.is-reading), .has-v2-nav main.page')).toBe(
+describe('the foot of the library, of the tools’ pages and of «عن التطبيق», and the space over a row of buttons', () => {
+  it('they reach the phone’s bottom edge, their room under the floating bar grown by the home indicator’s; a sura being read does not', () => {
+    expect(rule(read('styles/v2-shell.css'), '.has-v2-nav .scroll.reader:not(.is-reading), .has-v2-nav .tool.scroll, .has-v2-nav main.page')).toBe(
       'margin-bottom: calc(-1 * env(safe-area-inset-bottom)); padding-bottom: calc(var(--v2-nav-h, 60px) + 44px + env(safe-area-inset-bottom));',
     )
   })
