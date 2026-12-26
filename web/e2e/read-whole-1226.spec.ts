@@ -24,7 +24,8 @@ const flat = (s: string) => s.replace(/\s+/g, ' ').trim()
 for (const [path, sel] of [
   ['/hadith/4709', '.hd-text'],
   ['/hadith/65000', '.hd-text'],
-  ['/today/newmuslim', '[data-testid=nm-ayah], .nm-ayah, .ma'],
+  // (an ayah stands in a step, not on the list of the steps)
+  ['/today/newmuslim/wudu', '.nm-ayah'],
 ] as const)
   test(`${path}: a screen reader hears the whole text, letter for letter`, async ({ page }) => {
     await workerRoutes(page, undefined, { samples: true })
