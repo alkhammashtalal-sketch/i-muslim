@@ -637,15 +637,17 @@
   color: #795d24;
 }
 .ak .v2-chips {
-  flex-wrap: nowrap;
-  gap: 5px;
+  /* the four equal on one row where their words fit, 8 px apart; on a narrow phone or in a long language on two rows, each
+     whole, the second row's gold tag clear of the first */
+  flex-wrap: wrap;
+  gap: 20px 8px;
   padding-top: 12px;
 }
 .ak .v2-chip {
   position: relative;
   flex: 1 1 0;
   justify-content: center;
-  min-width: 0;
+  min-width: max-content;
   min-height: 44px;
   padding: 0 6px;
   border: 0;

@@ -278,7 +278,7 @@ html[data-polish='g1'][lang='ar'] .polish-head .ph-title {
 html[data-polish='g1'] .polish-head .ph-end {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 8px;
   flex: none;
 }
 html[data-polish='g1'] .polish-head .v2-lang-pill,

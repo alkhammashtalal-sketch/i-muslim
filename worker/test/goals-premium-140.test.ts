@@ -325,6 +325,43 @@ describe('the sun path', () => {
     expect(M.LABEL_SIDE.dhuhr).toBe('right')
     expect(M.LABEL_SIDE.isha).toBe('right')
   })
+  it('no two stations nor names touch: 8 px between them on every phone, the next prayer’s ring counted (CLAUDE.md §8)', () => {
+    const css = fs.readFileSync(path.join(ROOT, 'web/src/v2/polish/goals/goals-premium.css'), 'utf8')
+    // the drawn sizes this reckons with: a dot of 32 in its button of 44, the next one's ring 2.5 outside it; the name 42 px from
+    // the button's edge (20 from the dot's middle), or 42 under its top; the sky 15.5rem high (248)
+    expect(css).toMatch(/\.gp-st \{[^}]*width: 44px;\s+height: 44px;\s+margin: -22px 0 0 -22px;/)
+    expect(css).toMatch(/\.gp-st-dot \{[^}]*inset: 6px;/)
+    expect(css).toMatch(/\.gp-st\.is-next \.gp-st-dot \{[^}]*0 0 0 2\.5px #e2c27a/)
+    expect(css).toMatch(/\.gp-st\.is-right \.gp-st-label \{\s+left: 42px;/)
+    expect(css).toMatch(/\.gp-st\.is-below \.gp-st-label \{\s+top: 42px;/)
+    expect(css).toMatch(/\.gp-sky \{[^}]*height: 15\.5rem;/)
+    const H = 248
+    const five = prayed.FIVE.map((p) => ({ p, ...M.onPath(p) }))
+    // the sky's width on a phone of 320, 360, 375, 390, 412 and 440 points: the phone less 104
+    for (const phone of [320, 360, 375, 390, 412, 440]) {
+      const w = phone - 104
+      const size = Math.min(15, 0.046 * phone)
+      const half = (size * 1.4) / 2
+      const at = five.map((s) => ({ p: s.p, x: s.x * w, y: s.y * H }))
+      for (const [i, a] of at.entries())
+        for (const b of at.slice(i + 1)) {
+          const d = Math.hypot(a.x - b.x, a.y - b.y)
+          expect(d - 32, `${phone}: ${a.p} and ${b.p}`).toBeGreaterThanOrEqual(8)
+          expect(d - 34.5, `${phone}: ${a.p} and ${b.p}, one of them the next`).toBeGreaterThanOrEqual(8)
+        }
+      // the longest short name of a prayer at this size (Bosnian «Ikindija», 4 em) beside each station, clear of the others' circles
+      for (const a of at) {
+        const below = M.LABEL_SIDE[a.p] === 'below'
+        const l = below ? { x0: a.x - 2 * size, x1: a.x + 2 * size, y0: a.y + 20, y1: a.y + 20 + 2 * half } : { x0: a.x + 20, x1: a.x + 20 + 4 * size, y0: a.y - half, y1: a.y + half }
+        for (const b of at) {
+          if (a === b) continue
+          const dx = Math.max(l.x0 - b.x, b.x - l.x1, 0)
+          const dy = Math.max(l.y0 - b.y, b.y - l.y1, 0)
+          expect(Math.hypot(dx, dy) - 18.5, `${phone}: the name of ${a.p} and the circle of ${b.p}`).toBeGreaterThanOrEqual(8)
+        }
+      }
+    }
+  })
   it('the next prayer: the first after now; none after Isha', () => {
     const t = (h: number) => new Date(Date.UTC(2026, 11, 14, h))
     const times = { fajr: t(2), dhuhr: t(9), asr: t(12), maghrib: t(14), isha: t(16) }

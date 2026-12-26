@@ -302,7 +302,7 @@
 }
 .rcp .rd-chips {
   flex-wrap: nowrap;
-  gap: 6px;
+  gap: 8px;
   margin: 10px -20px 0;
   padding: 0 20px 2px;
   overflow-x: auto;
@@ -360,8 +360,10 @@
   /* the ▷, the star and the mark side by side, 44 each, so the name and «منزّلة N» keep the room; under the name, at the
      row's end, where its longest word does not fit beside them (a narrow phone, the phone's larger text) */
   flex-wrap: wrap;
-  gap: 0 2px;
+  /* (the words 8 px from ▷'s ring) */
+  gap: 0 8px;
   min-block-size: 68px;
+  padding-block: 0;
 }
 .rcp .rcp-ctl {
   flex: none;
