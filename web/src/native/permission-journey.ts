@@ -161,8 +161,9 @@ export function skipJourney(ledger: JourneyLedger, kind: InstallKind, now = new 
 }
 
 /** A card for this permission: the phone refused it, or it was never asked (the journey's «لاحقًا» skipped its prompt).
- *  A prompt the journey already showed is not offered again as a prompt. */
-export const cardWanted = (l: JourneyLedger, p: Perm, st: PermState | undefined): boolean => st === 'denied' || (st === 'prompt' && !l.asked[p])
+ *  A prompt the journey already showed is not offered again as a prompt, unless it was allowed: then this is another phone, or the
+ *  app put back from its backup, which has not been asked, and the adhan stood on in the app with nothing planned and nothing said. */
+export const cardWanted = (l: JourneyLedger, p: Perm, st: PermState | undefined): boolean => st === 'denied' || (st === 'prompt' && (l.asked[p]?.state ?? 'granted') === 'granted')
 /** What the card's button does: the system's own prompt when it was never asked, else the settings page. */
 export const cardAction = (st: PermState | undefined): 'ask' | 'settings' => (st === 'prompt' ? 'ask' : 'settings')
 

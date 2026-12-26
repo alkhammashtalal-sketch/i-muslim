@@ -51,7 +51,11 @@ const phone = vi.hoisted(() => {
             r(v)
           }
         }),
-      authorize: () => ({ auth: 'authorized' }),
+      // (allowed, the phone says so from then on, as the system does)
+      authorize: () => {
+        state.late = { supported: true, auth: 'authorized', scheduled: 0 }
+        return { auth: 'authorized' }
+      },
     },
     FajrAlarm: { enable: () => ({ ok: true, scheduled: 7 }) },
     LocalNotifications: { checkPermissions: () => ({ display: 'granted' }) },
@@ -193,6 +197,9 @@ describe('C-c: a late answer from AlarmKit adds nothing the journey\'s screen di
     expect(s.planned).toBe(planned + 1)
     // asked once: the card does not come back
     expect(await J.cardNow(new Date(dayLater.getTime() + 2 * 86_400_000))).toBeNull()
+    // the same ledger on another phone, which was never asked: the card asks there too
+    s.late = { supported: true, auth: 'notDetermined', scheduled: 0 }
+    expect(await J.cardNow(new Date(dayLater.getTime() + 4 * 86_400_000))).toEqual({ perm: 'alarms', action: 'ask' })
   })
 
   it('«لاحقًا» after a late «authorized»: no Fajr alarm set, nothing saved for it', async () => {

@@ -179,6 +179,17 @@ describe('the gentle card «فعّل من الإعدادات»', () => {
     expect(J.cardWanted(asked, 'notifications', 'denied')).toBe(true)
     expect(J.cardWanted(later, 'notifications', 'granted')).toBe(false)
   })
+  // the review of long-1227, 27 December 2026: the ledger comes to a new phone with the backup, the system's leave does not
+  it('allowed on the phone before, and this one was never asked: its card asks, once', () => {
+    const now = new Date('2026-12-14T09:00:00Z')
+    const was = (state: 'granted' | 'denied') => ({ ...J.skipJourney(J.EMPTY_LEDGER, 'upgrade', new Date('2026-12-11T08:00:00Z')), asked: { notifications: { at: '2026-12-11T08:00:00Z', state } } })
+    const card = (ledger: J.JourneyLedger) => J.nextCard({ ledger, states: { notifications: 'prompt' }, needed: ['notifications'], hasPlace: true, now })
+    expect(card(was('granted'))).toBe('notifications')
+    expect(J.cardAction('prompt')).toBe('ask')
+    // refused, or its prompt closed with no answer (kept as refused): not offered again as a prompt
+    expect(card(was('denied'))).toBeNull()
+    expect(card(J.dismissCard(was('granted'), 'notifications'))).toBeNull()
+  })
 
   it('the record read safely (anything stored)', () => {
     expect(J.readLedger('garbage')).toEqual({ v: 1, asked: {}, dismissed: {} })

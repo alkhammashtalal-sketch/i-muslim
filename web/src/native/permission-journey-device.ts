@@ -1,7 +1,7 @@
 // The welcome journey on the phone (permission-journey.ts is its pure rules): the system's answers and prompts through
 // Capacitor, the steps' after-work, and the gentle cards. Used by v2/journey (Journey.tsx after «ابدأ», JourneyCard.tsx on
-// the prayer times page); defaults-boot.ts is the launch's part. All of it waits for DEFAULTS_LIVE (first-run-defaults.ts),
-// false until Talal approves the boards (relay/w1/0072-review-queue/defaults140/boards/).
+// the prayer times page); defaults-boot.ts is the launch's part. All of it stands on DEFAULTS_LIVE (first-run-defaults.ts): a constant
+// of the build, which nothing on the server turns off.
 // Android's settings pages are in android/journey-android.ts, behind isAndroid() (CLAUDE.md §14).
 import { LocalNotifications } from '@capacitor/local-notifications'
 import { isAndroid, platform } from './platform'
