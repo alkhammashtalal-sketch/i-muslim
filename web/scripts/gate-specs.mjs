@@ -69,7 +69,7 @@ export const needsData = (file) => /^test\.skip\(\s*(?:!HAVE\w*|!HAS_\w+|!HERE\b
  *  measured with the Mac's font engine alone (process.platform). */
 export const needsDataPart = (file) =>
   !needsData(file) &&
-  /^[ \t]+(?:test\.skip\(\s*(?:!HAVE\w*|!HAS_\w+|!HERE\b|!have|!here|!fontsHere|!IP_HERE|!\(await isNativeBuild\(|!\/http-equiv=|!fs\.existsSync\(|!baseURL \|\||process\.platform === 'linux')|if \(process\.platform !== 'linux'\) expect\()/m.test(
+  /^[ \t]+(?:test\.skip\(\s*(?:!HAVE\w*|!HAS_\w+|!HERE\b|!have|!here|!fontsHere|!IP_HERE|!\(await isNativeBuild\(|!\/http-equiv=|!fs\.existsSync\(|!baseURL \|\||process\.platform === 'linux')|if \(process\.platform !== 'linux'\) (?:expect\(|return r\.bad))/m.test(
     fs.readFileSync(path.join(WEB, 'e2e', file), 'utf8'),
   )
 

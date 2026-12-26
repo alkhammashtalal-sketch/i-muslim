@@ -47,7 +47,7 @@ const PAGES: [key: string, route: string, time?: string][] = [
   ['lesson', '/today/lesson/prayer'],
 ]
 
-async function open(browser: Browser, sz: Size, route: string, time: string, lang = 'ar') {
+async function open(browser: Browser, sz: Size, route: string, time: string, lang = 'ar', ready = '.dt-screen .dt-head h1') {
   const ctx = await browser.newContext({ viewport: { width: sz.w, height: sz.h }, deviceScaleFactor: sz.dpr, isMobile: true, hasTouch: true, locale: 'ar', timezoneId: 'Asia/Riyadh', serviceWorkers: 'block' })
   const page = await ctx.newPage()
   const cdp = await ctx.newCDPSession(page)
@@ -62,7 +62,7 @@ async function open(browser: Browser, sz: Size, route: string, time: string, lan
     localStorage.setItem('muslim.place.v1', JSON.stringify({ lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }))
   }, lang)
   await page.goto(route)
-  await page.locator('.dt-screen .dt-head h1').first().waitFor({ timeout: 30_000 })
+  await page.locator(ready).first().waitFor({ timeout: 30_000 })
   await page.waitForLoadState('networkidle').catch(() => undefined)
   await page.evaluate(() => document.fonts.ready)
   await page.waitForTimeout(700)
@@ -213,6 +213,78 @@ for (const sz of SIZES)
     expect([...new Set(bad)], bad.join('\n')).toEqual([])
     // the fade was measured, not passed over: most of these pages are longer than the screen
     expect(melted).toBeGreaterThan(PAGES.length)
+  })
+
+// ---- the pages outside the daily frame
+/** Every other page a reader moves through, each with its own scroller: the same rule, asked of whatever moves there. `open`
+ *  waits for what the page is; the home's looks have a spec of their own (home-top-talal1216.spec.ts). */
+const OTHERS: [key: string, route: string, ready: string][] = [
+  ['quran', '/quran', 'main'],
+  ['sura', '/quran/2', '[data-aya], .rd-ayah, main'],
+  ['mushaf', '/quran/page/3', '.mp-page, main'],
+  ['books', '/books', 'main'],
+  ['hadith', '/hadith/3702', 'main'],
+  ['adhkar', '/today/adhkar', 'main'],
+  ['names', '/today/names', 'main'],
+  ['forty', '/today/forty', '.dt-screen'],
+  ['wudu', '/today/lesson/wudu', '.dt-screen'],
+  ['mosques', '/today/mosques', '.dt-screen'],
+  ['tasbih', '/today/tasbih', 'main'],
+  ['arafah', '/today/reminder/arafah', '.dt-screen'],
+  ['about', '/#about', '#about, main'],
+  ['start', '/start/islam', '.dt-screen'],
+]
+/** What moves on the page: the widest, highest box that scrolls (marked, for the measure's rules), or the document. */
+const mover = (page: Page) =>
+  page.evaluate(() => {
+    document.querySelectorAll('[data-top-probe]').forEach((e) => e.removeAttribute('data-top-probe'))
+    const all = [...document.querySelectorAll<HTMLElement>('body *')].filter((e) => {
+      const cs = getComputedStyle(e)
+      return /auto|scroll/.test(cs.overflowY) && e.scrollHeight > e.clientHeight + 8 && e.clientWidth >= innerWidth * 0.9 && e.clientHeight >= innerHeight * 0.5 && e.checkVisibility()
+    })
+    const sc = all.sort((a, b) => b.clientHeight - a.clientHeight)[0]
+    if (!sc) return { name: document.scrollingElement!.scrollHeight > innerHeight + 8 ? 'the document' : '', top: 0, end: document.scrollingElement!.scrollHeight - innerHeight }
+    sc.setAttribute('data-top-probe', '')
+    return { name: sc.className || sc.tagName, top: sc.getBoundingClientRect().top, end: sc.scrollHeight - sc.clientHeight }
+  })
+
+for (const sz of SIZES)
+  test(`every other page at ${sz.name}: nothing behind the phone’s clock but the page’s own ground, at rest and moved`, async ({ browser }) => {
+    test.setTimeout(OTHERS.length * 45_000)
+    const bad: string[] = []
+    const seen: string[] = []
+    for (const [key, route, ready] of OTHERS) {
+      const opened = await open(browser, sz, route, DAY, 'ar', ready).catch((e: Error) => void bad.push(`${key}: did not open (${e.message.split('\n')[0]})`))
+      if (!opened) continue
+      const { ctx, page } = opened
+      const m = await mover(page)
+      const rows = sz.top + 30
+      let rest: Buffer | null = null
+      for (const want of [0, 300, 800]) {
+        const y = await page.evaluate((y) => {
+          const sc = document.querySelector<HTMLElement>('[data-top-probe]') ?? (document.scrollingElement as HTMLElement)
+          sc.scrollTop = y
+          return Math.round(sc.scrollTop)
+        }, want)
+        await page.waitForTimeout(150)
+        const shown = await shoot(page, sz, rows)
+        if (SHOTS) {
+          fs.mkdirSync(SHOTS, { recursive: true })
+          await page.screenshot({ path: path.join(SHOTS, `other-${sz.name}-${key}-${want}.png`), animations: 'disabled' })
+        }
+        rest ??= shown
+        const d = (await rowsApart(page, shown, rest, sz.dpr)).slice(0, sz.top)
+        const most = Math.max(...d.map((r) => r.most))
+        // the edge at the area's foot: how much darker or lighter the row under it is than the row over it, over the whole width
+        const all = await rowsApart(page, shown, shown, sz.dpr)
+        const step = Math.abs(all[sz.top].a - all[sz.top - 1].a)
+        seen.push(`${key}@${want}${y === want ? '' : `(${y})`} ${m.name} top ${Math.round(m.top)}: area ${most}, step ${step.toFixed(1)}`)
+        if (most > 3) bad.push(`${key}@${want}: the status area is not as at rest (${most} of 255 at row ${d.findIndex((r) => r.most === most)})`)
+      }
+      await ctx.close()
+    }
+    console.log(`FOUND ${JSON.stringify({ size: sz.name, seen })}`)
+    expect([...new Set(bad)], bad.join('\n')).toEqual([])
   })
 
 for (const time of [DAY, NIGHT])

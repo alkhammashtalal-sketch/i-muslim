@@ -85,3 +85,12 @@ export async function inkCentred(page: Page, frames: Locator, axes: 'y' | 'both'
   }
   return { n, bad, all }
 }
+
+/** Of what fell on GitHub's Linux, what no font of Linux explains: its Plex stands 1.5 to 3.5 px off the phone's (measured 25 and 26
+ *  December 2026: the same frames at 17.9/14.6 there and inside 1.5 on the Mac, whose fonts are drawn as the phone's). The Mac judges the
+ *  1.5 px; here only a word 4 px or more to one side falls. */
+export const farOff = (bad: string[]) =>
+  bad.filter((b) => {
+    const m = /(-?[\d.]+)\/(-?[\d.]+) px in/.exec(b)
+    return !m || Math.abs(Number(m[1]) - Number(m[2])) >= 4
+  })
