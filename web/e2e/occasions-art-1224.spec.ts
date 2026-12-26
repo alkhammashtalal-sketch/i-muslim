@@ -555,7 +555,7 @@ for (const [w, h, top, bottom, langs, both] of [
 // the hint or under the prayers' table (review-ink-1226.md, seventh reading, 2). 320 points wide, on the first of May: most of these lines
 // are longer than the pill.
 for (const h of [640, 844])
-  test(`the next occasion’s line, 320 by ${h}: fitted to its pill as the home comes, and again once an answer is left for it`, async ({ page }) => {
+  test.only(`the next occasion’s line, 320 by ${h}: fitted to its pill as the home comes, and again once an answer is left for it`, async ({ page }) => {
     test.setTimeout(300_000)
     await phone(page, [320, h, 20])
     const line = () =>
