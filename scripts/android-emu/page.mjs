@@ -462,7 +462,7 @@ async function bars() {
         s = await state()
         // a page in the background proves nothing (Android 10, 25 December: 28 passes of 48 were asked of one)
         const ok = !s.away && s.h === own && (keep || s.seen.every((h) => h === own))
-        if (!ok) (bad++, quiet(() => shot(`bars-${lang}-${what.replace(/[^a-z]+/gi, '-').slice(0, 30)}`)))
+        if (!ok) (bad++, quiet(() => shot(`bars-${lang}-${what.replace(/[^a-z0-9]+/gi, '-').slice(0, 30)}`)))
         say(`${ok ? 'PASS' : 'FAIL'} ${name} ${what}: ${s.away ? 'the app is in the background, ' : ''}${s.h}${s.seen.length ? ` (given in between: ${s.seen.join(' ')})` : ''}`)
         // Who is wrong: the phone's own layout, or the number the page has not been told yet? On 26 December (14) the page said 866 and
         // the picture of the same moment showed it at its 842. So a fall at a change of the theme says where Android itself has the web
