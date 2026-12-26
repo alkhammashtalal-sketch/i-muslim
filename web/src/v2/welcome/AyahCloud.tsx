@@ -380,7 +380,6 @@ export function AyahCloud({ u, fonts, label, labelLang, labelRef, labelFit, a11y
           fontWeight: 400,
           fontSize: `calc(var(--u) * ${LABEL_SIZE} * ${labelFit})`,
           lineHeight: 1.5,
-          letterSpacing: 'calc(var(--u) * 0.19)',
           color: '#ecd9a6',
           textShadow: '0 1px 2px rgba(0, 0, 0, 0.5)',
           ['--fit' as string]: String(labelFit),

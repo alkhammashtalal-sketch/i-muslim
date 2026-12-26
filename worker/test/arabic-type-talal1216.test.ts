@@ -29,9 +29,6 @@ const ALLOWED: Record<string, string> = {
   'src/v2/home/sky/sky-top.css|.sky-temp': 'the temperature digits',
   // the Name's Latin pronunciation («al-Ḥayy»): Latin letters
   'src/v2/daily/names/name-card.css|.nc-head .ng-pron': 'the Latin pronunciation',
-  // The welcome page's ayah reference (Arabic in Arabic): locked with the first screen (CLAUDE.md §8, build 17's shots),
-  // so it is not changed here; written for the coordinator in the report of talal-1216 (approval needed to lift it).
-  "src/v2/welcome/AyahCloud.tsx|letterSpacing: 'calc(var(--u) * 0.19)',": 'locked first screen: awaiting the coordinator',
 }
 const zero = (v: string) => /^(0|0px|0em|0rem|normal|initial|inherit|unset)$/.test(v.trim())
 
