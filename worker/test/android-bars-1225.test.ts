@@ -26,7 +26,16 @@ describe('the window keeps its padding when the bars’ colours change', () => {
     expect(at).toMatch(/web\.post\(this::apply\);/)
     expect(at).toMatch(/web\.post\(this::apply\);[^}]*\s+askRoomAtRest\(\);\s+\}/)
     expect(at).toMatch(/private void askRoomAtRest\(\) \{\s+for \(int ms : new int\[\] \{ 400, 1500 \}\) getBridge\(\)\.getWebView\(\)\.postDelayed\(this::askRoom, ms\);/)
-    expect(at).toMatch(/private void askRoom\(\) \{\s+if \(getActivity\(\) != null\) ViewCompat\.requestApplyInsets\(getActivity\(\)\.getWindow\(\)\.getDecorView\(\)\);/)
+    expect(at).toMatch(/private void askRoom\(\) \{\s+if \(getActivity\(\) == null\) return;\s+View decor = getActivity\(\)\.getWindow\(\)\.getDecorView\(\);\s+ViewCompat\.requestApplyInsets\(decor\);/)
+  })
+  it('and where the window still holds the bars as they were in between, the page is laid out by the phone’s own answer (Android 14, five of twenty-four, 26 December 2026)', () => {
+    expect(plugin).toMatch(/if \(Build\.VERSION\.SDK_INT >= Build\.VERSION_CODES\.R\) decor\.post\(\(\) -> roomOfThePhone\(decor\)\);/)
+    const at = plugin.slice(plugin.indexOf('private void roomOfThePhone'), plugin.indexOf('private void apply()'))
+    // never with the keyboard up, nor where the two agree
+    expect(at).toMatch(/if \(held == null \|\| held\.isVisible\(WindowInsets\.Type\.ime\(\)\)\) return;/)
+    expect(at).toMatch(/getWindowManager\(\)\.getCurrentWindowMetrics\(\)\.getWindowInsets\(\)/)
+    expect(at.indexOf('.equals(phone.getInsets(bars))) return;')).toBeGreaterThan(0)
+    expect(at.indexOf('.equals(phone.getInsets(bars))) return;')).toBeLessThan(at.indexOf('decor.dispatchApplyWindowInsets(phone);'))
   })
   it('and when that background is first set, at the app’s opening (Android 10 left the page 24 points too tall, once in seven)', () => {
     const once = plugin.slice(plugin.indexOf('private void apply()'), plugin.indexOf('private static final class Ground'))
