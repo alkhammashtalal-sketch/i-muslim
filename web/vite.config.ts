@@ -32,6 +32,8 @@ const GROUNDS = ['art/lapis3x.webp', 'art/paper3x.webp']
 /** The art kit's four pictures as the build names them (web/src/v2/ornament/art, 356 KB): in a build with VITE_ART_KIT=on
  *  alone, where the pages that show them open offline too. */
 const ART_KIT = ['assets/headpiece-*.webp', 'assets/divider-*.webp', 'assets/corner-*.webp', 'assets/ring-*.webp']
+/** The same four, as the first visit's copy names them: kept whatever their weight (two of them pass PRECACHE_PICTURE_MAX). */
+const ART_KIT_FILE = /^\/?assets\/(?:headpiece|divider|corner|ring)-[\w-]+\.webp$/
 const LESSON_CHUNK = /[\\/]src[\\/]lessons[\\/](?:[a-z]+[\\/]|lesson-host|chrome)|[\\/]node_modules[\\/]three[\\/]/
 /** The modules of the player's chunk and the daily lists' chunk as the build made them before the share cards' drawing
  *  code left the first screen (docs/PERFORMANCE.md, «Measurements»). */
@@ -376,7 +378,7 @@ export default defineConfig(({ mode }) => {
               // The languages' own files (lang-*, 421 files, 22 MB) and the pages' heavy pictures (20, 8 MB): the first visit had
               // grown from 13.4 MB (1.3) to 42.3 with them; each is kept once read or seen («langs» and «pictures» below).
               globIgnores: ['**/qcf/**', '**/mushaf/**', '**/app-icons/*.png', '**/icons/icon-1024.png', '**/icons/icon-512.png', '**/icons/icon-maskable-512.png', '**/assets/lesson-*', '**/assets/intl-*', '**/assets/lang-*', '**/art/medallion.png', '**/assets/SkyTop-*', '**/assets/SkyViewer-*', '**/assets/riyad-book-*', ...OLD_GROUNDS],
-              manifestTransforms: [(entries) => ({ manifest: entries.filter((e) => !(/^\/?assets\/.+\.(?:png|jpe?g|webp)$/.test(e.url) && e.size > PRECACHE_PICTURE_MAX)) })],
+              manifestTransforms: [(entries) => ({ manifest: entries.filter((e) => !(/^\/?assets\/.+\.(?:png|jpe?g|webp)$/.test(e.url) && e.size > PRECACHE_PICTURE_MAX) || (env.VITE_ART_KIT === 'on' && ART_KIT_FILE.test(e.url))) })],
               navigateFallbackDenylist: [/^\/api\//],
               // Prayer bells and the portion reminder (reply 0032 part E): the push and notification-click handlers.
               importScripts: ['push-sw.js'],

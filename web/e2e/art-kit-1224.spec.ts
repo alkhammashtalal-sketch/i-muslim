@@ -25,6 +25,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { fakeRecitation } from './helpers/fake-recitation'
+import { openRow } from './helpers/reader-options'
 import { workerRoutes } from './helpers/worker-data'
 import { ORNATE } from '../playwright.config'
 import KNOWN from './art-kit-1224-known.json' with { type: 'json' }
@@ -74,10 +75,8 @@ const PAGES: Scene[] = [
     piece: 'ilm-ring',
     words: '.np-name',
     comes: 'the sura',
-    open: async (page) => {
-      await page.locator('.listen-bar button').first().waitFor()
-      await page.locator('.listen-bar').getByRole('button', { name: 'خيارات التلاوة' }).click()
-    },
+    // «…» at the page's head, then «التكرار والسرعة…»: the way to it since the reader of 24 December (reader-1224)
+    open: (page) => openRow(page, 'repeat'),
   },
 ]
 const only = (keys: string[]) => PAGES.filter((p) => keys.includes(p.key))
