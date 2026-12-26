@@ -244,6 +244,11 @@ export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasi
         const least = setLine(page, short ? 1 : NAME_LEAST)
         const end = short ? page.querySelector('.mh-next .mh-band-svg > rect')?.getBoundingClientRect().bottom : least ? least.lowest() : city()
         const to = end !== undefined && staysLow(end + y + given + (under ? under.offsetHeight + UNDER_WORD : 0), bar, s, !!under && !early.current, short ? BAND_CLEAR : 8)
+        {
+          const box = (q: string) => { const b = page.querySelector(q)?.getBoundingClientRect(); return b ? [Math.round(b.top * 100) / 100, Math.round(b.height * 100) / 100] : null }
+          const end2 = end ?? 0
+          console.log('FOOT', JSON.stringify({ t: Math.round(performance.now()), under: !!under, to, lack: Math.round((end2 + y + given + (under ? under.offsetHeight + UNDER_WORD : 0) + (short ? BAND_CLEAR : 8) - bar - FOOT_MOST * s) * 100) / 100, end: Math.round(end2 * 100) / 100, y, given, bar, s, n: turns.current.n, early: early.current, fonts: document.fonts?.status, page: box('.mh-page') ?? Math.round(page.getBoundingClientRect().top * 100) / 100, label: box('.mh-qlabel'), word: page.querySelector('.mh-qlabel')?.textContent, occ: box('[data-testid=mihrab-occasion]'), band: box('.mh-next .mh-band-svg'), title: box('.mh-next .mh-band-title'), name: box('.mh-next-name'), inn: box('.mh-next-in'), when: page.querySelector('.mh-next-in')?.textContent, top: box('.mh-body-top'), field: box('textarea'), head: box('.mh-head') }))
+        }
         early.current = document.fonts?.status === 'loading'
         if (to !== !!under && mayTurn(turns.current, `${key} ${s} ${window.innerWidth} ${restHeight()}`, to, performance.now())) return setLow(to)
       }
