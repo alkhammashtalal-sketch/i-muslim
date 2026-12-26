@@ -40,7 +40,7 @@ import { cardName } from '../yourday/names'
 import type { CardId } from '../yourday/model'
 import { G, G2, GD, LAP, starPts, glyphRays, type PrayerKey } from './geo'
 import { watchStatusGround } from './status-ground'
-import { BAND_SHORT, SHORT, useFoot } from './foot'
+import { BAND_SHORT, restHeight, SHORT, useFoot } from './foot'
 import { HB, Hero, LapisPattern, archLine, type ArchKind, type CrestKind, type HeroData, type HeroOccasion } from './Hero'
 import { KaabaMedal } from './Kaaba'
 import { Star8 } from './Star8'
@@ -244,7 +244,7 @@ function NextPrayer({ lang, times, now, place, onCity, occ, after, onFoot, lined
   return (
     <section className="mh-sec mh-next" style={st} aria-labelledby="mh-next-h" data-testid="mihrab-next">
       {/* `lined`: under the next occasion's line; on a short screen the band is as low as an occasion's (foot.ts) */}
-      <TitleBand title={title} id="mh-next-h" tight={import.meta.env.VITE_OCC_LANTERNS === 'on' && occ ? occBand(occ, lang) : lined && window.innerHeight < SHORT ? BAND_SHORT : 0} aired={import.meta.env.VITE_OCC_LANTERNS === 'on' && !!occ} />
+      <TitleBand title={title} id="mh-next-h" tight={import.meta.env.VITE_OCC_LANTERNS === 'on' && occ ? occBand(occ, lang) : lined && restHeight() < SHORT ? BAND_SHORT : 0} aired={import.meta.env.VITE_OCC_LANTERNS === 'on' && !!occ} />
       {import.meta.env.VITE_OCC_LANTERNS === 'on' && OccasionHead && occ ? (
         <Suspense fallback={headRoom}>
           <OccasionHead o={occ} lang={lang as never} next={{ prayer: tt.prayers[next], when: under }} onOpen={openToday} onFoot={onFoot} />

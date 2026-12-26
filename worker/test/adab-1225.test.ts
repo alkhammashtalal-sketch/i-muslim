@@ -55,8 +55,7 @@ describe('adab: what a line’s end does not part', () => {
   })
   it('a text in pieces is read at one stop by VoiceOver: a hadith by its own box, an ayah by the element it stands in', () => {
     const files = execFileSync('git', ['grep', '-lE', '\\{(waqfTied|ayahTied)\\(', '--', 'web/src/*.tsx'], { cwd: ROOT, encoding: 'utf8' }).trim().split('\n')
-    // AyahEnd's words are the mushaf's: its ayah is a button with a name of its own, or its marker's label
-    const seen = files.filter((f) => !/\/(waqf|AyahEnd)\.tsx$/.test(f)).flatMap((f) => {
+    const seen = files.filter((f) => !/\/waqf\.tsx$/.test(f)).flatMap((f) => {
       const s = read(f)
       return [...s.matchAll(/\{(?:waqfTied|ayahTied)\(/g)].map((m) => {
         const tag = s.slice(0, m.index).match(/<(?:span|p|blockquote)\b[^<]*$/)?.[0] ?? ''

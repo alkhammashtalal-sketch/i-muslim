@@ -192,7 +192,8 @@ function buildCss(file, id) {
    there the lesson keeps the app's base styles under its own rules (seen on im29, add-on 0072-add151) */
 ${root} :where(*:not(svg, svg *)) { all: revert; }
 `
-  return head + withFallbacks(scopeBlock(css, root)).replace(/\n{3,}/g, '\n\n')
+  // a title's letter that Amiri has not (a Russian one, a Turkish «ğ») in the interface's face, as in styles/tokens.css
+  return head + withFallbacks(scopeBlock(css, root)).replace(/\n{3,}/g, '\n\n').replace(/(--font-text: 'Amiri Arabic', )'IBM Plex Sans Arabic', serif;/, '$1var(--font-ui);')
 }
 
 // A colour of the «سماء» tokens over transparent, as WebView 74 and Safari 15 read it (they drop color-mix(): web/

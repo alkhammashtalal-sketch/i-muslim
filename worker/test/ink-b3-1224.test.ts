@@ -150,7 +150,7 @@ describe('1–2. nothing missing, nothing new: «وِردي»', () => {
   it('the portion’s first words as they were cut, in their own element, right to left', () => {
     setWard({ days: 30, done: 4 })
     const [, now] = both('de', { today: { name: 'x', range: 'y', perPrayer: 0, first: { cut: '۞ وَالْمُحْصَنَاتُ مِنَ', more: true } } })
-    expect(decode(now)).toMatch(/<p class="wi-first" lang="ar" dir="rtl" data-testid="ward-first">۞ وَالْمُحْصَنَاتُ مِنَ …<\/p>/)
+    expect(decode(now)).toMatch(/<p class="wi-first" lang="ar" dir="rtl" role="text" data-testid="ward-first">۞ وَالْمُحْصَنَاتُ مِنَ …<\/p>/)
   })
   it('about how many pages after each prayer: in Arabic the noun follows its number; no form of it is a number twice', () => {
     expect([1, 2, 4, 10, 11, 17, 40].map((n) => pagesPerPrayer(n, 'ar'))).toEqual([
@@ -293,7 +293,7 @@ describe('1–3. nothing missing, nothing new: «المسلم الجديد»', (
     const { HafsAyah } = await import('../../web/src/theme/newmuslim/HafsAyah')
     const a = AYAT['quran:47:19' as keyof typeof AYAT]
     const until = render('ar', h(HafsAyah, { sura: 47, aya: 19, text: a.text }))
-    expect(until.replace(/<\/?span[^>]*>/g, '')).toBe(`<p class="ma ma-text" data-face="text" data-ayah="quran:47:19">${a.text}</p>`)
+    expect(until.replace(/<\/?span[^>]*>/g, '')).toBe(`<p class="ma ma-text" lang="ar" dir="rtl" data-face="text" data-ayah="quran:47:19" role="text">${a.text}</p>`)
     // a pause mark, written apart from its word in our data, never begins a line: in every ayah of the steps
     for (const id of Object.keys(AYAT)) {
       const x = AYAT[id as keyof typeof AYAT]

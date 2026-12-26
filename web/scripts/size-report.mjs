@@ -11,7 +11,8 @@
 // style sheets' modules in their order, `assets` the bytes of the whole folder, and `undrawn` where the build still has
 // or names a picture that leaves the two apps (vite.config.ts UNDRAWN_ART): «file: the words before the name», and for a name kept in
 // a constant whether anything that runs asks for it: «never asked for» when its one use stands behind a function that
-// returns false in this build. `ink`: the files of the second look (src/theme/) this build carries: none while its switch is off.
+// returns false in this build. `ink`: the files of the second look (src/theme/) this build carries: none while its switch is off; `v2`: how many
+// of the first look's the same count finds, so an empty `ink` is an answer.
 import fs from 'node:fs'
 import os from 'node:os'
 import path from 'node:path'
@@ -100,6 +101,7 @@ async function one(name, mode, env) {
   Object.assign(process.env, env)
   const cssOf = new Map()
   const ink = new Set()
+  const v2 = new Set()
   try {
     await build({
       configFile: path.join(web, 'vite.config.ts'),
@@ -116,7 +118,7 @@ async function one(name, mode, env) {
               // a style sheet is written apart, so its module has no length here; a script left out whole has none either
               for (const [m, { renderedLength }] of Object.entries(c.modules)) {
                 const rel = path.relative(web, m).split(path.sep).join('/')
-                if (rel.startsWith('src/theme/') && (renderedLength > 0 || /\.css($|\?)/.test(rel))) ink.add(rel)
+                if (renderedLength > 0 || /\.css($|\?)/.test(rel)) (rel.startsWith('src/theme/') ? ink : rel.startsWith('src/v2/') ? v2 : null)?.add(rel)
               }
               const mods = c.moduleIds.filter((m) => /\.css($|\?)/.test(m)).map((m) => path.relative(web, m).split(path.sep).join('/').replace(/^.*node_modules\//, ''))
               for (const f of c.viteMetadata?.importedCss ?? []) cssOf.set(f, mods)
@@ -130,7 +132,7 @@ async function one(name, mode, env) {
       await module.generate(path.join(out, 'offline'))
     }
     const b = bootSet(out)
-    return { ...b, cssOrder: b.css.files.flatMap((f) => cssOf.get(f) ?? []), assets: folderBytes(out), undrawn: undrawnIn(out), ink: [...ink].sort(), offline: fs.existsSync(path.join(out, 'offline')) }
+    return { ...b, cssOrder: b.css.files.flatMap((f) => cssOf.get(f) ?? []), assets: folderBytes(out), undrawn: undrawnIn(out), ink: [...ink].sort(), v2: v2.size, offline: fs.existsSync(path.join(out, 'offline')) }
   } finally {
     for (const k of Object.keys(env)) if (k in before) process.env[k] = before[k]
     else delete process.env[k]

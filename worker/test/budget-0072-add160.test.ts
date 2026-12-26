@@ -68,6 +68,7 @@ type Build = {
   assets: number
   undrawn: string[]
   ink: string[]
+  v2: number
   offline: boolean
 }
 type Report = { web: Build; ios: Build; android: Build }
@@ -145,6 +146,8 @@ describe('the size budget (add-on 0072-add160 §ب12)', () => {
     const r = await get()
     const on = (JSON.parse(fs.readFileSync(path.join(WEB, 'release-flags.json'), 'utf8')) as { store: Record<string, string> }).store.VITE_THEME_INK === 'on'
     for (const k of ['web', 'ios', 'android'] as const) {
+      // (the same count sees the first look's files)
+      expect(r[k].v2, k).toBeGreaterThan(100)
       if (on) expect(r[k].ink, k).toContain('src/theme/ink-runtime.ts')
       else expect(r[k].ink, k).toEqual([])
     }

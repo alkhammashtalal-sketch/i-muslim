@@ -25,7 +25,7 @@ test.describe('verify page', () => {
     const asks: string[] = []
     page.on('request', (r) => r.url().includes('/api/ask') && asks.push(r.url()))
     await page.goto('/verify?lang=ar')
-    await expect(page.getByText('حالات الاختبار الرسمية من الحزمة العلمية للتحدي، وإجابة التطبيق على كل منها، ونتيجة القياس الحي.')).toBeVisible()
+    await expect(page.getByText('حالات الاختبار الرسمية من الحزمة العلمية للتحدي، وإجابة التطبيق عن كل منها، ونتيجة القياس الحي.')).toBeVisible()
     const cases = page.locator('.verify-case')
     await expect(cases).toHaveCount(12)
     for (let i = 0; i < 12; i++) await expect(cases.nth(i).locator('.verify-result .badge')).toHaveText(/^(ناجح|راسب|يدوي)$/)

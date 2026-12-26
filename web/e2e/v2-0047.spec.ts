@@ -2,7 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import config from '../src/config/recitation.json' with { type: 'json' }
-import { ALL_RECITERS } from './helpers/all-reciters'
+import { ALL_RECITERS, shownAr } from './helpers/all-reciters'
 import { SOURCES_UI } from '../src/v2/sources/strings'
 import { fakeRecitation } from './helpers/fake-recitation'
 import { openSettings } from './helpers/look'
@@ -34,7 +34,7 @@ test.describe('§1 the reciters\' photos', () => {
     await expect(page.locator('.rd-reciter')).toHaveCount(ALL_RECITERS.length)
     for (const r of config.reciters) {
       // In «كل القرّاء»: another recording of the same name is in «تلاوة السورة كاملة» (add-on 0072-add160 §ب3).
-      const avatar = page.locator('section[aria-labelledby="rec-all"] .rd-reciter', { hasText: r.name.ar }).locator('.rd-avatar')
+      const avatar = page.locator('section[aria-labelledby="rec-all"] .rd-reciter', { hasText: shownAr(r) }).locator('.rd-avatar')
       if (PHOTOS.includes(r.read)) {
         const img = avatar.locator('img')
         await expect(img).toHaveCount(1)
@@ -48,7 +48,7 @@ test.describe('§1 the reciters\' photos', () => {
       } else {
         await expect(avatar.locator('img')).toHaveCount(0)
         // drawn by CSS from data-initial (B8 of 1.3: not a stray letter in the row's name)
-        await expect(avatar).toHaveAttribute('data-initial', r.name.ar.trim().charAt(0))
+        await expect(avatar).toHaveAttribute('data-initial', shownAr(r).trim().charAt(0))
       }
       // 0054 أ4: the photo and the initial alike, a white circle of the same size and hairline.
       expect(await avatar.evaluate((el) => [getComputedStyle(el).backgroundColor, getComputedStyle(el).borderTopWidth, el.getBoundingClientRect().width])).toEqual(['rgb(255, 255, 255)', '1px', 48])

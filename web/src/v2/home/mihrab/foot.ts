@@ -16,31 +16,49 @@ export const SHORT = 700
  *  belt (Hero.tsx heroFoot). */
 export const FOOT_MOST = 76
 
-/** How long a phone's keyboard takes to go down, and the window to be whole again. */
+/** How long a phone's keyboard takes to go down, and the window to be whole again; and the least it takes off the window. */
 const KEYBOARD_GOES = 500
+const KEYBOARD_PX = 100
+let [restW, restH] = [0, 0]
+/** The window's height with the keyboard down: while a field is typed in and the keyboard has made the window short, the height it had
+ *  before. (A field may keep the focus with the keyboard put away, by Android's Back: the window is then whole, and is read as it is.) */
+export function restHeight(): number {
+  const [w, h] = [window.innerWidth, window.innerHeight]
+  if (w === restW && h < restH - KEYBOARD_PX && typing(document.activeElement)) return restH
+  ;[restW, restH] = [w, h]
+  return h
+}
 
-/** `run`, but not while a field of the page is typed in: the keyboard makes the window short, and a minute may pass, and the page keeps
- *  its place under the finger (Android 17: the hero went from 574 to 511 and back). Run once when the field is left and the keyboard
- *  is down; and at once for another width (the phone turned). With what ends it. */
+/** `run`, but not under the keyboard of a field of the page: it makes the window short, and a minute may pass, and the page keeps its
+ *  place under the finger (Android 17: the hero went from 574 to 511 and back). Run once when the keyboard is down, whether the field
+ *  is left or not; and at once for another width (the phone turned). With what ends it. */
 export function notWhileTyping(page: HTMLElement, run: () => void): [again: () => void, end: () => void] {
-  let [wide, held, wait] = [window.innerWidth, false, 0]
+  let [held, wait, at] = [false, 0, window.innerHeight]
+  restHeight()
   const again = () => {
-    const el = document.activeElement
-    held = typing(el) && page.contains(el) && window.innerWidth === wide
+    held = window.innerHeight < restHeight() && page.contains(document.activeElement)
     if (held) return
-    wide = window.innerWidth
+    at = window.innerHeight
     run()
+  }
+  // what was measured in a window that is another height now: the iPhone may say it to the visual viewport alone, and a keyboard still
+  // going down when its field is left (or its sheet closed) is measured under
+  const other = () => {
+    if (held || window.innerHeight !== at) again()
   }
   const left = () => {
     window.clearTimeout(wait)
-    if (held) wait = window.setTimeout(again, KEYBOARD_GOES)
+    wait = window.setTimeout(other, KEYBOARD_GOES)
   }
+  const vv = window.visualViewport
   page.addEventListener('focusout', left)
+  vv?.addEventListener('resize', other)
   return [
     again,
     () => {
       window.clearTimeout(wait)
       page.removeEventListener('focusout', left)
+      vv?.removeEventListener('resize', other)
     },
   ]
 }
@@ -52,7 +70,7 @@ export function barTop(page: HTMLElement): number {
   page.append(safe)
   const h = safe.getBoundingClientRect().height
   safe.remove()
-  return window.innerHeight - h - 22 - (parseFloat(getComputedStyle(page).getPropertyValue('--v2-nav-h')) || 60)
+  return restHeight() - h - 22 - (parseFloat(getComputedStyle(page).getPropertyValue('--v2-nav-h')) || 60)
 }
 /** How far the page's boxes are drawn above where they stand with nothing scrolled. */
 export function scrolled(page: HTMLElement): number {
@@ -191,7 +209,7 @@ export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasi
       // (a page drawn smaller, a look's own card, keeps the style sheet's)
       const small = Math.abs(page.getBoundingClientRect().width - page.offsetWidth) > 1
       if (!line || small) return clearLine(page), set(0)
-      const [y, bar, short] = [scrolled(page), barTop(page), window.innerHeight < SHORT]
+      const [y, bar, short] = [scrolled(page), barTop(page), restHeight() < SHORT]
       // (the units given now, as the page draws them)
       const given = (parseFloat(getComputedStyle(page).getPropertyValue('--mh-cut')) || 0) * s
       // no city chosen yet: the button that asks for one stands in the place of the next prayer's line

@@ -77,7 +77,7 @@ describe('the interface stacks', () => {
     expect(read('web/src/v2/home/mihrab/mihrab.css')).toMatch(/--mh-amiri: 'Amiri Arabic', 'Amiri', var\(--font-ui\);/)
     expect(read('web/src/styles/amiri-text.css')).not.toMatch(/Noto/)
   })
-  it('the welcome page keeps its own fonts: no Noto there (the first-screen lock, CLAUDE.md §8)', () => {
+  it('the welcome’s and the languages’ page’s own sheets name no Noto (the first-screen lock, CLAUDE.md §8); «ابدأ» there is a title, and in Bengali or Hindi takes the interface’s face', () => {
     expect(read('web/src/v2/welcome/welcome.css')).not.toMatch(/Noto/)
     expect(read('web/src/v2/lang/lang.css')).not.toMatch(/Noto/)
   })

@@ -4,7 +4,7 @@ import config from '../src/config/recitation.json' with { type: 'json' }
 import sources from '../../data/sources.json' with { type: 'json' }
 import { SOURCES_UI } from '../src/v2/sources/strings'
 import { fakeRecitation } from './helpers/fake-recitation'
-import { ALL_RECITERS } from './helpers/all-reciters'
+import { ALL_RECITERS, shownAr } from './helpers/all-reciters'
 
 // Add-on 0072-add62 §3, agent (ج): a photo for every reciter that has a licensed one on Wikimedia Commons, credited
 // word for word on «المصادر والشكر»; the others keep the initial. Runs on a plain web build (vite build + vite preview).
@@ -36,7 +36,7 @@ test('the reciters page: a photo for each reciter who has one, drawn in full; th
   await expect(page.locator('.rd-reciter .rd-avatar[aria-hidden="true"]')).toHaveCount(ALL_RECITERS.length)
   // A reciter without a licensed photo keeps the initial of his name.
   const none = config.reciters.find((r) => !WITH_PHOTO.includes(r.read))!
-  await expect(page.locator('section[aria-labelledby="rec-all"] .rd-reciter', { hasText: none.name.ar }).locator('.rd-avatar')).toHaveAttribute('data-initial', none.name.ar.trim().charAt(0))
+  await expect(page.locator('section[aria-labelledby="rec-all"] .rd-reciter', { hasText: shownAr(none) }).locator('.rd-avatar')).toHaveAttribute('data-initial', shownAr(none).trim().charAt(0))
   if (SHOTS) {
     const row = page.locator('.rd-reciter', { hasText: 'شيرزاد عبدالرحمن طاهر' })
     await row.scrollIntoViewIfNeeded()

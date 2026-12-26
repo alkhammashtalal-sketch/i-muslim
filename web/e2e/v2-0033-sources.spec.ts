@@ -110,7 +110,7 @@ test.describe('the page', () => {
     // Counts come from the data: QuranEnc's languages (27), not a number written by hand.
     const qe = SOURCES.find((s) => s.id === 'quranenc')!.langs!.length
     const arNum = (n: number) => new Intl.NumberFormat('ar-u-nu-arab').format(n)
-    await expect(page.locator('[data-source=quranenc] .sr-row-sub')).toContainText(`لـ${arNum(qe)} لغة`)
+    await expect(page.locator('[data-source=quranenc] .sr-row-sub')).toContainText(`إلى ${arNum(qe)} لغة`)
     await expect(page.locator('[data-source=hadeethenc] .sr-row-meta')).toHaveText('الإصدار ١٫٧٫٠')
     await expect(page.locator('[data-source=ksu] .sr-row-meta')).toHaveText('٥ أكتوبر ٢٠٢٦')
     await expect(page.locator('[data-source=adhan] .sr-row-sub')).toContainText('رخصة MIT')
