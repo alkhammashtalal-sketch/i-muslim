@@ -154,6 +154,13 @@ for (const lang of INTERFACE_LANGS)
           await page.evaluate(() => (document.querySelector('dialog[open]') ? null : document.querySelectorAll('.dt-screen, .scroll').forEach((e) => (e.scrollTop = 0))))
           fs.mkdirSync(SHOTS, { recursive: true })
           await page.screenshot({ path: path.join(SHOTS, `new-${lang}-${name.replace(/[^a-z]+/gi, '-')}-${width}.png`), animations: 'disabled' })
+          // the settings' two rows with the longest words: the reciter's, and the looks'
+          for (const q of name === 'settings' ? ['.v2-set-reciter', '.v2-look-name'] : []) {
+            const at = page.locator(`dialog[open] ${q}`).first()
+            if (!(await at.count())) continue
+            await at.evaluate((e) => e.scrollIntoView({ block: 'center' }))
+            await page.screenshot({ path: path.join(SHOTS, `new-${lang}-settings${q.replace(/\W+/g, '-')}-${width}.png`), animations: 'disabled' })
+          }
         }
       }
     }

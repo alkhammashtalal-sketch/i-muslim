@@ -425,6 +425,11 @@ div.rdr-row {
   min-width: 0;
   text-align: end;
 }
+/* «نزّل» stands alone, a word 16 points wide, until the sura's size is known: 44 for the finger all the same, the word at the row's end */
+.rdr-row-own .dl-button {
+  justify-content: flex-end;
+  min-width: 44px;
+}
 .rdr-row-check {
   flex: none;
   min-width: 1.2em;
