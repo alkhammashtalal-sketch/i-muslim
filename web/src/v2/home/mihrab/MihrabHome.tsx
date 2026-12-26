@@ -535,6 +535,11 @@ function useYourDaySkin(lang: string, def: LookDef): YourDaySkin | null {
 /** Today's pieces, for a section whose skin is today's own (any skin is selectable per section, registry.ts). */
 export type LegacyParts = { hero: ReactNode; next: ReactNode }
 
+/** The languages whose prayers' names have letters of the phone's own face, a Russian word's all of them and the Azerbaijani «ə»: they are
+ *  taller for their size than the Times that stood there. At 0.92 (mihrab.css) they are as high as those were, and a day that counts to
+ *  an occasion keeps its line under the medallion's hint at 390 (foot.ts staysLow). */
+const SYSTEM_LETTERS = new Set(['ru', 'az'])
+
 /** `preview`: «صمّم صفحتك»'s live preview and thumbnails (add-on 0072-add256 §2, §4): the same page, drawn beside the
  *  home; it leaves the document's look marks alone, and marks each section (data-bsec, a box with no layout of its own)
  *  for the ring and the scroll. */
@@ -819,7 +824,7 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
   const Sec = preview ? PreviewSec : PassSec
 
   return (
-    <div className={`mh-page${S.base === 'paper' ? ' is-paper' : ''}${S.footer === 'footer-colophon' || footPart ? ' has-colophon' : ''}${S.base === 'sky-page' ? ' is-skyall' : S.base.startsWith('sky-page') ? ' is-skyall2' : ''}${ready ? '' : ' is-loading'}`} dir={dir} data-look={def.id} data-hero={S.hero} data-base={def.base} data-skins={Object.values(S).join(' ')} data-testid="mihrab-home" data-occ={import.meta.env.VITE_OCC_LANTERNS === 'on' && occNow ? '' : undefined} data-line={lined ? (counts ? 'counts' : '') : undefined} style={{ ['--s' as string]: s430, ...(heroPart?.kind === 'hero' && heroPart.rulesTop ? { ['--mh-rules-top' as string]: `${heroPart.rulesTop}px` } : {}), ...(cut ? { ['--mh-cut' as string]: cut, ['--mh-rules-top' as string]: `${635 - cut}px` } : {}), ...(import.meta.env.VITE_OCC_LANTERNS === 'on' && occNow ? { ['--occ-gap' as string]: occGap(occNow, lang) } : {}) } as CSSProperties}>
+    <div className={`mh-page${S.base === 'paper' ? ' is-paper' : ''}${S.footer === 'footer-colophon' || footPart ? ' has-colophon' : ''}${S.base === 'sky-page' ? ' is-skyall' : S.base.startsWith('sky-page') ? ' is-skyall2' : ''}${ready ? '' : ' is-loading'}`} dir={dir} data-look={def.id} data-hero={S.hero} data-base={def.base} data-skins={Object.values(S).join(' ')} data-testid="mihrab-home" data-occ={import.meta.env.VITE_OCC_LANTERNS === 'on' && occNow ? '' : undefined} data-line={lined ? (counts ? 'counts' : '') : undefined} style={{ ['--s' as string]: s430, ...(SYSTEM_LETTERS.has(lang) ? { ['--mh-face' as string]: 0.92 } : {}), ...(heroPart?.kind === 'hero' && heroPart.rulesTop ? { ['--mh-rules-top' as string]: `${heroPart.rulesTop}px` } : {}), ...(cut ? { ['--mh-cut' as string]: cut, ['--mh-rules-top' as string]: `${635 - cut}px` } : {}), ...(import.meta.env.VITE_OCC_LANTERNS === 'on' && occNow ? { ['--occ-gap' as string]: occGap(occNow, lang) } : {}) } as CSSProperties}>
       {home && basePart?.kind === 'base' && <basePart.C sky={sky} />}
       {home && !preview && <StatusGround of={`${S.base} ${S.hero} ${sky}`} />}
       {home && (

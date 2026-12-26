@@ -1010,7 +1010,11 @@
   align-items: center;
   gap: 5px;
   min-height: 28px;
-  padding: 0 10px 0 9px;
+  /* (its last line's dots stay off the edge in large text; at the app's own sizes the least height is more than this) */
+  padding: 0.17em 10px 0.17em 9px;
+  white-space: pre-line;
+  /* a grade of two lines or more keeps each of its words whole (a word is broken only where it is wider than the line) */
+  overflow-wrap: break-word;
   border-radius: 999px;
   border: 1px solid rgba(47, 107, 87, 0.4);
   border: 1px solid color-mix(in srgb, var(--green) 40%, transparent);
@@ -1242,14 +1246,6 @@
 .dt-quote-note {
   margin-top: 4px;
   line-height: 1.6;
-}
-.dt-grade {
-  white-space: pre-line;
-  /* a grade of two lines or more keeps each of its words whole (a word is broken only where it is wider than the line) */
-  overflow-wrap: break-word;
-  /* and its last line's dots stay off the edge in large text; at the app's own sizes the least height is more than this */
-  padding-top: 0.17em;
-  padding-bottom: 0.17em;
 }
 .dt-sources {
   list-style: none;

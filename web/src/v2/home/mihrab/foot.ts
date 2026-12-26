@@ -118,6 +118,19 @@ export const UNDER_WORD = 5
  *  Pure. */
 export const staysLow = (foot: number, bar: number, s: number, low: boolean, clear = 8): boolean => foot + clear - bar - FOOT_MOST * s > (low ? -3 : 0.25)
 
+/** The line's place, held after TURNS turns of the same page (`of`: its words, its scale and its window): two places that measure otherwise
+ *  would send it to and fro for ever, and React ends a page that draws itself again without rest (in English at the phone's largest text
+ *  the whole home was gone: round 51995730940). The third turn is the one under the table, where nothing is behind the app's bar.
+ *  Whether it may turn; pure but for `t`, the page's own count. */
+export const TURNS = 3
+export type Turns = { of: string; n: number }
+export function mayTurn(t: Turns, of: string, to: boolean): boolean {
+  if (t.of !== of) [t.of, t.n] = [of, 0]
+  if (t.n >= TURNS && !to) return false
+  t.n++
+  return true
+}
+
 /** A text's letters in a line's face: their width, and their reach over the line and under it. */
 export type Reach = { wide: number; up: number; down: number }
 /** «When» beside a name `name` wide, or on a row of its own, there in proportion to the name's `size`: its size of its own. Pure. */
@@ -195,6 +208,7 @@ export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasi
   const [low, setLow] = useState(false)
   // whether that was decided before the page's fonts were in: then it is decided anew with them
   const early = useRef(false)
+  const turns = useRef<Turns>({ of: '', n: 0 })
   useLayoutEffect(() => {
     if (!on) return set(0)
     if (occasion) return
@@ -223,7 +237,7 @@ export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasi
         const end = short ? page.querySelector('.mh-next .mh-band-svg > rect')?.getBoundingClientRect().bottom : least ? least.lowest() : city()
         const to = end !== undefined && staysLow(end + y + given + (under ? under.offsetHeight + UNDER_WORD : 0), bar, s, !!under && !early.current, short ? BAND_CLEAR : 8)
         early.current = document.fonts?.status === 'loading'
-        if (to !== !!under) return setLow(to)
+        if (to !== !!under && mayTurn(turns.current, `${key} ${s} ${window.innerWidth} ${restHeight()}`, to)) return setLow(to)
       }
       const foot = line.getBoundingClientRect().bottom
       let next = setLine(page)

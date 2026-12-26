@@ -513,6 +513,17 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
     expect([staysLow(last, bar, s, true), staysLow(last - 2.9, bar, s, true), staysLow(last - 3.1, bar, s, true)]).toEqual([true, true, false])
     // on a short screen the band, three points clear
     expect([staysLow(bar - 3 + FOOT_MOST * s, bar, s, false, 3), staysLow(bar - 2 + FOOT_MOST * s, bar, s, false, 3)]).toEqual([false, true])
+    // two places that measure otherwise do not send it to and fro for ever: the third turn, under the table, is the last (round
+    // 51995730940: the English home was gone at the phone's largest text); another page, or another window, begins anew
+    const { mayTurn, TURNS } = await import('../../web/src/v2/home/mihrab/foot')
+    const t = { of: '', n: 0 }
+    let [low, turned] = [false, 0]
+    for (let i = 0; i < 60; i++) if (mayTurn(t, 'a', !low)) [low, turned] = [!low, turned + 1]
+    expect([low, turned]).toEqual([true, TURNS])
+    expect(mayTurn(t, 'b', false)).toBe(true)
+    // begun under the table, it still ends there
+    for (let i = 0; i < 60; i++) if (mayTurn(t, 'c', !low)) [low, turned] = [!low, turned + 1]
+    expect([low, turned]).toEqual([true, TURNS + 4])
     const css = read('web/src/v2/home/mihrab/mihrab.css')
     // the hint leaves on an occasion's own day alone, and the air between the two is what the measure counts
     expect(css).toMatch(/\.mh-page\[data-line=''\] \.mh-qlabel\.is-off \{\s*display: none;/)

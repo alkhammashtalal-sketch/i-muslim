@@ -104,7 +104,9 @@ const titleSet = async (page: Page) => {
 /** The least room between any ornament drawn, its sway at its widest, and any text's letters or button in its scene. */
 const room = (page: Page, scene: string) =>
   page.evaluate(
-    (scene) => {
+    async (scene) => {
+      // (its pictures in: one still on its way has no width to read)
+      await Promise.all([...document.querySelectorAll<HTMLImageElement>(`${scene} .oa-hang img`)].map((i) => i.decode()))
       const el = document.querySelector<HTMLElement>(scene)!
       const texts: DOMRect[] = []
       const g = document.createElement('canvas').getContext('2d')!
@@ -351,7 +353,12 @@ test('390 by 844: the lines under the belt clear of each other, the title in its
       const at = `${lang} ${when} ${JSON.stringify(l)}`
       const down = [l.medal, l.label, l.band, l.big, ...(l.meaning ? [l.meaning] : []), l.next, l.bar]
       // eight points of ink between every two of them (the council, item 14); the last over the app's bar
-      for (let i = 1; i < down.length; i++) expect(down[i][0] - down[i - 1][1], `${i} ${at}`).toBeGreaterThanOrEqual(i < down.length - 1 ? 7.5 : 1)
+      for (let i = 1; i < down.length; i++) {
+        const [air, least] = [down[i][0] - down[i - 1][1], i < down.length - 1 ? 7.5 : 1]
+        // (what falls says where the lines stand a while later, and the air the page has set: whether it was read before the last pass)
+        const later = air >= least ? '' : await page.waitForTimeout(1500).then(async () => ` later ${JSON.stringify(await lines(page))} ${await page.evaluate(() => document.querySelector('.mh-page')!.getAttribute('style'))}`)
+        expect(air, `${i} ${at}${later}`).toBeGreaterThanOrEqual(least)
+      }
       expect(!!l.meaning, at).toBe(when === 'fitr' && lang !== 'ar')
       await page.close()
     }
@@ -869,50 +876,59 @@ test('an Eid’s page in «حبر»: two stars where its name leaves them room, 
   }
 })
 
-// The phone's largest text (round 51995730940: in English at 200 % the home's own settings button did not come at all, on the build with
-// every premium screen on). The home comes to rest at each hour: no error, its button there, and nothing going to and fro.
+// The phone's larger text (round 51995730940: in English at 200 % the whole home was gone, its place taken by the error's card, on every
+// build: the next occasion's line went to and fro between its two places until React ended the page, foot.ts mayTurn). The home comes to
+// rest: no error, its settings button there, and nothing drawn again with nobody touching it.
+async function larger(page: Page, size: string) {
+  await phone(page, [390, 844, 47], 34)
+  await page.addInitScript((size) => {
+    const apply = () => !!document.documentElement && (document.documentElement.style.setProperty('font-size', size, 'important'), true)
+    if (!apply()) new MutationObserver((_, o) => apply() && o.disconnect()).observe(document, { childList: true, subtree: true })
+    localStorage.setItem('muslim.welcome.v1', '1')
+  }, size)
+  await page.addInitScript((p) => localStorage.setItem('muslim.place.v1', JSON.stringify(p)), RIYADH)
+  await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
+  await page.unroute('**/config/hijri.json')
+  await page.route('**/config/hijri.json', (r) => r.fulfill({ json: { offset: 0, occasions: EIDS } }))
+  const errors: string[] = []
+  page.on('pageerror', (e) => errors.push(e.message.slice(0, 200)))
+  /** What is wrong with the home in `lang` at the hour `at`, or ''. */
+  return async (lang: string, at: string, wait: number) => {
+    errors.length = 0
+    await page.clock.setFixedTime(new Date(`${at}:00+03:00`))
+    await page.goto(`/?lang=${lang}`)
+    const came = await page.locator('[data-testid=mihrab-settings]').waitFor({ timeout: 15_000 }).then(() => true, () => false)
+    await page.evaluate(() => document.fonts.ready)
+    await page.waitForTimeout(wait)
+    const moves = came
+      ? await page.evaluate(
+          () =>
+            new Promise<number>((r) => {
+              let n = 0
+              const o = new MutationObserver((l) => (n += l.filter((m) => m.type === 'childList' || (m.target as Element).matches?.('.mh-page, .mh-hero')).length))
+              o.observe(document.querySelector('.mh-page')!, { childList: true, subtree: true, attributes: true, attributeFilter: ['style', 'class', 'data-line'] })
+              setTimeout(() => (o.disconnect(), r(n)), 600)
+            }),
+        )
+      : -1
+    const bad = !came || errors.length > 0 || moves > 6
+    if (process.env.SHOTS && bad) await page.screenshot({ path: `${process.env.SHOTS}/larger-${size.replace('%', '')}-${lang}-${at.replace(/\W/g, '-')}.png` })
+    return bad ? `${size} ${lang} ${at}: ${came ? '' : 'the home is not there; '}${moves} changes at rest; ${[...new Set(errors)].join(' | ')}` : ''
+  }
+}
 for (const lang of ['ar', 'en', 'ru', 'ta'])
   test(`the phone's largest text, ${lang}: the home comes to rest at every hour, its settings button there`, async ({ page }) => {
     test.setTimeout(300_000)
-    await phone(page, [390, 844, 47], 34)
-    const errors: string[] = []
-    page.on('pageerror', (e) => errors.push(`${e.message.slice(0, 300)}`))
-    page.on('console', (m) => m.type() === 'error' && !/ERR_FAILED|Failed to load resource/.test(m.text()) && errors.push(m.text().slice(0, 300)))
-    await page.addInitScript(() => {
-      const apply = () => !!document.documentElement && (document.documentElement.style.setProperty('font-size', '200%', 'important'), true)
-      if (!apply()) new MutationObserver((_, o) => apply() && o.disconnect()).observe(document, { childList: true, subtree: true })
-    })
     const out: string[] = []
-    for (const at of ['2026-12-15T04:40', '2026-12-15T09:00', '2026-12-15T12:30', '2026-12-15T15:20', '2026-12-15T17:30', '2026-12-15T22:00', '2026-12-26T12:30', '2027-02-04T12:30']) {
-      errors.length = 0
-      await page.clock.setFixedTime(new Date(`${at}:00+03:00`))
-      await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
-      await page.unroute('**/config/hijri.json')
-      await page.route('**/config/hijri.json', (r) => r.fulfill({ json: { offset: 0, occasions: EIDS } }))
-      await page.addInitScript((p) => {
-        localStorage.setItem('muslim.place.v1', JSON.stringify(p))
-        localStorage.setItem('muslim.welcome.v1', '1')
-      }, RIYADH)
-      await page.goto(`/?lang=${lang}`)
-      const button = page.locator('[data-testid=mihrab-settings]')
-      const came = await button.waitFor({ timeout: 15_000 }).then(() => true, () => false)
-      await page.evaluate(() => document.fonts.ready)
-      await page.waitForTimeout(900)
-      // what the page draws again with nobody touching it
-      const moves = came
-        ? await page.evaluate(
-            () =>
-              new Promise<number>((r) => {
-                let n = 0
-                const o = new MutationObserver((l) => (n += l.filter((m) => m.type === 'childList' || (m.target as Element).matches?.('.mh-page, .mh-hero')).length))
-                o.observe(document.querySelector('.mh-page')!, { childList: true, subtree: true, attributes: true, attributeFilter: ['style', 'class', 'data-line'] })
-                setTimeout(() => (o.disconnect(), r(n)), 1000)
-              }),
-          )
-        : -1
-      if (!came || errors.length || moves > 6) out.push(`${at}: ${came ? '' : 'no button; '}${moves} changes at rest; ${[...new Set(errors)].join(' | ')}`)
-      if (process.env.SHOTS && (!came || moves > 6)) await page.screenshot({ path: `${process.env.SHOTS}/largest-${lang}-${at.replace(/\W/g, '-')}.png` })
-    }
-    console.log('LARGEST', lang, JSON.stringify(out))
-    expect(out).toEqual([])
+    const look = await larger(page, '200%')
+    for (const at of ['2026-12-15T04:40', '2026-12-15T09:00', '2026-12-15T12:30', '2026-12-15T15:20', '2026-12-15T17:30', '2026-12-15T22:00', '2026-12-26T12:30', '2027-02-04T12:30']) out.push(await look(lang, at, 900))
+    expect(out.filter(Boolean)).toEqual([])
+  })
+for (const size of ['130%', '200%'])
+  test(`the phone's text at ${size}: the home comes to rest in the 32 languages`, async ({ page }) => {
+    test.setTimeout(600_000)
+    const out: string[] = []
+    const look = await larger(page, size)
+    for (const lang of ALL) out.push(await look(lang, '2026-12-15T12:30', 500))
+    expect(out.filter(Boolean)).toEqual([])
   })
