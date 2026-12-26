@@ -481,9 +481,20 @@ async function bars() {
       await go('/ask')
       await until('the question’s box', `document.querySelector('textarea')`)
       await sleep(1500)
-      await press('the question’s box', `document.querySelector('textarea')`).catch(() => {})
+      let why = ''
+      await press('the question’s box', `document.querySelector('textarea')`).catch((e) => (why = e.message))
       await sleep(3000)
-      const typing = await state()
+      let typing = await state()
+      if (typing.h === own) {
+        // Chrome 74's web view (Android 10) takes the touch given through its debugging port for the page's alone, and the phone's
+        // keyboard waits for one of its own: the phone's finger, then, on the same place
+        const at = JSON.parse(await js(`JSON.stringify((() => { const r = document.querySelector('textarea').getBoundingClientRect(); return { x: r.x + r.width / 2, y: r.y + r.height / 2, up: window.screenY, d: devicePixelRatio, focus: document.activeElement && document.activeElement.tagName } })())`))
+        say(`   ${name}: no keyboard after the page’s own touch (focus ${at.focus}, the page ${at.up} down the screen)${why ? `: ${why}` : ''}`)
+        await js('(document.activeElement && document.activeElement.blur(), 1)')
+        sh(`input tap ${Math.round(at.x * at.d)} ${Math.round((at.y + (at.up || 24)) * at.d)}`)
+        await sleep(3500)
+        typing = await state()
+      }
       // (this web view is older than 140 here, or lies under the bars: in both the keyboard takes its part of the page)
       if (typing.h === own) (bad++, say(`FAIL ${name}: the keyboard did not come`))
       if (/mInputShown=true/.test(quiet(() => sh('dumpsys input_method')))) await back()
