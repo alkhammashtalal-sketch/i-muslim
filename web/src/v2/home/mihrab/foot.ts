@@ -169,6 +169,14 @@ function reachOf(el: HTMLElement, words: string, size = 1): Reach | null {
   return { wide: m.width, up: l.ascent, down: l.descent }
 }
 
+/** The band «الصلاة القادمة» on the screen: drawn two points under its box's top (TitleBand.tsx). Told by its box and not by its drawing,
+ *  whose place the browser rounds to a whole point of the screen: another place of the page gave the line another height, and the hero a
+ *  point more or less by how often the page had been measured (the home of «حبر» and of «مزخرف», one point apart: round 51995730940). */
+function bandOf(page: HTMLElement): { top: number; bottom: number } | undefined {
+  const r = page.querySelector('.mh-next .mh-band-title')?.getBoundingClientRect()
+  return r && { top: r.top + 2, bottom: r.bottom + 2 }
+}
+
 const LINE_VARS = ['--mh-when', '--mh-main', '--mh-under', '--mh-name'] as const
 const clearLine = (page: HTMLElement) => LINE_VARS.forEach((v) => page.style.removeProperty(v))
 /** The next prayer's line on such a day, its name at `size` of its own: its name and when on one row where they can be, eight
@@ -178,7 +186,7 @@ function setLine(page: HTMLElement, size = 1): { foot: number; gives: number; lo
   const main = page.querySelector<HTMLElement>('.mh-next-main')
   const name = main?.querySelector<HTMLElement>('.mh-next-name')
   const when = main?.querySelector<HTMLElement>('.mh-next-in')
-  const band = page.querySelector('.mh-next .mh-band-svg > rect')?.getBoundingClientRect()
+  const band = bandOf(page)
   clearLine(page)
   if (!main || !name || !when || !band) return null
   if (size < 1) page.style.setProperty('--mh-name', String(size))
@@ -244,7 +252,7 @@ export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasi
         if (under) return setLow(false)
       } else if (under || over?.matches('.mh-occ')) {
         const least = setLine(page, short ? 1 : NAME_LEAST)
-        const end = short ? page.querySelector('.mh-next .mh-band-svg > rect')?.getBoundingClientRect().bottom : least ? least.lowest() : city()
+        const end = short ? bandOf(page)?.bottom : least ? least.lowest() : city()
         const of = `${key} ${s} ${window.innerWidth} ${restHeight()}`
         const to = end !== undefined && staysLow(end + y + given + (under ? under.offsetHeight + UNDER_WORD : 0), bar, s, !!under && held.current === of, short ? BAND_CLEAR : 8)
         held.current = document.fonts?.status === 'loading' ? '' : of
@@ -259,7 +267,7 @@ export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasi
         k = Math.max(NAME_LEAST, Math.floor((k - Math.max(0.01, (lack * k) / next.gives)) * 1000) / 1000)
         next = setLine(page, k)
       }
-      const band = page.querySelector('.mh-next .mh-band-svg > rect')?.getBoundingClientRect().bottom
+      const band = bandOf(page)?.bottom
       const last = next ? next.foot : city()
       set(footFor({ line: foot + y + given, band: band === undefined ? null : band + y + given, next: last === undefined ? null : last + y + given }, bar, s, short))
     }
