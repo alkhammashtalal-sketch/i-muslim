@@ -53,7 +53,7 @@ export function DorarGrade() {
         <div className="hd-dorar-failed" role="alert">
           <p className="hd-dorar-failed-h">{s.gradeFailed}</p>
           <p className="hd-weak-note">{s.gradeFailedNote}</p>
-          <button type="button" className="hd-fold" onClick={() => setState('loading')}>
+          <button type="button" className="hd-fold is-word" onClick={() => setState('loading')}>
             {s.retry}
           </button>
         </div>

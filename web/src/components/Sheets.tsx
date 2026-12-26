@@ -18,6 +18,7 @@ import { OurPromise } from '../trust/OurPromise'
 import { FajrAlarmSettings } from '../native/FajrAlarmSettings'
 import { AdhkarHapticsRow } from '../v2/daily/adhkar/focus/settings-entry'
 import type { FontSize, Settings } from '../settings'
+import { Actions } from './Actions'
 import { IconCheck, IconPlusSquare, IconShareIos } from './Icons'
 import { displayRef, fmt, numFmt } from '../quran/format'
 import { ShurutNote } from '../trust/ShurutNote'
@@ -303,7 +304,7 @@ export function SettingsSheet({ open, onClose, settings, update, onClear, onSour
       {/* «وعدنا» (add-on 0072-add174 §1, idea #1): each line literally true (trust/promise-strings.ts). */}
       <OurPromise lang={lang} place="settings" />
 
-      <div className="actions">
+      <Actions>
         {/* «المصادر والشكر» (reply 0033 §أ3): its own page, at /sources. */}
         <button type="button" className="btn" onClick={onSources}>
           {SOURCES_UI[lang].title}
@@ -330,7 +331,7 @@ export function SettingsSheet({ open, onClose, settings, update, onClear, onSour
         <button type="button" className="btn" onClick={onClear}>
           {t.clearChat}
         </button>
-      </div>
+      </Actions>
 
       {onDemo && (
         <div className="section">

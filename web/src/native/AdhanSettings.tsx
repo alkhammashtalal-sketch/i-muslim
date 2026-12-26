@@ -24,6 +24,7 @@ import { loadPushPrefs } from '../v2/daily/push'
 import { SoundRows } from './SoundRows'
 import type { Listen } from './sound-listen'
 import './adhan-settings.css'
+import '../components/settings-fit.css'
 import './adhan-always.css'
 import { checkText } from './adhan-check-strings'
 
@@ -341,7 +342,7 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
                 const lk = `${keyOf(p, shown)}-${y}`
                 const on = busy === lk || (playing?.prayer === lk && playing.status !== 'error')
                 return (
-                  <div key={y} className="sound-row">
+                  <div key={y} className="sound-row is-muezzin">
                     <button type="button" role="radio" className="sound-pick muezzin-pick" aria-checked={(places.includes(z) ? z : places[0]) === y} data-testid={`${id}-muezzin-${y}`} onClick={() => void apply(withMuezzin(prefs, p, y))}>
                       <span className="rd-avatar is-small" aria-hidden="true" data-initial={name.trim().replace(/^ال/, '').charAt(0)} />
                       <span className="muezzin-text">
@@ -430,7 +431,7 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
       {PRAYERS.map((p) => {
         const now = simpleOf(modeFor(prefs, p, legacy))
         return (
-          <div key={p} className="row" data-testid={`adhan-simple-${p}`}>
+          <div key={p} className="row adhan-simple" data-testid={`adhan-simple-${p}`}>
             <span className="row-label" id={`adhan-simple-${p}-label`}>
               {prayerName(lang, p)}
             </span>
@@ -515,7 +516,7 @@ export function AdhanSettings({ lang, legacy }: { lang: Lang; legacy: SoundChoic
               const on1 = playing?.prayer === k1 && playing.status !== 'error'
               const on2 = playing?.prayer === k2 && playing.status !== 'error'
               return (
-                <div key={y} className="sound-row">
+                <div key={y} className="sound-row is-muezzin">
                   <button type="button" role="radio" className="sound-pick muezzin-pick" aria-checked={shared === y} data-testid={`adhan-muezzin-${y}`} onClick={() => void apply(withMuezzinAll(prefs, legacy, y))}>
                     <span className="rd-avatar is-small" aria-hidden="true" data-initial={name.trim().replace(/^ال/, '').charAt(0)} />
                     <span className="muezzin-text">

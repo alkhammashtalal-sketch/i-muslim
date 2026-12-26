@@ -120,7 +120,7 @@
 #lsn-hajj .src a { color: var(--azure); }
 #lsn-hajj .grade { display: inline-flex; align-items: center; min-height: 24px; padding: 0 9px; border-radius: 999px; background: var(--green-bg); color: var(--green); font-weight: 600; font-size: 0.8125rem; }
 #lsn-hajj .grade.hasan { background: var(--tint-blue); color: var(--azure); }
-#lsn-hajj details.full { margin-top: 4px; }
+#lsn-hajj details.full { margin-top: 8px; }
 #lsn-hajj details.full summary { cursor: pointer; font-size: 0.8125rem; color: var(--azure); min-height: 44px; display: flex; align-items: center; list-style: none; }
 #lsn-hajj details.full summary::-webkit-details-marker { display: none; }
 #lsn-hajj details.full summary::before { content: '+'; display: inline-grid; place-items: center; width: 18px; height: 18px; margin-inline-end: 6px; border-radius: 99px; border: 1px solid currentColor; font-size: 0.75rem; }

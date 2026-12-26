@@ -18,7 +18,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
-import { inkCentred, type Ink } from './helpers/ink'
+import { farOff, inkCentred, type Ink } from './helpers/ink'
 import { HAVE_ROWS, surasOut, workerRoutes } from './helpers/worker-data'
 import { GOALS_PREMIUM_TEXT } from '../src/v2/polish/goals/strings-goals-premium'
 import { ORNATE } from '../playwright.config'
@@ -155,7 +155,9 @@ async function ink(page: Page, name: string, sel: string, axes: 'y' | 'both') {
   const r = await inkCentred(page, page.locator(sel), axes)
   for (const x of r.all as Ink[])
     INK.push(`${name} ${sel} «${x.label}» above/under ${x.above.toFixed(2)}/${x.under.toFixed(2)} start/end ${x.start.toFixed(2)}/${x.end.toFixed(2)} h ${x.h}${x.off ? ' OFF' : ''}`)
-  return r.bad
+  // (the Mac judges the 1.5 px, with the phone's own drawing of the fonts: mawaqif 60 passed and goals 38, 26 December 2026)
+  if (process.platform !== 'linux') return r.bad
+  return farOff(r.bad)
 }
 async function shot(page: Page, name: string, full = false) {
   if (!SHOTS) return
@@ -215,8 +217,11 @@ async function fits(page: Page) {
     for (const sky of document.querySelectorAll<HTMLElement>('.gp-sky')) {
       const s = sky.getBoundingClientRect()
       for (const l of sky.querySelectorAll<HTMLElement>('.gp-st-label')) {
-        const b = l.getBoundingClientRect()
-        if (b.left < s.left - 0.5 || b.right > s.right + 0.5) wide.push(`label out of the sky «${l.textContent}»`)
+        // (the word itself: Fajr's stands in a box of its own, whose room it may pass)
+        const word = document.createRange()
+        word.selectNodeContents(l)
+        const b = word.getBoundingClientRect()
+        if (b.left < s.left + 1 || b.right > s.right - 1) wide.push(`label out of the sky «${l.textContent}»`)
       }
     }
     return wide.slice(0, 12)
@@ -397,7 +402,8 @@ for (const d of DEVICES)
 
 // 4 widths 320 and 390 in ar, en, ur and the three longest; 5 the largest text
 for (const w of [320, 390])
-  for (const lang of ['ar', 'en', 'ur', ...LONGEST]) {
+  // (and Japanese, whose name for Fajr is the widest under the sun's path)
+  for (const lang of new Set(['ar', 'en', 'ur', ...LONGEST, 'ja'] as const)) {
     const d: Device = { key: `w${w}`, w, h: 800, safe: 47, bottom: 34 }
     test(`4 width ${w} ${lang}: the setting, the daily face and «أهدافي» fit`, async ({ page }) => {
       await open(page, d, lang, 'day', '/today/wird', { plan: true, goals: true }, 'wird-plan-premium')

@@ -242,7 +242,7 @@ export function OptionsSheet({ open, onClose, sura, rows, onPick, onSwitch }: { 
               </div>
             </div>
           ) : (
-            <button key={x.id} type="button" className="rdr-row" onClick={() => onPick(x.id)} aria-haspopup={x.kind === 'open' ? 'dialog' : undefined} data-testid={`open-${x.id}`}>
+            <button key={x.id} type="button" className={x.value ? 'rdr-row has-value' : 'rdr-row'} onClick={() => onPick(x.id)} aria-haspopup={x.kind === 'open' ? 'dialog' : undefined} data-testid={`open-${x.id}`}>
               {words(x)}
               {x.value && <span className="rdr-row-value">{x.value}</span>}
             </button>

@@ -4,7 +4,7 @@
 //   - Arabic folded both sides (`fold`): no diacritics or tatweel, every hamza form one letter («أ إ آ ٱ» → «ا», «ؤ» → «و»,
 //     «ئ» → «ي»), «ى» → «ي», ta marbuta as ha («ة» → «ه»), and the Persian and Urdu letters with their Arabic twins (ک ی ہ ۃ
 //     ھ ے ۀ); Latin accents dropped, case ignored and Turkish «ı» as «i»; the Arabic-Indic and Persian digits as ASCII; the
-//     joiners of Persian gone. Every other script as it is.
+//     joiners of Persian gone, and the soft hyphens of the long names («Die marokka·nische Rete»). Every other script as it is.
 //   - `marks` maps the folded match back onto the text as written, so the gold highlight covers the letters with their
 //     diacritics.
 // Pure, so worker/test/settings-premium-140.test.ts reads it without a page.
@@ -27,7 +27,7 @@ export type Hit<R extends SearchRow = SearchRow> = { row: R; title: Ranges; sub:
 
 const ARABIC_MARKS = /[ؐ-ًؚ-ٰٟۖ-ۜ۟-۪ۨ-ۭـ]/
 const LATIN_MARKS = /[̀-ͯ]/
-const JOINERS = /[​-‏⁦-⁩؜]/
+const JOINERS = /[\u00ad​-‏⁦-⁩؜]/
 const MAP: Record<string, string> = {
   'أ': 'ا',
   'إ': 'ا',

@@ -215,6 +215,7 @@ describe('webview74-polyfills.js: the gap of a flex box (Chrome 84)', () => {
     nodeType = 1
     nextSibling: Box | null = null
     offsetTop = 0
+    offsetHeight = 0
     scrollHeight = 0
     set: Record<string, string> = {}
     style = {
@@ -275,6 +276,16 @@ describe('webview74-polyfills.js: the gap of a flex box (Chrome 84)', () => {
     c[1].offsetTop = 52
     run(new Box({ display: 'flex', flexWrap: 'wrap', columnGap: '8px', rowGap: '8px' }, 'display: flex; flex-wrap: wrap; gap: 8px;', c))
     expect(c.map((k) => k.set)).toEqual([{}, { 'margin-top': '8px' }])
+  })
+  it('an item centred beside a taller one is on its line still: it keeps the gap before it, and goes no lower', () => {
+    const at = (top: number, height: number) => Object.assign(new Box({}, ''), { offsetTop: top, offsetHeight: height })
+    const row = (...kids: Box[]) => (run(new Box({ display: 'flex', flexWrap: 'wrap', alignItems: 'center', columnGap: '16px', rowGap: '4px' }, '.row', kids)), kids.map((k) => k.set))
+    // the reading options' «repeat»: a name with a line under it, 43 points high, and its value, 20, in the middle of it
+    expect(row(at(0, 43), at(11.5, 20))).toEqual([{}, { 'margin-inline-start': '16px' }])
+    // the taller one second, and a third as low as the first
+    expect(row(at(11, 20), at(0, 43), at(11, 20))).toEqual([{}, { 'margin-inline-start': '16px' }, { 'margin-inline-start': '16px' }])
+    // and a true second line under them, two items on it, the second of them centred
+    expect(row(at(0, 43), at(11, 20), at(43, 40), at(53, 20))).toEqual([{}, { 'margin-inline-start': '16px' }, { 'margin-top': '4px' }, { 'margin-inline-start': '16px', 'margin-top': '4px' }])
   })
 })
 

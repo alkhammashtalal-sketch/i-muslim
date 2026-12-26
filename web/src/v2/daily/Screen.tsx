@@ -19,6 +19,7 @@ import { useI18n } from '../../i18n'
 import { ArtDivider } from '../ornament/ArtKit'
 import { IcLock } from './icons'
 import { softTop } from './soft-top'
+import { wholeWords } from '../longest-word'
 import { TODAY } from './strings-today'
 import './today.css'
 import './page-edges.css'
@@ -60,7 +61,7 @@ export function Screen({ title, children, light, still = false }: { title: strin
           <button type="button" className="v2-icon-btn" onClick={goBack} aria-label={TODAY[lang].back}>
             <IconChevronBack />
           </button>
-          <h1>{title}</h1>
+          <h1 key={title} ref={wholeWords}>{title}</h1>
         </header>
         {import.meta.env.VITE_ART_KIT === 'on' && LIST_PAGE.test(location.pathname) && <ArtDivider />}
         <main id="main" className="dt-main">

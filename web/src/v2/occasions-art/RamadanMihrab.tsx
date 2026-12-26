@@ -31,6 +31,7 @@ import { useFit } from '../home/mihrab/fit'
 import { Arch } from '../home/mihrab/geo'
 import { hideStars } from '../home/mihrab/stars'
 import { lightOf } from '../home/wcard/wcard-model'
+import { wholeWords } from '../longest-word'
 import Hangings from './Hangings'
 import { useOccasionArt } from './look'
 import { edgeAt, SETS, type Pairs } from './model'
@@ -250,7 +251,7 @@ function MihrabPage({ v, light }: { v: RamadanView; light: 'day' | 'night' }) {
         <button type="button" className="v2-icon-btn" onClick={goBack} aria-label={s.back}>
           <IconChevronBack />
         </button>
-        <h1>{R.title}</h1>
+        <h1 key={R.title} ref={wholeWords}>{R.title}</h1>
       </header>
       <main id="main" className="dt-main">
         {!state ? (
@@ -308,7 +309,7 @@ function MihrabPage({ v, light }: { v: RamadanView; light: 'day' | 'night' }) {
                     </div>
                   </div>
                   <div ref={table} className="rm-scroll" tabIndex={0} role="region" aria-labelledby="rm-table-h">
-                    <table className="rm-table" data-testid="ramadan-table" data-view={all ? 'all' : 'suhoor'}>
+                    <table className="rm-table" data-testid="ramadan-table" data-view={all ? 'all' : 'suhoor'} data-narrow={narrow || undefined}>
                       <thead>
                         <tr>
                           <th scope="col">{R.colDay}</th>

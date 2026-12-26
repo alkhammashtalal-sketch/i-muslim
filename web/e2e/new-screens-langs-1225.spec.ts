@@ -37,6 +37,34 @@ const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'ا�
 const TROMSO = { lat: 69.6496, lng: 18.956, timeZone: 'Europe/Oslo', name: 'Tromsø', source: 'city', country: 'NO' }
 const EIDS = { eidFitr: { on: true, date: '2027-03-09' }, eidAdha: { on: true, date: '2027-05-16' } }
 
+/** The words that stand on two lines, broken in their middle where no hyphen says so (a text written without spaces breaks between its
+ *  letters by right; so does a link's address). Read in the page: self-contained. */
+function brokenWords(): string[] {
+  const WORD = /[\p{L}\p{M}\p{N}\u0640'’ʼ]+/gu
+  const NO_SPACES = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}\p{Script=Thai}\p{Script=Lao}\p{Script=Khmer}\p{Script=Myanmar}]/u
+  const out: string[] = []
+  const range = document.createRange()
+  const walk = document.createTreeWalker(document.querySelector('dialog[open]') ?? document.body, NodeFilter.SHOW_TEXT)
+  for (let n = walk.nextNode(); n; n = walk.nextNode()) {
+    const el = n.parentElement
+    const text = n.nodeValue ?? ''
+    if (!el || !text.trim() || el.closest('svg, select, textarea, script, style, .sr-only, [aria-hidden=true]') || !el.checkVisibility()) continue
+    if (getComputedStyle(el).hyphens === 'auto') continue
+    range.selectNodeContents(n)
+    if (range.getClientRects().length < 2) continue
+    for (const m of text.matchAll(WORD)) {
+      if (m[0].length < 2 || NO_SPACES.test(m[0]) || /[./@]\S*$/.test(text.slice(0, m.index).split(/\s/).pop() ?? '')) continue
+      range.setStart(n, m.index)
+      range.setEnd(n, m.index + m[0].length)
+      const r = [...range.getClientRects()].filter((x) => x.width > 0.5)
+      const down = r.length > 1 ? Math.max(...r.map((x) => x.top + x.height / 2)) - Math.min(...r.map((x) => x.top + x.height / 2)) : 0
+      // (a mark drawn in another font stands a little higher on the same line)
+      if (down > 0.6 * Math.min(...r.map((x) => x.height))) out.push(`broken «${m[0]}» in ${el.tagName.toLowerCase()}.${typeof el.className === 'string' ? el.className.split(' ')[0] : ''} «${text.trim().slice(0, 40)}»`)
+    }
+  }
+  return out
+}
+
 for (const lang of INTERFACE_LANGS)
   test(`${lang}: nothing cut, covered, glued or off the screen on the new screens`, async ({ page }) => {
     test.setTimeout(420_000)
@@ -80,6 +108,12 @@ for (const lang of INTERFACE_LANGS)
         const g = await page.evaluate((l) => (window as unknown as { __va_geometry: (l: string) => string[] }).__va_geometry(l), lang)
         const f = await page.evaluate(check)
         const here = [...new Set([...g, ...f])].filter((x) => !known(x)).map((x) => `${at}: ${x}`)
+        for (const x of await page.evaluate(brokenWords)) if (!known(x)) here.push(`${at}: ${x}`)
+        // The suhoor and the iftar whole on the screen, nothing dragged (daily/ramadan/narrow.ts); from 390 the fast's length too, but
+        // where its longest word is wider than the room left («Длительность», «давомийлиги», «നോമ്പിന്റെ»).
+        const heads = await page.locator('[data-testid=ramadan-table][data-view=suhoor] thead th').evaluateAll((ths) => ths.map((e) => ({ t: e.textContent, l: e.getBoundingClientRect().left, r: e.getBoundingClientRect().right })))
+        for (const [i, h] of heads.entries())
+          if ((h.l < -1 || h.r > width + 1) && (i < heads.length - 2 || (width >= 390 && !['ru', 'uz', 'ml'].includes(lang)))) here.push(`${at}: the first view's column past the phone ${Math.round(h.l)}..${Math.round(h.r)} «${h.t}»`)
         const wide = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)
         if (wide > 0) here.push(`${at}: the page ${wide} px wider than the phone`)
         for (const q of sections)
@@ -126,6 +160,8 @@ for (const lang of INTERFACE_LANGS)
       await page.setViewportSize({ width: 390, height: 844 })
       await page.getByTestId('khatma-start').click()
       await expect(page.getByTestId('ramadan-khatma')).toHaveAttribute('data-kind', 'running')
+      // (the sheet, on its way out, stood over the plan)
+      await expect(page.locator('dialog[open]')).toHaveCount(0)
       await look('khatma plan', ['[data-testid=ramadan-khatma]'])
     })
     await part('suhoor', async () => {

@@ -80,7 +80,10 @@ describe('ink-webkit-140: every text measure of the shared tools goes through th
 
   it('cheap: a font whose canvas measure holds the marks (Chrome) is probed once and never drawn; a wrapped text draws only its first and last lines; its lines found by halving', () => {
     const body = centre.slice(centre.indexOf('export function lettersOf('), centre.indexOf('\n}\n', centre.indexOf('export function lettersOf(')))
-    expect(body).toContain('if (!MARKS.test(words) || measureHolds(font, size)) return metric')
+    expect(body).toContain('if ((!edge && !MARKS.test(words)) || measureHolds(font, size)) return metric')
+    // a right-to-left word whose side the engine gives as the advance's own edge is read as drawn too (WebKit: an Urdu chip stood 1.9 px
+    // to one side at 135 %; the Mac, 25 December 2026)
+    expect(body).toContain("const edge = dir === 'rtl' && (metric.left === 0 || Math.abs(metric.right - m.width) < 0.01)")
     expect(centre).toContain('const MARKS = /\\p{M}/u')
     expect(centre).toContain("const PROBE = 'كاملًا بِ'")
     expect(centre).toContain('for (const { rect: r, words, tight: t, middle } of linesOf(node, true)) {')

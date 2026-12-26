@@ -265,8 +265,13 @@ for (const look of ['sky', 'khalil', 'viewer'] as const)
 test('a longer question wraps whole and the box grows with it (ar, 320)', async ({ page }) => {
   const box = await open(page, 'ar', 320, false)
   const h0 = (await box.boundingBox())!.height
-  // three lines in the field at 320: under the 140 px past which a typed question scrolls
+  const whole = () => box.evaluate((e) => e.scrollHeight <= e.clientHeight + 1)
+  // one line over the buttons since 25 December (the field's sides gave it eight points): whole, the box as it was
   await box.fill('ما الحكمة من خلق الله الإنسان؟')
+  await page.waitForTimeout(200)
+  expect(await whole()).toBe(true)
+  // two lines and more in the field at 320: under the 140 px past which a typed question scrolls
+  await box.fill('ما الحكمة من خلق الله الإنسان؟ وما الفرق بين الفرض والسنة؟')
   await page.waitForTimeout(200)
   if (SHOTS) await page.locator('.ask-card form').screenshot({ path: `${SHOTS}/ask-ar-320-big-long${LOOK ? '' : ''}.png` })
   if (LOOK) return
@@ -275,5 +280,5 @@ test('a longer question wraps whole and the box grows with it (ar, 320)', async 
   const ink = await textInk(page)
   expect(ink.top).toBeGreaterThanOrEqual(8)
   expect(ink.height - ink.bottom).toBeGreaterThanOrEqual(8)
-  expect(await box.evaluate((e) => e.scrollHeight <= e.clientHeight + 1)).toBe(true)
+  expect(await whole()).toBe(true)
 })

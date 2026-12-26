@@ -18,6 +18,8 @@
 .dt-head h1 {
   margin: 0;
   flex: 1;
+  /* its words whole: a word wider than the head draws the title smaller (Screen.tsx wholeWords; «жертвоприношения» at 320) */
+  min-width: 0;
   font-size: 1.4375rem;
   font-weight: 500;
   line-height: 1.2;
@@ -192,6 +194,10 @@
   display: flex;
   flex-wrap: wrap;
   gap: 10px;
+}
+/* under a line of words, as far from it as from each other (the mosques with no connection, 26 December 2026) */
+.dt-body + .dt-btn-row {
+  margin-top: 10px;
 }
 .dt-textbtn {
   align-self: center;

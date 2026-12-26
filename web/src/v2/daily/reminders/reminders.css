@@ -19,6 +19,11 @@
   margin: 16px 0 0;
 }
 
+/* the hadith that did not come: its words apart from the note over them */
+.reminder-lost {
+  margin-top: 12px;
+}
+
 /* Friday's whole hadith on a tap, and the Dorar's link beside «سورة الكهف» (add-on 0072-add99 §3). */
 .reminder-whole {
   margin-top: 8px;

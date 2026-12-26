@@ -152,6 +152,17 @@ describe('the switch (VITE_ART_KIT)', () => {
     expect([...list.matchAll(/'assets\/([a-z]+)-\*\.webp'/g)].map((m) => m[1]).sort()).toEqual(names.sort())
     // added to the default build's list, which keeps no webp but the looks' (crash-talal1216.test.ts)
     expect(vite).toContain("'looks/*.webp'].concat(env.VITE_ART_KIT === 'on' ? ART_KIT : [])")
+    // the rule that leaves the pages' heavy pictures out lets these four through, by their weight here, and nothing else
+    const rule = vite.match(/^ +manifestTransforms: \[(\(entries\) => .+)\],$/m)![1]
+    const file = vite.match(/^const ART_KIT_FILE = (\/.+\/)$/m)![1]
+    const most = vite.match(/^const PRECACHE_PICTURE_MAX = ([\d *]+)$/m)![1]
+    const kept = (on?: string) => {
+      const entries = [...Object.values(ART).map((a) => ({ url: `assets/${path.basename(a.file, '.webp')}-CLNxGNih.webp`, size: fs.statSync(path.join(ROOT, a.file)).size })), { url: 'assets/mihrab-door-A1b2C3d4.webp', size: 90_000 }, { url: 'assets/small-A1b2C3d4.webp', size: 9_000 }]
+      const f = new Function('env', 'PRECACHE_PICTURE_MAX', 'ART_KIT_FILE', `return ${rule}`)({ VITE_ART_KIT: on }, eval(most), eval(file)) as (e: { url: string; size: number }[]) => { manifest: { url: string }[] }
+      return f(entries).manifest.map((e) => e.url.replace(/^assets\/|-\w+\.webp$/g, '')).sort()
+    }
+    expect(kept('on')).toEqual(['corner', 'divider', 'headpiece', 'ring', 'small'])
+    expect(kept()).toEqual(['corner', 'divider', 'small'])
   })
   it('the pieces are decoration: hidden from readers, no touch, gone in forced colours', () => {
     for (const f of ['Divider', 'Headpiece', 'TextFrame', 'Ring', 'Star']) {

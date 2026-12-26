@@ -205,12 +205,16 @@ describe('off: the settings as they were (ramadan-148)', () => {
       .replace(/ {6}\{\/\* «منبّه السحور» and «ضبط التاريخ الهجري»[\s\S]*?<\/Suspense>\n/, '')
       .replace(/\/\/ «نمط التصميم».*\n\/\/ VITE_THEME_INK=on only.*\nconst StyleSettings = .*\n/, '')
       .replace(/ {6}\{import\.meta\.env\.VITE_THEME_INK === 'on' && StyleSettings \? \(\n[\s\S]*?\n {6}\) : \(\n {8}(.*)\n {6}\)\}\n/, '      $1\n')
+      // the buttons at the foot: the same six in the same grid, each column as wide as its longest word (small-screens-1225)
+      .replace("import { Actions } from './Actions'\n", '')
+      .replace(/ {6}<Actions>\n([\s\S]*?) {6}<\/Actions>\n/, '      <div className="actions">\n$1      </div>\n')
     expect(strip).toBe(execFileSync('git', ['show', `${BASE}:web/src/components/Sheets.tsx`], { cwd: ROOT, encoding: 'utf8' }))
   })
   for (const lang of ['ar', 'en', 'ur'] as Lang[]) {
     it(`${lang}: SettingsSheet renders the base's markup, in a browser and in the app`, () => {
       // the two rows of Ramadan 1.4.0 are chunks of their own: here, before they load, an empty boundary and nothing else
-      const render = (l: Lang, node: unknown) => bare(renderIn(l, node))
+      // (and the foot's grid with its one class more: the same buttons, small-screens-1225)
+      const render = (l: Lang, node: unknown) => bare(renderIn(l, node)).replace('<div class="actions is-whole">', '<div class="actions">')
       const web = render(lang, h(SettingsSheet, props()))
       expect(web).toBe(render(lang, h(SettingsSheetB, props())))
       expect(web).not.toContain('sp-')
@@ -292,7 +296,7 @@ describe('on: every row of SettingsSheet is in the premium page', () => {
     const src = read('web/src/v2/polish/settings/SettingsPremium.tsx')
     expect(src).toMatch(/<Sheet open=\{lookOpen\} onClose=\{\(\) => setLookOpen\(false\)\} title=\{sky\.section\}>\n\s*<LookSettings\n/)
     expect(src).toMatch(/onClick=\{\(\) => openLook\(\)\} data-testid="sp-look-all"/)
-    expect(execFileSync('git', ['diff', '--stat', BASE, '--', 'web/src/native/AppIconSettings.tsx', 'web/src/native/FajrAlarmSettings.tsx', 'web/src/storage', ':!web/src/storage/erase.ts', 'web/src/trust', ':!web/src/trust/DisputedBadge.tsx', 'web/src/v2/answer', ':!web/src/v2/answer/HadithBox.tsx', ':!web/src/v2/answer/Clarify.tsx', ':!web/src/v2/answer/ReplyAyah.tsx', ':!web/src/v2/answer/TafsirBox.tsx', 'web/src/anylang', ':!web/src/anylang/ready-ui/ko.json', ':!web/src/anylang/WorldSettings.tsx', ':!web/src/anylang/DraftMtNote.tsx', ':!web/src/anylang/anylang.css', ...WORDS.map((f) => `:!${f}`)], { cwd: ROOT, encoding: 'utf8' })).toBe('')
+    expect(execFileSync('git', ['diff', '--stat', BASE, '--', 'web/src/native/AppIconSettings.tsx', 'web/src/native/FajrAlarmSettings.tsx', 'web/src/storage', ':!web/src/storage/erase.ts', 'web/src/trust', ':!web/src/trust/DisputedBadge.tsx', 'web/src/v2/answer', ':!web/src/v2/answer/answer.css', ':!web/src/v2/answer/HadithBox.tsx', ':!web/src/v2/answer/Clarify.tsx', ':!web/src/v2/answer/ReplyAyah.tsx', ':!web/src/v2/answer/TafsirBox.tsx', 'web/src/anylang', ':!web/src/anylang/ready-ui/ko.json', ':!web/src/anylang/WorldSettings.tsx', ':!web/src/anylang/DraftMtNote.tsx', ':!web/src/anylang/anylang.css', ...WORDS.map((f) => `:!${f}`)], { cwd: ROOT, encoding: 'utf8' })).toBe('')
     for (const f of WORDS) expect(beforeArList(f, read(f)), f).toBe(execFileSync('git', ['show', `${BASE}:${f}`], { cwd: ROOT, encoding: 'utf8' }))
     // DisputedBadge.tsx and Clarify.tsx differ by the ayah in «حبر»'s own letters alone (24 December 2026, ReplyAyah.tsx), folding to the base without it
     const folded = read('web/src/trust/DisputedBadge.tsx')
@@ -303,6 +307,11 @@ describe('on: every row of SettingsSheet is in the premium page', () => {
       .replace("import { ReplyAyah } from './ReplyAyah'\n", '')
       .replace(/ {8}\) : import\.meta\.env\.VITE_THEME_INK === 'on' \? \(\n {10}<ReplyAyah id=\{q\.id\} text=\{q\.text\} \/>\n/, '')
     expect(near).toBe(execFileSync('git', ['show', `${BASE}:web/src/v2/answer/Clarify.tsx`], { cwd: ROOT, encoding: 'utf8' }))
+    // answer.css differs by the row of the sources' buttons: 8 points between two of them (CLAUDE.md §8), taken from their sides, and
+    // each 44 wide at the least (25 December 2026); and by the answer's last part, «إن أردت تفصيلًا أكثر», a line over it and no longer a
+    // card in the answer's card (26 December 2026)
+    const row = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/v2/answer/answer.css'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[+-](?![+-])\s*(?!\/\*)\S/.test(l))
+    expect(row).toEqual(['-  gap: 6px;', '+  gap: 8px;', '-  padding: 0 12px;', '+  padding: 0 11px;', '+  min-width: 44px;', '+  justify-content: center;', '+  padding: 8px 0 0;', '+  border-width: 1px 0 0;', '+  border-radius: 0;'])
     // DraftMtNote.tsx differs by the size of its words alone: 13 px in the language picker too (24 December 2026)
     const draft = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/anylang/DraftMtNote.tsx'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[+-](?![+-])/.test(l) && !/^[+-]\s*\/\//.test(l))
     expect(draft.map((l) => l.replace(/ = .*$/, '').replace(/\s+/g, ' '))).toEqual(['- const style', '+ const style'])
@@ -360,6 +369,8 @@ describe('the search', () => {
     expect(Q.fold('قاری')).toBe(Q.fold('قاري'))
     expect(Q.fold('کتاب')).toBe(Q.fold('كتاب'))
     expect(Q.fold('پشتیبان‌گیری')).toBe(Q.fold('پشتیبانگیری'))
+    // (a long name's place to break is no letter: the designs' names, 26 December 2026)
+    expect(Q.fold('Die marokka\u00adnische Rete')).toBe('die marokkanische rete')
     expect(Q.fold('Récitateur')).toBe('recitateur')
     expect(Q.fold('İmsak')).toBe('imsak')
     expect(Q.fold('Cỡ chữ')).toBe(Q.fold('co chu'))

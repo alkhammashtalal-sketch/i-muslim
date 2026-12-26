@@ -1,0 +1,259 @@
+[
+ {
+  "kind": "card: ",
+  "has": ".nc-quote-box «",
+  "why": "The source's own text in its quotation box (CLAUDE.md §3.1 «النص الأصلي في صندوق اقتباس»): a named ornament, accepted by the coordinator, 25 December 2026 20:20, 28.2."
+ },
+ {
+  "kind": "card: ",
+  "has": ".tool-text «",
+  "why": "The source's own text in its quotation box (CLAUDE.md §3.1 «النص الأصلي في صندوق اقتباس»): a named ornament, accepted by the coordinator, 25 December 2026 20:20, 28.2."
+ },
+ {
+  "kind": "card: ",
+  "has": ".dhikr-box «",
+  "why": "The source's own text in its quotation box (CLAUDE.md §3.1 «النص الأصلي في صندوق اقتباس»): a named ornament, accepted by the coordinator, 25 December 2026 20:20, 28.2."
+ },
+ {
+  "kind": "card: ",
+  "has": ".dhikr-quran «",
+  "why": "The source's own text in its quotation box (CLAUDE.md §3.1 «النص الأصلي في صندوق اقتباس»): a named ornament, accepted by the coordinator, 25 December 2026 20:20, 28.2."
+ },
+ {
+  "kind": "card: ",
+  "has": ".dt-hadith",
+  "why": "The source's own text in its quotation box (CLAUDE.md §3.1 «النص الأصلي في صندوق اقتباس»): a named ornament, accepted by the coordinator, 25 December 2026 20:20, 28.2."
+ },
+ {
+  "kind": "card: ",
+  "page": "ward",
+  "has": "span.dt-grade «",
+  "why": "The hadith’s grade in the source’s own words, a badge in the source’s box that takes two lines or more: a label, not a card."
+ },
+ {
+  "kind": "card: ",
+  "has": ".rd-ayah-box «",
+  "why": "The source's own text in its quotation box (CLAUDE.md §3.1 «النص الأصلي في صندوق اقتباس»): a named ornament, accepted by the coordinator, 25 December 2026 20:20, 28.2."
+ },
+ {
+  "kind": "card: ",
+  "has": ".hd-frame «",
+  "why": "The source's own text in its quotation box (CLAUDE.md §3.1 «النص الأصلي في صندوق اقتباس»): a named ornament, accepted by the coordinator, 25 December 2026 20:20, 28.2."
+ },
+ {
+  "kind": "card: ",
+  "has": ".sl-quote «",
+  "why": "The source's own text in its quotation box (CLAUDE.md §3.1 «النص الأصلي في صندوق اقتباس»): a named ornament, accepted by the coordinator, 25 December 2026 20:20, 28.2."
+ },
+ {
+  "kind": "card: ",
+  "page": "answer",
+  "has": "div.frame «",
+  "why": "The source's own text in its quotation box (CLAUDE.md §3.1 «النص الأصلي في صندوق اقتباس»): a named ornament, accepted by the coordinator, 25 December 2026 20:20, 28.2."
+ },
+ {
+  "kind": "card: ",
+  "page": "answer",
+  "has": "div.v2-tbox.tafsir-excerpt «",
+  "why": "The source's own text in its quotation box (CLAUDE.md §3.1 «النص الأصلي في صندوق اقتباس»): a named ornament, accepted by the coordinator, 25 December 2026 20:20, 28.2."
+ },
+ {
+  "kind": "card: ",
+  "has": "details.nc-fold",
+  "why": "The text of the commentary, folded, in the frame it opens in: the source’s own words as the box over it."
+ },
+ {
+  "kind": "card: ",
+  "has": "card: mark «",
+  "why": "A highlight of words inside the text, not a box."
+ },
+ {
+  "kind": "card: ",
+  "has": "aside.nd-made",
+  "why": "«شرح تعليمي أعدّه التطبيق» set apart from the sources’ words by its own ground (0071-add2 §2, 0071-add5 §2): the reader must see where the sources end."
+ },
+ {
+  "kind": "card: ",
+  "has": "div.ng.ng-head",
+  "why": "The name’s meaning at the head of the same ground (0071-add5 §2)."
+ },
+ {
+  "kind": "card: ",
+  "has": "div.hd-opt",
+  "why": "A control of its own frame in the card it belongs to (a choice to press), not a card."
+ },
+ {
+  "kind": "card: ",
+  "has": "div.sp-seg",
+  "why": "A control of its own frame in the card it belongs to (a choice to press), not a card."
+ },
+ {
+  "kind": "card: ",
+  "has": "div.tool-seg",
+  "why": "A control of its own frame in the card it belongs to (a choice to press), not a card."
+ },
+ {
+  "kind": "card: ",
+  "has": "div.segmented",
+  "why": "A control of its own frame in the card it belongs to (a choice to press), not a card."
+ },
+ {
+  "kind": "card: ",
+  "has": "dt-time.is-next",
+  "why": "The next prayer’s place in the table (Talal, 6 December: «داخل مشرابية لونها ذهبي»), not a card."
+ },
+ {
+  "kind": "card: ",
+  "has": "v2-build-entry",
+  "why": "A control of its own frame in the card it belongs to (a choice to press), not a card."
+ },
+ {
+  "kind": "clip: ",
+  "has": "by span.bd-thumb.is-pic",
+  "why": "The picture of a look on its button shows the look’s first screen and is cut by its frame on purpose."
+ },
+ {
+  "kind": "clip: ",
+  "has": "by span.lbp-spt.is-more",
+  "most": 3,
+  "why": "A title on two lines down its spine: the face’s own box is a point or two wider than its line across the spine (1.7 and 1.8 px on 26 December 2026), its letters are not."
+ },
+ {
+  "kind": "edge: ",
+  "page": "words",
+  "has": "section.pe-panel[words-panel]",
+  "why": "The word’s panel is a sheet on the foot of the screen, side to side as every sheet."
+ },
+ {
+  "kind": "edge: ",
+  "page": "qibla",
+  "has": "section.qp-sheet[qp-sheet]",
+  "why": "The qibla’s sheet on the foot of the screen, side to side as every sheet."
+ },
+ {
+  "kind": "glue: ",
+  "has": "button.lbp-sp",
+  "why": "The books of a shelf stand spine to spine, as books do; each is pressed on its whole spine."
+ },
+ {
+  "kind": "glue: ",
+  "has": "button.cp-day",
+  "why": "The month's grid: seven days a row, from 320 points on; the days are the cells of one table and stand as its cells do."
+ },
+ {
+  "kind": "glue: ",
+  "has": "button.cl-day",
+  "why": "The month's grid: seven days a row, from 320 points on; the days are the cells of one table and stand as its cells do."
+ },
+ {
+  "kind": "glue: ",
+  "has": "dt-cal-day",
+  "why": "The month's grid: seven days a row, from 320 points on; the days are the cells of one table and stand as its cells do."
+ },
+ {
+  "kind": "near: ",
+  "has": "button.lbp-sp",
+  "why": "The books of a shelf stand spine to spine, as books do; each is pressed on its whole spine."
+ },
+ {
+  "kind": "near: ",
+  "has": "button.cp-day",
+  "why": "The month's grid: seven days a row, from 320 points on; the days are the cells of one table and stand as its cells do."
+ },
+ {
+  "kind": "latin: ",
+  "page": "lesson-prayer",
+  "has": "li «القرآن الكريم والتفسير ا»",
+  "why": "The lesson’s own credits: a licence, a component or a site by its own name (docs/COMPONENTS.csv), and a name is not translated."
+ },
+ {
+  "kind": "latin: ",
+  "page": "lesson-prayer",
+  "has": "li «الأحاديث ودرجاتها ومخرّج»",
+  "why": "The lesson’s own credits: a licence, a component or a site by its own name (docs/COMPONENTS.csv), and a name is not translated."
+ },
+ {
+  "kind": "latin: ",
+  "page": "lesson-prayer",
+  "has": "li «الأحكام في خانة «حكمه»: »",
+  "why": "The lesson’s own credits: a licence, a component or a site by its own name (docs/COMPONENTS.csv), and a name is not translated."
+ },
+ {
+  "kind": "latin: ",
+  "page": "lesson-prayer",
+  "has": "p «الرفيق مرسوم كله بالكود »",
+  "why": "The lesson’s own credits: a licence, a component or a site by its own name (docs/COMPONENTS.csv), and a name is not translated."
+ },
+ {
+  "kind": "latin: ",
+  "page": "lesson-prayer",
+  "has": "summary «Amiri (@fontsource/amiri»",
+  "why": "The lesson’s own credits: a licence, a component or a site by its own name (docs/COMPONENTS.csv), and a name is not translated."
+ },
+ {
+  "kind": "latin: ",
+  "page": "lesson-prayer",
+  "has": "summary «IBM Plex Sans Arabic (@f»",
+  "why": "The lesson’s own credits: a licence, a component or a site by its own name (docs/COMPONENTS.csv), and a name is not translated."
+ },
+ {
+  "kind": "latin: ",
+  "page": "lesson-prayer",
+  "has": "li «تلاوة الفاتحة: mp3quran.»",
+  "why": "The lesson’s own credits: a licence, a component or a site by its own name (docs/COMPONENTS.csv), and a name is not translated."
+ },
+ {
+  "kind": "latin: ",
+  "page": "lesson-prayer",
+  "has": "li «في الصلوات الأخرى: كلام »",
+  "why": "The lesson’s own credits: a licence, a component or a site by its own name (docs/COMPONENTS.csv), and a name is not translated."
+ },
+ {
+  "kind": "latin: ",
+  "page": "lesson-prayer",
+  "has": "li «ما ليس في موسوعة الأحادي»",
+  "why": "The lesson’s own credits: a licence, a component or a site by its own name (docs/COMPONENTS.csv), and a name is not translated."
+ },
+ {
+  "kind": "latin: ",
+  "page": "lesson-prayer",
+  "has": "li «الدرر السنية (dorar.net)»",
+  "why": "The lesson’s own credits: a licence, a component or a site by its own name (docs/COMPONENTS.csv), and a name is not translated."
+ },
+ {
+  "kind": "latin: ",
+  "page": "lesson-wudu",
+  "has": "li «القرآن الكريم والتفسير ا»",
+  "why": "The lesson’s own credits: a licence, a component or a site by its own name (docs/COMPONENTS.csv), and a name is not translated."
+ },
+ {
+  "kind": "latin: ",
+  "page": "lesson-wudu",
+  "has": "li «الأحاديث ودرجاتها ومخرّج»",
+  "why": "The lesson’s own credits: a licence, a component or a site by its own name (docs/COMPONENTS.csv), and a name is not translated."
+ },
+ {
+  "kind": "latin: ",
+  "page": "lesson-wudu",
+  "has": "li «الأحكام في خانة «حكمه»: »",
+  "why": "The lesson’s own credits: a licence, a component or a site by its own name (docs/COMPONENTS.csv), and a name is not translated."
+ },
+ {
+  "kind": "latin: ",
+  "page": "lesson-wudu",
+  "has": "p «الرفيق مرسوم كله بالكود »",
+  "why": "The lesson’s own credits: a licence, a component or a site by its own name (docs/COMPONENTS.csv), and a name is not translated."
+ },
+ {
+  "kind": "latin: ",
+  "page": "lesson-wudu",
+  "has": "summary «Amiri (@fontsource/amiri»",
+  "why": "The lesson’s own credits: a licence, a component or a site by its own name (docs/COMPONENTS.csv), and a name is not translated."
+ },
+ {
+  "kind": "latin: ",
+  "page": "lesson-wudu",
+  "has": "summary «IBM Plex Sans Arabic (@f»",
+  "why": "The lesson’s own credits: a licence, a component or a site by its own name (docs/COMPONENTS.csv), and a name is not translated."
+ }
+]

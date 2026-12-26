@@ -223,6 +223,7 @@ function NextPrayer({ lang, times, now, place, onCity, occ, after, onFoot, lined
         <button type="button" className="mh-btn mh-setcity" onClick={onCity} data-testid="mihrab-set-city">
           <Fit className="mh-btn-t">{tt.setCity}</Fit>
         </button>
+        {after}
       </section>
     )
   const next = state.next.name as PrayerKey
@@ -680,7 +681,7 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
 
   const [kaaba, setKaaba] = useState<{ state: KaabaState; text: string } | null>(null)
   // the hero's foot, shorter where the app's bar would cover what is first under the belt (foot.ts)
-  const [cut, setCut, low] = useFoot(outer, home && !preview && S.hero.startsWith('mihrab-') && S.band === 'band-kaaba', import.meta.env.VITE_OCC_LANTERNS === 'on' && !!occNow, s430, `${occ?.occasion.key ?? ''} ${occ?.days ?? ''} ${unsaid} ${lang} ${kaaba?.state ?? ''}`)
+  const [cut, setCut, low] = useFoot(outer, home && !preview && S.hero.startsWith('mihrab-') && S.band === 'band-kaaba', import.meta.env.VITE_OCC_LANTERNS === 'on' && !!occNow, s430, `${occ?.occasion.key ?? ''} ${occ?.days ?? ''} ${unsaid} ${lang} ${kaaba?.state ?? ''} ${line.today ? 1 : 0}`)
   const occRef = useRef<HTMLSpanElement>(null)
   useFit(occRef, undefined, [occ?.occasion.key, lang, low])
   // the occasion's words centred in their pill by their ink (CLAUDE.md §8; ink-frames-rules8.ts)

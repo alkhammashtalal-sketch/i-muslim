@@ -201,20 +201,28 @@
         }
       }
       set()
-      // A wrapping row: an item that starts a line has no start margin, and the lines after the first the row gap.
+      // A wrapping row: an item that starts a line has no start margin, and the lines after the first the row gap. An item
+      // that is only lower in its line (a short value centred beside a name of two lines) starts none: a line starts at an
+      // item whose middle is under all that the line in hand holds.
       for (var w = 0; w < wraps.length; w++) {
         var l = wraps[w].list
-        var top = null
+        var line = 0
+        var top = 0
+        var foot = 0
         for (var k = 0; k < l.length; k++) {
           if (l[k].nodeType !== 1) continue
           var t = l[k].offsetTop
-          if (top === null) top = t
-          else if (t > top + 1) {
-            put(l[k], 'margin-top', wraps[w].row)
-            if (k && l[k - 1].nodeType === 1 && l[k - 1].offsetTop < t - 1) {
-              var m = want.get(l[k])
-              if (m) delete m['margin-inline-start']
-            }
+          var tall = l[k].offsetHeight || 0
+          var starts = line > 0 && t > top + 1 && t + tall / 2 >= foot
+          if (!line || starts) {
+            line++
+            top = t
+            foot = t + tall
+          } else foot = Math.max(foot, t + tall)
+          if (line > 1) put(l[k], 'margin-top', wraps[w].row)
+          if (starts && l[k - 1].nodeType === 1) {
+            var m = want.get(l[k])
+            if (m) delete m['margin-inline-start']
           }
         }
       }

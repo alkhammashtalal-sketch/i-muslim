@@ -112,6 +112,14 @@ describe('1 · the bar covers no text', () => {
     expect(r[1]).toMatch(/padding-bottom: calc\(var\(--v2-nav-h, 60px\) \+ 22px \+ 24px\)/)
     // the bar floats 22 px over the edge (v2-shell.css), which this counts
     expect(read('web/src/styles/v2-shell.css')).toMatch(/bottom: calc\(22px \+ env\(safe-area-inset-bottom\)\)/)
+    // and a page that goes down to the phone's own edge there (a foot under the column's) has the home indicator's room with it
+    const shell = read('web/src/styles/v2-shell.css').replace(/\/\*[\s\S]*?\*\//g, '')
+    const down = [...shell.matchAll(/([^{}]+)\{[^}]*margin-bottom: calc\(-1 \* env\(safe-area-inset-bottom\)\);[^}]*\}/g)].flatMap(([, s]) => s.split(',').map((x) => x.trim()))
+    expect(down).toEqual(['.has-v2-nav .scroll.reader:not(.is-reading)', '.has-v2-nav main.page'])
+    for (const s of down) {
+      const last = rules(CSS).filter(([x]) => x.split(',').some((y) => y.trim() === `${P} ${s}`)).pop()
+      expect(last?.[1], s).toMatch(/padding-bottom: calc\(var\(--v2-nav-h, 60px\) \+ 22px \+ 24px \+ env\(safe-area-inset-bottom\)\)/)
+    }
   })
   it('the fade: fixed under the bar (z 19 < the bar’s 20), opaque 16 px over the bar (44 on the home, as it was), gone with the bar', () => {
     const fade = rules(CSS).find(([s]) => s === `${P} .polish-fade`)![1]

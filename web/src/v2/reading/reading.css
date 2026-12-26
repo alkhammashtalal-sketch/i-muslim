@@ -888,6 +888,9 @@
   align-items: center;
   gap: 10px;
   min-height: 68px;
+  /* a name on two lines makes its row taller, so the words of two rows keep 8 px between them (CLAUDE.md §8); a row of one
+     line stays 68 with these and its line */
+  padding: 4px 0 3px;
 }
 .rd-reciter + .rd-reciter {
   border-top: 1px solid var(--border);

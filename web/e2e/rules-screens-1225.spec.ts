@@ -5,6 +5,7 @@ import { SCREENS, setup, type Screen } from './helpers/audit-screens'
 import { frames } from './helpers/frames'
 import { inkCentred } from './helpers/ink'
 import { openOptions } from './helpers/reader-options'
+import { letsOff, type Known } from './helpers/rules-known'
 import { DECOR, measure, scan, type Finding } from './helpers/rules-scan'
 
 // CLAUDE.md §8 «حتى لا يتكرر» on every screen of the app (the rows 9.4 and 2.23 of the delivery's table; Talal 16 December), in Arabic
@@ -15,6 +16,8 @@ import { DECOR, measure, scan, type Finding } from './helpers/rules-scan'
 //   edge     no card on the side of the screen, unless it is named full-bleed;
 //   spacing  no letter-spacing on Arabic; no Latin inside an Arabic line;
 //   centre   the framed controls' words centred by their ink (on the Mac alone, with the phone's fonts).
+// What it does not see: of a page longer than its first eight half screens (2,500 points at 320, 3,800 at 390), what stands between
+// them and its end; and one control drawn over another.
 // The home has its own, in every look (spacing-talal1216.spec.ts, home-top-talal1216.spec.ts), and the top of a page that moves its own
 // (daily-top-1225.spec.ts). A finding known and answered stands in rules-screens-1225-known.json with its reason; what is not there falls.
 //   cd web && npx vite --port <p> & BASE_URL=http://localhost:<p> [RULES_ONLY=times,books] [RULES_OUT=<dir>] npx playwright test e2e/rules-screens-1225.spec.ts --project=mobile
@@ -62,7 +65,6 @@ const PAGES: (Screen & { at?: Record<At, string> })[] = [
 const pick = (all: string[], env?: string) => (env ? all.filter((x) => env.split(',').includes(x)) : all)
 const ONLY = pick(PAGES.map((p) => p.name), process.env.RULES_ONLY)
 
-type Known = { kind: string; page?: string; style?: string; has: string; why: string }
 const KNOWN: Known[] = (() => {
   const f = path.resolve(import.meta.dirname, 'rules-screens-1225-known.json')
   return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, 'utf8')) : []
@@ -110,7 +112,7 @@ async function open(page: Page, p: (typeof PAGES)[number], lang: string, at: At,
 }
 /** What is not in the known list, one line each. */
 const fresh = (p: string, style: string, all: { size: string; f: string }[]) =>
-  all.filter(({ f }) => !KNOWN.some((k) => f.startsWith(k.kind) && (!k.page || k.page === p) && (!k.style || k.style === style) && f.includes(k.has))).map((x) => `${x.size} ${x.f}`)
+  all.filter(({ f }) => !KNOWN.some((k) => letsOff(k, p, style, f))).map((x) => `${x.size} ${x.f}`)
 const keep = (name: string, all: unknown[]) => {
   if (!OUT) return
   fs.mkdirSync(OUT, { recursive: true })
@@ -140,7 +142,7 @@ for (const style of ['ornate', 'ink'] as const)
             })
             const max = await scroller.evaluate((e) => e.scrollHeight - e.clientHeight)
             const step = Math.max(200, Math.floor(s.h / 2))
-            for (let y = 0, n = 0; n < 9; y = Math.min(max, y + step), n++) {
+            for (let y = 0, n = 0; n < 9; y = n === 7 ? max : Math.min(max, y + step), n++) {
               await scroller.evaluate((e, y) => ((e as HTMLElement).scrollTop = y), y)
               await frames(page)
               const within = (await page.locator('dialog[open]').count()) ? 'dialog[open]' : undefined

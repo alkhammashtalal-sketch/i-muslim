@@ -212,7 +212,7 @@ for (const lang of LANGS) {
     const a = await measure(page, `${lang} goals`, [
       ['tick', list.locator('.dt-goal-tick'), 'both'],
       ['remind', list.getByTestId('goal-remind'), 'both'],
-      ['add-goal', page.locator('.dt-btn-wide'), 'y'],
+      ['add-goal', page.locator('.dt-btn-wide'), 'both'],
       ['edit', page.locator('.dt-textbtn'), 'y'],
     ])
     await list.getByTestId('goal-remind').first().click()
@@ -253,7 +253,7 @@ for (const lang of LANGS) {
     await page.goto('/today/goals')
     await expect(page.locator('.dt-btn-wide').first()).toBeVisible()
     await measure(page, `${lang} base-goals`, [
-      ['add-goal', page.locator('.dt-btn-wide'), 'y'],
+      ['add-goal', page.locator('.dt-btn-wide'), 'both'],
       ['edit', page.locator('.dt-textbtn'), 'y'],
     ])
   })

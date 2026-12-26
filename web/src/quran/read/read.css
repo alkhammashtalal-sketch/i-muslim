@@ -408,6 +408,18 @@ div.rdr-row {
   color: var(--muted);
   text-align: end;
 }
+/* A row's name and what is chosen, side by side: each as wide as its longest word at the least, so no word runs past its half
+ * (Malayalam, Uzbek, German at 320); on two lines only where the two longest words do not stand on one (a large text). */
+.rdr-row.has-value {
+  flex-wrap: wrap;
+  row-gap: 4px;
+}
+.has-value > .rdr-row-main,
+.has-value > .rdr-row-value {
+  flex: 1 1 0;
+  min-width: min-content;
+  max-width: max-content;
+}
 .rdr-row-own {
   flex: 0 1 auto;
   min-width: 0;

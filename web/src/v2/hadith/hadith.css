@@ -215,6 +215,10 @@
   font-weight: 500;
   cursor: pointer;
 }
+/* (a word alone in its button, nothing to open: «أعد المحاولة») */
+.hd-fold.is-word {
+  justify-content: center;
+}
 .hd-fold svg {
   flex: none;
   transition: transform 160ms ease;

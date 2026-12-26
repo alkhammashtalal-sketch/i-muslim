@@ -485,6 +485,14 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
     expect(footFor({ line: 590, band: 700, next: 740 }, 587, 0.872, true)).toBe(Math.ceil(11 / 0.872))
     // no next prayer on the page (a city not chosen yet)
     expect(footFor({ line: 570, band: null, next: null }, 587, 1, true)).toBe(0)
+    // the button that asks for a city stands in its place then, sixteen points under the band and 44 high (Arabic, 390 by 844: it was
+    // from 731.8 to 775.8, behind the bar, 728 to 788); the occasion's line is under it where the phone has no room for both, and the
+    // page is laid again once a city is chosen on it
+    expect(footFor({ line: 657.8, band: 715.8, next: 775.8 }, 728, 390 / 430, false)).toBe(62)
+    expect(read('web/src/v2/home/mihrab/foot.ts').match(/querySelector\('\.mh-next \.mh-setcity'\)|: city\(\)/g)).toHaveLength(3)
+    const home = read('web/src/v2/home/mihrab/MihrabHome.tsx')
+    expect(home).toMatch(/data-testid="mihrab-set-city">[\s\S]{0,120}<\/button>\s*\{after\}/)
+    expect(home).toMatch(/ = useFoot\([^\n]* \$\{line\.today \? 1 : 0\}`\)/)
     // «بعد ٨ ساعات و١٦ دقيقة» beside «الفجر»: a little smaller; an English one, to its own row at its own size; a longer one no
     // wider than the row, and never under the least
     expect(whenSize(342, 98, 14, 235)).toBe(0.978)
@@ -524,19 +532,21 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
     const name = (wide: number, up = 32, down = 9) => ({ wide, up, down })
     const wait = (wide: number, up = 21, down = 6) => ({ wide, up, down })
     // «when» beside the name where it fits from WHEN_LEAST of its size, and else on a row of its own, there no larger than the
-    // name's own proportion and never under WHEN_LEAST for that
+    // name's own proportion, down to the name's least (at 0.78 a Russian day lacked 1.7 points at 390, on GitHub, 26 December)
     expect(whenLaid(342, 98, 14, 200, NAME_LEAST)).toEqual({ k: 1, own: false })
     expect(whenLaid(342, 98, 14, 235, NAME_LEAST)).toEqual({ k: 0.978, own: false })
     expect(whenLaid(342, 160, 14, 262, 1)).toEqual({ k: 1, own: true })
     expect(whenLaid(342, 160, 14, 262, 0.9)).toEqual({ k: 0.9, own: true })
-    expect(whenLaid(342, 160, 14, 262, NAME_LEAST)).toEqual({ k: WHEN_LEAST, own: true })
+    expect(whenLaid(342, 160, 14, 262, NAME_LEAST)).toEqual({ k: NAME_LEAST, own: true })
+    expect(NAME_LEAST).toBeLessThan(WHEN_LEAST)
     // (one that must be smaller still to be no wider than the row stays so)
-    expect(whenLaid(342, 160, 14, 480, NAME_LEAST)).toEqual({ k: 0.712, own: true })
+    expect(whenLaid(342, 160, 14, 480, 1)).toEqual({ k: 0.712, own: true })
+    expect(whenLaid(342, 160, 14, 500, NAME_LEAST)).toEqual({ k: 0.684, own: true })
     // the room under the band: one row, the taller letters of the two and eight points; two rows, both and sixteen
     expect(dayLine([{ name: name(98), wait: wait(200) }], 342, 14, 1)).toBe(8 + 32 + 9)
     expect(dayLine([{ name: name(98, 20, 2), wait: wait(200) }], 342, 14, 1)).toBe(8 + 21 + 6)
     expect(dayLine([{ name: name(160), wait: wait(262) }], 342, 14, 1)).toBe(16 + 41 + 27)
-    expect(dayLine([{ name: name(160), wait: wait(262) }], 342, 14, NAME_LEAST)).toBeCloseTo(16 + 41 + 27 * WHEN_LEAST, 5)
+    expect(dayLine([{ name: name(160), wait: wait(262) }], 342, 14, NAME_LEAST)).toBeCloseTo(16 + 41 + 27 * NAME_LEAST, 5)
     // and of the day's prayers the one that takes most, wherever it stands among them: the same at every hour
     const day = [[70, 200], [98, 235], [90, 200], [160, 262], [98, 200]].map(([n, w]) => ({ name: name(n), wait: wait(w) }))
     for (let i = 0; i < 5; i++) expect(dayLine([...day.slice(i), ...day.slice(0, i)], 342, 14, 1)).toBe(16 + 41 + 27)

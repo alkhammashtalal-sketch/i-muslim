@@ -57,7 +57,8 @@ export function whenSize(room: number, name: number, gap: number, when: number):
   return k >= 1 ? 1 : Math.floor(k * 1000) / 1000
 }
 /** The least the prayer's own name is drawn at, of its size, where the foot has no more to give (a Turkish «Öğle», a Malayalam
- *  name: their letters reach far up and down). «When» on a row of its own keeps its proportion to it, down to WHEN_LEAST. */
+ *  name: their letters reach far up and down). «When» on a row of its own keeps its proportion to it down to there: at 0.78 of its own
+ *  a Russian day («Магриб» over «через 2 часа 59 минут») lacked 1.7 points at 390, and its occasion's line went under the table. */
 export const NAME_LEAST = 0.7
 
 /** The air between the medallion's word (its hint, or the compass's) and the occasion's line under it: mihrab.css. */
@@ -74,7 +75,7 @@ export type Reach = { wide: number; up: number; down: number }
 export function whenLaid(room: number, name: number, gap: number, when: number, size: number): { k: number; own: boolean } {
   const own = (room - name - gap) / when < WHEN_LEAST
   const k = whenSize(room, name, gap, when)
-  return { k: own ? Math.min(k, Math.max(WHEN_LEAST, size)) : k, own }
+  return { k: own ? Math.min(k, Math.max(NAME_LEAST, size)) : k, own }
 }
 /** The room a day's next prayer line takes under the band at its most, eight points of air with it: of the five prayers' names at
  *  `size`, each with the longest wait for it, laid as setLine lays this hour's. Pure. */
@@ -135,7 +136,7 @@ function setLine(page: HTMLElement, size = 1): { foot: number; gives: number; lo
     })
     return lines.length ? band.bottom + dayLine(lines, row[0], row[2], size) : foot
   }
-  return { foot, gives: n.bottom - n.top + (under && size > WHEN_LEAST ? w.bottom - w.top : 0), lowest }
+  return { foot, gives: n.bottom - n.top + (under && size > NAME_LEAST ? w.bottom - w.top : 0), lowest }
 }
 
 /** The foot on a day of no occasion, and whether the line of the next one stands under the prayers' table. An occasion's own foot is
@@ -163,12 +164,14 @@ export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasi
       const [y, bar, short] = [scrolled(page), barTop(page), window.innerHeight < SHORT]
       // (the units given now, as the page draws them)
       const given = (parseFloat(getComputedStyle(page).getPropertyValue('--mh-cut')) || 0) * s
+      // no city chosen yet: the button that asks for one stands in the place of the next prayer's line
+      const city = () => page.querySelector('.mh-next .mh-setcity')?.getBoundingClientRect().bottom
       // the occasion's line with a word over it: under that word, or under the prayers' table (then measured again where it stands)
       if (!word?.getClientRects().length) {
         if (under) return setLow(false)
       } else if (under || over?.matches('.mh-occ')) {
         const least = setLine(page, short ? 1 : NAME_LEAST)
-        const end = short ? page.querySelector('.mh-next .mh-band-svg > rect')?.getBoundingClientRect().bottom : least?.lowest()
+        const end = short ? page.querySelector('.mh-next .mh-band-svg > rect')?.getBoundingClientRect().bottom : least ? least.lowest() : city()
         const to = end !== undefined && staysLow(end + y + given + (under ? under.offsetHeight + UNDER_WORD : 0), bar, s, !!under && !early.current, short ? BAND_CLEAR : 8)
         early.current = document.fonts?.status === 'loading'
         if (to !== !!under) return setLow(to)
@@ -178,12 +181,13 @@ export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasi
       // what the most of the foot leaves lacking, the prayer's name gives, and «when» with it
       for (let k = 1; next && !short && k > NAME_LEAST; ) {
         const lack = next.foot + y + given + 8 - bar - FOOT_MOST * s
-        if (lack <= 0.25) break
+        if (lack <= 0) break
         k = Math.max(NAME_LEAST, Math.floor((k - Math.max(0.01, (lack * k) / next.gives)) * 1000) / 1000)
         next = setLine(page, k)
       }
       const band = page.querySelector('.mh-next .mh-band-svg > rect')?.getBoundingClientRect().bottom
-      set(footFor({ line: foot + y + given, band: band === undefined ? null : band + y + given, next: next && next.foot + y + given }, bar, s, short))
+      const last = next ? next.foot : city()
+      set(footFor({ line: foot + y + given, band: band === undefined ? null : band + y + given, next: last === undefined ? null : last + y + given }, bar, s, short))
     }
     run()
     afterFonts(run)

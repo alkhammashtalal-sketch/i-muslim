@@ -161,9 +161,11 @@ export function linesOnPage(from: Pos, to: Pos): { page: number; a: number; b: n
 // ———————————————————————————— «أهدافي»'s sun path ————————————————————————————
 
 /** The five on the sun's path over the sky (addendum 17:45 §3): Fajr at the right, Dhuhr at the top, Isha at the left,
- *  in the box's fractions; the same in every language (the sky's east and west). The arc is half an ellipse. */
-export const PATH = { cx: 0.5, cy: 0.55, rx: 0.4, ry: 0.45 } as const
-export const PATH_DEG: Record<'fajr' | 'dhuhr' | 'asr' | 'maghrib' | 'isha', number> = { fajr: 20, dhuhr: 90, asr: 130, maghrib: 155, isha: 172 }
+ *  in the box's fractions; the same in every language (the sky's east and west). The arc is half an ellipse. Two stations
+ *  and two names are 8 px apart on every phone, with the next prayer's ring (CLAUDE.md §8; Maghrib's circle touched Isha's
+ *  and Asr's name Dhuhr's circle at 320 with the arc 0.03 higher and the three nearer: goals-premium-140.test.ts). */
+export const PATH = { cx: 0.5, cy: 0.58, rx: 0.4, ry: 0.48 } as const
+export const PATH_DEG: Record<'fajr' | 'dhuhr' | 'asr' | 'maghrib' | 'isha', number> = { fajr: 20, dhuhr: 90, asr: 137, maghrib: 159.2, isha: 180 }
 /** Where a station's name sits: toward the inside of the arc, so the names do not crowd (addendum 17:45 §3). */
 export const LABEL_SIDE: Record<keyof typeof PATH_DEG, 'below' | 'right' | 'left'> = { fajr: 'below', dhuhr: 'right', asr: 'right', maghrib: 'right', isha: 'right' }
 /** The arc as an SVG path in a box of `w` × `h`, from Isha's end to Fajr's (for the dashed line and the soft glow). */

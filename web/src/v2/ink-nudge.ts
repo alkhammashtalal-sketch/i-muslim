@@ -28,8 +28,10 @@ export const NUDGE_FRAMES: Record<string, InkAxes> = {
   '.gr-remove': 'both',
   '.dt-goal-tick': 'both',
   '.dt-goal-remind': 'both',
-  '.dt-btn-wide': 'y',
-  '.dt-form .dt-btn': 'y', // «أضف» and «احفظ وأضف تذكيرًا» in «أضف هدفًا» (add286 §5: «أضف» was 4 px low in ar and ur)
+  // both ways, as the day's screens centre every button of theirs (ink-frames-rules8.ts DAILY_INK): the goals page is watched by
+  // the two, and with one of them up and down alone «أضف هدفًا» stood in one place or 1.5 px beside it, whichever ran last
+  '.dt-btn-wide': 'both',
+  '.dt-form .dt-btn': 'both', // «أضف» and «احفظ وأضف تذكيرًا» in «أضف هدفًا» (add286 §5: «أضف» was 4 px low in ar and ur)
   '.dt-textbtn': 'y',
 }
 
