@@ -270,7 +270,19 @@ describe('the pages', () => {
     const files = new Set([HOME, 'tour.css', 'facts.js', 'app.js', 'i18n/ar.json', ...eager.filter((f): f is string => !!f), ...[...css.matchAll(/url\((fonts\/[^)]*arabic-(?:arabic-)?\d+[^)]*)\)/g)].map((m) => m[1])])
     const sizes = [...files].map((f) => [f, /\.(html|css|js|json|svg)$/.test(f) ? zlib.gzipSync(fs.readFileSync(path.join(PUBLIC, f)), { level: 6 }).length : fs.statSync(path.join(PUBLIC, f)).size] as const)
     expect([...files].filter((f) => f.startsWith('fonts/')).length).toBeGreaterThan(2)
-    expect(sizes.reduce((n, [, b]) => n + b, 0), JSON.stringify(sizes)).toBeLessThan(1_500_000)
+    // and what the style sheet and the tour draw with them: its textures, and the first three steps' screens and their bar (app.js
+    // preload), in the language whose screens weigh most
+    const textures = [...css.matchAll(/url\((img\/[^)]+)\)/g)].map((m) => m[1])
+    expect(textures.length).toBeGreaterThan(2)
+    expect(read('app.js')).toContain('for (var k = from; k < Math.min(STEPS.length, from + 3); k++) shotsOf(STEPS[k]).forEach(warm);')
+    const steps = [...read('app.js').matchAll(/\{id:'[^']+', ch:'[^']+',[^}]*?scr:'([^']+)'/g)].map((m) => m[1]).filter((x) => x !== 'ramadan' || !read('facts.js').includes('"ramadan":[]')).slice(0, 3)
+    expect(steps).toEqual(['welcome', 'home', 'ask'])
+    const bytes = (f: string) => (fs.existsSync(path.join(PUBLIC, f)) ? fs.statSync(path.join(PUBLIC, f)).size : 0)
+    const langs = [...new Set(fs.readdirSync(path.join(PUBLIC, 'img/s')).map((f) => f.split('-')[0]))]
+    const heaviest = Math.max(...langs.map((l) => [...steps, 'nav'].reduce((n, x) => n + bytes(`img/s/${l}-${x}.webp`), 0)))
+    const total = sizes.reduce((n, [, b]) => n + b, 0) + textures.reduce((n, f) => n + bytes(f), 0) + heaviest
+    expect(heaviest).toBeGreaterThan(500_000)
+    expect(total, JSON.stringify({ sizes, heaviest })).toBeLessThan(1_500_000)
   })
 
   it('light only: no dark mode, ever, as in the app (add-on 0072-add64 §1)', () => {
