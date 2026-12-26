@@ -42,7 +42,7 @@ const DEVICES = [
   { key: 'iphone-se', w: 375, h: 667, safe: 20, bottom: 0 },
 ] as const
 // (before noon: between the noon prayer and Asr «الآن» stands under no list, adhkar-model.ts nowPart)
-const TIMES = { day: '2026-12-13T10:30:00+03:00', night: '2026-12-13T22:00:00+03:00' } as const
+const TIMES = { day: '2026-12-13T10:30:00+03:00', night: '2026-12-13T22:00:00+03:00', noon: '2026-12-13T12:30:00+03:00' } as const
 const LANGS = ['ar', 'en', 'ur'] as const
 
 const INK: string[] = []
@@ -253,6 +253,14 @@ for (const d of DEVICES)
 const HIDDEN = ['travel', 'sleep', 'toilet', 'food', 'fasting'] as const
 for (const lang of ['ar', 'en'] as const) {
   const d = DEVICES[0]
+  // between noon and Asr it is the time of neither list (adhkar-model.ts nowPart; the council, 25 December 2026)
+  test(`1b noon ${lang}: «الآن» stands under no list`, async ({ page }) => {
+    await open(page, d, lang, 'noon', '/today/adhkar')
+    await expect(page.locator('.mq-tc')).toHaveCount(3, { timeout: 90_000 })
+    await settle(page)
+    await expect(page.getByTestId('mq-now')).toHaveCount(0)
+    await expect(page.locator('[data-testid^="mq-time-"][aria-current]')).toHaveCount(0)
+  })
   for (const k of HIDDEN)
     test(`6 old link ${lang}: ?part=${k} still opens its section in the frame`, async ({ page }) => {
       await open(page, d, lang, 'day', `/today/adhkar?part=${k}`)

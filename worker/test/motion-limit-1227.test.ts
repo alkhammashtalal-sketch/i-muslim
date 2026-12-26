@@ -11,10 +11,10 @@ const WEB = path.resolve(import.meta.dirname, '../../web')
 const walk = (d: string): string[] => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(path.join(d, e.name)) : [path.join(d, e.name)]))
 const LIMIT = 200
 
-const FAN = 'the cards’ fan turns in 300 ms (Talal’s 250 to 350, cards/CardsSheet.tsx), and its shade with it'
-const DAY = 'the home’s own picture: the sun’s way drawn once as the page comes (the approved hero)'
+const FAN = 'the cards’ fan turns in 300 ms (Talal’s 250 to 350, relay 0072-add253 §1), and its shade with it'
+const DAY = 'the home’s own picture: the sun’s way drawn once as the page comes, 2.4 s and 1.1 s, and one glint (relay 0072-add255 §2.2 and §2.3)'
 const SKY = 'the sky’s stars, a state'
-const FEAST = 'the occasions’ layer: its lanterns and stars come down once (the approved Islamic art, 24 December)'
+const FEAST = 'the occasions’ layer alone, by Talal’s word «في مؤثرات» (topics/islamic-art-1224.md): its lanterns and stars come down once'
 const ALLOWED: Record<string, string> = {
   'src/v2/cards/cards-fan.css|.cd-card::before, .cd-card::after': FAN,
   'src/v2/home/glass/arc.css|.g2-done': DAY,
@@ -65,6 +65,23 @@ describe('motion', () => {
     }
     expect([...found.keys()].filter((k) => !(k in ALLOWED))).toEqual([])
     expect(Object.keys(ALLOWED).filter((k) => !found.has(k)), 'gone: drop it from ALLOWED').toEqual([])
+  })
+
+  // the motions the scripts write themselves, each by its constant; any other length there comes from the tokens below
+  it('the scripts’ own: the turns of the fan and of the pages, and a design’s cards turning over', () => {
+    const read = (f: string) => fs.readFileSync(path.join(WEB, 'src', f), 'utf8')
+    const fan = read('v2/cards/CardsSheet.tsx')
+    // the fan by the person 300 ms (Talal’s 250 to 350, 0072-add253 §1); by itself the board’s 700, its fade 600
+    expect(fan).toMatch(/FAN_MOTION = \{ user: 300, auto: 700,/)
+    expect(fan).toMatch(/const fade = mode === 'user' \? FAN_MOTION\.user : 600/)
+    // the cards turned over to a design chosen (0072-add169 §١)
+    expect(fan).toMatch(/FLIP = \{ stagger: 70, turn: 420, swap: 520, done: 1150 \}/)
+    // the pages under the finger, as the fan
+    expect(read('paging/drag.ts')).toMatch(/TURN_MOTION = \{ user: 300,/)
+    const own = walk(path.join(WEB, 'src'))
+      .filter((f) => /\.tsx?$/.test(f))
+      .flatMap((f) => [...fs.readFileSync(f, 'utf8').matchAll(/style\.(?:transition|animation) = [^\n]*?(\d+)ms|\bduration: (\d+)/g)].map((m) => [path.relative(WEB, f), Number(m[1] ?? m[2])] as const))
+    expect(own.filter(([, ms]) => ms > LIMIT)).toEqual([])
   })
 
   it('the tokens the premium screens take their motions from are within it', () => {
