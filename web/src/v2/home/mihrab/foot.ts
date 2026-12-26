@@ -210,8 +210,10 @@ function setLine(page: HTMLElement, size = 1): { foot: number; gives: number; lo
  *  measures them (a long line stands on two rows; measured on one it went to and fro at the usual text size too). `on`: the mihrab's hero, on the page itself and not in a preview. */
 export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasion: boolean, s: number, key: string, [low, setLow]: [boolean, (low: boolean) => void]): [number, (n: number) => void, boolean] {
   const [cut, set] = useState(0)
-  // whether that was decided before the page's fonts were in: then it is decided anew with them
-  const early = useRef(false)
+  // the page (its words, scale and window) that place was last decided for with the fonts in: on any other it is decided anew, with no
+  // points to spare asked of it. The home's first measure is at its full size, before its scale is known, and a Malay line went under
+  // the table by it and stayed there (premium, 390 by 844, on the way back from an answer: runs 52016213930, 52019756379)
+  const held = useRef('')
   const turns = useRef<Turns>({ ...NO_TURNS })
   useLayoutEffect(() => {
     if (!on) {
@@ -243,9 +245,10 @@ export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasi
       } else if (under || over?.matches('.mh-occ')) {
         const least = setLine(page, short ? 1 : NAME_LEAST)
         const end = short ? page.querySelector('.mh-next .mh-band-svg > rect')?.getBoundingClientRect().bottom : least ? least.lowest() : city()
-        const to = end !== undefined && staysLow(end + y + given + (under ? under.offsetHeight + UNDER_WORD : 0), bar, s, !!under && !early.current, short ? BAND_CLEAR : 8)
-        early.current = document.fonts?.status === 'loading'
-        if (to !== !!under && mayTurn(turns.current, `${key} ${s} ${window.innerWidth} ${restHeight()}`, to, performance.now())) return setLow(to)
+        const of = `${key} ${s} ${window.innerWidth} ${restHeight()}`
+        const to = end !== undefined && staysLow(end + y + given + (under ? under.offsetHeight + UNDER_WORD : 0), bar, s, !!under && held.current === of, short ? BAND_CLEAR : 8)
+        held.current = document.fonts?.status === 'loading' ? '' : of
+        if (to !== !!under && mayTurn(turns.current, of, to, performance.now())) return setLow(to)
       }
       const foot = line.getBoundingClientRect().bottom
       let next = setLine(page)

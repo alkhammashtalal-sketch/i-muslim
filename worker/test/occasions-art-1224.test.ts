@@ -584,8 +584,9 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
     expect(home).toContain('<span className="mh-next-in" data-day={day}>{when}</span>')
     expect(foot).toContain("(when.dataset.day ?? '').split('\\n')")
     // decided again once the fonts are in, and when the band's title, on two lines before its face came, is on one
-    expect(foot).toContain("early.current = document.fonts?.status === 'loading'")
-    expect(foot).toContain('!!under && !early.current')
+    expect(foot).toContain("held.current = document.fonts?.status === 'loading' ? '' : of")
+    // …and so is one decided at another scale or window, as the home's first measure is
+    expect(foot).toContain('!!under && held.current === of')
     expect(foot).toContain("page.querySelectorAll('.mh-next-name, .mh-next-in, .mh-next .mh-band-title')")
   })
   it('the occasion’s line under the prayers’ table: not on the Eid’s day, whose band names it; by its night, and in Ramadan for the occasion after, as before', async () => {
