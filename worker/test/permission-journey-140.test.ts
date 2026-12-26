@@ -166,6 +166,12 @@ describe('the gentle card «فعّل من الإعدادات»', () => {
     expect(J.nextCard({ ledger: l, states, needed, hasPlace: false, now: at(3 * DAY + 180_000) })).toBeNull()
     expect(J.nextCard({ ledger: l, states, needed, hasPlace: false, now: at(4 * DAY + 60_000) })).toBe('location')
   })
+  it('a clock that was a month ahead then holds no card back', () => {
+    const wrong = at(30 * DAY)
+    const l = J.cardShown({ ...done, asked: { notifications: { at: wrong.toISOString(), state: 'denied' } }, done: { ...done.done!, at: wrong.toISOString() } }, 'location', wrong)
+    const states = { notifications: 'denied', location: 'denied', alarms: 'denied' } as const
+    expect(J.nextCard({ ledger: l, states, needed, hasPlace: false, now: at(2 * DAY) })).toBe('notifications')
+  })
   it('«ليس الآن» is for good; a granted permission or a city picked needs no card; a feature off needs none', () => {
     const l = J.dismissCard(done, 'notifications', at(DAY))
     expect(J.nextCard({ ledger: l, states: { notifications: 'denied' }, needed, hasPlace: true, now: at(30 * DAY) })).toBeNull()
