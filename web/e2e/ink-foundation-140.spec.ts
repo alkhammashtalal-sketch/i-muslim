@@ -46,8 +46,8 @@ const LANGS = ['ar', 'en'] as const
 /** The main screens: the path, and for the settings the sheet opened over the home. */
 const SCREENS: [key: string, path: string][] = [
   ['home', '/'],
-  // the settings over the library: over the home they keep the home's look
-  ['settings', '/books'],
+  // the settings over «اسأل»: over the home they keep the home's look
+  ['settings', '/ask'],
   ['library', '/books'],
   ['quran', '/quran'],
   ['sura', '/quran/36'],
@@ -97,7 +97,8 @@ async function open(page: Page, d: Device, lang: string, at: keyof typeof TIMES 
   await page.waitForTimeout(700)
 }
 const openSettings = async (page: Page) => {
-  await page.locator('[data-testid=mihrab-settings], header .v2-actions button[aria-haspopup="dialog"]').filter({ visible: true }).last().click()
+  // (the build of the new screens has no button for it over the library: its button is on «اسأل», in each style its own)
+  await page.locator('[data-testid=mihrab-settings], [data-testid=aq-settings], [data-testid=ak-settings], header .v2-actions button[aria-haspopup="dialog"]').filter({ visible: true }).last().click({ timeout: 20_000 })
   await page.locator('dialog[open]').first().waitFor()
   await page.waitForTimeout(500)
 }
@@ -260,44 +261,43 @@ test('1b. «حبر» the default; the home in «حبر» is the home in «مزخ
   expect(differ).toEqual([])
 })
 
-test('2. every main screen in both styles, by day and by night (ليس محاكي)', async ({ page }) => {
+// (a test for each phone and language: one of all ran out of its fifteen minutes)
+for (const d of DEVICES) for (const lang of LANGS) test(`2. every main screen in both styles, by day and by night (ليس محاكي): ${d.key} ${lang}`, async ({ page }) => {
   test.skip(MODE !== 'on', 'the build with VITE_THEME_INK=on')
   const want = {
     day: { bg: 'rgb(244, 239, 229)', theme: '#F4EFE5', scheme: 'light', light: 'duha' },
     night: { bg: 'rgb(13, 24, 40)', theme: '#0D1828', scheme: 'dark', light: 'early' },
   }
   const ornateBar: Record<string, unknown> = {}
-  for (const d of DEVICES)
-    for (const lang of LANGS)
-      for (const [key, route] of SCREENS)
-        for (const style of ['ornate', 'ink'] as const)
-          for (const at of ['day', 'night'] as const) {
-            await open(page, d, lang, at, route, { style })
-            if (key === 'settings') await openSettings(page)
-            const name = `${d.key}-${lang}-${key}-${style}-${at}`
-            const r = await root(page)
-            expect(r.style, name).toBe(style)
-            // the bottom bar as it is in «مزخرف», every computed style of it (Talal 10:21)
-            const look = await barLook(page)
-            if (style === 'ornate') ornateBar[at] = look
-            else expect(look, `${name} the bottom bar`).toEqual(ornateBar[at])
-            // the home keeps its look (1b): its mark, its own bars
-            if (style === 'ink' && key === 'home') expect(r, name).toMatchObject({ ink: at, home: true, theme: '#9FC0E8', inkSheets: true })
-            else if (style === 'ink') {
-              expect(r, name).toMatchObject({ ink: at, home: false, light: want[at].light, bg: want[at].bg, theme: want[at].theme, scheme: want[at].scheme, inkSheets: true })
-              expect(await page.locator('body > .ink-light').count(), name).toBe(1)
-              // nothing wider than the screen
-              expect(await page.evaluate(() => document.documentElement.scrollWidth), name).toBeLessThanOrEqual(d.w)
-            } else expect(r, name).toMatchObject({ ink: null, light: null, inkSheets: false, theme: '#9FC0E8' })
-            await shot(page, name)
-          }
+  for (const [key, route] of SCREENS)
+    for (const style of ['ornate', 'ink'] as const)
+      for (const at of ['day', 'night'] as const) {
+        await open(page, d, lang, at, route, { style })
+        if (key === 'settings') await openSettings(page)
+        const name = `${d.key}-${lang}-${key}-${style}-${at}`
+        const r = await root(page)
+        expect(r.style, name).toBe(style)
+        // the bottom bar as it is in «مزخرف», every computed style of it (Talal 10:21)
+        const look = await barLook(page)
+        if (style === 'ornate') ornateBar[at] = look
+        else expect(look, `${name} the bottom bar`).toEqual(ornateBar[at])
+        // the home keeps its look (1b): its mark, its own bars
+        if (style === 'ink' && key === 'home') expect(r, name).toMatchObject({ ink: at, home: true, theme: '#9FC0E8', inkSheets: true })
+        else if (style === 'ink') {
+          expect(r, name).toMatchObject({ ink: at, home: false, light: want[at].light, bg: want[at].bg, theme: want[at].theme, scheme: want[at].scheme, inkSheets: true })
+          expect(await page.locator('body > .ink-light').count(), name).toBe(1)
+          // nothing wider than the screen
+          expect(await page.evaluate(() => document.documentElement.scrollWidth), name).toBeLessThanOrEqual(d.w)
+        } else expect(r, name).toMatchObject({ ink: null, light: null, inkSheets: false, theme: '#9FC0E8' })
+        await shot(page, name)
+      }
 })
 
 test('3. «نمط التصميم» and «المظهر»: «حبر» the default, the cards, the four choices, at once, and only muslim.style.v1 written', async ({ page }) => {
   test.skip(MODE !== 'on', 'the build with VITE_THEME_INK=on')
   for (const d of DEVICES)
     for (const lang of LANGS) {
-      await open(page, d, lang, 'day', '/books')
+      await open(page, d, lang, 'day', '/ask')
       await openSettings(page)
       const block = page.getByTestId('style-settings')
       await block.scrollIntoViewIfNeeded()
@@ -366,86 +366,84 @@ test('4. no change while reading: Maghrib passes on an open page; the next scree
   expect(await page.evaluate(() => getComputedStyle(document.querySelector('.ink-light')!).animationName)).toBe('none')
 })
 
-test('5. the bar never covers the last row: each of the 10 screens in «حبر», by day and by night, to its end', async ({ page }) => {
+for (const d of DEVICES) for (const lang of LANGS) test(`5. the bar never covers the last row: each of the 10 screens in «حبر», by day and by night, to its end: ${d.key} ${lang}`, async ({ page }) => {
   test.skip(MODE !== 'on', 'the build with VITE_THEME_INK=on')
   const under: string[] = []
   const seen: string[] = []
-  for (const d of DEVICES)
-    for (const lang of LANGS)
-      for (const [key, route] of SCREENS)
-        for (const at of ['day', 'night'] as const) {
-          await open(page, d, lang, at, route)
-          if (key === 'settings') await openSettings(page)
-          const name = `${d.key}-${lang}-${key}-ink-${at}`
-          expect(await page.evaluate(() => document.documentElement.dataset.style), name).toBe('ink')
-          // the screens of «يومك» (the times, the qibla, the adhkar) and «المصادر والشكر» have no bar (App.tsx showNav)
-          if ((await page.locator('.v2-nav').count()) === 0) {
-            seen.push(`${name}: no bottom bar on this screen`)
-            continue
-          }
-          // where the bar shows: it is fixed, so its place before the page moves is its place at the end too
-          const bar = await page.locator('.v2-nav').boundingBox()
-          expect(bar, name).not.toBeNull()
-          // to the very end of every scrolling box, and once more when what loads late has come
-          for (let i = 0; i < 3; i++) {
-            await page.evaluate(() => {
-              for (const e of document.querySelectorAll<HTMLElement>('*')) {
-                const o = getComputedStyle(e).overflowY
-                if ((o === 'auto' || o === 'scroll') && e.scrollHeight > e.clientHeight + 1) {
-                  e.style.scrollBehavior = 'auto'
-                  e.scrollTop = e.scrollHeight
-                }
-              }
-              document.documentElement.style.scrollBehavior = 'auto'
-              window.scrollTo(0, document.documentElement.scrollHeight)
-            })
-            await page.waitForTimeout(400)
-          }
-          const last = await page.evaluate(() => {
-            const nav = document.querySelector('.v2-nav')
-            const dlg = document.querySelector('dialog[open]')
-            const scope = dlg ?? document.querySelector('.shell') ?? document.body
-            const sel = 'a[href], button:not([disabled]), input:not([type="hidden"]), select, textarea, summary, [tabindex]:not([tabindex="-1"])'
-            // the page's own rows: not the bar, nothing pinned (a top bar, a floating button), nothing hidden
-            const pinned = (e: Element) => {
-              for (let x: Element | null = e; x && x !== dlg; x = x.parentElement) {
-                const p = getComputedStyle(x).position
-                if (p === 'fixed' || p === 'sticky') return true
-              }
-              return false
+  for (const [key, route] of SCREENS)
+    for (const at of ['day', 'night'] as const) {
+      await open(page, d, lang, at, route)
+      if (key === 'settings') await openSettings(page)
+      const name = `${d.key}-${lang}-${key}-ink-${at}`
+      expect(await page.evaluate(() => document.documentElement.dataset.style), name).toBe('ink')
+      // the screens of «يومك» (the times, the qibla, the adhkar) and «المصادر والشكر» have no bar (App.tsx showNav)
+      if ((await page.locator('.v2-nav').count()) === 0) {
+        seen.push(`${name}: no bottom bar on this screen`)
+        continue
+      }
+      // where the bar shows: it is fixed, so its place before the page moves is its place at the end too
+      const bar = await page.locator('.v2-nav').boundingBox()
+      expect(bar, name).not.toBeNull()
+      // to the very end of every scrolling box, and once more when what loads late has come
+      for (let i = 0; i < 3; i++) {
+        await page.evaluate(() => {
+          for (const e of document.querySelectorAll<HTMLElement>('*')) {
+            const o = getComputedStyle(e).overflowY
+            if ((o === 'auto' || o === 'scroll') && e.scrollHeight > e.clientHeight + 1) {
+              e.style.scrollBehavior = 'auto'
+              e.scrollTop = e.scrollHeight
             }
-            const all = [...scope.querySelectorAll(sel)].filter(
-              (e) =>
-                !nav?.contains(e) &&
-                !e.closest('[inert], [aria-hidden="true"]') &&
-                e.getClientRects().length > 0 &&
-                getComputedStyle(e).visibility !== 'hidden' &&
-                !pinned(e),
-            )
-            const e = all.at(-1)
-            if (!e) return null
-            const r = e.getBoundingClientRect()
-            // what the eye sees at the row's middle: the row itself (or inside it), not the bar
-            const top = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2)
-            return {
-              what: `${e.tagName.toLowerCase()} «${(e.textContent ?? e.getAttribute('aria-label') ?? '').trim().slice(0, 40)}»`,
-              x: r.left,
-              y: r.top,
-              w: r.width,
-              h: r.height,
-              byBar: !!(top && nav?.contains(top)),
-              inDialog: !!dlg,
-            }
-          })
-          expect(last, name).not.toBeNull()
-          const b = bar!
-          const l = last!
-          const meets = l.x < b.x + b.width && l.x + l.w > b.x && l.y < b.y + b.height && l.y + l.h > b.y
-          seen.push(`${name}: ${l.what} ends at ${Math.round(l.y + l.h)}, the bar from ${Math.round(b.y)}${l.inDialog ? ' (in the sheet, over the bar)' : ''}`)
-          // a sheet stands over the bar (its top layer), so there the eye's test alone; on a page, no overlap at all
-          if (l.byBar || (!l.inDialog && meets)) under.push(`${name}: ${l.what} ${JSON.stringify(l)} bar ${JSON.stringify(b)}`)
+          }
+          document.documentElement.style.scrollBehavior = 'auto'
+          window.scrollTo(0, document.documentElement.scrollHeight)
+        })
+        await page.waitForTimeout(400)
+      }
+      const last = await page.evaluate(() => {
+        const nav = document.querySelector('.v2-nav')
+        const dlg = document.querySelector('dialog[open]')
+        const scope = dlg ?? document.querySelector('.shell') ?? document.body
+        const sel = 'a[href], button:not([disabled]), input:not([type="hidden"]), select, textarea, summary, [tabindex]:not([tabindex="-1"])'
+        // the page's own rows: not the bar, nothing pinned (a top bar, a floating button), nothing hidden
+        const pinned = (e: Element) => {
+          for (let x: Element | null = e; x && x !== dlg; x = x.parentElement) {
+            const p = getComputedStyle(x).position
+            if (p === 'fixed' || p === 'sticky') return true
+          }
+          return false
         }
-  if (SHOTS) fs.writeFileSync(path.join(SHOTS, 'last-row-vs-bar.txt'), `${seen.join('\n')}\n`)
+        const all = [...scope.querySelectorAll(sel)].filter(
+          (e) =>
+            !nav?.contains(e) &&
+            !e.closest('[inert], [aria-hidden="true"]') &&
+            e.getClientRects().length > 0 &&
+            getComputedStyle(e).visibility !== 'hidden' &&
+            !pinned(e),
+        )
+        const e = all.at(-1)
+        if (!e) return null
+        const r = e.getBoundingClientRect()
+        // what the eye sees at the row's middle: the row itself (or inside it), not the bar
+        const top = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2)
+        return {
+          what: `${e.tagName.toLowerCase()} «${(e.textContent ?? e.getAttribute('aria-label') ?? '').trim().slice(0, 40)}»`,
+          x: r.left,
+          y: r.top,
+          w: r.width,
+          h: r.height,
+          byBar: !!(top && nav?.contains(top)),
+          inDialog: !!dlg,
+        }
+      })
+      expect(last, name).not.toBeNull()
+      const b = bar!
+      const l = last!
+      const meets = l.x < b.x + b.width && l.x + l.w > b.x && l.y < b.y + b.height && l.y + l.h > b.y
+      seen.push(`${name}: ${l.what} ends at ${Math.round(l.y + l.h)}, the bar from ${Math.round(b.y)}${l.inDialog ? ' (in the sheet, over the bar)' : ''}`)
+      // a sheet stands over the bar (its top layer), so there the eye's test alone; on a page, no overlap at all
+      if (l.byBar || (!l.inDialog && meets)) under.push(`${name}: ${l.what} ${JSON.stringify(l)} bar ${JSON.stringify(b)}`)
+    }
+  if (SHOTS) fs.writeFileSync(path.join(SHOTS, `last-row-vs-bar-${d.key}-${lang}.txt`), `${seen.join('\n')}\n`)
   expect(under).toEqual([])
 })
 

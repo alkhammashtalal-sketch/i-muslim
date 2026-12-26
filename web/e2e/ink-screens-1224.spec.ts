@@ -965,7 +965,8 @@ test('16. the floating bar by night in «حبر» is the approved board’s warm
     })
     return { ground, box: [b.x, b.y, b.width, b.height].map(Math.round), s }
   }
-  for (const x of [SCREENS[2], at('/books', '.v2-nav'), at('/quran/112', '.v2-nav')]) {
+  // (the reading page has no bar: App.tsx showNav)
+  for (const x of [SCREENS[2], at('/books', '.v2-nav'), at('/quran', '.v2-nav')]) {
     const [night, was] = [await read('ink', 'night', x), await read('ornate', 'night', x)]
     for (const [i, v] of [242, 241, 237].entries()) expect(Math.abs(night.ground[i] - v), `${x.route}: ${night.ground}`).toBeLessThanOrEqual(2)
     expect({ box: night.box, s: night.s }, x.route).toEqual({ box: was.box, s: was.s })
