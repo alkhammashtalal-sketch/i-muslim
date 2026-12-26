@@ -25,10 +25,12 @@ export function check(): string[] {
   const scrolls = (cs: CSSStyleDeclaration) => cs.overflowX === 'auto' || cs.overflowX === 'scroll'
   const scrollsAny = (cs: CSSStyleDeclaration) => scrolls(cs) || cs.overflowY === 'auto' || cs.overflowY === 'scroll'
   const ON_PURPOSE = '.dc-hadith-text, .hd-ex.is-cut'
-  // The strip the finger drags sideways, by decision: the suggested questions under the box (add-on 0072-add271, 2 December;
-  // its own spec e2e/ask-strip-0072-add271.spec.ts). The strip is asked to be on the screen, and each of its questions to be
-  // where the drag reaches: inside the width it scrolls through.
-  const STRIP = '.mh-strip'
+  // What the finger drags sideways, by decision: the suggested questions under the box (add-on 0072-add271, 2 December;
+  // its own spec e2e/ask-strip-0072-add271.spec.ts), and the month's table of the times (scope-1.3.2 row 2.5: six times and two
+  // dates a row do not stand on 320 points in letters that are read; the region has its heading's name and takes the keyboard's
+  // focus). The strip is asked to be on the screen, and each of its questions, each of its times, to be where the drag reaches:
+  // inside the width it scrolls through.
+  const STRIP = '.mh-strip, .rm-scroll'
   const reached = (e: Element, strip: Element) => {
     const [r, s] = [e.getBoundingClientRect(), strip.getBoundingClientRect()]
     const rtl = getComputedStyle(strip).direction === 'rtl'

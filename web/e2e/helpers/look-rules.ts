@@ -37,11 +37,33 @@ export const tightControls = (root: Locator) =>
         return { b, touch: b.getBoundingClientRect(), r: bare ? words.getBoundingClientRect() : b.getBoundingClientRect() }
       })
       .filter((x) => x.r.width > 0 && x.r.height > 0)
+    // What rolls beside a part that stands (a sheet's head, its buttons at the foot) passes it at every distance, and behind it
+    // too: the two are compared where the rolling part stands still, its start by a head and its end by a bar at the foot (as
+    // helpers/rules-scan.ts has it).
+    const windowOf = (e: Element): Element | null => {
+      let sticks = false
+      for (let x: Element | null = e; x; x = x.parentElement) {
+        const s = getComputedStyle(x)
+        if (x !== e && /(auto|scroll)/.test(s.overflowY) && x.scrollHeight > x.clientHeight + 1) {
+          if (!sticks) return x
+          sticks = false
+        }
+        if (s.position === 'fixed') return null
+        if (s.position === 'sticky') sticks = true
+      }
+      return null
+    }
+    const rolls = (p: Element, q: Element) => {
+      const [w, o] = [windowOf(p), windowOf(q)]
+      if (!w || w === o || (o && w.contains(o))) return false
+      const [c, r] = [w.getBoundingClientRect(), q.getBoundingClientRect()]
+      return (r.top + r.bottom) / 2 > (c.top + c.bottom) / 2 ? w.scrollHeight - w.clientHeight - w.scrollTop > 1 : w.scrollTop > 0
+    }
     const bad: string[] = []
     for (let i = 0; i < box.length; i++)
       for (let j = i + 1; j < box.length; j++) {
         const [a, c] = [box[i], box[j]]
-        if (a.b.contains(c.b) || c.b.contains(a.b)) continue
+        if (a.b.contains(c.b) || c.b.contains(a.b) || rolls(a.b, c.b) || rolls(c.b, a.b)) continue
         const apart = (p: DOMRect, q: DOMRect) => Math.max(Math.max(p.left, q.left) - Math.min(p.right, q.right), Math.max(p.top, q.top) - Math.min(p.bottom, q.bottom))
         const gap = apart(a.touch, c.touch) < -0.5 ? apart(a.touch, c.touch) : apart(a.r, c.r)
         // rows of one list touch by design (each a full line with its own padding)
