@@ -280,7 +280,7 @@
    "group": "quran",
    "name": { "ar": "موسوعة القرآن الكريم", "en": "The Noble Quran Encyclopedia", "ur": "قرآن کریم انسائیکلوپیڈیا", "id": "Ensiklopedia Al-Qur'an Al-Karim", "ms": "Ensiklopedia Al-Quran Al-Karim", "tr": "Kur'ân-ı Kerîm Ansiklopedisi", "fr": "Encyclopédie du Noble Coran", "es": "Enciclopedia del Noble Corán", "bn": "আল-কুরআনুল কারীম বিশ্বকোষ", "hi": "क़ुरआन करीम विश्वकोश" },
    "take": {
-    "ar": "ترجمات معاني القرآن لـ{n} لغة، ولكل ترجمة إصدارها",
+    "ar": "ترجمات معاني القرآن إلى {n} لغة، ولكل ترجمة إصدارها",
     "en": "Translations of the meanings of the Quran in {n} languages, each with its own version",
     "ur": "{n} زبانوں میں قرآن کے معانی کے تراجم، ہر ترجمے کا اپنا ورژن",
     "id": "Terjemahan makna Al-Qur'an dalam {n} bahasa, masing-masing dengan versinya",

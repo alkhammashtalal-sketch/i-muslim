@@ -4,6 +4,11 @@
  * the page twice; three times where the shared ink sheet (ink-components.css) has a rule of its own. */
 
 /* ---------- The head ---------- */
+.aq-lead {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
 .aq-lang {
   display: inline-flex;
   align-items: center;
@@ -26,6 +31,22 @@
   width: 16px;
   height: 16px;
 }
+/* the way back stands where every page has it, the language after it. Where the title leaves its name no room (a large text on a small
+ * phone: «Deutsch» ran under «Fragen»), its globe stands for it: the name goes whole to a second line, which the button does not show, and
+ * is still said (its label) */
+.aq-lead > .ik-back + .aq-lang {
+  flex: 0 1 auto;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  height: 44px;
+  padding-inline: 2px 4px;
+  overflow: hidden;
+  line-height: 44px;
+  white-space: nowrap;
+}
+.aq-lead > .ik-back + .aq-lang > svg {
+  height: 44px;
+}
 
 /* ---------- With no question yet ---------- */
 .aq-hero {
@@ -39,7 +60,7 @@
 }
 /* two lines on a phone: the other languages' line is longer, and the left-to-right ones' letters larger than Markazi's */
 .aq-hero:lang(ar) {
-  font-size: min(2.375rem, 14vw);
+  font-size: min(2.5rem, 14vw);
 }
 [dir='ltr'] .aq-hero {
   font-size: min(1.75rem, 8.4vw);
@@ -320,6 +341,9 @@
 .ik-page.aq .aq-reply .v2-quote > .cd-make-row {
   flex: 0 1 auto;
   order: 5;
+  /* as high as the button's touch, 44: alone on its row it stood 38 high, and the touch lay 3 over the source's line above it */
+  align-items: center;
+  min-height: 44px;
   margin: 0;
 }
 .ik-page.aq .aq-reply .v2-quote > .quote-meta > .quote-links {
@@ -427,7 +451,7 @@
   background: transparent;
 }
 .ik-page.aq .aq-reply .v2-chips {
-  gap: 0 20px;
+  gap: 8px 20px;
   margin: 0;
 }
 .ik-page.aq .aq-turn .aq-reply .v2-chip {
@@ -599,6 +623,15 @@
   font-weight: 500;
   color: var(--text);
 }
+/* a hadith's words as on every page, Amiri's bold, 22 on a line of 42; a weak one's, when the question is of its grade, are regular */
+.ik-page.aq .aq-reply .sacred.hd-ans-text {
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.9;
+}
+.ik-page.aq .aq-reply .hd-grade[data-weak] .sacred.hd-ans-text {
+  font-weight: 400;
+}
 /* a hadith stands whole in its frame, with nothing cut from its words */
 .ik-page.aq .aq-reply .hd-ans-text.is-folded {
   display: block;
@@ -767,7 +800,7 @@
 .ik-page.aq .aq-reply .card-title {
   margin: 12px 0 0;
   font-family: var(--font-display);
-  font-size: 1.6875rem;
+  font-size: 1.75rem;
   font-weight: 600;
   line-height: 1.35;
   text-wrap: balance;

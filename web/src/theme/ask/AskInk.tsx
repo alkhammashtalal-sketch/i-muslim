@@ -7,16 +7,17 @@
 // manuscript's frame with what they mean outside it.
 //   0 with no question yet: the divider, «اسأل عن الإسلام» and its line, «أسئلة مقترحة», «أسئلتك الأخيرة» with «امسحها» and the line
 //     that says where they are kept, the app's own line;
-//   1 the head: the language, «اسأل», a new conversation and the settings;
+//   1 the head: the way back to that start once something is asked, the language, «اسأل», a new conversation and the settings;
 //   2 «سؤالك» and the question; the level and «مطابق»; the texts' names, the shown one over a gold line; its text in the frame;
 //     where it is from; «استمع»; the tafsir and what follows it; the cards, «احفظ», «كيف وجدنا الإجابة؟», copy and the two thumbs;
 //   3 while it is looked for, its two honest steps; the referral, the apology, a matter with more than one view, no connection
 //     and the errors: their words and their buttons, one of them filled;
 //   4 the question's box, held at the foot.
 import { useEffect, useRef, useState } from 'react'
-import { IconPen, IconSliders } from '../../components/Icons'
+import { IconChevronBack, IconPen, IconSliders } from '../../components/Icons'
 import { SUGGESTIONS } from '../../config/suggestions'
 import { useI18n } from '../../i18n'
+import { TODAY } from '../../v2/daily/strings-today'
 import { IcGlobeSmall } from '../../v2/lang/icons'
 import { reduced } from '../../v2/motion/tokens'
 import { useKept, type AskPage, type AskTurn } from '../../v2/polish/ask/AskPremium'
@@ -32,7 +33,7 @@ import './ask-ink.css'
 const leads = (x: AskTurn) => x.status !== 'done' || (x.res?.type === 'error' && x.res.code === 'server') || (x.res?.type === 'referral' && !x.res.disputed)
 
 export default function AskInk({ p }: { p: AskPage }) {
-  const { t } = useI18n()
+  const { t, lang } = useI18n()
   const stage = useRef<HTMLElement>(null)
   const { turns, online } = p
   const last: AskTurn | undefined = turns[turns.length - 1]
@@ -60,10 +61,17 @@ export default function AskInk({ p }: { p: AskPage }) {
       frames={ASK_FRAMES}
       stageRef={stage}
       lead={
-        <button type="button" className="aq-lang ik-tap" onClick={p.onLang} aria-label={p.langAria} data-testid="aq-lang">
-          <IcGlobeSmall />
-          {p.langLabel}
-        </button>
+        <div className="aq-lead">
+          {last && (
+            <InkIconButton className="ik-back" label={TODAY[lang].back} onClick={p.newChat} testId="aq-back">
+              <IconChevronBack size={22} />
+            </InkIconButton>
+          )}
+          <button type="button" className="aq-lang ik-tap" onClick={p.onLang} aria-label={p.langAria} data-testid="aq-lang">
+            <IcGlobeSmall />
+            {p.langLabel}
+          </button>
+        </div>
       }
       end={
         <>

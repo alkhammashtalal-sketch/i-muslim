@@ -10,6 +10,7 @@ import { useI18n } from '../../i18n'
 import { shareApp } from '../../native/share'
 import { HOME_CARDS } from '../../v2/home/yourday/strings'
 import { InkButton, InkDivider, InkHeadpiece, InkIconButton, InkMarks, InkPage, useWholeShell } from '../kit'
+import { tied } from './tied'
 import './about-ink.css'
 
 export default function AboutInk({ title, children }: { title: string; children: ReactNode }) {
@@ -44,8 +45,12 @@ export default function AboutInk({ title, children }: { title: string; children:
         </InkIconButton>
       }
     >
-      <InkHeadpiece clear>
-        <div className="abi-top">{all.slice(0, 3)}</div>
+      <InkHeadpiece>
+        <div className="abi-top ik-opening">
+          {all[0]}
+          {all[1]}
+          {tied(all[2])}
+        </div>
       </InkHeadpiece>
       <InkDivider />
       <InkMarks of="section > h2" className="abi-page">

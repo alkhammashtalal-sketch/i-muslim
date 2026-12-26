@@ -176,7 +176,8 @@
 }
 /* MushafDownload inside the card, every state as it is */
 .rcp .rcp-cur-dl {
-  padding: 12px 10px 10px;
+  /* (its first line clear of the lapis as it melts into the paper) */
+  padding: 32px 10px 10px;
 }
 .rcp .rcp-cur-dl .dl-card {
   display: grid;
@@ -185,10 +186,11 @@
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr));
   gap: 8px;
   margin: 0;
-  padding: 12px;
-  border-radius: 16px;
-  background: var(--rcp-paper);
-  box-shadow: inset 0 0 0 1px rgba(201, 162, 74, 0.8);
+  padding: 6px 4px;
+  border-radius: 0;
+  /* no box of its own in the card (CLAUDE.md §8) */
+  background: none;
+  box-shadow: none;
   border: 0;
 }
 .rcp .rcp-cur-dl .dl-card > :not(button) {

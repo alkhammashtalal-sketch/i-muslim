@@ -403,7 +403,7 @@ test.describe('the top bar', () => {
   test('the sura, and the juz and page of the ayah at the top, following the scroll; the app’s own header and bar are not here', async ({ page }) => {
     await open(page, '/quran/2')
     await expect(top(page).locator('h1')).toHaveText('البقرة')
-    await expect(at(page)).toHaveText('الجزء ١صفحة ٢')
+    await expect(at(page)).toHaveText('الجزء ١، صفحة ٢') // (a dot beside a number reads as a zero in these numerals)
     await expect(page.locator('.topbar')).toHaveCount(0)
     await expect(page.locator('.v2-nav')).toHaveCount(0)
     const juzOf = (a: number) => (a < 142 ? 1 : a < 253 ? 2 : 3)
@@ -581,7 +581,7 @@ test.describe('«…»', () => {
     await open(page, '/quran/2')
     let sheet = await openOptions(page)
     const rows = await sheet.locator('.rdr-row').evaluateAll((els) => els.map((e) => [e.querySelector('.rdr-row-label')!.textContent, e.querySelector('.rdr-row-value')?.textContent ?? '']))
-    expect(rows.map((r) => r[0])).toEqual(['القارئ', 'طريقة القراءة', 'المصاحف', 'القراءات', 'الخط والحجم', 'تكرار الآيات', 'تنزيل السورة', 'من أول السورة', 'عن هذه الطبعة والتلاوة'])
+    expect(rows.map((r) => r[0])).toEqual(['القارئ', 'طريقة القراءة', 'المصاحف', 'القراءات', 'الخط والحجم', 'تكرار الآيات', 'السورة على جهازك', 'من أول السورة', 'عن هذه الطبعة والتلاوة'])
     const value = Object.fromEntries(rows)
     expect(value['القارئ']).toBeTruthy()
     expect(value['طريقة القراءة']).toBe('صفحة')

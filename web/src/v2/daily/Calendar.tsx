@@ -24,6 +24,7 @@ import { ShareAsCard } from '../cards/ShareAsCard'
 import { shareable } from '../cards/shareable'
 import { isOffline, OFFLINE_LINE } from '../../offline-line/strings'
 import { contentDir } from '../lang/served'
+import { adab } from '../hadith/adab'
 import { fatwa, mawlidExcerpt } from './fatwas'
 import { StoredText } from './StoredText'
 import { IcAdjust, IcBook, IcCalendar, IcCheckBadge, IcChevron, IcChevronPrev, IcQuestion } from './icons'
@@ -365,7 +366,7 @@ export function EventHadith({ event }: { event: CalEvent }) {
   return (
     <div className="dt-hadith">
       <p className="dt-hadith-text" lang="ar" dir="rtl">
-        {h.text}
+        {adab(h.text)}
       </p>
       {h.translation && (
         <p className="dt-hadith-tr" lang={h.translation.lang} dir={contentDir(h.translation.lang)}>

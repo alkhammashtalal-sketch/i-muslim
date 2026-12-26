@@ -365,7 +365,13 @@ export const measure = (page: Page, lang: string) =>
     const ctl = [...scope.querySelectorAll('a[href], button, [role="button"], [role="switch"], [role="radio"], [role="tab"], summary')]
       .filter((e) => seen(e) && !e.closest('.v2-nav'))
       .filter((e, _, all) => !all.some((o) => o !== e && o.contains(e)))
-      .map((e) => ({ e, r: box(e) }))
+      // (only the part of it in its own window: what is under a page's foot bar is painted nowhere)
+      .map((e) => {
+        const [r, c] = [box(e), windowOf(e)?.getBoundingClientRect()]
+        if (!r || !c) return { e, r }
+        const [top, bottom] = [Math.max(r.top, c.top), Math.min(r.bottom, c.bottom)]
+        return { e, r: bottom - top > 0.5 ? new DOMRect(r.left, top, r.width, bottom - top) : null }
+      })
       .filter((x): x is { e: Element; r: DOMRect } => !!x.r)
     for (let i = 0; i < ctl.length; i++)
       for (let j = i + 1; j < ctl.length; j++) {

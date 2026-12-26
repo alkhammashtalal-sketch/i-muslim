@@ -8,7 +8,7 @@ import path from 'node:path'
 import { CARD_IDS } from '../../web/src/v2/home/yourday/model'
 import { describe, expect, it } from 'vitest'
 import data from '../../data/salaf-daily.json'
-import { SALAF_CARDS, salafAttribution, salafIndex, salafOfDay, salafParts, salafShown, salafSource, salafVolPage } from '../../web/src/v2/daily/salaf/salaf-model'
+import { SALAF_CARDS, salafAttribution, salafIndex, salafOfDay, salafParts, salafSaidBy, salafShown, salafSource, salafVolPage } from '../../web/src/v2/daily/salaf/salaf-model'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const SAMPLES = '/Users/talal/i-muslim/relay/w1/0072-salaf/samples.json'
@@ -194,6 +194,14 @@ describe('«من أقوال السلف»: the card', () => {
     expect(salafAttribution({ ...by(32), attribution: 'yurwa', sayer: 'عمر بن الخطاب' })).toBe('يُروى عن عمر بن الخطاب، ولا يثبت')
     expect(salafAttribution(by(32))).toBe('قال عوف بن مالك')
     expect(salafAttribution(by(8))).toBe('قال طلق بن حبيب')
+    // on the page of the sayings and in its list a Companion's name has what is said after it (the council's sharia critic, 25 December
+    // 2026): these four alone among the list's sayers; the cards, the share image and the widget say salafAttribution's
+    const said = [...new Set(SALAF_CARDS.map(salafSaidBy))].filter((x) => x.includes('رضي الله'))
+    expect(said.sort()).toEqual(['قال أبو بكر الصديق رضي الله عنه', 'قال عبد الله بن عمر رضي الله عنهما', 'قال عبد الله بن مسعود رضي الله عنه', 'قال عوف بن مالك رضي الله عنه'].sort())
+    for (const c of SALAF_CARDS) if (!salafSaidBy(c).includes('رضي الله')) expect(salafSaidBy(c)).toBe(salafAttribution(c))
+    expect(salafSaidBy({ ...by(32), attribution: 'yurwa' })).toBe('يُروى عن عوف بن مالك رضي الله عنه، ولا يثبت')
+    for (const f of ['web/src/theme/salaf/SalafInk.tsx', 'web/src/v2/polish/empty/SalafPremium.tsx']) expect(fs.readFileSync(path.join(ROOT, f), 'utf8'), f).not.toContain('salafAttribution')
+    for (const f of ['web/src/v2/daily/salaf/SalafCard.tsx', 'web/src/v2/daily/salaf/SalafShare.tsx', 'web/src/v2/cards/decks.ts']) expect(fs.readFileSync(path.join(ROOT, f), 'utf8'), f).not.toContain('salafSaidBy')
     expect(salafVolPage(by(8))).toBe('ج3، ص65')
     expect(salafVolPage(by(32))).toBe('ص165')
     // The book with its author (add-on 0072-add7 §3.4), then the volume and page.

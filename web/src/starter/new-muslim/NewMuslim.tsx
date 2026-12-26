@@ -11,6 +11,7 @@ import { islamHouseLinks } from './islamhouse'
 import { machineUi, useI18n } from '../../i18n'
 import { MeaningBlock } from '../../quran/Meaning'
 import { hadithPath, navigate, quranPath, starterPath } from '../../quran/route'
+import { ayahTied } from '../../quran/waqf'
 import { contentDir } from '../../v2/lang/served'
 import { fill, num } from '../../v2/daily/format'
 import { IcBook, IcCheckBadge, IcChevron } from '../../v2/daily/icons'
@@ -23,6 +24,7 @@ import { NEW_MUSLIM_QUESTIONS } from './flag'
 import { goToDay, markStep, nextDay, pausePlan, rate, restartPlan, resumePlan, skipDay, startPlan, useNm } from './store'
 import { NM } from './strings'
 import { ShareAsCard } from '../../v2/cards/ShareAsCard'
+import { adab } from '../../v2/hadith/adab'
 import { makeStepDeck } from './share-step'
 import { AYAT, HADITH, hadithIdOf, isAyah, loadLangTexts, type LangTexts } from './texts'
 import { ArtHeadpiece, ArtStar } from '../../v2/ornament/ArtKit'
@@ -76,7 +78,7 @@ export function TextCard({ id, lang, tr }: { id: string; lang: Lang; tr: LangTex
     return (
       <figure className="nm-text nm-ayah-box" data-text={id}>
         <blockquote className="nm-ayah" lang="ar" dir="rtl">
-          {a.text}
+          {ayahTied(a.text)}
         </blockquote>
         <figcaption className="nm-ref">{fill(S.ayahRef, { ref })}</figcaption>
         {lang === 'ar' ? (
@@ -113,7 +115,7 @@ export function TextCard({ id, lang, tr }: { id: string; lang: Lang; tr: LangTex
   return (
     <figure className="nm-text dt-hadith" data-text={id}>
       <blockquote className="dt-hadith-text" lang="ar" dir="rtl">
-        {h.text}
+        {adab(h.text)}
       </blockquote>
       {row && (
         <>
@@ -249,7 +251,7 @@ function StepPage({ step, lang }: { step: NmStep; lang: Lang }) {
         <p className="ss-where">{fill(S.stepOf, { n: num(i + 1, lang), total: num(NM_STEPS.length, lang) })}</p>
         <section className="dt-card dt-pad">
           <Ours lang={lang}>
-            <p className="nm-body">{step.body[lang] ?? step.body.en}</p>
+            <p className="nm-body">{adab(step.body[lang] ?? step.body.en)}</p>
           </Ours>
         </section>
         <section aria-labelledby="nm-texts-h">

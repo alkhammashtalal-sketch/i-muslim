@@ -17,6 +17,7 @@ import { isOffline, OFFLINE_LINE } from '../../../offline-line/strings'
 import { TrSourceLine } from '../ToolParts'
 import { trSource, withMethod2 } from '../tr-source'
 import { useMethod2 } from '../../method2/m2-load'
+import { adab } from '../../hadith/adab'
 import { Screen } from '../Screen'
 import { mawaqifTabPath } from './mawaqif-tab'
 import { fill } from '../format'
@@ -130,7 +131,7 @@ function FullHadith({ item }: { item: MawaqifItem }) {
       ) : (
         <>
           <p className="mq-full-text" lang="ar" dir="rtl">
-            {h.text}
+            {adab(h.text)}
           </p>
           {lang !== 'ar' && h.translation && (
             <p className="mq-full-tr" lang={h.translation.lang} dir={h.translation.lang === 'ur' ? 'rtl' : 'ltr'}>

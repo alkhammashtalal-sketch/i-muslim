@@ -232,7 +232,11 @@ describe('1. the switch VITE_THEME_INK: off, nothing of «حبر» in the build'
     // font in a name's card and its sheet (NameCard.tsx, Names.tsx), «محفوظاتي» (quran/Quran.tsx), the Quran's search
     // (quran/mushaf/SearchPage.tsx), the memorised pages (quran/mushaf/HifzViews.tsx), «عن الترجمات»
     // (v2/sources/AboutTranslations.tsx), «خطتي» (v2/wird/WirdPlan.tsx) and «جلسة خمس دقائق» (v2/wird/FiveMinutes.tsx)
-    const screens = 6 + 3 + 4 + 3 + 6 + 5 + (1 + 2 + 1 + 1 + 1 + 2 + 2 + 1 + 1 + 1 + 1 + 2)
+    // and the frame round the Quran's reading (quran/read/ReaderParts.tsx);
+    // seventh batch: «اختبر حفظك» (v2/wird/SelfTest.tsx), «كلمات
+    // القرآن» (v2/daily/words/WordByWord.tsx), a step of the starting path (starter/StarterStep.tsx), a book of the creed
+    // (library/BookView.tsx) and «تحقّق بنفسك» (verify/Verify.tsx)
+    const screens = 6 + 3 + 4 + 3 + 6 + 5 + (1 + 2 + 1 + 1 + 1 + 2 + 2 + 1 + 1 + 1 + 1 + 2) + (1 + 1 + 1 + 1 + 1) + 1
     expect(ways).toBe(6 + screens)
     expect(read('web/src/main.tsx')).toMatch(/import\.meta\.env\.VITE_THEME_INK === 'on'\n\s+\? import\('\.\/sky-test'\)\.then\(\(m\) => m\.applySkyTest\(\)\)\.then\(\(\) => import\('\.\/theme\/ink-runtime'\)\.then\(\(m\) => m\.startInk\(\), \(\) => undefined\)\)\n\s+: import\('\.\/sky-test'\)\.then\(\(m\) => m\.applySkyTest\(\)\)\n\s+\)\.finally\(start\)/)
     expect(read('web/src/main.tsx')).toMatch(/import\.meta\.env\.VITE_THEME_INK === 'on'\n\s+\? Promise\.all\(\[loadPack\(initialLang\(\)\), w0 && readyUi\(w0\) \? loadReadyUi\(w0\) : null, import\('\.\/theme\/ink-runtime'\)/)
@@ -259,8 +263,9 @@ describe('1. the switch VITE_THEME_INK: off, nothing of «حبر» in the build'
     expect(FLAG_TABLES[id]).toEqual(['VITE_THEME_INK', 'on'])
     for (const f of fs.readdirSync(path.join(ROOT, 'web/src/i18n/packs')).filter((f) => f.endsWith('.json'))) {
       const src = read(`web/src/i18n/packs/${f}`)
-      // the settings' and the font's line 17, and the reading mode's «اضغط تمّ …» (the council of 24 Dec 2026, item 3)
-      expect(Object.keys(JSON.parse(src)[id]), f).toHaveLength(18)
+      // the settings' and the font's line 17, the reading mode's «اضغط تمّ …» (the council of 24 Dec 2026, item 3), and «صُفّر العدّ» (its
+      // fourth round, item 17)
+      expect(Object.keys(JSON.parse(src)[id]), f).toHaveLength(19)
       expect(JSON.parse(dropFlagTables(src, {})!)[id], f).toBeUndefined()
     }
   })
@@ -270,10 +275,14 @@ describe('1. the switch VITE_THEME_INK: off, nothing of «حبر» in the build'
       './fonts/markazi.css',
       './tokens-ink.css',
       './ink-components.css',
+      // seventh batch: the Quran's reading and the sheets over it keep their elements in both looks (quran/read/, quran/mushaf/), so
+      // their dress is here, read before the first sura opens
+      './reader/read-ink.css',
+      './reader/sheets-ink.css',
     ])
     for (const f of all) if (f !== `${THEME}/ink-runtime.ts`) expect(read(f), f).not.toMatch(/ink-styles/)
     expect(read(`${THEME}/ink-runtime.ts`)).toContain("import('./ink-styles')")
-    for (const list of ['boot-css-web.ts', 'boot-css-native.ts']) expect(read(`web/src/styles/${list}`)).not.toMatch(/tokens-ink|ink-components|markazi/i)
+    for (const list of ['boot-css-web.ts', 'boot-css-native.ts']) expect(read(`web/src/styles/${list}`)).not.toMatch(/tokens-ink|ink-components|read-ink|sheets-ink|markazi/i)
   })
 })
 

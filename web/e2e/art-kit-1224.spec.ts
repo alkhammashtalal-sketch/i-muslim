@@ -580,7 +580,8 @@ test.describe('5 with no connection', () => {
       }
       return names()
     })
-    const pictures = kept.filter((u) => PICTURES.test(u))
+    // («حبر»'s own cuts of two of them, headpiece-five and divider-five, are in the copy too in a build that has that style)
+    const pictures = kept.filter((u) => PICTURES.test(u) && !u.includes('-five-'))
     expect(pictures, 'the four pictures in the first visit’s copy').toHaveLength(4)
     await page.close()
     await context.setOffline(true)

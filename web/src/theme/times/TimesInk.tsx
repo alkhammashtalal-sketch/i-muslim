@@ -22,6 +22,7 @@ import { isNative } from '../../native/platform'
 import { WIDGET_STRINGS } from '../../native/widget-strings'
 import { writtenInLatin } from '../../../../shared/langs'
 import { countSepOf } from '../../i18n/digits'
+import { forbiddenNames } from '../../v2/daily/forbidden-names'
 import { duration, fill, gregorianText, hijriWritten, num } from '../../v2/daily/format'
 import { useHijriOffset } from '../../v2/daily/hijri-offset'
 import { IcPin } from '../../v2/daily/icons'
@@ -199,7 +200,7 @@ function Body({ v }: { v: TimesView }) {
       <InkSection>{s.forbiddenTitle}</InkSection>
       <InkList>
         <InkRow
-          title={[s.afterSunrise, s.beforeZawal, s.afterAsr].join(comma)}
+          title={forbiddenNames(lang).join(comma)}
           sub={inForbidden && <span className="ik-now">{inForbidden === 'after_asr' ? s.forbiddenNowAsr : s.forbiddenNowTag}</span>}
           onClick={() => setForbiddenOpen(true)}
           testId="ti-forbidden-open"

@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react'
+import { lazy, useEffect, useRef, useState } from 'react'
 import type { BookResponse, BookSegment } from '../../../shared/api'
 import { useI18n } from '../i18n'
 import { fmt, numFmt } from '../quran/format'
@@ -8,6 +8,10 @@ import { getBook } from './api'
 import { isShurutPassage } from '../trust/shurut'
 import { ShurutNote } from '../trust/ShurutNote'
 import { countsApart } from '../i18n/digits'
+import { InStyle } from '../v2/in-style'
+
+// The book in «حبر» (theme/library/BookInk.tsx), in a build with VITE_THEME_INK=on only; in any other it is null (v2/in-style.tsx).
+const BookInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../theme/library/BookInk')) : null
 
 type Props = {
   book: string
@@ -48,8 +52,8 @@ export function BookView({ book, selected, scrollTo, onOpen, onLoaded }: Props) 
     if (b && scrollTo) document.getElementById(`s-${scrollTo}`)?.scrollIntoView({ block: 'center' })
   }, [b, scrollTo])
 
-  if (data === 'error')
-    return (
+  if (data === 'error') {
+    const failed = (
       <div className="reader-state">
         <p className="card-body" role="alert">
           {t.errConnection}
@@ -59,8 +63,10 @@ export function BookView({ book, selected, scrollTo, onOpen, onLoaded }: Props) 
         </button>
       </div>
     )
-  if (data && data.key === book && !data.b)
-    return (
+    return BookInk ? <InStyle ink={<BookInk title={t.tabBooks}>{failed}</BookInk>} ornate={failed} /> : failed
+  }
+  if (data && data.key === book && !data.b) {
+    const none = (
       <div className="reader-state">
         <p className="card-body">{t.bookNotFound}</p>
         <ReaderLink to="/books" className="text-link">
@@ -68,11 +74,13 @@ export function BookView({ book, selected, scrollTo, onOpen, onLoaded }: Props) 
         </ReaderLink>
       </div>
     )
+    return BookInk ? <InStyle ink={<BookInk title={t.tabBooks}>{none}</BookInk>} ornate={none} /> : none
+  }
 
   const pages = (s: BookSegment) => (s.pageEnd > s.page ? `${num(s.page)}–${num(s.pageEnd)}` : num(s.page))
   const count = b ? b.chapters.reduce((n, c) => n + c.segments.length, 0) : 0
 
-  return (
+  const page = (
     <article className="sura book" aria-busy={!b}>
       <SuraHead>
         <h2 className="sura-title book-title" lang="ar" dir="rtl">
@@ -141,4 +149,5 @@ export function BookView({ book, selected, scrollTo, onOpen, onLoaded }: Props) 
       )}
     </article>
   )
+  return BookInk ? <InStyle ink={<BookInk title={t.tabBooks}>{page}</BookInk>} ornate={page} /> : page
 }

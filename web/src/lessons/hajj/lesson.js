@@ -67,7 +67,7 @@ const T = {
     kicker: ['تمهيد', 'العمرة', 'أيام الحج', 'أحكام تهمّك'],
     replay: 'أعد الحركة', noface: 'بلا ملامح وجه',
     prev: 'السابق', next: 'التالي', count: (i) => `الخطوة ${ar(i + 1)} من ${ar(N)}`,
-    howH: 'الدليل', sayH: 'ماذا تقول', doH: 'ماذا تفعل', rulingH: 'حكمه',
+    howH: 'الدليل', sayH: 'ماذا تقول', doH: 'ماذا تفعل', rulingH: 'الحكم',
     meaningHadith: 'معناه من شرح موسوعة الأحاديث',
     full: 'النص كاملًا كما في الموسوعة',
     hadithSrc: (x) => `موسوعة الأحاديث النبوية المترجمة · الإصدار ${arVersion(x.ar.version)}، رقم ${ar(x.id)}`,
@@ -87,7 +87,7 @@ const T = {
     loading: 'يُحمَّل الرفيق…',
     fromWords: 'من معاني الكلمات في الموسوعة',
     rulingSrc: (title) => `فتاوى ابن باز · ${title}`, openPage: 'افتح الصفحة',
-    rulingNone: 'لم نجد في مصادرنا بعد نصًّا صريحًا في حكمه.',
+    rulingNone: 'لم نجد في مصادرنا بعد نصًّا صريحًا في الحكم.',
     disputedBadge: 'فيها أكثر من قول', disputedText: 'هذه المسألة فيها أكثر من قول عند أهل العلم',
     referralBody: 'تطبيق «مسلم» لا يُصدر حكمًا على الحالات الفردية. يمكنك عرض سؤالك على الجهة الرسمية المختصة.',
     referralButton: 'الرئاسة العامة للبحوث العلمية والإفتاء',
@@ -466,7 +466,7 @@ function footer() {
   const srcs = sec('sources', L === 'ar' ? 'المصادر' : 'Sources', h('ul', {},
     h('li', { text: L === 'ar' ? 'القرآن الكريم والتفسير الميسر وترجمة Sahih International: المصحف الإلكتروني بجامعة الملك سعود (quran.ksu.edu.sa)، كما في بياناتنا.' : 'The Quran, al-Muyassar and the Sahih International translation: quran.ksu.edu.sa, as in our data.' }),
     h('li', { text: L === 'ar' ? 'الأحاديث ودرجاتها ومخرّجوها وشرحها: موسوعة الأحاديث النبوية المترجمة (hadeethenc.com)، العربية v1.7.0 والإنجليزية v1.25.0، بلا تعديل.' : 'The hadith, their grades, attributions and explanation: HadeethEnc (hadeethenc.com), Arabic v1.7.0 and English v1.25.0, unmodified.' }),
-    h('li', { text: L === 'ar' ? 'الأحكام في خانة «حكمه»: من صفحات فتاوى ابن باز على binbaz.org.sa، بنصها ورابطها، قُرئت للقراءة فقط.' : 'The rulings under «Its ruling»: from Ibn Baz’s fatwa pages on binbaz.org.sa, in their words and with their links, read only.' })))
+    h('li', { text: L === 'ar' ? 'الأحكام في خانة «الحكم»: من صفحات فتاوى ابن باز على binbaz.org.sa، بنصها ورابطها، قُرئت للقراءة فقط.' : 'The rulings under «Its ruling»: from Ibn Baz’s fatwa pages on binbaz.org.sa, in their words and with their links, read only.' })))
   const tools = sec('tools', L === 'ar' ? 'الأدوات ورخصها' : 'Tools and their licences',
     h('p', { text: L === 'ar' ? 'الرفيق مرسوم كله بالكود في three.js، ورأسه أملس بلا ملامح وجه. وفي هذا الدرس هو في هيئة المحرم: رأسه مكشوف بلا طاقية، وساعداه مكشوفان، ولا سجادة تحته. ونص كل رخصة أدناه منسوخ من ملف الرخصة الذي جاء مع الأداة نفسها.' : 'The companion is drawn entirely in code with three.js, with a smooth head and no facial features. In this lesson it is in ihram: its head uncovered, with no cap, its forearms bare, and no rug under it. Each licence below is copied from the licence file that came with the tool itself.' }),
     ...(DATA.licenses || []).map((l) => h('details', { class: 'full' }, h('summary', { text: `${l.name} ${l.version} · ${l.license} · ${L === 'ar' ? l.use.ar : l.use.en}` }),

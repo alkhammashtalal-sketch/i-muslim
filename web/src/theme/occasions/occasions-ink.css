@@ -68,7 +68,11 @@
   padding-inline: 0;
 }
 .oi .cd-make-row {
-  margin: 10px 0 0;
+  margin: 12px 0 0;
+}
+/* Friday's: as far from the line over it as from the line under it */
+.oi .reminder-whole + .cd-make-row {
+  margin-top: 16px;
 }
 .oi .cd-make {
   position: relative;
@@ -87,7 +91,7 @@
   position: absolute;
   inset: -4px 0;
 }
-/* the way on: the page's one filled button, and what goes with it under it */
+/* the way on: the page's one filled button, as wide as the column, and what goes with it under it */
 .oi .reminder-go {
   flex-direction: column;
   align-items: center;
@@ -96,6 +100,8 @@
 }
 .oi .reminder-go .tool-btn {
   position: relative;
+  box-sizing: border-box;
+  width: 100%;
   min-height: 50px;
   padding: 8px 28px;
   border: 0;
@@ -105,6 +111,18 @@
   color: var(--bg);
   font-size: 1rem;
   font-weight: 500;
+}
+/* Friday's Kahf: apart from the hadith over it by a hairline, a button in a line, and right under it its own evidence */
+.oi .reminder-go.is-kahf {
+  gap: 2px;
+  margin-top: 16px;
+  padding-top: 22px;
+  border-top: 1px solid var(--hair);
+}
+.oi .reminder-go.is-kahf .tool-btn {
+  background: transparent;
+  box-shadow: inset 0 0 0 1px var(--edge);
+  color: var(--text);
 }
 /* (named from the root, over the shared sheet's text link) */
 :root[data-style='ink'] .oi .reminder-go .reminder-dorar {
@@ -189,7 +207,7 @@
 /* the day's name, the largest on its page */
 .oi .reminder-name {
   margin: 18px 0 4px;
-  font-size: 2.75rem;
+  font-size: 2.5rem;
   font-weight: 700;
   line-height: 1.7;
   color: var(--text);
@@ -233,7 +251,7 @@
 .oi-eid h2 {
   margin: 0;
   font-family: var(--font-display);
-  font-size: 2.625rem;
+  font-size: 2.5rem;
   font-weight: 600;
   line-height: 1.25;
 }

@@ -113,4 +113,13 @@ describe('«أذكار المواقف» (0050 أ)', () => {
     // A note is only ever a line of its own takhrij.
     for (const x of items as (Item & { attribution: string | null; note?: string })[]) if (x.note) expect(x.attribution ?? '').toContain(x.note)
   })
+  it('no face and no person among the situations\u2019 icons (CLAUDE.md \u00a78), and none given to two of them (25 December 2026)', () => {
+    const icon = Object.fromEntries(doc.situations.map((x) => [x.id, x.icon]))
+    expect([icon.anger, icon.sneeze, icon.majlis, icon.iftar, icon.pain]).toEqual(['flame', 'tissue', 'bubbles', 'iftar', 'plaster'])
+    expect([icon.fasting, icon.sick]).toEqual(['lantern', 'hand'])
+    expect(Object.values(icon).filter((x) => ['face', 'person', 'people'].includes(x))).toEqual([])
+    expect(new Set(Object.values(icon)).size).toBe(doc.situations.length)
+    const drawn = fs.readFileSync(path.resolve(import.meta.dirname, '../../web/src/v2/daily/mawaqif/icons.tsx'), 'utf8')
+    for (const x of Object.values(icon)) expect(drawn, x).toMatch(new RegExp(`^  '?${x}'?: `, 'm'))
+  })
 })

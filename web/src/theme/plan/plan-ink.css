@@ -17,7 +17,14 @@
   color: var(--muted);
 }
 
-/* ---------- The top: what is chosen, or the day of the plan ---------- */
+/* ---------- The top: what is chosen, or the day of the plan (right under the divider, with no hairline of its own over it) ---------- */
+.pli .ik-divider {
+  margin-bottom: 0;
+}
+.pli .ik-divider + .pli-top {
+  margin-top: 0;
+  border-top: 0;
+}
 .pli-top {
   display: flex;
   align-items: center;
@@ -135,7 +142,7 @@
 }
 .pli-ring b {
   font-family: var(--font-display);
-  font-size: 1.625rem;
+  font-size: 1.75rem;
   font-weight: 600;
   line-height: 1;
 }
@@ -238,10 +245,6 @@
   color: var(--muted);
   font-weight: 400;
 }
-.pli-save {
-  width: 100%;
-  margin-top: 24px;
-}
 .pli-hadith {
   margin-top: 26px;
 }
@@ -252,7 +255,9 @@
 }
 .pli-block {
   padding: 12px 0 16px;
-  border-bottom: 1px solid var(--hair);
+}
+.pli-block + .pli-block {
+  border-top: 1px solid var(--hair);
 }
 .pli-block-h {
   display: flex;
@@ -294,15 +299,10 @@
   font-weight: 500;
   line-height: 1.6;
 }
-.pli-acts {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 14px;
-}
-.pli-acts > .ik-btn {
-  flex: 1 1 8.5rem;
+.pli-block .pli-did {
+  width: 100%;
   min-height: 46px;
+  margin-top: 14px;
   padding-inline: 14px;
   border-radius: 23px;
   font-size: 0.9375rem;
@@ -366,7 +366,7 @@
   cursor: pointer;
 }
 .pli-more {
-  margin-top: 22px;
+  margin-top: 0;
 }
 .pli-more .ik-row > svg:first-child {
   flex: none;

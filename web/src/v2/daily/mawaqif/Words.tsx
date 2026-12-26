@@ -5,6 +5,7 @@
 import type { CSSProperties } from 'react'
 import { useI18n } from '../../../i18n'
 import { QuranBox } from '../adhkar/QuranBox'
+import { adab } from '../../hadith/adab'
 import { boxText, type MawaqifItem } from './mawaqif-model'
 import { MAWAQIF } from './strings-mawaqif'
 import './mawaqif.css'
@@ -19,7 +20,7 @@ export function Words({ item, id, open, close, boxClass, boxStyle, textClass }: 
         <figure className="mq-wording" id={id} data-testid="mq-wording">
           <figcaption>{MAWAQIF[lang].hadithWording}</figcaption>
           <blockquote lang="ar" dir="rtl">
-            «{boxText(item.segments)}»
+            {adab(`«${boxText(item.segments)}»`)}
           </blockquote>
         </figure>
         {quran && <div data-testid="mq-quran">{quran}</div>}
@@ -29,11 +30,11 @@ export function Words({ item, id, open, close, boxClass, boxStyle, textClass }: 
     item.segments.map((seg, i) => (
       <span key={i} className={item.asides![i] ? 'mq-aside' : undefined}>
         {i ? ' ' : ''}
-        {seg}
+        {adab(seg)}
       </span>
     ))
   ) : (
-    boxText(item.segments)
+    adab(boxText(item.segments))
   )
   return (
     <div className={boxClass} style={boxStyle}>

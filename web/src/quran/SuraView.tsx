@@ -36,6 +36,7 @@ import { countSepOf } from '../i18n/digits'
 import { NowPlaying, ReciterPicker } from '../v2/reading/NowPlaying'
 import { SourceLine, useReadingStrings } from '../v2/reading/ui'
 import { RecitationCredit } from './Listen'
+import { versionText } from '../v2/update/version-text'
 import type { OptionId } from './read/model'
 import { useOptions, useReadingPlace } from './read/useReader'
 import { AboutReadingSheet, ModeSheet, OptionsSheet, ReadingGround, ReadingPlayer, ReadingTop, useReadingLight } from './read/ReaderParts'
@@ -332,7 +333,7 @@ export function SuraView({ sura, selected, scrollTo, last = 1, onOpen, onLoaded,
         <>
           {' · '}
           <a className="text-link" href={quranEncUrl(s.meaning_key, lang)} target="_blank" rel="noopener noreferrer">
-            {fmt(t.quranEncEdition, { v: s.meaning_version ?? '' })}
+            {fmt(t.quranEncEdition, { v: versionText(s.meaning_version ?? '', lang) })}
           </a>
         </>
       )}

@@ -1113,7 +1113,7 @@
   {
    "k": "0abe967b",
    "en": "Its ruling",
-   "ar": "حكمه",
+   "ar": "الحكم",
    "ids": [
     "web/src/lessons/hajj/lesson.js#T/rulingH",
     "web/src/lessons/prayer/lesson.js#T/rulingH",
@@ -1123,7 +1123,7 @@
   {
    "k": "2e8569e3",
    "en": "We have not yet found an explicit text on its ruling in our sources.",
-   "ar": "لم نجد في مصادرنا بعد نصًّا صريحًا في حكمه.",
+   "ar": "لم نجد في مصادرنا بعد نصًّا صريحًا في الحكم.",
    "ids": [
     "web/src/lessons/hajj/lesson.js#T/rulingNone",
     "web/src/lessons/prayer/lesson.js#T/rulingNone",

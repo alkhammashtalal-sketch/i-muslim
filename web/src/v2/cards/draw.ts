@@ -376,7 +376,7 @@ const CLINGS = /^[\u06D6-\u06DD\u06E9\u0660-\u0669]+$/
  *  version («1.7.0») never starts one: it stays with the word before it (decision 75: «موسوعة الأحاديث النبوية المترجمة
  *  ·» over «الإصدار 1.7.0», and «1.7.0» alone on a line in «ورق الذهب»). */
 const SEPARATOR = /^[✦·•|]$/
-const VERSION = /^[([]?v?\d+(?:\.\d+)+[)\].,،؛]*$/
+const VERSION = /^[([]?v?[\d٠-٩۰-۹]+(?:[.٫][\d٠-٩۰-۹]+)+[)\].,،؛]*$/
 /** The words of a store's name never part («App Store», and the Play Store by its name in each language, «بلاي ستور»,
  *  «Play Store», «Gedung Play»…, share-text.ts PLAY_STORE_NAME, add-on 0072-add179 §3: each word goes with the one
  *  before it; the review of decision 75: «· App» kept together left «Store» alone on the closing card's next line). */

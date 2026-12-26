@@ -4015,7 +4015,8 @@
   "licence": "Texto da licença",
   "searchStyle": "estilo, tema, design, visual",
   "searchAppearance": "aparência, escuro, claro, noite, dia, modo escuro",
-  "tapDone": "Toque em “{done}” depois de o dizer."
+  "tapDone": "Toque em “{done}” depois de o dizer.",
+  "countReset": "Contagem zerada"
  },
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "Aparência das ocasiões",

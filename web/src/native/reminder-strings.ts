@@ -60,10 +60,10 @@ const REMINDER_TEXT_BASE: Record<BaseLang, ReminderText> = {
     bidDays: 'الثالث عشر والرابع عشر والخامس عشر من كل شهر هجري',
     monThuDays: 'كل يوم اثنين وكل يوم خميس',
     monThuTitle: 'صيام الاثنين والخميس',
-    openKahf: 'سورة الكهف',
+    openKahf: 'اقرأ سورة الكهف',
     wholeHadith: 'الحديث كاملًا',
     openName: 'صفحة الاسم',
-    openCalendar: 'التقويم',
+    openCalendar: 'افتح التقويم',
   },
   en: {
     friday: 'Friday reminder',

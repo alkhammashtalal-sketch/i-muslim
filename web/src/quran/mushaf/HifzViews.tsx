@@ -2,6 +2,7 @@ import { lazy, useState } from 'react'
 import type { Grade } from 'ts-fsrs'
 import { useI18n } from '../../i18n'
 import { fmt, numFmt } from '../format'
+import { loadPrefs } from '../prefs'
 import { navigate, mushafPagePath } from '../route'
 import { PAGES } from '../../v2/reading/meta'
 import { PageHead } from '../../v2/reading/ui'
@@ -152,7 +153,7 @@ export function HifzPlan() {
   return HifzInk ? (
     <InStyle
       ink={
-        <HifzInk title={m.plan} onBack={() => navigate('/quran')}>
+        <HifzInk title={m.plan} onBack={() => navigate('/quran')} open={p.due.length || p.later.length ? undefined : () => navigate(mushafPagePath(loadPrefs().lastPage ?? 1))}>
           {view.props.children}
         </HifzInk>
       }

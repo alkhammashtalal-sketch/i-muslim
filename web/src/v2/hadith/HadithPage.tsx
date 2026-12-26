@@ -8,6 +8,7 @@ import { hadithPath, navigate } from '../../quran/route'
 import { webOrigin } from '../../api/base'
 import { getHadith, getQuiz, getSameTopic, hadithShareText, isWeak, knownToday, NotFound, quizLang, splitIntro, type Hadith, type HadithBrief, type HadithPair, type QuizQuestion } from './api'
 import { DorarGrade } from './DorarGrade'
+import { adab } from './adab'
 import { GradeBadge } from './GradeBadge'
 import { trSource, withMethod2 } from '../daily/tr-source'
 import { loadMethod2, useMethod2 } from '../method2/m2-load'
@@ -37,6 +38,7 @@ import { hadithDeck } from '../cards/decks'
 import type { Deck } from '../cards/model'
 import { ArtFrame, UNBOXED } from '../ornament/ArtKit'
 import { InStyle } from '../in-style'
+import { versionText } from '../update/version-text'
 import { inShell } from '../daily/soft-top'
 import { digitsIn } from '../../i18n/digits'
 
@@ -288,8 +290,8 @@ export function HadithPage({ id }: { id: string }) {
   const ex = showTr && tr?.explanation ? tr : ar
   const exLang = ex === tr ? trLang : 'ar'
   const long = (ex.explanation?.length ?? 0) > LONG
-  const version = ar.version?.replace(/^v/, '')
-  const sourceDetail = version ? fmt(s.sourceVersion, { v: digits(version) }) : undefined
+  const version = ar.version ? versionText(ar.version, lang) : undefined
+  const sourceDetail = version ? fmt(s.sourceVersion, { v: version }) : undefined
   const sourceLabel = (name: string) => fmt(s.aboutSource, { name })
   const refs = splitReferences(ar.reference)
   // «تأكد من فهمك»: shown when the row in the quiz's language has benefits and kept questions; until they are known
@@ -327,11 +329,11 @@ export function HadithPage({ id }: { id: string }) {
     <div className={`hd-frame${weak ? ' is-weak' : ''}`} style={import.meta.env.VITE_ART_KIT === 'on' && !weak ? UNBOXED : undefined}>
       {split.intro && (
         <p className="hd-intro" lang="ar" dir="rtl">
-          {split.intro}
+          {adab(split.intro)}
         </p>
       )}
       <p className="hd-text" lang="ar" dir="rtl" data-hadith={ar.id}>
-        {split.body}
+        {adab(split.body)}
       </p>
     </div>
   )
@@ -439,7 +441,7 @@ export function HadithPage({ id }: { id: string }) {
                 <li key={x.id} data-understood={x.understood ? '' : undefined}>
                   <a href={hadithPath(x.id)} onClick={(e) => (e.preventDefault(), navigate(hadithPath(x.id)))}>
                     <span className="hd-same-text" lang="ar" dir="rtl">
-                      {x.text}
+                      {adab(x.text)}
                     </span>
                     {x.tr?.text && content !== 'ar' && (
                       <span className="hd-same-tr" lang={x.tr.lang} dir={contentDir(x.tr.lang)}>
@@ -553,7 +555,7 @@ export function HadithPage({ id }: { id: string }) {
       <Sheet open={sheet} onClose={() => setSheet(false)} title={s.sourceSheetTitle}>
         <div className="hd-sheet">
           <p className="hd-sheet-name">{s.sourceName}</p>
-          {version && <Row k={s.rowVersion}>{digits(version)}</Row>}
+          {version && <Row k={s.rowVersion}>{version}</Row>}
           <Row k={s.rowVia}>{s.rowVia_value}</Row>
           <Row k={s.rowShow}>{s.rowShow_value}</Row>
           <a className="hd-open" href={(showTr && tr ? tr : ar).url} target="_blank" rel="noopener noreferrer">

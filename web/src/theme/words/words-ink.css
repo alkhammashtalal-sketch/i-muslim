@@ -1,0 +1,136 @@
+/* «كلمات القرآن» in «حبر» (WordsInk.tsx), read with this page alone. */
+.wdi-wait {
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.wdi .ik-end .wdi-wait {
+  padding-inline-end: 11px;
+  white-space: nowrap;
+}
+/* the same words measured where nothing shows them (WordsInk.tsx useRoom) */
+.wdi-probe {
+  position: absolute;
+  visibility: hidden;
+  white-space: nowrap;
+}
+.wdi-under {
+  margin: 0 0 6px;
+  text-align: center;
+  text-wrap: balance;
+}
+/* (its title in German is one long word) */
+.wdi .ik-title {
+  hyphens: auto;
+}
+.wdi .ik-main {
+  box-sizing: border-box;
+  min-height: 100%;
+  padding-bottom: 0;
+}
+.wdi-ref {
+  margin: 14px 0 18px;
+  text-align: center;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--gold-dark);
+}
+.wdi-words {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 14px;
+  min-height: 7rem;
+  padding: 18px 0;
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+}
+/* the words of the ayah: the app's text face, bold, as the board has them, on one baseline; a word is never broken. (The room over
+ * them is their marks'.) */
+.wdi-w {
+  position: relative;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 16px 12px 0;
+  border: 0;
+  border-radius: 14px;
+  background: transparent;
+  color: var(--text);
+  font-family: var(--font-text);
+  font-size: 2.125rem;
+  font-weight: 700;
+  line-height: 1.3;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.wdi-w[aria-pressed='true'] {
+  color: var(--gold-dark);
+}
+/* the chosen one's ring, set round its ink (WordsInk.tsx useRings) */
+.wdi-w[aria-pressed='true']::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 14px;
+  box-shadow: inset 0 0 0 1.5px var(--gold);
+  transform: translate(var(--x, 0), var(--y, 0));
+}
+.wdi-tap {
+  margin: 14px 0 28px;
+  text-align: center;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+/* the word chosen, on the raised paper to the screen's edges, at the page's foot */
+.wdi-panel {
+  display: flex;
+  flex: none;
+  flex-direction: column;
+  align-items: center;
+  margin: auto calc(-1 * var(--ik-side)) 0;
+  padding: 18px var(--ik-side) calc(30px + env(safe-area-inset-bottom));
+  border-radius: 28px 28px 0 0;
+  background: var(--raised);
+  box-shadow: inset 0 1px 0 var(--hair);
+  text-align: center;
+}
+.has-v2-nav .wdi-panel {
+  padding-bottom: calc(var(--v2-nav-h, 60px) + 44px + env(safe-area-inset-bottom));
+}
+.wdi-wd {
+  margin: 0;
+  font-family: var(--font-text);
+  font-size: 2.75rem;
+  font-weight: 700;
+  line-height: 1.7;
+}
+.wdi-orn {
+  width: 104px;
+  margin: 8px 0 14px;
+}
+.wdi-later {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.45;
+  text-wrap: balance;
+}
+[dir='ltr'] .wdi-later {
+  font-size: 1rem;
+  line-height: 1.55;
+}
+.wdi-src {
+  margin: 8px 0 0;
+  font-size: 0.8125rem;
+  line-height: 1.6;
+  color: var(--muted);
+  text-wrap: balance;
+}
+@media (forced-colors: active) {
+  .wdi-w[aria-pressed='true'] {
+    outline: 2px solid Highlight;
+  }
+}

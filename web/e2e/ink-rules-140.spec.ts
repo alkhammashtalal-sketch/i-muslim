@@ -45,6 +45,9 @@ const SCREENS: [string, string][] = [
   ['situation', '/mawaqif/travel'],
   ['sources', '/sources'],
   ['about', '/#about'],
+  ['selftest', '/today/selftest'],
+  ['step', '/start/salah'],
+  ['verify', '/verify'],
 ]
 
 let seeds = 0

@@ -13,9 +13,11 @@ import { navigate } from '../../quran/route'
 import type { ToolHadith } from './api'
 import { hadeethEncUrl } from './api'
 import { contentDir } from '../lang/served'
+import { adab } from '../hadith/adab'
 import { fill, TOOLS } from './strings-tools'
 import { trSource, withMethod2, type TrSource } from './tr-source'
 import { useMethod2 } from '../method2/m2-load'
+import { versionText } from '../update/version-text'
 import { M2Mark } from '../method2/M2Mark'
 import { highlightParts } from './verbatim'
 
@@ -88,7 +90,7 @@ export function SourceLine({ name, detail, href, children, book }: { name: strin
 export function Highlighted({ text, phrases }: { text: string; phrases: string[] }) {
   return (
     <>
-      {highlightParts(text, phrases).map((p, i) => (p.mark ? <mark key={i}>{p.text}</mark> : <span key={i}>{p.text}</span>))}
+      {highlightParts(text, phrases).map((p, i) => (p.mark ? <mark key={i}>{adab(p.text)}</mark> : <span key={i}>{adab(p.text)}</span>))}
     </>
   )
 }
@@ -134,7 +136,7 @@ export function TrSourceLine({ tr, tier }: { tr: TrSource | null; tier?: string 
 
 /** `trGrade`: the language row's grade and takhrij beside the Arabic (the adhkar, add-on 0072-add160). */
 export function HadithBlock({ h, children, trGrade = false }: { h: ToolHadith; children?: ReactNode; trGrade?: boolean }) {
-  const { lang, s, num } = useTools()
+  const { lang, s, num, t } = useTools()
   const { content } = useI18n()
   const m2 = useMethod2(trGrade && lang !== 'ar' ? content : 'ar')
   const tr = lang !== 'ar' ? h.translation : undefined
@@ -168,7 +170,7 @@ export function HadithBlock({ h, children, trGrade = false }: { h: ToolHadith; c
       {children}
       {/* the page of the row shown: the Encyclopedia has no page of a hadith in a language it has no row of it in (404) */}
       <SourceLine name={s.hadithSource} detail={fill(s.hadithNo, { n: num(Number(h.id)) })} href={hadeethEncUrl(h.id, tr ? tr.lang : 'ar')}>
-        <p className="small">{h.version ? `${s.hadithSource} · ${h.version}` : s.hadithSource}</p>
+        <p className="small">{h.version ? `${s.hadithSource} · ${fill(t.versionLine, { v: versionText(h.version, lang) })}` : s.hadithSource}</p>
       </SourceLine>
     </>
   )

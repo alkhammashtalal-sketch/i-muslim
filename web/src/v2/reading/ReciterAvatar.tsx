@@ -1,4 +1,4 @@
-import type { Reciter } from '../../quran/recitation'
+import { reciterLabel, type Reciter } from '../../quran/recitation'
 import qatami from './photos/nasser-alqatami.jpg'
 import sudais from './photos/abdulrahman-alsudais.jpg'
 import afasy from './photos/mishary-alafasy.jpg'
@@ -51,7 +51,7 @@ export function ReciterAvatar({ reciter, small = false, large = false }: { recit
       className={`rd-avatar${photo ? ' has-photo' : ''}${small ? ' is-small' : ''}${large ? ' is-large' : ''}`}
       aria-hidden="true"
       data-photo={photo ? reciter.read : undefined}
-      data-initial={photo ? undefined : reciter.name.ar.trim().charAt(0)}
+      data-initial={photo ? undefined : reciterLabel(reciter, 'ar').trim().charAt(0)}
     >
       {photo ? <img src={photo} alt="" width={48} height={48} decoding="async" draggable={false} /> : null}
     </span>

@@ -3831,7 +3831,8 @@
   "licence": "د جواز متن",
   "searchStyle": "سټایل، بڼه، ډیزاین",
   "searchAppearance": "بڼه، تیاره، روښانه، شپه، ورځ",
-  "tapDone": "له ویلو وروسته «{done}» کېکاږئ."
+  "tapDone": "له ویلو وروسته «{done}» کېکاږئ.",
+  "countReset": "شمېر صفر شو"
  },
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "د ځانګړو ورځو بڼه",

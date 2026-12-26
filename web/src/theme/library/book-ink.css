@@ -1,0 +1,151 @@
+/* A book of the creed in «حبر» (BookInk.tsx): the page's own elements (library/library.css, quran/quran.css, trust/trust.css) dressed
+ * under `.bki`, read with this page alone. The words of the book keep their face, their size and their line. */
+.bki .sura {
+  gap: 0;
+}
+/* the name: no band behind it */
+.bki .sura-head {
+  height: auto;
+  margin: 0;
+  color: var(--text);
+}
+.bki .sura-head-art {
+  display: none;
+}
+.bki .sura-head-name {
+  position: static;
+  display: block;
+  height: auto;
+  padding: 0;
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: center;
+  color: var(--text);
+}
+.bki .sura-head-name .book-title {
+  font-size: inherit;
+  text-wrap: balance;
+  color: var(--text);
+}
+.bki .sura-meta {
+  margin: 0;
+  text-align: center;
+  color: var(--muted);
+}
+.bki .sura > .small {
+  margin-top: 6px;
+  text-align: center;
+  text-wrap: balance;
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+/* ---------- Its chapters ---------- */
+.bki .book-toc {
+  margin-top: 22px;
+  padding: 0;
+  border: 0;
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+}
+.bki .book-toc summary {
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 56px;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text);
+  list-style: none;
+}
+.bki .book-toc summary::-webkit-details-marker {
+  display: none;
+}
+.bki .book-toc summary::after {
+  content: '';
+  flex: none;
+  width: 7px;
+  height: 7px;
+  margin-inline-end: 5px;
+  border: solid var(--muted);
+  border-width: 0 1.6px 1.6px 0;
+  transform: translateY(-2px) rotate(45deg);
+}
+.bki .book-toc[open] summary::after {
+  transform: translateY(2px) rotate(-135deg);
+}
+.bki .book-toc ol {
+  gap: 0;
+  margin: 0 0 10px;
+  padding-inline-start: 1.9em;
+  list-style-type: arabic-indic;
+}
+/* its numbers in the gold (the marker takes the item's own colour; the name keeps its ink) */
+.bki .book-toc li {
+  font-size: 0.875rem;
+  color: var(--gold-dark);
+}
+.ik-page.bki .book-toc li .text-link {
+  min-height: 44px;
+  padding: 6px 0;
+  border: 0;
+  font-size: 0.9375rem;
+}
+.bki .book-chapter {
+  gap: 0;
+  scroll-margin-top: 24px;
+}
+.bki .book-chapter-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 30px 0 6px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--gold-dark);
+}
+
+/* ---------- A passage, its page in the margin; pressed, on a breath of the gold, as wide as the screen's own side lets it. The book is
+ * Arabic whatever the reader's language, so its words begin at the right, under their chapter's name, and the page stands at the left ---------- */
+.bki .segment {
+  direction: rtl;
+  margin: 0 -10px;
+  border-radius: 14px;
+  transition: none;
+}
+.bki .segment-page {
+  border: 0;
+  text-align: left;
+  font-size: 0.8125rem;
+}
+[dir='ltr'] .bki .segment-page {
+  direction: ltr;
+}
+.bki .shurut-note {
+  margin: 6px 0 14px;
+  padding: 0;
+  border: 0;
+  text-wrap: pretty;
+}
+.ik-page.bki .shurut-note .text-link {
+  border: 0;
+  text-decoration: underline;
+  text-decoration-color: var(--edge);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.45em;
+}
+
+/* ---------- While it loads, and where it cannot ---------- */
+.bki .reader-state {
+  align-items: center;
+  padding: 18px 0;
+  text-align: center;
+}
+.bki .sura > [role='status'] {
+  margin-top: 18px;
+}

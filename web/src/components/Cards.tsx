@@ -321,7 +321,12 @@ export function AnswerCard({ res, question, anchor, onFullText, onReport, onHowF
                 </MushafFrame>
                 {/* Rule 1 (CLAUDE.md §3): the reference under the text; then the light source line (V2 rule 1). */}
                 <div className="quote-meta">
-                  <span className="ref" lang="ar">{displayRef(q.ref, lang)}</span>
+                  {/* («حبر»: the tab over the ayah shown says it already, and its marker the number; the council of 25 December 2026) */}
+                  {!(import.meta.env.VITE_THEME_INK === 'on' && up && many && q.kind === 'ayah') && (
+                    <span className="ref" lang="ar">
+                      {displayRef(q.ref, lang)}
+                    </span>
+                  )}
                   <div className="quote-links">
                     {/* the sheet has the text without HadeethEnc's explanation: never for one the source has incomplete */}
                     {!(q.hadith && incompleteHadith(q.hadith.id)) && (

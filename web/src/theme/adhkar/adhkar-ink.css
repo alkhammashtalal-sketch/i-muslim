@@ -218,6 +218,15 @@
   font-size: 0.8125rem;
   color: var(--muted);
 }
+/* a situation's (and the iftar's) grade before its takhrij, as on every page, and on the line of its first words however long it is */
+.ai .mq-src {
+  flex-wrap: nowrap;
+  align-items: baseline;
+}
+.ai .mq-src .tool-badge {
+  order: -1;
+  flex: none;
+}
 /* 3008's morning: our line that the hadith has the evening's words, a line of the source above it */
 .ai .tool-card > .dhikr-composed {
   margin: 4px 0 0;
@@ -247,14 +256,15 @@
   font-weight: 500;
   color: var(--text);
 }
-/* «الحديث كاملًا» opens downward, by the small chevron the other folds have (and not by WebKit's triangle) */
-.ai .mq-full > summary {
+/* «الحديث كاملًا», «متى تقال» and the widget's order open downward, by the small chevron the other folds have (and not by WebKit's
+ * triangle): without it «متى تقال» read as a heading with nothing under it */
+.ai :is(.mq-full, .adhkar-times, .mq-order) > summary {
   justify-content: space-between;
 }
-.ai .mq-full > summary::-webkit-details-marker {
+.ai :is(.mq-full, .adhkar-times, .mq-order) > summary::-webkit-details-marker {
   display: none;
 }
-.ai .mq-full > summary::after {
+.ai :is(.mq-full, .adhkar-times, .mq-order) > summary::after {
   content: '';
   flex: none;
   width: 7px;
@@ -264,7 +274,7 @@
   border-width: 0 1.5px 1.5px 0;
   transform: rotate(45deg);
 }
-.ai .mq-full[open] > summary::after {
+.ai :is(.mq-full, .adhkar-times, .mq-order)[open] > summary::after {
   margin-top: 4px;
   transform: rotate(-135deg);
 }
@@ -313,8 +323,9 @@
   justify-content: center;
   margin: 4px 0 14px;
 }
+/* (a button's touch is 4 past its line above and under: 8 between two rows of them) */
 .as .mq-stages {
-  gap: 12px 8px;
+  gap: 16px 8px;
   justify-content: center;
   margin: 0 0 14px;
 }
@@ -367,6 +378,15 @@
   border-radius: 0;
   background: transparent;
   box-shadow: none;
+}
+/* two lines or fewer: the small frame's (BoxFrames.tsx) */
+.as .mq-card .mq-box[data-short],
+.as .mq-card .dhikr-quran[data-short],
+.as .mq-card .dhikr-suras[data-short],
+.af .af-card .dhikr-quran[data-short],
+.af .af-card .dhikr-suras[data-short] {
+  min-height: 150px;
+  padding: 30px 22px 26px;
 }
 /* two long suras to open in the reader: side by side, in the frame's middle */
 .as .mq-card .dhikr-suras,
@@ -471,6 +491,11 @@
 .af .dhikr-box {
   font-size: 1.28125rem;
 }
+/* four points nearer the frame at each side: «لا إله إلا الله» whole on its line, the first of the morning's in seven lines, and the
+ * buttons under it clear of the page's foot (the council of 25 December 2026) */
+.af .ik-frame-in {
+  padding-inline: 18px;
+}
 .af .af-src {
   margin: 12px 0 0;
   font-size: 0.8125rem;
@@ -486,7 +511,7 @@
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 12px;
+  gap: 16px 12px;
   margin-top: 16px;
 }
 html[data-fx-move] .af-card,
@@ -580,7 +605,7 @@ html[data-fx-move] .af-end {
 .af-end h2 {
   margin: 8px 0 0;
   font-family: var(--font-display);
-  font-size: 1.875rem;
+  font-size: 1.75rem;
   font-weight: 600;
   line-height: 1.25;
 }

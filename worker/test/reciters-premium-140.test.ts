@@ -59,6 +59,7 @@ const { I18nContext, STRINGS } = await import('../../web/src/i18n')
 const D = await import('../../web/src/v2/reading/Downloads')
 const DB = await import('../../web/.rcp140-base/Downloads')
 const { DOWNLOADS } = await import('../../web/src/quran/download-strings')
+const { surasHere } = await import('../../web/src/quran/suras-here')
 const { RECITERS_PREMIUM_TEXT, totalLabel } = await import('../../web/src/v2/polish/reciters/strings-reciters-premium')
 const W = await import('../../web/src/v2/polish/reciters/wifi-only')
 const { LANG_REGISTRY, PACK_LANGS } = await import('../../shared/langs')
@@ -98,7 +99,13 @@ describe('off: «القرّاء» and «التنزيلات» as they were (ramad
     expect(dn).toMatch(/const P = import\.meta\.env\.VITE_POLISH_RECITERS === 'on' && RecitersSlot \? useContext\(RecitersSlot\) : null/)
     expect(dn.match(/import\.meta\.env\.VITE_POLISH_RECITERS === 'on' && P\?\.(waiting|cellular)/g)).toEqual(['import.meta.env.VITE_POLISH_RECITERS === \'on\' && P?.waiting', 'import.meta.env.VITE_POLISH_RECITERS === \'on\' && P?.cellular'])
     // the base page itself is untouched
-    expect(git('diff', '--name-only', BASE, '--', 'web/src/v2/reading/ReciterAvatar.tsx', 'web/src/v2/reading/ReciterAvatar.css', 'web/src/v2/reading/downloads.css').trim()).toBe('')
+    expect(git('diff', '--name-only', BASE, '--', 'web/src/v2/reading/ReciterAvatar.css', 'web/src/v2/reading/downloads.css').trim()).toBe('')
+    // the avatar's letter is the name's as the list writes it, with no title before it (the council of 25 December 2026, item 19)
+    expect(
+      read('web/src/v2/reading/ReciterAvatar.tsx')
+        .replace("import { reciterLabel, type Reciter } from '../../quran/recitation'", "import type { Reciter } from '../../quran/recitation'")
+        .replace("reciterLabel(reciter, 'ar').trim().charAt(0)", 'reciter.name.ar.trim().charAt(0)'),
+    ).toBe(git('show', `${BASE}:web/src/v2/reading/ReciterAvatar.tsx`))
     // but for a long word's break in the words Android 10's web view knows (leftovers-1225.test.ts): the same line on every other
     expect(read('web/src/v2/reading/Reciters.tsx').replace("overflowWrap: 'anywhere', wordBreak: 'break-word'", "overflowWrap: 'anywhere'")).toBe(git('show', `${BASE}:web/src/v2/reading/Reciters.tsx`))
     // reading.css but for two things outside the page: the opening words of an ayah, which wrap since the council of 24 Dec
@@ -124,7 +131,11 @@ describe('off: «القرّاء» and «التنزيلات» as they were (ramad
       await (await import('../../web/src/quran/downloads')).readSizes()
       expect(render(lang, h(D.MushafDownload))).toBe(render(lang, h(DB.MushafDownload)))
       // «١١٤ سورة، ١٫٢ غ.ب»: the comma for the dot beside a number (the council of 24 Dec 2026, item 2)
-      const apart = (html: string) => html.replace(/ · |، /g, ' | ')
+      // and in Arabic a reciter's suras counted, «سورتان، ١٨ م.ب», for the label «السور: ٢، ١٨ م.ب» (the council of 25 Dec 2026, item 15)
+      const apart = (html: string) =>
+        html
+          .replace(/ · |، /g, ' | ')
+          .replace(/السور: ([٠-٩]+) \| ([^<]*)/g, (_, n: string, size: string) => surasHere(DOWNLOADS.ar, Number(n.replace(/./g, (d) => String(d.charCodeAt(0) - 0x660))), size, 'ar').replace('، ', ' | '))
       expect(apart(render(lang, h(D.DownloadsPage)))).toBe(apart(render(lang, h(DB.DownloadsPage))))
       expect(render(lang, h(D.SuraDownload, { sura: 1 }))).toBe(render(lang, h(DB.SuraDownload, { sura: 1 })))
       // the page still lists what is downloaded, with its delete

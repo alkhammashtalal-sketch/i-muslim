@@ -18,7 +18,9 @@ import { lazy, useEffect, useMemo, useState, type MouseEvent } from 'react'
 import type { Lang, PassageResponse, SuraSummary } from '../../../../../shared/api'
 import names from '../../../../../data/names.json'
 import { Sheet } from '../../../components/Sheet'
+import { suraAya } from '../../../quran/format'
 import { navigate } from '../../../quran/route'
+import { waqfTied } from '../../../quran/waqf'
 import { getPassage, getSuras, getToolHadith, type ToolHadith } from '../api'
 import { Failed, HadithBlock, Loading, SourceLine, ToolHead, useTools } from '../ToolParts'
 import { fill } from '../strings-tools'
@@ -27,7 +29,7 @@ import { Cited } from './NameEntry'
 import { NameGloss, useNamesI18n } from './NameGloss'
 import { NAME_DAY } from './strings-name-day'
 import { InStyle } from '../../in-style'
-import { countsApart, countSepOf } from '../../../i18n/digits'
+import { countsApart } from '../../../i18n/digits'
 import './name-day.css'
 
 // The page in «حبر» (theme/names/NamesInk.tsx), in a build with VITE_THEME_INK=on only; in any other it is null
@@ -64,7 +66,7 @@ function refOf(n: Name, suras: SuraSummary[] | null, num: (x: number) => string,
   if (!n.quran) return null
   const [, s, a] = n.quran.ayah.split(':').map(Number)
   const name = suras?.find((x) => x.n === s)?.name
-  return name ? `${name}${countSepOf(lang)}${num(a)}` : null
+  return name ? suraAya(name, num(a), lang) : null
 }
 
 export function NameSheet({ n, onClose, suras }: { n: Name | null; onClose: () => void; suras: SuraSummary[] | null }) {
@@ -104,13 +106,13 @@ export function NameSheet({ n, onClose, suras }: { n: Name | null; onClose: () =
                         ink={<HafsAyah sura={ayah.ayah.sura} aya={ayah.ayah.aya} text={ayah.text} />}
                         ornate={
                           <p lang="ar" dir="rtl" style={{ textAlign: 'center', fontSize: '1.3125rem' }}>
-                            {ayah.text}
+                            {waqfTied(ayah.text)}
                           </p>
                         }
                       />
                     ) : (
                       <p lang="ar" dir="rtl" style={{ textAlign: 'center', fontSize: '1.3125rem' }}>
-                        {ayah.text}
+                        {waqfTied(ayah.text)}
                       </p>
                     )}
                   </div>

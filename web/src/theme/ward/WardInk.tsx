@@ -8,13 +8,15 @@
 //   2 the khatma's name and how much is read, a mark for each portion (the read in gold, today's in a gold line), one bar
 //     past sixty;
 //   3 the reminder, its switch and what it could not do;
-//   4 the khatma's length: the app's own choices, «مدة أختارها» with its stepper and its field;
+//   4 the khatma's length: the app's own choices, the shortest first, then «مدة أختارها» with its stepper and its field;
 //   5 the khatma's hadiths (the texts of wird/KhatmaHadiths.tsx, by its own data): each in the manuscript's frame, its grade,
 //     its narrator, its book and its page outside it; Ibn Rajab's words between hairlines.
 import { useId } from 'react'
 import { useI18n } from '../../i18n'
 import { arabicDigits, fmt, numFmt } from '../../quran/format'
+import { waqfTied } from '../../quran/waqf'
 import { num } from '../../v2/daily/format'
+import { adab } from '../../v2/hadith/adab'
 import type { WardView } from '../../v2/reading/Ward'
 import { useReadingStrings } from '../../v2/reading/ui'
 import { KHATMA_DEFAULT_DAYS, KHATMA_MIN_DAYS, KHATMA_SUGGESTED_DAYS } from '../../v2/wird/model'
@@ -47,7 +49,7 @@ export default function WardInk({ v }: { v: WardView }) {
             <p className="wi-range">{today.range}</p>
             {today.first && (
               <p className="wi-first" lang="ar" dir="rtl" data-testid="ward-first">
-                {today.first.cut}
+                {waqfTied(today.first.cut)}
                 {today.first.more ? ' …' : ''}
               </p>
             )}
@@ -122,7 +124,7 @@ export default function WardInk({ v }: { v: WardView }) {
 
       <InkSection>{r.wardDuration}</InkSection>
       <InkChips label={r.wardDuration} wrap>
-        {v.presets.map((d) => (
+        {[...v.presets].sort((a, b) => a - b).map((d) => (
           <InkChip key={d} on={!v.own && v.days === d} onClick={() => v.pick(d)} testId={`khatma-${d}`}>
             {d === KHATMA_DEFAULT_DAYS ? (
               W.khatmaMonth
@@ -181,9 +183,9 @@ function Hadiths() {
     <div className="wi-hadiths" data-testid="khatma-hadiths">
       {PENDING.khatma.map((x) => (
         <figure key={x.source} className="wi-hadith" data-source={x.source}>
-          <InkFrame small={x.text.length < 60}>
+          <InkFrame>
             <blockquote className="wi-hadith-t" lang="ar" dir="rtl">
-              {x.text}
+              {adab(x.text)}
             </blockquote>
           </InkFrame>
           <figcaption className="wi-of">
@@ -205,7 +207,7 @@ function Hadiths() {
         <figure className="wi-words" data-testid="khatma-ibn-rajab">
           <figcaption>{WIRD_PLAN[lang].ibnRajabTimes}</figcaption>
           <blockquote lang="ar" dir="rtl">
-            {r.text}
+            {adab(r.text)}
           </blockquote>
           <a className="wi-src" href={r.url} target="_blank" rel="noopener noreferrer">
             <span lang="ar" dir="rtl">

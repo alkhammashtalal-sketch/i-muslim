@@ -30,6 +30,8 @@ export function forbiddenQuotes() {
   const f12348 = fatwa('12348')
   const book = BOOKS.find((b) => b.volume === 4 && b.page === 88) ?? null
   return {
+    // The first of the five, with what is prayed in it (the sunnah of Fajr); its number («أولها:») is left out as below.
+    afterFajr: f10693 && quote(f10693.answer, 'بعد طلوع الفجر إلى طلوع الشمس، هذا وقت نهي، لا يصلى فيه إلا سنة الفجر، وفريضة الفجر، أو تحية المسجد', true),
     // The item's number in the fatwa's list («الثاني:») is left out, «…» in its place; the rest as written (§4).
     afterSunrise: f10693 && quote(f10693.answer, 'بعد طلوع الشمس إلى أن ترتفع قيد رمح', true),
     standing: f12348 && quote(f12348.answer, 'والوقت ليس بالطويل يقارب ربع ساعة أو ثلث ساعة'),

@@ -79,7 +79,7 @@ describe('the tafsir place', () => {
     expect(src).toContain('{t.humanTranslationTag}')
     expect(src).toContain('lang={sx.lang} dir={contentDir(sx.lang)}')
     expect(src).toContain('href={quranEncUrl(sx.source_key, lang)}')
-    expect(src).toContain("fmt(t.quranEncEdition, { v: sx.version ?? '' })")
+    expect(src).toContain("fmt(t.quranEncEdition, { v: versionText(sx.version ?? '', lang) })")
     expect(src).not.toMatch(/sx[\s\S]{0,400}(machineTag|machineTranslation)/)
   })
   it('the Arabic al-Saʿdi stays under its own chip in the ayah sheet', () => {

@@ -708,7 +708,7 @@ describe('«عن التطبيق» for the store (reply 0042)', () => {
     expect(v).toBe('1.4.0')
     for (const m of read('ios/App/App.xcodeproj/project.pbxproj').matchAll(/MARKETING_VERSION = ([^;]+);/g)) expect(m[1]).toBe(v)
     expect(read('vite.config.ts')).toContain('__APP_VERSION__: JSON.stringify(pkg.version)')
-    expect(read('src/components/About.tsx')).toContain('fmt(t.versionLine, { v: __APP_VERSION__ })')
+    expect(read('src/components/About.tsx')).toContain('fmt(t.versionLine, { v: versionText(__APP_VERSION__, lang) })')
   })
   it('no team, no AI-tools disclosure, no source-code or judges\' link on the page, and their strings are gone', async () => {
     const about = read('src/components/About.tsx')

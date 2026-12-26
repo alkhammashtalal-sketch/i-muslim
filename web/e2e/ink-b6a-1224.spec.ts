@@ -148,7 +148,9 @@ test('4. «خطتي»: from its setting to its day, the day memorised and not, a
   await page.getByTestId('memorised').click()
   await expect(page.getByTestId('memorised')).toHaveAttribute('aria-pressed', 'true')
   expect((await kept()).doneOn).toBeTruthy()
-  expect(await filled(page)).toHaveLength(0)
+  // («افتح ورد اليوم», at the screen's foot: the one filled button of the day, memorised or not; the council's third round, 13 and 14)
+  await expect(page.locator('.ik-foot > [data-testid="open-portion"]')).toBeInViewport({ ratio: 1 })
+  expect(await filled(page)).toHaveLength(1)
   await page.getByTestId('memorised').click()
   await expect(page.getByTestId('memorised')).toHaveAttribute('aria-pressed', 'false')
   // the prayer a part follows, from its sheet
@@ -196,6 +198,9 @@ test('5. «محفوظاتي»: a row opens, its «✕» only removes; each tab i
   await page.getByRole('tab').first().click()
   await rows.first().locator('a').click()
   await expect(page).toHaveURL(/\/quran\/112\/1$/)
+  // a place to read from: no ayah's panel over it
+  await page.waitForTimeout(700)
+  await expect(page.locator('dialog[open]')).toHaveCount(0)
 })
 
 test('6. a hadith’s question: a wrong answer beside the right one, the next, and folded when done; a choice a row, one filled button', async ({ page }) => {

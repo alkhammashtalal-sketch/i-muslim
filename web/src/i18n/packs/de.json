@@ -3961,7 +3961,8 @@
   "licence": "Lizenztext",
   "searchStyle": "Stil, Thema, Gestaltung, Aussehen",
   "searchAppearance": "Erscheinungsbild, dunkel, hell, Nacht, Tag, Dunkelmodus",
-  "tapDone": "Tippen Sie auf „{done}“, wenn Sie ihn gesprochen haben."
+  "tapDone": "Tippen Sie auf „{done}“, wenn Sie ihn gesprochen haben.",
+  "countReset": "Zähler zurückgesetzt"
  },
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "Festliches Aussehen",

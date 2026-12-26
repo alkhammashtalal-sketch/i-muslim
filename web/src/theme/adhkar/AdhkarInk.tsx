@@ -1,6 +1,6 @@
 // «الأذكار» in «حبر» (the approved board all-pages-1224/screens/adhkar.png; mawaqif/ink/addendum.md), read only in a build
 // with VITE_THEME_INK=on, and only when the reader's style is «حبر». It draws what the ornate home draws (AdhkarPremium.tsx),
-// from the same places: the three lists with the one the time asks for (adhkar-model.ts partNow), the switch, the 28
+// from the same places: the three lists with the one the time asks for (adhkar-model.ts nowPart), the switch, the 28
 // situations in their five groups by their names (mawaqif-premium.ts groupsOf, data/mawaqif.json), and HadeethEnc's
 // sections by theirs. The situations' icons are the app's own (mawaqif/icons.tsx), in the eight-pointed star; nothing here
 // writes a dhikr, a count or a name.
@@ -8,7 +8,7 @@ import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { useI18n } from '../../i18n'
 import { ANDROID } from '../../native/android/strings'
 import { isAndroid, isNative } from '../../native/platform'
-import { partNow, type AdhkarPart } from '../../v2/daily/adhkar/adhkar-model'
+import { nowPart, type AdhkarPart } from '../../v2/daily/adhkar/adhkar-model'
 import { num } from '../../v2/daily/format'
 import { IcCarAuto, SituationIcon } from '../../v2/daily/mawaqif/icons'
 import { situations } from '../../v2/daily/mawaqif/mawaqif-model'
@@ -39,7 +39,7 @@ export function AdhkarHomeInk({ choice, onChoice, onOpen }: { choice: HomeChoice
   const s = TOOLS[lang]
   const P = MQ_PREMIUM_TEXT[lang]
   const M = MAWAQIF[lang]
-  const [now] = useState(() => partNow())
+  const [now] = useState(() => nowPart())
   const groups = groupsOf(situations())
   return (
     <InkPage title={s.adhkarTitle} testId="adhkar-ink" className="ai" frames={ADHKAR_FRAMES}>

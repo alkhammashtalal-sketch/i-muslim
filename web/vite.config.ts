@@ -34,6 +34,8 @@ const GROUNDS = ['art/lapis3x.webp', 'art/paper3x.webp']
 const ART_KIT = ['assets/headpiece-*.webp', 'assets/divider-*.webp', 'assets/corner-*.webp', 'assets/ring-*.webp']
 /** The same four, as the first visit's copy names them: kept whatever their weight (two of them pass PRECACHE_PICTURE_MAX). */
 const ART_KIT_FILE = /^\/?assets\/(?:headpiece|divider|corner|ring)-[\w-]+\.webp$/
+/** And «حبر»'s own cut from it, the rosette over the Quran's reading (web/src/theme/kit/art, 11 KB): with VITE_THEME_INK=on alone. */
+const INK_ART = ['assets/rosette-*.webp']
 const LESSON_CHUNK = /[\\/]src[\\/]lessons[\\/](?:[a-z]+[\\/]|lesson-host|chrome)|[\\/]node_modules[\\/]three[\\/]/
 /** The modules of the player's chunk and the daily lists' chunk as the build made them before the share cards' drawing
  *  code left the first screen (docs/PERFORMANCE.md, «Measurements»). */
@@ -364,7 +366,7 @@ export default defineConfig(({ mode }) => {
               // The ready looks' grounds (builder/Thumbs.tsx, Talal 16 Dec §1, about 110 KB): the previews hold offline too.
               // Only these, and the art kit's four with its switch on: every webp of the app would add megabytes to the
               // first visit.
-              globPatterns: ['**/*.{js,css,html,woff2,png,jpg,svg,webmanifest}', 'looks/*.webp'].concat(env.VITE_ART_KIT === 'on' ? ART_KIT : []),
+              globPatterns: ['**/*.{js,css,html,woff2,png,jpg,svg,webmanifest}', 'looks/*.webp'].concat(env.VITE_ART_KIT === 'on' ? ART_KIT : []).concat(env.VITE_THEME_INK === 'on' ? INK_ART : []),
               // The main chunk of 1.2 («سماء», the reader and the cards together) is 2.24 MB, over Workbox's 2 MiB default,
               // which fails the web build; it must stay precached, or the app would not open offline (add-on 0072-add148).
               maximumFileSizeToCacheInBytes: 3 * 1024 * 1024,

@@ -1,9 +1,9 @@
 // «جلسة خمس دقائق» (board B8; add-on 0072-add154 §٣): three steps from the reader's own portion (review a page that is
 // due, hold today's new lines, listen to them twice), the time approximate and never counted down. Above them, the one
 // hadith of this screen: «أدومها وإن قل» as HadeethEnc 66227 has it, up to these words.
-import { lazy, useMemo } from 'react'
+import { lazy, useMemo, type ReactNode } from 'react'
 import { useI18n } from '../../i18n'
-import { mushafPagePath, navigate, quranPath } from '../../quran/route'
+import { mushafPagePath, navigate } from '../../quran/route'
 import { openPlace } from '../../quran/read/open-place'
 import { duePages } from '../../quran/mushaf/hifz-keys'
 import { Screen } from '../daily/Screen'
@@ -45,37 +45,49 @@ export function FiveMinutes() {
   const steps = [
     reviewPage && { time: P.aboutTwo, title: fill(P.stepReview, { n: num(reviewPage, lang) }), go: () => navigate(mushafPagePath(reviewPage)) },
     held && { time: P.aboutTwo, title: P.stepHold, go: () => openPlace(lang, ...held.from) },
-    held && { time: P.aboutOne, title: P.stepListen, go: () => navigate(quranPath(held.from[0], held.from[1])) },
+    held && { time: P.aboutOne, title: P.stepListen, go: () => openPlace(lang, ...held.from) },
   ].filter(Boolean) as { time: string; title: string; go: () => void }[]
-  const page = (
-    <Screen title={W.fiveTitle}>
-      <div className="wd-screen" data-testid="wird-five">
-        {/* the one hadith of this screen (add-on 0072-add154 §٣), cut from the row at the end of the answer */}
-        <HadithQuote q={ADWAMUHA} text={ADWAMUHA.cut} testId="adwamuha" />
-        <section className="dt-card wd-card" aria-label={W.fiveTitle}>
-          <p className="dt-row-sub">{P.fiveIntro}</p>
-          <ol className="wd-steps">
-            {steps.map((s) => (
-              <li key={s.title}>
-                <button type="button" className="wd-row" onClick={s.go}>
-                  <span className="wd-tx">
-                    <span className="wd-t3">{s.time}</span>
-                    <span className="wd-t1">{s.title}</span>
-                  </span>
-                  <IcChevron />
-                </button>
-              </li>
-            ))}
-          </ol>
-          {steps[0] && (
-            <button type="button" className="dt-btn dt-btn-primary dt-btn-wide" onClick={steps[0].go} data-testid="five-begin">
-              {P.begin}
-            </button>
-          )}
-        </section>
-        <p className="dt-note">{P.fiveNote}</p>
-      </div>
-    </Screen>
+  const begin = steps[0] && (
+    <button type="button" className="dt-btn dt-btn-primary dt-btn-wide" onClick={steps[0].go} data-testid="five-begin">
+      {P.begin}
+    </button>
   )
-  return FiveInk ? <InStyle ink={<FiveInk title={W.fiveTitle}>{page.props.children}</FiveInk>} ornate={page} /> : page
+  /** `go`: «ابدأ» in the card; in «حبر» it stands at the screen's foot. */
+  const body = (go: ReactNode) => (
+    <div className="wd-screen" data-testid="wird-five">
+      {/* the one hadith of this screen (add-on 0072-add154 §٣), cut from the row at the end of the answer */}
+      <HadithQuote q={ADWAMUHA} text={ADWAMUHA.cut} testId="adwamuha" />
+      <section className="dt-card wd-card" aria-label={W.fiveTitle}>
+        <p className="dt-row-sub">{P.fiveIntro}</p>
+        <ol className="wd-steps">
+          {steps.map((s) => (
+            <li key={s.title}>
+              <button type="button" className="wd-row" onClick={s.go}>
+                <span className="wd-tx">
+                  <span className="wd-t3">{s.time}</span>
+                  <span className="wd-t1">{s.title}</span>
+                </span>
+                <IcChevron />
+              </button>
+            </li>
+          ))}
+        </ol>
+        {go}
+      </section>
+      <p className="dt-note">{P.fiveNote}</p>
+    </div>
+  )
+  const page = <Screen title={W.fiveTitle}>{body(begin)}</Screen>
+  return FiveInk ? (
+    <InStyle
+      ink={
+        <FiveInk title={W.fiveTitle} foot={begin}>
+          {body(null)}
+        </FiveInk>
+      }
+      ornate={page}
+    />
+  ) : (
+    page
+  )
 }

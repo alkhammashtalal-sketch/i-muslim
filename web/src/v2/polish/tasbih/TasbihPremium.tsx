@@ -39,6 +39,7 @@ import { lightOf, type Light } from '../../home/wcard/wcard-model'
 import { InkDraw } from '../../in-style'
 import type { InkAxes } from '../../ink-centre'
 import { coverWatch } from '../../nav/useBarAutoHide'
+import { adab } from '../../hadith/adab'
 import { Divider, Medal, PremiumPage } from '../empty/PremiumPage'
 import { TASBIH_PREMIUM_TEXT } from './strings-tasbih-premium'
 import { countView, dotCurrent, dotPlaces, dotsFilled, focusCounts, nextLimit, roundDone, stepState } from './tasbih-premium-model'
@@ -348,7 +349,7 @@ export default function TasbihPremium() {
 
             {/* 2: the current words, large, with the gold divider */}
             <p className="tb-word" lang="ar" dir="rtl" data-testid="tasbih-word">
-              {current || ' '}
+              {current ? adab(current) : ' '}
             </p>
             <Divider />
 
@@ -402,11 +403,14 @@ export default function TasbihPremium() {
               </section>
             )}
 
-            <p className="tb-total">
-              <Medal />
-              <span>{s.todayTotal}</span>
-              <b data-testid="tasbih-total">{fill(s.tasbihUnit, { n: num(st.total) })}</b>
-            </p>
+            {/* (nothing counted yet: nothing said of it; the council of 25 December 2026) */}
+            {st.total > 0 && (
+              <p className="tb-total">
+                <Medal />
+                <span>{s.todayTotal}</span>
+                <b data-testid="tasbih-total">{fill(s.tasbihUnit, { n: num(st.total) })}</b>
+              </p>
+            )}
 
             {/* The session on the iPhone's Lock Screen and Dynamic Island (add-on 0072-add19 §3). */}
             {platform() === 'ios' && (
@@ -532,7 +536,7 @@ function Focus(p: FocusProps) {
       {p.light === 'night' ? <TimeLayer part="stars" whole=".tb-med, .tb-word, .pe-div, .tb-fbar, .tb-hint" /> : <TimeLayer part="paper" light={p.light} rtl={p.rtl} sticky />}
       <div className="tb-fm">
         <p className="tb-word" lang="ar" dir="rtl">
-          {p.word}
+          {adab(p.word)}
         </p>
         <Divider />
         <Ring {...p.ring} />

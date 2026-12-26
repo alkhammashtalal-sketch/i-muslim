@@ -4,11 +4,13 @@
 // text from the server, with their surah and number.
 import { lazy, Suspense, useCallback, useEffect, useState } from 'react'
 import { useI18n } from '../../i18n'
-import { countSepOf } from '../../i18n/digits'
+import { suraAya } from '../../quran/format'
 import { getAyah } from '../../quran/api'
 import { plan as hifzPlan, reviewAgain } from '../../quran/mushaf/hifz-store'
+import { waqfTied } from '../../quran/waqf'
 import { Screen } from '../daily/Screen'
 import { num } from '../daily/format'
+import { InStyle } from '../in-style'
 import { PAGES, pageOf, SURA_AYAT } from '../reading/meta'
 import { isolate, useSuras } from '../reading/useSuraNames'
 import { next, type Pos } from './model'
@@ -41,6 +43,8 @@ type Ayah = { pos: Pos; text: string } | null
 // Before anything is memorised, the premium design (relay/w1/topics/empty-screens-premium.md B9 item 3), in a build with
 // VITE_POLISH_EMPTY=on only (polish/empty/SelfTestEmpty.tsx); off, the branch is dead code and not in the build.
 const Empty = import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => import('../polish/empty/SelfTestEmpty')) : null
+// Both in «حبر» (theme/selftest/SelfTestInk.tsx), in a build with VITE_THEME_INK=on only; in any other it is null (v2/in-style.tsx).
+const SelfTestInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../theme/selftest/SelfTestInk')) : null
 /** The memorised pages now (the review cards, due and later). */
 const pagesNow = () => {
   const p = hifzPlan()
@@ -52,7 +56,8 @@ function AyahBox({ a, label }: { a: Ayah; label: string }) {
   return (
     <figure className="wd-ayah-box">
       <blockquote className="wd-ayah" lang="ar" dir="rtl">
-        {a.text}
+        {/* one box: a frame that sets its text in its middle takes it as one (theme/kit/kit.css .ik-framed) */}
+        <span>{waqfTied(a.text)}</span>
       </blockquote>
       <figcaption className="dt-row-sub">{label}</figcaption>
     </figure>
@@ -72,7 +77,7 @@ export function SelfTest() {
   const [after, setAfter] = useState<Ayah>(null)
   const [shown, setShown] = useState(false)
   const [said, setSaid] = useState<'knew' | 'review' | null>(null)
-  const ref = (p: Pos) => `${isolate(suras?.find((s) => s.n === p[0])?.name ?? num(p[0], lang))}${countSepOf(lang)}${num(p[1], lang)}`
+  const ref = (p: Pos) => suraAya(isolate(suras?.find((s) => s.n === p[0])?.name ?? num(p[0], lang)), num(p[1], lang), lang)
   const load = useCallback((p: Pos, set: (a: Ayah) => void) => {
     getAyah(p[0], p[1]).then(
       (r) => set(r?.text ? { pos: p, text: r.text } : null),
@@ -88,13 +93,15 @@ export function SelfTest() {
   }, [pos, load])
   const nxt = pos ? next(pos) : null
   const lastOfSura = !!pos && pos[1] === SURA_AYAT[pos[0]]
-  if (import.meta.env.VITE_POLISH_EMPTY === 'on' && Empty && !pos)
-    return (
+  if (import.meta.env.VITE_POLISH_EMPTY === 'on' && Empty && !pos) {
+    const empty = (
       <Suspense fallback={null}>
         <Empty onAdded={() => setPos(pick(pagesNow()))} />
       </Suspense>
     )
-  return (
+    return SelfTestInk ? <InStyle ink={<SelfTestInk title={WIRD[lang].rowTest} onAdded={() => setPos(pick(pagesNow()))} />} ornate={empty} /> : empty
+  }
+  const page = (
     <Screen title={WIRD[lang].rowTest}>
       <div className="wd-screen" data-testid="self-test">
         {!pos ? (
@@ -153,4 +160,5 @@ export function SelfTest() {
       </div>
     </Screen>
   )
+  return SelfTestInk ? <InStyle ink={<SelfTestInk title={WIRD[lang].rowTest}>{page.props.children}</SelfTestInk>} ornate={page} /> : page
 }

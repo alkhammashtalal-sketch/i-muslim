@@ -34,7 +34,8 @@ export function useNames() {
   const suras = useSuras()
   const n = (x: number) => num(x, lang)
   const sura = (s: number) => isolate(suras?.find((x) => x.n === s)?.name ?? n(s))
-  const range = (a: Pos, b: Pos) => (a[0] === b[0] ? `${sura(a[0])} ${n(a[1])}–${n(b[1])}` : `${sura(a[0])} ${n(a[1])} – ${sura(b[0])} ${n(b[1])}`)
+  // (a portion of one ayah has its number once)
+  const range = (a: Pos, b: Pos) => (a[0] === b[0] ? `${sura(a[0])} ${n(a[1])}${a[1] === b[1] ? '' : `–${n(b[1])}`}` : `${sura(a[0])} ${n(a[1])} – ${sura(b[0])} ${n(b[1])}`)
   return { suras, n, sura, range }
 }
 

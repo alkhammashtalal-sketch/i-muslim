@@ -1393,7 +1393,7 @@
   },
   {
    "id": "iftar",
-   "icon": "lantern",
+   "icon": "iftar",
    "name": {
     "ar": "الإفطار",
     "en": "Breaking the fast",
@@ -1906,7 +1906,7 @@
   },
   {
    "id": "sneeze",
-   "icon": "person",
+   "icon": "tissue",
    "name": {
     "ar": "العطاس",
     "en": "Sneezing",
@@ -2021,7 +2021,7 @@
   },
   {
    "id": "anger",
-   "icon": "face",
+   "icon": "flame",
    "name": {
     "ar": "الغضب",
     "en": "Anger",
@@ -2430,7 +2430,7 @@
   },
   {
    "id": "pain",
-   "icon": "hand",
+   "icon": "plaster",
    "name": {
     "ar": "الألم",
     "en": "Pain",
@@ -2497,7 +2497,7 @@
   },
   {
    "id": "majlis",
-   "icon": "people",
+   "icon": "bubbles",
    "name": {
     "ar": "كفارة المجلس",
     "en": "Ending a gathering",

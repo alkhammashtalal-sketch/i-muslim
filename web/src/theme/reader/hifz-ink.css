@@ -1,4 +1,4 @@
-/* «خطتي» of the memorised pages in «حبر»: the page's own elements (quran/mushaf/mushaf.css) dressed under `.hzi`, read with this
+/* «مراجعة الحفظ», the memorised pages, in «حبر»: the page's own elements (quran/mushaf/mushaf.css) dressed under `.hzi`, read with this
  * page alone. */
 .hzi p {
   margin: 0;
@@ -12,6 +12,11 @@
   font-size: 0.8125rem;
   line-height: 1.7;
   color: var(--muted);
+}
+.hzi-open {
+  align-self: center;
+  width: 100%;
+  margin: 24px 0 10px;
 }
 .hzi .section-label {
   display: flex;

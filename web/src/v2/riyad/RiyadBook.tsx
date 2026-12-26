@@ -64,7 +64,7 @@ function Hadith({ h, book, own, en, focus }: { h: RiyadHadith; book: RiyadArabic
   return (
     <li className={`ry-hadith${focus ? ' is-focus' : ''}`} id={`h${h.n}`} data-riyad={h.n}>
       <p className="ry-num">{fillR(s.hadithN, { n: num(h.n, lang) })}</p>
-      <blockquote className="dt-hadith-text ry-text" lang="ar" dir="rtl">
+      <blockquote className="dt-hadith-text ry-text" lang="ar" dir="rtl" data-weak={h.weak ? '' : undefined}>
         {h.text}
       </blockquote>
       {/* The takhrij: HadeethEnc's grade and attribution of the same hadith, letter for letter (Talal 1 Dec 15:32; the

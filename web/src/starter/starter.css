@@ -171,14 +171,16 @@
   line-height: 1.7;
   font-weight: 400;
 }
+/* the grade, a dot and who relates it in one run of text: as boxes of their own, a long relation went down whole and left «صحيح ·» alone at the
+ * end of a line (the council of 25 December 2026, item 22); «حبر» has its own way of it (theme/starter/step-ink.css) */
 .ss-meta {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 6px;
+  display: block;
   margin-top: 4px;
   font-size: 0.8125rem;
   color: var(--muted);
+}
+.ss-meta > [aria-hidden] {
+  margin: 0 6px;
 }
 .ss-grade {
   color: var(--green);

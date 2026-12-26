@@ -30,7 +30,7 @@ export default function RiyadInk({ title, bab, children }: { title: string; bab:
     <InkPage title={title} testId="riyad-ink" className="ryi" frames={HADITH_FRAMES} stageRef={stage} stage={{ onScroll }}>
       {!bab && <InkDivider />}
       <InkMarks of=".ry-kitab-card > h2, .ry-day > h2">
-        <InkFramed of=".ry-text">{children}</InkFramed>
+        <InkFramed of=".ry-text:not([data-weak])">{children}</InkFramed>
       </InkMarks>
     </InkPage>
   )

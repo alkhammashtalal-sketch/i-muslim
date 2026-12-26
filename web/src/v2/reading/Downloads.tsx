@@ -25,6 +25,7 @@ import {
   useSizes,
 } from '../../quran/downloads'
 import { DOWNLOADS } from '../../quran/download-strings'
+import { surasHere } from '../../quran/suras-here'
 import { allReciters, isAddedReciter, reciterLabel, useOnline, useReciter } from '../../quran/recitation'
 import { QF_NO_OFFLINE } from '../../quran/qf-strings'
 import { navigate } from '../../quran/route'
@@ -32,14 +33,14 @@ import { ReciterAvatar } from './ReciterAvatar'
 import { PageHead } from './ui'
 import { isolate, useSuras } from './useSuraNames'
 import { DISPLAY } from './display-strings'
-import { countsApart, countSepOf } from '../../i18n/digits'
+import { countSepOf } from '../../i18n/digits'
 import './downloads.css'
 import './display.css'
 
 const pct = (bytes: number, total: number, lang: string) =>
   new Intl.NumberFormat(numberLocale(lang), { style: 'percent', maximumFractionDigits: 0 }).format(total ? Math.min(1, bytes / total) : 0)
 
-/** «تنزيل» under «استمع» on a sura page (reply 0056 أ): the size, then the progress, then «منزّلة ✓». */
+/** «السورة على جهازك» in a sura's options (reply 0056 أ): the size, then the progress, then «جاهزة ✓». */
 export function SuraDownload({ sura }: { sura: number }) {
   const { lang } = useI18n()
   const t = DOWNLOADS[lang]
@@ -326,7 +327,7 @@ export function DownloadsPage() {
                     <span className="rd-row-title" id={`dl-r-${read}`}>
                       {name}
                     </span>
-                    <span className="rd-row-sub">{countsApart(fmt(t.suras, { n: num(list.length), size: formatBytes(downloadedBytes(read), lang) }), lang)}</span>
+                    <span className="rd-row-sub">{surasHere(t, list.length, formatBytes(downloadedBytes(read), lang), lang)}</span>
                   </span>
                 </button>
                 {open === read && (

@@ -14,7 +14,6 @@
 //     (all-pages-1224.md §4 1).
 import { useEffect, useState, type ReactNode } from 'react'
 import type { Lang } from '../../../../shared/api'
-import { langDir } from '../../../../shared/langs'
 import { Sheet } from '../../components/Sheet'
 import { machineUi, useI18n } from '../../i18n'
 import { hasLesson, lessonPath, LESSONS } from '../../lessons/registry'
@@ -37,11 +36,10 @@ import { ShareAsCard } from '../../v2/cards/ShareAsCard'
 import { usePlace } from '../../v2/daily/place'
 import { openToday } from '../../v2/daily/Screen'
 import { TODAY } from '../../v2/daily/strings-today'
-import { showLookToast } from '../../v2/home/sky/look-toast'
-import { SKY_TEXT } from '../../v2/home/sky/strings'
 import { focusAskSoon } from '../../v2/home/focus-ask'
 import { contentDir } from '../../v2/lang/served'
-import { InkBell, InkBook, InkButton, InkChevron, InkChip, InkChips, InkFrame, InkHeadpiece, InkLink, InkList, InkNum, InkOut, InkPage, InkPrivacy, InkRow, InkSection, InkSub, InkSwitch, InkTick } from '../kit'
+import { adab } from '../../v2/hadith/adab'
+import { InkBell, InkBook, InkButton, InkChevron, InkChip, InkChips, InkFrame, InkHeadpiece, InkLink, InkList, InkNum, InkOut, InkPage, InkPrivacy, InkRow, InkSection, InkSub, InkSwitch, InkTick, inkUndo } from '../kit'
 import { NM_FRAMES } from './frames'
 import { HafsAyah } from './HafsAyah'
 import { Listen, ListenNotes } from './listen'
@@ -49,9 +47,6 @@ import '../../v2/daily/today.css'
 import '../../starter/new-muslim/new-muslim.css'
 import './newmuslim-ink.css'
 import { countsApart } from '../../i18n/digits'
-
-/** How long «تراجع» stays. */
-const UNDO_MS = 5000
 
 // Shown with the Arabic page alone (the label of al-Muyassar, which is Arabic), as on the ornate page.
 const MUYASSAR_AR = 'التفسير الميسر'
@@ -167,7 +162,7 @@ function Plan({ lang }: { lang: Lang }) {
     const was = plan
     setDays(false)
     act(f)()
-    showLookToast({ text: said, undo: SKY_TEXT[lang].undo, onUndo: act(() => putPlan(was)), dir: langDir(lang), lang, ms: UNDO_MS, className: 'ni-toast' })
+    inkUndo(said, act(() => putPlan(was)), lang)
   }
   return (
     <section className="ni-plan" aria-labelledby="nm-plan-h" data-testid="nm-plan">
@@ -448,8 +443,7 @@ export function StepText({ id, lang, tr }: { id: string; lang: Lang; tr: LangTex
     const ref = lang === 'ar' ? `${a.sura_name}: ${num(a.aya, lang)}` : `${num(a.sura, lang)}:${num(a.aya, lang)}`
     return (
       <figure className="ni-text" data-text={id}>
-        {/* a short ayah in the small frame, so its words are not lost in it */}
-        <InkFrame small={a.text.length < 60}>
+        <InkFrame>
           <blockquote className="ni-ayah" lang="ar" dir="rtl" data-testid="nm-ayah">
             <HafsAyah sura={a.sura} aya={a.aya} text={a.text} />
           </blockquote>
@@ -492,7 +486,7 @@ export function StepText({ id, lang, tr }: { id: string; lang: Lang; tr: LangTex
     <figure className="ni-text" data-text={id}>
       <InkFrame>
         <blockquote className="ni-hadith" lang="ar" dir="rtl" data-testid="nm-hadith">
-          {h.text}
+          {adab(h.text)}
         </blockquote>
       </InkFrame>
       <figcaption className="ni-ref">
@@ -583,7 +577,7 @@ function StepInk({ step, lang }: { step: NmStep; lang: Lang }) {
           </span>
         </div>
         <Ours lang={lang}>
-          <p className="ni-body">{withPbuh(step.body[lang] ?? step.body.en)}</p>
+          <p className="ni-body">{adab(step.body[lang] ?? step.body.en, withPbuh)}</p>
         </Ours>
         <section aria-labelledby="nm-texts-h">
           <InkSection id="nm-texts-h">{S.texts}</InkSection>

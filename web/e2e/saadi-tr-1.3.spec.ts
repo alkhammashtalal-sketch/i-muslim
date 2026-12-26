@@ -3,6 +3,7 @@ import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import config from '../src/config/saadi-translations.json' with { type: 'json' }
 import TR from '../src/i18n/tr'
+import { versionText } from '../src/v2/update/version-text'
 // Our server's routes only (/api/… at the root): on vite dev a glob «**/api/**» also caught the app's own modules
 // under /src/api/ and the page never started (release 1.3's e2e pass).
 const API = /^https?:\/\/[^/]+\/api\//
@@ -119,7 +120,7 @@ test('Russian 2:255: al-Saʿdi in Russian, verbatim, «Перевели люди
   await expect(box.locator('.badge')).toHaveText(ui.humanTranslationTag)
   expect(await box.locator('p.explanation').evaluate((e) => e.textContent)).toBe(row.text)
   await expect(box.locator('p.explanation')).toHaveAttribute('lang', 'ru')
-  await expect(box.getByRole('link')).toHaveText(ui.quranEncEdition.replace('{v}', config.langs.ru.version))
+  await expect(box.getByRole('link')).toHaveText(ui.quranEncEdition.replace('{v}', versionText(config.langs.ru.version, 'ru')))
   await expect(box.getByRole('link')).toHaveAttribute('href', /quranenc\.com\/en\/browse\/russian_saadi$/)
   await shot(page, 'ru-2-255-390.png')
   // the Arabic al-Saʿdi, under its own chip

@@ -135,6 +135,8 @@ export type QiblaPage = {
   setPlace: (p: Parameters<ReturnType<typeof usePlace>[1]>[0]) => void
   /** The dial (faint without a place, as its parent draws it). */
   dial: ReactNode
+  /** The dial's state, for a face of its own (theme/qibla/DialInk.tsx); null where the October dial is the one asked for. */
+  face: { bearing: number | null; heading: number; live: boolean; aligned: boolean } | null
   sensor: Sensor
   start: () => void
   aligned: boolean
@@ -364,6 +366,7 @@ export default function QiblaPremium() {
       openPlace: () => setSheet(true),
       setPlace,
       dial: OCTOBER ? <Compass bearing={bearing ?? 0} heading={heading ?? 0} aligned={aligned} /> : <QiblaDial bearing={bearing} heading={heading ?? 0} live={sensor === 'on' && heading != null} aligned={aligned} />,
+      face: OCTOBER ? null : { bearing, heading: heading ?? 0, live: sensor === 'on' && heading != null, aligned },
       sensor,
       start: () => void start(),
       aligned,

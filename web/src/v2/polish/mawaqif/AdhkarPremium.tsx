@@ -1,7 +1,7 @@
 // «الأذكار» in the premium design (relay/w1/topics/mawaqif-premium.md B10; the approved board (ب) and its final,
 // relay/w1/0072-review-queue/design-audit/mawaqif/models_final.html), read only in a build with VITE_POLISH_EMPTY=on:
 //   1. the three time cards with their paintings (art/t_*.webp: the board's t_dawn, t_dusk, t_night), the one the time
-//      asks for in the lapis with «الآن», by the adhkar page's own function (adhkar-model.ts partNow), nothing new;
+//      asks for in the lapis with «الآن», by the adhkar page's own function (adhkar-model.ts nowPart), nothing new;
 //   2. a switch of two in place of the rows of chips: «أذكار», the situations (its name Talal's: DECISIONS.md, reply 0059), and
 //      «أدعية» (two in three of its sections' hadiths ask);
 //   3. «أذكار»: the 28 situations in five groups, in the topic's order (mawaqif-premium.ts MQ_GROUPS), each
@@ -18,7 +18,7 @@ import { watchInk, type InkAxes } from '../../ink-centre'
 import { useI18n } from '../../../i18n'
 import { isAndroid, isNative } from '../../../native/platform'
 import { ANDROID } from '../../../native/android/strings'
-import { partNow, type AdhkarPart } from '../../daily/adhkar/adhkar-model'
+import { nowPart, type AdhkarPart } from '../../daily/adhkar/adhkar-model'
 import { TOOLS } from '../../daily/strings-tools'
 import { openToday } from '../../daily/Screen'
 import { IcCarAuto, SituationIcon } from '../../daily/mawaqif/icons'
@@ -51,8 +51,8 @@ export function AdhkarHome({ choice, onChoice, onOpen }: { choice: HomeChoice; o
   const s = TOOLS[lang]
   const P = MQ_PREMIUM_TEXT[lang]
   const M = MAWAQIF[lang]
-  // item 1: the list the time asks for, as the adhkar page opened on it until now (adhkar-model.ts partNow)
-  const [now] = useState(() => partNow())
+  // item 1: the list the time asks for, or none between noon and Asr (adhkar-model.ts nowPart)
+  const [now] = useState(() => nowPart())
   const [glow] = useState(shouldGlow)
   useEffect(() => markGlowed(), [])
   // the switch's band is drawn only while it is held under the header (by night a solid band over the lapis would show

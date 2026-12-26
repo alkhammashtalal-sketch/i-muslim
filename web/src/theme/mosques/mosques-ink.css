@@ -57,7 +57,7 @@
 .mo-say-t {
   margin: 14px 0 0;
   font-family: var(--font-display);
-  font-size: 1.6875rem;
+  font-size: 1.75rem;
   font-weight: 600;
   line-height: 1.3;
   text-wrap: balance;
@@ -370,7 +370,7 @@
 .mo-row {
   flex-wrap: wrap;
   justify-content: flex-end;
-  gap: 8px 10px;
+  gap: 10px;
 }
 
 /* ---------- The hadith ---------- */
@@ -392,7 +392,8 @@
   display: block;
   font-family: var(--font-text);
   font-size: 1.375rem;
-  line-height: 1.95;
+  font-weight: 700;
+  line-height: 1.9;
   text-wrap: balance;
 }
 .mo-virtue-tr {
@@ -483,8 +484,9 @@
   transform: translate(-50%, -50%);
   pointer-events: none;
 }
+/* (as large as the rings leave them: at a large text on a small phone one stood on the next) */
 .mo-ring-l {
-  font-size: 0.8125rem;
+  font-size: min(0.8125rem, 4.4vw);
   line-height: 1.2;
   color: var(--muted);
 }
@@ -510,8 +512,9 @@
 }
 .mo-dot {
   position: absolute;
-  display: grid;
-  place-items: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: 44px;
   height: 44px;
   margin: -22px 0 0 -22px;

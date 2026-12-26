@@ -67,7 +67,7 @@
   /* the board's 296; smaller where the screen is, so the controls under it stay on the first screen (never under 240: the
    * 33 dots keep their air) */
   --sb-w: max(240px, min(296px, 78vw, calc(100vh - 25rem)));
-  margin: 8px 0 0;
+  margin: 2px 0 0;
 }
 .sb-focus .sb-ring {
   --sb-w: max(240px, min(330px, 86vw, calc(100vh - 21rem)));
@@ -104,10 +104,10 @@
   stroke: var(--hair);
   stroke-width: 1.2;
 }
+/* a bead still to come: the shapes that are off, 3 to 1 on the page (tokens-ink.css) */
 .sb-dots .sb-dot {
   fill: none;
-  stroke: var(--text);
-  stroke-opacity: 0.32;
+  stroke: var(--off);
   stroke-width: 1.2;
 }
 .sb-dots .sb-dot.is-on {
@@ -175,10 +175,22 @@
 .sb .sb-n[data-len='5'] {
   font-size: calc(var(--sb-w) * 0.12);
 }
-/* the lone Arabic zero is a speck in the font: drawn at nearly three times the size it reads as «٠» */
-.sb .sb-n.is-zero {
-  font-size: calc(var(--sb-w) * 0.8);
-  line-height: 0.6;
+/* where the digits are ٠١٢ or ۰۱۲ the number is in the display face, as every large number of the style (fonts/markazi.css has its digits
+ * each as wide as its ink); its lone «٠» is then 15 points, a number: larger it read as a button that stops (the council of 25 December
+ * 2026) */
+[dir='rtl'] .sb .sb-n {
+  font-family: var(--font-display);
+  font-size: calc(var(--sb-w) * 0.285);
+  font-weight: 500;
+}
+[dir='rtl'] .sb .sb-n[data-len='3'] {
+  font-size: calc(var(--sb-w) * 0.25);
+}
+[dir='rtl'] .sb .sb-n[data-len='4'] {
+  font-size: calc(var(--sb-w) * 0.2);
+}
+[dir='rtl'] .sb .sb-n[data-len='5'] {
+  font-size: calc(var(--sb-w) * 0.16);
 }
 .sb-of {
   position: absolute;
@@ -233,10 +245,11 @@
 }
 
 /* ---------- «بعد الصلاة» ---------- */
-/* its first part ends above the floating bar on a phone of the board's size (390 × 844) */
+/* its first part ends above the floating bar on a phone of the board's size (390 × 844), 12 clear of the line over it and 12 between its
+ * button and its circles: the ring stands 6 higher for it */
 .sb-after {
-  margin: 8px 0 0;
-  padding: 4px 0 0;
+  margin: 6px 0 0;
+  padding: 12px 0 0;
   border-top: 1px solid var(--hair);
 }
 .sb-after-row {
@@ -253,8 +266,9 @@
   padding: 4px 18px;
   font-size: 0.875rem;
 }
+/* (with nothing counted yet it is the last words over the list's line: it had one point there) */
 .sb-note {
-  margin: 12px 0 0;
+  margin: 12px 0 20px;
   text-align: center;
   font-size: 0.8125rem;
   line-height: 1.6;
@@ -277,7 +291,7 @@
   align-items: start;
 }
 .sb-steps.is-mini {
-  margin-top: 4px;
+  margin-top: 12px;
 }
 .sb-step {
   display: flex;
@@ -397,6 +411,11 @@
 }
 .sb-hadith {
   padding: 12px 0 0;
+}
+/* its source under the frame, in the middle as the grade over it */
+.sb-hadith .tool-source {
+  justify-content: center;
+  text-align: center;
 }
 
 /* ---------- The focus mode: the page out of sight under it, so the ground is the style's own ---------- */

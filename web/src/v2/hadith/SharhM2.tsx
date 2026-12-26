@@ -10,6 +10,7 @@ import { useI18n } from '../../i18n'
 import { fmt, numFmt } from '../../quran/format'
 import { contentDir } from '../lang/served'
 import { M2Mark } from '../method2/M2Mark'
+import { versionText } from '../update/version-text'
 import { HADITH } from './strings'
 import { sharhParagraphs, type SharhFile, type SharhPiece, type SharhRow } from './sharh-m2-model'
 
@@ -76,7 +77,7 @@ export function SharhM2({ file, row, field, withSource, named = false }: { file:
           <bdi lang="en" dir="ltr">
             HadeethEnc
           </bdi>
-          {version && <> · {fmt(s.sourceVersion, { v: version })}</>}
+          {version && <> · {fmt(s.sourceVersion, { v: versionText(version, lang) })}</>}
         </a>
       )}
     </div>

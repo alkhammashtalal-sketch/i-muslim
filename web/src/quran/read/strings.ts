@@ -17,7 +17,7 @@ export type ReadStrings = {
 }
 
 const READ_BASE: Record<BaseLang, ReadStrings> = {
-  ar: { fromAyah: 'من الآية {n}', repeatAyat: 'تكرار الآيات', downloadSura: 'تنزيل السورة', downloadSub: 'للاستماع بلا إنترنت', fromStart: 'من أول السورة', about: 'عن هذه الطبعة والتلاوة' },
+  ar: { fromAyah: 'من الآية {n}', repeatAyat: 'تكرار الآيات', downloadSura: 'السورة على جهازك', downloadSub: 'للاستماع بلا إنترنت', fromStart: 'من أول السورة', about: 'عن هذه الطبعة والتلاوة' },
   en: { fromAyah: 'From verse {n}', repeatAyat: 'Repeat verses', downloadSura: 'Download the sura', downloadSub: 'To listen offline', fromStart: 'From the start of the sura', about: 'About this edition and recitation' },
   ur: { fromAyah: 'آیت {n} سے', repeatAyat: 'آیات دہرائیں', downloadSura: 'سورت ڈاؤن لوڈ کریں', downloadSub: 'انٹرنیٹ کے بغیر سننے کے لیے', fromStart: 'سورت کے شروع سے', about: 'اس طباعت اور تلاوت کے بارے میں' },
   id: { fromAyah: 'Dari ayat {n}', repeatAyat: 'Ulangi ayat-ayat', downloadSura: 'Unduh surah', downloadSub: 'Untuk didengarkan tanpa internet', fromStart: 'Dari awal surah', about: 'Tentang edisi dan tilawah ini' },

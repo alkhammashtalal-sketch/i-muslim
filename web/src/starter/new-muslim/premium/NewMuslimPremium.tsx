@@ -22,6 +22,7 @@ import { hasRecitation, pause, play, playableOffline, prime, resume, stop, useOn
 import { RECITATION } from '../../../quran/recitation-strings'
 import { useDownloads } from '../../../quran/downloads'
 import { hadithPath, navigate, quranPath } from '../../../quran/route'
+import { ayahTied } from '../../../quran/waqf'
 import { hasLesson, lessonPath, LESSONS } from '../../../lessons/registry'
 import { platform } from '../../../native/platform'
 import { contentDir } from '../../../v2/lang/served'
@@ -47,6 +48,7 @@ import { AYAT, HADITH, hadithIdOf, isAyah, loadLangTexts, type LangTexts } from 
 import { dayDots, dayItems, dayName, hereStep, listenShown, stepLine, stepLinks, stepStates, type NmItem } from './nm-premium-model'
 import { loadRemind, saveRemind, useRemind, type NmRemind } from './nm-remind-prefs'
 import { countsApart } from '../../../i18n/digits'
+import { adab } from '../../../v2/hadith/adab'
 import { NM_PREMIUM } from './strings-nm-premium'
 import hero from './art/nm_hero.jpg'
 import '../../starter.css'
@@ -568,7 +570,7 @@ export function TextFrame({ id, lang, tr }: { id: string; lang: Lang; tr: LangTe
     return (
       <figure className="pe-frame nmp-text" data-text={id}>
         <blockquote className="nmp-ayah" lang="ar" dir="rtl" data-testid="nm-ayah">
-          {a.text}
+          {ayahTied(a.text)}
         </blockquote>
         <figcaption className="nmp-ref">{fill(S.ayahRef, { ref })}</figcaption>
         <div className="nmp-acts">
@@ -608,7 +610,7 @@ export function TextFrame({ id, lang, tr }: { id: string; lang: Lang; tr: LangTe
   return (
     <figure className="pe-frame nmp-text" data-text={id}>
       <blockquote className="nmp-hadith" lang="ar" dir="rtl" data-testid="nm-hadith">
-        {h.text}
+        {adab(h.text)}
       </blockquote>
       {row && (
         <>
@@ -687,7 +689,7 @@ function StepPremium({ step, lang }: { step: NmStep; lang: Lang }) {
         </div>
         <section className="pe-frame nmp-body">
           <Ours lang={lang}>
-            <p className="nm-body">{step.body[lang] ?? step.body.en}</p>
+            <p className="nm-body">{adab(step.body[lang] ?? step.body.en)}</p>
           </Ours>
         </section>
         <section aria-labelledby="nm-texts-h">

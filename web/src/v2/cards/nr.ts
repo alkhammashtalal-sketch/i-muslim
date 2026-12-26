@@ -5,8 +5,10 @@
 // Never a whole block: rlig 0 also parts «لا»/«لأ»/«لإ»/«لآ» («للإمام» in a source line) and the ligature of «الله»,
 // so a word with one of those is never drawn so, and a line keeps every other word in the face it was given. A line
 // with no such word is drawn as it was, in one call.
-import amiri400 from '@fontsource/amiri/files/amiri-arabic-400-normal.woff2?url'
-import amiri700 from '@fontsource/amiri/files/amiri-arabic-700-normal.woff2?url'
+// The files are the app's own two (styles/amiri-text.css, its pause marks by their word), so a line has them at one
+// height in both faces, and the app carries each weight once.
+import amiri400 from '../../quran/fonts/amiri-arabic-400-waqf.woff2?url'
+import amiri700 from '../../quran/fonts/amiri-arabic-700-waqf.woff2?url'
 
 export const NR_FAMILY = 'Cards Amiri NR'
 /** The family the app registers Amiri under (styles/amiri-text.css), in every Amiri stack of the cards. */

@@ -452,7 +452,10 @@
 .li #main .lsn .none {
   color: var(--muted);
 }
+/* its touch, 44 high (the lesson's own sheet), goes up over the words of its source: the text's fold under it was in it by 3.5 */
 .li #main .lsn .src a {
+  margin-block: -23px 0;
+  padding-block: 23px 0;
   color: var(--muted);
   text-decoration-color: var(--edge);
   text-underline-offset: 4px;
@@ -464,13 +467,39 @@
   color: var(--text);
   font-weight: 500;
 }
+/* the grade first and its takhrij beside it, on one line however long it is, as on every page; then the source and the way to it */
+.li #main .lsn .src > .grade {
+  order: -2;
+}
+.li #main .lsn .src > [data-field='attribution'] {
+  order: -1;
+  max-width: calc(100% - 4rem);
+}
 .li #main .lsn details.full summary {
   color: var(--text);
 }
+/* «+» in the middle of its circle: drawn on the circle's own box, and not written in it, for a letter's line is taller than the circle and
+ * an engine sets it on a whole point, one high here and one low there; «–» once the text is open */
 .li #main .lsn details.full summary::before {
+  content: '';
   flex: none;
+  box-sizing: border-box;
   border-color: var(--hair);
-  font-size: 0.8125rem;
+}
+.li #main .lsn details.full summary::after {
+  content: '';
+  flex: none;
+  order: -1;
+  width: 18px;
+  height: 18px;
+  margin-inline-end: -18px;
+  background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18' fill='none' stroke='black' stroke-width='1.25' stroke-linecap='round'%3E%3Cpath d='M5.6 9h6.8M9 5.6v6.8'/%3E%3C/svg%3E") center / 18px 18px no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18' fill='none' stroke='black' stroke-width='1.25' stroke-linecap='round'%3E%3Cpath d='M5.6 9h6.8M9 5.6v6.8'/%3E%3C/svg%3E") center / 18px 18px no-repeat;
+}
+.li #main .lsn details.full[open] summary::after {
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18' fill='none' stroke='black' stroke-width='1.25' stroke-linecap='round'%3E%3Cpath d='M5.6 9h6.8'/%3E%3C/svg%3E");
+  mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18' fill='none' stroke='black' stroke-width='1.25' stroke-linecap='round'%3E%3Cpath d='M5.6 9h6.8'/%3E%3C/svg%3E");
 }
 
 /* each evidence: a row between hairlines, the thin book circle at its start */
@@ -536,6 +565,13 @@
 .li #main .lsn .how-item .ar {
   font-size: 1.25rem;
   line-height: 1.95;
+}
+/* a hadith in the frame: Amiri's bold, 22 on a line of 42, as on every page (what is said, the row's own, stays as it is) */
+.li #main .lsn .li-frame .ar[data-ref^='hadith:']:not(.pm-big),
+.li #main .lsn .li-frame .ar[data-ref^='evidence:'] {
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.9;
 }
 /* a scholar's words, whoever says them: beside a hairline, not in a frame */
 .li #main .lsn .ruling {
@@ -758,7 +794,7 @@
   margin-top: 18px;
 }
 .li #main .lsn .pm-choose .card h1 {
-  font-size: min(2rem, 9.8vw);
+  font-size: min(1.75rem, 8.6vw);
 }
 .li #main .lsn .pm-choose .intro-text {
   margin-top: 2px;
@@ -934,7 +970,7 @@
 }
 .li #main .lsn .pm-step {
   font-family: var(--font-display);
-  font-size: min(1.625rem, 8vw);
+  font-size: min(1.75rem, 8vw);
   font-weight: 600;
   text-align: center;
   color: var(--text);
@@ -1000,6 +1036,10 @@
   border-radius: 26px;
   font-size: 1.0625rem;
   white-space: nowrap;
+}
+/* (filled, and in a row with the step's number: its words' own width) */
+.li-foot .ik-btn.li-next {
+  width: auto;
 }
 .li-foot .li-prev {
   padding-inline: 18px;

@@ -8,7 +8,7 @@
 //   4 by reciter: each opens his suras, a sura deleted, and all of his after the same confirmation.
 import { useEffect, useState } from 'react'
 import { numberLocale, useI18n } from '../../i18n'
-import { countSepOf, countsApart } from '../../i18n/digits'
+import { countSepOf } from '../../i18n/digits'
 import {
   cancelAll,
   deleteReciter,
@@ -24,6 +24,7 @@ import {
   useDownloads,
 } from '../../quran/downloads'
 import { DOWNLOADS } from '../../quran/download-strings'
+import { surasHere } from '../../quran/suras-here'
 import { fmt, numFmt } from '../../quran/format'
 import { allReciters, reciterLabel, useOnline } from '../../quran/recitation'
 import { navigate } from '../../quran/route'
@@ -37,7 +38,7 @@ import { DISPLAY } from '../../v2/reading/display-strings'
 import { IcDownload } from '../../v2/reading/icons'
 import { ReciterAvatar } from '../../v2/reading/ReciterAvatar'
 import { isolate, useSuras } from '../../v2/reading/useSuraNames'
-import { InkBar, InkButton, InkChevron, InkIconButton, InkList, InkPage, InkPause, InkPlay, InkRow, InkSection, InkSub, InkSwitch, useInitials, useWholeShell } from '../kit'
+import { InkBar, InkButton, InkChevron, InkDivider, InkIconButton, InkList, InkPage, InkPause, InkRow, InkSection, InkSub, InkSwitch, useInitials, useWholeShell } from '../kit'
 import { DOWNLOADS_FRAMES } from './frames'
 import './downloads-ink.css'
 
@@ -67,6 +68,7 @@ export default function DownloadsInk() {
 
   return (
     <InkPage title={t.title} testId="downloads-ink" className="dli" inMain onBack={back} frames={DOWNLOADS_FRAMES}>
+      <InkDivider />
       {reads.length === 0 ? (
         <section className="dli-empty" aria-labelledby="dli-empty-h" data-testid="rcp-empty">
           <span className="dli-none" aria-hidden="true">
@@ -139,7 +141,7 @@ export default function DownloadsInk() {
                   <ReciterAvatar reciter={r} />
                   <span className="ik-row-text">
                     <span className="ik-row-t dli-name">{reciterLabel(r, lang)}</span>
-                    <span className="ik-row-s">{countsApart(fmt(t.suras, { n: num(downloadedSuras(read).length), size: formatBytes(downloadedBytes(read), lang) }), lang)}</span>
+                    <span className="ik-row-s">{surasHere(t, downloadedSuras(read).length, formatBytes(downloadedBytes(read), lang), lang)}</span>
                   </span>
                   <InkChevron />
                 </button>
@@ -213,7 +215,7 @@ export default function DownloadsInk() {
 /** The suras on the device in a thin ring; its gold arc their share of one Mushaf (whole past 114). */
 function Ring({ n, label, lang }: { n: number; label: string; lang: string }) {
   const C = 2 * Math.PI * 42
-  // «سورة منزّلة» in the ring as on the board; a word longer than the ring is wide (German's, English's) under it
+  // «السور» in the ring; a word longer than the ring is wide (German's, English's) under it
   const under = label.split(/\s+/).some((w) => [...w].length > 8)
   return (
     <div className="dli-ring-w" data-testid="rcp-ring">
@@ -253,7 +255,7 @@ function Active() {
     const all = q.all ? q.all.length : 114
     share = have / all
     const done = q.all ? fmt(s.rangeProgress, { n: num(have), m: num(all) }) : fmt(t.progress, { n: num(have), m: num(114) })
-    // «جارٍ التنزيل ٣١٪، نُزّلت ٣٦ …»: no dot beside a number whose zero is a dot (Urdu's and Persian's held line opens with one)
+    // «جارٍ التنزيل ٣١٪، على جهازك ٣٦ …»: no dot beside a number whose zero is a dot (Urdu's and Persian's held line opens with one)
     line = q.paused ? `${t.paused}${sepOf(t.paused, done)}${done}` : `${fmt(t.downloading, { pct: pct(have, all) })}${countSepOf(lang)}${done}`
   } else if (job) {
     share = job.total ? Math.min(1, job.bytes / job.total) : 0
@@ -284,9 +286,15 @@ function Active() {
           </button>
         )}
       </div>
-      {q && (
-        <button type="button" className="dli-hold ik-tap" onClick={q.paused ? resumeAll : pauseAll} disabled={q.paused && !online} aria-label={q.paused ? t.resume : t.pause} data-testid={q.paused ? 'rcp-resume' : 'rcp-pause'}>
-          {q.paused ? <InkPlay size={17} /> : <InkPause size={17} />}
+      {/* held: the word itself, for a «▷» beside a reciter reads as his recitation (the council's third round, 18) */}
+      {q?.paused && (
+        <InkButton kind="line" className="dli-on" onClick={resumeAll} disabled={!online} testId="rcp-resume">
+          {t.resume}
+        </InkButton>
+      )}
+      {q && !q.paused && (
+        <button type="button" className="dli-hold ik-tap" onClick={pauseAll} aria-label={t.pause} data-testid="rcp-pause">
+          <InkPause size={17} />
         </button>
       )}
     </section>

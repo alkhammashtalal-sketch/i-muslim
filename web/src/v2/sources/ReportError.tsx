@@ -12,6 +12,7 @@ import { fmt, numFmt } from '../../quran/format'
 import { IconOpenBook } from '../answer/icons'
 import { V2Sheet } from '../answer/SourceSheets'
 import { openToday } from '../daily/Screen'
+import { isVersion, versionText } from '../update/version-text'
 import { sendSourceReport, type SendOutcome } from './api'
 import { IconFlag } from './icons'
 import { NOTE_MAX, placeFor, SOURCES_PATH, type ReportLoc } from './place'
@@ -39,7 +40,7 @@ export function ReportErrorSheet({ open, onClose, loc, kind }: { open: boolean; 
 }
 
 function ReportForm({ loc, start }: { loc: ReportLoc | null; start: SourceReportKind | null }) {
-  const { lang } = useI18n()
+  const { lang, t } = useI18n()
   const s = SOURCES_UI[lang]
   const num = numFmt(lang)
   const id = useId()
@@ -96,9 +97,13 @@ function ReportForm({ loc, start }: { loc: ReportLoc | null; start: SourceReport
                   {place.version && (
                     <>
                       {' · '}
-                      <bdi dir="ltr" className="sr-ver">
-                        {place.version}
-                      </bdi>
+                      {isVersion(place.version) ? (
+                        <bdi className="sr-ver">{fmt(t.versionLine, { v: versionText(place.version, lang) })}</bdi>
+                      ) : (
+                        <bdi dir="ltr" className="sr-ver">
+                          {place.version}
+                        </bdi>
+                      )}
                     </>
                   )}
                 </dd>

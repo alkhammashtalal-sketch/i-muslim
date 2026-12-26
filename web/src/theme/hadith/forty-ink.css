@@ -74,6 +74,10 @@
   gap: 0 12px;
   line-height: 1.7;
 }
+/* a takhrij of several lines, with its hadith open alone (Forty.tsx) */
+.fti .wd-forty-head[aria-expanded='false'] .is-long {
+  display: none;
+}
 .fti .dt-grade {
   min-height: 0;
   padding: 0;
@@ -90,8 +94,10 @@
   padding: 0 0 18px;
 }
 .fti .wd-hadith-text {
-  font-size: 1.25rem;
-  line-height: 1.95;
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.9;
+  text-wrap: pretty;
 }
 /* covered: its lines alone, inside the frame */
 .fti .wd-hadith-text.is-hidden {
@@ -175,10 +181,12 @@
   line-height: 1.65;
   text-align: start;
 }
+/* (one line under a link, the gold one of its words; the link's own was a second, grey) */
 .fti .wd-forty-body .dt-source {
   justify-content: center;
   margin-top: 8px;
   text-align: center;
+  text-decoration: none;
 }
 .fti .wd-ibn-rajab > .dt-source {
   justify-content: flex-start;

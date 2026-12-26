@@ -17,6 +17,8 @@ const fatwas = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/fatwas.json'), '
 describe('forbidden-times quotes: exact words of the stored texts (reply 0031-add14)', () => {
   it('each quote is found as written in its source, and none is retyped', () => {
     const q = forbiddenQuotes()
+    expect(q.afterFajr).toEqual({ text: 'بعد طلوع الفجر إلى طلوع الشمس، هذا وقت نهي، لا يصلى فيه إلا سنة الفجر، وفريضة الفجر، أو تحية المسجد', elided: true })
+    expect(fatwas.fatwas.find((f: { number: string }) => f.number === '10693').answer).toContain(`أولها: ${q.afterFajr!.text}.`)
     expect(q.afterSunrise).toEqual({ text: 'بعد طلوع الشمس إلى أن ترتفع قيد رمح', elided: true })
     expect(q.standing).toEqual({ text: 'والوقت ليس بالطويل يقارب ربع ساعة أو ثلث ساعة', elided: false })
     expect(fatwas.fatwas.find((f: { number: string }) => f.number === '10693').answer).toContain(q.afterSunrise!.text)

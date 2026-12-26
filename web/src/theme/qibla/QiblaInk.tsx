@@ -1,9 +1,9 @@
 // «القبلة» in «حبر» (the approved board all-pages-1224/screens/qibla.png over design-system/final-qibla-day and -night), read only in
 // a build with VITE_THEME_INK=on and VITE_POLISH_QIBLA=on, and only when the reader's style is «حبر». The sensor, its
 // permission, the calibration, the light tap on facing and every number are the page's own (QiblaPremium.tsx keeps them and hands
-// its state here, v2/in-style.tsx InkDraw); the dial is the approved one itself (QiblaDial.tsx), not drawn again.
+// its state here, v2/in-style.tsx InkDraw).
 //   1 the place, «الرياض · تلقائي ⌄», which opens the places' sheet;
-//   2 the dial; under it one line that says what to do («أدِر جوالك لليمين» … «أنت مستقبل القبلة»), where the phone points now, and
+//   2 the dial, the board's own (DialInk.tsx); under it one line that says what to do («أدِر جوالك لليمين» … «أنت مستقبل القبلة»), where the phone points now, and
 //     «ضع الجوال مسطحًا» or, where the phone says its compass is weak, how to set it right; before the compass runs, the degrees
 //     from north and «شغّل البوصلة»; refused or none, the degrees alone;
 //   3 the distance, the compass's difference, and «الشمس فوق الكعبة» with its next moment: its words, the moment after and «ذكّرني
@@ -22,6 +22,7 @@ import type { QiblaPage } from '../../v2/polish/qibla/QiblaPremium'
 import { saveQiblaRemind, useQiblaRemind } from '../../v2/polish/qibla/qibla-remind-prefs'
 import { QIBLA_PREMIUM_TEXT } from '../../v2/polish/qibla/strings-qibla-premium'
 import { InkButton, InkChevron, InkPage, InkPrivacy, InkSwitch } from '../kit'
+import DialInk from './DialInk'
 import './qibla-ink.css'
 
 const DRAW = { qibla: (p: QiblaPage) => <Drawn p={p} /> }
@@ -60,7 +61,7 @@ function Drawn({ p }: { p: QiblaPage }) {
         </button>
       )}
       <div className={`qb-dial${p.place ? '' : ' is-faint'}`} aria-hidden={p.place ? undefined : true} inert={!p.place}>
-        {p.dial}
+        {p.face ? <DialInk {...p.face} /> : p.dial}
       </div>
       {p.place ? <Words p={p} /> : <NoPlace p={p} />}
       <section className="ik-list qb-list">
@@ -83,6 +84,21 @@ function Drawn({ p }: { p: QiblaPage }) {
   )
 }
 
+/** A line in the display face with its degree sign small and raised, for a large one stands beside the Arabic digits as a «٥». */
+const Degrees = ({ children }: { children: string }) => (
+  <>
+    {children.split(/(°)/).map((x, i) =>
+      x === '°' ? (
+        <span key={i} className="qb-deg">
+          °
+        </span>
+      ) : (
+        x
+      ),
+    )}
+  </>
+)
+
 /** Under the dial: what to do now, and what the phone reads. */
 function Words({ p }: { p: QiblaPage }) {
   const { lang } = useI18n()
@@ -91,7 +107,7 @@ function Words({ p }: { p: QiblaPage }) {
     return (
       <div className="qb-say">
         <p className={`qb-adv${p.aligned ? ' is-ok' : ''}`} aria-hidden="true" data-testid="qb-advice">
-          {p.advice}
+          <Degrees>{p.advice}</Degrees>
         </p>
         <p className="sr-only" aria-live="polite" data-testid="qibla-live">
           {p.heard}
@@ -112,7 +128,7 @@ function Words({ p }: { p: QiblaPage }) {
   return (
     <div className="qb-say">
       <p className="qb-adv" data-testid="qb-advice">
-        {p.noSensor}
+        <Degrees>{p.noSensor}</Degrees>
       </p>
       {p.sensor === 'denied' && (
         <p className="qb-now" data-testid="qb-denied">

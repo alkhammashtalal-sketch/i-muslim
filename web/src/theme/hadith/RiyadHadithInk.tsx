@@ -22,6 +22,7 @@ import { num } from '../../v2/daily/format'
 import { openToday } from '../../v2/daily/Screen'
 import { useTools } from '../../v2/daily/ToolParts'
 import { GradeBadge } from '../../v2/hadith/GradeBadge'
+import { adab } from '../../v2/hadith/adab'
 import { contentDir } from '../../v2/lang/served'
 import { EASE_ENTER, MOTION, reduced } from '../../v2/motion/tokens'
 import { EMPTY_TEXT, fillE } from '../../v2/polish/empty/strings-empty'
@@ -73,7 +74,7 @@ export default function RiyadHadithInk({ book, h, own, en }: Props) {
     way.current = by
     openToday(riyadHadithPath(to.bab, to.n))
   }
-  const matn = <p className="ryi-matn">{parts.matn}</p>
+  const matn = <p className="ryi-matn">{adab(parts.matn)}</p>
   return (
     <InkPage
       title={s.title}
@@ -112,12 +113,12 @@ export default function RiyadHadithInk({ book, h, own, en }: Props) {
         </div>
         <article data-riyad={h.n} data-testid="riyad-hadith" aria-label={fillR(s.hadithN, { n: num(h.n, lang) })}>
           <blockquote className="ryi-text" lang="ar" dir="rtl" data-testid="riyad-text">
-            {parts.isnad && <p className="ryi-chain">{parts.isnad}</p>}
+            {parts.isnad && <p className="ryi-chain">{adab(parts.isnad)}</p>}
             {h.weak ? <div className="ryi-weak">{matn}</div> : <InkFrame>{matn}</InkFrame>}
-            {parts.after && <p className="ryi-chain">{parts.after}</p>}
+            {parts.after && <p className="ryi-chain">{adab(parts.after)}</p>}
             {parts.notes.map((x, i) => (
               <p key={i} className="ryi-chain">
-                {x}
+                {adab(x)}
               </p>
             ))}
           </blockquote>

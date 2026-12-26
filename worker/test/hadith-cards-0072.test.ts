@@ -85,7 +85,7 @@ describe('hadithDeck: HadeethEnc’s fields, each as stored', () => {
     const b = quotes(d.sections[2].blocks)[0]
     expect(b.text.split('\n')).toEqual(AR.hints)
     // HadeethEnc named with its version on every text (its terms).
-    for (const s of d.sections) for (const q of quotes(s.blocks)) expect(q.source).toBe('موسوعة الأحاديث النبوية المترجمة · الإصدار 1.7.0')
+    for (const s of d.sections) for (const q of quotes(s.blocks)) expect(q.source).toBe('موسوعة الأحاديث النبوية المترجمة · الإصدار ١٫٧٫٠')
     expect(d.title).toBe(AR.title)
     expect(d.kicker).toBe(HADITH_UI.ar.sourceName)
     expect(d.tone).toBe('hadith')

@@ -18,6 +18,7 @@ import { NameGloss, useNamesI18n } from '../names/NameGloss'
 import { ShareAsCard } from '../../cards/ShareAsCard'
 import { shareable } from '../../cards/shareable'
 import { ShareHadith } from '../ShareHadith'
+import { adab } from '../../hadith/adab'
 import { InStyle } from '../../in-style'
 import '../tools.css'
 import './reminders.css'
@@ -92,7 +93,7 @@ function OptionalReminderPage() {
           <div data-testid="reminder-friday">
             <div className="tool-text">
               <p lang="ar" dir="rtl">
-                «{FRIDAY_EVIDENCE.friday.quote}»
+                {adab(`«${FRIDAY_EVIDENCE.friday.quote}»`)}
               </p>
             </div>
             <div className="tool-meta">
@@ -112,7 +113,7 @@ function OptionalReminderPage() {
               <summary>{rt.wholeHadith}</summary>
               <div className="tool-text">
                 <p lang="ar" dir="rtl">
-                  {FRIDAY_EVIDENCE.friday.text}
+                  {adab(FRIDAY_EVIDENCE.friday.text)}
                 </p>
               </div>
             </details>
@@ -135,7 +136,9 @@ function OptionalReminderPage() {
               <ShareHadith h={h} title={title} />
             </div>
           ))}
-        <p className="reminder-go">
+        {/* (the Kahf is a matter of its own after the hadith on the prayer upon the Prophet: its evidence is its own link right under it, and
+            the grade over it is not its; the council's sharia critic, 25 December 2026) */}
+        <p className={kind === 'friday' ? 'reminder-go is-kahf' : 'reminder-go'}>
           {kind === 'friday' && (
             <>
               <button type="button" className="tool-btn" onClick={() => openToday(quranPath(18))}>

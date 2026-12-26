@@ -132,7 +132,7 @@ const flat = (s: string) => s.replace(/[\s\u00a0\u202f]+/g, ' ').trim()
  *  them), and the names it gives a screen reader. */
 function says(html: string) {
   const runs = [...html.matchAll(/>([^<]+)</g)].map((m) => flat(decode(m[1]))).filter((x) => x && !/^[·✦|–—-]$/.test(x))
-  const text = flat(decode(html.replace(/<(\/?)(small|b|i|em|span|bdi|a|strong|svg|path|circle|g)\b[^>]*>/g, '').replace(/<[^>]+>/g, ' \u0001 ')))
+  const text = flat(decode(html.replace(/<(\/?)(small|b|i|em|span|tspan|bdi|a|strong|svg|path|circle|g)\b[^>]*>/g, '').replace(/<[^>]+>/g, ' \u0001 ')))
   const names = [...html.matchAll(/aria-label="([^"]*)"/g)].map((m) => flat(decode(m[1]))).filter(Boolean)
   return { runs, text, names }
 }
@@ -577,7 +577,7 @@ describe('1–2. nothing missing, nothing new: the qibla', () => {
     'no compass in this phone': { sensor: 'none' },
   }
   for (const [name, o] of Object.entries(STATES))
-    it(`${name}: every text and name of the ornate page, in every language, and the approved dial as it is`, () => {
+    it(`${name}: every text and name of the ornate page, in every language, but the numbers round its dial; and the same state on the dial of «حبر»`, () => {
       vi.useFakeTimers({ now: new Date('2026-12-15T12:31:00+03:00') })
       Object.assign(phone, { heading: null, accuracy: null, sensor: 'idle' }, o)
       Object.assign(globalThis, { __qiblaRemindersHere: !!o.app })
@@ -587,14 +587,21 @@ describe('1–2. nothing missing, nothing new: the qibla', () => {
         localStorage.clear()
         if (o.place !== null) localStorage.setItem('muslim.place.v1', JSON.stringify(RIYADH))
         const was = render(lang, h(QiblaPremium as never))
+        // (the board's dial has no number round it, only the ticks: the council's third round, 11)
+        const bare = was.replace(/<text [^>]*font-size="11"[^>]*>[^<]*<\/text>/g, '')
         const now = render(lang, h(QiblaInk as never, null, h(QiblaPremium as never)))
-        expect(says(was).runs.length, lang).toBeGreaterThan(6)
-        for (const m of missing(was, now)) bad.push(`${lang}: ${m}`)
+        expect(says(bare).runs.length, lang).toBeGreaterThan(6)
+        for (const m of missing(bare, now)) bad.push(`${lang}: ${m}`)
         // what it adds: the reminder's own words, which the ornate page gives a reader alone
         const own = [QIBLA_PREMIUM_TEXT[lang].remind, QIBLA_PREMIUM_TEXT[lang].remindSub].map(flat)
         for (const a of added(was, now)) if (!own.includes(a)) bad.push(`${lang}: new «${a}»`)
-        const dial = (html: string) => /<svg class="dt-compass[\s\S]*?<\/svg>/.exec(html)![0].replace(/qd[A-Za-z0-9]+?(?=bz|gold|pp|gg|gl|")/g, '')
-        expect(dial(now), lang).toBe(dial(was))
+        // its name for a reader, the turn it shows, and what it draws of it: the Kaaba, the arc, the degrees or ✓
+        const dial = (html: string) => {
+          const svg = /<svg class="dt-compass[\s\S]*?<\/svg>/.exec(html)![0]
+          return { name: /aria-label="([^"]*)"/.exec(svg)![1], turn: /data-turn="([^"]*)"/.exec(svg)?.[1], has: ['qd-kaaba', 'qd-arc', 'qd-centre', 'qd-ok'].filter((x) => svg.includes(`data-testid="${x}"`)), is: /class="([^"]*)"/.exec(svg)![1].includes('is-ok') }
+        }
+        expect(now, lang).toContain('class="dt-compass qd qdi')
+        expect(dial(now), lang).toEqual(dial(was))
       }
       vi.useRealTimers()
       localStorage.clear()
@@ -774,7 +781,7 @@ describe('5. the style sheets', () => {
           // (`transition: none` takes one away that the ornate sheet gave the same element)
           else if (!(k === 'transition' && v === 'none')) expect(k, at).not.toMatch(/^(transition|letter-spacing)/)
           // (the number in the tasbih's dial is a part of the dial's width)
-          if (k === 'font-size' && !/dt-sunan-sep/.test(sel) && !/^\.sb \.sb-n|^\.sb-of$/.test(sel)) {
+          if (k === 'font-size' && !/dt-sunan-sep/.test(sel) && !/^(\[dir='rtl'\] )?\.sb \.sb-n|^\.sb-of$/.test(sel)) {
             // (`min(…rem, …vw)`: a display word that stops growing where it would no longer keep whole; `min(…rem, …px)`: a
             // number in its star)
             const n = /^(?:min\()?([\d.]+)rem(?:$|, [\d.]+(?:vw|px)\)$)/.exec(v)
@@ -811,10 +818,10 @@ describe('5. the style sheets', () => {
         for (const [, v] of decl) if (/inset 0 0 0 1px var\(--hair\)|^1px solid var\(--hair\)$/.test(v) && !decl.some(([k]) => /^border-(top|bottom|block|inline)/.test(k)) && !still.some((x) => sel.includes(x))) bad.push(`${f} ${sel}`)
     expect(bad).toEqual([])
   })
-  it('what is off is in the quiet grey alone: the switches and the bell; what is on, and every other edge, is not (the second list, item 6)', () => {
+  it('what is off is in the quiet grey alone: the switches, the bell and the beads still to come; what is on, and every other edge, is not (the second list, item 6; the council’s third round, 10)', () => {
     const off = [...SHEETS, 'web/src/theme/ink-components.css', ...['goals/goals', 'ward/ward', 'newmuslim/newmuslim', 'tasbih/tasbih', 'calendar/calendar', 'library/library', 'lessons/lessons'].map((x) => `web/src/theme/${x}-ink.css`)]
     const uses = [...new Set(off)].flatMap((f) => rules(read(f)).filter(({ decl }) => decl.some(([, v]) => v.includes('var(--off)'))).map(({ sel }) => sel.replace(":root[data-style='ink']:not([data-ink-home]) ", '')))
-    expect([...new Set(uses)].sort()).toEqual(['.gi .wd-switch::before', '.ik-page.aq .aq-reply .ak-sw::before', '.switch::before', '.ti-bell'])
+    expect([...new Set(uses)].sort()).toEqual(['.gi .wd-switch::before', '.ik-page.aq .aq-reply .ak-sw::before', '.sb-dots .sb-dot', '.switch::before', '.ti-bell'])
   })
   // item 11: one time stood four times on the times' screen; the last line keeps its first words, a sentence in every language
   it('«وقت الظهر قائم» is what stands before the dash, in every language, with the prayer and no time', () => {
@@ -840,8 +847,10 @@ describe('5. the style sheets', () => {
   it('Markazi’s faces hold no Latin letter: the Arabic files’ «A» is never drawn', () => {
     const css = read('web/src/theme/fonts/markazi.css').replace(/\/\*[\s\S]*?\*\//g, '')
     const faces = [...css.matchAll(/@font-face \{([^}]*)\}/g)].map((m) => m[1])
-    expect(faces.map((f) => /font-weight: (\d+)/.exec(f)![1])).toEqual(['400', '500', '600'])
-    for (const f of faces) {
+    // the three of the letters, then its digits alone, each as wide as its ink (markazi-digits-1225.test.ts)
+    expect(faces.map((f) => /font-weight: (\d+)/.exec(f)![1])).toEqual(['400', '500', '600', '400', '500', '600'])
+    for (const f of faces.slice(3)) expect(f).toContain('unicode-range: U+0660-0669, U+06F0-06F9;')
+    for (const f of faces.slice(0, 3)) {
       const ranges = /unicode-range: ([^;]+);/.exec(f)![1].split(',').map((r) => r.trim().replace('U+', '').split('-').map((x) => parseInt(x, 16)))
       const covers = (c: number) => ranges.some(([a, b = a]) => c >= a && c <= b)
       for (const ch of 'AZazÁĂ0-') expect(covers(ch.codePointAt(0)!), ch).toBe(false)

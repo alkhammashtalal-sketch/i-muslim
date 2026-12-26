@@ -3830,7 +3830,8 @@
   "licence": "متن مجوز",
   "searchStyle": "سبک، پوسته، طراحی، ظاهر",
   "searchAppearance": "ظاهر، تیره، روشن، شب، روز، حالت تیره",
-  "tapDone": "پس از گفتن، «{done}» را بزنید."
+  "tapDone": "پس از گفتن، «{done}» را بزنید.",
+  "countReset": "شمارش صفر شد"
  },
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "نمای مناسبت‌ها",

@@ -14,7 +14,7 @@ import { TafsirPending } from '../v2/pending/TafsirPending'
 import { InstantResult } from '../v2/pending/InstantResult'
 import { ayahRef } from '../v2/pending/pending-model'
 import { getAyah, getKatheer, getKatheerEn, type QfTafsir } from './api'
-import { arabicBlockLang, arabicDigits, ayahOf, displayRef, fmt, numFmt } from './format'
+import { arabicBlockLang, arabicDigits, ayahOf, displayRef, fmt, numFmt, suraAya } from './format'
 import { quranPath } from './route'
 import { webOrigin } from '../api/base'
 import { MeaningBlock } from './Meaning'
@@ -310,8 +310,7 @@ export function AyahSheet({ open, sura, aya, suraName, suraAyat, onClose, onNav,
   const page = p?.ayah?.page
   const type = SURA_TYPE[sura]
   const refLine = [
-    lang === 'ar' ? suraName : fmt(t.suraNum, { n: num(sura) }),
-    lang === 'ar' ? arabicDigits(aya) : num(aya),
+    suraAya(lang === 'ar' ? suraName : fmt(t.suraNum, { n: num(sura) }), lang === 'ar' ? arabicDigits(aya) : num(aya), lang),
     type ? r[type] : null,
     page ? fmt(r.page, { n: lang === 'ar' ? arabicDigits(page) : num(page) }) : null,
   ]
@@ -394,7 +393,7 @@ export function AyahSheet({ open, sura, aya, suraName, suraAyat, onClose, onNav,
                   <h3 className="rd-section-title" id="ayp-ayah-h">
                     {r.ayahHeading}
                   </h3>
-                  <div className={`rd-ayah-box${reciting ? ' is-reciting' : ''}`}>
+                  <div className={`rd-ayah-box${reciting ? ' is-reciting' : ''}${import.meta.env.VITE_THEME_INK === 'on' && uthmaniOn ? ' is-coloured' : ''}`}>
                     <SuraFrameHead
                       sura={sura}
                       label={lang === 'ar' ? `سورة ${suraName.replace(/^سورة /, '')}` : fmt(t.suraNum, { n: num(sura) })}

@@ -35,6 +35,7 @@ import { ReciterAvatar } from './ReciterAvatar'
 import { RepeatSheet } from './RepeatSheet'
 import { useRepeat } from './repeat'
 import { ArtRing } from '../ornament/ArtKit'
+import { useInk } from '../in-style'
 import './player.css'
 
 type Ayah = { aya: number; text: string }
@@ -167,6 +168,9 @@ export function NowPlaying({ open, onClose, sura, suraName, ayat, onOpenAyah }: 
   const online = useOnline()
   const [picker, setPicker] = useState(false)
   const [repeat, setRepeat] = useState(false)
+  // «حبر»: his photo in its own thin ring (theme/reader/sheets-ink.css)
+  // eslint-disable-next-line react-hooks/rules-of-hooks -- the condition is the build's constant, the same on every render
+  const ink = import.meta.env.VITE_THEME_INK === 'on' ? useInk() : false
 
   const mine = rec.status !== 'idle' && rec.status !== 'error' && rec.sura === sura
   const from = mine ? rec.from : 1
@@ -190,7 +194,7 @@ export function NowPlaying({ open, onClose, sura, suraName, ayat, onOpenAyah }: 
   return (
     <Sheet open={open} onClose={onClose} title={mine ? p.nowPlaying : p.title}>
       <div className="np" data-testid="now-playing">
-        {import.meta.env.VITE_ART_KIT === 'on' ? (
+        {import.meta.env.VITE_ART_KIT === 'on' && !(import.meta.env.VITE_THEME_INK === 'on' && ink) ? (
           <ArtRing size={156}>
             <ReciterAvatar reciter={reciter} large />
           </ArtRing>

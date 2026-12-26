@@ -6,6 +6,7 @@ import { getAyah } from '../../quran/api'
 import { arabicDigits, fmt, numFmt } from '../../quran/format'
 import { MushafAyah, SuraFrameHead } from '../../quran/mushaf-ayah/MushafAyah'
 import { useUthmaniSura } from '../../quran/uthmani'
+import { waqfTied } from '../../quran/waqf'
 import { ListenAyah } from '../../listen/Listen'
 import { hadithPath, navigate, quranPath } from '../../quran/route'
 import { getToday, splitIntro, type DayPos, type HadithPair } from '../hadith/api'
@@ -497,7 +498,7 @@ function AyahBody({ ayah, refLine, meta, meaning }: { ayah: PassageResponse; ref
     <CardBody className="wc-text wc-ayahcard" testId="wc-ayah-body" label={s.ayahDayTitle}>
       <a className="wc-zone" href={quranPath(a.sura, a.aya)} aria-label={fmt(s.ayahPage, { ref: refLine })} onClick={(e) => (e.preventDefault(), navigate(quranPath(a.sura, a.aya)))} style={{ display: 'block', color: 'inherit', textDecoration: 'none' }}>
         <span className="wc-ar is-center" lang="ar" dir="rtl" aria-hidden="true" style={{ fontSize: '1.375rem' }} data-testid="wc-ayah-whole">
-          ﴿{ayah.text}﴾
+          ﴿{waqfTied(ayah.text)}﴾
         </span>
         <span className="wc-meta" style={{ display: 'block', textAlign: 'center' }} aria-hidden="true">
           {meta}

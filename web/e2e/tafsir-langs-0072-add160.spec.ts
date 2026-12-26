@@ -2,6 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import ur from '../src/i18n/ur'
+import { versionText } from '../src/v2/update/version-text'
 // Our server's routes only (/api/… at the root): on vite dev a glob «**/api/**» also caught the app's own modules
 // under /src/api/ and the page never started (release 1.3's e2e pass).
 const API = /^https?:\/\/[^/]+\/api\//
@@ -147,7 +148,7 @@ for (const c of CASES)
         await expect(box.locator('p.explanation')).toHaveAttribute('dir', c.lang === 'ur' ? 'rtl' : 'ltr')
         await expect(box.locator('.explain-title')).toHaveText(`${t.meaningFootnotes} · ${m.translator}`)
         const link = box.getByRole('link')
-        await expect(link).toHaveText(t.quranEncEdition.replace('{v}', m.version))
+        await expect(link).toHaveText(t.quranEncEdition.replace('{v}', versionText(m.version, c.lang)))
         await expect(link).toHaveAttribute('href', new RegExp(`quranenc\\.com/(en|${c.lang})/browse/${c.key}$`))
         // Urdu's reviewed al-Muyassar (published for 2:255) stays, after the footnotes
         if (c.lang === 'ur') await expect(sheet.locator('.explain-box')).toHaveCount(2)

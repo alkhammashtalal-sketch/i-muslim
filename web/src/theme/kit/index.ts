@@ -14,6 +14,8 @@
 //   <InkBar value>    a thin bar, how much of something is done; <InkTick>, <InkBell>, <InkLock> …   the line icons
 //   <InkLink href?>, <InkCheck on>, <InkPrivacy>   a text link, a row's round check, the privacy line
 //   <InkPrayer p>     a prayer's small drawing
+//   <InkSettings/>    the settings at the head's end, for a page that takes the whole shell
+//   inkUndo(said, undo, lang)   what a press did at once, and «تراجع» beside it for five seconds
 //   useInitials()     the first letters of the reciters with no photo, each in the middle of its circle by its ink
 export { InkPage } from './Page'
 export { InkDivider, InkFrame, InkFramed, InkHeadpiece, InkMark, InkMarks, InkRing, InkStar } from './art'
@@ -29,3 +31,5 @@ export { InkNum } from './num'
 export { placeInitials, useInitials } from './initials'
 export { InkCheck, InkLink, InkPrivacy } from './links'
 export { InkPrayer } from './prayer-icons'
+export { InkSettings } from './settings'
+export { inkUndo } from './undo'

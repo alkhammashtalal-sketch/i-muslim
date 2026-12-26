@@ -298,7 +298,7 @@ function Day({ d, p }: { d: CalDay; p: CalendarPage }) {
   const kind = fast?.kind ?? null
   const single = kind === 'single' || !!fast?.reasons.includes('friday')
   const past = d.date.getTime() < v.today.getTime() && !isToday
-  const cls = ['cl-day', isToday && 'is-today', isSel && !isToday && 'is-chosen', past && 'is-past', isWhite(d) && 'is-white', d.weekday === 5 && 'is-fri'].filter(Boolean).join(' ')
+  const cls = ['cl-day', isToday && 'is-today', isSel && !isToday && 'is-chosen', past && 'is-past', isWhite(d) && 'is-white', d.weekday === 5 && 'is-fri', !kind && !single && 'is-bare'].filter(Boolean).join(' ')
   return (
     <button
       type="button"

@@ -34,7 +34,7 @@ import { useI18n } from '../../../i18n'
 import { countSepOf } from '../../../i18n/digits'
 import { AyahEnd } from '../../../quran/AyahEnd'
 import { getKatheerEn, type QfTafsir } from '../../../quran/api'
-import { arabicBlockLang, arabicDigits, fmt, numFmt } from '../../../quran/format'
+import { arabicBlockLang, arabicDigits, fmt, numFmt, suraAya } from '../../../quran/format'
 import { navigate, quranPath } from '../../../quran/route'
 import { hijriDisc } from '../../home/hijri-disc'
 import { SURA_TYPE } from '../../reading/meta'
@@ -262,6 +262,15 @@ function Parts({ parts }: { parts: string[] }) {
   )
 }
 
+/** An ayah's place: its sura's name and its number, and what follows them. */
+function Place({ parts }: { parts: string[] }) {
+  const { lang } = useI18n()
+  const star = <Parts parts={parts} />
+  if (import.meta.env.VITE_THEME_INK !== 'on') return star
+  const [name, aya, ...rest] = parts
+  return <InStyle locked part ink={<Parts parts={[suraAya(name, aya, lang), ...rest]} />} ornate={star} />
+}
+
 /** A chevron pointing down: what is folded below (the tafsir's folds, «أكمل القراءة»). */
 const IcDown = () => (
   <svg className="nc-down" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
@@ -298,7 +307,8 @@ function Section({ k, title, children, sub }: { k: SectionKey; title: string; ch
   )
 }
 
-/** The ayah's place, its parts: «هود ✦ ٥٧ ✦ مكية» in Arabic (Parts), as in the reader otherwise. */
+/** The ayah's place, its parts: «هود ✦ ٥٧ ✦ مكية» in Arabic (Parts), as in the reader otherwise; in «حبر» «هود: ٥٧، مكية», the reference as
+ *  every page of it has it (Place). */
 function useRefLine() {
   const { t, lang } = useI18n()
   const r = useReadingStrings()
@@ -343,7 +353,7 @@ function AyahQuote({ part, label }: { part: Extract<Loaded, { kind: 'ayah' }>; l
         </p>
       )}
       <p className="nd-ref">
-        <Parts parts={refParts} />
+        <Place parts={refParts} />
       </p>
       <SourceLine k="mushaf" name={r.srcMushaf} via={r.srcKsu} url={p.url} loc={loc} />
       {lang !== 'ar' && <AyahMeaning p={p} />}
@@ -572,7 +582,7 @@ function TafsirFolds({ part }: { part: Extract<Loaded, { kind: 'ayah' }> }) {
   return (
     <>
       <p className="nd-ref nc-of">
-        <Parts parts={refOf(a)} />
+        <Place parts={refOf(a)} />
       </p>
       {saadi && (
         <details className="nc-fold" data-part="tafsir" data-key="saadi">

@@ -1,4 +1,6 @@
+import { lazy } from 'react'
 import { levelLabel, useI18n } from '../i18n'
+import { InStyle } from '../v2/in-style'
 import { Cartouche, Divider, Rose } from '../components/Ornaments'
 import { ReaderLink } from '../quran/QuranIndex'
 import { displayRef, fmt, numFmt } from '../quran/format'
@@ -11,6 +13,9 @@ import { countsApart, numberLocale } from '../i18n/digits'
 // «تحقّق بنفسك» (/verify, command 17): the twelve official cases of the challenge's package, what the app did with
 // each, and the comparison with a general model, from eval/reports/ (scripts/verify/build-data.mjs). For the judges;
 // linked from the About page and the README, not from the welcome page.
+
+// The page in «حبر» (theme/verify/VerifyInk.tsx), in a build with VITE_THEME_INK=on only; in any other it is null (v2/in-style.tsx).
+const VerifyInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../theme/verify/VerifyInk')) : null
 
 type Result = 'pass' | 'fail' | 'manual'
 type Case = {
@@ -265,7 +270,7 @@ export function Verify({ onTry }: { onTry: (q: string) => void }) {
   const tally = data.cases.reduce((m, c) => ({ ...m, [c.result]: m[c.result] + 1 }), { pass: 0, fail: 0, manual: 0 } as Record<Result, number>)
   const date = new Intl.DateTimeFormat(numberLocale(lang, { ca: 'gregory', region: lang === 'ar' ? 'SA' : undefined }), { dateStyle: 'long', timeZone: 'UTC' }).format(new Date(`${data.date}T00:00:00Z`))
   const honest = countsApart(fmt(v.honest, { date, model: '\u0000' }), lang).split('\u0000')
-  return (
+  const page = (
     <main id="main" className="page verify" tabIndex={-1}>
       <header className="verify-head">
         <h1>
@@ -331,4 +336,5 @@ export function Verify({ onTry }: { onTry: (q: string) => void }) {
       </section>
     </main>
   )
+  return VerifyInk ? <InStyle ink={<VerifyInk title={v.title}>{page.props.children}</VerifyInk>} ornate={page} /> : page
 }

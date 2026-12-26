@@ -44,7 +44,9 @@
   font-family: var(--font-text);
   font-size: 1rem;
   line-height: 1.95;
-  text-align: justify;
+  /* (not justified: «رضي الله عنه» goes to the next line whole, adab.tsx, and a line spread to both sides had holes in it) */
+  text-align: start;
+  text-wrap: pretty;
   color: var(--muted);
 }
 .ryi-matn {
@@ -379,8 +381,19 @@
 }
 .ryi .ry-text {
   font-family: var(--font-text);
-  font-size: 1.25rem;
-  line-height: 1.95;
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.9;
+  text-wrap: pretty;
+}
+/* a weak one: its own warning line round it, as on its page, and the regular weight */
+.ryi .ry-text[data-weak] {
+  margin: 14px 0 8px;
+  padding: 16px 18px 14px;
+  border: 1px solid var(--warn);
+  border-radius: 18px;
+  font-weight: 400;
+  text-align: center;
 }
 .ryi .ry-takhrij {
   justify-content: center;

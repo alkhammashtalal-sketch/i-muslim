@@ -118,8 +118,8 @@ describe('off: the screen and the alerts as they were (ramadan-148)', () => {
     expect(notify).toContain("import type { QiblaAlert } from '../v2/polish/qibla/qibla-reminder'")
     const hits = execFileSync('git', ['grep', '-lE', "(from |import\\()'[^']*polish/qibla", '--', 'web/src'], { cwd: ROOT, encoding: 'utf8' }).trim().split('\n')
     expect(hits.filter((f) => /\.tsx?$/.test(f) && !f.startsWith(`${QDIR}/`)).sort()).toEqual(
-      // (and the same page in «حبر», in a chunk of its own behind both switches; the mosques' page there reads its words beside them; in-style.tsx a type alone)
-      ['web/src/native/device.ts', 'web/src/native/notify.ts', 'web/src/theme/mosques/MosquesInk.tsx', 'web/src/theme/qibla/QiblaInk.tsx', 'web/src/v2/daily/Qibla.tsx', 'web/src/v2/in-style.tsx'],
+      // (and the same page in «حبر» and its dial, in a chunk of its own behind both switches; the mosques' page there reads its words beside them; in-style.tsx a type alone)
+      ['web/src/native/device.ts', 'web/src/native/notify.ts', 'web/src/theme/mosques/MosquesInk.tsx', 'web/src/theme/qibla/DialInk.tsx', 'web/src/theme/qibla/QiblaInk.tsx', 'web/src/v2/daily/Qibla.tsx', 'web/src/v2/in-style.tsx'],
     )
     expect(read('web/src/v2/in-style.tsx').match(/^import (?!type )[^\n]*polish\/qibla/gm)).toBeNull()
     expect(code('web/src/v2/daily/Qibla.tsx')).not.toMatch(/^import [^\n]*polish\/qibla/m)

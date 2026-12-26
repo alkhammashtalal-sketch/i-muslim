@@ -3808,7 +3808,8 @@
   "licence": "ライセンス本文",
   "searchStyle": "スタイル、テーマ、デザイン、見た目",
   "searchAppearance": "外観、ダーク、ライト、夜、昼、ダークモード",
-  "tapDone": "唱えたら「{done}」をタップしてください。"
+  "tapDone": "唱えたら「{done}」をタップしてください。",
+  "countReset": "カウントをリセットしました"
  },
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "特別な日の装い",

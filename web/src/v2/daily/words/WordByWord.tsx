@@ -3,6 +3,7 @@
 // own sample on window.__wordMeaningsTest before the page loads, and only then does the screen render.
 import { lazy, Suspense, useEffect } from 'react'
 import { navigate } from '../../../quran/route'
+import { InStyle } from '../../in-style'
 import { WORD_MEANINGS_SOURCE } from '../flags'
 import { SourceLine, ToolHead, useTools } from '../ToolParts'
 
@@ -16,6 +17,8 @@ export const wordsAvailable = () => WORD_MEANINGS_SOURCE === 'on' || !!testSampl
 // empty-screens-premium.md B9 item 4; polish/empty/WordsEmpty.tsx): our ayah's words and «تظهر المعاني بعد وصول بيانات
 // مجمع الملك فهد», no meaning. Off, the branch is dead code and not in the build, and the address opens the home page (HomeInstead).
 const Waiting = import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => import('../../polish/empty/WordsEmpty')) : null
+// The same page in «حبر» (theme/words/WordsInk.tsx), in a build with VITE_THEME_INK=on too; in any other it is null (v2/in-style.tsx).
+const WordsInk = import.meta.env.VITE_THEME_INK === 'on' && import.meta.env.VITE_POLISH_EMPTY === 'on' ? lazy(() => import('../../../theme/words/WordsInk')) : null
 
 /** Nothing in the app leads here while the source is off; an old or typed address opens the home page instead of a page
  *  with nothing on it (final-review-1224 أ4.5). */
@@ -27,12 +30,14 @@ function HomeInstead() {
 export function WordByWord() {
   const { s } = useTools()
   const sample = testSample()
-  if (import.meta.env.VITE_POLISH_EMPTY === 'on' && Waiting && !wordsAvailable())
-    return (
+  if (import.meta.env.VITE_POLISH_EMPTY === 'on' && Waiting && !wordsAvailable()) {
+    const page = (
       <Suspense fallback={null}>
         <Waiting />
       </Suspense>
     )
+    return WordsInk ? <InStyle ink={<WordsInk />} ornate={page} /> : page
+  }
   if (!wordsAvailable() || !sample) return <HomeInstead />
   return (
     <>

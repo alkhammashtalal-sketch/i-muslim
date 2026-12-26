@@ -295,15 +295,16 @@
    Each size is the reader's own size times its factor, set on the root: the Quranic text, the translation of the
    meanings and the tafsir each on its own. Line heights stay unitless, so lines never come closer as text grows.
    Amiri Quran is the Amiri family's face for the Mushaf (OFL, @fontsource/amiri-quran, shipped with the app), for
-   Arabic code points only, as Amiri Arabic (styles/amiri-text.css); the space stays in it for the waqf marks. */
+   Arabic code points only, as Amiri Arabic (styles/amiri-text.css); the space stays in it for the waqf marks, and they
+   stand by their word, as there. */
 @font-face {
   font-family: 'Amiri Quran Text';
   font-style: normal;
   font-weight: 400;
   font-display: swap;
   src:
-    url('../../node_modules/@fontsource/amiri-quran/files/amiri-quran-arabic-400-normal.woff2') format('woff2'),
-    url('../../node_modules/@fontsource/amiri-quran/files/amiri-quran-arabic-400-normal.woff') format('woff');
+    url('./fonts/amiri-quran-400-waqf.woff2') format('woff2'),
+    url('./fonts/amiri-quran-400-waqf.woff') format('woff');
   unicode-range: U+0020, U+00A0, U+0600-06FF, U+0750-077F, U+0870-08FF, U+FB50-FDFF, U+FE70-FEFF, U+200C-200F, U+25CC;
 }
 /* «حفص العثماني» (add-on 0072-add62 §4): the King Fahd Complex's «KFGQPC HAFS Uthmanic Script» 0.13, the file as the

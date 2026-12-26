@@ -5,6 +5,8 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { BEFORE_ZAWAL_MIN, forbiddenNow, forbiddenWindows } from '../../web/src/daily/forbidden'
+import { forbiddenNames } from '../../web/src/v2/daily/forbidden-names'
+import { TODAY } from '../../web/src/v2/daily/strings-today'
 import { HIJRI_NOTE, hijriParts, hijriText, totalOffset, umalquraSupported } from '../../web/src/daily/hijri'
 import { dayTimes, hhmm, isRamadan, nextPrayer, ymdIn } from '../../web/src/daily/prayer'
 import { declination, qiblaBearing, trueFromAndroidAlpha, trueFromIosHeading, turnBy } from '../../web/src/daily/qibla'
@@ -124,6 +126,43 @@ describe('prayer times (adhan 4.4.4, Umm al-Qura)', () => {
 
 describe('forbidden times', () => {
   const t = dayTimes({ lat: 24.6877, lng: 46.7219 }, DATES[0])
+  it('four times: the first in the fatwa, from dawn to sunrise, is the last in the list (the readers take the first two by their place) and the first on the screens', () => {
+    const w = forbiddenWindows(t)
+    expect(w.map((x) => x.key)).toEqual(['after_sunrise', 'before_zawal', 'after_asr', 'after_fajr'])
+    expect([w[3].from, w[3].to, w[3].fromLabel]).toEqual([t.fajr, t.sunrise, 'time'])
+    expect(forbiddenNames('ar')).toEqual(['بعد الفجر', 'بعد الشروق', 'قبيل الزوال', 'بعد صلاة العصر'])
+    expect(forbiddenNames('en')).toEqual(['After Fajr', 'After sunrise', 'Just before midday', 'After the Asr prayer'])
+    for (const l of ['ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'] as const) {
+      expect(forbiddenNames(l), l).toHaveLength(4)
+      expect(forbiddenNames(l)[0], l).toContain(TODAY[l].prayers.fajr)
+      expect(forbiddenNames(l).join(), l).not.toMatch(/undefined|[{}]/)
+    }
+    // the two looks write them in one row, and the sheet and the classic page a row for each, the first with the words of
+    // the fatwa that say what is prayed in it
+    const read = (f: string) => fs.readFileSync(path.resolve(import.meta.dirname, '../../web/src', f), 'utf8')
+    for (const f of ['theme/times/TimesInk.tsx', 'v2/polish/times/TimesPremium.tsx']) expect(read(f), f).toContain('{forbiddenNames(lang).join(comma)}')
+    const rows = [...read('v2/daily/PrayerTimes.tsx').split('export function Forbidden(')[1].split('\nexport function ')[0].matchAll(/<Row\s+title=\{([\w.]+)\}/g)]
+    expect(rows.map((m) => m[1])).toEqual(['afterFajr', 's.afterSunrise', 's.beforeZawal', 's.afterAsr'])
+    expect(read('v2/daily/PrayerTimes.tsx')).toContain('<Row title={afterFajr} quotes={[q.afterFajr]} value={fill(s.until, { b: t(d.to) })} />')
+  })
+  it('the first is from the dawn: the languages whose word for «after Fajr» names the prayer have a name of their own', () => {
+    // the plan's words in every pack, as a list of what names the prayer in each that has such a word there
+    const NAMES_IT = { ru: /молитв/i, bs: /namaz/i, az: /namaz/i, ml: /നമസ്കാര/, ta: /தொழுகை/, zh: /礼之后/ } as Record<string, RegExp>
+    const src = fs.readFileSync(path.resolve(import.meta.dirname, '../../web/src/v2/daily/forbidden-names.ts'), 'utf8')
+    const own = Object.fromEntries([...src.split('FROM_DAWN: Partial')[1].split('\n}')[0].matchAll(/^ {2}(\w\w): '([^']+)',$/gm)].map((m) => [m[1], m[2]]))
+    expect(Object.keys(own).sort()).toEqual(Object.keys(NAMES_IT).sort())
+    for (const [l, re] of Object.entries(NAMES_IT)) {
+      const plan = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, `../../web/src/i18n/packs/${l}.json`), 'utf8'))
+      const T = plan['web/src/v2/daily/strings-today.ts#TODAY']['prayers.fajr']
+      expect(plan['web/src/v2/wird/strings.ts#WIRD'].afterPrayer.replace('{prayer}', T), l).toMatch(re)
+      expect(own[l], l).not.toMatch(re)
+    }
+  })
+  it('after dawn is never said to be a forbidden time «now»: the sunnah of Fajr is prayed in it', () => {
+    for (const min of [0, 1, 30]) for (const prayed of [false, true]) expect(forbiddenNow(t, new Date(t.fajr.getTime() + min * MIN), prayed), `${min} ${prayed}`).toBeNull()
+    expect(forbiddenNow(t, new Date(t.sunrise.getTime() - MIN), true)).toBeNull()
+    expect(forbiddenNow(t, t.sunrise)?.key).toBe('after_sunrise')
+  })
   it('after sunrise 15 min, before the zawal 20 min (both estimates, reply 0031-add16 §4), after Asr until sunset (labelled after the prayer)', () => {
     const [a, b, c] = forbiddenWindows(t)
     expect([a.key, (a.to.getTime() - a.from.getTime()) / MIN]).toEqual(['after_sunrise', 15])

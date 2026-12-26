@@ -1,0 +1,197 @@
+/* «تحقّق بنفسك» in «حبر» (VerifyInk.tsx): the page's own elements (verify/verify.css) dressed under `.vfi`, read with this page alone. */
+.vfi-head {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+  text-wrap: balance;
+}
+.vfi-head > * {
+  margin: 0;
+}
+.vfi .verify-intro {
+  font-size: 0.9375rem;
+  line-height: 1.75;
+}
+.vfi .small {
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+/* (the model's name in Arabic has a comma to break at, so no line begins with the point between two parts) */
+.vfi .verify-model {
+  white-space: normal;
+}
+.vfi .verify-model[dir='ltr'] {
+  white-space: nowrap;
+}
+.vfi .verify-demo {
+  padding: 0;
+  border: 0;
+  font-weight: 500;
+  color: var(--warn);
+}
+.vfi .verify-tally {
+  margin-top: 6px;
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--text);
+}
+[dir='ltr'] .vfi .verify-tally {
+  font-size: 1.125rem;
+  line-height: 1.5;
+}
+
+/* ---------- The cases ---------- */
+.vfi .verify-cases {
+  gap: 0;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.vfi .verify-case {
+  gap: 0;
+  margin: 0;
+  padding: 18px 0 22px;
+  border: 0;
+  border-top: 1px solid var(--hair);
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.vfi .verify-case .cartouche {
+  position: static;
+  width: auto;
+  height: auto;
+  transform: none;
+}
+.vfi .verify-case .cartouche > svg {
+  display: none;
+}
+.vfi .verify-case .cartouche-name {
+  position: static;
+  justify-content: flex-start;
+  gap: 10px;
+  padding: 0;
+  font-family: var(--font-ui);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.5;
+  white-space: normal;
+  color: var(--gold-dark);
+}
+.vfi .verify-fields {
+  gap: 12px;
+  margin-top: 12px;
+}
+.vfi .verify-fields dt {
+  font-weight: 400;
+  color: var(--muted);
+}
+.vfi .verify-fields dd {
+  line-height: 1.7;
+}
+.vfi .verify-q {
+  font-weight: 500;
+}
+/* what the app did and how it came out: words, no badge (a ring here is a control's) */
+.vfi .badge {
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text);
+}
+.vfi .verify-did .badge {
+  color: var(--gold-dark);
+}
+.vfi .verify-result .badge {
+  font-size: 1rem;
+}
+.vfi .verify-result .badge-mt {
+  color: var(--warn);
+}
+.vfi .verify-sub {
+  margin-top: 2px;
+}
+/* (a point on each side of a reference, so that the comma's room between two is 8 and more) */
+.ik-page.vfi .verify-case .verify-sub .text-link {
+  margin-inline: 1px;
+  padding: 0;
+  border: 0;
+  text-decoration: underline;
+  text-decoration-color: var(--edge);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.45em;
+}
+.vfi .verify-try {
+  margin-top: 16px;
+}
+
+/* ---------- The comparisons and the reports ---------- */
+.vfi section {
+  margin: 0;
+  padding: 26px 0 0;
+}
+.vfi section > h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 8px;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.6;
+  color: var(--gold-dark);
+}
+.vfi section > p {
+  margin: 0 0 6px;
+  font-size: 0.9375rem;
+  line-height: 1.75;
+}
+.vfi section > p.small {
+  font-size: 0.8125rem;
+  line-height: 1.7;
+}
+.vfi .verify-table {
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+}
+.vfi .verify-table th,
+.vfi .verify-table td {
+  padding: 10px 0;
+  padding-inline-end: 12px;
+}
+.vfi .verify-table :is(th, td):last-child {
+  padding-inline-end: 0;
+}
+.vfi .verify-table thead th {
+  font-weight: 500;
+  color: var(--muted);
+}
+/* «المرة ٣» on one line, as its two sisters */
+.vfi [aria-labelledby='verify-compare'] thead th {
+  white-space: nowrap;
+}
+.vfi .verify-reports {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--hair);
+}
+.vfi .verify-reports li {
+  border-bottom: 1px solid var(--hair);
+}
+.ik-page.vfi .verify-reports li .text-link {
+  display: flex;
+  align-items: center;
+  min-height: 52px;
+  border: 0;
+  overflow-wrap: anywhere;
+}

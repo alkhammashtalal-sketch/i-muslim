@@ -72,7 +72,6 @@ function MoreInTopic({ cat }: { cat: '303' | '306' }) {
 
 export default function SituationInk({ sit, moves, children }: { sit: Situation; moves: SitMoves; children: ReactNode }) {
   const { lang } = useI18n()
-  const page = useRef<HTMLDivElement>(null)
   const stage = useRef<HTMLElement>(null)
   const more = MORE_OF[sit.id]
   const { at, n, go } = moves
@@ -95,7 +94,7 @@ export default function SituationInk({ sit, moves, children }: { sit: Situation;
     </DhikrFoot>
   )
   return (
-    <InkPage title={sit.name[lang]} testId="mq-sit-ink" className="ai al as" frames={ADHKAR_FRAMES} pageRef={page} stageRef={stage} foot={foot}>
+    <InkPage title={sit.name[lang]} testId="mq-sit-ink" className="ai al as" frames={ADHKAR_FRAMES} stageRef={stage} foot={foot}>
       <div className="as-star">
         <InkStar size={60}>
           <SituationIcon name={sit.icon} size={24} />
@@ -103,7 +102,7 @@ export default function SituationInk({ sit, moves, children }: { sit: Situation;
       </div>
       {children}
       {more && <MoreInTopic cat={more} />}
-      <BoxFrames root={page} of=".mq-card :is(.mq-box, .dhikr-quran, .dhikr-suras)" />
+      <BoxFrames of=".mq-card :is(.mq-box, .dhikr-quran, .dhikr-suras)" />
     </InkPage>
   )
 }

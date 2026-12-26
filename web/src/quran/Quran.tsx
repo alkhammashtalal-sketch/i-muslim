@@ -2,7 +2,7 @@ import { lazy, Suspense, useCallback, useEffect, useMemo, useRef, useState } fro
 import type { Quote, SuraResponse } from '../../../shared/api'
 import { AyahSheet, type WordStart } from './AyahSheet'
 import { loadPrefs, readMode, savePrefs } from './prefs'
-import { placeAsked } from './read/open-place'
+import { openedAsPlace, placeAsked } from './read/open-place'
 import { lastPlace, rememberPlace } from './read/places'
 import { QuranIndex } from './QuranIndex'
 import { isCurrentPath, navigate, quranPath, useRoute } from './route'
@@ -77,7 +77,7 @@ export function Quran({ sura, aya, onAsk, onReport }: Props) {
       return
     }
     setLink((l) => (l.sura === sura && l.aya === aya ? l : { sura, aya }))
-    setOpenAya(aya ?? null)
+    setOpenAya(aya === undefined || (sura && openedAsPlace(sura, aya)) ? null : aya)
   }, [sura, aya])
 
   // Last position: opening a sura without an ayah opens it at its own last place (SuraView `last`) and keeps it.

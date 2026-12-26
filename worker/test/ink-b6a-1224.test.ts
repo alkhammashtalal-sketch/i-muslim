@@ -93,12 +93,14 @@ const { AboutTranslations } = await import('../../web/src/v2/sources/AboutTransl
 const { default: TranslationsInk } = await import('../../web/src/theme/about/TranslationsInk')
 const { default: WirdPlanPremium } = await import('../../web/src/v2/polish/goals/WirdPlanPremium')
 const { default: PlanInk } = await import('../../web/src/theme/plan/PlanInk')
+const { WIRD_PLAN } = await import('../../web/src/v2/wird/strings-plan')
+const { GOALS_PREMIUM_TEXT } = await import('../../web/src/v2/polish/goals/strings-goals-premium')
 const { FiveMinutes } = await import('../../web/src/v2/wird/FiveMinutes')
 const { default: FiveInk } = await import('../../web/src/theme/plan/FiveInk')
 const { planStore } = await import('../../web/src/v2/wird/stores')
 const { makePlan } = await import('../../web/src/v2/wird/days')
 const { localDay } = await import('../../web/src/v2/wird/model')
-const { SALAF_CARDS, salafAttribution } = await import('../../web/src/v2/daily/salaf/salaf-model')
+const { SALAF_CARDS, salafSaidBy } = await import('../../web/src/v2/daily/salaf/salaf-model')
 const { riyadParts } = await import('../../web/src/v2/riyad/riyad-parts')
 const Reading = await import('../../web/src/v2/reading/store')
 import type { Lang } from '../../shared/api'
@@ -119,9 +121,12 @@ const at = (p: string) => {
 }
 
 const LANGS = INTERFACE_LANGS as readonly Lang[]
+/** (The words that a line's end does not part are a box each in a text, v2/hadith/adab.tsx: taken off here, so that a text is read whole and
+ *  every letter of it compared.) */
+const PIECE = /<span style="display:inline-block;max-width:100%">([^<]*)<\/span>/g
 const render = (lang: Lang, node: unknown) => {
   root.dir = lang === 'ar' || lang === 'ur' ? 'rtl' : 'ltr'
-  return renderToStaticMarkup(h(I18nContext.Provider, { value: { lang, t: STRINGS[lang], content: lang, world: null } as never }, node as never))
+  return renderToStaticMarkup(h(I18nContext.Provider, { value: { lang, t: STRINGS[lang], content: lang, world: null } as never }, node as never)).replace(PIECE, '$1')
 }
 const decode = (s: string) =>
   s
@@ -138,6 +143,8 @@ const flat = (s: string) =>
     .replace(/[۰-۹]/g, (d) => String(d.charCodeAt(0) - 0x6f0))
     .replace(/[\s\u00a0\u202f]+/g, ' ')
     .replace(/ [·✦] |، /g, ' · ')
+    // an ayah's reference is «البقرة: ٢٥٥» in «حبر» wherever it is, and «البقرة، ٢٥٥» on the ornate saved (the council of 25 Dec 2026, item 18)
+    .replace(/([\p{L}\u2069]): (?=\d)/gu, '$1 · ')
     .trim()
 /** What a page says: its runs of text (a separator or a «✕» alone is a mark, drawn in «حبر»), its whole text as it is read,
  *  and the names it gives a screen reader. */
@@ -212,7 +219,15 @@ describe('1. nothing missing, nothing new', () => {
   }, 60_000)
   it('«خطتي»: setting a plan, its daily face with the khatma, a pause, a plan done', () => {
     const pair = (lang: Lang): [string, string] => [render(lang, h(WirdPlanPremium)), render(lang, h(PlanInk))]
-    expect(compare('no plan', pair, 40)).toEqual([])
+    // the opening line's second sentence, that the days end at the ends of ayat, is said once and whole under the plan's lines (the council's
+    // third round, 14): the first alone opens the page (in Thai, which writes no stop, the line stays whole)
+    const first = (lang: Lang) => WIRD_PLAN[lang].planIntro.split(/(?<=[.。۔।።])/u)[0]
+    expect(compare('no plan', pair, 40)).toEqual(LANGS.filter((l) => first(l) !== WIRD_PLAN[l].planIntro).map((l) => `no plan ${l}: «${flat(WIRD_PLAN[l].planIntro)}» 1 → 0`))
+    for (const l of LANGS) {
+      const runs = says(render(l, h(PlanInk))).runs
+      for (const said of [first(l), GOALS_PREMIUM_TEXT[l].ayahEnds]) expect(runs.filter((r) => r === flat(said)), `${l}: ${said}`).toHaveLength(1)
+    }
+    expect(LANGS.filter((l) => first(l) === WIRD_PLAN[l].planIntro).length).toBeLessThanOrEqual(1)
     const p = PLAN()
     planStore.set(p)
     expect(compare('today', pair, 40)).toEqual([])
@@ -245,7 +260,8 @@ describe('1. nothing missing, nothing new', () => {
   })
   it('the search, the memorised pages, the translations: every text and name of the ornate page', () => {
     expect(compare('search', both(SearchPage, SearchInk), 2)).toEqual([])
-    expect(compare('hifz', both(HifzPlan, HifzInk), 4)).toEqual([])
+    // with no page in it yet, what opens the Mushaf: the app's own words (the council's third round, 15)
+    expect(compare('hifz', both(HifzPlan, HifzInk), 4)).toEqual(LANGS.map((l) => `hifz ${l}: new «${flat(STRINGS[l].readQuran)}»`))
     expect(compare('translations', both(AboutTranslations, TranslationsInk), 6)).toEqual([])
   })
 })
@@ -303,12 +319,15 @@ describe('3. the rules of the texts', () => {
     // and on the hadith's own page the frame is laid round what is not weak alone, whichever build draws it
     expect(read('web/src/theme/hadith/HadithInk.tsx')).toContain('of=".hd-frame:not(.is-weak) > .hd-text"')
   })
+  // (a text with words that a line's end does not part is one box, v2/hadith/adab.tsx)
+  const said = (x: string) => (/عبد |رضي الله/.test(x) ? `<span>${x}</span>` : x)
   it('«قال فلان», or «يُروى عن فلان، ولا يثبت», over and in every row as the review decided; the saying in the frame, whole', () => {
     for (const c of SALAF_CARDS) {
       at(`/today/salaf/${c.n}`)
       const html = render('ar', h(SalafInk))
       expect(framed(html), String(c.n)).toEqual([c.text])
-      expect(decode(html), String(c.n)).toContain(`<p class="sli-by">${salafAttribution(c)}</p>`)
+      expect(decode(html), String(c.n)).toContain(`<p class="sli-by">${said(salafSaidBy(c))}</p>`)
+      for (const x of SALAF_CARDS) expect(decode(html)).toContain(`<span class="ik-row-s">${said(salafSaidBy(x))}</span>`)
     }
     // no saying of the list is cut
     const css = read('web/src/theme/salaf/salaf-ink.css')

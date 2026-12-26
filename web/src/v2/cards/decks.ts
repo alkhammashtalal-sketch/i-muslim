@@ -27,6 +27,7 @@ import { HOME } from '../home/strings'
 import { FOOTNOTE_MARK, withoutMarks } from '../../quran/footnote-marks'
 import { contentDir } from '../lang/served'
 import { anyMachine, lineBeside, type Method2File } from '../method2/m2-model'
+import { versionText } from '../update/version-text'
 import type { Block, Deck, Dir, Meaning, Section } from './model'
 import { qudsiShareable, shareable } from './shareable'
 import { cardsStrings } from './strings'
@@ -262,7 +263,7 @@ export function salafDeck(card: SalafCard, lang: string, title: string): Deck {
 
 /** HadeethEnc's name and the row's version, as its terms ask (the source named, with its version number). */
 function hadeethEncSource(row: Pick<Hadith, 'version'>, lang: string): Sourced {
-  const v = row.version?.replace(/^v/, '')
+  const v = row.version && versionText(row.version, lang)
   return sourceIn(lang, L(TOOLS, lang).hadithSource, v && fmt(L(HADITH, lang).sourceVersion, { v }))
 }
 
@@ -354,7 +355,7 @@ const besideBlock = (b: TrSource, line: string, source: Sourced): Block => ({ ki
 /** The hadith's number, the version where the page has it, and HadeethEnc's name: the page's source line, its name last,
  *  so a narrow frame breaks the line inside the name and not before a separator. */
 const hadithNoSource = (id: string, version: string | null | undefined, lang: string) => {
-  const v = version?.replace(/^v/, '')
+  const v = version && versionText(version, lang)
   return sourceIn(lang, fmt(L(TOOLS, lang).hadithNo, { n: numFmt(lang as Lang)(Number(id)) }), v && fmt(L(HADITH, lang).sourceVersion, { v }), L(TOOLS, lang).hadithSource)
 }
 

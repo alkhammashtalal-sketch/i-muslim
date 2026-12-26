@@ -3832,7 +3832,8 @@
   "licence": "دەقی مۆڵەت",
   "searchStyle": "شێواز، ڕووکار، دیزاین",
   "searchAppearance": "دیمەن، تاریک، ڕووناک، شەو، ڕۆژ",
-  "tapDone": "دوای وتنی، لە «{done}» بدە."
+  "tapDone": "دوای وتنی، لە «{done}» بدە.",
+  "countReset": "ژماردن سفر کرایەوە"
  },
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "ڕووکاری بۆنەکان",

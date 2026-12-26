@@ -3931,7 +3931,8 @@
   "licence": "Văn bản giấy phép",
   "searchStyle": "phong cách, chủ đề, thiết kế, giao diện",
   "searchAppearance": "giao diện, tối, sáng, đêm, ngày, chế độ tối",
-  "tapDone": "Nhấn “{done}” sau khi bạn đã đọc."
+  "tapDone": "Nhấn “{done}” sau khi bạn đã đọc.",
+  "countReset": "Đã đặt lại số đếm"
  },
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "Giao diện dịp đặc biệt",

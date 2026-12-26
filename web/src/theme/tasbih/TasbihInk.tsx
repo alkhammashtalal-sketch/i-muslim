@@ -23,18 +23,20 @@ import { platform } from '../../native/platform'
 import { TasbihLockSession } from '../../native/TasbihLockSession'
 import { DhikrSay } from '../../v2/daily/mawaqif/DhikrSay'
 import { fill } from '../../v2/daily/strings-tools'
-import { isDotZero, type Limit } from '../../v2/daily/tasbih/tasbih-model'
+import type { Limit } from '../../v2/daily/tasbih/tasbih-model'
 import { Failed, HadithBlock, Loading, useTools } from '../../v2/daily/ToolParts'
+import { adab } from '../../v2/hadith/adab'
 import { useStill } from '../../v2/home/sky/full/states'
+import { hideLookToast } from '../../v2/home/sky/look-toast'
 import { InkDraw } from '../../v2/in-style'
 import { TASBIH_PREMIUM_TEXT } from '../../v2/polish/tasbih/strings-tasbih-premium'
 import TasbihPremium, { type TasbihView } from '../../v2/polish/tasbih/TasbihPremium'
 import { DOTS, dotCurrent, dotsFilled, focusCounts, nextLimit, stepState } from '../../v2/polish/tasbih/tasbih-premium-model'
-import { InkButton, InkChip, InkChips, InkFramed, InkIconButton, InkList, InkNum, InkPage, InkRing, InkRow, InkSection, InkSegments, InkSub, InkSwitch, KIT_FRAMES } from '../kit'
+import { InkButton, InkChip, InkChips, InkFramed, InkIconButton, InkList, InkNum, InkPage, InkRing, InkRow, InkSection, InkSegments, InkSub, InkSwitch, inkUndo, KIT_FRAMES } from '../kit'
+import { INK_TEXT } from '../strings-ink'
 import { TASBIH_FRAMES } from './frames'
 import '../../v2/daily/tools.css'
 import './tasbih-ink.css'
-import { countSepOf } from '../../i18n/digits'
 
 const DRAW = { tasbih: (v: TasbihView) => <Drawn v={v} /> }
 
@@ -69,6 +71,21 @@ const FocusIcon = () => (
     <path d="M4 9V5h4M20 9V5h-4M4 15v4h4M20 15v4h-4" />
   </Icon>
 )
+
+/** «صفّر» at once, with no question before; where something was counted, «تراجع» puts the count back for five seconds, or until the next
+ *  press begins the new one. The day's total is as it was: nothing counted is taken from it. */
+function useReset(v: TasbihView, over?: string) {
+  const { lang } = useTools()
+  const { n } = v.st
+  useEffect(() => {
+    if (n) hideLookToast()
+  }, [n])
+  return (reset = v.reset) => {
+    const { after, word, limit, n, step } = v.st
+    reset()
+    if (n || step) inkUndo(INK_TEXT[lang].countReset, () => v.change((x) => ({ ...x, after, word, limit, n, step })), lang, over)
+  }
+}
 
 /** The ring, its dial and the count. `still`: no flash and no light at a round's end. */
 function Dial({ v, still }: { v: TasbihView; still: boolean }) {
@@ -112,7 +129,7 @@ function Dial({ v, still }: { v: TasbihView; still: boolean }) {
           {/* the number's frame (tb-face, tb-count: the names its measure works on, ring-ink.ts) */}
           <span className="tb-face sb-face" aria-hidden="true">
             <span className="tb-count">
-              <span className={`sb-n${isDotZero(shown) ? ' is-zero' : ''}`} data-len={Math.min(5, shown.length)} data-testid="tasbih-n">
+              <span className="sb-n" data-len={Math.min(5, shown.length)} data-testid="tasbih-n">
                 {shown}
               </span>
             </span>
@@ -178,6 +195,7 @@ export function Drawn({ v }: { v: TasbihView }) {
   const P = TASBIH_PREMIUM_TEXT[lang]
   const still = useStill()
   const { st, texts, words } = v
+  const reset = useReset(v)
   const rtl = langMeta(lang).dir === 'rtl'
   const end = (
     <InkIconButton ref={v.focusOpen} label={P.focus} title={P.focus} onClick={() => v.setFocus(true)} disabled={!texts} testId="tasbih-focus-open">
@@ -226,20 +244,20 @@ export function Drawn({ v }: { v: TasbihView }) {
                 <input className="sb-field" value={st.custom} maxLength={80} placeholder={s.customPlaceholder} aria-label={s.customDhikr} onChange={(e) => v.change((x) => ({ ...x, custom: e.target.value }))} />
               )}
               <p className="sb-word" lang="ar" dir="rtl" data-testid="tasbih-word">
-                {v.current || '\u00a0'}
+                {v.current ? adab(v.current) : '\u00a0'}
               </p>
               <Dial v={v} still={still} />
               <p className="sb-hint">{st.after ? s.autoNext : s.tapHint}</p>
               {st.after ? (
                 <div className="sb-ctl">
-                  <InkButton kind="line" aria-pressed={st.after} onClick={v.toggleAfter} testId="after-prayer">
+                  <InkButton kind="line" aria-pressed={st.after} onClick={() => (v.afterDone ? v.toggleAfter() : reset(v.toggleAfter))} testId="after-prayer">
                     {v.afterDone ? s.done : s.reset}
                   </InkButton>
                 </div>
               ) : (
                 <div className="sb-ctl">
                   <InkSegments label={P.limit} choices={LIMITS.map((l) => ({ id: String(l), text: l ? num(l) : s.limitNone }))} value={String(st.limit)} onChange={(l) => v.setLimit(Number(l) as Limit)} />
-                  <InkIconButton ring label={s.reset} title={s.reset} onClick={v.reset} testId="tasbih-reset">
+                  <InkIconButton ring label={s.reset} title={s.reset} onClick={() => reset()} testId="tasbih-reset">
                     <ResetIcon />
                   </InkIconButton>
                 </div>
@@ -266,11 +284,12 @@ export function Drawn({ v }: { v: TasbihView }) {
                   <p className="sb-note">{s.autoNext}</p>
                 </section>
               )}
-              <p className="sb-total">
-                <span>{s.todayTotal}</span>
-                {countSepOf(lang)}
-                <b data-testid="tasbih-total">{fill(s.tasbihUnit, { n: num(st.total) })}</b>
-              </p>
+              {/* (nothing counted yet: nothing said of it; the council of 25 December 2026) */}
+              {st.total > 0 && (
+                <p className="sb-total">
+                  <span>{s.todayTotal}</span> <b data-testid="tasbih-total">{fill(s.tasbihUnit, { n: num(st.total) })}</b>
+                </p>
+              )}
               {platform() === 'ios' && (
                 <div className="sb-lock">
                   <TasbihLockSession lang={lang} texts={texts} rtl={rtl} />
@@ -305,6 +324,7 @@ function Focus({ v, still, rtl }: { v: TasbihView; still: boolean; rtl: boolean 
   const { lang, s, num } = useTools()
   const P = TASBIH_PREMIUM_TEXT[lang]
   const ref = useRef<HTMLDivElement>(null)
+  const reset = useReset(v, '.sb-fbar')
   useEffect(() => {
     const el = ref.current
     if (!el) return
@@ -345,7 +365,7 @@ function Focus({ v, still, rtl }: { v: TasbihView; still: boolean; rtl: boolean 
     <div ref={ref} className="sb sb-focus" data-back dir={rtl ? 'rtl' : 'ltr'} role="dialog" aria-modal="true" aria-label={P.focus} tabIndex={-1} data-testid="tasbih-focus" onKeyDown={onKey} onClick={(e) => focusCounts(e.target as Element) && v.tap()}>
       <div className="sb-fm">
         <p className="sb-word" lang="ar" dir="rtl">
-          {v.current || '\u00a0'}
+          {v.current ? adab(v.current) : '\u00a0'}
         </p>
         <Dial v={v} still={still} />
         <p className="sb-hint">{P.focusHint}</p>
@@ -357,7 +377,7 @@ function Focus({ v, still, rtl }: { v: TasbihView; still: boolean; rtl: boolean 
         <InkButton kind="line" onClick={close} testId="focus-end">
           {P.endFocus}
         </InkButton>
-        <InkIconButton ring label={s.reset} title={s.reset} onClick={v.reset} testId="focus-reset">
+        <InkIconButton ring label={s.reset} title={s.reset} onClick={() => reset()} testId="focus-reset">
           <ResetIcon />
         </InkIconButton>
       </div>

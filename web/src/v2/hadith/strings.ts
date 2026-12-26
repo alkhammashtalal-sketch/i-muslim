@@ -57,7 +57,7 @@ const HADITH_BASE: Record<BaseLang, HadithStrings> = {
     share: 'شارك مع المصدر',
     copied: 'نُسخ الحديث مع مصدره',
     hadith: 'الحديث',
-    narrated: 'رواه',
+    narrated: 'التخريج',
     translation: 'الترجمة',
     explanation: 'الشرح',
     benefits: 'من فوائد الحديث',

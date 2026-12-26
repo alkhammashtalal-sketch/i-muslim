@@ -3855,7 +3855,8 @@
   "licence": "Lisenziya mətni",
   "searchStyle": "üslub, mövzu, dizayn, görünüş",
   "searchAppearance": "görünüş, tünd, açıq, gecə, gündüz",
-  "tapDone": "Dedikdən sonra “{done}” düyməsinə toxunun."
+  "tapDone": "Dedikdən sonra “{done}” düyməsinə toxunun.",
+  "countReset": "Say sıfırlandı"
  },
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "Mübarək günlərin görünüşü",

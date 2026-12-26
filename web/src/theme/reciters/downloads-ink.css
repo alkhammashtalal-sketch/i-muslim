@@ -12,6 +12,11 @@
   border-top: 1px solid var(--hair);
   border-bottom: 1px solid var(--hair);
 }
+/* (right under the divider, with no hairline of its own over it) */
+.dli .ik-divider + .dli-total {
+  margin-top: -8px;
+  border-top: 0;
+}
 .dli-total-t {
   flex: 1 1 9rem;
   min-width: 0;
@@ -91,6 +96,13 @@
   font-weight: 500;
   line-height: 1.2;
 }
+/* (the display face's digits, as every large number's) */
+[dir='rtl'] .dli-ring-v b {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 600;
+  line-height: 1;
+}
 .dli-ring-v > span {
   font-size: 0.8125rem;
   line-height: 1.25;
@@ -115,9 +127,10 @@
 }
 .dli-hold {
   position: relative;
-  display: grid;
+  display: flex;
   flex: none;
-  place-items: center;
+  align-items: center;
+  justify-content: center;
   width: 38px;
   height: 38px;
   padding: 0;
@@ -136,6 +149,11 @@
 .dli-hold:disabled {
   cursor: default;
   opacity: 0.5;
+}
+.dli-now .dli-on {
+  min-height: 38px;
+  padding: 5px 16px;
+  border-radius: 19px;
 }
 .dli-x {
   justify-content: flex-start;
@@ -217,7 +235,7 @@
 .dli-empty-t {
   margin: 8px 0 0;
   font-family: var(--font-display);
-  font-size: min(1.875rem, 9.6vw);
+  font-size: min(1.75rem, 9.6vw);
   font-weight: 600;
   line-height: 1.35;
   text-wrap: balance;

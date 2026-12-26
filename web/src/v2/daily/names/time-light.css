@@ -99,6 +99,27 @@
 .nc[data-light='night'] .mkp-n {
   color: #1e3a6b;
 }
+/* a sheet opened from the page (the name in its book, «اقرأ المزيد», a text's source) lies on the app's own paper by night as by day,
+ * so its words keep the day's ink: this card's own (name-card.css, name-day.css) and the app's (styles/tokens.css). In the night's
+ * they were 1.1 to 1.6:1 (worker/test/ornate-night-sheets-1225.test.ts) */
+.nc[data-light='night'] dialog {
+  --text: #2a1e14;
+  --muted: #5f5242;
+  --gold-dark: #77581c;
+  --gold: #c9a24a;
+  --primary: #1e3a6b;
+  --azure: #1e3a6b;
+  --border: rgba(148, 113, 44, 0.3);
+  --hairline: rgba(40, 30, 15, 0.05);
+  --nc-gold-line: #b08d3c;
+  --nc-leaf: #fcf8ee;
+  --nc-ink: #1b3466;
+  --soft-box: var(--nc-leaf);
+  --card: #ffffff;
+  --nd-made: #f6f1e6;
+  --nd-made-line: #c9b68a;
+  --nd-made-ink: #6b5a45;
+}
 
 /* The page's layers (TimeLayers.tsx PaperLight, PageStars), on the name's page and «يومك»'s name pages, under its text. The parent is
  * positioned and its stacking context's root carries the paper (so `multiply` and `screen` meet the paper itself);

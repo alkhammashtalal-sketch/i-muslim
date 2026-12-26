@@ -3889,7 +3889,8 @@
   "licence": "Tekst licence",
   "searchStyle": "stil, tema, dizajn, izgled",
   "searchAppearance": "izgled, tamno, svijetlo, noć, dan, tamni način",
-  "tapDone": "Dodirnite „{done}“ kada ga izgovorite."
+  "tapDone": "Dodirnite „{done}“ kada ga izgovorite.",
+  "countReset": "Brojanje je poništeno"
  },
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "Izgled za posebne dane",

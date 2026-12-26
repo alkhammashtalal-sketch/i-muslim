@@ -5,6 +5,7 @@ import { ReaderLink } from '../../../quran/QuranIndex'
 import { navigate, quranPath } from '../../../quran/route'
 import { IcBookmark, IcLock } from '../../reading/icons'
 import { pageOf } from '../../reading/meta'
+import { useOpenings } from '../../reading/openings'
 import { removeBookmark, useReading } from '../../reading/store'
 import { PageHead, Tabs, useReadingStrings, whenLabel } from '../../reading/ui'
 import { isolate, useSuras } from '../../reading/useSuraNames'
@@ -23,6 +24,7 @@ export default function SavedWithAnswers() {
   const r = useReadingStrings()
   const num = lang === 'ar' ? arabicDigits : numFmt(lang)
   const { bookmarks, notes } = useReading()
+  useOpenings()
   // the offline card's «إجاباتك المحفوظة» opens this page on the answers (ask-store.ts wantSavedAnswers)
   const [tab, setTab] = useState<'bookmarks' | 'notes' | 'answers'>(() => (takeSavedAnswers() ? 'answers' : 'bookmarks'))
   const answersLabel = useAnswersLabel()
@@ -54,12 +56,14 @@ export default function SavedWithAnswers() {
               </span>
               <ReaderLink to={quranPath(b.sura, b.aya)} place={[b.sura, b.aya]}>
                 <span className="rd-row-title">{head(b.sura, b.aya)}</span>
-                <span className="rd-first">
-                  <span lang="ar" dir="rtl">
-                    {b.first}
-                    {b.more ? ' …' : ''}
+                {b.first && (
+                  <span className="rd-first">
+                    <span lang="ar" dir="rtl">
+                      {b.first}
+                      {b.more ? ' …' : ''}
+                    </span>
                   </span>
-                </span>
+                )}
               </ReaderLink>
               <span className="rd-saved-when">{whenLabel(b.at, r, num, lang)}</span>
               <button type="button" className="rd-star" aria-label={`${r.removeBookmark}: ${name(b.sura)} ${num(b.aya)}`} onClick={() => removeBookmark(b.sura, b.aya)}>
@@ -79,11 +83,15 @@ export default function SavedWithAnswers() {
                   {name(n.sura)}
                   {countSepOf(lang)}
                   {num(n.aya)}
-                  {countSepOf(lang)}
-                  <span lang="ar" dir="rtl">
-                    {n.first}
-                    {n.more ? ' …' : ''}
-                  </span>
+                  {n.first && (
+                    <>
+                      {countSepOf(lang)}
+                      <span lang="ar" dir="rtl">
+                        {n.first}
+                        {n.more ? ' …' : ''}
+                      </span>
+                    </>
+                  )}
                 </span>
               </ReaderLink>
             </div>

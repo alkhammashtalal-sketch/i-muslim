@@ -22,7 +22,8 @@
   color: var(--text);
 }
 .nci .nc[data-light] .nc-body,
-.nci .nc[data-light] .nc-foot {
+.nci .nc[data-light] .nc-foot,
+.nci .nc[data-light] dialog {
   --text: inherit;
   --muted: inherit;
   --gold: inherit;
@@ -316,7 +317,7 @@
   border-top: 1px solid var(--hair);
 }
 .nci .nd-nav {
-  gap: 0;
+  gap: 17px;
   border-bottom: 1px solid var(--hair);
 }
 .nci .nd-nav a,
@@ -331,13 +332,25 @@
 .nci .nc[data-light] .nd-nav a {
   padding: 10px 0;
 }
+/* 8 to the finger on each side of the line between the two, and between them and «كل الأسماء» (25 December 2026) */
+.nci .nd-nav a + a::before {
+  content: '';
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: -9px;
+  width: 1px;
+  background: var(--hair);
+  pointer-events: none;
+}
 .nci .nd-nav a + a {
-  border-inline-start: 1px solid var(--hair);
+  position: relative;
 }
 .nci .nd-nav-name {
   color: var(--text);
 }
 .nci a.nd-all {
+  min-height: 50px;
+  margin-top: 8px;
   padding: 8px 0;
   border-bottom: 1px solid var(--hair);
   color: var(--text);

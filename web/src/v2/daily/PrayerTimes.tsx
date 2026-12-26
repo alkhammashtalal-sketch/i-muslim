@@ -16,6 +16,7 @@ import { forbiddenNow, forbiddenWindows } from '../../daily/forbidden'
 import { METHODS, ymdIn, type DayTimes, type Method } from '../../daily/prayer'
 import { useI18n } from '../../i18n'
 import { forbiddenQuotes, shownQuote, type Quote } from './fatwas'
+import { forbiddenNames } from './forbidden-names'
 import { duration, fill, hijriWritten, gregorianText, num, timeOf } from './format'
 import { useHijriOffset } from './hijri-offset'
 import { IcBook, IcChevron, IcPin } from './icons'
@@ -760,7 +761,8 @@ export function Forbidden({ today, now, t }: { today: DayTimes; now: Date; t: (d
   const { lang } = useI18n()
   const s = TODAY[lang]
   const [src, setSrc] = useState(false)
-  const [a, b, c] = forbiddenWindows(today)
+  const [a, b, c, d] = forbiddenWindows(today)
+  const [afterFajr] = forbiddenNames(lang)
   // The window the time is in now (add-on 0071-add13 §7), after Asr included: its tag says it holds for whoever has
   // prayed Asr, as the row's own note does.
   const cur = forbiddenNow(today, now, true)?.key
@@ -770,6 +772,7 @@ export function Forbidden({ today, now, t }: { today: DayTimes; now: Date; t: (d
   return (
     <section className="dt-card dt-list">
       <h2>{s.forbiddenTitle}</h2>
+      <Row title={afterFajr} quotes={[q.afterFajr]} value={fill(s.until, { b: t(d.to) })} />
       <Row title={s.afterSunrise} nowTag={tag('after_sunrise')} quotes={[q.afterSunrise]} value={fill(s.range, { a: t(a.from), b: t(a.to) })} />
       <Row
         title={s.beforeZawal}

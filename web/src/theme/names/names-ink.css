@@ -8,9 +8,9 @@
   color: var(--gold-dark);
 }
 
-/* ---------- What the list is, and where it comes from ---------- */
+/* ---------- What the list is, and why not the well-known one; at the page's end, its order and the book it comes from ---------- */
 .nmi .tool-card {
-  margin: 4px 0 18px;
+  margin: 4px 0 14px;
   padding: 0;
   border: 0;
   border-radius: 0;
@@ -19,8 +19,13 @@
   text-align: center;
   text-wrap: balance;
 }
+.nmi-end {
+  margin: 28px 0 0;
+  text-align: center;
+  text-wrap: balance;
+}
 .nmi .nm-order {
-  margin: 6px 0 0;
+  margin: 0;
   font-size: 0.8125rem;
   line-height: 1.7;
 }
@@ -96,6 +101,7 @@
 .nmi .nm-list a {
   position: relative;
   grid-template-columns: 2.25rem minmax(0, 1fr);
+  align-content: center;
   column-gap: 8px;
   min-height: 66px;
   padding: 9px 0;

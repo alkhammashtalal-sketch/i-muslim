@@ -97,9 +97,10 @@ dialog.sp-inked::backdrop {
   appearance: none;
 }
 .sp-inked .sp-clear {
-  display: grid;
+  display: flex;
   flex: none;
-  place-items: center;
+  align-items: center;
+  justify-content: center;
   width: 44px;
   height: 44px;
   padding: 0;

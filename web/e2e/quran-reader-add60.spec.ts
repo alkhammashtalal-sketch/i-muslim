@@ -169,7 +169,7 @@ test('§6 «من سورة … إلى سورة …»: the size first, asked, then
   await expect(page.getByTestId('range-size')).toContainText('عدد السور: ٢، نحو')
   if (SHOTS) await box.screenshot({ path: path.join(SHOTS, 'range-ar.png') })
   await page.getByTestId('range-ask').click()
-  await expect(box).toContainText('تُنزَّل السور من')
+  await expect(box).toContainText('تُحفظ على جهازك السور من')
   await page.getByTestId('range-start').click()
   await expect(page.getByTestId('range-done')).toBeVisible({ timeout: 20_000 })
   await page.goto('/quran/downloads?lang=ar')

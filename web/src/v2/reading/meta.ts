@@ -48,6 +48,9 @@ export function firstWords(text: string): { cut: string; more: boolean } {
   return { cut: tokens.slice(0, n).join(' '), more: n < tokens.length }
 }
 
+/** Whether opening words that go on end where the Mushaf lets a reader stop, as firstWords cuts them. */
+export const endsAtStop = (cut: string): boolean => STOP.test(cut.trim().split(/\s+/).pop() ?? '')
+
 export const SURA_AYAT = meta.suraAyat as number[]
 
 /** The ayah just before a position (the last ayah of the previous sura at an ayah 1). */

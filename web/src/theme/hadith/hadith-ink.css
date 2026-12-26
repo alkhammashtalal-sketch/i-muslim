@@ -68,7 +68,9 @@
   font-size: 1rem;
   font-weight: 400;
   line-height: 1.95;
-  text-align: justify;
+  /* (not justified: «رضي الله عنه» goes to the next line whole, adab.tsx, and a line spread to both sides had holes in it) */
+  text-align: start;
+  text-wrap: pretty;
 }
 .hdi .hd-text {
   font-size: 1.375rem;
@@ -184,7 +186,8 @@
   display: flex;
   order: 1;
   justify-content: center;
-  margin: 6px 0 0;
+  /* (the button's touch is 4 past its line: 8 from the source's over it) */
+  margin: 12px 0 0;
 }
 .hdi .cd-make {
   position: relative;

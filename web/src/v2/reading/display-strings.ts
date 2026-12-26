@@ -55,7 +55,7 @@ const ar: DisplayStrings = {
   mushafSource: '{riwaya}، {edition}، مجمع الملك فهد لطباعة المصحف الشريف',
   mushafOwnCount: 'وترقيم الآيات بعدّ هذه الرواية.',
   mushafEdition: 'الخط الحاسوبي للمجمع، الإصدار {v}',
-  fontHint: 'لنص «آيات» وورقة الآية، و«صفحة» بخط مصحفها.',
+  fontHint: 'يغيّر خط «آية آية» وورقة الآية. أما «صفحة» فبخط مصحفها.',
   quranSize: 'حجم النص القرآني',
   translationSize: 'حجم الترجمة',
   tafsirSize: 'حجم التفسير',
@@ -67,14 +67,14 @@ const ar: DisplayStrings = {
   digitsLatn: 'عربية',
   preview: 'معاينة',
   reset: 'إعادة الضبط',
-  rangeTitle: 'تنزيل من سورة إلى سورة',
+  rangeTitle: 'من سورة إلى سورة',
   rangeFrom: 'من سورة',
   rangeTo: 'إلى سورة',
   rangeSize: 'عدد السور: {n}، نحو {size}',
-  rangeAsk: 'نزّل هذه السور',
-  rangeConfirm: 'تُنزَّل السور من {from} إلى {to} بصوت {name}، نحو {size}، سورةً بعد سورة. ويمكنك إيقافه واستئنافه.',
-  rangeDone: 'سور هذا النطاق كلها منزّلة ✓',
-  rangeProgress: 'نُزّل من سور النطاق {n} من {m}',
+  rangeAsk: 'احفظها على جهازك',
+  rangeConfirm: 'تُحفظ على جهازك السور من {from} إلى {to} بصوت {name}، نحو {size}، سورةً بعد سورة. ويمكنك إيقافه واستئنافه.',
+  rangeDone: 'سور هذا النطاق كلها على جهازك ✓',
+  rangeProgress: 'على جهازك من سور النطاق {n} من {m}',
 }
 
 const en: DisplayStrings = {

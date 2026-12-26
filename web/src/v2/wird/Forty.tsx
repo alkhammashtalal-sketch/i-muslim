@@ -15,6 +15,7 @@ import { Screen } from '../daily/Screen'
 import { InStyle } from '../in-style'
 import { fill, num } from '../daily/format'
 import { IcCheckBadge } from '../daily/icons'
+import { adab } from '../hadith/adab'
 import { addHadith, inReview, isDue, rateHadith, useFortyCards } from './forty-store'
 import { loadForty, trFor, type FortyItem } from './hadiths'
 import { PENDING } from './pending'
@@ -27,6 +28,10 @@ import './wird.css'
 // The page in «حبر» (theme/hadith/FortyInk.tsx), in a build with VITE_THEME_INK=on only; in any other it is null
 // (v2/in-style.tsx).
 const FortyInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../theme/hadith/FortyInk')) : null
+
+/** A takhrij of several lines («رواه إماما المحدثين أبو عبد الله محمد بن إسماعيل…»): in «حبر» it is seen when its hadith is open alone
+ *  (forty-ink.css; the council of 25 December 2026, item 35), its grade and its two numbers always. */
+const lineOf = (takhrij: string) => (takhrij.length > 80 ? 'dt-muted is-long' : 'dt-muted')
 
 function Item({ h, book }: { h: FortyItem; book: FortyFile | null }) {
   const { lang } = useI18n()
@@ -44,7 +49,7 @@ function Item({ h, book }: { h: FortyItem; book: FortyFile | null }) {
     <li className="wd-forty-item" data-hadith={h.id} data-part={h.part}>
       <button type="button" className="wd-forty-head" aria-expanded={open} onClick={() => setOpen(!open)}>
         <span className="wd-forty-title" lang="ar" dir="rtl">
-          {h.title}
+          {adab(h.title)}
         </span>
         {t?.tr.title && (
           <span className="dt-row-sub" lang={t.lang} dir={contentDir(t.lang)}>
@@ -56,11 +61,11 @@ function Item({ h, book }: { h: FortyItem; book: FortyFile | null }) {
             <IcCheckBadge />
             {h.grade}
           </span>
-          <span className="dt-muted" lang="ar" dir="rtl">
+          <span className={lineOf(h.attribution)} lang="ar" dir="rtl">
             {h.attribution}
           </span>
           {t && t.tr.grade !== h.grade && (
-            <span className="dt-muted" lang={t.lang} dir={contentDir(t.lang)}>
+            <span className={lineOf(t.tr.attribution)} lang={t.lang} dir={contentDir(t.lang)}>
               {t.tr.grade} · {t.tr.attribution}
             </span>
           )}
@@ -73,7 +78,7 @@ function Item({ h, book }: { h: FortyItem; book: FortyFile | null }) {
       {open && (
         <div className="wd-forty-body">
           <blockquote className={`dt-hadith-text wd-hadith-text${hidden ? ' is-hidden' : ''}`} lang="ar" dir="rtl" aria-hidden={hidden}>
-            {h.text}
+            {adab(h.text)}
           </blockquote>
           {/* add-on 0072-add178 §2: the same hadith in the reader's language from IslamHouse's book, under the Arabic */}
           {!hidden && <FortyMeaning file={book} id={h.id} />}
@@ -103,7 +108,7 @@ function Item({ h, book }: { h: FortyItem; book: FortyFile | null }) {
             <figure className="dt-hadith wd-ibn-rajab" data-testid="forty-ibn-rajab">
               <figcaption className="dt-row-sub">{P.ibnRajab41}</figcaption>
               <blockquote className="dt-hadith-text" lang="ar" dir="rtl">
-                {rajab.text}
+                {adab(rajab.text)}
               </blockquote>
               <a className="dt-source" href={rajab.url} target="_blank" rel="noopener noreferrer">
                 <span className="dt-source-text" lang="ar" dir="rtl">

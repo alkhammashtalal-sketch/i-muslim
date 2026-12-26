@@ -3,11 +3,12 @@
 // player at the foot, the options' sheet and «عن هذه الطبعة والتلاوة». The state and the words are useReader.ts's and
 // model.ts's: another look draws the same over them. The bars stand in App.tsx's places before and after the page's
 // column, so they are first and last for a screen reader and the keyboard, and the column alone fades under them.
-import { useLayoutEffect, useRef, useState, type ReactNode } from 'react'
+import { lazy, Suspense, useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 import { createPortal } from 'react-dom'
 import { Sheet } from '../../components/Sheet'
 import { IconChevronBack } from '../../components/Icons'
 import { langMeta, useI18n } from '../../i18n'
+import { countSepOf, dotZero } from '../../i18n/digits'
 import { useClockOver } from '../../native/status-bar'
 import { useDaySky } from '../../v2/daily/day-clock'
 import { TimeLayer } from '../../v2/daily/names/time-layers-lazy'
@@ -19,6 +20,7 @@ import { PLAYER } from '../../v2/reading/player-strings'
 import { IcTextSize } from '../../v2/reading/ReaderDisplay'
 import { useReadingStrings } from '../../v2/reading/ui'
 import type { InkAxes } from '../../v2/ink-centre'
+import { useInkLight } from '../../v2/ink-parts'
 import { useInk } from '../../v2/use-ink'
 import { fmt } from '../format'
 import { RecitationCredit } from '../Listen'
@@ -38,6 +40,10 @@ import './read.css'
  *  is known, for there are no times to follow. */
 export function useReadingLight() {
   const { state } = useDaySky()
+  // in «حبر» the paper or its night, as the style has it (theme/reader/read-ink.css)
+  // eslint-disable-next-line react-hooks/rules-of-hooks -- the condition is the build's constant, the same on every render
+  const ink = import.meta.env.VITE_THEME_INK === 'on' ? useInkLight() : null
+  if (import.meta.env.VITE_THEME_INK === 'on' && ink) return ink
   return state ? lightOf(state) : 'dhuhr'
 }
 export type ReadingLight = ReturnType<typeof useReadingLight>
@@ -46,6 +52,8 @@ export type ReadingLight = ReturnType<typeof useReadingLight>
  *  row with a switch, its words alone (the switch is in the middle already); the bar's two lines, by where the lower one's
  *  letters end (the ي of a riwaya's name) and as each engine draws them; the player's two; the line of «no connection». */
 const READ_INK: Record<string, InkAxes> = { '.rdr-row:not(.switch-row)': 'y', '.switch-row > .rdr-row-main': 'y', '.rdr-title': 'y', '.rdr-who': 'y', '.banner': 'y' }
+
+const FrameInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../theme/reader/FrameInk')) : null
 
 /** App.tsx's places for the ground and the two bars. */
 function useSlot(id: string) {
@@ -59,10 +67,25 @@ function useSlot(id: string) {
 export function ReadingGround({ light }: { light: ReadingLight }) {
   const { lang } = useI18n()
   const slot = useSlot('reading-ground')
-  const night = light === 'night'
-  // the phone's clock in the paper's colour over the night's sky, and over the paper dark
-  useClockOver(night ? 'night' : 'paper')
+  // eslint-disable-next-line react-hooks/rules-of-hooks -- the condition is the build's constant, the same on every render
+  const ink = import.meta.env.VITE_THEME_INK === 'on' ? useInkLight() : null
+  const night = import.meta.env.VITE_THEME_INK === 'on' && ink ? false : light === 'night'
+  // the phone's clock in the paper's colour over the night's sky, and over the paper dark; over «حبر»'s own ground its own word stands
+  // (theme/ink-runtime.ts)
+  useClockOver(import.meta.env.VITE_THEME_INK === 'on' && ink ? null : night ? 'night' : 'paper')
   if (!slot) return null
+  // «حبر»'s ground and its light are the app's own, behind every page; only a page that stays on the paper by night brings its own
+  // (./FrameInk.tsx: the gold line round the reading, behind the ayat)
+  if (import.meta.env.VITE_THEME_INK === 'on' && FrameInk && ink)
+    return createPortal(
+      <>
+        {ink !== light && <PaperByNight />}
+        <Suspense fallback={null}>
+          <FrameInk />
+        </Suspense>
+      </>,
+      slot,
+    )
   return createPortal(
     <div className="rdr-ground" data-light={light}>
       <TimeLayer part="paper" light={light} rtl={langMeta(lang).dir === 'rtl'} ground={night} />
@@ -74,6 +97,12 @@ export function ReadingGround({ light }: { light: ReadingLight }) {
     </div>,
     slot,
   )
+}
+
+/** The paper of «حبر» under a page coloured by the tajweed, whose colours are made for it (SuraView.tsx), and the clock with it. */
+function PaperByNight() {
+  useClockOver('paper')
+  return <div className="rdr-ground" data-light="dhuhr" />
 }
 
 /** A bar's height, for the column's room under it (read.css): it grows with the phone's text size, and the top bar with
@@ -140,6 +169,13 @@ export function ReadingTop({ sura, name, num, place, riwaya, light, onOptions }:
           <p data-testid="reading-at">
             {at.riwaya ? (
               <bdi lang={lang === 'ar' || lang === 'ur' ? 'ar' : 'en-Latn'}>{at.riwaya}</bdi>
+            ) : dotZero(lang) ? (
+              // (where the numerals are ٠١٢ a dot beside one reads as its zero, «الجزء ١٠»: the comma)
+              <span>
+                {at.juz}
+                {countSepOf(lang)}
+                {at.page}
+              </span>
             ) : (
               <>
                 <span>{at.juz}</span>

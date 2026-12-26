@@ -67,6 +67,25 @@
   text-align: center;
   text-wrap: balance;
 }
+/* The night mihrab over the day (occasions-art/RamadanMihrab.tsx, drawn 342 wide and 318 high), its large line in the display face; and
+ * its place before it is read */
+.ri-arch {
+  aspect-ratio: 342 / 318;
+}
+.ri-head .rmh-big {
+  font-family: var(--font-display);
+  font-size: 2.125rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+[dir='ltr'] .ri-head .rmh-big {
+  font-family: var(--font-ui);
+  font-size: 1.625rem;
+  line-height: 1.4;
+}
+.ri-head .rmh-arch + .ri-day {
+  margin-top: 18px;
+}
 /* The words under the arc and its two ends; and in it, where the letters are small enough beside it. An older engine, which
  * knows no such question, has them under it. */
 .ri-arc {
@@ -99,6 +118,12 @@
   font-weight: 500;
   line-height: 1.35;
   text-wrap: balance;
+}
+[dir='rtl'] .ri-left-n {
+  font-family: var(--font-display);
+  font-size: 2.125rem;
+  font-weight: 600;
+  line-height: 1.25;
 }
 [dir='ltr'] .ri-left-n {
   font-size: 1.5rem;
@@ -313,8 +338,9 @@
 .ri-views {
   margin-top: 14px;
 }
+/* the table inside the page's own column, as its board has it (the month's page lays its wider one past it) */
 .ri .ri-scroll {
-  margin-top: 16px;
+  margin: 16px 0 0;
 }
 .ri-table {
   width: 100%;

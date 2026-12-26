@@ -501,6 +501,23 @@
 .fx[data-light='night'] .mkp-n {
   color: #1e3a6b;
 }
+/* the source's sheet, opened over the lapis one (components/Sheet.tsx), lies on the app's own paper by night as by day, so its words keep
+ * the day's ink (styles/tokens.css): in the night's they were 1.4:1 (worker/test/ornate-night-sheets-1225.test.ts) */
+.fx[data-light='night'] dialog:not(.fx-sheet) {
+  --text: #1d1914;
+  --muted: #696053;
+  --gold: #c9a24a;
+  --gold-dark: #795d24;
+  --azure: #1e3a6b;
+  --primary: #1e3a6b;
+  --green: #2f6b57;
+  --green-bg: rgba(47, 107, 87, 0.09);
+  --tint-gold: rgba(250, 226, 168, 0.95);
+  --hairline: rgba(40, 30, 15, 0.05);
+  --border: #ebe5d9;
+  --card: #ffffff;
+  --soft-box: #faf7f0;
+}
 
 /* ── The move between adhkar (G4.2). Safari 18 and later: a view transition, the card named on both sides; before it
  *    the card comes in by CSS (data-enter). ── */

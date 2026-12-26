@@ -71,10 +71,10 @@ describe('no <button> of the app is a grid (WebView 74 lays its parts as blocks,
   // `is-…` names a state: its grid is another element's. The welcome's language button (a locked first screen) holds one box as
   // wide as itself. The Mushaf's tools: the icon's own box is a grid across the button, its word a line under it.
   const allowed = new Set(['is-on', 'is-done', 'wl-lang', 'mr-tool'])
-  it('in the app as it ships and in the premium pages', () => {
+  it('in the app as it ships, in the premium pages and in «حبر» (src/theme)', () => {
     expect(buttons.length).toBeGreaterThan(300)
     expect(bare.join('\n')).toBe('')
-    const bad = buttons.filter(({ c, f }) => grids.has(c) && !allowed.has(c) && !f.startsWith('src/theme/') && grids.get(c)!.some((g) => !g.startsWith('src/theme/')))
+    const bad = buttons.filter(({ c }) => grids.has(c) && !allowed.has(c))
     expect(bad.map(({ c, f }) => `${f} .${c}`).join('\n')).toBe('')
   })
 })

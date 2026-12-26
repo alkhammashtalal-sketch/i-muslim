@@ -55,6 +55,8 @@ const PARTS: Part[] = ['morning', 'evening', 'night']
 const LANGS: Lang[] = ['ar', 'en', 'fr', 'ur']
 
 // ── The rendered HTML read back as its runs of text, in order, without the subtrees a predicate drops. ──
+// The words that a line's end does not part stand in spans of their own inside one text (hadith/adab.tsx: a span with no name round the
+// whole, and one with its two lines of style round each piece): such a span begins no new run, so a dhikr is read as the one text it is.
 type Tag = { name: string; attrs: string }
 const VOID = new Set(['area', 'base', 'br', 'col', 'embed', 'hr', 'img', 'input', 'link', 'meta', 'source', 'track', 'wbr'])
 const decode = (s: string) =>
@@ -67,29 +69,35 @@ const decode = (s: string) =>
     .replace(/&nbsp;/g, ' ')
     .replace(/&amp;/g, '&')
 const cls = (t: Tag, c: string) => new RegExp(`\\bclass="(?:[^"]* )?${c}(?: [^"]*)?"`).test(t.attrs)
+const held = (t: Tag) => t.name === 'span' && ['', ' style="display:inline-block;max-width:100%"'].includes(t.attrs)
 const attr = (t: Tag, a: string, v: string) => t.attrs.includes(` ${a}="${v}"`)
 function runs(html: string, opts: { within?: (t: Tag) => boolean; drop?: (t: Tag) => boolean } = {}): string[] {
   const out: string[] = []
-  const stack: { inside: boolean; dropped: boolean }[] = [{ inside: !opts.within, dropped: false }]
+  const stack: { inside: boolean; dropped: boolean; held?: boolean }[] = [{ inside: !opts.within, dropped: false }]
+  let on = false // nothing but such a span's edge since the text before
   const re = /<!--[\s\S]*?-->|<(\/?)([a-zA-Z][\w:-]*)((?:\s+[^\s=>/]+(?:="[^"]*")?)*)\s*(\/?)>|([^<]+)/g
   for (const m of html.matchAll(re)) {
     const top = stack[stack.length - 1]
     if (m[5] !== undefined) {
-      const text = decode(m[5]).trim()
-      if (text && top.inside && !top.dropped) out.push(text)
+      if (top.inside && !top.dropped) {
+        if (on) out[out.length - 1] += decode(m[5])
+        else out.push(decode(m[5]))
+        on = true
+      }
       continue
     }
     if (!m[2]) continue
     const tag = { name: m[2].toLowerCase(), attrs: m[3] ?? '' }
     if (m[1]) {
-      stack.pop()
+      if (!stack.pop()!.held) on = false
       continue
     }
+    if (!held(tag)) on = false
     const inside = top.inside || !!opts.within?.(tag)
     const dropped = top.dropped || !!opts.drop?.(tag)
-    if (!m[4] && !VOID.has(tag.name)) stack.push({ inside, dropped })
+    if (!m[4] && !VOID.has(tag.name)) stack.push({ inside, dropped, held: held(tag) })
   }
-  return out
+  return out.map((x) => x.trim()).filter(Boolean)
 }
 
 const ctx = (lang: Lang) => ({ lang, t: STRINGS[lang], content: lang, world: null })

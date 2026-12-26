@@ -3,7 +3,8 @@
 // khatma, the goals, «المسلم الجديد» and a step of it, the choice of a prayer, and a step of the prayer, the wudu and the Hajj;
 // the tasbih, the calendar, and the library on both of its tabs; «رمضان» in the month and before it, a season's page, an Eid's and
 // Friday's, and «الخط والحجم»; the hadith and what is read of them, the salaf, the names, the saved, the search, the memorised
-// pages, «خطتي» («رياض الصالحين», whose files a checkout has not, is ink-b6a-1224.spec.ts's).
+// pages, «خطتي» («رياض الصالحين», whose files a checkout has not, is ink-b6a-1224.spec.ts's); «اختبر حفظك», «كلمات القرآن», a step of
+// the starting path, a book of the creed and «تحقّق بنفسك»; and of the Quran's reading, no page of the kit, its texts and its lines.
 //   1 every text and every name for a screen reader that «مزخرف» shows is in «حبر», compared by the machine on the same
 //     screen at the same moment (no list of strings here), in Arabic, English, German and Urdu, by day and by night;
 //   2 the contrast of every text on what is really painted under it (the page shot without its letters): 4.5 and over;
@@ -13,14 +14,17 @@
 //     bar; the framed words centred by their ink;
 //   5 «مزخرف» as it was: with OLD_URL (the same server on the commit before), the same DOM and the same pixels;
 //   6–16 the review of the first screens; 17 the tasbih's number in the middle of its dial at every length; 18 a press counted
-//     once, and where it should be.
+//     once, and where it should be; 34 the Quran's words on the lines, of the size and in the place that they have in «مزخرف»; 35 a
+//     passage's own address; 36 the frame round the reading; 37 the words of the qibla's dial by their ink; 38 the way back from a reply; 39 what the day's portion opens;
+//     40 «تراجع» after a bookmark taken off and a count begun again; 41 the sheets of «مزخرف» by night;
+//     42 the touch of two buttons, 8 and more apart where the check of 25 December found less.
 // The rest of §8 (a card in a card, 8 points between controls, letter-spacing, Latin) is ink-rules-140.spec.ts's.
 // The letters of the reading mode, dhikr by dhikr in every language, are worker/test/ink-screens-1224.test.ts's.
 //   cd web && VITE_THEME_INK=on VITE_ADHKAR_FOCUS=1 VITE_POLISH_TIMES=on VITE_POLISH_EMPTY=on … npx vite --port <p>
 //   BASE_URL=http://127.0.0.1:<p> [OLD_URL=http://127.0.0.1:<q>] npx playwright test e2e/ink-screens-1224.spec.ts --project=mobile
 import fs from 'node:fs'
 import path from 'node:path'
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, type Locator, type Page } from '@playwright/test'
 import counts from '../../data/adhkar-counts.json' with { type: 'json' }
 import highlights from '../../data/adhkar-highlights.json' with { type: 'json' }
 import split from '../../data/adhkar-split.json' with { type: 'json' }
@@ -28,6 +32,7 @@ import kaaba from './fixtures/answer-kaaba.json' with { type: 'json' }
 import tasbih from '../../data/tasbih-after-prayer.json' with { type: 'json' }
 import steps from '../src/starter/new-muslim/texts/base.json' with { type: 'json' }
 import qudsi from '../../data/samples/qudsi-1.3.sample.json' with { type: 'json' }
+import { RING_AYAH } from '../src/v2/welcome/ring-ayah'
 import { inkCentred } from './helpers/ink'
 import { HAVE_ROWS, workerRoutes } from './helpers/worker-data'
 import { fromData } from './names-stub'
@@ -89,6 +94,10 @@ const KEPT = {
   },
   'muslim.ask.saved.v1': RECENT['muslim.ask.recent.v1'].slice(0, 1),
 }
+/** A page of the Quran in the review's cards, so that «اختبر حفظك» has an ayah to ask. */
+const HIFZ = { 'imuslim.hifz.v1': { v: 1, cards: { 1: { due: '2026-12-14T09:00:00.000Z', stability: 3, difficulty: 5, elapsed_days: 0, scheduled_days: 3, learning_steps: 0, reps: 1, lapses: 0, state: 2, last_review: '2026-12-10T09:00:00.000Z' } } } }
+/** The Quran's reading on its text, as a phone with no print of it has it. */
+const READING = { 'imuslim.reader.v1': { edition: 'text' } }
 const SCREENS = [
   { key: 'times', route: '/today/times', on: '[data-testid="times-ink"]' },
   { key: 'month', route: '/today/month', on: '[data-testid="month-ink"]' },
@@ -151,6 +160,21 @@ const SCREENS = [
   { key: 'plan', route: '/today/wird', on: '.pli .pli-amounts' },
   { key: 'planday', route: '/today/wird', on: '.pli .pli-days', store: PLAN },
   { key: 'five', route: '/today/wirdfive', on: '.fvi .ik-framed', store: PLAN },
+  { key: 'selftest', route: '/today/selftest', on: '.sti .sti-steps' },
+  { key: 'selftest1', route: '/today/selftest', on: '.sti .ik-framed', store: HIFZ, still: true, press: '[data-testid="show-next"]' },
+  { key: 'words', route: '/today/words', on: '.wdi .wdi-w' },
+  { key: 'step', route: '/start/salah', on: '.ssi .ss-story' },
+  { key: 'step1', route: '/start/islam', on: '.ssi .ss-q' },
+  { key: 'book', route: '/book/usul', on: '.bki .segment', press: '.book-toc > summary' },
+  { key: 'verify', route: '/verify', on: '.vfi .verify-case' },
+] as const
+/** The Quran's reading keeps its own elements in both looks and is no page of the kit (quran/SuraView.tsx, quran/mushaf/MushafReader.tsx):
+ *  its texts are the first test's, its lines test 34's. */
+const READER = [
+  { key: 'reading', route: '/quran/1', on: '.is-reading .ayah, .is-reading .ayah-own', store: READING },
+  { key: 'ayat', route: '/quran/2', on: '.is-reading .ayah-line, .is-reading .ayah', store: { 'imuslim.reader.v1': { edition: 'text', mode: 'ayah' } } },
+  { key: 'options', route: '/quran/1', on: '.is-reading .ayah, .is-reading .ayah-own', store: READING, press: '[data-testid="reading-options"]' },
+  { key: 'panel', route: '/quran/2/255', on: 'dialog[open] .rd-ayah-box', store: READING },
 ] as const
 /** A name's page in «مزخرف» draws the approved card's own star between a line's parts (add-on 0072-add23 §4.4, a comma to a screen
  *  reader; v2-0072-names-add23.spec.ts): in «حبر», and on every other page in both looks, the comma. */
@@ -164,12 +188,15 @@ type Screen = {
   press?: string
   /** A question asked once the page is up, and the kind of reply it gets (REPLIES). */
   ask?: keyof typeof REPLIES
+  /** What the page picks by chance is the same at every opening. */
+  still?: boolean
   /** Its own day and night, where the page is about a time of the year. */
   time?: Readonly<Record<keyof typeof AT, string>>
 }
 /** INK_SCREENS_ONLY=month,adhkar: these alone, while one of them is drawn. */
 const ONLY = (process.env.INK_SCREENS_ONLY ?? '').split(',').filter(Boolean)
 const shown = SCREENS.filter((x) => !ONLY.length || ONLY.includes(x.key))
+const read = READER.filter((x) => !ONLY.length || ONLY.includes(x.key))
 /** INK_LANGS=ar,en: the first test in these alone, while one of them is drawn. */
 const TONGUES = (process.env.INK_LANGS ?? 'ar,en,de,ur').split(',')
 type Style = 'ink' | 'ornate'
@@ -188,6 +215,19 @@ const list = {
 const said: Record<string, string[]> = {}
 for (const [id, phrase] of [...tasbih.words.map((w) => [w.id, w.phrase]), ...tasbih.steps.flatMap((x) => ('label' in x && x.label ? [[tasbih.id, x.phrase], [tasbih.id, x.label]] : [[tasbih.id, x.phrase]])), ...tasbih.alt.steps.map((x) => [tasbih.alt.id, x.phrase])]) (said[id] ??= []).push(phrase)
 const one = (id: string) => ({ id, title: null, text: (said[id] ?? []).join(' … '), grade: 'صحيح', attribution: 'رواه مسلم', tier: '1', version: null, highlights: [], count: null })
+
+/** A book of the creed as /api/book/<book> gives it, and a step's stories, from the repository's own samples, for the look alone. */
+const lines = (f: string) => fs.readFileSync(path.resolve(import.meta.dirname, '../../data/samples', f), 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l) as Record<string, string & number>)
+function bookOf(key: string) {
+  const rows = lines('aqeedah.sample.jsonl').filter((x) => x.id.startsWith(`aqeedah:${key}:`))
+  const chapters: { title: string; segments: object[] }[] = []
+  for (const x of rows) {
+    if (chapters.at(-1)?.title !== x.chapter) chapters.push({ title: x.chapter, segments: [] })
+    chapters.at(-1)!.segments.push({ id: x.id, chapter: x.chapter, page: x.page, pageEnd: x.page_end, text: x.text })
+  }
+  return rows.length ? { key, name: rows[0].book, chapters } : null
+}
+const storiesOf = (step: string) => ({ step, stories: lines('hadith.sample.jsonl').slice(0, 4).map((h) => ({ id: h.id, title: h.title, lang: h.lang, grade: h.grade, attribution: h.attribution })), chapters: [{ id: '1', title: 'صفة الصلاة' }, { id: '2', title: 'فضل الصلاة' }] })
 
 let seeds = 0
 async function open(page: Page, x: Screen, o: { style: Style; lang?: string; at?: keyof typeof AT; w?: number; h?: number; safe?: number; bottom?: number; text?: number; base?: string; place?: boolean; moves?: boolean }) {
@@ -210,7 +250,14 @@ async function open(page: Page, x: Screen, o: { style: Style; lang?: string; at?
     })
     await page.route(/\/qudsi\/ar\.json$/, (r) => r.fulfill({ json: { v: 1, m: qudsi.m, epoch: '2026-01-01', source: {}, items: qudsi.rows.map((x) => ({ n: x.n, text: x.text, grade: x.grade, takhrij: x.takhrij, narrator: null, more: [] })), he: {} } }))
     await page.route(/\/api\/ask(\?|$)/, (r) => r.fulfill({ json: { ...REPLIES[reply], ...(reply === 'answer' ? { answer_lang: 'ar' } : {}) } }))
+    await page.route(/\/api\/book\/[\w-]+(\?|$)/, (r) => {
+      const b = bookOf(new URL(r.request().url()).pathname.split('/').pop()!)
+      return b ? r.fulfill({ json: b }) : r.fulfill({ status: 404, json: { ok: false, error: 'not_found' } })
+    })
     if (!HAVE_ROWS) {
+      // «كلمات القرآن» asks for Ar-Ra'd 17: its last words, as the welcome has them from our text (worker/test/welcome-0048.test.ts)
+      await page.route(/\/api\/passage\/quran(:|%3A)13(:|%3A)17(\?|$)/, (r) => r.fulfill({ json: { id: 'quran:13:17', kind: 'ayah', text: RING_AYAH.text, ref: '', url: '', sura_name: RING_AYAH.suraName, page: 251, tafsir: [] } }))
+      await page.route(/\/api\/starter\/[\w-]+\/stories(\?|$)/, (r) => r.fulfill({ json: storiesOf(new URL(r.request().url()).pathname.split('/').at(-2)!) }))
       await page.route(/\/api\/adhkar\/\d{1,4}(\?|$)/, (r) => r.fulfill({ json: list }))
       await page.route(/\/api\/adhkar\/hadith\/\d+(\?|$)/, (r) => r.fulfill({ json: one(new URL(r.request().url()).pathname.split('/').pop()!) }))
     }
@@ -239,6 +286,7 @@ async function open(page: Page, x: Screen, o: { style: Style; lang?: string; at?
     },
     [store, n, 16 * text] as const,
   )
+  if (x.still) await page.addInitScript(() => (Math.random = () => 0.2))
   await page.goto('about:blank')
   await page.goto(base + x.route)
   await page.waitForLoadState('networkidle').catch(() => undefined)
@@ -264,13 +312,16 @@ const toTop = (page: Page) => page.evaluate(() => document.querySelectorAll('.dt
  *  «هو الله» are where every page of «حبر» has them, on the home and in the settings); and all of it joined. */
 const words = (page: Page, but = 'none') =>
   page.evaluate((but) => {
-    // (a number's digits and what parts two of them may be «حبر»'s own, tests 20 and 26: here they are read alike)
+    // (a number's digits and what parts two of them may be «حبر»'s own, tests 20 and 26: here they are read alike; and a comma that ends a
+    // run, as where the words of a name are kept on one line, v2/hadith/adab.tsx, is the comma it is in the whole; an ayah's reference is
+    // «البقرة: ٢٥٥» in «حبر» wherever it is, the council of 25 December 2026, and «البقرة، ٢٥٥» on the ornate saved: alike too)
     const flat = (s: string) =>
       s
         .replace(/[٠-٩]/g, (d) => String(d.charCodeAt(0) - 0x660))
         .replace(/[۰-۹]/g, (d) => String(d.charCodeAt(0) - 0x6f0))
         .replace(/[\s\u00a0\u202f]+/g, ' ')
-        .replace(/ [·✦] |، /g, ' · ')
+        .replace(/ [·✦] |، ?/g, ' · ')
+        .replace(/([\p{L}\u2069]): (?=\d)/gu, '$1 · ')
         .trim()
     const runs: string[] = []
     const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT)
@@ -280,7 +331,7 @@ const words = (page: Page, but = 'none') =>
       if (!p || p.closest('script, style, noscript, .v2-nav, .column > .topbar, .polish-head > .ph-end') || p.closest(but)) continue
       all += n.textContent
       const s = flat(n.textContent ?? '')
-      if (s && !/^[·✦|–—✕-]$/.test(s)) runs.push(s)
+      if (s && !/^[·،,✦|–—✕-]$/.test(s)) runs.push(s)
     }
     const names = [...document.body.querySelectorAll('[aria-label]')].filter((e) => !e.closest('.v2-nav, .column > .topbar, .polish-head > .ph-end') && !e.closest(but)).map((e) => flat(e.getAttribute('aria-label')!)).filter(Boolean)
     return { runs, names, all: `${flat(all)} \u0001 ${names.join(' \u0001 ')}` }
@@ -289,14 +340,18 @@ const words = (page: Page, but = 'none') =>
 /** What the council of 24 Dec 2026 put elsewhere in «حبر» (its second list), by the ornate page's own elements: the plan's pause and its
  *  new start, at the end of its days (item 21; test 29), a month with no day fasted (11), a situation's dots, «١ من ١٢» in
  *  their place (14; test 28); and the app's own name over each reply, which the board of the answer has not (answer.png). And the
- *  hours in Ramadan's table, there without «ص/م», which their columns say (compared one by one in ink-b6b-1224.test.ts). */
-const ELSEWHERE = '[data-testid="nm-plan-pause"], [data-testid="nm-plan-restart"], [data-testid="cp-fasted-count"], .mq-dots, .ak-who, [data-testid="ramadan-table"] [data-k]'
+ *  hours in Ramadan's table, there without «ص/م», which their columns say (compared one by one in ink-b6b-1224.test.ts); the
+ *  sentence of the time now with its end in its row, there «حتى ٢:٤٧» in the row and the sentence under them (11; test 25); how a
+ *  dhikr is counted, said there of «تمّ», the one filled button (its first list, item 3; test 21); the small numbers round the ornate
+ *  qibla's dial, which the board's has not (its third round, 11); and «خطتي»'s opening line, whose second sentence «حبر» says once, whole,
+ *  under the plan's own lines (that round's 14; ink-b6a-1224.test.ts holds both sentences). */
+const ELSEWHERE = '.qd text[font-size="11"], .gp-intro, [data-testid="tp-row-line"], #fx-hint, [data-testid="nm-plan-pause"], [data-testid="nm-plan-restart"], [data-testid="cp-fasted-count"], .mq-dots, .ak-who, [data-testid="ramadan-table"] [data-k]'
 test('1. every text and name of «مزخرف» is in «حبر», on every screen, in four languages, by day and by night', async ({ page }) => {
   const bad: string[] = []
   let said = 0
   for (const lang of TONGUES)
     for (const at of ['day', 'night'] as const)
-      for (const x of shown) {
+      for (const x of [...shown, ...read]) {
         await open(page, x, { style: 'ornate', lang, at })
         const was = await words(page, ELSEWHERE)
         await open(page, x, { style: 'ink', lang, at })
@@ -309,12 +364,12 @@ test('1. every text and name of «مزخرف» is in «حبر», on every screen
 })
 
 /** Every text's contrast with the ground painted under it: the page shot with its letters clear, and under each word's own
- *  box the middle of that ground's lightness (a hairline or a star crossing it is not the ground). */
-async function contrasts(page: Page) {
-  const tag = await page.addStyleTag({ content: '* { color: transparent !important; -webkit-text-fill-color: transparent !important; text-shadow: none !important }' })
+ *  box the middle of that ground's lightness (a hairline or a star crossing it is not the ground). `within`: of the sheet on top alone. */
+async function contrasts(page: Page, within?: string) {
+  const tag = await page.addStyleTag({ content: '* { color: transparent !important; -webkit-text-fill-color: transparent !important; text-shadow: none !important } svg text, svg tspan { fill: transparent !important }' })
   const ground = (await page.screenshot({ animations: 'disabled', caret: 'hide' })).toString('base64')
   await tag.evaluate((e) => e.remove())
-  return page.evaluate(async (src) => {
+  return page.evaluate(async ([src, within]) => {
     const im = new Image()
     im.src = `data:image/png;base64,${src}`
     await im.decode()
@@ -326,10 +381,11 @@ async function contrasts(page: Page) {
       const f = (v: number) => (v / 255 <= 0.03928 ? v / 255 / 12.92 : ((v / 255 + 0.055) / 1.055) ** 2.4)
       return 0.2126 * f(r[0]) + 0.7152 * f(r[1]) + 0.0722 * f(r[2])
     }
-    const head = document.querySelector('.ik-head')?.getBoundingClientRect().bottom ?? 0
-    const foot = Math.min(document.querySelector('.ik-foot')?.getBoundingClientRect().top ?? innerHeight, document.querySelector('.v2-nav:not(.is-hidden)')?.getBoundingClientRect().top ?? innerHeight)
-    const out: { text: string; ratio: number }[] = []
-    const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT)
+    const top = within ? [...document.querySelectorAll(within)].pop()! : null
+    const head = top ? top.getBoundingClientRect().top - 24 : (document.querySelector('.ik-head')?.getBoundingClientRect().bottom ?? 0)
+    const foot = top ? innerHeight + 24 : Math.min(document.querySelector('.ik-foot')?.getBoundingClientRect().top ?? innerHeight, document.querySelector('.v2-nav:not(.is-hidden)')?.getBoundingClientRect().top ?? innerHeight)
+    const out: { text: string; ratio: number; off: boolean }[] = []
+    const walk = document.createTreeWalker(top ?? document.body, NodeFilter.SHOW_TEXT)
     for (let n = walk.nextNode(); n; n = walk.nextNode()) {
       const p = n.parentElement
       if (!p || !n.textContent?.trim() || p.closest('.v2-nav, .sr-only, [inert]')) continue
@@ -352,14 +408,15 @@ async function contrasts(page: Page) {
       const under = px[px.length >> 1]
       let alpha = 1
       for (let e: Element | null = p; e; e = e.parentElement) alpha *= Number(getComputedStyle(e).opacity)
-      const m = (s.color.match(/[\d.]+/g) ?? []).map(Number)
+      // (a word of a drawing, as the qibla's dial, has its colour in its fill)
+      const m = ((p instanceof SVGElement ? s.fill : s.color).match(/[\d.]+/g) ?? []).map(Number)
       alpha *= m[3] ?? 1
       const ink = [0, 1, 2].map((i) => m[i] * alpha + under[i] * (1 - alpha))
       const [a, b] = [lum(ink), lum(under)].sort((u, v) => v - u)
-      out.push({ text: `${p.tagName.toLowerCase()}.${String(p.className).split(' ')[0]} «${n.textContent.trim().slice(0, 24)}»`, ratio: (a + 0.05) / (b + 0.05) })
+      out.push({ text: `${p.tagName.toLowerCase()}.${(p.getAttribute('class') ?? '').split(' ')[0]} «${n.textContent.trim().slice(0, 24)}»`, ratio: (a + 0.05) / (b + 0.05), off: !!p.closest(':disabled') })
     }
     return out
-  }, ground)
+  }, [ground, within] as const)
 }
 test('2. the contrast of every text with what is painted under it, by day and by night: 4.5 and over', async ({ page }) => {
   const bad: string[] = []
@@ -396,12 +453,13 @@ const narrow = (page: Page, safe: number) =>
     const out: string[] = []
     if (document.documentElement.scrollWidth > innerWidth) out.push(`the page is ${document.documentElement.scrollWidth} wide`)
     const main = document.querySelector('.ik-page')!
-    const boxes: { p: Element; r: DOMRect; s: string }[] = []
+    const boxes: { n: Node; p: Element; r: DOMRect; s: string }[] = []
     const walk = document.createTreeWalker(main, NodeFilter.SHOW_TEXT)
     for (let n = walk.nextNode(); n; n = walk.nextNode()) {
       const p = n.parentElement
-      // (the tasbih's number, in its dial: a font's box is far taller than its digits; their own place is test 17's)
-      if (!p || !n.textContent?.trim() || p.closest('.sr-only, dialog, .ik-pinned, .sb-n')) continue
+      // (the tasbih's number, in its dial, and the words of the qibla's: a font's box is far taller than its digits; their own places are
+      // tests 17's and 37's, by the ink)
+      if (!p || !n.textContent?.trim() || p.closest('.sr-only, dialog, .ik-pinned, .sb-n, .qdi')) continue
       const cs = getComputedStyle(p)
       if (cs.visibility === 'hidden' || !p.checkVisibility()) continue
       // (heard, not seen: a part of the page that says the page's name again)
@@ -418,7 +476,7 @@ const narrow = (page: Page, safe: number) =>
         if (r.width < 2 || r.top > fold - 2) continue
         if (!moves && (r.left < -0.5 || r.right > innerWidth + 0.5)) out.push(`past the edge: «${s}»`)
         if (r.top < safe - 1 && r.bottom > 0 && p.closest('.ik-head')) out.push(`under the clock: «${s}»`)
-        boxes.push({ p, r, s })
+        boxes.push({ n, p, r, s })
       }
       // (a weekday's cell holds its short name unseen too, for the calendar's own measure: only the name shown is judged)
       const wide = p.querySelector(':scope > .cp-wd-measure') ? range.getBoundingClientRect().width : p.scrollWidth
@@ -430,6 +488,8 @@ const narrow = (page: Page, safe: number) =>
       for (let j = i + 1; j < boxes.length; j++) {
         const [a, b] = [boxes[i], boxes[j]]
         if (b.r.top > a.r.bottom || a.r.top > b.r.bottom) continue
+        // (the last line of a folded text, which the engine gives twice: as it was, and with its «…»)
+        if (a.n === b.n && a.r.top === b.r.top) continue
         const w = Math.min(a.r.right, b.r.right) - Math.max(a.r.left, b.r.left)
         const h = Math.min(a.r.bottom, b.r.bottom) - Math.max(a.r.top, b.r.top)
         // the head stands over the scroller, whose words are out of sight there
@@ -740,13 +800,41 @@ test('11. «المواقف» from the reading mode, then back: the same list at 
   await expect(page.getByTestId('focus-of')).toHaveText(was)
 })
 
-test('12. the head’s words 8 and more from the vines, by the ink: with no city yet, and with a long one', async ({ page }) => {
+test('12. the head’s words 8 and more from the vines, by the ink: with no city yet, and with a long one; the openings of «عن التطبيق» and «المصادر», in even lines, 22 over the divider, at a large text too', async ({ page }) => {
   const bad: string[] = []
+  const OPENS = ['about', 'sources'].map((k) => SCREENS.find((x) => x.key === k)!)
   for (const lang of ['ar', 'en', 'de', 'ur', 'bn'])
-    for (const place of [false, true]) {
-      await open(page, SCREENS[0], { style: 'ink', lang, place })
-      if (place) await page.locator('.ti-city').evaluate((e) => (e.textContent = 'المدينة المنورة'))
+    for (const [x, o] of [
+      [SCREENS[0], { place: false }],
+      [SCREENS[0], { place: true }],
+      ...OPENS.flatMap((x) => [[x, {}], [x, { w: 320, h: 568, safe: 20, bottom: 0, text: 1.5 }]] as const),
+    ] as [Screen, { place?: boolean; w?: number; h?: number; safe?: number; bottom?: number; text?: number }][]) {
+      const what = x === SCREENS[0] ? (o.place ? 'a long name' : 'no city') : `${x.key}${o.text ? ' ×1.5' : ''}`
+      await open(page, x, { style: 'ink', lang, ...o })
+      if (o.place) await page.locator('.ti-city').evaluate((e) => (e.textContent = 'المدينة المنورة'))
+      if (x !== SCREENS[0]) {
+        const r = await page.evaluate(async () => {
+          const { inkBox } = (await import('/src/v2/ink-centre.ts' as string)) as typeof import('../src/v2/ink-centre')
+          const box = document.querySelector('.ik-opening')!
+          const words = box.lastElementChild!
+          // the words of each line, by the place of each word
+          const lines = new Map<number, number>()
+          const walk = document.createTreeWalker(words, NodeFilter.SHOW_TEXT)
+          for (let n = walk.nextNode(); n; n = walk.nextNode())
+            for (const m of n.textContent!.matchAll(/\S+/g)) {
+              const range = document.createRange()
+              range.setStart(n, m.index)
+              range.setEnd(n, m.index + m[0].length)
+              const at = Math.round(range.getBoundingClientRect().top / 8)
+              lines.set(at, (lines.get(at) ?? 0) + 1)
+            }
+          return { gap: document.querySelector('.ik-headpiece + .ik-divider')!.getBoundingClientRect().top - inkBox(words as HTMLElement)!.bottom, last: [...lines.entries()].sort((a, b) => a[0] - b[0]).at(-1)![1], lines: lines.size }
+        })
+        if (!o.text && Math.abs(r.gap - 23) > 4) bad.push(`${lang} ${what}: ${r.gap.toFixed(1)} over the divider`)
+        if (r.lines > 1 && r.last < 2) bad.push(`${lang} ${what}: its last line is one word`)
+      }
       const clip = (await page.locator('.ik-headpiece').boundingBox())!
+      clip.height = Math.min(clip.height, (o.h ?? 844) - clip.y)
       // the art alone, the words alone, and neither: what differs from the last is each one's ink
       const shot = async (css: string) => {
         const tag = await page.addStyleTag({ content: `.ink-light { display: none !important } ${css}` })
@@ -795,7 +883,7 @@ test('12. the head’s words 8 and more from the vines, by the ink: with no city
         },
         [await shot(NO_WORDS), await shot(NO_ART), await shot(`${NO_WORDS} ${NO_ART}`)],
       )
-      if (near < 8) bad.push(`${lang} ${place ? 'a long name' : 'no city'}: ${near.toFixed(1)}`)
+      if (near < 8) bad.push(`${lang} ${what}: ${near.toFixed(1)}`)
     }
   expect(bad).toEqual([])
 })
@@ -896,7 +984,41 @@ const setCount = async (page: Page, n: number, limit: number) => {
   await page.waitForTimeout(250)
 }
 const TASBIH = SCREENS.find((x) => x.key === 'tasbih')!
-test('17. the tasbih’s number: in the middle of its dial by its letters, inside the inner circle and clear of «من ٣٣», at every length', async ({ page }) => {
+/** The box of what `hide` draws, read off the screen: the element shot with it and without it; in points of the page, from the element's corner. */
+async function painted(page: Page, el: Locator, hide: string): Promise<{ l: number; r: number; t: number; b: number; w: number; h: number }> {
+  const a = await el.screenshot({ animations: 'disabled' })
+  const tag = await page.addStyleTag({ content: `${hide} { visibility: hidden }` })
+  const b = await el.screenshot({ animations: 'disabled' })
+  await tag.evaluate((e) => e.remove())
+  return page.evaluate(
+    async (two) => {
+      const [x, y] = await Promise.all(
+        two.map(async (src) => {
+          const im = new Image()
+          im.src = `data:image/png;base64,${src}`
+          await im.decode()
+          const c = Object.assign(document.createElement('canvas'), { width: im.width, height: im.height })
+          const g = c.getContext('2d', { willReadFrequently: true })!
+          g.drawImage(im, 0, 0)
+          return g.getImageData(0, 0, c.width, c.height)
+        }),
+      )
+      const k = devicePixelRatio
+      const box = { l: 1e9, r: -1, t: 1e9, b: -1 }
+      for (let i = 0; i < x.data.length; i += 4)
+        if (Math.abs(x.data[i] - y.data[i]) + Math.abs(x.data[i + 1] - y.data[i + 1]) + Math.abs(x.data[i + 2] - y.data[i + 2]) > 200) {
+          const [px, py] = [(i / 4) % x.width, Math.floor(i / 4 / x.width)]
+          box.l = Math.min(box.l, px / k)
+          box.r = Math.max(box.r, (px + 1) / k)
+          box.t = Math.min(box.t, py / k)
+          box.b = Math.max(box.b, (py + 1) / k)
+        }
+      return { ...box, w: box.r - box.l, h: box.b - box.t }
+    },
+    [a.toString('base64'), b.toString('base64')],
+  )
+}
+test('17. the tasbih’s number: in the middle of its dial by its letters, inside the inner circle and clear of «من ٣٣», at every length; the lone «٠» a number and no button; «بعد الصلاة» whole over the bar', async ({ page }) => {
   test.skip(!!ONLY.length && !ONLY.includes('tasbih'), 'not the tasbih')
   const bad: string[] = []
   for (const lang of ['ar', 'en'])
@@ -904,46 +1026,32 @@ test('17. the tasbih’s number: in the middle of its dial by its letters, insid
       await open(page, TASBIH, { style: 'ink', lang, w, h, safe })
       for (const [n, limit] of [[0, 33], [7, 33], [33, 33], [100, 100], [1234, 0], [12345, 0]] as const) {
         await setCount(page, n, limit)
-        // the letters' own box, read off the screen: the dial shot with the number and without it
-        const dial = page.locator('.sb-dial')
-        const [a, b] = [await dial.screenshot({ animations: 'disabled' }), (await page.addStyleTag({ content: '.sb-n { visibility: hidden }' }), await dial.screenshot({ animations: 'disabled' }))]
-        await page.evaluate(() => [...document.head.querySelectorAll('style')].at(-1)!.remove())
-        const r = await page.evaluate(
-          async (two) => {
-            const [x, y] = await Promise.all(
-              two.map(async (src) => {
-                const im = new Image()
-                im.src = `data:image/png;base64,${src}`
-                await im.decode()
-                const c = Object.assign(document.createElement('canvas'), { width: im.width, height: im.height })
-                const g = c.getContext('2d', { willReadFrequently: true })!
-                g.drawImage(im, 0, 0)
-                return g.getImageData(0, 0, c.width, c.height)
-              }),
-            )
-            const k = devicePixelRatio
-            const box = { l: 1e9, r: -1, t: 1e9, b: -1 }
-            for (let i = 0; i < x.data.length; i += 4)
-              if (Math.abs(x.data[i] - y.data[i]) + Math.abs(x.data[i + 1] - y.data[i + 1]) + Math.abs(x.data[i + 2] - y.data[i + 2]) > 200) {
-                const [px, py] = [(i / 4) % x.width, Math.floor(i / 4 / x.width)]
-                box.l = Math.min(box.l, px)
-                box.r = Math.max(box.r, px + 1)
-                box.t = Math.min(box.t, py)
-                box.b = Math.max(box.b, py + 1)
-              }
-            const [mx, my] = [x.width / 2, x.height / 2]
-            const inner = (document.querySelectorAll('.sb-line')[1].getBoundingClientRect().width / 2) * k
-            const of = document.querySelector('.sb-of')
-            const d = document.querySelector('.sb-dial')!.getBoundingClientRect()
-            const o = of && ((of.getBoundingClientRect().top + 4 - d.top) * k - box.b) / k
-            return { x: ((box.l + box.r) / 2 - mx) / k, y: ((box.t + box.b) / 2 - my) / k, far: Math.max(...[box.l, box.r].flatMap((a) => [box.t, box.b].map((b) => Math.hypot(a - mx, b - my)))) / inner, gap: o ?? 99 }
-          },
-          [a.toString('base64'), b.toString('base64')],
-        )
+        // the letters' own box, read off the screen
+        const box = await painted(page, page.locator('.sb-dial'), '.sb-n')
+        const r = await page.evaluate((box) => {
+          const d = document.querySelector('.sb-dial')!.getBoundingClientRect()
+          const [mx, my] = [d.width / 2, d.height / 2]
+          const inner = document.querySelectorAll('.sb-line')[1].getBoundingClientRect().width / 2
+          const of = document.querySelector('.sb-of')
+          const o = of && of.getBoundingClientRect().top + 4 - d.top - box.b
+          return { w: box.w, h: box.h, x: (box.l + box.r) / 2 - mx, y: (box.t + box.b) / 2 - my, far: Math.max(...[box.l, box.r].flatMap((a) => [box.t, box.b].map((b) => Math.hypot(a - mx, b - my)))) / inner, gap: o ?? 99 }
+        }, box)
         const at = `${lang} ${w} ${n}`
         if (Math.abs(r.x) > 1.5 || Math.abs(r.y) > 1.5) bad.push(`${at}: ${r.x.toFixed(1)}, ${r.y.toFixed(1)} from the middle`)
         if (r.far > 1) bad.push(`${at}: past the inner circle, ${r.far.toFixed(2)}`)
         if (r.gap < 1) bad.push(`${at}: ${r.gap.toFixed(1)} from the words under it`)
+        // «٠» alone, on the board's size: 14 to 16 points of ink (31 read as a button that stops: the council's third round, 9)
+        if (lang === 'ar' && w === 390 && n === 0 && (Math.max(r.w, r.h) > 16.5 || Math.min(r.w, r.h) < 13.5)) bad.push(`${at}: ${r.w} × ${r.h}`)
+      }
+      // 10: 12 from the line to «ابدأ» and 12 to its circles, and the four with their names over the floating bar
+      if (w === 390) {
+        await setCount(page, 0, 33)
+        const row = await page.evaluate(() => {
+          const at = (q: string) => document.querySelector(q)!.getBoundingClientRect()
+          const last = Math.max(...[...document.querySelectorAll('.is-mini .sb-sw')].map((e) => e.getBoundingClientRect().bottom))
+          return { over: at('.sb-after-row .ik-btn').top - at('.sb-after').top, under: at('.is-mini .sb-sc').top - at('.sb-after-row .ik-btn').bottom, clear: at('.v2-nav').top - last }
+        })
+        if (row.over < 12 || row.under < 12 || (lang === 'ar' && row.clear < 8)) bad.push(`${lang}: «بعد الصلاة» ${JSON.stringify(row)}`)
       }
     }
   expect(bad).toEqual([])
@@ -1206,8 +1314,10 @@ test('26. item 12: in Arabic a source’s and a hadith’s number in Arabic digi
         const walk = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT)
         for (let n = walk.nextNode(); n; n = walk.nextNode()) {
           const e = n.parentElement
-          // (the encyclopedia's explanation is its own text whole: an ayah's number that it writes inside it stays as written)
-          if (!e || e.closest('script, style, [lang="en"], [dir="ltr"], textarea, .hd-ex') || !e.checkVisibility()) continue
+          // (the encyclopedia's explanation is its own text whole: an ayah's number that it writes inside it stays as written; so are the
+          // cases of the challenge's package on «تحقّق بنفسك», its note on what is judged by hand, and the stored fatwa, shown letter for
+          // letter: CLAUDE.md §2 and §3.4)
+          if (!e || e.closest('script, style, [lang="en"], [dir="ltr"], textarea, .hd-ex, .dt-fatwa-text, .rm-footnotes, .verify-fields dd[lang="ar"], .verify-result [lang="ar"]') || !e.checkVisibility()) continue
           const text = (n.textContent ?? '').trim()
           // a run with a Latin letter keeps its own digits: «Book 2, Hadith 363», «mp3quran.net», a library's version
           const ours = text.replace(/[A-Za-z0-9@][A-Za-z0-9 .,:/_@()+-]*/g, (m) => (/[A-Za-z]/.test(m) ? '' : m))
@@ -1324,7 +1434,7 @@ test('28. items 14 and 22: a situation’s foot is the dhikr’s own: «١ من 
 
 test('29. item 21: under the plan’s button the day’s two moves alone; its pause and its new start at the end of its days, each undone within five seconds', async ({ page }) => {
   const plan = () => page.evaluate(() => JSON.parse(localStorage.getItem('imuslim.newmuslim.v1')!).plan)
-  const toast = page.locator('.ni-toast')
+  const toast = page.locator('.ik-toast')
   for (const [lang, when] of [['ar', 'day'], ['en', 'night']] as const) {
     await open(page, SCREENS.find((x) => x.key === 'newmuslim')!, { style: 'ink', lang, at: when })
     expect(await page.locator('[data-testid="nm-plan"] .ni-links > *').evaluateAll((es) => es.map((e) => e.getAttribute('data-testid')))).toEqual(['nm-plan-next', 'nm-plan-skip'])
@@ -1469,4 +1579,312 @@ test('33. item 18: an ayah of a step in the Complex’s Hafs font, as the answer
       expect(x.size, 'the ayah is the largest text').toBeGreaterThan(hadith[1])
     }
   }
+})
+
+// ── The seventh batch: the Quran's reading ──
+/** The Quran's words as they stand: each with its line and its place across it, its width, its face and its size; and of each block its
+ *  width and how its lines are set. The ayah's marker is left out: it is ornament, drawn in each look's own way in the same box. */
+const quranLines = (page: Page) =>
+  page.evaluate(() => {
+    const root = document.querySelector('dialog[open]') ?? document
+    const all = [...root.querySelectorAll('.mushaf-text, .ayah-line, .basmala, .ayah-own, .sacred-reader, .is-reading .ayah')].filter((e) => e.getClientRects().length)
+    return all
+      .filter((e) => !all.some((o) => o !== e && o.contains(e)))
+      .map((el) => {
+        const c = getComputedStyle(el)
+        const words: (string | number)[][] = []
+        let top: number | null = null
+        const walk = document.createTreeWalker(el, NodeFilter.SHOW_TEXT)
+        for (let n = walk.nextNode(); n; n = walk.nextNode()) {
+          if (n.parentElement!.closest('.mkp')) continue
+          const s = getComputedStyle(n.parentElement!)
+          for (const m of n.textContent!.matchAll(/\S+/g)) {
+            const range = document.createRange()
+            range.setStart(n, m.index)
+            range.setEnd(n, m.index + m[0].length)
+            const r = range.getBoundingClientRect()
+            if (!r.width) continue
+            top ??= r.top
+            words.push([m[0], Math.round(r.top - top), Math.round(r.left), Math.round(r.width), s.fontSize, s.fontFamily])
+          }
+        }
+        return { set: [c.lineHeight, c.textAlign, c.wordSpacing, c.letterSpacing, Math.round(el.getBoundingClientRect().width)].join(' '), words }
+      })
+  })
+test('34. the Quran’s words in «حبر»: on the lines, of the face, of the size and in the place that they have in «مزخرف», in the page, by the ayah and in an ayah’s panel', async ({ page }) => {
+  let n = 0
+  for (const x of READER.filter((x) => x.key !== 'options'))
+    for (const [lang, w, text] of [['ar', 390, 1], ['ar', 320, 1.5], ['en', 375, 1], ['ur', 440, 1]] as const) {
+      const at = { lang, w, h: w === 320 ? 568 : 844, text }
+      await open(page, x, { style: 'ornate', ...at })
+      const was = await quranLines(page)
+      await open(page, x, { style: 'ink', ...at })
+      expect(await quranLines(page), `${x.key} ${lang} ${w} ×${text}`).toEqual(was)
+      n += was.flatMap((b) => b.words).length
+    }
+  expect(n, 'the Quran’s words compared').toBeGreaterThan(300)
+})
+test('35. a passage’s own address opens its book at it, in both looks, and where the page of «حبر» comes after the book', async ({ page }) => {
+  await page.route(/\/BookInk[.-]/, async (r) => {
+    await new Promise((f) => setTimeout(f, 1500))
+    await r.continue()
+  })
+  for (const style of ['ornate', 'ink'] as const) {
+    await open(page, { key: 'passage', route: '/book/usul/aqeedah:usul:005', on: '.bki .segment' }, { style })
+    await expect(page.locator('dialog[open]')).toBeVisible()
+    const at = await page.locator('[id="s-aqeedah:usul:005"]').evaluate((e) => {
+      const r = e.getBoundingClientRect()
+      return [r.top, r.bottom, innerHeight / 2]
+    })
+    expect(at[0], `${style}: ${at}`).toBeLessThan(at[2])
+    expect(at[1], `${style}: ${at}`).toBeGreaterThan(at[2])
+  }
+})
+test('36. the frame round the reading: under the bar and over the recitation’s pill, the ayat between its sides, and no ink of theirs on its line at any place of the page, with the two bars and without', async ({ page }) => {
+  let away = 0
+  for (const [key, lang, w, h, text] of [['ayat', 'ar', 375, 667, 1], ['ayat', 'en', 390, 844, 1], ['reading', 'ar', 320, 568, 1.5]] as const) {
+    const at = `${key} ${lang} ${w} ×${text}`
+    await open(page, READER.find((x) => x.key === key)!, { style: 'ink', lang, w, h, text })
+    const frame = page.getByTestId('reading-frame')
+    await expect(frame).toBeVisible()
+    for (const bars of ['on', 'off'] as const) {
+      if (bars === 'off') {
+        // read down until the bars go
+        await page.locator('#main').evaluate((e) => (e.scrollTop = 40))
+        await page.waitForTimeout(500)
+        await page.mouse.move(w / 2, h / 2)
+        for (let i = 0; i < 8 && (await page.locator('#main').getAttribute('data-bars')) === 'on'; i++) {
+          await page.mouse.wheel(0, 60)
+          await page.waitForTimeout(120)
+        }
+      }
+      if ((await page.locator('#main').getAttribute('data-bars')) !== bars) continue // (a sura that fits the screen keeps its bars)
+      if (bars === 'off') away++
+      await page.waitForTimeout(400)
+      const f = (await frame.boundingBox())!
+      const col = (await page.locator('#main').boundingBox())!
+      expect(Math.round(f.x - col.x), at).toBe(8)
+      expect(Math.round(col.width - f.width), at).toBe(16)
+      if (bars === 'on') {
+        const [bar, pill] = [(await page.locator('.rdr-top').boundingBox())!, (await page.locator('.rdr-pill').boundingBox())!]
+        expect(f.y - bar.y - bar.height, at).toBeCloseTo(26, 0)
+        expect(pill.y - f.y - f.height, at).toBeCloseTo(10, 0)
+      }
+      // the words keep the margins they have always had: clear of the sides
+      const words = await page.evaluate(() => {
+        const r = [...document.querySelectorAll('.mushaf-text, .ayah-line, .ayah-own, .basmala')].filter((e) => e.getClientRects().length).map((e) => e.getBoundingClientRect())
+        return [Math.min(...r.map((b) => b.left)), Math.max(...r.map((b) => b.right))]
+      })
+      expect(words[0] - f.x, at).toBeGreaterThanOrEqual(8)
+      expect(f.x + f.width - words[1], at).toBeGreaterThanOrEqual(8)
+      // the strips of its two lines, with the ayat passing and with none: the same to the pixel
+      const strips = async () => [await page.screenshot({ clip: { x: 0, y: f.y - (bars === 'on' ? 26 : 3), width: w, height: bars === 'on' ? 43 : 6 } }), await page.screenshot({ clip: { x: 0, y: f.y + f.height - 4, width: w, height: 7 } })]
+      const hide = await page.addStyleTag({ content: '#main > * { visibility: hidden !important }' })
+      const bare = await strips()
+      await hide.evaluate((e) => (e as HTMLElement).remove())
+      const top = await page.locator('#main').evaluate((e) => e.scrollTop)
+      for (const by of [0, 9, 17, 26, 38, 51]) {
+        await page.locator('#main').evaluate((e, y) => (e.scrollTop = y), top + by)
+        await page.waitForTimeout(60)
+        if ((await page.locator('#main').getAttribute('data-bars')) !== bars) break
+        const seen = await strips()
+        expect(seen[0].equals(bare[0]), `${at}, bars ${bars}, ${by} down: its upper line`).toBe(true)
+        expect(seen[1].equals(bare[1]), `${at}, bars ${bars}, ${by} down: its lower line`).toBe(true)
+      }
+    }
+  }
+  expect(away, 'read with the bars gone').toBeGreaterThan(1)
+  // «مزخرف» has none of it
+  await open(page, READER.find((x) => x.key === 'ayat')!, { style: 'ornate' })
+  await expect(page.getByTestId('reading-frame')).toHaveCount(0)
+})
+test('37. the qibla’s dial: the words of its heart in the middle by their ink, each side’s letter upright in the middle of the ring and 10 clear of the degrees; nothing past it, small or large', async ({ page }) => {
+  test.skip(!!ONLY.length && !ONLY.includes('qibla'), 'not the qibla')
+  const bad: string[] = []
+  const x = SCREENS.find((s) => s.key === 'qibla')!
+  for (const lang of ['ar', 'en', 'ur'])
+    for (const [w, h, safe] of [[390, 844, 47], [320, 568, 20]] as const) {
+      await open(page, x, { style: 'ink', lang, w, h, safe })
+      const dial = page.getByTestId('qp-dial-v4')
+      const { k, sides } = await dial.evaluate((e) => ({ k: e.getBoundingClientRect().width / 336, sides: [...e.querySelectorAll<SVGTextElement>(':scope > g > text')].filter((t) => !t.closest('[data-testid]')?.matches('g')).length }))
+      expect(sides, `${lang} ${w}: the four sides`).toBe(4)
+      const heart = await painted(page, dial, '.qdi [data-testid="qd-centre"] text')
+      const [cx, cy] = [(heart.l + heart.r) / 2 / k - 168, (heart.t + heart.b) / 2 / k - 181]
+      if (Math.abs(cx) > 2 || Math.abs(cy) > 1.2) bad.push(`${lang} ${w}: its heart ${cx.toFixed(1)}, ${cy.toFixed(1)}`)
+      for (const [i, [px, py]] of ([[0, -146], [146, 0], [0, 146], [-146, 0]] as const).entries()) {
+        await dial.evaluate((e, i) => [...e.querySelectorAll<SVGTextElement>(':scope > g > text')].filter((t) => !t.closest('[data-testid]')?.matches('g')).forEach((t, j) => t.classList.toggle('one', i === j)), i)
+        const b = await painted(page, dial, '.qdi .one')
+        const [lx, ly] = [(b.l + b.r) / 2 / k - 168, (b.t + b.b) / 2 / k - 181]
+        if (Math.abs(lx - px) > 1.2 || Math.abs(ly - py) > 1.2) bad.push(`${lang} ${w}: side ${i} at ${lx.toFixed(1)}, ${ly.toFixed(1)}`)
+        // its ink's nearest point to the middle, and the ticks' outer end at 128; its farthest, and the ring's lapis to 158
+        const far = [b.l, b.r].flatMap((l) => [b.t, b.b].map((t) => Math.hypot(l / k - 168, t / k - 181)))
+        const near = Math.hypot(Math.max(0, b.l / k - 168, 168 - b.r / k), Math.max(0, b.t / k - 181, 181 - b.b / k))
+        if (near < 136 || Math.max(...far) > 157) bad.push(`${lang} ${w}: side ${i} from ${near.toFixed(1)} to ${Math.max(...far).toFixed(1)}`)
+      }
+    }
+  expect(bad).toEqual([])
+})
+test('38. from a reply, of any kind, the way back is the first thing in the head and goes to the start of «اسأل», as the pen does; at the start there is none', async ({ page }) => {
+  test.skip(!!ONLY.length && !ONLY.includes('answer'), 'not the answer')
+  for (const [key, lang] of [['answer', 'ar'], ['referral', 'en'], ['abstain', 'ur']] as const) {
+    await open(page, SCREENS.find((x) => x.key === key)!, { style: 'ink', lang })
+    const [back, tongue, title] = await Promise.all(['aq-back', 'aq-lang', 'ik-head'].map(async (id) => (await page.getByTestId(id).boundingBox())!))
+    expect(Math.min(back.width, back.height), key).toBeGreaterThanOrEqual(44)
+    if (lang === 'en') expect(back.x + back.width, key).toBeLessThanOrEqual(tongue.x + 1)
+    else expect(tongue.x + tongue.width, key).toBeLessThanOrEqual(back.x + 1)
+    // «اسأل» still in the middle of the screen
+    const h = (await page.locator('.ik-head .ik-title').boundingBox())!
+    expect(Math.abs(h.x + h.width / 2 - (title.x + title.width / 2)), key).toBeLessThan(1)
+    await page.getByTestId('aq-back').click()
+    await expect(page.getByTestId('aq-start')).toBeVisible()
+    await expect(page.getByTestId('aq-back')).toHaveCount(0)
+  }
+})
+test('39. the day’s portion opens the reading at its ayah: the page of the sura, the ayah in sight, and no ayah’s panel over it (25 December 2026), from the plan and from the khatma, in both looks', async ({ page }) => {
+  test.skip(!!ONLY.length && !ONLY.includes('planday') && !ONLY.includes('ward'), 'neither the plan nor the khatma')
+  // two suras of the right number of ayat, their words one word of ours: no ayah is written here
+  const AYAT: Record<string, number> = { 4: 176, 78: 40 }
+  const sura = (n: string) => ({ n: Number(n), name: 'سورة', basmala: null, ayat: Array.from({ length: AYAT[n] }, (_, i) => ({ aya: i + 1, id: `quran:${n}:${i + 1}`, text: Array(9).fill('كلمة').join(' '), page: 1 })) })
+  const at = { planday: [78, 21], ward: [4, 24] } as const
+  for (const [key, name] of [['planday', 'افتح ورد اليوم'], ['ward', 'ابدأ ورد اليوم']] as const) {
+    if (ONLY.length && !ONLY.includes(key)) continue
+    for (const style of ['ink', 'ornate'] as const) {
+      const x = SCREENS.find((s) => s.key === key)!
+      await open(page, x, { style })
+      await page.route(/\/api\/sura\/(4|78)(\?|$)/, (r) => r.fulfill({ json: sura(new URL(r.request().url()).pathname.split('/').pop()!) }))
+      await page.getByRole('button', { name }).click()
+      const [s, a] = at[key]
+      const said = `${key} ${style}`
+      await expect(page, said).toHaveURL(new RegExp(`/quran/${s}(\\?|$)`))
+      const line = page.locator(`#a-${a}`)
+      await expect(line, said).toBeVisible()
+      const bar = await page.locator('.rdr-top').evaluate((e) => e.getBoundingClientRect().bottom)
+      await expect.poll(() => line.evaluate((e) => e.getClientRects()[0].top), said).toBeLessThan(bar + 120)
+      expect(await line.evaluate((e) => e.getClientRects()[0].top), said).toBeGreaterThan(bar)
+      await expect(page.locator('dialog[open]'), said).toHaveCount(0)
+    }
+  }
+})
+test('40. a bookmark taken off and a count begun again are put back by «تراجع» for five seconds, clear of what stands at the foot; the next press of the count takes it away', async ({ page }) => {
+  const toast = page.locator('.ik-toast')
+  const undo = toast.getByTestId('look-toast-undo')
+  const whole = async (at: string, over: string) => {
+    const [t, u, f] = [(await toast.boundingBox())!, (await undo.boundingBox())!, (await page.locator(over).first().boundingBox())!]
+    expect(Math.min(u.width, u.height), `${at}: 44 to the finger`).toBeGreaterThanOrEqual(44)
+    expect(t.x >= 0 && t.x + t.width <= 390, `${at}: whole on the screen`).toBe(true)
+    expect(t.y + t.height, `${at}: 8 over what stands at the foot`).toBeLessThanOrEqual(f.y - 8)
+  }
+  if (!ONLY.length || ONLY.includes('saved')) {
+    await open(page, SCREENS.find((x) => x.key === 'saved')!, { style: 'ink' })
+    const kept = () => page.evaluate(() => (JSON.parse(localStorage.getItem('muslim.reading.v1')!) as { bookmarks: unknown[] }).bookmarks)
+    const was = await kept()
+    expect(was).toHaveLength(2)
+    await page.locator('.svi-x').first().click()
+    await expect(page.locator('.svi-x')).toHaveCount(1)
+    await expect(toast.locator('.look-toast-text')).toHaveText('حُذفت العلامة')
+    await whole('saved', '.v2-nav')
+    await undo.click()
+    await expect(page.locator('.svi-x')).toHaveCount(2)
+    expect(await kept()).toEqual(was)
+    await expect(toast).toHaveCount(0)
+    // and it goes by itself, the change kept
+    await page.locator('.svi-x').last().click()
+    await page.waitForTimeout(3500)
+    await expect(toast).toBeVisible()
+    await page.waitForTimeout(2500)
+    await expect(toast).toHaveCount(0)
+    expect(await kept()).toEqual(was.slice(0, 1))
+  }
+  if (!ONLY.length || ONLY.includes('tasbih')) {
+    await open(page, SCREENS.find((x) => x.key === 'tasbih')!, { style: 'ink' })
+    const count = () => page.evaluate(() => (JSON.parse(localStorage.getItem('muslim.tasbih.v1')!) as { n: number }).n)
+    for (const [where, ring, reset, foot] of [['the page', '.sb .sb-dial', 'tasbih-reset', '.v2-nav'], ['the focus', '.sb-focus .sb-dial', 'focus-reset', '.sb-fbar']] as const) {
+      if (where === 'the focus') await page.getByTestId('tasbih-focus-open').click()
+      const dial = page.locator(ring).last()
+      const from = await count()
+      for (let i = 0; i < 3; i++) await dial.click()
+      expect(await count(), where).toBe(from + 3)
+      await page.getByTestId(reset).click()
+      expect(await count(), where).toBe(0)
+      await expect(toast.locator('.look-toast-text')).toHaveText('صُفّر العدّ')
+      await whole(where, foot)
+      await undo.click()
+      expect(await count(), `${where}, undone`).toBe(from + 3)
+      await page.getByTestId(reset).click()
+      await expect(toast).toBeVisible()
+      await dial.click()
+      await expect(toast, `${where}: the new count begun`).toHaveCount(0)
+      expect(await count(), where).toBe(1)
+      // nothing counted: nothing to put back
+      await page.getByTestId(reset).click()
+      await undo.click()
+      await page.getByTestId(reset).click()
+      await expect(toast).toBeVisible()
+      await page.waitForTimeout(5400)
+      await page.getByTestId(reset).click()
+      await expect(toast, `${where}: at zero already`).toHaveCount(0)
+    }
+  }
+})
+test('41. by night a sheet opened from a page of «مزخرف» is read as by day: its paper is the day’s, and so is its ink', async ({ page }) => {
+  // (a page's own night ink reached the sheets drawn inside it: cream on ivory, 1.1 to 1.7:1, 25 December 2026)
+  const rows = [
+    ['times', '[data-testid="tp-forbidden-open"]'],
+    ['times', '[data-testid="times-explain-open"]'],
+    ['goals', '[data-testid="goal-add"]'],
+    ['mosques', '[data-testid="mp-leave-options"]'],
+    ['ramadan', '[data-testid="khatma-open"]'],
+    ['name', '[data-testid="name-book"]'],
+    ['dhikr', '[data-testid="focus-more"] >> dialog.fx-sheet .dhikr-more >> dialog.fx-sheet .tool-source'],
+  ] as const
+  for (const [key, presses] of rows.filter(([key]) => !ONLY.length || ONLY.includes(key))) {
+    await open(page, SCREENS.find((x) => x.key === key)!, { style: 'ornate', at: 'night' })
+    for (const sel of presses.split(' >> ')) await page.locator(sel).first().click()
+    await expect(page.locator('dialog.sheet[open]')).toBeVisible()
+    await page.waitForTimeout(400)
+    const said = await contrasts(page, 'dialog.sheet[open]')
+    expect(said.length, `${key} ${presses}: its words`).toBeGreaterThan(3)
+    // (a button that cannot be pressed yet is exempt, WCAG 1.4.3: «أضف» with no name written)
+    expect(said.filter((t) => t.ratio < 4.5 && !t.off).map((t) => `${t.text} ${t.ratio.toFixed(2)}`), `${key} ${presses}`).toEqual([])
+  }
+})
+test('42. from the touch of a button to the next one’s 8 and more, where they stood nearer (25 December 2026), at four widths', async ({ page }) => {
+  // (the rows of a list, with a hairline between them, touch by design: the reciters’, the riwayat’s)
+  const rows = [
+    ['name', '.nd-nav a, a.nd-all'],
+    ['reciters', '.rci-row:nth-of-type(-n + 4) > button'],
+    ['situation', '.mq-stage'],
+    ['dhikr', '.af-acts button'],
+    ['wudu', '.li-bare .src a, .li-bare summary'],
+    ['mosques', '.mo-row .mo-star, .mo-row .mo-go'],
+  ] as const
+  const bad: string[] = []
+  for (const [key, of] of rows.filter(([key]) => !ONLY.length || ONLY.includes(key)))
+    for (const lang of ['ar', 'en']) {
+      await open(page, SCREENS.find((x) => x.key === key)!, { style: 'ink', lang })
+      for (const w of [320, 360, 390, 440]) {
+        await page.setViewportSize({ width: w, height: 844 })
+        await page.waitForTimeout(300)
+        const near = await page.evaluate((of) => {
+          const all = [...document.querySelectorAll(of)].filter((e) => e.checkVisibility()).map((e) => {
+            const [r, own, s] = [e.getBoundingClientRect(), getComputedStyle(e), getComputedStyle(e, '::after')]
+            // what a pseudo-element adds round it is its touch too
+            const more = s.content !== 'none' && s.position === 'absolute' && s.pointerEvents !== 'none' && own.position !== 'static'
+            const [x, y] = more ? [parseFloat(s.left), parseFloat(s.top)] : [0, 0]
+            return { e, l: Math.min(r.left, r.left + x), t: Math.min(r.top, r.top + y), r: Math.max(r.right, r.left + x + (more ? parseFloat(s.width) : 0)), b: Math.max(r.bottom, r.top + y + (more ? parseFloat(s.height) : 0)) }
+          })
+          const out: string[] = []
+          for (const [i, a] of all.entries())
+            for (const b of all.slice(i + 1)) {
+              if (a.e.className === b.e.className && a.e.matches('.rci-pick')) continue
+              const [dx, dy] = [Math.max(a.l - b.r, b.l - a.r), Math.max(a.t - b.b, b.t - a.b)]
+              if (Math.max(dx, dy) < 7.95) out.push(`${a.e.className || a.e.tagName} | ${b.e.className || b.e.tagName}: ${Math.max(dx, dy).toFixed(1)}`)
+            }
+          return { n: all.length, out }
+        }, of)
+        expect(near.n, `${key} ${lang}`).toBeGreaterThan(1)
+        bad.push(...near.out.map((x) => `${key} ${lang} ${w} ${x}`))
+      }
+    }
+  expect(bad).toEqual([])
 })

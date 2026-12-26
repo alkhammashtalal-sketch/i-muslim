@@ -3895,7 +3895,8 @@
   "licence": "Rubutun lasisi",
   "searchStyle": "salo, jigo, zane, kama",
   "searchAppearance": "kamanni, duhu, haske, dare, rana",
-  "tapDone": "Taɓa “{done}” bayan ka faɗe shi."
+  "tapDone": "Taɓa “{done}” bayan ka faɗe shi.",
+  "countReset": "An mayar da ƙirgen sifili"
  },
  "web/src/v2/occasions-art/strings.ts#OCC_ART": {
   "look": "Adon lokuta na musamman",

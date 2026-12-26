@@ -95,6 +95,44 @@ const PATHS: Record<string, ReactNode> = {
   ),
   wind: <path d="M3 9h11a2.5 2.5 0 1 0-2.5-2.5M3 13h15a2.5 2.5 0 1 1-2.5 2.5M3 17h7" />,
   crescent: <path d="M15.5 4.5A8 8 0 1 0 19.5 16 6.5 6.5 0 0 1 15.5 4.5z" />,
+  // a flame, its tongue inside («الغضب»: a face before it, CLAUDE.md §8, 25 December 2026)
+  flame: (
+    <>
+      <path d="M12.4 4.25c.5 3.4 5.1 5.2 5.1 10a5.5 5.5 0 0 1-11 0c0-2.2 1-3.8 2.3-5.1.2 1.5.8 2.4 1.8 2.9-.3-3 .3-5.6 1.8-7.8z" />
+      <path d="M12 19.75a2.5 2.5 0 0 1-2.5-2.5c0-1.5 1.2-2.3 2.5-3.7 1.3 1.4 2.5 2.2 2.5 3.7a2.5 2.5 0 0 1-2.5 2.5z" />
+    </>
+  ),
+  // a box of tissues, one drawn out («العطاس»: a person before it)
+  tissue: (
+    <>
+      <path d="M4.5 13h15v5.2a1.3 1.3 0 0 1-1.3 1.3H5.8a1.3 1.3 0 0 1-1.3-1.3z" />
+      <path d="M8.3 13 6.7 5.6c1.7.5 2.9.2 4-1 1.1 1.4 2.3 1.7 3.8.8.8 1 1.7 1.4 2.9 1.2L15.7 13" />
+      <path d="M11.2 8.3 11.7 13" />
+    </>
+  ),
+  // two words said, one after the other («كفارة المجلس»: people before it)
+  bubbles: (
+    <>
+      <path d="M9.5 14.3H7l-2.6 2.2V6.3a1.8 1.8 0 0 1 1.8-1.8h7.6a1.8 1.8 0 0 1 1.8 1.8v1.7" />
+      <path d="M11.3 10.5h6.5a1.8 1.8 0 0 1 1.8 1.8v7.2L17 17.3h-5.7a1.8 1.8 0 0 1-1.8-1.8v-3.2a1.8 1.8 0 0 1 1.8-1.8z" />
+    </>
+  ),
+  // a glass of water and a date («الإفطار»: the fast's own lantern before it)
+  iftar: (
+    <>
+      <path d="M4.6 4.75h8.5l-.9 13.2a1.4 1.4 0 0 1-1.4 1.3H6.9a1.4 1.4 0 0 1-1.4-1.3z" />
+      <path d="M5 10.25c1.3-.8 2.6-.8 3.85 0s2.55.8 3.85 0" />
+      <ellipse cx="17.5" cy="16.05" rx="1.9" ry="3.2" />
+      <path d="M17.5 10.95v1.9" />
+    </>
+  ),
+  // a plaster («الألم»: the hand of «عيادة المريض» before it)
+  plaster: (
+    <>
+      <path d="M5.57 13.06 13.06 5.57A3.8 3.8 0 0 1 18.43 10.94L10.94 18.43A3.8 3.8 0 0 1 5.57 13.06z" />
+      <path d="M9.3 9.3l5.4 5.4M8.2 13.1l2.7 2.7M13.1 8.2l2.7 2.7" />
+    </>
+  ),
   person: (
     <>
       <circle cx="10" cy="7.5" r="3" />

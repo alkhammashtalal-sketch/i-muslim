@@ -8,7 +8,7 @@
 //     and its explanation where it has them;
 //   2 «شارك كبطاقة»; «شارك», its image, at the head's end;
 //   3 the topics; every saying, whole, each opened in this place.
-import { useMemo, useRef, useState } from 'react'
+import { Fragment, useMemo, useRef, useState } from 'react'
 import { digitsIn } from '../../i18n/digits'
 import { langMeta, useI18n } from '../../i18n'
 import { BookLink } from '../../library/BookLink'
@@ -20,8 +20,9 @@ import { MakeCardsButton } from '../../v2/cards/MakeCardsButton'
 import { quoteNote } from '../../v2/daily/arabic-marks'
 import { num } from '../../v2/daily/format'
 import { openToday } from '../../v2/daily/Screen'
-import { salafAttribution, salafDay, salafExplainPath, salafExplainQuote, salafParts, salafProofUrl, salafSource, type SalafCard } from '../../v2/daily/salaf/salaf-model'
+import { salafDay, salafExplainPath, salafExplainQuote, salafParts, salafProofUrl, salafSaidBy, salafSource, type SalafCard } from '../../v2/daily/salaf/salaf-model'
 import { SALAF_TITLE, SalafShareSheet } from '../../v2/daily/salaf/SalafShare'
+import { adab } from '../../v2/hadith/adab'
 import { salafPageOf, salafTopics, salafUnder } from '../../v2/polish/empty/salaf-premium'
 import { EMPTY_TEXT } from '../../v2/polish/empty/strings-empty'
 import { IcShare } from '../../v2/reading/icons'
@@ -42,7 +43,7 @@ function More({ card }: { card: SalafCard }) {
       <details className="sli-explain" data-testid="salaf-explain-quote">
         <summary>{EXPLAIN}</summary>
         <p>
-          {`قال ${quote.by}: «${quote.text}»`}{' '}
+          {adab(`قال ${quote.by}: «${quote.text}»`)}{' '}
           <a href={quote.url} target="_blank" rel="noopener noreferrer">
             {SHAMELA}
           </a>
@@ -127,16 +128,16 @@ export default function SalafInk() {
                   {salafParts(card).map((p, i) =>
                     p.gloss ? (
                       <span key={i} className="sli-gloss">
-                        {p.text}
+                        {adab(p.text)}
                       </span>
                     ) : (
-                      p.text
+                      <Fragment key={i}>{adab(p.text)}</Fragment>
                     ),
                   )}
                 </p>
               </InkFrame>
             </blockquote>
-            <p className="sli-by">{salafAttribution(card)}</p>
+            <p className="sli-by">{adab(salafSaidBy(card))}</p>
             <p className="sli-src">
               <BookLink id={bookIdOfShamela(card.url)}>{digitsIn(salafSource(card), 'ar')}</BookLink>
               <a href={card.url} target="_blank" rel="noopener noreferrer">
@@ -168,8 +169,8 @@ export default function SalafInk() {
             <button key={c.n} type="button" className="ik-row is-link" onClick={() => open(c.n)} aria-current={card?.n === c.n ? 'true' : undefined} data-testid={`salaf-row-${c.n}`}>
               <span className="ik-row-text" lang="ar" dir="rtl">
                 <span className="sli-row-k">{c.topic}</span>
-                <span className="sli-row-t">{c.text}</span>
-                <span className="ik-row-s">{salafAttribution(c)}</span>
+                <span className="sli-row-t">{adab(c.text)}</span>
+                <span className="ik-row-s">{adab(salafSaidBy(c))}</span>
               </span>
               <InkChevron />
             </button>

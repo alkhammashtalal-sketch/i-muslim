@@ -198,7 +198,8 @@
   min-height: 90px;
   /* 2 px more above: the name's line keeps the room of the letters under the line, so the ink (circle and name) sits
      about a pixel high in the box; measured by e2e/mawaqif-premium-140.spec.ts (CLAUDE.md §8) */
-  padding: 11px 3px 9px;
+  /* (a name clear of the tile's inner line by 4 and more: «إذا خفت قومًا» was 1.6 from it) */
+  padding: 11px 8px 9px;
   border-radius: 14px;
   background: linear-gradient(180deg, #fffcf4, #f6ecd4);
   box-shadow:
@@ -311,7 +312,7 @@
 }
 
 /* ── By night (CLAUDE.md §8): what stands on its own paper keeps the day's ink; the situation's card is a lit page ── */
-.pe[data-light='night'] :is(.mq-card, .mq-stage, .mq-nx, .tool-card, .adhkar-times, .mq-auto) {
+.pe[data-light='night'] :is(.mq-card, .mq-stage, .mq-nx, .tool-card, .mq-auto) {
   --pe-ink: #1d1914;
   --pe-muted: #5f574b;
   --pe-gold-d: #795d24;
@@ -332,6 +333,12 @@
 }
 .pe[data-light='night'] .mq-auto {
   --text: #f3ead6;
+}
+/* «متى تقال» has no paper of its own, a line round it on the night's sky: the night's ink for its words and its links, and its heading in a gold
+ * that is read there (2.4 to 1 in the day's; the council of 25 December 2026, item 22) */
+.pe[data-light='night'] .adhkar-times {
+  --gold-dark: #d9b866;
+  --azure: var(--pe-lapis);
 }
 
 /* ── Motion (relay/w1/topics/motion-premium.md; motion-mawaqif.ts), on G4's tokens (≤ 200 ms, CLAUDE.md §11) ── */

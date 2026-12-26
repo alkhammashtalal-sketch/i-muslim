@@ -34,6 +34,7 @@ import { IP_STRINGS } from './indopak-strings'
 import { IndopakPage } from './IndopakPage'
 import { WORD } from '../word-strings'
 import { usePageTurn } from '../../paging/usePageTurn'
+import { useInkNight } from '../../v2/in-style'
 import './mushaf.css'
 import './spread.css'
 
@@ -58,8 +59,11 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
   const r = useReadingStrings()
   const num = numFmt(lang)
   const prefs = useMushafPrefs()
+  // in «حبر» the first of the papers is the style's own, and its night's by night; one the reader chose stays, and the clock with it
+  // eslint-disable-next-line react-hooks/rules-of-hooks -- the condition is the build's constant, the same on every render
+  const inkNight = import.meta.env.VITE_THEME_INK === 'on' ? useInkNight() : undefined
   // the phone's clock over the paper the reader chose: the page covers the app's own chrome
-  useClockOver(prefs.paper === 'night' ? 'night' : 'paper', OVER.layer)
+  useClockOver(prefs.paper === 'night' || (inkNight && prefs.paper === 'cream') ? 'night' : 'paper', OVER.layer)
   // The Indo-Pak mushaf (add-on 0072-add147 §4): its own 610 pages. The route and «last page» stay in the Madinah
   // numbering (the page of the ayah at the top), so links, bookmarks and the other prints are unchanged.
   const ip = prefs.edition === 'indopak'
@@ -310,7 +314,7 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
 
   // On the body, over the app's own chrome (its column is a stacking context of its own).
   return createPortal(
-    <div ref={root} className={`mr paper-${prefs.paper}${bars ? ' has-bars' : ''}`} data-testid="mushaf-reader" data-edition={ip ? 'indopak' : e.key}>
+    <div ref={root} className={`mr paper-${import.meta.env.VITE_THEME_INK === 'on' && inkNight && prefs.paper === 'cream' ? 'night' : prefs.paper}${bars ? ' has-bars' : ''}`} data-testid="mushaf-reader" data-edition={ip ? 'indopak' : e.key}>
       {/* For screen readers only (add-on 0072-add150 §3): the Quran's words are not read by the machine voice (CLAUDE.md
           §11), so the human recitation's «استمع» is named first; and while the tools are hidden (the page alone, as it
           opens), a way to them that needs no tap on the paper. Nothing changes on the screen (seen only with the
@@ -396,7 +400,7 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
                 head={!bars}
                 suraName={suraName}
                 juzName={juzName}
-                paper={prefs.paper}
+                paper={import.meta.env.VITE_THEME_INK === 'on' && inkNight && prefs.paper === 'cream' ? 'night' : prefs.paper}
                 selected={selected}
                 reciting={reciting}
                 hidden={hiddenOf(page)}
@@ -426,7 +430,7 @@ export function MushafReader({ page: start, focus, onAsk, onReport }: Props) {
               suraName={suraName}
               juzName={juzName}
               tajweed={e.tajweed ? prefs.tajweed : 'off'}
-              paper={prefs.paper}
+              paper={import.meta.env.VITE_THEME_INK === 'on' && inkNight && prefs.paper === 'cream' ? 'night' : prefs.paper}
               selected={selected}
               reciting={reciting}
               hidden={hiddenOf(p)}

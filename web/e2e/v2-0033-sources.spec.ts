@@ -111,7 +111,7 @@ test.describe('the page', () => {
     const qe = SOURCES.find((s) => s.id === 'quranenc')!.langs!.length
     const arNum = (n: number) => new Intl.NumberFormat('ar-u-nu-arab').format(n)
     await expect(page.locator('[data-source=quranenc] .sr-row-sub')).toContainText(`لـ${arNum(qe)} لغة`)
-    await expect(page.locator('[data-source=hadeethenc] .sr-row-meta')).toHaveText('v1.7.0')
+    await expect(page.locator('[data-source=hadeethenc] .sr-row-meta')).toHaveText('الإصدار ١٫٧٫٠')
     await expect(page.locator('[data-source=ksu] .sr-row-meta')).toHaveText('٥ أكتوبر ٢٠٢٦')
     await expect(page.locator('[data-source=adhan] .sr-row-sub')).toContainText('رخصة MIT')
     await expect(page.locator('[data-source=osm] .sr-row-sub')).toContainText('© OpenStreetMap contributors')
@@ -169,7 +169,7 @@ test.describe('the sheets', () => {
     await expect(sheet.locator('.v2-src-name')).toHaveText('موسوعة الأحاديث النبوية المترجمة')
     const label = (l: string) => sheet.locator('.v2-src-row', { has: page.locator('dt', { hasText: new RegExp(`^${l}$`) }) })
     await expect(label(ar.rowTake).locator('dd')).toHaveText('نص الحديث ودرجته ومخرّجه، وشرحه وفوائده، وترجماتها')
-    await expect(label(ar.rowVersion).locator('dd')).toHaveText('v1.7.0')
+    await expect(label(ar.rowVersion).locator('dd')).toHaveText('١٫٧٫٠')
     await expect(label(ar.rowFetched).locator('dd')).toHaveText('١٢ أكتوبر ٢٠٢٦')
     await expect(label(ar.rowTerms).locator('dd')).toContainText('بشروطهم السبعة')
     for (const a of await sheet.locator('a[href^="https://"]').all()) {
@@ -269,17 +269,17 @@ test.describe('«أبلغ عن خطأ»', () => {
     await expect(where).toContainText('Encyclopedia of Translated Prophetic Hadiths')
     // The reader's translation (and its explanation) has the English file's version; the Arabic text has the Arabic one.
     const enVersion = (await where.locator('.sr-ver').textContent())!
-    expect(enVersion).toMatch(/^v\d+\.\d+\.\d+$/)
+    expect(enVersion).toMatch(/^Version \d+\.\d+\.\d+$/)
     await sheet.getByRole('radio', { name: en.typeTranslation }).check()
     await expect(where.locator('.sr-ver')).toHaveText(enVersion)
     await sheet.getByRole('radio', { name: en.typeText }).check()
     const arVersion = (await where.locator('.sr-ver').textContent())!
-    expect(arVersion).toMatch(/^v\d+\.\d+\.\d+$/)
+    expect(arVersion).toMatch(/^Version \d+\.\d+\.\d+$/)
     expect(arVersion).not.toBe(enVersion)
     if (SHOTS) await sheet.screenshot({ path: path.join(SHOTS, 'Report-hadith-en.png'), animations: 'disabled' })
     await sheet.getByRole('button', { name: en.send }).click()
     await expect(sheet.getByRole('status')).toHaveText(en.sent)
-    expect(sent).toEqual([{ kind: 'text', loc: { type: 'hadith', id: '5503', lang: 'en', source: 'hadeethenc', version: arVersion } }])
+    expect(sent).toEqual([{ kind: 'text', loc: { type: 'hadith', id: '5503', lang: 'en', source: 'hadeethenc', version: arVersion.replace('Version ', 'v') } }]) // (sent as the source writes it)
   })
 
   test('from the ayah sheet (fr): a «translation» is QuranEnc\'s with its version; the text stays KSU\'s', async ({ page }) => {
@@ -301,7 +301,7 @@ test.describe('«أبلغ عن خطأ»', () => {
     await sheet.getByRole('radio', { name: SOURCES_UI.fr.typeTranslation }).check()
     await expect(where.locator('[data-source]')).toHaveAttribute('data-source', 'quranenc')
     await expect(where).toContainText(name('quranenc'))
-    await expect(where.locator('.sr-ver')).toHaveText(live.meaning!.version)
+    await expect(where.locator('.sr-ver')).toContainText(live.meaning!.version.replace(/^v/i, ''))
     if (SHOTS) await sheet.screenshot({ path: path.join(SHOTS, 'Report-ayah-fr.png'), animations: 'disabled' })
     await sheet.getByRole('button', { name: SOURCES_UI.fr.send }).click()
     await expect(sheet.getByRole('status')).toHaveText(SOURCES_UI.fr.sent)
@@ -358,7 +358,7 @@ test.describe('«أبلغ عن خطأ»', () => {
     const where = sheet.locator('.sr-where')
     await sheet.getByRole('radio', { name: SOURCES_UI.fr.typeTranslation }).check()
     await expect(where.locator('[data-source]')).toHaveAttribute('data-source', 'quranenc')
-    await expect(where.locator('.sr-ver')).toHaveText(m.version)
+    await expect(where.locator('.sr-ver')).toContainText(m.version.replace(/^v/i, ''))
     await sheet.getByRole('button', { name: SOURCES_UI.fr.send }).click()
     await expect(sheet.getByRole('status')).toHaveText(SOURCES_UI.fr.sent)
     expect(sent).toEqual([{ kind: 'translation', loc: { type: 'ayah', id: '106:3', lang: 'fr', source: 'quranenc', version: m.version } }])

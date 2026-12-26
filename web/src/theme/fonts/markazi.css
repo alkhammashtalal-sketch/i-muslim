@@ -26,3 +26,36 @@
   src: url('@fontsource/markazi-text/files/markazi-text-arabic-600-normal.woff2') format('woff2');
   unicode-range: U+0020, U+00A0, U+0600-06FF, U+0750-077F, U+0870-08FF, U+200C-200E, U+FB50-FDFF, U+FE70-FEFC;
 }
+/* Its digits, each as wide as its ink (the face sets them all on one advance, so «١٢» and «٧٩٠» stood with holes in them): the same
+ * outlines and the same heights, from scripts/glyphs/markazi-digits.py. After the face and under its name, so these code points are read
+ * here first. */
+@font-face {
+  font-family: 'Markazi Text';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src:
+    url('./markazi-digits-400.woff2') format('woff2'),
+    url('./markazi-digits-400.woff') format('woff');
+  unicode-range: U+0660-0669, U+06F0-06F9;
+}
+@font-face {
+  font-family: 'Markazi Text';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src:
+    url('./markazi-digits-500.woff2') format('woff2'),
+    url('./markazi-digits-500.woff') format('woff');
+  unicode-range: U+0660-0669, U+06F0-06F9;
+}
+@font-face {
+  font-family: 'Markazi Text';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src:
+    url('./markazi-digits-600.woff2') format('woff2'),
+    url('./markazi-digits-600.woff') format('woff');
+  unicode-range: U+0660-0669, U+06F0-06F9;
+}

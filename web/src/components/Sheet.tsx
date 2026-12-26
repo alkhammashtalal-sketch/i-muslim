@@ -1,5 +1,6 @@
 import { useEffect, useId, useLayoutEffect, useRef, type ReactNode, type SyntheticEvent } from 'react'
 import { useI18n } from '../i18n'
+import { InSheet } from '../v2/in-style'
 import { IconClose } from './Icons'
 import { Tashjir } from './Ornaments'
 
@@ -102,7 +103,8 @@ export function Sheet({ open, onClose, title, sub, children }: Props) {
               <IconClose />
             </button>
           </div>
-          <div className="sheet-body">{children}</div>
+          {/* the same element, which in «حبر» centres its framed words by their ink and frames its ayah */}
+          {import.meta.env.VITE_THEME_INK === 'on' ? <InSheet>{children}</InSheet> : <div className="sheet-body">{children}</div>}
         </>
       )}
     </dialog>

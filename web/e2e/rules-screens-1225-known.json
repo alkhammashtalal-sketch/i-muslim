@@ -255,5 +255,19 @@
   "page": "lesson-wudu",
   "has": "summary «IBM Plex Sans Arabic (@f»",
   "why": "The lesson’s own credits: a licence, a component or a site by its own name (docs/COMPONENTS.csv), and a name is not translated."
+ },
+ {
+  "kind": "glue: ",
+  "page": "lesson-prayer",
+  "style": "ink",
+  "has": "button.btn.pm-mode-btn",
+  "why": "One button in two halves (alone, behind an imam), joined by design: the coordinator’s word, 26 December 2026 21:05, 4."
+ },
+ {
+  "kind": "near: ",
+  "page": "lesson-prayer",
+  "style": "ink",
+  "has": "button.btn.pm-mode-btn",
+  "why": "One button in two halves (alone, behind an imam), joined by design: the coordinator’s word, 26 December 2026 21:05, 4."
  }
 ]

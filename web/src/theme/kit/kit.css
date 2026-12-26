@@ -47,9 +47,10 @@
 }
 .ik-ib {
   position: relative;
-  display: grid;
+  display: flex;
   flex: none;
-  place-items: center;
+  align-items: center;
+  justify-content: center;
   width: 44px;
   height: 44px;
   padding: 0;
@@ -128,6 +129,11 @@
 .ik-scroll[data-foot] .ik-main {
   padding-bottom: 28px;
 }
+/* a page's one filled button alone in it: the column's width */
+.ik-foot > .ik-btn {
+  display: flex;
+  width: 100%;
+}
 /* over the app's floating bar where it shows: the bar's own height, the 22 it floats over the edge, and 14 between; the
  * fade before that bar, which would lie over the controls, goes meanwhile (Page.tsx) */
 .has-v2-nav .ik-page:not([data-bar-away]) .ik-foot {
@@ -135,6 +141,10 @@
 }
 :root[data-style='ink'][data-ik-foot] .polish-fade {
   visibility: hidden;
+}
+/* a page whose foot is the raised paper (words/WordsInk.tsx): the fade is of that paper, which goes on under the bar */
+:root[data-style='ink'][data-ik-raised] .polish-fade {
+  --bg: var(--raised);
 }
 @media (max-width: 340px) {
   .ik-page {
@@ -222,6 +232,10 @@
 .ik-star.is-now {
   color: #fff;
 }
+/* its line by day is as dark as every other edge: the drawing's own gold is 2.6 to 1 on the paper (by night it is 8, and stays) */
+.ik-page:not([data-light='night']) .ik-star:not(.is-now) > .ilm-star-art {
+  stroke: var(--edge);
+}
 .ik-page[data-light='night'] .ik-star.is-now {
   color: var(--bg);
 }
@@ -285,6 +299,10 @@
   font-size: 0.8125rem;
   line-height: 1.55;
   color: var(--muted);
+}
+/* a name and what is said under it, never nearer than 4 by their ink: a name goes below its own line («الخروج», «السحور») */
+.ik-row-t + .ik-row-s {
+  margin-top: 4px;
 }
 .ik-row-v {
   flex: none;
@@ -411,6 +429,10 @@
   line-height: 1.5;
   cursor: pointer;
 }
+/* (one line for all of them, so by a measure of the letters and not each by its own: the Arabic ones stood a point under the middle) */
+[dir='rtl'] .ik-tabs button {
+  padding: 7px 0 9px;
+}
 .ik-chips {
   display: flex;
   gap: 8px;
@@ -467,6 +489,13 @@
   font-weight: 500;
   line-height: 1.4;
   cursor: pointer;
+}
+/* the filled one is as wide as its column on every page (the council's third round, 33: 95 to 135 in one, 338 in another); where it
+ * shares a row with other controls the row says how wide */
+.ik-btn:not(.is-line) {
+  display: flex;
+  box-sizing: border-box;
+  width: 100%;
 }
 .ik-btn.is-line {
   min-height: 42px;
@@ -647,9 +676,10 @@
   border-bottom: 1px solid var(--edge);
 }
 .ik-check {
-  display: grid;
+  display: flex;
   flex: none;
-  place-items: center;
+  align-items: center;
+  justify-content: center;
   width: 44px;
   height: 44px;
   padding: 0;
@@ -698,10 +728,13 @@
 /* ---------- A page inside the shell's own scroller (shell.ts): it gives its whole room, and the app's bar goes ---------- */
 /* nothing cut and nothing to scroll in it: a box that hides what passes it could still be scrolled, by a press on a key or by a
  * part brought into sight, and took the head up under the clock (34 points, the home indicator's), and it cut the words above it */
-.shell .ik-host.scroll {
+/* (named so as to stand over the current look's own room and foot for this scroller, the shell's and the ornate look's: with theirs the page
+ * ended 34 points under the glass, or a bar's height over it) */
+:root[data-style='ink'] .shell .ik-host.ik-host.scroll {
   gap: 0;
   min-height: 0;
   overflow: visible;
+  margin-bottom: 0;
   padding: 0;
 }
 .shell .ik-out {
@@ -835,6 +868,14 @@
 .ik-hadith .tool-text p {
   color: var(--text);
 }
+/* a hadith's words in the frame, on every page: Amiri's bold, 22 on a line of 42; a weak one's are regular, and an ayah's (`is-ayah`) are
+ * the mushaf's */
+.ik-hadith:not(.is-ayah) .tool-text p {
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.9;
+  text-wrap: pretty;
+}
 /* the words the screen takes from it: a breath of the gold under them, as in the adhkar's lists */
 .ik-hadith .tool-text mark {
   border-radius: 4px;
@@ -883,33 +924,71 @@
   flex: none;
 }
 
-/* ---------- The headpiece's words, clear of its vines whatever their language or size (art.tsx InkHeadpiece `clear`) ---------- */
-/* each side is a float as tall as the picture, whose shape is the outline of its garland and its leaves, measured on the
- * picture itself (v2/ornament/art/headpiece.webp, 1290 × 616) in parts of its half: a line is as wide as the two leave it at
- * its height, less 8 points on each side */
-.ik-headpiece.is-clear .ik-headpiece-in {
-  display: flow-root;
-  max-width: 430px;
+/* ---------- A page's opening of several lines in the headpiece (art.tsx InkHeadpiece): even lines, 22 over the divider after it ---------- */
+/* the vines leave 255 at the height of its first line on a phone 390 wide (measured on the picture, 8 off their leaves), and more the
+ * lower a line stands: so it is 250 wide at the phone's text size, and as the text grows it starts lower and is wider */
+.ik-opening {
+  max-width: calc(min(250px, 66vw) + (1rem - 16px) * 5.5);
   margin: 0 auto;
-  padding: 0;
+  padding-top: calc(42px + (1rem - 16px) * 6);
 }
-.ik-vine {
-  width: 50%;
-  height: 0;
-  padding-top: 47.75%;
-  shape-margin: 8px;
-  pointer-events: none;
-}
-.ik-vine.is-l {
-  float: left;
-  shape-outside: polygon(0 0, 100% 0, 100% 12%, 71% 12%, 71% 16%, 53.2% 16%, 53.2% 24%, 40.8% 24%, 40.8% 27%, 33.2% 27%, 33.2% 33%, 29.4% 33%, 26.3% 42%, 21.4% 42%, 21.4% 55.5%, 18.9% 58%, 13.6% 58%, 13.6% 66%, 11.5% 66%, 11.5% 82%, 6.7% 82%, 6.7% 100%, 0 100%);
-}
-.ik-vine.is-r {
-  float: right;
-  shape-outside: polygon(100% 0, 0 0, 0 12%, 29% 12%, 29% 16%, 46.8% 16%, 46.8% 24%, 59.2% 24%, 59.2% 27%, 66.8% 27%, 66.8% 33%, 70.6% 33%, 73.7% 42%, 78.6% 42%, 78.6% 55.5%, 81.1% 58%, 86.4% 58%, 86.4% 66%, 88.5% 66%, 88.5% 82%, 93.3% 82%, 93.3% 100%, 100% 100%);
+.ik-headpiece + .ik-divider {
+  margin-top: 18px;
 }
 /* the frame laid round a page's one text (art.tsx InkFramed `full`): <InkFrame>'s own room */
 .ik-page .ik-framed.is-full {
   min-height: 220px;
   padding: 38px 22px 32px;
+}
+
+/* ---------- What was done, and «تراجع» beside it for five seconds (undo.ts) ---------- */
+/* on the raised layer, over the page and clear of the floating bar where one shows */
+.ik-toast {
+  position: fixed;
+  z-index: 60;
+  right: 16px;
+  bottom: calc(22px + env(safe-area-inset-bottom));
+  left: 16px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 12px;
+  box-sizing: border-box;
+  max-width: 460px;
+  margin-inline: auto;
+  padding: 6px 20px;
+  border: 1px solid var(--edge);
+  border-radius: 28px;
+  background: var(--raised);
+  color: var(--text);
+  font-family: var(--font-ui);
+}
+.ik-toast .look-toast-text {
+  flex: 1 1 8rem;
+  min-width: 0;
+  margin: 0;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  line-height: 1.6;
+}
+.ik-toast .look-toast-undo {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 6px;
+  min-width: 44px;
+  min-height: 44px;
+  max-width: 100%;
+  margin-inline-start: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--gold-dark);
+  font: inherit;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.ik-toast[dir='rtl'] .look-toast-undo svg {
+  transform: scaleX(-1);
 }

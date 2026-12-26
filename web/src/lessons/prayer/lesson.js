@@ -174,7 +174,7 @@ const T = {
     kicker: ['تمهيد', 'الركعة الأولى', 'الركعة الثانية', 'ملحق: مثال من صلاة الظهر', 'بعد الصلاة', 'ملحق'],
     replay: 'أعد الحركة', noface: 'بلا ملامح وجه', why: 'لماذا',
     prev: 'السابق', next: 'التالي', count: (i) => `الخطوة ${ar(i + 1)} من ${ar(N)}`,
-    howH: 'الدليل', sayH: 'ماذا تقول', readH: 'ماذا تقرأ', doH: 'ماذا تفعل', rulingH: 'حكمه',
+    howH: 'الدليل', sayH: 'ماذا تقول', readH: 'ماذا تقرأ', doH: 'ماذا تفعل', rulingH: 'الحكم',
     translitH: 'النطق', qfSrc: 'النطق اللاتيني · Quran Foundation',
     meaningHadith: 'معناه من شرح موسوعة الأحاديث',
     full: 'النص كاملًا كما في الموسوعة',
@@ -207,7 +207,7 @@ const T = {
     fromWords: 'من معاني الكلمات في الموسوعة', fromHE: 'من شرح موسوعة الأحاديث',
     pronH: 'النطق كما كتبته الترجمة الإنجليزية في الموسوعة',
     rulingSrc: (title) => `فتاوى ابن باز · ${title}`, openPage: 'افتح الصفحة',
-    rulingNone: 'لم نجد في مصادرنا بعد نصًّا صريحًا في حكمه.',
+    rulingNone: 'لم نجد في مصادرنا بعد نصًّا صريحًا في الحكم.',
     disputedBadge: 'فيها أكثر من قول', disputedText: 'هذه المسألة فيها أكثر من قول عند أهل العلم',
     referralBody: 'تطبيق «مسلم» لا يُصدر حكمًا على الحالات الفردية. يمكنك عرض سؤالك على الجهة الرسمية المختصة.',
     referralButton: 'الرئاسة العامة للبحوث العلمية والإفتاء',
@@ -856,8 +856,8 @@ function chooser() {
     const time = p.time && times ? times[p.time] : null
     return h('li', {}, h('button', { type: 'button', class: time ? 'pm-card' : 'pm-card pm-notime', 'data-prayer': p.id, onclick: () => pick(p.id) },
       h('span', { class: 'pm-name', text: p.name[state.lang] }),
-      // the count where it is a count of rakahs (the witr's one, the funeral prayer's none: their line says it)
-      p.rakat >= 2 ? h('span', { class: 'pm-meta', text: t.rakat(p.rakat) }) : null,
+      // the count for the five alone: every other prayer's own line says it («ركعتان جهرًا، بعد خطبتين»), and a new Muslim could add the two
+      p.rakat >= 2 && (p.batch ?? 1) < 2 ? h('span', { class: 'pm-meta', text: t.rakat(p.rakat) }) : null,
       h('span', { class: 'pm-meta', text: p.recite[state.lang] }),
       time ? h('span', { class: 'pm-time' }, h('span', { class: 'pm-today', text: t.today }), ' ', h('bdi', { text: time })) : null))
   }
@@ -1230,7 +1230,7 @@ function footer() {
     h('li', { text: L === 'ar' ? 'القرآن الكريم والتفسير الميسر وترجمة Sahih International: المصحف الإلكتروني بجامعة الملك سعود (quran.ksu.edu.sa)، كما في بياناتنا.' : 'The Quran, al-Muyassar and the Sahih International translation: quran.ksu.edu.sa, as in our data.' }),
     h('li', { text: L === 'ar' ? 'الأحاديث ودرجاتها ومخرّجوها وشرحها: موسوعة الأحاديث النبوية المترجمة (hadeethenc.com)، العربية v1.7.0 والإنجليزية v1.25.0، بلا تعديل.' : 'The hadith, their grades, attributions and explanation: HadeethEnc (hadeethenc.com), Arabic v1.7.0 and English v1.25.0, unmodified.' }),
     h('li', { text: L === 'ar' ? 'تلاوة الفاتحة: mp3quran.net، ملفهم نفسه داخل التطبيق فتعمل بلا إنترنت، وتُشغَّل عند الضغط فقط. والأذكار بلا صوت.' : 'The recitation of al-Fatiha: mp3quran.net, their own file inside the app so it plays with no internet, only when pressed. The adhkar have no audio.' }),
-    h('li', { text: L === 'ar' ? 'الأحكام في خانة «حكمه»: من صفحات فتاوى ابن باز على binbaz.org.sa، بنصها ورابطها، قُرئت للقراءة فقط. وما لم نجد له صفحة تبقى خانته فارغة. وكلامه في «ماذا تقول» و«الدليل» عليه «من كلام ابن باز، لا من حديث».' : 'The rulings under «Its ruling»: from Ibn Baz’s fatwa pages on binbaz.org.sa, in their words and with their links, read only. Where we found no page, the field stays empty. His words under «What to say» and «The evidence» are marked as his words, not a hadith.' }),
+    h('li', { text: L === 'ar' ? 'الأحكام في خانة «الحكم»: من صفحات فتاوى ابن باز على binbaz.org.sa، بنصها ورابطها، قُرئت للقراءة فقط. وما لم نجد له صفحة تبقى خانته فارغة. وكلامه في «ماذا تقول» و«الدليل» عليه «من كلام ابن باز، لا من حديث».' : 'The rulings under «Its ruling»: from Ibn Baz’s fatwa pages on binbaz.org.sa, in their words and with their links, read only. Where we found no page, the field stays empty. His words under «What to say» and «The evidence» are marked as his words, not a hadith.' }),
     // batch 2 (add-on 0072-add160 §ب6): Ibn Uthaymeen's lessons beside Ibn Baz's fatwas, both from our index
     SET?.prayers.some((p) => (p.batch ?? 1) >= 2) ? h('li', { text: L === 'ar' ? 'في الصلوات الأخرى: كلام ابن باز (binbaz.org.sa) وابن عثيمين (binothaimeen.net) من فتاواهما في فهرسنا، بنصه ورابطه، وعليه اسم قائله، لا من حديث. وما فيه أكثر من قول يُعرض بأقواله ومن قالها، بلا ترجيح منا.' : 'In the other prayers: the words of Ibn Baz (binbaz.org.sa) and Ibn Uthaymeen (binothaimeen.net) from their fatwas in our index, as they are and with their links, marked with who said them, not a hadith. Where a matter has more than one view, the views are shown with who held them, with no preference of ours.' }) : null,
     h('li', { text: L === 'ar' ? 'ما ليس في موسوعة الأحاديث: من sunnah.com بعد نصوص الموسوعة، بمرجعه ودرجته ومن حكم ورابطه كما في جدول الأدلة، وعليه اسم sunnah.com، بلا نص.' : 'What HadeethEnc does not have: from sunnah.com, after the HadeethEnc texts, by its reference, grading, who graded and link as the evidence table records them, marked sunnah.com, with no text.' }),

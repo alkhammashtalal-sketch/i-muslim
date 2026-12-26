@@ -82,7 +82,9 @@ describe('a source’s digits in the Arabic interface', () => {
   it('a hadith’s version and references, a saying’s volume and page, an ayah’s number in a name’s reading: the digits alone', () => {
     const hadith = read('web/src/v2/hadith/HadithPage.tsx')
     expect(hadith).toContain("const digits = (x: string) => (lang === 'ar' ? digitsIn(x, 'ar') : x)")
-    expect(hadith.match(/digits\((version|l)\)/g)).toHaveLength(4)
+    expect(hadith.match(/digits\(l\)/g)).toHaveLength(2)
+    // (a version is written one way wherever it is: v2/update/version-text.ts)
+    expect(hadith).toContain('const version = ar.version ? versionText(ar.version, lang) : undefined')
     expect(read('web/src/v2/daily/names/NameEntry.tsx')).toContain("const digits = (x: string) => (lang === 'ar' ? digitsIn(x, 'ar') : x)")
     for (const f of ['web/src/v2/daily/salaf/SalafCard.tsx', 'web/src/v2/polish/empty/SalafPremium.tsx']) expect(read(f), f).toMatch(/lang === 'ar' \? arabicIndicIn\(salafSource\(c(ard)?\)\) : salafSource\(c(ard)?\)/)
     // the hadith's page address, HadeethEnc's own, keeps its digits
