@@ -349,15 +349,21 @@ test('390 by 844: the lines under the belt clear of each other, the title in its
       // the title is centred by its ink once its size is set (occ-air.ts); its first line is what `lines` reads
       const off = (x: Awaited<ReturnType<typeof lines>>) => Math.abs((x.title[0] + x.title[1]) / 2 - (x.frame[0] + x.frame[1]) / 2)
       await expect.poll(async () => off(await lines(page)), { message: `${lang} ${when}: the title in the middle`, timeout: 8000 }).toBeLessThanOrEqual(1)
-      const l = await lines(page)
+      // and read at rest: the page sets its lines once more when its title's size is known, within a third of a second (run 52008556064:
+      // 7 points in English at first and 9 from then on, with either list of faces)
+      let l = await lines(page)
+      for (let [i, same] = [0, 0]; same < 2 && i < 25; i++) {
+        await page.waitForTimeout(200)
+        const next = await lines(page)
+        same = JSON.stringify(next) === JSON.stringify(l) ? same + 1 : 0
+        l = next
+      }
       const at = `${lang} ${when} ${JSON.stringify(l)}`
       const down = [l.medal, l.label, l.band, l.big, ...(l.meaning ? [l.meaning] : []), l.next, l.bar]
       // eight points of ink between every two of them (the council, item 14); the last over the app's bar
       for (let i = 1; i < down.length; i++) {
         const [air, least] = [down[i][0] - down[i - 1][1], i < down.length - 1 ? 7.5 : 1]
-        // (what falls says where the lines stand a while later, and the air the page has set: whether it was read before the last pass)
-        const later = air >= least ? '' : await page.waitForTimeout(1500).then(async () => ` later ${JSON.stringify(await lines(page))} ${await page.evaluate(() => document.querySelector('.mh-page')!.getAttribute('style'))}`)
-        expect(air, `${i} ${at}${later}`).toBeGreaterThanOrEqual(least)
+        expect(air, `${i} ${at}`).toBeGreaterThanOrEqual(least)
       }
       expect(!!l.meaning, at).toBe(when === 'fitr' && lang !== 'ar')
       await page.close()
