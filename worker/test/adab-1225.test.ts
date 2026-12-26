@@ -1,6 +1,7 @@
 // The words of the Arabic that a line's end does not part (v2/hadith/adab.tsx; the council's sharia and type critics, 25 December 2026):
 // «لا إله إلا الله», «رسول الله», «صلى الله عليه وسلم» and their like are one piece on their line, and not a letter of any text is
 // changed, added or moved: over the repository's own hadiths, the new Muslim's, the Forty, the sayings of the salaf and the adhkar.
+import { execFileSync } from 'node:child_process'
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
@@ -50,7 +51,20 @@ describe('adab: what a line’s end does not part', () => {
     }
     // a text with none of them is the text itself; one with them is one box, so a frame that sets its text in the middle has one thing in it
     expect(adab('إنما الأعمال بالنيات')).toBe('إنما الأعمال بالنيات')
-    expect(html('عن رسول الله قال')).toBe('<p><span>عن <span style="display:inline-block;max-width:100%">رسول الله</span> قال</span></p>')
+    expect(html('عن رسول الله قال')).toBe('<p><span role="text">عن <span style="display:inline-block;max-width:100%">رسول الله</span> قال</span></p>')
+  })
+  it('a text in pieces is read at one stop by VoiceOver: a hadith by its own box, an ayah by the element it stands in', () => {
+    const files = execFileSync('git', ['grep', '-lE', '\\{(waqfTied|ayahTied)\\(', '--', 'web/src/*.tsx'], { cwd: ROOT, encoding: 'utf8' }).trim().split('\n')
+    // AyahEnd's words are the mushaf's: its ayah is a button with a name of its own, or its marker's label
+    const seen = files.filter((f) => !/\/(waqf|AyahEnd)\.tsx$/.test(f)).flatMap((f) => {
+      const s = read(f)
+      return [...s.matchAll(/\{(?:waqfTied|ayahTied)\(/g)].map((m) => {
+        const tag = s.slice(0, m.index).match(/<(?:span|p|blockquote)\b[^<]*$/)?.[0] ?? ''
+        return [f, /role="text"|aria-hidden="true"/.test(tag)] as const
+      })
+    })
+    expect(seen.length).toBeGreaterThanOrEqual(10)
+    expect(seen.filter(([, ok]) => !ok)).toEqual([])
   })
   it('a stretch drawn in the page’s own way keeps every letter in its place', () => {
     const own = (s: string) => s.split(/(ﷺ)/).map((x, i) => (x === 'ﷺ' ? h('b', { key: i }, x) : x))

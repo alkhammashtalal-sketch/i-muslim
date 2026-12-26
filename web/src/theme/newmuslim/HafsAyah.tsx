@@ -19,7 +19,7 @@ export function HafsAyah({ sura, aya, text }: { sura: number; aya: number; text:
   const id = `quran:${sura}:${aya}`
   if (!own)
     return (
-      <p className="ma ma-text" data-face="text" data-ayah={id}>
+      <p className="ma ma-text" data-face="text" data-ayah={id} role="text">
         {ayahTied(text)}
       </p>
     )

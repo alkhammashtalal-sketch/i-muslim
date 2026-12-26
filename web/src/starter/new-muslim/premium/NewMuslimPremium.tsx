@@ -569,7 +569,7 @@ export function TextFrame({ id, lang, tr }: { id: string; lang: Lang; tr: LangTe
     const ref = lang === 'ar' ? `${a.sura_name}: ${num(a.aya, lang)}` : `${num(a.sura, lang)}:${num(a.aya, lang)}`
     return (
       <figure className="pe-frame nmp-text" data-text={id}>
-        <blockquote className="nmp-ayah" lang="ar" dir="rtl" data-testid="nm-ayah">
+        <blockquote className="nmp-ayah" lang="ar" dir="rtl" role="text" data-testid="nm-ayah">
           {ayahTied(a.text)}
         </blockquote>
         <figcaption className="nmp-ref">{fill(S.ayahRef, { ref })}</figcaption>
