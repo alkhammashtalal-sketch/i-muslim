@@ -144,6 +144,19 @@ describe('the sky’s stars (add-on 0072-add53)', () => {
     }
     expect(edge).toBeGreaterThan(40)
   })
+  // the page passes under the title of its fixed head («اختبر حفظك» by night: a star came up a point from its letters, 27 Dec 2026)
+  it('no star stands in the column of the fixed title over the page', () => {
+    let [bare, held] = [0, 0]
+    for (const seed of [1, 6, 11, 22, 31, 44, 57]) {
+      const column: SkyClear = { x: 0.3, y: 0, w: 0.4, h: 1 }
+      const under = (x: { x: number; r: number }) => x.x + x.r > 0.3 * 390 - STAR_LETTER && x.x - x.r < 0.7 * 390 + STAR_LETTER
+      bare += pageStars(390, 900, 1, [], [], 300, seed).filter(under).length
+      held += pageStars(390, 900, 1, [], [column], 300, seed).filter(under).length
+    }
+    expect(bare).toBeGreaterThan(3)
+    expect(held).toBe(0)
+    expect(read('web/src/v2/daily/names/TimeLayers.tsx')).toMatch(/querySelector\('\.ph-title'\)\?\.getBoundingClientRect\(\)\n\s+if \(title\?\.width\) letters\.push\(\{[^}]*y: 0, w: title\.width \/ w, h: 1 \}\)/)
+  })
   it('no hand-placed ✦ is left: in the app the lapis is its seamless tile (all-pages-1224 §2), in the widgets drawn once', () => {
     const css = read('web/src/v2/daily/names/name-card.css')
     expect(css).toMatch(/url\('\/art\/lapis3x\.webp'\) center \/ 384px;/)
