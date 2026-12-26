@@ -25,7 +25,7 @@ const PHONES = [
 const EIDS = { eidFitr: { on: true, date: '2027-03-09' }, eidAdha: { on: true, date: '2027-05-16' } }
 
 /** `occasions`: the server's file (the two Eids announced by default); null, a phone that never read one. */
-async function open(page: Page, when: keyof typeof WHEN, path: string, o: { occasions?: object | null; look?: string; runs?: boolean } = {}) {
+async function open(page: Page, when: keyof typeof WHEN, path: string, o: { occasions?: object | null; look?: string; runs?: boolean; place?: null } = {}) {
   // `runs`: a clock that goes on from there (what is measured again after a while: the ink's centring)
   if (o.runs) await page.clock.install({ time: new Date(WHEN[when]) })
   else await page.clock.setFixedTime(new Date(WHEN[when]))
@@ -34,12 +34,14 @@ async function open(page: Page, when: keyof typeof WHEN, path: string, o: { occa
   await page.route('**/config/hijri.json', (r) => (o.occasions === null ? r.abort() : r.fulfill({ json: { offset: 0, occasions: o.occasions ?? EIDS } })))
   await page.addInitScript(
     ([p, look]) => {
-      localStorage.setItem('muslim.place.v1', JSON.stringify(p))
+      // `place` null: no city chosen yet
+      if (p) localStorage.setItem('muslim.place.v1', JSON.stringify(p))
+      else localStorage.removeItem('muslim.place.v1')
       // the welcome seen: the home is at rest, so what the server's file brings shows as it comes
       localStorage.setItem('muslim.welcome.v1', '1')
       if (look) localStorage.setItem('muslim.occasions.look.v1', look as string)
     },
-    [RIYADH, o.look ?? ''] as const,
+    [o.place === null ? null : RIYADH, o.look ?? ''] as const,
   )
   await page.goto(path)
 }
@@ -532,6 +534,39 @@ for (const [w, h, top, bottom, langs, both] of [
     for (const lang of langs) {
       const at = under.filter((x) => x.startsWith(`${lang} `))
       expect([0, 3], `${lang}: ${at.join(', ')}`).toContain(at.length)
+    }
+  })
+
+// A reader who passed over the city in the journey: the button that asks for one stands where the next prayer's line does, so over the
+// app's bar as that line is; the occasion's line is on the page, on the shortest phone too; and once a city is chosen there, by its
+// name, the page is laid for its next prayer.
+for (const [w, h, top, bottom] of [
+  [390, 844, 47, 34],
+  [440, 956, 62, 34],
+  [375, 812, 50, 34],
+  [360, 740, 0, 0],
+  [375, 667, 20, 0],
+] as const)
+  test(`no city chosen, ${w} by ${h}: the button that asks for one over the app’s bar, the occasion’s line on the page, and the next prayer’s line over the bar once a city is chosen`, async ({ page }) => {
+    await phone(page, [w, h, top], bottom)
+    for (const [lang, city] of [['ar', 'الرياض'], ['en', 'Riyadh']] as const) {
+      await open(page, 'normal', `/?lang=${lang}`, { runs: true, place: null })
+      const button = page.locator('[data-testid=mihrab-set-city]')
+      await button.waitFor()
+      await page.evaluate(() => document.fonts.ready)
+      await page.waitForTimeout(400)
+      await expect(page.locator('[data-testid=mihrab-occasion]'), lang).toBeVisible()
+      // (under 700 points high the most the foot gives does not bring the button there, as it does not the next prayer's line)
+      if (h < 700) continue
+      const [foot, bar] = await page.evaluate(() => ['[data-testid=mihrab-set-city]', '.v2-nav'].map((q, i) => document.querySelector(q)!.getBoundingClientRect()[i ? 'top' : 'bottom']))
+      expect(foot, `${lang}: the button, the bar at ${bar}`).toBeLessThanOrEqual(bar - 7.2)
+      await button.click()
+      await page.locator('dialog[open] input[type=search]').fill(city)
+      await page.locator('.dt-city-list button').first().click()
+      await page.waitForSelector('.mh-next-main')
+      await page.waitForTimeout(600)
+      const y = await belt(page)
+      expect(y.next, `${lang}: the next prayer’s line, the city chosen ${JSON.stringify(y)}`).toBeLessThanOrEqual(y.bar - 7.2)
     }
   })
 

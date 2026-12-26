@@ -30,6 +30,8 @@ describe('a word is never wider than the box it stands in', () => {
     expect(rule(css, '.actions.is-whole.is-one')).toBe('grid-template-columns: minmax(0, 1fr);')
     // (larger-text.css lets every button break its words anywhere: a column would then be as narrow as one letter)
     expect(rule(css, '.actions.is-whole .btn')).toBe('overflow-wrap: break-word;')
+    // but in the one column that is all the phone has, at 200 % («конфиденциальности» at 320): broken, not out of its button
+    expect(rule(css, '.actions.is-whole.is-one .btn')).toBe('overflow-wrap: anywhere;')
     expect(read('components/Sheets.tsx').match(/<Actions>/g)).toHaveLength(1)
   })
 

@@ -208,7 +208,7 @@ export function AskCard({
       const wide = Math.max(...text.split('\n').map((x) => ctx.measureText(x).width))
       // The home's box, whose row is a grid: its gap is not the words' room either (seven languages stood on two lines beside the
       // buttons at 360), and the buttons are measured without the points they have before them when they stand under the words, so
-      // the answer is the same from both layouts. The other looks' boxes as they were: their first screens are locked.
+      // the answer is the same from both layouts. The other looks' boxes as they were (the approved boards').
       const row = short ? (parseFloat(getComputedStyle(form).columnGap) || 0) - (parseFloat(getComputedStyle(actions).paddingInlineStart) || 0) : 0
       const room = form.clientWidth - actions.offsetWidth - row - parseFloat(cs.paddingInlineStart) - INLINE_END
       setStacked(wide > room)

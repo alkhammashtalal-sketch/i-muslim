@@ -163,12 +163,14 @@ export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasi
       const [y, bar, short] = [scrolled(page), barTop(page), window.innerHeight < SHORT]
       // (the units given now, as the page draws them)
       const given = (parseFloat(getComputedStyle(page).getPropertyValue('--mh-cut')) || 0) * s
+      // no city chosen yet: the button that asks for one stands in the place of the next prayer's line
+      const city = () => page.querySelector('.mh-next .mh-setcity')?.getBoundingClientRect().bottom
       // the occasion's line with a word over it: under that word, or under the prayers' table (then measured again where it stands)
       if (!word?.getClientRects().length) {
         if (under) return setLow(false)
       } else if (under || over?.matches('.mh-occ')) {
         const least = setLine(page, short ? 1 : NAME_LEAST)
-        const end = short ? page.querySelector('.mh-next .mh-band-svg > rect')?.getBoundingClientRect().bottom : least?.lowest()
+        const end = short ? page.querySelector('.mh-next .mh-band-svg > rect')?.getBoundingClientRect().bottom : least ? least.lowest() : city()
         const to = end !== undefined && staysLow(end + y + given + (under ? under.offsetHeight + UNDER_WORD : 0), bar, s, !!under && !early.current, short ? BAND_CLEAR : 8)
         early.current = document.fonts?.status === 'loading'
         if (to !== !!under) return setLow(to)
@@ -183,7 +185,8 @@ export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasi
         next = setLine(page, k)
       }
       const band = page.querySelector('.mh-next .mh-band-svg > rect')?.getBoundingClientRect().bottom
-      set(footFor({ line: foot + y + given, band: band === undefined ? null : band + y + given, next: next && next.foot + y + given }, bar, s, short))
+      const last = next ? next.foot : city()
+      set(footFor({ line: foot + y + given, band: band === undefined ? null : band + y + given, next: last === undefined ? null : last + y + given }, bar, s, short))
     }
     run()
     afterFonts(run)

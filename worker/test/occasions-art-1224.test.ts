@@ -485,6 +485,14 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
     expect(footFor({ line: 590, band: 700, next: 740 }, 587, 0.872, true)).toBe(Math.ceil(11 / 0.872))
     // no next prayer on the page (a city not chosen yet)
     expect(footFor({ line: 570, band: null, next: null }, 587, 1, true)).toBe(0)
+    // the button that asks for a city stands in its place then, sixteen points under the band and 44 high (Arabic, 390 by 844: it was
+    // from 731.8 to 775.8, behind the bar, 728 to 788); the occasion's line is under it where the phone has no room for both, and the
+    // page is laid again once a city is chosen on it
+    expect(footFor({ line: 657.8, band: 715.8, next: 775.8 }, 728, 390 / 430, false)).toBe(62)
+    expect(read('web/src/v2/home/mihrab/foot.ts').match(/querySelector\('\.mh-next \.mh-setcity'\)|: city\(\)/g)).toHaveLength(3)
+    const home = read('web/src/v2/home/mihrab/MihrabHome.tsx')
+    expect(home).toMatch(/data-testid="mihrab-set-city">[\s\S]{0,120}<\/button>\s*\{after\}/)
+    expect(home).toMatch(/ = useFoot\([^\n]* \$\{line\.today \? 1 : 0\}`\)/)
     // «بعد ٨ ساعات و١٦ دقيقة» beside «الفجر»: a little smaller; an English one, to its own row at its own size; a longer one no
     // wider than the row, and never under the least
     expect(whenSize(342, 98, 14, 235)).toBe(0.978)

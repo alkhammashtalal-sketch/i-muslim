@@ -126,7 +126,7 @@ function OptionalReminderPage() {
           (h === 'loading' ? (
             <Loading />
           ) : h === 'error' ? (
-            <Failed onRetry={load} />
+            <Failed className="" onRetry={load} />
           ) : (
             <div data-testid="reminder-hadith">
               <HadithTitle h={h} />

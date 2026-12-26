@@ -12,6 +12,10 @@
 .actions.is-whole .btn {
   overflow-wrap: break-word;
 }
+/* (one column, and at the largest text a word still wider than its button: broken rather than out of it, as in larger-text.css) */
+.actions.is-whole.is-one .btn {
+  overflow-wrap: anywhere;
+}
 
 /* The adhan's three choices beside each prayer (native/AdhanSettings.tsx): on one line as long as the longest word of each has its
  * room («മൃദുവായ ഓർമ്മപ്പെടുത്തൽ» at 320), and 10 px between two lines, so each keeps its own touch above and below (app.css). */
