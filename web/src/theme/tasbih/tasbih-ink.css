@@ -412,6 +412,11 @@
 .sb-hadith {
   padding: 12px 0 0;
 }
+/* its source under the frame, in the middle as the grade over it */
+.sb-hadith .tool-source {
+  justify-content: center;
+  text-align: center;
+}
 
 /* ---------- The focus mode: the page out of sight under it, so the ground is the style's own ---------- */
 .sb-focus {

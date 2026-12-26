@@ -7,7 +7,7 @@ import { useEffect, useState, type MouseEvent } from 'react'
 import { useI18n } from '../../i18n'
 import { countSepOf } from '../../i18n/digits'
 import { arabicDigits, fmt, numFmt, suraAya } from '../../quran/format'
-import { openPlace } from '../../quran/read/open-place'
+import { openAyahPlace } from '../../quran/read/open-place'
 import { navigate, quranPath } from '../../quran/route'
 import { waqfTied } from '../../quran/waqf'
 import * as S from '../../v2/polish/ask/ask-store'
@@ -106,7 +106,7 @@ export default function SavedInk() {
           <section className="svi-list" aria-label={listName(r.tabBookmarks)}>
             {bookmarks.map((b, at) => (
               <div key={`${b.sura}:${b.aya}`} className="ik-row has-end">
-                <a className="ik-row-go" href={quranPath(b.sura, b.aya)} onClick={to(() => openPlace(lang, b.sura, b.aya))}>
+                <a className="ik-row-go" href={quranPath(b.sura, b.aya)} onClick={to(() => openAyahPlace(lang, b.sura, b.aya))}>
                   <span className="ik-row-text">
                     <span className="ik-row-t">{[suraAya(name(b.sura), num(b.aya), lang), fmt(r.page, { n: num(pageOf(b.sura, b.aya)) })].join(countSepOf(lang))}</span>
                     <First x={b} />

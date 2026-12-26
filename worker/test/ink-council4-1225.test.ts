@@ -234,3 +234,37 @@ describe('هـ. the ornate look, in five places', () => {
     expect([has('starter/step-ink.css', '.ssi .ss-meta', 'display'), has('starter/step-ink.css', '.ssi .ss-meta > [aria-hidden]', 'display')]).toEqual(['flex', 'none'])
   })
 })
+
+describe('what the check of every screen and the council’s last look found (26 December 2026)', () => {
+  const css = (f: string, sel: string, prop: string) =>
+    rulesOf(f)
+      .filter((r) => r.sel === sel)
+      .flatMap((r) => r.decl.split(';').map((d) => d.trim()))
+      .filter((d) => d.startsWith(`${prop}:`))
+      .map((d) => d.slice(prop.length + 1).trim())
+  it('a bookmark’s row keeps its ayah in its address, and opens it as a place, with no panel over it', () => {
+    const saved = read('web/src/theme/reader/SavedInk.tsx')
+    expect(saved).toContain('href={quranPath(b.sura, b.aya)} onClick={to(() => openAyahPlace(lang, b.sura, b.aya))}')
+    expect(read('web/src/quran/Quran.tsx')).toContain('setOpenAya(aya === undefined || (sura && openedAsPlace(sura, aya)) ? null : aya)')
+    // «استمع إليها مرتين» of the five minutes opens at its place too
+    expect(read('web/src/v2/wird/FiveMinutes.tsx')).toMatch(/P\.stepListen, go: \(\) => openPlace\(lang, \.\.\.held\.from\)/)
+  })
+  it('no box in a box: the download in the reciter’s card, the count in Ramadan’s, the sample of the text’s size', () => {
+    for (const [f, sel] of [
+      ['web/src/v2/polish/reciters/reciters-premium.css', '.rcp .rcp-cur-dl .dl-card'],
+      ['web/src/v2/polish/times/times-premium.css', '.tp-rtx .rm-count'],
+    ] as const)
+      expect(css(f, sel, 'background'), sel).toEqual(['none'])
+    expect(css('web/src/v2/polish/reciters/reciters-premium.css', '.rcp .rcp-cur-dl .dl-card', 'box-shadow')).toEqual(['none'])
+    const prev = '.sp-ornate .sp-font-prev'
+    for (const p of ['background', 'box-shadow', 'border-radius']) expect(css('web/src/v2/polish/settings/settings-premium.css', prev, p), p).toEqual([])
+  })
+  it('beside a number the comma, in the mosques, the adhan’s credits and the sources; a fatwa’s digits Arabic in the Arabic interface', () => {
+    for (const f of ['web/src/theme/mosques/MosquesInk.tsx', 'web/src/v2/polish/mosques/MosquesPremium.tsx']) expect(read(f), f).not.toContain('` · ${P.nearest}`')
+    expect(read('web/src/components/About.tsx')).toContain('{n > 0 && countSepOf(lang)}')
+    expect(read('web/src/v2/sources/Sources.tsx')).toContain('{countSepOf(lang)}')
+    const page = read('web/src/v2/daily/ramadan/RamadanPage.tsx')
+    expect(page).toContain("(lang === 'ar' ? digitsIn(t, lang) : t)")
+    expect(page).not.toMatch(/<StoredText text=\{(f\.\w+|n)\} \/>/)
+  })
+})

@@ -574,6 +574,24 @@
 .mi-scroll[data-wide] .is-today > :first-child {
   background: linear-gradient(var(--surface), var(--surface)), var(--bg);
 }
+/* a small phone: the eight columns whole, with no sideways move, nearer the screen's sides and each other (4 and more between two names) */
+@media (max-width: 340px) {
+  .mi-scroll {
+    margin-inline: calc(8px - var(--ik-side));
+  }
+  .mi-pin {
+    margin: 0 8px;
+  }
+  .mi-table th,
+  .mi-table td,
+  .mi-pin-row span {
+    padding-inline: 2px 1px;
+  }
+  .mi-table tr > :first-child,
+  .mi-pin-row span:first-child {
+    padding-inline: 5px 1px;
+  }
+}
 @media (forced-colors: active) {
   .ti-ic.is-on {
     border: 1px solid ButtonText;

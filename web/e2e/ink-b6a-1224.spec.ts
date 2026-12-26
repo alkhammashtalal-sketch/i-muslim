@@ -198,6 +198,9 @@ test('5. «محفوظاتي»: a row opens, its «✕» only removes; each tab i
   await page.getByRole('tab').first().click()
   await rows.first().locator('a').click()
   await expect(page).toHaveURL(/\/quran\/112\/1$/)
+  // a place to read from: no ayah's panel over it
+  await page.waitForTimeout(700)
+  await expect(page.locator('dialog[open]')).toHaveCount(0)
 })
 
 test('6. a hadith’s question: a wrong answer beside the right one, the next, and folded when done; a choice a row, one filled button', async ({ page }) => {

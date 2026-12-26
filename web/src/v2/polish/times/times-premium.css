@@ -883,12 +883,13 @@
 }
 .tp-rtx .rm-count {
   margin-top: 6px;
-  /* the count in the design's own lapis, by day and by night (the council, 24 December, item 19) */
-  background: #17315f;
-  color: #f6efdc;
+  padding: 0;
+  /* on the card itself, with no box in it (CLAUDE.md §8), in its own lapis */
+  background: none;
+  color: var(--tp-ink);
 }
 .tp-rtx .rm-count .rm-count-left {
-  color: #fbf5e6;
+  color: var(--tp-lapis);
 }
 .tp-rsend {
   margin: 4px 0 16px;
@@ -995,7 +996,7 @@
   color: var(--tp-muted);
 }
 .tp .rm-count .dt-muted {
-  color: #e6dcc3;
+  color: var(--tp-muted);
 }
 /* the date under the day in the narrow table: no text of this page under 13 px */
 .tp-table .rm-under {

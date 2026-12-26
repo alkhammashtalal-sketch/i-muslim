@@ -3,7 +3,7 @@
 // hadith of this screen: «أدومها وإن قل» as HadeethEnc 66227 has it, up to these words.
 import { lazy, useMemo, type ReactNode } from 'react'
 import { useI18n } from '../../i18n'
-import { mushafPagePath, navigate, quranPath } from '../../quran/route'
+import { mushafPagePath, navigate } from '../../quran/route'
 import { openPlace } from '../../quran/read/open-place'
 import { duePages } from '../../quran/mushaf/hifz-keys'
 import { Screen } from '../daily/Screen'
@@ -45,7 +45,7 @@ export function FiveMinutes() {
   const steps = [
     reviewPage && { time: P.aboutTwo, title: fill(P.stepReview, { n: num(reviewPage, lang) }), go: () => navigate(mushafPagePath(reviewPage)) },
     held && { time: P.aboutTwo, title: P.stepHold, go: () => openPlace(lang, ...held.from) },
-    held && { time: P.aboutOne, title: P.stepListen, go: () => navigate(quranPath(held.from[0], held.from[1])) },
+    held && { time: P.aboutOne, title: P.stepListen, go: () => openPlace(lang, ...held.from) },
   ].filter(Boolean) as { time: string; title: string; go: () => void }[]
   const begin = steps[0] && (
     <button type="button" className="dt-btn dt-btn-primary dt-btn-wide" onClick={steps[0].go} data-testid="five-begin">

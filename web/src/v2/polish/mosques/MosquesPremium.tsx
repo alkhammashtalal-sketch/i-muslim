@@ -47,7 +47,7 @@ import jumuaReady from './jumua-ready.json'
 import hero from './art/ms_hero.jpg'
 import heroNight from './art/ms_hero_night.jpg'
 import { MP_FRAMES, MP_WHOLE } from './frames'
-import { countsApart, countSepOf } from '../../../i18n/digits'
+import { countsApart, countSepOf, dotZero } from '../../../i18n/digits'
 import { adab } from '../../hadith/adab'
 import '../mawaqif/mawaqif-premium.css'
 import './mosques-premium.css'
@@ -100,7 +100,7 @@ function useMosquePrefs(lang: string): [MosquePrefs, (p: MosquePrefs) => void] {
   return [prefs, save]
 }
 
-const nameOf = (m: Pick<Mosque, 'name' | 'street'>, unnamed: string) => m.name ?? (m.street ? `${unnamed} · ${m.street}` : unnamed)
+const nameOf = (m: Pick<Mosque, 'name' | 'street'>, unnamed: string) => m.name ?? (m.street ? `${unnamed}${/^[0-9٠-٩۰-۹]/.test(m.street) ? '، ' : ' · '}${m.street}` : unnamed)
 
 function Head({ id, children }: { id?: string; children: ReactNode }) {
   return (
@@ -596,7 +596,7 @@ export default function MosquesPremium() {
       </h2>
       <p className="mp-hero-sub" data-testid="mp-hero-sub">
         {distanceText(top.distance, lang)}{countSepOf(lang)}{fill(P.walk, { d: plural(s.minutes, walkMinutes(top.distance), lang) })}
-        {topIsMine && nearestId ? ` · ${P.nearest}` : ''}
+        {topIsMine && nearestId ? `${countSepOf(lang)}${P.nearest}` : ''}
       </p>
       <div className="mp-hero-acts">
         <Directions m={top} name={nameOf(top, s.unnamedMosque)} wide />
@@ -728,8 +728,9 @@ export default function MosquesPremium() {
           <IcPin />
           {place ? (
             <>
-              {s.around}
-              <span className="mp-muted"> · {within}</span>
+              {/* the comma, where a dot beside the number reads as a zero, against the word before it */}
+              {dotZero(lang) ? `${s.around}،` : s.around}
+              <span className="mp-muted">{dotZero(lang) ? within : ` · ${within}`}</span>
             </>
           ) : (
             s.placeTitle

@@ -18,6 +18,19 @@ export function openPlace(lang: string, sura: number, aya: number) {
   navigate(quranPath(sura))
 }
 
+/** The same from a row that is an ayah (a bookmark), whose address goes on naming it (/quran/112/1): that address kept in the bar and in
+ *  the history, and the history's entry says it was opened as a place, so no panel stands over it (Quran.tsx). */
+export function openAyahPlace(lang: string, sura: number, aya: number) {
+  if (readMode(lang) === 'mushaf' && getMushafPrefs().edition !== 'text') return openPlace(lang, sura, aya)
+  navigate(quranPath(sura, aya), { state: { place: [sura, aya] } })
+}
+
+/** Whether the address's ayah was opened as a place: the entry's own ayah, and no other's. */
+export function openedAsPlace(sura: number, aya: number): boolean {
+  const p = (history.state as { place?: unknown } | null)?.place
+  return Array.isArray(p) && p[0] === sura && p[1] === aya
+}
+
 /** The ayah that `openPlace` asked for with a page's address, or undefined: the page alone was asked for. */
 export function placeAsked(page: number): [number, number] | undefined {
   const p = (history.state as { place?: unknown } | null)?.place

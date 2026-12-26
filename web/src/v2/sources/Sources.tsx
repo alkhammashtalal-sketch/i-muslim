@@ -3,6 +3,7 @@
 // last monthly check (from the Worker, never written by hand); «وجدت خطأ؟» opens «أبلغ عن خطأ» without a place; the
 // du'a at the foot as on the board. Opened from the settings and from every «عن المصدر» sheet. Its first card opens
 // «عن الترجمات» (add-on 0072-add160 §ج5).
+import { countSepOf, dotZero } from '../../i18n/digits'
 import { useQfExtras } from '../../quran/qf-extras'
 import { lazy, Suspense, useEffect, useState } from 'react'
 import type { Lang, SourcesStatus } from '../../../../shared/api'
@@ -72,9 +73,9 @@ function Row({ src, onOpen, status }: { src: Source; onOpen: (s: Source) => void
               <LatinRuns text={takeText(src, lang)} />
               {src.tail && (
                 <>
-                  {' · '}
+                  {countSepOf(lang)}
                   {src.tailLabel === 'licence' && `${s.licenceWord} `}
-                  <bdi dir="ltr">{src.tail}</bdi>
+                  <bdi dir="ltr">{src.tail.replace(' · ', dotZero(lang) ? ', ' : ' · ')}</bdi>
                 </>
               )}
             </>

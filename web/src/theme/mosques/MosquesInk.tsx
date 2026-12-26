@@ -14,7 +14,7 @@ import { createElement, Fragment, useId, useLayoutEffect, useRef, useState, type
 import { directions, OSM_ATTRIBUTION, OSM_COPYRIGHT_URL, type Mosque } from '../../daily/mosques'
 import { qiblaBearing } from '../../daily/qibla'
 import { useI18n } from '../../i18n'
-import { countSepOf } from '../../i18n/digits'
+import { countsApart, countSepOf } from '../../i18n/digits'
 import { openAppleDirections, openGoogleDirections } from '../../native/maps'
 import { ANSWER } from '../../v2/answer/strings'
 import { distanceText, duration, fill, num, plural, timeOf } from '../../v2/daily/format'
@@ -72,7 +72,7 @@ const Minaret = () => (
   </Ic>
 )
 
-const nameOf = (m: Pick<Mosque, 'name' | 'street'>, unnamed: string) => m.name ?? (m.street ? `${unnamed} · ${m.street}` : unnamed)
+const nameOf = (m: Pick<Mosque, 'name' | 'street'>, unnamed: string) => m.name ?? (m.street ? `${unnamed}${/^[0-9٠-٩۰-۹]/.test(m.street) ? '، ' : ' · '}${m.street}` : unnamed)
 
 /** «٣٥٠ م · نحو ٤ دقائق مشيًا», and «الأقرب إليك» where it is. */
 function Far({ metres, nearest = false }: { metres: number; nearest?: boolean }) {
@@ -83,7 +83,7 @@ function Far({ metres, nearest = false }: { metres: number; nearest?: boolean })
       {distanceText(metres, lang)}
       {countSepOf(lang)}
       {fill(P.walk, { d: plural(TODAY[lang].minutes, walkMinutes(metres), lang) })}
-      {nearest ? ` · ${P.nearest}` : ''}
+      {nearest ? `${countSepOf(lang)}${P.nearest}` : ''}
     </>
   )
 }
@@ -191,7 +191,7 @@ function Drawn({ p }: { p: MosquesPage }) {
       <div className="mo-loc">
         <span className="mo-loc-at">
           <Pin />
-          <span>{p.place ? `${s.around} · ${p.within}` : s.placeTitle}</span>
+          <span>{p.place ? countsApart(`${s.around} · ${p.within}`, lang) : s.placeTitle}</span>
         </span>
         <button type="button" className="ik-link ik-tap mo-loc-go" onClick={p.openPlace} aria-label={fill(s.changePlace, { place: s.around })} data-testid="mo-place">
           <span className="ik-link-t">{QIBLA_PREMIUM_TEXT[lang].changePlace}</span>

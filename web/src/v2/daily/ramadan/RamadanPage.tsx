@@ -33,7 +33,7 @@ import { daysText, RAMADAN_PATH } from './days-text'
 
 // The home card's line and path, read there without this page's code (add-on 0072-add160 §ب12).
 export { daysText, RAMADAN_PATH }
-import { countsApart, numberLocale } from '../../../i18n/digits'
+import { countsApart, digitsIn, numberLocale } from '../../../i18n/digits'
 
 /** The fasting adhkar, in the adhkar page all year (data/mawaqif.json «الصيام»; add-on 0072-add38 §1). */
 const toAdhkar = (e: MouseEvent) => {
@@ -420,6 +420,8 @@ export function Fatwa11916({ lang }: { lang: Lang }) {
   const f = fatwa('11916')
   if (!f) return null
   const said = cut(f.answer, ANSWER_11916)
+  // in the Arabic interface a source's Latin digits are Arabic, as everywhere (the council of 24 December, item 12); the words as stored
+  const shown = (t: string) => (lang === 'ar' ? digitsIn(t, lang) : t)
   return (
     <section className="dt-card dt-pad" aria-labelledby="rm-fatwa-h" data-testid="ramadan-fatwa">
       <h2 id="rm-fatwa-h">{R.aboutSuhoor}</h2>
@@ -446,17 +448,17 @@ export function Fatwa11916({ lang }: { lang: Lang }) {
           </h3>
           <p className="dt-label">{s.question}</p>
           <p className="dt-fatwa-text" lang="ar" dir="rtl">
-            <StoredText text={f.question} />
+            <StoredText text={shown(f.question)} />
           </p>
           <p className="dt-label">{s.answer}</p>
           <p className="dt-fatwa-text" lang="ar" dir="rtl">
-            <StoredText text={f.answer} />
+            <StoredText text={shown(f.answer)} />
           </p>
           {f.footnotes && (
             <ol className="rm-footnotes" lang="ar" dir="rtl">
               {f.footnotes.map((n, i) => (
                 <li key={i}>
-                  <StoredText text={n} />
+                  <StoredText text={shown(n)} />
                 </li>
               ))}
             </ol>

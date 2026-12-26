@@ -8,6 +8,7 @@ import { fmt, numFmt } from '../quran/format'
 import { LEVELS } from '../trust/level-strings'
 import { InStyle } from '../v2/in-style'
 import { CONTENT_COUNTS, hasMukhtasar, uiName } from '../v2/lang/served'
+import { countSepOf } from '../i18n/digits'
 import { sitePage } from '../v2/site/links'
 import { SITE_LINKS } from '../v2/site/strings'
 import { SOURCES_UI } from '../v2/sources/strings'
@@ -149,7 +150,7 @@ export function About() {
             <span dir="ltr" lang="en">
               {x.pages.map((u, n) => (
                 <span key={u}>
-                  {n > 0 && ' · '}
+                  {n > 0 && countSepOf(lang)}
                   {/* An address has no spaces: it breaks anywhere, or it is wider than the phone and the page moves sideways. */}
                   <a className="text-link" style={{ overflowWrap: 'anywhere', wordBreak: 'break-word' }} href={u} target="_blank" rel="noopener noreferrer">
                     {u.replace('https://', '')}

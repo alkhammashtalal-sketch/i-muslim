@@ -68,6 +68,10 @@
   line-height: 1.6;
   color: var(--muted);
 }
+/* (the note writes its own fade on itself, DraftMtNote.tsx: 3.7:1 here) */
+.lgi .lp-draft {
+  opacity: 1 !important;
+}
 .lgi .lp-mark {
   padding: 0;
   border-radius: 0;

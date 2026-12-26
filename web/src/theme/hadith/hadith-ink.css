@@ -186,7 +186,8 @@
   display: flex;
   order: 1;
   justify-content: center;
-  margin: 6px 0 0;
+  /* (the button's touch is 4 past its line: 8 from the source's over it) */
+  margin: 12px 0 0;
 }
 .hdi .cd-make {
   position: relative;
