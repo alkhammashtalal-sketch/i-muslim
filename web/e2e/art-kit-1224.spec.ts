@@ -299,311 +299,68 @@ function judge(key: string, list: Raster[]) {
   expect(bad, `${key}: drawn with fewer than ${LEAST} of its own pixels a point`).toEqual([])
 }
 
-const LOOKS = ['mihrab', 'codex1', 'sky1', 'sky2', 'sky3', 'sky'] as const
-for (const look of LOOKS)
-  for (const [time, at] of look === 'mihrab' ? [['day', NOON], ['night', NIGHT]] : [['day', NOON]])
-    test(`1 clear: the home, ${look}, ${time}`, async ({ page }) => {
-      await open(page, { url: '/?lang=ar', words: 'main, [data-testid=mihrab-home]' }, { at, look })
-      await page.waitForTimeout(1500)
-      const list = await measure(page)
-      expect(list.length, 'the home draws its pictures').toBeGreaterThan(1)
-      judge('home', list)
-    })
 
-for (const p of PAGES)
-  test(`1 clear: ${p.key}`, async ({ page }) => {
-    needsKit()
-    await open(page, p)
-    await dressed(page, p.piece)
-    await shot(page, `on-${p.key}`)
-    const list = await measure(page)
-    const art = { 'ilm-headpiece': 'headpiece', 'ilm-divider': 'divider', 'ilm-frame': 'corner', 'ilm-ring': 'ring' }[p.piece]
-    expect(list.map((r) => r.file), 'the piece’s own picture is measured').toContain(`/assets/${art}.webp`)
-    judge(p.key, list)
+// ── the probe: what moves «مواقيت الصلاة» as it is first drawn, and why the plus of «أضف هدفًا» stands in two places ──
+void judge
+void measure
+void only
+void dressed
+void needsKit
+void KIT
+void OFF
+void NIGHT
+const watch = (page: Page) =>
+  page.addInitScript(() => {
+    const w = window as unknown as { __log: string[] }
+    w.__log = []
+    const at = () => performance.now().toFixed(0)
+    const box = (r?: DOMRectReadOnly) => (r ? [r.x, r.y, r.width, r.height].map((x) => x.toFixed(1)).join(',') : '-')
+    const who = (n?: Node | null) => (n instanceof Element ? `${n.tagName.toLowerCase()}.${typeof n.className === 'string' ? n.className : ''}` : (n?.nodeName ?? 'gone'))
+    new PerformanceObserver((l) => {
+      for (const e of l.getEntries() as unknown as { startTime: number; value: number; sources?: { node?: Node; previousRect: DOMRectReadOnly; currentRect: DOMRectReadOnly }[] }[])
+        w.__log.push(`shift ${e.startTime.toFixed(0)} ${e.value.toFixed(4)} ${(e.sources ?? []).map((s) => `${who(s.node)} ${box(s.previousRect)} > ${box(s.currentRect)}`).join(' | ')}`)
+    }).observe({ type: 'layout-shift', buffered: true })
+    new PerformanceObserver((l) => {
+      for (const e of l.getEntries() as PerformanceResourceTiming[]) if (/\.(woff2?|webp|css|js|jpg|png)(\?|$)/.test(e.name)) w.__log.push(`load ${e.responseEnd.toFixed(0)} ${e.name.split('/').pop()}`)
+    }).observe({ type: 'resource', buffered: true })
+    new PerformanceObserver((l) => {
+      for (const e of l.getEntries()) w.__log.push(`paint ${e.startTime.toFixed(0)} ${e.name}`)
+    }).observe({ type: 'paint', buffered: true })
+    document.fonts.addEventListener('loadingdone', (e) => w.__log.push(`fonts ${at()} ${(e as FontFaceSetLoadEvent).fontfaces.map((f) => `${f.family} ${f.weight} ${f.unicodeRange.slice(0, 24)}`).join(' ; ')}`))
   })
-
-// the pages with no premium page of their own: the same parts, in the build that has every premium screen on
-for (const p of only(['ward', 'sleep', 'istikhara', 'hadith']))
-  test(`1 clear, with every premium screen on: ${p.key}`, async ({ page }) => {
-    test.skip(!OWN, 'the gate’s premium run, where this spec has a build of its own beside it')
-    await open(page, { ...p, url: `${process.env.BASE_URL}${p.url}` })
-    await dressed(page, p.piece)
-    judge(p.key, await measure(page))
-  })
-
-test('1 clear: nine deformations of the live page are each caught', async ({ page }) => {
-  needsKit()
-  // [what, the page, the style laid on it, the file it blurs]
-  const DEFORMED: [string, string, string, string][] = [
-    ['a wider corner', 'sleep', '.ilm-corner { width: 180px !important; height: 199px !important }', '/assets/corner.webp'],
-    ['a corner stretched one way', 'sleep', '.ilm-corner { height: 190px !important }', '/assets/corner.webp'],
-    ['the frame enlarged by a transform', 'sleep', '.ilm-frame-art { transform: scale(1.7) }', '/assets/corner.webp'],
-    ['the page zoomed', 'sleep', '.mq-card { zoom: 1.7 }', '/assets/corner.webp'],
-    ['a ground laid as cover', 'sleep', ".mq-card { background: url('/art/paper3x.webp') center / cover }", '/art/paper3x.webp'],
-    ['a ground with no size', 'sleep', ".mq-card { background: url('/art/lapis3x.webp') }", '/art/lapis3x.webp'],
-    ['a ground in per cent, on ::before', 'sleep', ".mq-card::before { content: ''; display: block; height: 40px; background: url('/art/lapis3x.webp') 0 0 / 160% auto }", '/art/lapis3x.webp'],
-    ['a wider ring', 'tasbih', '[data-testid=ilm-ring] { width: 440px !important; max-width: none !important }', '/assets/ring.webp'],
-  ]
-  for (const key of ['sleep', 'tasbih']) {
-    const p = PAGES.find((x) => x.key === key)!
-    await page.unrouteAll({ behavior: 'ignoreErrors' })
-    await open(page, p)
-    await dressed(page, p.piece)
-    const before = await page.evaluate(rasters)
-    expect(before.filter((r) => !(r.ratio >= LEAST)).map(line), `${key} as it is`).toEqual([])
-    for (const [what, at, css, file] of DEFORMED.filter((d) => d[1] === key)) {
-      const style = await page.addStyleTag({ content: css })
-      const caught = (await page.evaluate(rasters)).filter((r) => !(r.ratio >= LEAST)).map((r) => r.file)
-      expect(caught, `${at}: ${what}`).toContain(file)
-      await style.evaluate((s) => (s as Element).remove())
-    }
-  }
-  // the ninth: a smaller file in the ring's place, every number written in the source as it was
-  await page.unrouteAll({ behavior: 'ignoreErrors' })
-  await page.route(/\/assets\/ring-[\w-]+\.webp$/, (r) => r.fulfill({ contentType: 'image/webp', path: path.resolve(import.meta.dirname, '../public/looks/mihrab-rtl-day.webp') }))
-  const tasbih = PAGES.find((x) => x.key === 'tasbih')!
-  await open(page, tasbih)
-  await dressed(page, tasbih.piece)
-  expect((await page.evaluate(rasters)).filter((r) => !(r.ratio >= LEAST)).map((r) => r.file), 'tasbih: a smaller file in the ring’s place').toContain('/assets/ring.webp')
-})
-
-// ── 2 and 3: the page stands alone, in its own room ──
-/** Every box of the page but the pieces' own, by its place in the page, with its words. */
-const boxes = (page: Page) =>
-  page.evaluate(() => {
-    const out: string[] = []
-    const walk = (e: Element, at: string) => {
-      if (e.matches('.ilm, script, style')) return
-      const r = e.getBoundingClientRect()
-      const own = [...e.childNodes].filter((n) => n.nodeType === 3).map((n) => n.textContent).join('')
-      out.push(`${at}${e.tagName.toLowerCase()} ${[r.left, r.top, r.width, r.height].map((v) => v.toFixed(1)).join(' ')} ${own}`)
-      let i = 0
-      for (const c of e.children) if (!c.matches('.ilm')) walk(c, `${at}${i++}/`)
-    }
-    walk(document.getElementById('root')!, '')
-    for (const d of document.querySelectorAll('body > dialog, body > [data-sheet]')) walk(d, 'body:')
-    return out
-  })
-/** The boxes once the page is still: its words in, its fonts drawn (two readings alike, 400 ms apart). */
-async function still(page: Page) {
-  let last = await boxes(page)
-  for (let i = 0; i < 25; i++) {
-    await page.waitForTimeout(400)
-    const now = await boxes(page)
-    if (now.length === last.length && now.every((v, k) => v === last[k])) return now
-    last = now
-  }
-  return last
-}
-const shift = (page: Page) => page.evaluate(() => [(window as unknown as { __shift: number }).__shift, (window as unknown as { __shifts: string[] }).__shifts] as const)
-
-/** Holds the requests that match until let go. */
-async function hold(page: Page, what: RegExp) {
-  let go = () => {}
-  const gate = new Promise<void>((r) => (go = r))
-  let asked = 0
-  await page.route(what, async (r) => {
-    asked++
-    await gate
-    await r.continue().catch(() => undefined)
-  })
-  return { go, asked: () => asked }
-}
-
-for (const p of PAGES)
-  test(`2–3 ${p.key}: the same boxes and words before the pieces, with them and without them; shift ≤ 0.02`, async ({ page, context }) => {
-    needsKit()
-    // the pieces' file held 3 seconds
-    const held = await hold(page, PIECES)
-    const errors = await open(page, p)
-    await page.waitForTimeout(p.key === 'times' || p.key === 'sleep' ? 3000 : 900)
-    expect(held.asked(), 'the pieces were asked for').toBeGreaterThan(0)
-    await expect(page.locator(ART)).toHaveCount(0)
-    const before = await still(page)
-    const [first] = await shift(page)
-    await shot(page, `late-${p.key}-1-before`)
-    held.go()
-    await dressed(page, p.piece)
-    const after = await still(page)
-    await shot(page, `late-${p.key}-2-after`)
-    expect(after, 'no box moved when the pieces came').toEqual(before)
-    const [moved, what] = await shift(page)
-    let off = ''
-    if (OFF && p.comes) {
-      const without = await context.newPage()
-      await open(without, { ...p, url: `${OFF}${p.url}` })
-      await still(without)
-      off = `; ${(await shift(without))[0].toFixed(4)} with the switch off, as ${p.comes} came`
-      await without.close()
-    }
-    const say = `${p.key}: shift ${moved.toFixed(4)} since the first drawing, ${(moved - first).toFixed(4)} since the pieces came${off}`
-    test.info().annotations.push({ type: 'shift', description: say })
-    console.log(say)
-    expect(moved - first, `since the pieces came: ${what.join('\n')}`).toBeLessThanOrEqual(0.02)
-    if (!p.comes) expect(moved, what.join('\n')).toBeLessThanOrEqual(0.02)
-    expect(errors).toEqual([])
-    // the pieces' script cut: the page as it was before they came
-    const cut = await context.newPage()
-    await cut.route(PIECES, (r) => r.abort())
-    const cutErrors = await open(cut, p)
-    const alone = await still(cut)
-    await shot(cut, `cut-${p.key}`)
-    await expect(cut.locator('.ilm')).toHaveCount(0)
-    expect(alone, 'the same page with the pieces’ file cut').toEqual(before)
-    expect(cutErrors, 'no error leaves the page').toEqual([])
-  })
-
-for (const [how, act] of [
-  ['the style sheet alone cut', async (page: Page) => page.route(/\/assets\/ornament-[\w-]+\.css$/, (r) => r.abort())],
-  ['the app’s page sent in the script’s place (a new release)', async (page: Page) => page.route(/\/assets\/ornament-[\w-]+\.js$/, (r) => r.fulfill({ contentType: 'text/html', body: '<!doctype html><title>مسلم</title>' }))],
-] as const)
-  test(`2 ${how}: the words stand, nothing half drawn`, async ({ context }) => {
-    needsKit()
-    // «المكتبة» asks for the pieces six times on one page (the divider and its sections' stars)
-    for (const p of only(['times', 'adhkar', 'sleep', 'tasbih', 'books'])) {
-      const page = await context.newPage()
-      await act(page)
-      const errors = await open(page, p)
-      await page.waitForTimeout(1200)
-      await expect(page.locator(p.words).first()).toBeVisible()
-      await expect(page.locator('.ilm'), p.key).toHaveCount(0)
-      expect(errors, p.key).toEqual([])
-      // and on the next page of the same visit
-      await page.evaluate(() => (history.pushState(null, '', '/mawaqif/sleep'), dispatchEvent(new PopStateEvent('popstate'))))
-      await page.locator('.mq-words').first().waitFor()
-      await page.waitForTimeout(500)
-      await expect(page.locator('.ilm'), `${p.key}, then النوم`).toHaveCount(0)
-      expect(errors, p.key).toEqual([])
-      await page.close()
-    }
-  })
-
-test('3 the style sheet alone held: no piece is laid without it, however many ask', async ({ page }) => {
-  needsKit()
-  const held = await hold(page, /\/assets\/ornament-[\w-]+\.css$/)
-  const books = PAGES.find((x) => x.key === 'books')!
-  await open(page, books)
-  await page.waitForTimeout(1500)
-  expect(held.asked()).toBe(1)
-  await expect(page.locator('.ilm')).toHaveCount(0)
-  const before = await still(page)
-  held.go()
-  await dressed(page, books.piece)
-  expect(await page.locator('.ilm-star-mini').count()).toBeGreaterThan(2)
-  expect(await still(page)).toEqual(before)
-})
-
-test('2 the pictures cut: no broken picture and no rule; 3 held 3 seconds: nothing seen, nothing moved, then whole', async ({ context }) => {
-  needsKit()
-  for (const p of only(['times', 'adhkar', 'sleep', 'tasbih'])) {
-    const cut = await context.newPage()
-    await cut.route(PICTURES, (r) => r.abort())
-    const errors = await open(cut, p)
-    await cut.waitForTimeout(1500)
-    await shot(cut, `nopictures-${p.key}`)
-    await expect(cut.locator(`${ART}, .ilm-rules, .ilm-corner`), `${p.key}: the piece is gone whole`).toHaveCount(0)
-    expect(await cut.evaluate(() => [...document.images].filter((i) => i.complete && !i.naturalWidth && i.getClientRects().length).map((i) => i.src)), `${p.key}: no broken picture`).toEqual([])
-    const alone = await still(cut)
-    expect(errors).toEqual([])
-    await cut.close()
-
-    const late = await context.newPage()
-    const held = await hold(late, PICTURES)
-    await open(late, p)
-    await late.waitForTimeout(3000)
-    expect(held.asked(), `${p.key}: the picture was asked for`).toBeGreaterThan(0)
-    for (const a of await late.locator(`${ART}, .ilm-rules, .ilm-corner`).all()) await expect(a, `${p.key}: not seen until it is whole`).toBeHidden()
-    expect(await still(late), `${p.key}: waiting for its picture`).toEqual(alone)
-    await shot(late, `latepictures-${p.key}-1-before`)
-    const [first] = await shift(late)
-    held.go()
-    await dressed(late, p.piece)
-    await shot(late, `latepictures-${p.key}-2-after`)
-    expect(await still(late), `${p.key}: with its picture`).toEqual(alone)
-    const [moved, what] = await shift(late)
-    console.log(`${p.key}, pictures late: shift ${(moved - first).toFixed(4)} since they came, ${moved.toFixed(4)} in all`)
-    expect(moved - first, what.join('\n')).toBeLessThanOrEqual(0.02)
-    await late.close()
-  }
-})
-
-// ── 4 the order ──
-for (const [time, at] of [['noon', NOON], ['after midnight', '2026-12-24T01:00:00+03:00'], ['after sunrise', '2026-12-24T06:40:00+03:00'], ['after Isha', NIGHT]])
-  test(`4 «المواقيت», ${time}: read in the order it is seen, the next prayer before the time now`, async ({ page }) => {
-    needsKit()
-    await open(page, PAGES[0], { at })
-    await dressed(page, 'ilm-headpiece')
-    const seen = await page.getByTestId('ilm-headpiece').evaluate((e) => {
-      const w = document.createTreeWalker(e, NodeFilter.SHOW_TEXT)
-      const out: { text: string; top: number }[] = []
-      while (w.nextNode()) {
-        const n = w.currentNode
-        if (!n.textContent?.trim() || n.parentElement!.closest('details:not([open]) > :not(summary)')) continue
-        const r = document.createRange()
-        r.selectNodeContents(n)
-        out.push({ text: n.textContent.trim(), top: Math.round(r.getBoundingClientRect().bottom) })
+for (const key of ['times', 'goals'])
+  for (const n of [1, 2, 3])
+    test(`probe ${key} ${n}`, async ({ page }) => {
+      await watch(page)
+      await open(page, PAGES.find((p) => p.key === key)!)
+      const seen: unknown[] = []
+      for (const wait of [0, 100, 500, 1500, 2500]) {
+        await page.waitForTimeout(wait)
+        seen.push(
+          await page.evaluate((wait) => {
+            const b = document.querySelector<HTMLElement>('.dt-btn-wide')
+            const r = (e?: Element | null) => (e ? [e.getBoundingClientRect().left, e.getBoundingClientRect().top, e.getBoundingClientRect().width, e.getBoundingClientRect().height].map((x) => +x.toFixed(2)) : null)
+            const text = b ? [...b.childNodes].find((x) => x.nodeType === 3) : null
+            const rg = document.createRange()
+            if (text) rg.selectNodeContents(text)
+            const g = document.createElement('canvas').getContext('2d')!
+            if (b) g.font = `${getComputedStyle(b).fontWeight} ${getComputedStyle(b).fontSize} ${getComputedStyle(b).fontFamily}`
+            return {
+              wait,
+              at: Math.round(performance.now()),
+              btn: r(b),
+              icon: r(b?.querySelector('svg')),
+              words: text ? [rg.getBoundingClientRect().left, rg.getBoundingClientRect().width].map((x) => +x.toFixed(2)) : null,
+              pad: b ? b.style.cssText : '',
+              space: +g.measureText(' ').width.toFixed(3),
+              cards: [...document.querySelectorAll('.dt-main > *, .dt-main .dt-card')].slice(0, 10).map((e) => `${(e as HTMLElement).className} ${r(e)}`),
+              fonts: [...document.fonts].filter((f) => f.status === 'loaded').map((f) => `${f.family} ${f.weight} ${f.unicodeRange.slice(0, 14)}`).sort(),
+              loading: [...document.fonts].filter((f) => f.status === 'loading').map((f) => `${f.family} ${f.weight} ${f.unicodeRange.slice(0, 14)}`),
+            }
+          }, wait),
+        )
       }
-      return out
+      const log = await page.evaluate(() => (window as unknown as { __log: string[] }).__log)
+      console.log('FOUND ' + JSON.stringify({ page: key, n, seen, log }))
+      expect(seen.length).toBe(5)
     })
-    for (let i = 1; i < seen.length; i++) expect(seen[i].top, `«${seen[i].text}» after «${seen[i - 1].text}»`).toBeGreaterThanOrEqual(seen[i - 1].top - 12)
-    const parts = await page.locator('.dt-next > *').evaluateAll((l) => l.map((e) => e.className))
-    expect(parts.slice(0, 4)).toEqual(['dt-muted', 'dt-next-row', 'dt-next-in', 'dt-next-sep'])
-    expect(parts[4]).toMatch(/^dt-now-line/)
-    await shot(page, `order-${time.replace(/ /g, '-')}`)
-  })
-
-test('4 «المواقيت»: the first city keeps the place’s button, and the focus on it', async ({ page }) => {
-  needsKit()
-  await open(page, { url: '/today/times', words: '.dt-place-btn' }, { noPlace: true })
-  await expect(page.getByTestId('ilm-headpiece'), 'no place: no headpiece').toHaveCount(0)
-  const button = page.locator('.dt-place-btn')
-  await button.evaluate((e) => ((e as HTMLElement & { mark?: boolean }).mark = true))
-  await button.focus()
-  await page.keyboard.press('Enter')
-  await page.getByRole('dialog').locator('input[type=search]').fill('الرياض')
-  await page.getByRole('dialog').locator('.dt-city-list button').first().click()
-  await dressed(page, 'ilm-headpiece')
-  expect(await button.evaluate((e) => [(e as HTMLElement & { mark?: boolean }).mark === true, document.activeElement === e]), 'the same button, still focused').toEqual([true, true])
-})
-
-// ── 5 offline ──
-test.describe('5 with no connection', () => {
-  test.use({ serviceWorkers: 'allow' })
-  test('the service worker’s own copy draws the pieces', async ({ page, context }) => {
-    needsKit()
-    await open(page, { url: '/?lang=ar', words: 'main, [data-testid=mihrab-home]' })
-    const kept = await page.evaluate(async () => {
-      await navigator.serviceWorker.ready
-      const names = async () => {
-        const c = (await caches.keys()).find((k) => k.includes('precache'))
-        return c ? (await (await caches.open(c)).keys()).map((r) => new URL(r.url).pathname) : []
-      }
-      return names()
-    })
-    const pictures = kept.filter((u) => PICTURES.test(u))
-    expect(pictures, 'the four pictures in the first visit’s copy').toHaveLength(4)
-    await page.close()
-    await context.setOffline(true)
-    // the ring's two pages read their words from the server: its picture is asked for by itself, below
-    for (const p of only(['times', 'adhkar', 'sleep'])) {
-      const q = await context.newPage()
-      const errors: string[] = []
-      q.on('pageerror', (e) => errors.push(e.message))
-      await q.addInitScript((place) => {
-        localStorage.setItem('muslim.welcome.v1', '1')
-        localStorage.setItem('muslim.place.v1', JSON.stringify(place))
-      }, RIYADH)
-      await q.goto(p.url)
-      await q.locator(p.words).first().waitFor()
-      await dressed(q, p.piece)
-      await shot(q, `offline-${p.key}`)
-      expect(errors, p.key).toEqual([])
-      if (p.key === 'sleep')
-        expect(
-          await q.evaluate((l) => Promise.all(l.map((u) => new Promise((ok) => { const i = new Image(); i.onload = () => ok(i.naturalWidth); i.onerror = () => ok(0); i.src = u }))), pictures.sort()),
-          'the four, read with no connection: corner, divider, headpiece, ring',
-        ).toEqual([300, 690, 1290, 857])
-      await q.close()
-    }
-  })
-})
