@@ -412,6 +412,20 @@ async function walk(lang) {
 }
 
 // ---- the page between the bars
+/** Where Android has the page's own view and what holds it (the view hierarchy's «left,top-right,bottom», each within its parent, in the
+ *  screen's points), and the gesture bar as the window manager has it. */
+const laid = (short = false) =>
+  quiet(() => {
+    const lines = sh('dumpsys activity top').split('\n')
+    const at = lines.findIndex((l) => /CapacitorWebView\{/.test(l))
+    const box = (l) => `${/([A-Za-z]+)\{/.exec(l)?.[1]} ${/ (-?\d+,-?\d+-\d+,\d+)/.exec(l)?.[1]}`
+    if (short) return box(lines[at])
+    let from = at
+    while (from > 0 && !/DecorView[@{\[]/.test(lines[from])) from--
+    const bar = sh('dumpsys window displays').split('\n').filter((l) => /InsetsSource/.test(l) && /navigationBars|NAVIGATION_BAR/i.test(l)).map((l) => l.trim().slice(0, 170))
+    return [...lines.slice(from, at + 1).map(box), ...new Set(bar)].join(' | ')
+  }, 'not read')
+
 /** With a web view older than 140 the app keeps the page between the phone's bars (Capacitor pads the window), whose colours change
  *  with the pages: the welcome's painting, the lapis, the night, the paper. In the walk of 25 Dec 2026, on Android 10, the page
  *  was left under them from the first such change to the end: every head under the clock, in one language of the two. So:
@@ -450,6 +464,13 @@ async function bars() {
         const ok = !s.away && s.h === own && (keep || s.seen.every((h) => h === own))
         if (!ok) (bad++, quiet(() => shot(`bars-${lang}-${what.replace(/[^a-z]+/gi, '-').slice(0, 30)}`)))
         say(`${ok ? 'PASS' : 'FAIL'} ${name} ${what}: ${s.away ? 'the app is in the background, ' : ''}${s.h}${s.seen.length ? ` (given in between: ${s.seen.join(' ')})` : ''}`)
+        // Who is wrong: the phone's own layout, or the number the page has not been told yet? On 26 December (14) the page said 866 and
+        // the picture of the same moment showed it at its 842. So a fall at a change of the theme says where Android itself has the web
+        // view and the gesture bar, and reads the page again after it. The verdict above is not touched by it.
+        if (!ok && keep) {
+          say(`      the phone's layout: ${laid()}`)
+          for (const ms of [0, 1000, 3000, 6000]) (await sleep(ms), (s = await state()), say(`      ${ms} ms later the page says ${s.h}${s.seen.length ? `, told ${s.seen.join(' ')}` : ''}; the phone has ${laid(true)}`))
+        }
         await js(HOLD)
       }
       await js(HOLD)
