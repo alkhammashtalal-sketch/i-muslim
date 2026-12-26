@@ -343,5 +343,25 @@
   "kind": "digits latin-in-",
   "has": "a «IslamHouse ",
   "why": "«المكتبة»: IslamHouse's own number of a book, the end of its address, by which data/library.json names an edition with no title of its own: an identifier."
+ },
+ {
+  "kind": "digits latin-in-ar",
+  "has": "p.dt-fatwa-text",
+  "why": "Ibn Baz 11916 on the Ramadan page (data/fatwas.json): the stored fatwa and its three footnotes letter for letter, their numbers as its page writes them (CLAUDE.md §2 «بنصها», §3.4 «حرفًا بحرف»; review-ink-1226.md, 1)."
+ },
+ {
+  "kind": "digits latin-in-ar",
+  "has": "li «ذكره البيهقي في (السنن الكبرى)",
+  "why": "Ibn Baz 11916 on the Ramadan page (data/fatwas.json): the stored fatwa and its three footnotes letter for letter, their numbers as its page writes them (CLAUDE.md §2 «بنصها», §3.4 «حرفًا بحرف»; review-ink-1226.md, 1)."
+ },
+ {
+  "kind": "digits latin-in-ar",
+  "has": "li «رواه البخاري في (الأذان) باب الأذان قبل",
+  "why": "Ibn Baz 11916 on the Ramadan page (data/fatwas.json): the stored fatwa and its three footnotes letter for letter, their numbers as its page writes them (CLAUDE.md §2 «بنصها», §3.4 «حرفًا بحرف»; review-ink-1226.md, 1)."
+ },
+ {
+  "kind": "digits latin-in-ar",
+  "has": "li «من ضمن أسئلة مقدمة لسماحته من (المجلة ال",
+  "why": "Ibn Baz 11916 on the Ramadan page (data/fatwas.json): the stored fatwa and its three footnotes letter for letter, their numbers as its page writes them (CLAUDE.md §2 «بنصها», §3.4 «حرفًا بحرف»; review-ink-1226.md, 1)."
  }
 ]
