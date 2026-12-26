@@ -186,7 +186,8 @@ export type CardInput = {
 
 /**
  * The one gentle card to show now, or null: a needed permission the phone has refused, whose card was not closed
- * with «ليس الآن»; never on the journey's own day, and no new card on the day another was shown.
+ * with «ليس الآن»; never on the journey's own day, no new card on the day another was shown, and none in the day after the
+ * person answered the system's prompt from one (refused there, the same card came back in minutes, now for the settings).
  */
 export function nextCard(i: CardInput): Perm | null {
   const done = i.ledger.done ? Date.parse(i.ledger.done.at) : NaN
@@ -197,6 +198,8 @@ export function nextCard(i: CardInput): Perm | null {
     if (p === 'location' && i.hasPlace) continue
     // refused; or no answer on this phone (its card then asks with the system's prompt)
     if (!cardWanted(i.states[p])) continue
+    const asked = i.ledger.asked[p]
+    if (asked && i.now.getTime() - Date.parse(asked.at) < DAY_MS) return null
     // the card already up today stays; another waits for tomorrow
     if (shown && shown.perm !== p && i.now.getTime() - Date.parse(shown.at) < DAY_MS) return null
     return p
