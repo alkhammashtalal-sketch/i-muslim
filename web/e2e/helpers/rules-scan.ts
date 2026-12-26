@@ -348,6 +348,10 @@ export const measure = (page: Page, lang: string) =>
     }
     const box = (e: Element, words = false) => {
       if (!words && painted(e)) return e.getBoundingClientRect()
+      // an ayah's marker by its own box, 28 points, that its ring stands inside: in «حبر» the ring is a letter of the Complex's font, whose
+      // face is 49 points high for a ring of 25, and two of them on two lines were read 3.8 apart (run 51995730940), not 24.8
+      const ring = e.querySelector(':scope > .mkp')
+      if (ring) return ring.getBoundingClientRect()
       const rs: DOMRect[] = []
       const w = document.createTreeWalker(e, NodeFilter.SHOW_TEXT)
       for (let t = w.nextNode(); t; t = w.nextNode()) if (t.textContent?.trim() && !t.parentElement?.closest('.sr-only')) {
