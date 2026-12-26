@@ -233,6 +233,7 @@ export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasi
       const small = Math.abs(page.getBoundingClientRect().width - page.offsetWidth) > 1
       if (!line || small) return clearLine(page), set(0)
       const [y, bar, short] = [scrolled(page), barTop(page), restHeight() < SHORT]
+      console.log('FOOT', JSON.stringify({ page: Math.round(page.getBoundingClientRect().top), topbar: Math.round(document.querySelector('.topbar.v2')?.getBoundingClientRect().height ?? -1), under: !!under, n: turns.current.n, s }))
       // (the units given now, as the page draws them)
       const given = (parseFloat(getComputedStyle(page).getPropertyValue('--mh-cut')) || 0) * s
       // no city chosen yet: the button that asks for one stands in the place of the next prayer's line

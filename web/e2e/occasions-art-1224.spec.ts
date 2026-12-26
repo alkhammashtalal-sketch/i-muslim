@@ -1003,3 +1003,25 @@ for (const size of ['130%', '200%'])
     for (const lang of ALL) out.push(await look(lang, '2026-12-15T12:30', 500))
     expect(out.filter(Boolean)).toEqual([])
   })
+
+for (const [w, h, top, bottom] of [[320, 640, 20, 0], [390, 844, 47, 34]] as const)
+  test.only(`PROBE the first measures, ${w}`, async ({ page }) => {
+    const seen: string[] = []
+    page.on('console', (m) => m.text().startsWith('FOOT') && seen.push(m.text()))
+    await phone(page, [w, h, top], bottom)
+    await open(page, 'long', '/?lang=ar', { runs: true })
+    await page.waitForSelector('[data-testid=mihrab-occasion]')
+    await page.waitForTimeout(900)
+    console.log('SEEN', w, 'first', seen.splice(0).join(' | '))
+    for (let i = 0; i < 2; i++) {
+      const field = page.locator('main textarea').first()
+      await field.fill('zakat')
+      await field.press('Enter')
+      await expect(page.locator('[data-testid=mihrab-occasion]')).toHaveCount(0)
+      seen.length = 0
+      await page.evaluate(() => window.dispatchEvent(new Event('muslim:answer-back')))
+      await page.waitForSelector('[data-testid=mihrab-occasion]')
+      await page.waitForTimeout(900)
+      console.log('SEEN', w, 'back', i, seen.splice(0).join(' | '))
+    }
+  })
