@@ -1,7 +1,7 @@
 // «الأذكار» and the situations in the premium design (relay/w1/topics/mawaqif-premium.md B10; web/src/v2/polish/mawaqif),
 // on a build with VITE_POLISH_EMPTY=on, in Chrome at the iPhone 17 Pro Max's and the SE's sizes (Playwright, not the
-// simulator: so named in the shots), in Arabic, English and Urdu, by day (12:30) and by night (22:00):
-//   1 the home: three time cards, one marked «الآن» (partNow), the switch, the 28 situations in five groups in order;
+// simulator: so named in the shots), in Arabic, English and Urdu, by day (10:30) and by night (22:00):
+//   1 the home: three time cards, one marked «الآن» (nowPart; and none between noon and Asr), the switch, the 28 situations in five groups in order;
 //     no chip, so no button for the duplicate sections (item 6); every framed word and icon centred by its ink (helpers/
 //     ink.ts: ≤ 1.5 px or 4% of the frame), the cards' names and the switch AA in either light; by night the lapis;
 //   2 the switch: «أدعية» shows the five sections by their names; a section opens in the frame, and back comes home;
@@ -41,7 +41,8 @@ const DEVICES = [
   { key: 'iphone-17-pro-max', w: 440, h: 956, safe: 62, bottom: 34 },
   { key: 'iphone-se', w: 375, h: 667, safe: 20, bottom: 0 },
 ] as const
-const TIMES = { day: '2026-12-13T12:30:00+03:00', night: '2026-12-13T22:00:00+03:00' } as const
+// (before noon: between the noon prayer and Asr «الآن» stands under no list, adhkar-model.ts nowPart)
+const TIMES = { day: '2026-12-13T10:30:00+03:00', night: '2026-12-13T22:00:00+03:00' } as const
 const LANGS = ['ar', 'en', 'ur'] as const
 
 const INK: string[] = []
@@ -123,7 +124,7 @@ for (const d of DEVICES)
         await expect(page.locator('.mq-tc')).toHaveCount(3)
         await expect(page.getByTestId('mq-now')).toHaveCount(1)
         await expect(page.getByTestId('mq-now')).toHaveText(T.now)
-        // 12:30 in Riyadh is after Fajr and before Asr: the morning (adhkar-model.ts partNow); 22:00 the evening
+        // 10:30 in Riyadh is after Fajr and before noon: the morning (adhkar-model.ts nowPart); 22:00 the evening
         await expect(page.getByTestId(`mq-time-${at === 'day' ? 'morning' : 'evening'}`)).toHaveAttribute('aria-current', 'time')
         await expect(page.getByTestId('mq-tab-mawaqif')).toHaveText(T.tabMawaqif)
         await expect(page.getByTestId('mq-tab-mawaqif')).toHaveAttribute('aria-pressed', 'true')
