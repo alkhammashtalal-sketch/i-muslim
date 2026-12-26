@@ -439,7 +439,10 @@ struct MuslimMoreWidgets: WidgetBundle {
         FastingDaysWidget()
         ShareAjrWidget()
         LinksWidget()
-        if #available(iOS 16.0, *) { IftarWidget() }    // the Lock Screen's «الإفطار» (Ramadan 1.4.0)
+        // the Lock Screen's «الإفطار» (Ramadan 1.4.0). 16.1 and not 16.0: a bundle's own «if #available» came with 16.1, and under it
+        // the system's builder ends the extension («Fatal error: Unavailable»), every widget with it, on every iPhone from 16.0 on
+        // (Xcode 27's warning, proved on the Mac, 26 December 2026; worker/test/widget-bundle-1226.test.ts)
+        if #available(iOS 16.1, *) { IftarWidget() }
         // «مسار الشمس» follows in each bundle (Widgets.swift): on iOS 17+ with its looks (SunPathLook.swift)
     }
 }

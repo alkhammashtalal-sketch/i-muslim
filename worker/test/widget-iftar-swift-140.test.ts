@@ -204,7 +204,7 @@ describe.skipIf(!swiftc)('every text in the middle of its frame by its ink (CLAU
 describe('what the build carries', () => {
   it('the widget in both bundles through MuslimMoreWidgets, the complication after the four, no new file in the project', () => {
     const more = read('web/ios/App/MuslimWidgets/MoreWidgets.swift')
-    expect(more).toContain('if #available(iOS 16.0, *) { IftarWidget() }')
+    expect(more).toContain('if #available(iOS 16.1, *) { IftarWidget() }')
     expect(more).toContain('.supportedFamilies([.accessoryRectangular, .accessoryCircular])')
     expect(read('web/ios/App/MuslimWatchWidgets/Complications.swift')).toMatch(/HijriComplication\(\)\n\s+IftarComplication\(\)/)
     // the watch's first screen, approved, is as it was
