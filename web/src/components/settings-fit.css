@@ -50,6 +50,13 @@
   overflow-wrap: break-word;
 }
 
+/* The reciter's row at 320: room for a name's longest word beside his picture («Abdulrahman» was broken in Tagalog, whose label is long).
+ * In the reader's text size: at the phone's largest texts the room is the label's, and the name breaks as before. */
+.v2-set-row > .v2-set-value.v2-set-reciter {
+  justify-content: flex-end;
+  min-width: min(8.25rem, 100vw - 11rem);
+}
+
 /* The builder's entry (v2/home/sky/LookSettings.tsx) at 320: its two pages stand nearer its words, and nearer its edges. */
 @media (max-width: 340px) {
   .v2-build-entry {

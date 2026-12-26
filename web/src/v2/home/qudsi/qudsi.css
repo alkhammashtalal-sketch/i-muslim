@@ -71,19 +71,6 @@
   font-size: 0.8125rem;
   color: var(--dc-muted-text);
 }
-.qd-sub {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  column-gap: 10px;
-  row-gap: 2px;
-}
-.qd-said {
-  display: inline-flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 6px;
-}
 .qd-actions {
   margin-top: 12px;
   display: flex;

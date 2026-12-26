@@ -574,9 +574,6 @@
   width: 280px;
   height: 280px;
 }
-.tint-gold {
-  background: radial-gradient(circle, var(--tint-gold) 0%, rgba(255, 255, 255, 0) 66%);
-}
 .tint-blue {
   background: radial-gradient(circle, var(--tint-blue) 0%, rgba(255, 255, 255, 0) 66%);
 }
@@ -595,14 +592,6 @@
   align-items: center;
   justify-content: space-between;
   padding: 10px 16px 10px 8px;
-}
-.tile-gap {
-  flex: 1;
-  min-height: 12px;
-}
-.tile-sub {
-  font-size: 0.8125rem;
-  color: var(--muted);
 }
 .tile-title {
   font-size: 1.03125rem;

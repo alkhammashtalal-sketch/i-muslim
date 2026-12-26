@@ -49,7 +49,7 @@
   flex-direction: column;
   gap: 10px;
 }
-.hd-grade-line {
+.hd-grade > .hd-grade-line {
   margin: 0;
   font-size: 1.0625rem;
   font-weight: 500;
