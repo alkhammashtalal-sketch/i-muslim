@@ -369,6 +369,8 @@ describe('the search', () => {
     expect(Q.fold('قاری')).toBe(Q.fold('قاري'))
     expect(Q.fold('کتاب')).toBe(Q.fold('كتاب'))
     expect(Q.fold('پشتیبان‌گیری')).toBe(Q.fold('پشتیبانگیری'))
+    // (a long name's place to break is no letter: the designs' names, 26 December 2026)
+    expect(Q.fold('Die marokka\u00adnische Rete')).toBe('die marokkanische rete')
     expect(Q.fold('Récitateur')).toBe('recitateur')
     expect(Q.fold('İmsak')).toBe('imsak')
     expect(Q.fold('Cỡ chữ')).toBe(Q.fold('co chu'))

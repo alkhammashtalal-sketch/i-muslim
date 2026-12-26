@@ -63,12 +63,20 @@ describe('the words of the lists and titles, whole in the 32 languages (the scan
     expect(read('v2/longest-word.ts')).toContain('const room = el.clientWidth - (parseFloat(cs.paddingLeft) || 0) - (parseFloat(cs.paddingRight) || 0)')
   })
   it('a name with a long word has its place to break, a soft hyphen, and no other mark', () => {
+    // (a pack is a table of tables: every text in it, however deep)
+    const texts = (x: unknown, at: string): [string, string][] => (typeof x === 'string' ? [[at, x]] : x && typeof x === 'object' ? Object.entries(x).flatMap(([k, v]) => texts(v, `${at}.${k}`)) : [])
+    let broken = 0
     for (const l of INTERFACE_LANGS) {
       const f = path.join(SRC, 'i18n/packs', `${l}.json`)
       if (!fs.existsSync(f)) continue
-      for (const [k, v] of Object.entries(JSON.parse(fs.readFileSync(f, 'utf8')) as Record<string, unknown>))
-        if (typeof v === 'string' && v.includes('\u00ad')) expect(v, `${l} ${k}`).toMatch(/\p{L}\p{M}*\u00ad\p{L}/u)
+      for (const [k, v] of texts(JSON.parse(fs.readFileSync(f, 'utf8')), l))
+        if (v.includes('\u00ad')) {
+          broken++
+          // between two letters, wherever it stands
+          for (const part of v.matchAll(/\u00ad/g)) expect(`${v.slice(Math.max(0, part.index - 3), part.index)}|${v.slice(part.index + 1, part.index + 2)}`, k).toMatch(/\p{L}\p{M}*\|\p{L}/u)
+        }
     }
+    expect(broken).toBeGreaterThan(14)
   })
   it('two credits one under the other, a word alone in its button, and the answer’s last part with no card of its own', () => {
     expect(rule(read('v2/daily/tools.css'), '.dhikr-hisn .src a')).toContain('padding: 4px 0;')

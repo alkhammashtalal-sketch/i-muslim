@@ -26,6 +26,12 @@
  },
  {
   "kind": "card: ",
+  "page": "ward",
+  "has": "span.dt-grade «",
+  "why": "The hadith’s grade in the source’s own words, a badge in the source’s box that takes two lines or more: a label, not a card."
+ },
+ {
+  "kind": "card: ",
   "has": ".rd-ayah-box «",
   "why": "The source's own text in its quotation box (CLAUDE.md §3.1 «النص الأصلي في صندوق اقتباس»): a named ornament, accepted by the coordinator, 25 December 2026 20:20, 28.2."
  },
@@ -58,7 +64,7 @@
  },
  {
   "kind": "card: ",
-  "has": "mark «",
+  "has": "card: mark «",
   "why": "A highlight of words inside the text, not a box."
  },
  {
@@ -109,7 +115,8 @@
  {
   "kind": "clip: ",
   "has": "by span.lbp-spt.is-more",
-  "why": "A book’s title longer than its spine ends in the book’s own fade (the whole title is under the shelf when the book is pressed)."
+  "most": 3,
+  "why": "A title on two lines down its spine: the face’s own box is a point or two wider than its line across the spine (1.7 and 1.8 px on 26 December 2026), its letters are not."
  },
  {
   "kind": "edge: ",

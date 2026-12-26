@@ -1,6 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Browser, type Page } from '@playwright/test'
+import { workerRoutes } from './helpers/worker-data'
 
 // Every daily page's edges on a phone (CLAUDE.md §8, Talal 16 Dec 11:30, «حتى لا يتكرر» 4; relay/w1/topics/talal-1216-review.md
 // §2: «يتلاشى بقناع ناعم (نحو 24pt)، ولا يُغطّى بشريط صلب أبدًا»), at rest and after the page has moved 300 and 800 px, at
@@ -47,7 +48,7 @@ const PAGES: [key: string, route: string, time?: string][] = [
   ['lesson', '/today/lesson/prayer'],
 ]
 
-async function open(browser: Browser, sz: Size, route: string, time: string, lang = 'ar', ready = '.dt-screen .dt-head h1') {
+async function open(browser: Browser, sz: Size, route: string, time: string, lang = 'ar', ready = '.dt-screen .dt-head h1', texts = false) {
   const ctx = await browser.newContext({ viewport: { width: sz.w, height: sz.h }, deviceScaleFactor: sz.dpr, isMobile: true, hasTouch: true, locale: 'ar', timezoneId: 'Asia/Riyadh', serviceWorkers: 'block' })
   const page = await ctx.newPage()
   const cdp = await ctx.newCDPSession(page)
@@ -55,6 +56,8 @@ async function open(browser: Browser, sz: Size, route: string, time: string, lan
   await page.clock.setFixedTime(new Date(time))
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
   await page.route((u) => u.pathname.startsWith('/api/'), (r) => r.abort())
+  // (the texts of the pages that ask our server for them: its own answers, from the samples where the rows are not at hand)
+  if (texts) await workerRoutes(page, undefined, { samples: true })
   await page.addInitScript((lang) => {
     if (location.protocol === 'about:') return
     localStorage.setItem('muslim.welcome.v1', '1')
@@ -223,7 +226,7 @@ const OTHERS: [key: string, route: string, ready: string][] = [
   ['sura', '/quran/2', '[data-aya], .rd-ayah, main'],
   ['mushaf', '/quran/page/3', '.mp-page, main'],
   ['books', '/books', 'main'],
-  ['hadith', '/hadith/3702', 'main'],
+  ['hadith', '/hadith/4560', 'main'],
   ['adhkar', '/today/adhkar', 'main'],
   ['names', '/today/names', 'main'],
   ['forty', '/today/forty', '.dt-screen'],
@@ -234,27 +237,39 @@ const OTHERS: [key: string, route: string, ready: string][] = [
   ['about', '/#about', '#about, main'],
   ['start', '/start/islam', '.dt-screen'],
 ]
-/** What moves on the page: the widest, highest box that scrolls (marked, for the measure's rules), or the document. */
+/** The pages that go from side to side and not down, by name: whatever else does not move under the finger here falls. */
+const STILL = ['mushaf']
+/** What moves on the page: the widest, highest box that scrolls (marked, for the measure's rules), or the document. A page shorter than
+ *  its room (a text that is not among the samples) is given a blank end, so what it shows does go up behind the clock: before it, eight
+ *  pages of fourteen stood still on GitHub and passed for having moved (the third reading, 26 December 2026). */
 const mover = (page: Page) =>
   page.evaluate(() => {
     document.querySelectorAll('[data-top-probe]').forEach((e) => e.removeAttribute('data-top-probe'))
     const all = [...document.querySelectorAll<HTMLElement>('body *')].filter((e) => {
       const cs = getComputedStyle(e)
-      return /auto|scroll/.test(cs.overflowY) && e.scrollHeight > e.clientHeight + 8 && e.clientWidth >= innerWidth * 0.9 && e.clientHeight >= innerHeight * 0.5 && e.checkVisibility()
+      return /auto|scroll/.test(cs.overflowY) && e.clientWidth >= innerWidth * 0.9 && e.clientHeight >= innerHeight * 0.5 && e.checkVisibility()
     })
-    const sc = all.sort((a, b) => b.clientHeight - a.clientHeight)[0]
-    if (!sc) return { name: document.scrollingElement!.scrollHeight > innerHeight + 8 ? 'the document' : '', top: 0, end: document.scrollingElement!.scrollHeight - innerHeight }
+    const goes = (e: HTMLElement) => e.scrollHeight > e.clientHeight + 8
+    const sc = all.sort((a, b) => Number(goes(b)) - Number(goes(a)) || b.clientHeight - a.clientHeight)[0]
+    if (!sc) return { name: document.scrollingElement!.scrollHeight > innerHeight + 8 ? 'the document' : '', top: 0, end: document.scrollingElement!.scrollHeight - innerHeight, room: false }
+    const room = sc.scrollHeight - sc.clientHeight < 800
+    if (room) {
+      const end = document.createElement('div')
+      end.style.cssText = `flex:none;height:${800 + sc.clientHeight}px`
+      sc.append(end)
+    }
     sc.setAttribute('data-top-probe', '')
-    return { name: sc.className || sc.tagName, top: sc.getBoundingClientRect().top, end: sc.scrollHeight - sc.clientHeight }
+    return { name: sc.className || sc.tagName, top: sc.getBoundingClientRect().top, end: sc.scrollHeight - sc.clientHeight, room }
   })
 
 for (const sz of SIZES)
-  test(`every other page at ${sz.name}: nothing behind the phone’s clock but the page’s own ground, at rest and moved`, async ({ browser }) => {
+  test(`every other page at ${sz.name}: moved 300 and 800 px, nothing behind the phone’s clock that was not there at rest`, async ({ browser }) => {
     test.setTimeout(OTHERS.length * 45_000)
     const bad: string[] = []
     const seen: string[] = []
+    const still: string[] = []
     for (const [key, route, ready] of OTHERS) {
-      const opened = await open(browser, sz, route, DAY, 'ar', ready).catch((e: Error) => void bad.push(`${key}: did not open (${e.message.split('\n')[0]})`))
+      const opened = await open(browser, sz, route, DAY, 'ar', ready, true).catch((e: Error) => void bad.push(`${key}: did not open (${e.message.split('\n')[0]})`))
       if (!opened) continue
       const { ctx, page } = opened
       const m = await mover(page)
@@ -278,13 +293,15 @@ for (const sz of SIZES)
         // the edge at the area's foot: how much darker or lighter the row under it is than the row over it, over the whole width
         const all = await rowsApart(page, shown, shown, sz.dpr)
         const step = Math.abs(all[sz.top].a - all[sz.top - 1].a)
-        seen.push(`${key}@${want}${y === want ? '' : `(${y})`} ${m.name} top ${Math.round(m.top)}: area ${most}, step ${step.toFixed(1)}`)
+        seen.push(`${key}@${want}${y === want ? '' : `(${y})`} ${m.name}${m.room ? ' +' : ''} top ${Math.round(m.top)}: area ${most}, step ${step.toFixed(1)}`)
+        if (want && y !== want) still.push(`${key}${y ? ` (${want}: ${y})` : ''}`)
         if (most > 3) bad.push(`${key}@${want}: the status area is not as at rest (${most} of 255 at row ${d.findIndex((r) => r.most === most)})`)
       }
       await ctx.close()
     }
     console.log(`FOUND ${JSON.stringify({ size: sz.name, seen })}`)
     expect([...new Set(bad)], bad.join('\n')).toEqual([])
+    expect([...new Set(still)], 'pages that did not move').toEqual(STILL)
   })
 
 for (const time of [DAY, NIGHT])
