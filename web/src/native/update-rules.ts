@@ -53,8 +53,10 @@ export function compareVersions(a: unknown, b: unknown): number | null {
 const isDate = (v: unknown): v is string => typeof v === 'string' && Number.isFinite(Date.parse(v))
 const storeUrl = (v: unknown): string | null => (typeof v === 'string' && /^(https:\/\/|market:\/\/|itms-apps:\/\/)[^\s]+$/.test(v) ? v : null)
 
-/** An https address of at most 60 characters: what a code of the share pictures holds at the size it is drawn (33 modules). */
-const shareUrl = (v: unknown): string | null => (typeof v === 'string' && v.length <= 60 && /^https:\/\/[a-z0-9-]+(\.[a-z0-9-]+)+(\/[A-Za-z0-9/_-]*)?$/.test(v) ? v : null)
+/** An https address of at most 60 characters: what a code of the share pictures holds at the size it is drawn (33 modules). Never one of
+ *  workers.dev: that address has a personal name in it, and this is a text people read (reply 0037 §3.3). */
+const shareUrl = (v: unknown): string | null =>
+  typeof v === 'string' && v.length <= 60 && /^https:\/\/[a-z0-9-]+(\.[a-z0-9-]+)+(\/[A-Za-z0-9/_-]*)?$/.test(v) && !/\.workers\.dev(\/|$)/.test(v) ? v : null
 
 function platformInfo(v: unknown): PlatformInfo {
   const o = (v && typeof v === 'object' ? v : {}) as Record<string, unknown>

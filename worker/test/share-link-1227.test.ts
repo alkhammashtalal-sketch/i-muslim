@@ -52,7 +52,8 @@ describe('the app’s link', () => {
   })
 
   it('only a plain https address of at most 60 characters; anything else is dropped, on the server and on the device', () => {
-    for (const bad of ['http://muslim.example/get', 'javascript:alert(1)', 'https://a b.example', 'https://muslim.example/get?x=1', 'https://user@muslim.example', `https://${'m'.repeat(60)}.example`, 'https://localhost', '', 5, {}, null]) {
+    // (GET: the site's present address, a personal name in it: never in a text people read)
+    for (const bad of [GET, 'https://x.workers.dev', 'http://muslim.example/get', 'javascript:alert(1)', 'https://a b.example', 'https://muslim.example/get?x=1', 'https://user@muslim.example', `https://${'m'.repeat(60)}.example`, 'https://localhost', '', 5, {}, null]) {
       expect(parseReply({ share: bad })!.share, String(bad)).toBeNull()
       keep(bad)
       expect(servedShare(), String(bad)).toBeNull()
