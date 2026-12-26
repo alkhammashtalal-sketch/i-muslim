@@ -105,8 +105,12 @@
   align-items: center;
   gap: 10px;
   flex-wrap: wrap;
-  margin: 10px 0 8px;
+  margin: 10px 0 4px;
   font-size: 0.9375rem;
+}
+/* (its room on the page: the answer's card, read after this file, takes the line's margins away) */
+.hd-part > .hd-grade-line {
+  margin: 10px 0 8px;
 }
 .hd-weak-note {
   margin: 4px 0 6px;

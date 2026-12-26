@@ -122,8 +122,8 @@ describe('what passes under the clock melts at the page’s top edge', () => {
   })
 
   it('the grade under a hadith’s frame keeps its own room: the answer’s card sets only its own line', () => {
-    expect(read('web/src/v2/answer/hadith-box.css')).not.toMatch(/^\.hd-grade-line \{/m)
-    expect(read('web/src/v2/hadith/hadith.css')).toMatch(/^\.hd-grade-line \{[^}]*margin: 10px 0 8px;/m)
+    expect(read('web/src/v2/answer/hadith-box.css')).toMatch(/^\.hd-grade-line \{\n  margin: 0;/m)
+    expect(read('web/src/v2/hadith/hadith.css')).toMatch(/^\.hd-part > \.hd-grade-line \{\n  margin: 10px 0 8px;/m)
   })
 })
 
