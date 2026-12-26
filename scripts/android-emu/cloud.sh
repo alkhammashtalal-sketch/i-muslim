@@ -16,6 +16,7 @@
 #           view is Chrome 74) and on a later one, then: node walk-cmp.mjs <walk-ar.json of 29> <walk-ar.json of 34>
 #   bars    the page's place between the phone's bars, on a web view older than 140: it never moves, whatever changes them
 #   typing  what is drawn while a person types, in pictures: a plain page, the home, and the home without one kind of style at a time
+#   cure    the band of the home drawn twice over the keyboard (web views 124 to 134): as it is, and with two ways of drawing it anew
 #   field   the question's field on the home, pressed eight times: over the keyboard or under it, and all that moves, frame by frame
 #   cloud.sh build | cloud.sh <check>. APP: the checkout under test. OUT: what is uploaded. API: 29, 34, 35, 36, 37.0.
 # THE DATA: data/ is not in git (CLAUDE.md §7), so the app is built without the offline copy. No secret, no key of ours (a
@@ -356,6 +357,7 @@ typing() {
   crashes
 }
 field() { typing 8; }
+cure() { typing -4; }
 
 # A day of its own, the same on every phone, so two phones' pages hold the same words (a day near today: the server's
 # certificate must stand in it)
@@ -367,7 +369,7 @@ walk() {
   crashes
 }
 
-case "${1:-}" in build | back | bars | typing | field | exact | audio | listen | restart | tap | walk) ;; *) echo "cloud.sh build | back | bars | typing | field | exact | audio | listen | restart | tap | walk" >&2; exit 2 ;; esac
+case "${1:-}" in build | back | bars | typing | field | cure | exact | audio | listen | restart | tap | walk) ;; *) echo "cloud.sh build | back | bars | typing | field | exact | audio | listen | restart | tap | walk" >&2; exit 2 ;; esac
 if [ "$1" != build ] && [ -z "${GPU:-}" ]; then # the round as a process of its own, once for each drawing mode until its phone lasts
   : "${API:?}" "${APK:?}"; date > "$RES"; r=99
   for g in $GPUS; do

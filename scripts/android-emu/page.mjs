@@ -590,7 +590,13 @@ async function typing(homes = 0) {
     for (let n = 1; n <= 80; n++) html += n === 24 ? '<textarea style="display:block;box-sizing:border-box;width:100%;height:80px;font-size:18px"></textarea>' : line(n)
     document.body.innerHTML = html
   })()`
-  const ROUNDS = homes ? Array.from({ length: homes }, (_, i) => [`home-${i + 1}`, '']) : [
+  // `typing -4`: four rounds of the home as it is and four of each cure of the twice-drawn band: once the window has stood still for
+  // 400 ms the page's column is given its own layer for two frames, or a filter that shows nothing, so that every tile is drawn anew (hidden for a frame it
+  // would lose the field's focus, and the keyboard with it)
+  const AGAIN = (how) => `(() => { let t; addEventListener('resize', () => { clearTimeout(t); t = setTimeout(() => { const m = document.querySelector('main'); ${how} }, 400) }) })()`
+  const LAYER = AGAIN("m.style.willChange = 'transform'; requestAnimationFrame(() => requestAnimationFrame(() => { m.style.willChange = '' }))")
+  const FILTER = AGAIN("m.style.filter = 'opacity(0.999)'; requestAnimationFrame(() => requestAnimationFrame(() => { m.style.filter = '' }))")
+  const ROUNDS = homes < 0 ? Array.from({ length: -homes }, (_, i) => [[`cure-none-${i + 1}`, ''], [`cure-layer-${i + 1}`, LAYER], [`cure-filter-${i + 1}`, FILTER]]).flat() : homes ? Array.from({ length: homes }, (_, i) => [`home-${i + 1}`, '']) : [
     ['plain', PLAIN],
     ['home', ''],
     ['home-no-mask', STYLE('*,*::before,*::after{-webkit-mask-image:none!important;mask-image:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important;filter:none!important;mix-blend-mode:normal!important;isolation:auto!important}')],
@@ -609,7 +615,7 @@ async function typing(homes = 0) {
       if (dress) (await js(dress), await sleep(1500))
       const rest = await js('innerHeight')
       await js(WATCH)
-      if (homes) await js(FRAMES)
+      if (homes > 0) await js(FRAMES)
       await press('the box', BOX)
       await sleep(3500)
       await pic(name)
@@ -618,7 +624,7 @@ async function typing(homes = 0) {
       if (!seen) bad++
       say(`${seen ? 'PASS' : 'FAIL'} ${name}: the field at ${it.top} to ${it.foot} of the ${it.window} the keyboard leaves${it.focus ? '' : ', without the focus'}; the page at ${it.at}`)
       for (const w of JSON.parse(await js('JSON.stringify(window.__moves || [])')).slice(0, seen ? 12 : 60)) say(`      ${w}`)
-      if (homes) for (const w of JSON.parse(await js('JSON.stringify(window.__frames || [])'))) say(`      | ${w}`)
+      if (homes > 0) for (const w of JSON.parse(await js('JSON.stringify(window.__frames || [])'))) say(`      | ${w}`)
       say(`   ${name}: ${rest} high at rest, ${await js('innerHeight')} with the keyboard, scrolled ${await js('Math.round(scrollY)')} of ${await js('document.documentElement.scrollHeight')}`)
       if (name !== 'home' && name !== 'plain') continue
       // does it stay: the page moved by a finger, the keyboard sent away, and brought back
