@@ -1,4 +1,6 @@
+import kaabaAnswer from './fixtures/answer-kaaba.json' with { type: 'json' }
 import { expect, test, type Page } from '@playwright/test'
+import kaabaAnswer from './fixtures/answer-kaaba.json' with { type: 'json' }
 import { ORNATE } from '../playwright.config'
 
 // «معلّقات» of the occasions (relay islamic-art-1224.md; web/src/v2/occasions-art/), in a build with VITE_OCC_LANTERNS=on:
@@ -999,3 +1001,47 @@ for (const size of ['130%', '200%'])
     for (const lang of ALL) out.push(await look(lang, '2026-12-15T12:30', 500))
     expect(out.filter(Boolean)).toEqual([])
   })
+// PROBE, never merged: where everything of the home stands as it comes and after an answer is left, 320 by 640
+for (const how of ['no answer', 'an answer'] as const)
+  for (const [w, h, top] of [[320, 640, 20], [375, 667, 20]] as const)
+    test.only(`the line's place, ${how}, ${w} by ${h}`, async ({ page }) => {
+      await phone(page, [w, h, top])
+      if (how === 'an answer') await page.route('**/api/ask', (r) => r.fulfill({ json: { ...kaabaAnswer, answer_lang: 'ar' } }))
+      const all = () =>
+        page.evaluate(() => {
+          const box = (q: string) => {
+            const e = document.querySelector(q)
+            if (!e) return null
+            const b = e.getBoundingClientRect()
+            return [+b.top.toFixed(1), +b.bottom.toFixed(1)]
+          }
+          const p = document.querySelector<HTMLElement>('.mh-page')!
+          const cs = getComputedStyle(p)
+          return {
+            page: box('.mh-page'), hero: box('.mh-hero'), medal: box('.mh-medal-at'), hint: box('.mh-qlabel'), body: box('.mh-body-top'), pill: box('.mh-occ'), next: box('.mh-next'), band: box('.mh-next .mh-band-svg > rect'), main: box('.mh-next-main'), nav: box('.v2-nav'), banner: box('.banner'), ask: box('main textarea'),
+            low: !!document.querySelector('.mh-occ-low > .mh-occ'), cut: cs.getPropertyValue('--mh-cut'), s: cs.getPropertyValue('--s'), navH: cs.getPropertyValue('--v2-nav-h'), extra: cs.getPropertyValue('--mh-extra'), scroll: document.querySelector('main')!.scrollTop, style: p.getAttribute('style')?.slice(0, 260), line: p.dataset.line, cls: p.className, hintText: document.querySelector('.mh-qlabel')?.className, focus: document.activeElement?.tagName, inner: innerHeight,
+          }
+        })
+      await open(page, 'long', '/?lang=ar', { runs: true })
+      await page.waitForSelector('[data-testid=mihrab-occasion]')
+      await page.evaluate(() => document.fonts.ready)
+      await page.waitForTimeout(900)
+      console.log('PLACE', how, w, 'first', JSON.stringify(await all()))
+      if (process.env.SHOTS) await page.screenshot({ path: `${process.env.SHOTS}/place-${w}-${how.replace(' ', '-')}-1.png` })
+      const field = page.locator('main textarea').first()
+      await field.fill('zakat')
+      await field.press('Enter')
+      await expect(page.locator('[data-testid=mihrab-occasion]')).toHaveCount(0)
+      await page.waitForTimeout(600)
+      await page.evaluate(() => window.dispatchEvent(new Event('muslim:answer-back')))
+      await page.waitForSelector('[data-testid=mihrab-occasion]')
+      for (const t of [100, 900]) {
+        await page.waitForTimeout(t)
+        console.log('PLACE', how, w, `back ${t}`, JSON.stringify(await all()))
+      }
+      if (process.env.SHOTS) await page.screenshot({ path: `${process.env.SHOTS}/place-${w}-${how.replace(' ', '-')}-2.png` })
+      // the minute passes: is it measured the same again
+      await page.clock.fastForward(61_000)
+      await page.waitForTimeout(500)
+      console.log('PLACE', how, w, 'a minute later', JSON.stringify(await all()))
+    })
