@@ -14,9 +14,10 @@ html[data-polish='g1'] .has-v2-nav .scroll,
 html[data-polish='g1'] .has-v2-nav main.page {
   padding-bottom: calc(var(--v2-nav-h, 60px) + 22px + 24px);
 }
-/* the library and «عن التطبيق» go down to the phone's own edge (v2-shell.css): their room is grown by the home indicator's, for the bar
+/* the library, the tools' pages and «عن التطبيق» go down to the phone's own edge (v2-shell.css): their room is grown by the home indicator's, for the bar
  * stands over it (without it the version, the last line of «عن التطبيق», was 10 px under the bar) */
 html[data-polish='g1'] .has-v2-nav .scroll.reader:not(.is-reading),
+html[data-polish='g1'] .has-v2-nav .tool.scroll,
 html[data-polish='g1'] .has-v2-nav main.page {
   padding-bottom: calc(var(--v2-nav-h, 60px) + 22px + 24px + env(safe-area-inset-bottom));
 }

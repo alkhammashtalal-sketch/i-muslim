@@ -237,8 +237,8 @@ const OTHERS: [key: string, route: string, ready: string][] = [
   ['about', '/#about', '#about, main'],
   ['start', '/start/islam', '.dt-screen'],
 ]
-/** The pages that go from side to side and not down, by name: whatever else does not move under the finger here falls. */
-const STILL = ['mushaf']
+/** The pages with a bar of their own at the phone's foot: the reading page's. Every other page's scroller reaches the glass. */
+const OWN_FOOT = ['sura', 'mushaf']
 /** What moves on the page: the widest, highest box that scrolls (marked, for the measure's rules), or the document. A page shorter than
  *  its room (a text that is not among the samples) is given a blank end, so what it shows does go up behind the clock: before it, eight
  *  pages of fourteen stood still on GitHub and passed for having moved (the third reading, 26 December 2026). */
@@ -251,7 +251,7 @@ const mover = (page: Page) =>
     })
     const goes = (e: HTMLElement) => e.scrollHeight > e.clientHeight + 8
     const sc = all.sort((a, b) => Number(goes(b)) - Number(goes(a)) || b.clientHeight - a.clientHeight)[0]
-    if (!sc) return { name: document.scrollingElement!.scrollHeight > innerHeight + 8 ? 'the document' : '', top: 0, end: document.scrollingElement!.scrollHeight - innerHeight, room: false }
+    if (!sc) return { name: document.scrollingElement!.scrollHeight > innerHeight + 8 ? 'the document' : '', top: 0, end: document.scrollingElement!.scrollHeight - innerHeight, room: false, foot: 0 }
     const room = sc.scrollHeight - sc.clientHeight < 800
     if (room) {
       const end = document.createElement('div')
@@ -259,7 +259,7 @@ const mover = (page: Page) =>
       sc.append(end)
     }
     sc.setAttribute('data-top-probe', '')
-    return { name: sc.className || sc.tagName, top: sc.getBoundingClientRect().top, end: sc.scrollHeight - sc.clientHeight, room }
+    return { name: sc.className || sc.tagName, top: sc.getBoundingClientRect().top, end: sc.scrollHeight - sc.clientHeight, room, foot: innerHeight - sc.getBoundingClientRect().bottom }
   })
 
 for (const sz of SIZES)
@@ -293,15 +293,18 @@ for (const sz of SIZES)
         // the edge at the area's foot: how much darker or lighter the row under it is than the row over it, over the whole width
         const all = await rowsApart(page, shown, shown, sz.dpr)
         const step = Math.abs(all[sz.top].a - all[sz.top - 1].a)
-        seen.push(`${key}@${want}${y === want ? '' : `(${y})`} ${m.name}${m.room ? ' +' : ''} top ${Math.round(m.top)}: area ${most}, step ${step.toFixed(1)}`)
+        seen.push(`${key}@${want}${y === want ? '' : `(${y})`} ${m.name}${m.room ? ' +' : ''} top ${Math.round(m.top)} foot ${Math.round(m.foot)}: area ${most}, step ${step.toFixed(1)}`)
         if (want && y !== want) still.push(`${key}${y ? ` (${want}: ${y})` : ''}`)
+        // (it was 47 of 255 on a hadith's page, whose text was cut there; every other page 1.2 at the most)
+        if (step > 6) bad.push(`${key}@${want}: a hard edge at the status area's foot (${step.toFixed(1)} of 255)`)
+        if (!want && m.foot > 1 && !OWN_FOOT.includes(key)) bad.push(`${key}: ends ${Math.round(m.foot)} px over the phone's foot`)
         if (most > 3) bad.push(`${key}@${want}: the status area is not as at rest (${most} of 255 at row ${d.findIndex((r) => r.most === most)})`)
       }
       await ctx.close()
     }
     console.log(`FOUND ${JSON.stringify({ size: sz.name, seen })}`)
     expect([...new Set(bad)], bad.join('\n')).toEqual([])
-    expect([...new Set(still)], 'pages that did not move').toEqual(STILL)
+    expect([...new Set(still)], 'pages that did not move').toEqual([])
   })
 
 for (const time of [DAY, NIGHT])

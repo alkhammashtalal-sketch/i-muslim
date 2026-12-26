@@ -4,7 +4,7 @@
 import { readFileSync } from 'node:fs'
 import path from 'node:path'
 import { afterEach, describe, expect, it, vi } from 'vitest'
-import { SOFT, softTop } from '../../web/src/v2/daily/soft-top'
+import { SOFT, inShell, softTop } from '../../web/src/v2/daily/soft-top'
 
 const root = path.resolve(__dirname, '../..')
 const read = (p: string) => readFileSync(path.join(root, p), 'utf8')
@@ -91,6 +91,39 @@ describe('what passes under the clock melts at the page’s top edge', () => {
     s.off()
     expect(s.on.size).toBe(0)
     expect(softTop(null)).toBeUndefined()
+  })
+
+  it('a hadith’s page, in the shell’s own scroller: the same melt and the same foot, and the scroller as it was when it is left', () => {
+    const style = new Map<string, string>()
+    const cls = new Set(['scroll'])
+    const on = new Set<() => void>()
+    const sc = {
+      scrollTop: 0,
+      closest: () => sc,
+      classList: { add: (c: string) => void cls.add(c), remove: (c: string) => void cls.delete(c) },
+      style: { setProperty: (k: string, v: string) => void (v ? style.set(k, v) : style.delete(k)), removeProperty: (k: string) => void style.delete(k) },
+      addEventListener: (_: string, f: () => void) => void on.add(f),
+      removeEventListener: (_: string, f: () => void) => void on.delete(f),
+    }
+    vi.stubGlobal('getComputedStyle', () => ({ paddingTop: '59px' }))
+    const off = inShell({ closest: (s: string) => (s === '.scroll' ? sc : null) } as unknown as HTMLElement)!
+    sc.scrollTop = 300
+    on.forEach((f) => f())
+    expect(style.get('mask-image')).toBe(over(24))
+    expect([...cls]).toEqual(['scroll', 'dt-page'])
+    off()
+    expect([...cls]).toEqual(['scroll'])
+    expect(style.size).toBe(0)
+    expect(on.size).toBe(0)
+    // not in the shell's scroller: nothing
+    expect(inShell({ closest: () => null } as unknown as HTMLElement)).toBeUndefined()
+    // both of the page's states: while it comes, and come
+    expect(read('web/src/v2/hadith/HadithPage.tsx').match(/<div ref=\{inShell\} className=[^>]*hd-page/g)).toHaveLength(2)
+  })
+
+  it('the grade under a hadith’s frame keeps its own room: the answer’s card sets only its own line', () => {
+    expect(read('web/src/v2/answer/hadith-box.css')).toMatch(/^\.hd-grade-line \{\n  margin: 0;/m)
+    expect(read('web/src/v2/hadith/hadith.css')).toMatch(/^\.hd-part > \.hd-grade-line \{\n  margin: 10px 0 8px;/m)
   })
 })
 

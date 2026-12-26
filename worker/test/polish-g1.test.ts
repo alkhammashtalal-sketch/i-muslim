@@ -115,7 +115,7 @@ describe('1 · the bar covers no text', () => {
     // and a page that goes down to the phone's own edge there (a foot under the column's) has the home indicator's room with it
     const shell = read('web/src/styles/v2-shell.css').replace(/\/\*[\s\S]*?\*\//g, '')
     const down = [...shell.matchAll(/([^{}]+)\{[^}]*margin-bottom: calc\(-1 \* env\(safe-area-inset-bottom\)\);[^}]*\}/g)].flatMap(([, s]) => s.split(',').map((x) => x.trim()))
-    expect(down).toEqual(['.has-v2-nav .scroll.reader:not(.is-reading)', '.has-v2-nav main.page'])
+    expect(down).toEqual(['.has-v2-nav .scroll.reader:not(.is-reading)', '.has-v2-nav .tool.scroll', '.has-v2-nav main.page'])
     for (const s of down) {
       const last = rules(CSS).filter(([x]) => x.split(',').some((y) => y.trim() === `${P} ${s}`)).pop()
       expect(last?.[1], s).toMatch(/padding-bottom: calc\(var\(--v2-nav-h, 60px\) \+ 22px \+ 24px \+ env\(safe-area-inset-bottom\)\)/)

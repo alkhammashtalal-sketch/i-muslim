@@ -50,6 +50,18 @@
   overflow-wrap: break-word;
 }
 
+/* The reciter's row at 320: where the label leaves no room for a name's longest word beside his picture («Abdulrahman» was broken in Tagalog)
+ * the name goes under the picture, on the row's whole room; a wider value took the arrow past the card's edge (review-last5-1226.md). */
+@media (max-width: 340px) {
+  .v2-set-row > .v2-set-value.v2-set-reciter {
+    flex-wrap: wrap;
+    justify-content: flex-end;
+  }
+  .v2-set-row > .v2-set-value.v2-set-reciter > span:last-child {
+    flex: 1 1 5.6rem;
+  }
+}
+
 /* The builder's entry (v2/home/sky/LookSettings.tsx) at 320: its two pages stand nearer its words, and nearer its edges. */
 @media (max-width: 340px) {
   .v2-build-entry {

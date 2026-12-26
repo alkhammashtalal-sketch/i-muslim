@@ -37,6 +37,7 @@ import { hadithDeck } from '../cards/decks'
 import type { Deck } from '../cards/model'
 import { ArtFrame, UNBOXED } from '../ornament/ArtKit'
 import { InStyle } from '../in-style'
+import { inShell } from '../daily/soft-top'
 import { digitsIn } from '../../i18n/digits'
 
 // The page in «حبر» (theme/hadith/, the approved board all-pages-1224/screens/hadith.png), in a build with VITE_THEME_INK=on
@@ -246,7 +247,7 @@ export function HadithPage({ id }: { id: string }) {
   const away = state === 'error' && isOffline()
   if (state !== 'ok' || !pair) {
     const page = (
-      <div className="hd-page">
+      <div ref={inShell} className="hd-page">
         {header}
         <p className="hd-status" role={state === 'loading' || away ? 'status' : 'alert'} data-testid={away ? 'offline-line' : undefined}>
           {state === 'loading' ? s.loading : state === 'missing' ? s.notFound : away ? OFFLINE_LINE[lang].connect : s.networkError}
@@ -336,7 +337,7 @@ export function HadithPage({ id }: { id: string }) {
   )
 
   const page = (
-    <div className={`hd-page${weak ? ' is-weak' : ''}`}>
+    <div ref={inShell} className={`hd-page${weak ? ' is-weak' : ''}`}>
       {header}
       {copied && (
         <p className="hd-copied" role="status">

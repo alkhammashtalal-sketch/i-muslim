@@ -33,6 +33,12 @@ const SIZES = [
   [390, 844],
 ] as const
 const SHOTS = process.env.SHOTS ?? ''
+/** One line of a look's small picture (a hundred points wide, the picture alone): «shrunk to fit, then an ellipsis» is what it is made to do
+ *  (v2/home/builder/thumbs.css, thumb-text.tsx). The home itself has the line whole, and is looked at by its own checks. */
+const picture = (x: string) => {
+  const m = /^text-overflow ([\d.]+)>([\d.]+) span\.bd-word\.is-one «/.exec(x)
+  return !!m && Number(m[1]) <= 1.3 * Number(m[2])
+}
 const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city', country: 'SA' }
 const TROMSO = { lat: 69.6496, lng: 18.956, timeZone: 'Europe/Oslo', name: 'Tromsø', source: 'city', country: 'NO' }
 const EIDS = { eidFitr: { on: true, date: '2027-03-09' }, eidAdha: { on: true, date: '2027-05-16' } }
@@ -57,9 +63,28 @@ function brokenWords(): string[] {
       range.setStart(n, m.index)
       range.setEnd(n, m.index + m[0].length)
       const r = [...range.getClientRects()].filter((x) => x.width > 0.5)
+      // what follows a soft hyphen starts, for the browser, at the hyphen it drew at the end of the line before: the hyphen is no letter
+      if (text[m.index - 1] === '\u00ad' && r.length > 1 && r[0].width < 0.5 * r[0].height && r[0].bottom <= r[1].top + 0.6 * r[1].height) r.shift()
       const down = r.length > 1 ? Math.max(...r.map((x) => x.top + x.height / 2)) - Math.min(...r.map((x) => x.top + x.height / 2)) : 0
       // (a mark drawn in another font stands a little higher on the same line)
       if (down > 0.6 * Math.min(...r.map((x) => x.height))) out.push(`broken «${m[0]}» in ${el.tagName.toLowerCase()}.${typeof el.className === 'string' ? el.className.split(' ')[0] : ''} «${text.trim().slice(0, 40)}»`)
+    }
+  }
+  return out
+}
+
+/** A settings' row holds its words, its value and its arrow inside its own edges (at 320 a value too wide took the arrow towards the card's
+ *  edge, and no other check looks for it). Read in the page: self-contained. */
+function pastTheRow(): string[] {
+  const out: string[] = []
+  for (const row of document.querySelectorAll('dialog[open] .v2-set-row')) {
+    const cs = getComputedStyle(row)
+    const r = row.getBoundingClientRect()
+    if (!r.width) continue
+    const [l, t] = [r.left + parseFloat(cs.paddingLeft), r.right - parseFloat(cs.paddingRight)]
+    for (const e of row.children) {
+      const b = e.getBoundingClientRect()
+      if (b.width && (b.left < l - 1 || b.right > t + 1)) out.push(`past its row by ${Math.round(Math.max(l - b.left, b.right - t))} px: ${e.className} «${(row.textContent ?? '').trim().slice(0, 40)}»`)
     }
   }
   return out
@@ -107,8 +132,9 @@ for (const lang of INTERFACE_LANGS)
         const at = `${name} ${width}×${height}`
         const g = await page.evaluate((l) => (window as unknown as { __va_geometry: (l: string) => string[] }).__va_geometry(l), lang)
         const f = await page.evaluate(check)
-        const here = [...new Set([...g, ...f])].filter((x) => !known(x)).map((x) => `${at}: ${x}`)
+        const here = [...new Set([...g, ...f])].filter((x) => !known(x) && !picture(x)).map((x) => `${at}: ${x}`)
         for (const x of await page.evaluate(brokenWords)) if (!known(x)) here.push(`${at}: ${x}`)
+        for (const x of await page.evaluate(pastTheRow)) here.push(`${at}: ${x}`)
         // The suhoor and the iftar whole on the screen, nothing dragged (daily/ramadan/narrow.ts); from 390 the fast's length too, but
         // where its longest word is wider than the room left («Длительность», «давомийлиги», «നോമ്പിന്റെ»).
         const heads = await page.locator('[data-testid=ramadan-table][data-view=suhoor] thead th').evaluateAll((ths) => ths.map((e) => ({ t: e.textContent, l: e.getBoundingClientRect().left, r: e.getBoundingClientRect().right })))
@@ -118,12 +144,13 @@ for (const lang of INTERFACE_LANGS)
         if (wide > 0) here.push(`${at}: the page ${wide} px wider than the phone`)
         for (const q of sections)
           for (const s of await page.locator(q).all()) {
-            for (const x of await framesInside(s)) here.push(`${at}: a frame in a frame ${x}`)
+            // (the source's own text in its quotation box: named by the coordinator, 25 December 2026 20:20, 28.2)
+            for (const x of (await framesInside(s)).filter((x) => !/^DIV\.tool-text(\s|$)/.test(x))) here.push(`${at}: a frame in a frame ${x}`)
             for (const x of await tightControls(s)) here.push(`${at}: glued ${x}`)
           }
         found.push(...here)
         // (the page's own top again: the geometry brings each control to the middle of the screen)
-        if (SHOTS && (width === 390 || here.length)) {
+        if (SHOTS && (width === 390 || here.length || (width === 320 && name === 'settings'))) {
           await page.evaluate(() => (document.querySelector('dialog[open]') ? null : document.querySelectorAll('.dt-screen, .scroll').forEach((e) => (e.scrollTop = 0))))
           fs.mkdirSync(SHOTS, { recursive: true })
           await page.screenshot({ path: path.join(SHOTS, `new-${lang}-${name.replace(/[^a-z]+/gi, '-')}-${width}.png`), animations: 'disabled' })

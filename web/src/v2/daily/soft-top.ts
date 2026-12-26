@@ -39,3 +39,17 @@ export function softTop(sc: HTMLElement | null) {
   move()
   return () => sc.removeEventListener('scroll', move)
 }
+
+/** A ref for a page that stands in the shell's own scroller (a hadith's page, in App.tsx's `.scroll`): it melts under the clock as a daily
+ *  page does, and reaches the phone's bottom edge (page-edges.css). The scroller is the next page's when this one is left: as it was. */
+export function inShell(page: HTMLElement | null) {
+  const sc = page?.closest<HTMLElement>('.scroll')
+  if (!sc) return
+  sc.classList.add('dt-page')
+  const off = softTop(sc)
+  return () => {
+    off?.()
+    sc.classList.remove('dt-page')
+    for (const p of ['scroll-padding-top', '-webkit-mask-image', 'mask-image']) sc.style.removeProperty(p)
+  }
+}
