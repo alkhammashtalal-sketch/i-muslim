@@ -46,6 +46,50 @@ describe('a word is never wider than the box it stands in', () => {
   })
 })
 
+describe('the words of the lists and titles, whole in the 32 languages (the scan of 26 December 2026)', () => {
+  it('the muezzins: the name and the mosque keep their longest word, and «استمع» goes under them where the two do not stand side by side', () => {
+    const css = read('components/settings-fit.css')
+    expect(rule(css, '.sound-row.is-muezzin')).toBe('flex-wrap: wrap; justify-content: flex-end;')
+    expect(rule(css, '.sound-row.is-muezzin > .muezzin-pick')).toBe('flex: 1 1 0; min-width: min-content;')
+    expect(rule(css, '.sound-row.is-muezzin > .muezzin-pick > .muezzin-text')).toMatch(/^max-width: calc\(100vw - \d+px\); overflow-wrap: break-word;$/)
+    const tsx = read('native/AdhanSettings.tsx')
+    expect(tsx.match(/className="sound-row is-muezzin"/g)).toHaveLength(2)
+    expect(tsx.match(/className="sound-pick muezzin-pick"/g)).toHaveLength(2)
+  })
+  it('a page’s title: drawn smaller where a word is wider than the head, measured without the head’s own padding', () => {
+    for (const f of ['v2/daily/Screen.tsx', 'v2/occasions-art/RamadanMihrab.tsx']) expect(read(f), f).toMatch(/<h1 key=\{[\w.]+\} ref=\{wholeWords\}>/)
+    expect(rule(read('v2/daily/today.css'), '.dt-head h1')).toContain('min-width: 0;')
+    expect(read('styles/larger-text.css')).not.toContain('.dt-head h1')
+    expect(read('v2/longest-word.ts')).toContain('const room = el.clientWidth - (parseFloat(cs.paddingLeft) || 0) - (parseFloat(cs.paddingRight) || 0)')
+  })
+  it('a name with a long word has its place to break, a soft hyphen, and no other mark', () => {
+    for (const l of INTERFACE_LANGS) {
+      const f = path.join(SRC, 'i18n/packs', `${l}.json`)
+      if (!fs.existsSync(f)) continue
+      for (const [k, v] of Object.entries(JSON.parse(fs.readFileSync(f, 'utf8')) as Record<string, unknown>))
+        if (typeof v === 'string' && v.includes('\u00ad')) expect(v, `${l} ${k}`).toMatch(/\p{L}\p{M}*\u00ad\p{L}/u)
+    }
+  })
+  it('two credits one under the other, a word alone in its button, and the answer’s last part with no card of its own', () => {
+    expect(rule(read('v2/daily/tools.css'), '.dhikr-hisn .src a')).toContain('padding: 4px 0;')
+    expect(rule(read('v2/hadith/hadith.css'), '.hd-fold.is-word')).toBe('justify-content: center;')
+    expect(rule(read('v2/answer/answer.css'), '.v2-more-help')).toBe('align-items: flex-start; padding: 8px 0 0; border-width: 1px 0 0; border-radius: 0;')
+  })
+})
+
+describe('the foot of the library and of «عن التطبيق», and the space over a row of buttons', () => {
+  it('both reach the phone’s bottom edge, their room under the floating bar grown by the home indicator’s; a sura being read does not', () => {
+    expect(rule(read('styles/v2-shell.css'), '.has-v2-nav .scroll.reader:not(.is-reading), .has-v2-nav main.page')).toBe(
+      'margin-bottom: calc(-1 * env(safe-area-inset-bottom)); padding-bottom: calc(var(--v2-nav-h, 60px) + 44px + env(safe-area-inset-bottom));',
+    )
+  })
+  it('a row of buttons stands as far from the words over it as its buttons from each other', () => {
+    const css = read('v2/daily/today.css')
+    expect(rule(css, '.dt-body + .dt-btn-row')).toBe('margin-top: 10px;')
+    expect(rule(css, '.dt-btn-row')).toContain('gap: 10px;')
+  })
+})
+
 describe('the Ramadan table’s first view stands whole (daily/ramadan/narrow.ts)', () => {
   it('narrow, the fast’s title has two lines, and on the smallest phones its columns are closer', () => {
     const css = read('v2/occasions-art/ramadan-mihrab.css')

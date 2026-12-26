@@ -33,6 +33,23 @@
   max-width: none;
 }
 
+/* The muezzins (native/AdhanSettings.tsx), each by name and mosque with «استمع» beside: where the longest word of the two has no room
+ * beside it («Daghreeree» at 320, «Prophetenmoschee» at 390), «استمع» goes to a line of its own at the row's end, and the word stays whole.
+ * (A word longer than the whole row, at the largest text, still breaks: the text is never wider than the phone less the row's edges,
+ * its mark and its medallion.) */
+.sound-row.is-muezzin {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+.sound-row.is-muezzin > .muezzin-pick {
+  flex: 1 1 0;
+  min-width: min-content;
+}
+.sound-row.is-muezzin > .muezzin-pick > .muezzin-text {
+  max-width: calc(100vw - 160px);
+  overflow-wrap: break-word;
+}
+
 /* The builder's entry (v2/home/sky/LookSettings.tsx) at 320: its two pages stand nearer its words, and nearer its edges. */
 @media (max-width: 340px) {
   .v2-build-entry {

@@ -216,8 +216,12 @@ const KEEP = 0.5
  *  by more than KEEP (so a browser whose measure is right draws and centres as it did). */
 export function lettersOf(words: string, font: string, dir: 'ltr' | 'rtl', m: TextMetrics, size: number): Letters {
   const metric: Letters = { ascent: m.actualBoundingBoxAscent, descent: m.actualBoundingBoxDescent, left: m.actualBoundingBoxLeft, right: m.actualBoundingBoxRight }
-  // words with no mark have nothing the measure could leave out; a font whose measure holds the marks needs no drawing
-  if (!MARKS.test(words) || measureHolds(font, size)) return metric
+  // WebKit's measure tells only what leaves the words' advance: a side that begins inside it is given as the advance's own edge, 0 to
+  // the left or the whole width to the right. So a right-to-left word that begins well inside («صبح», a point at 135 %) was centred as
+  // if it began at the edge, and its Urdu chip stood 1.9 px to one side (the Mac, 25 December). Such a one is read as drawn.
+  const edge = dir === 'rtl' && (metric.left === 0 || Math.abs(metric.right - m.width) < 0.01)
+  // words with no mark have nothing else the measure could leave out; a font whose measure holds the marks needs no drawing
+  if ((!edge && !MARKS.test(words)) || measureHolds(font, size)) return metric
   return pickLetters(metric, drawnLetters(words, font, dir, m.width, size))
 }
 

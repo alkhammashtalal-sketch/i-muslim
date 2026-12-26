@@ -691,6 +691,7 @@
 .ak .v2-more-help {
   margin-top: 14px;
   padding: 12px;
+  border-width: 1px;
   border-radius: 14px;
   background: var(--ak-paper-g);
   box-shadow: inset 0 0 0 1px #c9a24a;

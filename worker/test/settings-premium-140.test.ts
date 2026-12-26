@@ -307,10 +307,11 @@ describe('on: every row of SettingsSheet is in the premium page', () => {
       .replace("import { ReplyAyah } from './ReplyAyah'\n", '')
       .replace(/ {8}\) : import\.meta\.env\.VITE_THEME_INK === 'on' \? \(\n {10}<ReplyAyah id=\{q\.id\} text=\{q\.text\} \/>\n/, '')
     expect(near).toBe(execFileSync('git', ['show', `${BASE}:web/src/v2/answer/Clarify.tsx`], { cwd: ROOT, encoding: 'utf8' }))
-    // answer.css differs by the row of the sources' buttons alone: 8 points between two of them (CLAUDE.md §8), taken from their sides, and
-    // each 44 wide at the least (25 December 2026)
+    // answer.css differs by the row of the sources' buttons: 8 points between two of them (CLAUDE.md §8), taken from their sides, and
+    // each 44 wide at the least (25 December 2026); and by the answer's last part, «إن أردت تفصيلًا أكثر», a line over it and no longer a
+    // card in the answer's card (26 December 2026)
     const row = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/v2/answer/answer.css'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[+-](?![+-])\s*(?!\/\*)\S/.test(l))
-    expect(row).toEqual(['-  gap: 6px;', '+  gap: 8px;', '-  padding: 0 12px;', '+  padding: 0 11px;', '+  min-width: 44px;', '+  justify-content: center;'])
+    expect(row).toEqual(['-  gap: 6px;', '+  gap: 8px;', '-  padding: 0 12px;', '+  padding: 0 11px;', '+  min-width: 44px;', '+  justify-content: center;', '+  padding: 8px 0 0;', '+  border-width: 1px 0 0;', '+  border-radius: 0;'])
     // DraftMtNote.tsx differs by the size of its words alone: 13 px in the language picker too (24 December 2026)
     const draft = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/anylang/DraftMtNote.tsx'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[+-](?![+-])/.test(l) && !/^[+-]\s*\/\//.test(l))
     expect(draft.map((l) => l.replace(/ = .*$/, '').replace(/\s+/g, ' '))).toEqual(['- const style', '+ const style'])

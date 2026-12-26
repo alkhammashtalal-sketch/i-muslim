@@ -252,7 +252,7 @@ export function HadithPage({ id }: { id: string }) {
           {state === 'loading' ? s.loading : state === 'missing' ? s.notFound : away ? OFFLINE_LINE[lang].connect : s.networkError}
         </p>
         {state === 'error' && !away && (
-          <button type="button" className="hd-fold" onClick={() => setN((x) => x + 1)}>
+          <button type="button" className="hd-fold is-word" onClick={() => setN((x) => x + 1)}>
             {s.retry}
           </button>
         )}

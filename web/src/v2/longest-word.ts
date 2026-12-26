@@ -20,14 +20,17 @@ export function longestWord(el: Element): number {
 /** A heading's words whole: where its longest word is wider than its box (the phone's largest text on a small screen),
  *  the heading is drawn at the largest size at which it fits; else at its own size. Again when its box changes or the
  *  fonts arrive. Its style sheet keeps `overflow-wrap: normal` on it. */
-export function wholeWords(el: HTMLElement): () => void {
+export function wholeWords(el: HTMLElement | null): (() => void) | undefined {
+  if (!el) return
   let alive = true
   const fit = () => {
     if (!alive) return
     el.style.removeProperty('font-size')
     const wide = longestWord(el)
-    const own = parseFloat(getComputedStyle(el).fontSize)
-    if (el.clientWidth && wide > el.clientWidth + 0.5) el.style.fontSize = inRem(Math.floor((own * el.clientWidth * 4) / wide) / 4)
+    const cs = getComputedStyle(el)
+    const own = parseFloat(cs.fontSize)
+    const room = el.clientWidth - (parseFloat(cs.paddingLeft) || 0) - (parseFloat(cs.paddingRight) || 0)
+    if (room > 0 && wide > room + 0.5) el.style.fontSize = inRem(Math.floor((own * room * 4) / wide) / 4)
   }
   fit()
   void document.fonts?.ready.then(fit)

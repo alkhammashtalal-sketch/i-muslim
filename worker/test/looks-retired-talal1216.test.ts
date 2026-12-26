@@ -157,7 +157,8 @@ describe('the names (§3), in every completed language', () => {
     const langs = [...BASE_LANGS, ...PACK_LANGS]
     expect(langs.length).toBe(32)
     for (const l of langs) {
-      expect(lookName(l as never, 'mihrab'), l).toBe((SKY_TEXT as Record<string, { isDefault: string }>)[l].isDefault)
+      // (its place to break in a narrow cell, a soft hyphen, is not a letter: ru, 26 December 2026)
+      expect(lookName(l as never, 'mihrab').replace(/\u00ad/g, ''), l).toBe((SKY_TEXT as Record<string, { isDefault: string }>)[l].isDefault)
       // «الافتراضي» never the word for «الأصلي» (the builder's first-form parts): ha and ps read «original» before
       expect(lookName(l as never, 'mihrab'), `${l}: default ≠ original`).not.toBe((SKY_TEXT as Record<string, { original: string }>)[l].original)
       for (const id of ['codex1', 'sky1'] as const) expect(lookName(l as never, id), `${l} ${id}`).not.toMatch(/\s[0-9١٢٣۱۲۳১২৩१२३]$/)
