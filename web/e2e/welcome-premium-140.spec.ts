@@ -182,6 +182,47 @@ test.describe("by the ink", () => {
       }
   });
 
+  // The coordinator, 27 December 01:10, 1: in the fifteen languages whose word is in the interface's own face since 26 December (Amiri's file
+  // has Arabic letters alone), it keeps the middle of its button by its ink, on one line, and nothing of it is cut or meets a mark: on
+  // a phone 320 wide, and with the phone's text at 200 %.
+  test("«ابدأ» in the interface's face, fifteen languages: the middle of its button by its ink, one line, whole, at 320 and at 200 %", async ({ page }) => {
+    test.setTimeout(900_000);
+    const out: string[] = [];
+    const LANGS = ["tr", "az", "bs", "vi", "yo", "ru", "uz", "bn", "hi", "am", "ta", "ml", "th", "zh", "ja"];
+    for (const lang of LANGS)
+      for (const [w, h, scale] of [[320, 568, 1], [320, 568, 2], [390, 844, 2]] as const) {
+        await open(page, lang, w, h, scale);
+        const at = `${lang} ${w} ${scale * 100}%`;
+        const flat = await page.addStyleTag({ content: ".wl-start { text-shadow: none !important }" });
+        const word = await layer(page, ".wl-start", "ink");
+        await flat.evaluate((n) => n.remove());
+        const ground = await page.addStyleTag({ content: ".wl-art .wl-mark { background: #000 !important }" });
+        const [i, palm] = [await layer(page, ".wl-mark-i", "ink"), await layer(page, ".wl-mark-palm", "ink")];
+        await ground.evaluate((n) => n.remove());
+        const { box, lines, room, face } = await page.locator(".wl-start").evaluate((el) => {
+          const b = el.getBoundingClientRect();
+          const r = document.createRange();
+          r.selectNodeContents(el);
+          const rows = new Set([...r.getClientRects()].filter((x) => x.width > 0.5).map((x) => Math.round(x.top)));
+          return { box: [b.left, b.top, b.right, b.bottom] as [number, number, number, number], lines: rows.size, room: el.clientWidth - el.scrollWidth, face: getComputedStyle(el).fontFamily };
+        });
+        const [across, down] = [centre(word)[0] - centre(box)[0], centre(word)[1] - (centre(i)[1] + centre(palm)[1]) / 2];
+        const bad = [
+          Math.abs(across) > 1.5 && `across ${across.toFixed(2)}`,
+          Math.abs(down) > 1.5 && `down ${down.toFixed(2)}`,
+          lines !== 1 && `${lines} lines`,
+          room < 0 && `${-room} past its box`,
+          !(word[0] >= box[0] && word[2] <= box[2] && word[1] >= box[1] && word[3] <= box[3]) && "ink out of its box",
+          !(word[0] > i[2] && word[2] < palm[0]) && "meets a mark",
+          !/Plex/.test(face) && face,
+          word[3] - word[1] < 6 && "no word seen",
+        ].filter(Boolean);
+        if (bad.length) out.push(`${at}: ${bad.join(", ")} ${JSON.stringify({ word, box })}`);
+        if (process.env.SHOTS && w === 320 && scale === 2) await page.screenshot({ path: `${process.env.SHOTS}/start-${lang}-320-200.png` });
+      }
+    expect(out).toEqual([]);
+  });
+
   for (const scale of [1, 1.35, 2])
     test(`the ayah's ink centred on the cream within 1.5 px, Arabic and English, three widths, text at ${scale * 100}%`, async ({ page }) => {
       test.setTimeout(240_000);
