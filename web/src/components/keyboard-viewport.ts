@@ -27,7 +27,7 @@ const EDGE_GLASS_PX = 36
  *  is typed in, so the page keeps its scale; nothing changes in it at rest. */
 const FIELD_PX = 16
 
-const typing = (el: Element | null): el is HTMLElement => el instanceof HTMLTextAreaElement || (el instanceof HTMLInputElement && !/^(button|checkbox|radio|range|submit|reset|file|color|image|hidden)$/.test(el.type)) || (el instanceof HTMLElement && el.isContentEditable)
+export const typing = (el: Element | null): el is HTMLElement => el instanceof HTMLTextAreaElement || (el instanceof HTMLInputElement && !/^(button|checkbox|radio|range|submit|reset|file|color|image|hidden)$/.test(el.type)) || (el instanceof HTMLElement && el.isContentEditable)
 
 /** What WebKit enlarges the page for when it takes the focus: a field, and a list to choose from. */
 const zooms = (el: Element | null): el is HTMLElement => typing(el) || el instanceof HTMLSelectElement

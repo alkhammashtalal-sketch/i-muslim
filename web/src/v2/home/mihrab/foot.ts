@@ -7,6 +7,7 @@
 // the next prayer's line to stand eight points over the bar, FOOT_MOST units at the most (Hero.tsx heroFoot). A day with no line
 // keeps the sky whole, and an occasion's lines take only the few points they may lack between them (occasions-art/occ-air.ts).
 import { useLayoutEffect, useRef, useState, type RefObject } from 'react'
+import { typing } from '../../../components/keyboard-viewport'
 import { afterFonts, canvas, fontOf, inkBox, lettersOf, readsInk } from '../../ink-centre'
 
 /** A screen under this height is short. */
@@ -14,6 +15,35 @@ export const SHORT = 700
 /** The most the foot gives, in the hero's units: the path's ends then lie along the horizon, their names between it and the
  *  belt (Hero.tsx heroFoot). */
 export const FOOT_MOST = 76
+
+/** How long a phone's keyboard takes to go down, and the window to be whole again. */
+const KEYBOARD_GOES = 500
+
+/** `run`, but not while a field of the page is typed in: the keyboard makes the window short, and a minute may pass, and the page keeps
+ *  its place under the finger (Android 17: the hero went from 574 to 511 and back). Run once when the field is left and the keyboard
+ *  is down; and at once for another width (the phone turned). With what ends it. */
+export function notWhileTyping(page: HTMLElement, run: () => void): [again: () => void, end: () => void] {
+  let [wide, held, wait] = [window.innerWidth, false, 0]
+  const again = () => {
+    const el = document.activeElement
+    held = typing(el) && page.contains(el) && window.innerWidth === wide
+    if (held) return
+    wide = window.innerWidth
+    run()
+  }
+  const left = () => {
+    window.clearTimeout(wait)
+    if (held) wait = window.setTimeout(again, KEYBOARD_GOES)
+  }
+  page.addEventListener('focusout', left)
+  return [
+    again,
+    () => {
+      window.clearTimeout(wait)
+      page.removeEventListener('focusout', left)
+    },
+  ]
+}
 
 /** The top of the app's bar on the screen, with the page at its top. */
 export function barTop(page: HTMLElement): number {
@@ -189,18 +219,20 @@ export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasi
       const last = next ? next.foot : city()
       set(footFor({ line: foot + y + given, band: band === undefined ? null : band + y + given, next: last === undefined ? null : last + y + given }, bar, s, short))
     }
+    const [again, end] = notWhileTyping(page, run)
     run()
-    afterFonts(run)
-    window.addEventListener('resize', run)
+    afterFonts(again)
+    window.addEventListener('resize', again)
     // the next prayer's name, another at each prayer, and when, another at each minute; and the band over them, whose title may come
     // to one line once its face is in (a Russian one)
-    const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(run) : null
+    const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(again) : null
     for (const el of page.querySelectorAll('.mh-next-name, .mh-next-in, .mh-next .mh-band-title')) ro?.observe(el)
     return () => {
       alive = false
       clearLine(page)
       ro?.disconnect()
-      window.removeEventListener('resize', run)
+      window.removeEventListener('resize', again)
+      end()
     }
   }, [hero, on, occasion, s, key, low])
   return [on ? cut : 0, set, on && !occasion && low]

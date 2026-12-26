@@ -537,6 +537,33 @@ for (const [w, h, top, bottom, langs, both] of [
     }
   })
 
+// Android 17's keyboard makes the window shorter: the hero went from 574 to 511 under the reader's finger, and back
+// (review-last3-1225.md, 14). 914 to 578 is that phone's; the minute passes too while the reader types.
+test('while the question is typed in, the home keeps its place, whatever the keyboard leaves of the window; once left, it is measured again', async ({ page }) => {
+  await phone(page, [411, 914, 24], 24)
+  await open(page, 'normal', '/?lang=en', { runs: true })
+  await page.waitForSelector('[data-testid=mihrab-occasion]')
+  await page.evaluate(() => document.fonts.ready)
+  await page.waitForTimeout(400)
+  const hero = () => page.evaluate(() => Math.round(document.querySelector('.mh-hero')!.getBoundingClientRect().height))
+  const rest = await hero()
+  const field = page.locator('main textarea').first()
+  await field.focus()
+  await page.setViewportSize({ width: 411, height: 578 })
+  await page.clock.fastForward(61_000)
+  await page.waitForTimeout(300)
+  expect(await hero(), 'the keyboard up').toBe(rest)
+  // left with the window still short (a tablet's half, a keyboard that floats): laid for the window there is
+  await field.blur()
+  await page.clock.fastForward(600)
+  await page.waitForTimeout(300)
+  const short = await hero()
+  await page.setViewportSize({ width: 411, height: 914 })
+  await page.waitForTimeout(300)
+  expect(await hero(), 'the keyboard down again').toBe(rest)
+  expect(short, 'measured once the field is left').not.toBe(rest)
+})
+
 // A reader who passed over the city in the journey: the button that asks for one stands where the next prayer's line does, so over the
 // app's bar as that line is; the occasion's line is on the page, on the shortest phone too; and once a city is chosen there, by its
 // name, the page is laid for its next prayer.

@@ -2,7 +2,8 @@
 
 The King Saud University text gives a pause mark a space of its own («الْقَيُّومُ ۚ لَا»). On a space Amiri has no place for
 it, so it stood where its outline is drawn: 1.3 em to 1.8 em over the line, on the letters of the line above. Measured on
-25 December 2026 over the Quran's 4,272 marks, drawn in Chrome at the app's own sizes: 850 of them lay on a letter of the
+25 December 2026 over 4,272 marks (the text has 4,359 of the six: review-ink-1226.md, 13), drawn in Chrome at the app's
+own sizes: 850 of them lay on a letter of the
 line above in an ayah's sheet (26 px on 2.05), 331 in the reading (24 px on 2.2), «ج» of «نَوْمٌ ۚ» on the two dots of
 «الْحَيُّ» among them (2:255; the council's sharia critic). Here the six outlines come down 0.6 em and stand 0.24 em to the
 left, in the middle of the two spaces between the word and the next: 1 of 4,272 then touches a letter in the sheet, none in

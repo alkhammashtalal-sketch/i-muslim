@@ -7,7 +7,7 @@
 // a fifth of its size. On a short screen what must be over the bar is the band and the large line. The band's title is set in
 // the middle of its cartouche by its ink in the same pass. Until this has run, and where the page is a scaled copy, the style
 // sheet's own air stands (home-occasion.ts occGap).
-import { barTop, footOf, scrolled, SHORT } from '../home/mihrab/foot'
+import { barTop, footOf, notWhileTyping, scrolled, SHORT } from '../home/mihrab/foot'
 import { afterFonts, inkBox } from '../ink-centre'
 
 /** A line: its ink's distance from its box's top, the ink's height, its distance from the box's foot (less than 0 where the
@@ -113,18 +113,20 @@ export function watchAir(page: HTMLElement, onFoot?: (cut: number) => void): () 
   const soon = () => {
     if (alive && !raf) raf = requestAnimationFrame(() => ((raf = 0), run()))
   }
+  const [again, end] = notWhileTyping(page, soon)
   // now, so nothing is seen to move; and on the next frame, once the band has taken the size its title asked for
   run()
   soon()
-  afterFonts(soon)
-  const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(soon) : null
+  afterFonts(again)
+  const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(again) : null
   for (const el of page.querySelectorAll('.mh-next .mh-band-title, .mh-next .mh-band-h')) ro?.observe(el)
-  window.addEventListener('resize', soon)
+  window.addEventListener('resize', again)
   return () => {
     alive = false
     if (raf) cancelAnimationFrame(raf)
     ro?.disconnect()
-    window.removeEventListener('resize', soon)
+    window.removeEventListener('resize', again)
+    end()
     clear()
   }
 }
