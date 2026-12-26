@@ -153,7 +153,7 @@
 | ms | Selepas Subuh |
 | tr | İmsak sonrası |
 | fr | Après Fajr |
-| es | Después de Fajr |
+| es | Después de Fayr |
 | bn | ফজর-এর পরে |
 | hi | फ़ज्र के बाद |
 | ru | После наступления Фаджра |

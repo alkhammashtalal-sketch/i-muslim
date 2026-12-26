@@ -320,7 +320,7 @@ describe('3. the rules of the texts', () => {
     expect(read('web/src/theme/hadith/HadithInk.tsx')).toContain('of=".hd-frame:not(.is-weak) > .hd-text"')
   })
   // (a text with words that a line's end does not part is one box, v2/hadith/adab.tsx)
-  const said = (x: string) => (/عبد |رضي الله/.test(x) ? `<span>${x}</span>` : x)
+  const said = (x: string) => (/عبد |رضي الله/.test(x) ? `<span role="text">${x}</span>` : x)
   it('«قال فلان», or «يُروى عن فلان، ولا يثبت», over and in every row as the review decided; the saying in the frame, whole', () => {
     for (const c of SALAF_CARDS) {
       at(`/today/salaf/${c.n}`)

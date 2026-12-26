@@ -3,7 +3,8 @@
  * whole (--s, the column's width over 430); the body is the board's flow at the real width. Motion: transform, opacity
  * and stroke-dashoffset only; none with reduced motion; the clouds paused at rest and off screen. */
 .mh-page {
-  --mh-amiri: 'Amiri Arabic', 'Amiri', 'IBM Plex Sans Arabic', serif;
+  /* (a letter neither has, a Russian or a Turkish one, in the interface's own face: it was drawn in a Times) */
+  --mh-amiri: 'Amiri Arabic', 'Amiri', var(--font-ui);
   --mh-plex: 'IBM Plex Sans Arabic', system-ui, sans-serif;
   --mh-extra: max(0px, calc(env(safe-area-inset-top, 0px) + 8px - 50px * var(--s, 1)));
   position: relative;
@@ -487,6 +488,12 @@
 .mh-medal-svg {
   display: block;
 }
+.mh-body-top,
+.mh-occ-low {
+  /* the row the occasion's line stands in is as high as the line in both its places, whatever the phone's text size: its own words are
+   * in points, and the row's, twice as high at 200 %, sent the line to and fro (foot.ts mayTurn) */
+  font-size: 16px;
+}
 .mh-body-top {
   /* the medallion hangs 23 px under the 30 px row (add265 §4); its label 9 px under it, as before */
   padding-top: calc(32px * var(--s, 1));
@@ -641,7 +648,7 @@
 .mh-next-name {
   font-family: var(--mh-amiri);
   font-weight: 700;
-  font-size: calc(56px * var(--mh-name, 1));
+  font-size: calc(56px * var(--mh-face, 1) * var(--mh-name, 1));
   color: #13306b;
   line-height: 1.1;
 }
@@ -649,7 +656,7 @@
   margin-top: var(--mh-under, 0px);
   font-family: var(--mh-amiri);
   font-weight: 700;
-  font-size: calc(28px * var(--mh-when, 1));
+  font-size: calc(28px * var(--mh-face, 1) * var(--mh-when, 1));
   color: #8a5a1c;
 }
 .mh-next-sunan {

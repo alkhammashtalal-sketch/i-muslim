@@ -7,6 +7,7 @@
 // the next prayer's line to stand eight points over the bar, FOOT_MOST units at the most (Hero.tsx heroFoot). A day with no line
 // keeps the sky whole, and an occasion's lines take only the few points they may lack between them (occasions-art/occ-air.ts).
 import { useLayoutEffect, useRef, useState, type RefObject } from 'react'
+import { typing } from '../../../components/keyboard-viewport'
 import { afterFonts, canvas, fontOf, inkBox, lettersOf, readsInk } from '../../ink-centre'
 
 /** A screen under this height is short. */
@@ -15,6 +16,54 @@ export const SHORT = 700
  *  belt (Hero.tsx heroFoot). */
 export const FOOT_MOST = 76
 
+/** How long a phone's keyboard takes to go down, and the window to be whole again. */
+const KEYBOARD_GOES = 500
+let [restW, restH] = [0, 0]
+/** The window's height with the keyboard down: while a field is typed in and the keyboard has made the window short, the height it had
+ *  before, whatever steps it comes in. (A field may keep the focus with the keyboard put away, by Android's Back: the window is then
+ *  whole, and is read as it is.) And under two fingers that enlarge the page, on the site in Safari: its window's height follows them. */
+export function restHeight(): number {
+  const [w, h] = [window.innerWidth, window.innerHeight]
+  if (restH && (window.visualViewport?.scale ?? 1) > 1.01) return restH
+  if (w === restW && h < restH && typing(document.activeElement)) return restH
+  ;[restW, restH] = [w, h]
+  return h
+}
+
+/** `run`, but not under the keyboard of a field of the page: it makes the window short, and a minute may pass, and the page keeps its
+ *  place under the finger (Android 17: the hero went from 574 to 511 and back). Run once when the keyboard is down, whether the field
+ *  is left or not; and at once for another width (the phone turned). With what ends it. */
+export function notWhileTyping(page: HTMLElement, run: () => void): [again: () => void, end: () => void] {
+  let [held, wait, at] = [false, 0, restHeight()]
+  const again = () => {
+    const rest = restHeight()
+    held = window.innerHeight < rest && page.contains(document.activeElement)
+    if (held) return
+    at = rest
+    run()
+  }
+  // what was measured in a window that is another height now: the iPhone may say it to the visual viewport alone, and a keyboard still
+  // going down when its field is left (or its sheet closed) is measured under
+  const other = () => {
+    if (held || restHeight() !== at) again()
+  }
+  const left = () => {
+    window.clearTimeout(wait)
+    wait = window.setTimeout(other, KEYBOARD_GOES)
+  }
+  const vv = window.visualViewport
+  page.addEventListener('focusout', left)
+  vv?.addEventListener('resize', other)
+  return [
+    again,
+    () => {
+      window.clearTimeout(wait)
+      page.removeEventListener('focusout', left)
+      vv?.removeEventListener('resize', other)
+    },
+  ]
+}
+
 /** The top of the app's bar on the screen, with the page at its top. */
 export function barTop(page: HTMLElement): number {
   const safe = document.createElement('i')
@@ -22,7 +71,7 @@ export function barTop(page: HTMLElement): number {
   page.append(safe)
   const h = safe.getBoundingClientRect().height
   safe.remove()
-  return window.innerHeight - h - 22 - (parseFloat(getComputedStyle(page).getPropertyValue('--v2-nav-h')) || 60)
+  return restHeight() - h - 22 - (parseFloat(getComputedStyle(page).getPropertyValue('--v2-nav-h')) || 60)
 }
 /** How far the page's boxes are drawn above where they stand with nothing scrolled. */
 export function scrolled(page: HTMLElement): number {
@@ -68,6 +117,23 @@ export const UNDER_WORD = 5
  *  bar with the most the foot gives. `low`: it is there now, and comes back with three points to spare, so it does not go to and fro.
  *  Pure. */
 export const staysLow = (foot: number, bar: number, s: number, low: boolean, clear = 8): boolean => foot + clear - bar - FOOT_MOST * s > (low ? -3 : 0.25)
+
+/** The line's place, held after TURNS turns of the same page (`of`: its words, its scale and its window): two places that measure otherwise
+ *  would send it to and fro for ever, and React ends a page that draws itself again without rest (in English at the phone's largest text
+ *  the whole home was gone: round 51995730940). The third turn is the one under the table, where nothing is behind the app's bar.
+ *  Turns with a second's rest between them are the page's own changes, its fonts come or its text made larger, and are not counted
+ *  together; a line that is held under the table stays so. Whether it may turn at `now`; pure but for `t`, the page's own count. */
+export const TURNS = 3
+const REST = 1000
+export type Turns = { of: string; n: number; at: number }
+export const NO_TURNS: Readonly<Turns> = { of: '', n: 0, at: 0 }
+export function mayTurn(t: Turns, of: string, to: boolean, now: number): boolean {
+  if (t.of !== of || ((to || t.n < TURNS) && now - t.at > REST)) [t.of, t.n] = [of, 0]
+  if (t.n >= TURNS && !to) return false
+  t.n++
+  t.at = now
+  return true
+}
 
 /** A text's letters in a line's face: their width, and their reach over the line and under it. */
 export type Reach = { wide: number; up: number; down: number }
@@ -140,14 +206,21 @@ function setLine(page: HTMLElement, size = 1): { foot: number; gives: number; lo
 }
 
 /** The foot on a day of no occasion, and whether the line of the next one stands under the prayers' table. An occasion's own foot is
- *  told by occ-air.ts (`set`). `on`: the mihrab's hero, on the page itself and not in a preview. */
-export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasion: boolean, s: number, key: string): [number, (n: number) => void, boolean] {
+ *  told by occ-air.ts (`set`). `[low, setLow]`: that place, the page's own state, since the line's words are fitted to it before this
+ *  measures them (a long line stands on two rows; measured on one it went to and fro at the usual text size too). `on`: the mihrab's hero, on the page itself and not in a preview. */
+export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasion: boolean, s: number, key: string, [low, setLow]: [boolean, (low: boolean) => void]): [number, (n: number) => void, boolean] {
   const [cut, set] = useState(0)
-  const [low, setLow] = useState(false)
-  // whether that was decided before the page's fonts were in: then it is decided anew with them
-  const early = useRef(false)
+  // the page (its words, scale and window) that place was last decided for with the fonts in: on any other it is decided anew, with no
+  // points to spare asked of it. The home's first measure is at its full size, before its scale is known, and a Malay line went under
+  // the table by it and stayed there (premium, 390 by 844, on the way back from an answer: runs 52016213930, 52019756379)
+  const held = useRef('')
+  const turns = useRef<Turns>({ ...NO_TURNS })
   useLayoutEffect(() => {
-    if (!on) return set(0)
+    if (!on) {
+      // the page left, for an answer or another look: it is laid anew when it is back, and its turns are counted from none
+      turns.current = { ...NO_TURNS }
+      return set(0)
+    }
     if (occasion) return
     const page = hero.current?.closest<HTMLElement>('.mh-page')
     if (!page) return
@@ -161,7 +234,7 @@ export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasi
       // (a page drawn smaller, a look's own card, keeps the style sheet's)
       const small = Math.abs(page.getBoundingClientRect().width - page.offsetWidth) > 1
       if (!line || small) return clearLine(page), set(0)
-      const [y, bar, short] = [scrolled(page), barTop(page), window.innerHeight < SHORT]
+      const [y, bar, short] = [scrolled(page), barTop(page), restHeight() < SHORT]
       // (the units given now, as the page draws them)
       const given = (parseFloat(getComputedStyle(page).getPropertyValue('--mh-cut')) || 0) * s
       // no city chosen yet: the button that asks for one stands in the place of the next prayer's line
@@ -172,9 +245,10 @@ export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasi
       } else if (under || over?.matches('.mh-occ')) {
         const least = setLine(page, short ? 1 : NAME_LEAST)
         const end = short ? page.querySelector('.mh-next .mh-band-svg > rect')?.getBoundingClientRect().bottom : least ? least.lowest() : city()
-        const to = end !== undefined && staysLow(end + y + given + (under ? under.offsetHeight + UNDER_WORD : 0), bar, s, !!under && !early.current, short ? BAND_CLEAR : 8)
-        early.current = document.fonts?.status === 'loading'
-        if (to !== !!under) return setLow(to)
+        const of = `${key} ${s} ${window.innerWidth} ${restHeight()}`
+        const to = end !== undefined && staysLow(end + y + given + (under ? under.offsetHeight + UNDER_WORD : 0), bar, s, !!under && held.current === of, short ? BAND_CLEAR : 8)
+        held.current = document.fonts?.status === 'loading' ? '' : of
+        if (to !== !!under && mayTurn(turns.current, of, to, performance.now())) return setLow(to)
       }
       const foot = line.getBoundingClientRect().bottom
       let next = setLine(page)
@@ -189,18 +263,21 @@ export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasi
       const last = next ? next.foot : city()
       set(footFor({ line: foot + y + given, band: band === undefined ? null : band + y + given, next: last === undefined ? null : last + y + given }, bar, s, short))
     }
+    const [again, end] = notWhileTyping(page, run)
     run()
-    afterFonts(run)
-    window.addEventListener('resize', run)
+    // (with the fonts in, afterFonts would measure again at once, and count each turn twice)
+    if (document.fonts?.status === 'loading') afterFonts(again)
+    window.addEventListener('resize', again)
     // the next prayer's name, another at each prayer, and when, another at each minute; and the band over them, whose title may come
     // to one line once its face is in (a Russian one)
-    const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(run) : null
+    const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(again) : null
     for (const el of page.querySelectorAll('.mh-next-name, .mh-next-in, .mh-next .mh-band-title')) ro?.observe(el)
     return () => {
       alive = false
       clearLine(page)
       ro?.disconnect()
-      window.removeEventListener('resize', run)
+      window.removeEventListener('resize', again)
+      end()
     }
   }, [hero, on, occasion, s, key, low])
   return [on ? cut : 0, set, on && !occasion && low]

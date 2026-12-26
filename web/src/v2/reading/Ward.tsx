@@ -151,7 +151,7 @@ export function Ward() {
       )}
       {first?.key === key && (
         <div className="rd-first rd-muted" style={{ margin: '10px 0 12px' }}>
-          <span lang="ar" dir="rtl">
+          <span lang="ar" dir="rtl" role="text">
             {waqfTied(first.cut)}
             {first.more ? ' …' : ''}
           </span>

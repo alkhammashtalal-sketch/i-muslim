@@ -228,19 +228,6 @@
 .tafsir h3 {
   font-size: 0.8125rem;
 }
-.tafsir-text p {
-  margin: 0 0 0.6em;
-  font-family: var(--font-ui);
-  font-size: 0.9375rem;
-  line-height: 1.9;
-}
-.tafsir-text p:last-child {
-  margin-bottom: 0;
-}
-.tafsir-text.is-collapsed {
-  max-height: calc(0.9375rem * 1.9 * 3);
-  overflow: hidden;
-}
 .tafsir .text-link {
   align-self: flex-start;
 }

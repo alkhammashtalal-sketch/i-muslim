@@ -492,7 +492,8 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
     expect(read('web/src/v2/home/mihrab/foot.ts').match(/querySelector\('\.mh-next \.mh-setcity'\)|: city\(\)/g)).toHaveLength(3)
     const home = read('web/src/v2/home/mihrab/MihrabHome.tsx')
     expect(home).toMatch(/data-testid="mihrab-set-city">[\s\S]{0,120}<\/button>\s*\{after\}/)
-    expect(home).toMatch(/ = useFoot\([^\n]* \$\{line\.today \? 1 : 0\}`\)/)
+    // (and once another city is, by its day's Maghrib), and the line's words are fitted to their place before the foot measures them
+    expect(home).toMatch(/\n  useFit\(occRef, undefined, \[occ\?\.occasion\.key, occ\?\.days, unsaid, lang, lowState\[0\], home, footOn, onItsDay, S\.next\]\)\n[^\n]*\n  const \[cut, setCut, low\] = useFoot\(outer, footOn, onItsDay, [^\n]* \$\{line\.today\?\.maghrib\.getTime\(\) \?\? ''\}`, lowState\)/)
     // «بعد ٨ ساعات و١٦ دقيقة» beside «الفجر»: a little smaller; an English one, to its own row at its own size; a longer one no
     // wider than the row, and never under the least
     expect(whenSize(342, 98, 14, 235)).toBe(0.978)
@@ -513,7 +514,32 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
     expect([staysLow(last, bar, s, true), staysLow(last - 2.9, bar, s, true), staysLow(last - 3.1, bar, s, true)]).toEqual([true, true, false])
     // on a short screen the band, three points clear
     expect([staysLow(bar - 3 + FOOT_MOST * s, bar, s, false, 3), staysLow(bar - 2 + FOOT_MOST * s, bar, s, false, 3)]).toEqual([false, true])
+    // two places that measure otherwise do not send it to and fro for ever: the third turn, under the table, is the last (round
+    // 51995730940: the English home was gone at the phone's largest text); another page, or another window, begins anew
+    const { mayTurn, TURNS, NO_TURNS } = await import('../../web/src/v2/home/mihrab/foot')
+    const t = { ...NO_TURNS }
+    let [low, turned] = [false, 0]
+    for (let i = 0; i < 60; i++) if (mayTurn(t, 'a', !low, 5000 + i * 17)) [low, turned] = [!low, turned + 1]
+    expect([low, turned]).toEqual([true, TURNS])
+    // (held for as long as the page is this one)
+    expect(mayTurn(t, 'a', false, 900_000)).toBe(false)
+    expect(mayTurn(t, 'b', false, 900_000)).toBe(true)
+    // begun under the table, it still ends there
+    for (let i = 0; i < 60; i++) if (mayTurn(t, 'c', !low, 910_000 + i)) [low, turned] = [!low, turned + 1]
+    expect([low, turned]).toEqual([true, TURNS + 4])
+    // the page's own changes, at rest between them (its fonts come, its text made larger and small again), are never counted together
+    for (let i = 0; i < 12; i++) expect(mayTurn(t, 'd', i % 2 === 0, 920_000 + i * 1500), `${i}`).toBe(true)
+    // a line that came to rest over the table on its third turn too: made larger and small again, minutes later, it comes back
+    const over = { ...NO_TURNS }
+    for (const [i, to] of [false, true, false].entries()) expect(mayTurn(over, 'e', to, 1_000_000 + i)).toBe(true)
+    expect([over.n, mayTurn(over, 'e', true, 1_100_000), mayTurn(over, 'e', false, 1_200_000)]).toEqual([TURNS, true, true])
+    // and the home left for an answer begins anew: an SE's line came back under the table (run 52014634249, 320 by 640)
+    expect(read('web/src/v2/home/mihrab/foot.ts')).toMatch(/if \(!on\) \{[^}]*turns\.current = \{ \.\.\.NO_TURNS \}/)
+    // the app's top bar gone before the first measure
+    expect(read('web/src/v2/home/mihrab/MihrabHome.tsx')).toMatch(/useLayoutEffect\(\(\) => \{\n    if \(preview\) return\n    const root = document\.documentElement\n    root\.dataset\.homeLook/)
     const css = read('web/src/v2/home/mihrab/mihrab.css')
+    // the row the line stands in is no higher than the line at the phone's largest text, in both its places
+    expect(css).toMatch(/\.mh-body-top,\n\.mh-occ-low \{[^}]*font-size: 16px;\n\}/)
     // the hint leaves on an occasion's own day alone, and the air between the two is what the measure counts
     expect(css).toMatch(/\.mh-page\[data-line=''\] \.mh-qlabel\.is-off \{\s*display: none;/)
     expect(css).not.toMatch(/\[data-line\] \.mh-qlabel\.is-off \{/)
@@ -558,8 +584,9 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
     expect(home).toContain('<span className="mh-next-in" data-day={day}>{when}</span>')
     expect(foot).toContain("(when.dataset.day ?? '').split('\\n')")
     // decided again once the fonts are in, and when the band's title, on two lines before its face came, is on one
-    expect(foot).toContain("early.current = document.fonts?.status === 'loading'")
-    expect(foot).toContain('!!under && !early.current')
+    expect(foot).toContain("held.current = document.fonts?.status === 'loading' ? '' : of")
+    // …and so is one decided at another scale or window, as the home's first measure is
+    expect(foot).toContain('!!under && held.current === of')
     expect(foot).toContain("page.querySelectorAll('.mh-next-name, .mh-next-in, .mh-next .mh-band-title')")
   })
   it('the occasion’s line under the prayers’ table: not on the Eid’s day, whose band names it; by its night, and in Ramadan for the occasion after, as before', async () => {

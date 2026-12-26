@@ -2,7 +2,7 @@
    ASCII brackets ( ) [ ] { } and did not mirror them in right-to-left text: «(الأولى)» showed as «)الأولى)».
    Outside these ranges the stack falls back to IBM Plex Sans Arabic, which mirrors correctly. Display only.
    The space stays in Amiri: in the KSU text the waqf marks (ۚ ۖ ۗ) sit on a space and must render with it. Both weights
-   are @fontsource's own but for those marks, brought down to their word: 850 of the Quran's 4,272 lay on a letter of the
+   are @fontsource's own but for those marks, brought down to their word: 850 of the 4,272 looked at lay on a letter of the
    line above in an ayah's sheet (scripts/glyphs/amiri-waqf.py, 25 December 2026). */
 @font-face {
   font-family: 'Amiri Arabic';

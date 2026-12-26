@@ -105,13 +105,13 @@ export function NameSheet({ n, onClose, suras }: { n: Name | null; onClose: () =
                         part
                         ink={<HafsAyah sura={ayah.ayah.sura} aya={ayah.ayah.aya} text={ayah.text} />}
                         ornate={
-                          <p lang="ar" dir="rtl" style={{ textAlign: 'center', fontSize: '1.3125rem' }}>
+                          <p lang="ar" dir="rtl" role="text" style={{ textAlign: 'center', fontSize: '1.3125rem' }}>
                             {waqfTied(ayah.text)}
                           </p>
                         }
                       />
                     ) : (
-                      <p lang="ar" dir="rtl" style={{ textAlign: 'center', fontSize: '1.3125rem' }}>
+                      <p lang="ar" dir="rtl" role="text" style={{ textAlign: 'center', fontSize: '1.3125rem' }}>
                         {waqfTied(ayah.text)}
                       </p>
                     )}

@@ -141,7 +141,7 @@ describe('off: the screen and the alerts as they were (ramadan-148)', () => {
       // reading critic's list, ar-list-1225.ts)
       expect(beforeArList(f, read(f)).replace(/^  countryLine: .*\n/gm, ''), f).toBe(execFileSync('git', ['show', `${BASE}:${f}`], { cwd: ROOT, encoding: 'utf8' }))
   })
-  it('daily/place.tsx: the place and the sheet that asks for it as on ramadan-148, but for the cities\' own names (al-Quds one entry with no code beside it: 25 December 2026)', () => {
+  it('daily/place.tsx: the place and the sheet that asks for it as on ramadan-148, but for the cities\' own names (al-Quds one entry with no code beside it: 25 December 2026; found by two more spellings: 26 December)', () => {
     const f = 'web/src/v2/daily/place.tsx'
     const was = execFileSync('git', ['show', `${BASE}:${f}`], { cwd: ROOT, encoding: 'utf8' })
     const part = (s: string, from: string, to?: string) => {
@@ -149,7 +149,7 @@ describe('off: the screen and the alerts as they were (ramadan-148)', () => {
       return s.slice(s.indexOf(from), to ? s.indexOf(to, s.indexOf(from)) : undefined)
     }
     const known: [string, string][] = [
-      ['oneEntry(searchCities(rows, q, 30, (r) => localCityName(r, lang)), lang)', 'searchCities(rows, q, 30, (r) => localCityName(r, lang))'],
+      ['oneEntry(searchCities(rows, q, 30, (r) => typedNames(r, lang)), lang)', 'searchCities(rows, q, 30, (r) => localCityName(r, lang))'],
       [' nameLang: lang, nameEd: NAMES_EDITION[lang],', ' nameLang: lang,'],
       [
         `                  {underCity(r, lang) && (

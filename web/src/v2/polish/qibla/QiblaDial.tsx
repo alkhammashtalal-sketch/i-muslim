@@ -34,7 +34,7 @@ const rad = (d: number) => (d * Math.PI) / 180
 const pol = (r: number, a: number): [number, number] => [C + r * Math.sin(rad(a)), C - r * Math.cos(rad(a))]
 const f = (n: number) => n.toFixed(2)
 const PLEX = 'IBM Plex Sans Arabic'
-const AMIRI = 'Amiri Arabic, Amiri, serif'
+const AMIRI = 'Amiri Arabic, Amiri, IBM Plex Sans Arabic, sans-serif'
 
 /** The ticks and the star: drawn once, turned as a whole. */
 const Ring = memo(function Ring() {

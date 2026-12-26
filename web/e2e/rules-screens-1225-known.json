@@ -126,6 +126,13 @@
  },
  {
   "kind": "edge: ",
+  "page": "words",
+  "style": "ink",
+  "has": "section.wdi-panel[words-panel]",
+  "why": "The same panel in «حبر»: the word chosen, on the foot of the screen, side to side as every sheet (its board)."
+ },
+ {
+  "kind": "edge: ",
   "page": "qibla",
   "has": "section.qp-sheet[qp-sheet]",
   "why": "The qibla’s sheet on the foot of the screen, side to side as every sheet."
@@ -175,7 +182,7 @@
  {
   "kind": "latin: ",
   "page": "lesson-prayer",
-  "has": "li «الأحكام في خانة «حكمه»: »",
+  "has": "li «الأحكام في خانة «الحكم»:»",
   "why": "The lesson’s own credits: a licence, a component or a site by its own name (docs/COMPONENTS.csv), and a name is not translated."
  },
  {
@@ -235,7 +242,7 @@
  {
   "kind": "latin: ",
   "page": "lesson-wudu",
-  "has": "li «الأحكام في خانة «حكمه»: »",
+  "has": "li «الأحكام في خانة «الحكم»:»",
   "why": "The lesson’s own credits: a licence, a component or a site by its own name (docs/COMPONENTS.csv), and a name is not translated."
  },
  {

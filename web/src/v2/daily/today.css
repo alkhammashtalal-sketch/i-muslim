@@ -1010,7 +1010,13 @@
   align-items: center;
   gap: 5px;
   min-height: 28px;
-  padding: 0 10px 0 9px;
+  /* (its last line's dots stay off the edge in large text; at the app's largest size a badge of one line is about four points higher
+     for it, a badge of two at every size. No min() with em here: Android reckons a padding's em from the size as written, not as the
+     phone's text size makes it) */
+  padding: 0.17em 10px 0.17em 9px;
+  white-space: pre-line;
+  /* a grade of two lines or more keeps each of its words whole (a word is broken only where it is wider than the line) */
+  overflow-wrap: break-word;
   border-radius: 999px;
   border: 1px solid rgba(47, 107, 87, 0.4);
   border: 1px solid color-mix(in srgb, var(--green) 40%, transparent);
@@ -1242,9 +1248,6 @@
 .dt-quote-note {
   margin-top: 4px;
   line-height: 1.6;
-}
-.dt-grade {
-  white-space: pre-line;
 }
 .dt-sources {
   list-style: none;

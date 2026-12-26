@@ -95,6 +95,12 @@ export function loadCityNames(lang: Lang): Promise<void> {
 /** The city's name in the reader's language where GeoNames has one (loadCityNames), else as before. */
 export const localCityName = (r: CityRow, lang: Lang): string | undefined => localNames.get(lang)?.get(r)
 
+/** What a reader may type for a city and never sees: al-Quds by the names Persian and Urdu had for it in the list until 25 December 2026
+ *  (the coordinator, 26 December 2026 22:30, 7: accepted in the search, not shown). */
+const ALSO_TYPED: Partial<Record<Lang, Readonly<Record<string, string>>>> = { fa: { Jerusalem: 'اورشلیم' }, ur: { Jerusalem: 'یروشلم' } }
+/** The names a city is looked up by in a language, beside those of the list's row. */
+export const typedNames = (r: CityRow, lang: Lang) => [localCityName(r, lang), ALSO_TYPED[lang]?.[r[0]]] as const
+
 /** The city's name in the interface: the Arabic name GeoNames lists in the Arabic interface; in the other languages its
  *  name in that language where GeoNames has one (decision 13), else its own name. */
 export const cityName = (r: CityRow, lang: Lang) => (lang === 'ar' && r[1] ? r[1] : (localCityName(r, lang) ?? r[0]))
@@ -221,7 +227,7 @@ export function PlaceSheet({ open, onClose, onPick }: { open: boolean; onClose: 
   }, [open, lang])
 
   // searched by its name in the reader's language too (decision 13)
-  const found = useMemo(() => (rows && q.trim() ? oneEntry(searchCities(rows, q, 30, (r) => localCityName(r, lang)), lang) : []), [rows, q, lang])
+  const found = useMemo(() => (rows && q.trim() ? oneEntry(searchCities(rows, q, 30, (r) => typedNames(r, lang)), lang) : []), [rows, q, lang])
 
   const useMine = async () => {
     setBusy(true)

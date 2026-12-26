@@ -1,5 +1,5 @@
 // The Mushaf's pause marks by their word (the council's sharia critic, 25 December 2026): «ج» of «نَوْمٌ ۚ» lay on the two dots
-// of «الْحَيُّ» in the line above (2:255), as 850 of the Quran's 4,272 marks did in an ayah's sheet; a line could open with a mark,
+// of «الْحَيُّ» in the line above (2:255), as 850 of the 4,272 marks looked at did in an ayah's sheet; a line could open with a mark,
 // away from the word it stops at; and a bookmark kept by an earlier version said «اللَّهُ لَا إِلَٰهَ إِلَّا …».
 //   1. the three Amiri faces are the packages' own but for the six marks' height and place (scripts/glyphs/amiri-waqf.py),
 //      the bold of the new Muslim's steps and of the ayat among the adhkar with them;

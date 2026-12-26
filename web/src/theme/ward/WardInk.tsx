@@ -48,7 +48,7 @@ export default function WardInk({ v }: { v: WardView }) {
             <p className="wi-name">{today.name}</p>
             <p className="wi-range">{today.range}</p>
             {today.first && (
-              <p className="wi-first" lang="ar" dir="rtl" data-testid="ward-first">
+              <p className="wi-first" lang="ar" dir="rtl" role="text" data-testid="ward-first">
                 {waqfTied(today.first.cut)}
                 {today.first.more ? ' …' : ''}
               </p>

@@ -30,7 +30,8 @@ const PIECE: CSSProperties = { display: 'inline-block', maxWidth: '100%' }
 
 /** A text with those words held together, in one box of its own (a frame that sets its text in its middle takes the whole of it as one,
  *  theme/kit/kit.css .ik-framed); the text itself where it has none. `within`: what the page draws of a stretch of it
- *  («ﷺ» in a face of its own), every letter still the text's. */
+ *  («ﷺ» in a face of its own), every letter still the text's. `role="text"`: VoiceOver on the iPhone stops at each box within a text;
+ *  so it reads the whole of it at one stop, as when it was one (another engine knows the role not, and reads the words as they are). */
 export function adab(text: string, within: (part: string) => ReactNode = (part) => part): ReactNode {
   const out: ReactNode[] = []
   const rest = (part: string, at: number) => out.push(<Fragment key={`r${at}`}>{within(part)}</Fragment>)
@@ -46,5 +47,5 @@ export function adab(text: string, within: (part: string) => ReactNode = (part) 
   }
   if (!out.length) return within(text)
   if (from < text.length) rest(text.slice(from), from)
-  return <span>{out}</span>
+  return <span role="text">{out}</span>
 }

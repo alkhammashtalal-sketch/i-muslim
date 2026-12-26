@@ -40,7 +40,7 @@ import { cardName } from '../yourday/names'
 import type { CardId } from '../yourday/model'
 import { G, G2, GD, LAP, starPts, glyphRays, type PrayerKey } from './geo'
 import { watchStatusGround } from './status-ground'
-import { BAND_SHORT, SHORT, useFoot } from './foot'
+import { BAND_SHORT, restHeight, SHORT, useFoot } from './foot'
 import { HB, Hero, LapisPattern, archLine, type ArchKind, type CrestKind, type HeroData, type HeroOccasion } from './Hero'
 import { KaabaMedal } from './Kaaba'
 import { Star8 } from './Star8'
@@ -244,7 +244,7 @@ function NextPrayer({ lang, times, now, place, onCity, occ, after, onFoot, lined
   return (
     <section className="mh-sec mh-next" style={st} aria-labelledby="mh-next-h" data-testid="mihrab-next">
       {/* `lined`: under the next occasion's line; on a short screen the band is as low as an occasion's (foot.ts) */}
-      <TitleBand title={title} id="mh-next-h" tight={import.meta.env.VITE_OCC_LANTERNS === 'on' && occ ? occBand(occ, lang) : lined && window.innerHeight < SHORT ? BAND_SHORT : 0} aired={import.meta.env.VITE_OCC_LANTERNS === 'on' && !!occ} />
+      <TitleBand title={title} id="mh-next-h" tight={import.meta.env.VITE_OCC_LANTERNS === 'on' && occ ? occBand(occ, lang) : lined && restHeight() < SHORT ? BAND_SHORT : 0} aired={import.meta.env.VITE_OCC_LANTERNS === 'on' && !!occ} />
       {import.meta.env.VITE_OCC_LANTERNS === 'on' && OccasionHead && occ ? (
         <Suspense fallback={headRoom}>
           <OccasionHead o={occ} lang={lang as never} next={{ prayer: tt.prayers[next], when: under }} onOpen={openToday} onFoot={onFoot} />
@@ -535,6 +535,11 @@ function useYourDaySkin(lang: string, def: LookDef): YourDaySkin | null {
 /** Today's pieces, for a section whose skin is today's own (any skin is selectable per section, registry.ts). */
 export type LegacyParts = { hero: ReactNode; next: ReactNode }
 
+/** The languages whose prayers' names have letters of the phone's own face, a Russian or an Uzbek word's all of them and the Azerbaijani
+ *  «ə»: they are taller for their size than the Times that stood there. At 0.92 (mihrab.css) they are as high as those were, and a day that counts to
+ *  an occasion keeps its line under the medallion's hint at 390 (foot.ts staysLow). */
+const SYSTEM_LETTERS = new Set(['ru', 'uz', 'az'])
+
 /** `preview`: «صمّم صفحتك»'s live preview and thumbnails (add-on 0072-add256 §2, §4): the same page, drawn beside the
  *  home; it leaves the document's look marks alone, and marks each section (data-bsec, a box with no layout of its own)
  *  for the ring and the scroll. */
@@ -616,8 +621,9 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
   const gDate = new Intl.DateTimeFormat(numberLocale(lang, { ca: 'gregory' }), { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(now)
   const s = HOME[lang]
 
-  // the page around it: the look's name for the CSS (the app's top bar gives way to the hero's own header on the home)
-  useEffect(() => {
+  // the page around it: the look's name for the CSS (the app's top bar gives way to the hero's own header on the home). A layout effect,
+  // before the foot's: with that bar still there the page's first measure stood 86 to 117 points too low, on every way back to the home
+  useLayoutEffect(() => {
     if (preview) return
     const root = document.documentElement
     root.dataset.homeLook = 'mihrab'
@@ -680,10 +686,17 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
   }, [home, ready, def.skins.hero])
 
   const [kaaba, setKaaba] = useState<{ state: KaabaState; text: string } | null>(null)
-  // the hero's foot, shorter where the app's bar would cover what is first under the belt (foot.ts)
-  const [cut, setCut, low] = useFoot(outer, home && !preview && S.hero.startsWith('mihrab-') && S.band === 'band-kaaba', import.meta.env.VITE_OCC_LANTERNS === 'on' && !!occNow, s430, `${occ?.occasion.key ?? ''} ${occ?.days ?? ''} ${unsaid} ${lang} ${kaaba?.state ?? ''} ${line.today ? 1 : 0}`)
+  // whether the foot is the mihrab's own, and whether an occasion's own day has it
+  const footOn = home && !preview && S.hero.startsWith('mihrab-') && S.band === 'band-kaaba'
+  const onItsDay = import.meta.env.VITE_OCC_LANTERNS === 'on' && !!occNow
+  // the next occasion's line, fitted to its place before the foot measures it there: useFit's effect is the first of the two. Fitted
+  // again whenever the line is put on the page anew: its words, its place, an answer left for the home, an occasion's day over, another
+  // card of the next prayer chosen in «صمّم صفحتك»
+  const lowState = useState(false)
   const occRef = useRef<HTMLSpanElement>(null)
-  useFit(occRef, undefined, [occ?.occasion.key, lang, low])
+  useFit(occRef, undefined, [occ?.occasion.key, occ?.days, unsaid, lang, lowState[0], home, footOn, onItsDay, S.next])
+  // the hero's foot, shorter where the app's bar would cover what is first under the belt (foot.ts)
+  const [cut, setCut, low] = useFoot(outer, footOn, onItsDay, s430, `${occ?.occasion.key ?? ''} ${occ?.days ?? ''} ${unsaid} ${lang} ${kaaba?.state ?? ''} ${line.today?.maghrib.getTime() ?? ''}`, lowState)
   // the occasion's words centred in their pill by their ink (CLAUDE.md §8; ink-frames-rules8.ts)
   const occInk = useInk(true, OCC_INK)
 
@@ -819,7 +832,7 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
   const Sec = preview ? PreviewSec : PassSec
 
   return (
-    <div className={`mh-page${S.base === 'paper' ? ' is-paper' : ''}${S.footer === 'footer-colophon' || footPart ? ' has-colophon' : ''}${S.base === 'sky-page' ? ' is-skyall' : S.base.startsWith('sky-page') ? ' is-skyall2' : ''}${ready ? '' : ' is-loading'}`} dir={dir} data-look={def.id} data-hero={S.hero} data-base={def.base} data-skins={Object.values(S).join(' ')} data-testid="mihrab-home" data-occ={import.meta.env.VITE_OCC_LANTERNS === 'on' && occNow ? '' : undefined} data-line={lined ? (counts ? 'counts' : '') : undefined} style={{ ['--s' as string]: s430, ...(heroPart?.kind === 'hero' && heroPart.rulesTop ? { ['--mh-rules-top' as string]: `${heroPart.rulesTop}px` } : {}), ...(cut ? { ['--mh-cut' as string]: cut, ['--mh-rules-top' as string]: `${635 - cut}px` } : {}), ...(import.meta.env.VITE_OCC_LANTERNS === 'on' && occNow ? { ['--occ-gap' as string]: occGap(occNow, lang) } : {}) } as CSSProperties}>
+    <div className={`mh-page${S.base === 'paper' ? ' is-paper' : ''}${S.footer === 'footer-colophon' || footPart ? ' has-colophon' : ''}${S.base === 'sky-page' ? ' is-skyall' : S.base.startsWith('sky-page') ? ' is-skyall2' : ''}${ready ? '' : ' is-loading'}`} dir={dir} data-look={def.id} data-hero={S.hero} data-base={def.base} data-skins={Object.values(S).join(' ')} data-testid="mihrab-home" data-occ={import.meta.env.VITE_OCC_LANTERNS === 'on' && occNow ? '' : undefined} data-line={lined ? (counts ? 'counts' : '') : undefined} style={{ ['--s' as string]: s430, ...(SYSTEM_LETTERS.has(lang) ? { ['--mh-face' as string]: 0.92 } : {}), ...(heroPart?.kind === 'hero' && heroPart.rulesTop ? { ['--mh-rules-top' as string]: `${heroPart.rulesTop}px` } : {}), ...(cut ? { ['--mh-cut' as string]: cut, ['--mh-rules-top' as string]: `${635 - cut}px` } : {}), ...(import.meta.env.VITE_OCC_LANTERNS === 'on' && occNow ? { ['--occ-gap' as string]: occGap(occNow, lang) } : {}) } as CSSProperties}>
       {home && basePart?.kind === 'base' && <basePart.C sky={sky} />}
       {home && !preview && <StatusGround of={`${S.base} ${S.hero} ${sky}`} />}
       {home && (

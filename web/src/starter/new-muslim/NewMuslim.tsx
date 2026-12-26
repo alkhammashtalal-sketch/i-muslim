@@ -77,7 +77,7 @@ export function TextCard({ id, lang, tr }: { id: string; lang: Lang; tr: LangTex
     const ref = lang === 'ar' ? `${a.sura_name}: ${num(a.aya, lang)}` : `${num(a.sura, lang)}:${num(a.aya, lang)}`
     return (
       <figure className="nm-text nm-ayah-box" data-text={id}>
-        <blockquote className="nm-ayah" lang="ar" dir="rtl">
+        <blockquote className="nm-ayah" lang="ar" dir="rtl" role="text">
           {ayahTied(a.text)}
         </blockquote>
         <figcaption className="nm-ref">{fill(S.ayahRef, { ref })}</figcaption>

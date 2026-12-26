@@ -13,7 +13,7 @@ import { ORNATE } from '../playwright.config'
 
 test.use({ storageState: ORNATE, serviceWorkers: 'block', timezoneId: 'Asia/Riyadh' })
 const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city', country: 'SA' }
-const WHEN = { dark: '2027-01-25T21:00:00+03:00', dusk: '2027-01-25T17:15:00+03:00', night: '2027-02-15T21:01:00+03:00', day: '2027-02-15T10:00:00+03:00', fitr: '2027-03-09T10:00:00+03:00', adha: '2027-05-16T10:00:00+03:00', normal: '2027-01-25T10:00:00+03:00', late: '2027-01-25T15:20:00+03:00', white: '2027-01-22T10:00:00+03:00', doubt: '2027-03-08T18:50:00+03:00' }
+const WHEN = { long: '2027-05-01T10:00:00+03:00', dark: '2027-01-25T21:00:00+03:00', dusk: '2027-01-25T17:15:00+03:00', night: '2027-02-15T21:01:00+03:00', day: '2027-02-15T10:00:00+03:00', fitr: '2027-03-09T10:00:00+03:00', adha: '2027-05-16T10:00:00+03:00', normal: '2027-01-25T10:00:00+03:00', late: '2027-01-25T15:20:00+03:00', white: '2027-01-22T10:00:00+03:00', doubt: '2027-03-08T18:50:00+03:00' }
 const PHONES = [
   [320, 640, 0],
   [375, 667, 20],
@@ -104,7 +104,9 @@ const titleSet = async (page: Page) => {
 /** The least room between any ornament drawn, its sway at its widest, and any text's letters or button in its scene. */
 const room = (page: Page, scene: string) =>
   page.evaluate(
-    (scene) => {
+    async (scene) => {
+      // (its pictures in: one still on its way has no width to read)
+      await Promise.all([...document.querySelectorAll<HTMLImageElement>(`${scene} .oa-hang img`)].map((i) => i.decode()))
       const el = document.querySelector<HTMLElement>(scene)!
       const texts: DOMRect[] = []
       const g = document.createElement('canvas').getContext('2d')!
@@ -347,11 +349,23 @@ test('390 by 844: the lines under the belt clear of each other, the title in its
       // the title is centred by its ink once its size is set (occ-air.ts); its first line is what `lines` reads
       const off = (x: Awaited<ReturnType<typeof lines>>) => Math.abs((x.title[0] + x.title[1]) / 2 - (x.frame[0] + x.frame[1]) / 2)
       await expect.poll(async () => off(await lines(page)), { message: `${lang} ${when}: the title in the middle`, timeout: 8000 }).toBeLessThanOrEqual(1)
-      const l = await lines(page)
+      // and read at rest: the page sets its lines once more when its title's size is known, within a third of a second (run 52008556064:
+      // 7 points in English at first and 9 from then on, with either list of faces)
+      let [l, same] = [await lines(page), 0]
+      for (let i = 0; same < 2 && i < 25; i++) {
+        await page.waitForTimeout(200)
+        const next = await lines(page)
+        same = JSON.stringify(next) === JSON.stringify(l) ? same + 1 : 0
+        l = next
+      }
       const at = `${lang} ${when} ${JSON.stringify(l)}`
+      expect(same, `at rest: ${at}`).toBe(2)
       const down = [l.medal, l.label, l.band, l.big, ...(l.meaning ? [l.meaning] : []), l.next, l.bar]
       // eight points of ink between every two of them (the council, item 14); the last over the app's bar
-      for (let i = 1; i < down.length; i++) expect(down[i][0] - down[i - 1][1], `${i} ${at}`).toBeGreaterThanOrEqual(i < down.length - 1 ? 7.5 : 1)
+      for (let i = 1; i < down.length; i++) {
+        const [air, least] = [down[i][0] - down[i - 1][1], i < down.length - 1 ? 7.5 : 1]
+        expect(air, `${i} ${at}`).toBeGreaterThanOrEqual(least)
+      }
       expect(!!l.meaning, at).toBe(when === 'fitr' && lang !== 'ar')
       await page.close()
     }
@@ -488,7 +502,7 @@ test('an occasion’s own day, 390 by 844: its line stands in the place of the m
 // names the next occasion every day, so on a day that only counts to it the hint stands and the line is under it, or under the
 // prayers' table where the phone has no room for both; the next prayer's line over the app's bar on every phone.
 for (const [w, h, top, bottom, langs, both] of [
-  [390, 844, 47, 34, ALL, ['ar', 'en', 'ur', 'id', 'tr', 'fr', 'es', 'bn', 'hi', 'bs', 'de', 'fa', 'it', 'ku', 'ps', 'pt', 'ru', 'th', 'zh']],
+  [390, 844, 47, 34, ALL, ['ar', 'en', 'ur', 'id', 'tr', 'fr', 'es', 'bn', 'hi', 'az', 'bs', 'de', 'fa', 'it', 'ku', 'ps', 'pt', 'ru', 'th', 'uz', 'zh']],
   [440, 956, 62, 34, ['ar', 'en', 'ur', 'de', 'tr', 'ta'], ['ar', 'en', 'ur', 'de', 'tr', 'ta']],
   [375, 812, 50, 34, ALL, ['ar', 'ur']],
   [360, 740, 0, 0, ['ar', 'en', 'ur', 'de', 'tr', 'ta', 'ml', 'fr'], []],
@@ -536,6 +550,117 @@ for (const [w, h, top, bottom, langs, both] of [
       expect([0, 3], `${lang}: ${at.join(', ')}`).toContain(at.length)
     }
   })
+
+// The line's words are made to fit their pill as it is put on the page (fit.ts); an answer left for the home puts it there anew, under
+// the hint or under the prayers' table (review-ink-1226.md, seventh reading, 2). 320 points wide, on the first of May: most of these lines
+// are longer than the pill; and 390 by 844, the most common phone, for the line's place (ninth reading, 3).
+for (const [w, h, top, bottom] of [
+  [320, 640, 20, 0],
+  [320, 844, 20, 0],
+  [390, 844, 47, 34],
+] as const)
+  test(`the next occasion’s line, ${w} by ${h}: fitted to its pill as the home comes, and again once an answer is left for it`, async ({ page }) => {
+    test.setTimeout(300_000)
+    await phone(page, [w, h, top], bottom)
+    const line = () =>
+      page.evaluate(() => {
+        const f = document.querySelector<HTMLElement>('[data-testid=mihrab-occasion] .mh-fit')
+        if (!f) return null
+        const p = f.parentElement!
+        const cs = getComputedStyle(p)
+        const room = p.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight)
+        return { fit: f.style.getPropertyValue('--fit'), wrap: 'wrap' in f.dataset, low: !!p.closest('.mh-occ-low'), over: Math.max(0, Math.round(f.scrollWidth - room)), old: 'old' in f.dataset }
+      })
+    const out: string[] = []
+    let [fitted, low] = [0, 0]
+    for (const lang of ['ar', 'en', 'es', 'fr', 'ms', 'de', 'pt', 'ru', 'ta', 'vi']) {
+      await open(page, 'long', `/?lang=${lang}`, { runs: true })
+      await page.waitForSelector('[data-testid=mihrab-occasion]')
+      await page.evaluate(() => document.fonts.ready)
+      await page.waitForTimeout(700)
+      const first = (await line())!
+      if (first.over) out.push(`${lang}: out of its pill as the home comes ${JSON.stringify(first)}`)
+      if (first.low) low++
+      // that this sees a line not fitted: the same words with nothing done to them
+      const bare = await page.evaluate(() => {
+        const f = document.querySelector<HTMLElement>('[data-testid=mihrab-occasion] .mh-fit')!
+        f.dataset.old = ''
+        const [fit, wrap] = [f.style.getPropertyValue('--fit'), 'wrap' in f.dataset]
+        f.style.removeProperty('--fit')
+        delete f.dataset.wrap
+        const cs = getComputedStyle(f.parentElement!)
+        const [wide, room] = [f.scrollWidth, f.parentElement!.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight)]
+        if (fit) f.style.setProperty('--fit', fit)
+        if (wrap) f.dataset.wrap = ''
+        return { wide, room }
+      })
+      if (first.fit) {
+        fitted++
+        expect(bare.wide, `${lang} ${JSON.stringify(bare)}`).toBeGreaterThan(bare.room)
+      }
+      const field = page.locator('main textarea').first()
+      await field.fill('zakat')
+      await field.press('Enter')
+      await expect(page.locator('[data-testid=mihrab-occasion]'), lang).toHaveCount(0)
+      // the answer left, as Android's Back leaves it (App.tsx)
+      await page.evaluate(() => window.dispatchEvent(new Event('muslim:answer-back')))
+      await page.waitForSelector('[data-testid=mihrab-occasion]')
+      await page.waitForTimeout(700)
+      const again = (await line())!
+      expect(again.old, `${lang}: a line put on the page anew`).toBe(false)
+      if (JSON.stringify(again) !== JSON.stringify(first)) out.push(`${lang}: ${JSON.stringify(first)}, and after an answer ${JSON.stringify(again)}`)
+    }
+    console.log('FITTED', w, h, fitted, 'under the table', low)
+    expect(out).toEqual([])
+    if (w === 320) expect(fitted, 'lines longer than their pill').toBeGreaterThan(4)
+  })
+
+// Android 17's keyboard makes the window shorter: the hero went from 574 to 511 under the reader's finger, and back
+// (review-last3-1225.md, 14). 914 to 578 is that phone's; the minute passes too while the reader types.
+test('while the question is typed in, the home keeps its place, whatever the keyboard leaves of the window; once left, it is measured again', async ({ page }) => {
+  await phone(page, [411, 914, 24], 24)
+  await open(page, 'normal', '/?lang=en', { runs: true })
+  await page.waitForSelector('[data-testid=mihrab-occasion]')
+  await page.evaluate(() => document.fonts.ready)
+  await page.waitForTimeout(400)
+  const hero = () => page.evaluate(() => Math.round(document.querySelector('.mh-hero')!.getBoundingClientRect().height))
+  const rest = await hero()
+  const field = page.locator('main textarea').first()
+  await field.focus()
+  await page.setViewportSize({ width: 411, height: 578 })
+  await page.waitForTimeout(300)
+  const at = () => field.evaluate((e) => Math.round(e.getBoundingClientRect().top - document.querySelector('.mh-page')!.getBoundingClientRect().top))
+  const place = await at()
+  await page.clock.fastForward(61_000)
+  await page.waitForTimeout(300)
+  expect(await hero(), 'the keyboard up').toBe(rest)
+  expect(await at(), 'the field under the finger, a minute later').toBe(place)
+  // Android's Back puts the keyboard away and leaves the field its focus: the page is laid anew at each minute, as with no field
+  await page.setViewportSize({ width: 411, height: 914 })
+  await page.waitForTimeout(300)
+  expect(await hero(), 'the keyboard put away').toBe(rest)
+  const line = () => page.evaluate(() => document.querySelector<HTMLElement>('.mh-page')!.style.getPropertyValue('--mh-main'))
+  expect(await line()).not.toBe('')
+  await page.evaluate(() => document.querySelector<HTMLElement>('.mh-page')!.style.removeProperty('--mh-main'))
+  for (let i = 0; i < 12 && !(await line()); i++) {
+    await page.clock.fastForward(61_000)
+    await page.waitForTimeout(300)
+  }
+  expect(await line(), 'measured with the field still in focus').not.toBe('')
+  await expect(field).toBeFocused()
+  await page.setViewportSize({ width: 411, height: 578 })
+  await page.waitForTimeout(300)
+  expect(await hero(), 'the keyboard up again').toBe(rest)
+  // left with the window still short (a tablet's half, a keyboard that floats): laid for the window there is
+  await field.blur()
+  await page.clock.fastForward(600)
+  await page.waitForTimeout(300)
+  const short = await hero()
+  await page.setViewportSize({ width: 411, height: 914 })
+  await page.waitForTimeout(300)
+  expect(await hero(), 'the keyboard down again').toBe(rest)
+  expect(short, 'measured once the field is left').not.toBe(rest)
+})
 
 // A reader who passed over the city in the journey: the button that asks for one stands where the next prayer's line does, so over the
 // app's bar as that line is; the occasion's line is on the page, on the shortest phone too; and once a city is chosen there, by its
@@ -821,3 +946,60 @@ test('an Eid’s page in «حبر»: two stars where its name leaves them room, 
     if (process.env.SHOTS) await page.screenshot({ path: `${process.env.SHOTS}/eid-ink-${lang}.png` })
   }
 })
+
+// The phone's larger text (round 51995730940: in English at 200 % the whole home was gone, its place taken by the error's card, on every
+// build: the next occasion's line went to and fro between its two places until React ended the page, foot.ts mayTurn). The home comes to
+// rest: no error, its settings button there, and nothing drawn again with nobody touching it.
+async function larger(page: Page, size: string) {
+  await phone(page, [390, 844, 47], 34)
+  await page.addInitScript((size) => {
+    const apply = () => !!document.documentElement && (document.documentElement.style.setProperty('font-size', size, 'important'), true)
+    if (!apply()) new MutationObserver((_, o) => apply() && o.disconnect()).observe(document, { childList: true, subtree: true })
+    localStorage.setItem('muslim.welcome.v1', '1')
+  }, size)
+  await page.addInitScript((p) => localStorage.setItem('muslim.place.v1', JSON.stringify(p)), RIYADH)
+  await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
+  await page.unroute('**/config/hijri.json')
+  await page.route('**/config/hijri.json', (r) => r.fulfill({ json: { offset: 0, occasions: EIDS } }))
+  const errors: string[] = []
+  page.on('pageerror', (e) => errors.push(e.message.slice(0, 200)))
+  /** What is wrong with the home in `lang` at the hour `at`, or ''. */
+  return async (lang: string, at: string, wait: number) => {
+    errors.length = 0
+    await page.clock.setFixedTime(new Date(`${at}:00+03:00`))
+    await page.goto(`/?lang=${lang}`)
+    const came = await page.locator('[data-testid=mihrab-settings]').waitFor({ timeout: 15_000 }).then(() => true, () => false)
+    await page.evaluate(() => document.fonts.ready)
+    await page.waitForTimeout(wait)
+    const moves = came
+      ? await page.evaluate(
+          () =>
+            new Promise<number>((r) => {
+              let n = 0
+              const o = new MutationObserver((l) => (n += l.filter((m) => m.type === 'childList' || (m.target as Element).matches?.('.mh-page, .mh-hero')).length))
+              o.observe(document.querySelector('.mh-page')!, { childList: true, subtree: true, attributes: true, attributeFilter: ['style', 'class', 'data-line'] })
+              setTimeout(() => (o.disconnect(), r(n)), 600)
+            }),
+        )
+      : -1
+    const bad = !came || errors.length > 0 || moves > 6
+    if (process.env.SHOTS && bad) await page.screenshot({ path: `${process.env.SHOTS}/larger-${size.replace('%', '')}-${lang}-${at.replace(/\W/g, '-')}.png` })
+    return bad ? `${size} ${lang} ${at}: ${came ? '' : 'the home is not there; '}${moves} changes at rest; ${[...new Set(errors)].join(' | ')}` : ''
+  }
+}
+for (const lang of ['ar', 'en', 'ru', 'ta'])
+  test(`the phone's largest text, ${lang}: the home comes to rest at every hour, its settings button there`, async ({ page }) => {
+    test.setTimeout(300_000)
+    const out: string[] = []
+    const look = await larger(page, '200%')
+    for (const at of ['2026-12-15T04:40', '2026-12-15T09:00', '2026-12-15T12:30', '2026-12-15T15:20', '2026-12-15T17:30', '2026-12-15T22:00', '2026-12-26T12:30', '2027-02-04T12:30']) out.push(await look(lang, at, 900))
+    expect(out.filter(Boolean)).toEqual([])
+  })
+for (const size of ['130%', '200%'])
+  test(`the phone's text at ${size}: the home comes to rest in the 32 languages`, async ({ page }) => {
+    test.setTimeout(600_000)
+    const out: string[] = []
+    const look = await larger(page, size)
+    for (const lang of ALL) out.push(await look(lang, '2026-12-15T12:30', 500))
+    expect(out.filter(Boolean)).toEqual([])
+  })

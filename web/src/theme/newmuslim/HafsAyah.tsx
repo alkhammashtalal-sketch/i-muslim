@@ -19,12 +19,12 @@ export function HafsAyah({ sura, aya, text }: { sura: number; aya: number; text:
   const id = `quran:${sura}:${aya}`
   if (!own)
     return (
-      <p className="ma ma-text" data-face="text" data-ayah={id}>
+      <p className="ma ma-text" lang="ar" dir="rtl" data-face="text" data-ayah={id} role="text">
         {ayahTied(text)}
       </p>
     )
   return (
-    <p className="ma ma-hafs" data-face="hafs" data-ayah={id} style={{ fontFamily: `'${mushafFamily('hafs')}'` }}>
+    <p className="ma ma-hafs" lang="ar" dir="rtl" data-face="hafs" data-ayah={id} style={{ fontFamily: `'${mushafFamily('hafs')}'` }}>
       <span aria-hidden="true">{ayahTied(complexText(own))}</span>
       <span className="sr-only">{text}</span>
     </p>

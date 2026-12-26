@@ -90,7 +90,7 @@ const shot = async (page: Page, name: string, lang: string, width: number, full 
   await page.screenshot({ path: path.join(SHOTS, `${name}-${lang}-${width}.png`), fullPage: full })
 }
 /** The text as shown, without the «…» the screen adds after a cut. */
-const textOf = async (page: Page, sel: string) => ((await page.locator(sel).first().textContent()) ?? '').replace(/ …$/, '')
+const textOf = async (page: Page, sel: string) => ((await page.locator(sel).first().textContent()) ?? '').replace(/[ \u00a0]…$/, '')
 
 /** A plan of Al-Mulk, five lines a day, made today (as «خطتي» saves it; one day already memorised). */
 const PLAN = {

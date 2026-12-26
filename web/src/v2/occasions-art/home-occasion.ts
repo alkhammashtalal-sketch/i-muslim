@@ -16,7 +16,7 @@ import { timeLeft } from '../daily/ramadan/parts/text'
 import { RAMADAN } from '../daily/ramadan/strings-ramadan'
 import { prayerOptions, type PrayerPrefs } from '../daily/store'
 import { TODAY } from '../daily/strings-today'
-import { SHORT } from '../home/mihrab/foot'
+import { restHeight, SHORT } from '../home/mihrab/foot'
 import { HOME } from '../home/strings'
 import type { OccasionArt } from './model'
 
@@ -42,7 +42,7 @@ export function occGap(o: HomeOccasion, lang: string): string {
 
 /** The band's height while an occasion is shown (TitleBand.tsx `tight`): lower where the greeting's meaning stands under it, and
  *  on a short screen (home/mihrab/foot.ts). */
-export const occBand = (o: HomeOccasion, lang: string, short = typeof window !== 'undefined' && window.innerHeight < SHORT) => (short || (o.greeting && lang !== 'ar') ? 42 : 46)
+export const occBand = (o: HomeOccasion, lang: string, short = typeof window !== 'undefined' && restHeight() < SHORT) => (short || (o.greeting && lang !== 'ar') ? 42 : 46)
 
 /** What the home's band and its large line say, or null: no occasion, Ramadan with no city chosen (no count), or a count on a day
  *  nobody has said is Ramadan's thirtieth or the Eid (eid-rule.ts `thirtieth`): the next prayer's own card then, as on any day. */

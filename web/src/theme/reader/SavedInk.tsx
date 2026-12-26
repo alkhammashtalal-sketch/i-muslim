@@ -41,7 +41,7 @@ const listName = (tab: string) => tab.replace(/\s*[(（]\{n\}[)）]/, '')
 /** An ayah's first words as they were kept, and that they go on; nothing where the words kept were cut (openings.ts). */
 const First = ({ x }: { x: { first: string; more?: boolean } }) =>
   x.first ? (
-    <span className="svi-first" lang="ar" dir="rtl">
+    <span className="svi-first" lang="ar" dir="rtl" role="text">
       {waqfTied(x.first)}
       {x.more ? ' …' : ''}
     </span>

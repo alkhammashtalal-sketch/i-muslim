@@ -203,11 +203,6 @@
   margin: 2px auto -2px;
   flex-shrink: 0;
 }
-.shamsa-art {
-  position: absolute;
-  inset: 0;
-  background: url('../assets/shamsa-light.svg') center / contain no-repeat;
-}
 
 /* Short phones (height ≤ 700: iPhone SE 375×667, common Android 360×640, 320×640): a 160 px shamsa and no sub-line
    under the welcome, so the «New to Islam?» card stays above the fold (command 16, reply 0016). Phones only. */

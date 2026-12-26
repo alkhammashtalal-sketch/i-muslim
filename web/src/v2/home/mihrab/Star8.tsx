@@ -3,8 +3,11 @@
 import { G, starPts } from './geo'
 
 const PTS = starPts(0, 0, 5.6)
+// in a line made smaller to fit its frame (fit.ts --fit) the star and its air go with the words: left whole they put the line two points
+// past the frame's room
+const fitted = (px: number) => `calc(${px}px * var(--fit, 1))`
 export const Star8 = () => (
-  <svg width="11" height="11" viewBox="-6 -6 12 12" aria-hidden="true" focusable="false" style={{ display: 'inline-block', verticalAlign: '-1px', marginInlineEnd: 6 }}>
+  <svg width="11" height="11" viewBox="-6 -6 12 12" aria-hidden="true" focusable="false" style={{ display: 'inline-block', verticalAlign: '-1px', width: fitted(11), height: fitted(11), marginInlineEnd: fitted(6) }}>
     <polygon points={PTS} fill={G} />
   </svg>
 )
