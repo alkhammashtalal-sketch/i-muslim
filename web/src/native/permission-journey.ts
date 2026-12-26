@@ -160,10 +160,12 @@ export function skipJourney(ledger: JourneyLedger, kind: InstallKind, now = new 
   return { ...ledger, done: { at: now.toISOString(), how: 'later', kind } }
 }
 
-/** A card for this permission: the phone refused it, or it was never asked (the journey's «لاحقًا» skipped its prompt).
- *  A prompt the journey already showed is not offered again as a prompt, unless it was allowed: then this is another phone, or the
- *  app put back from its backup, which has not been asked, and the adhan stood on in the app with nothing planned and nothing said. */
-export const cardWanted = (l: JourneyLedger, p: Perm, st: PermState | undefined): boolean => st === 'denied' || (st === 'prompt' && (l.asked[p]?.state ?? 'granted') === 'granted')
+/** A card for this permission: the phone refused it (its button opens the settings), or holds no answer for it (its button asks): the
+ *  journey was left with «لاحقًا», or this is another phone, or the app put back from its backup, whose ledger speaks for the one before.
+ *  A person who refused is not asked twice: the phone then says «refused», on Android also where it may still be asked once more
+ *  (permission-journey-device.ts cardNow). The ledger has no say here: by it the adhan stood on in the app with nothing planned and
+ *  nothing said, on a new phone, and on Android after one refusal (the two readings of long-1227, 27 December 2026). */
+export const cardWanted = (st: PermState | undefined): boolean => st === 'denied' || st === 'prompt'
 /** What the card's button does: the system's own prompt when it was never asked, else the settings page. */
 export const cardAction = (st: PermState | undefined): 'ask' | 'settings' => (st === 'prompt' ? 'ask' : 'settings')
 
@@ -193,8 +195,8 @@ export function nextCard(i: CardInput): Perm | null {
   for (const p of CARD_ORDER) {
     if (!i.needed.includes(p) || i.ledger.dismissed[p]) continue
     if (p === 'location' && i.hasPlace) continue
-    // refused; or never asked because the journey was left with «لاحقًا» (its card then asks with the system's prompt)
-    if (!cardWanted(i.ledger, p, i.states[p])) continue
+    // refused; or no answer on this phone (its card then asks with the system's prompt)
+    if (!cardWanted(i.states[p])) continue
     // the card already up today stays; another waits for tomorrow
     if (shown && shown.perm !== p && i.now.getTime() - Date.parse(shown.at) < DAY_MS) return null
     return p

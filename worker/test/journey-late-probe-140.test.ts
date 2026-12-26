@@ -36,6 +36,9 @@ const phone = vi.hoisted(() => {
     /** DEFAULTS_LIVE as this test says (the committed value is never read, review of defaults-140 C5): off but in the
      *  gentle card's test (condition 1 of the review of defaults-int-140). */
     live: false,
+    /** What the notifications' plugin and the location's answer. */
+    display: 'granted',
+    place: 'granted',
     /** AlarmKit's answer once given; until then AdhanAlarm.available waits (`answer` gives it). */
     late: null as Answer | null,
     answer: (_: Answer) => undefined as void,
@@ -58,8 +61,8 @@ const phone = vi.hoisted(() => {
       },
     },
     FajrAlarm: { enable: () => ({ ok: true, scheduled: 7 }) },
-    LocalNotifications: { checkPermissions: () => ({ display: 'granted' }) },
-    Geolocation: { checkPermissions: () => ({ location: 'granted', coarseLocation: 'granted' }) },
+    LocalNotifications: { checkPermissions: () => ({ display: state.display }) },
+    Geolocation: { checkPermissions: () => ({ location: state.place, coarseLocation: state.place }) },
   }
   const g = globalThis as Record<string, unknown>
   g.webkit = { messageHandlers: { bridge: { postMessage() {} } } }
@@ -105,6 +108,7 @@ beforeEach(() => {
   s.calls = []
   s.planned = 0
   s.live = false
+  s.display = s.place = 'granted'
   s.late = null
   s.answer = () => undefined
 })
@@ -200,6 +204,31 @@ describe('C-c: a late answer from AlarmKit adds nothing the journey\'s screen di
     // the same ledger on another phone, which was never asked: the card asks there too
     s.late = { supported: true, auth: 'notDetermined', scheduled: 0 }
     expect(await J.cardNow(new Date(dayLater.getTime() + 4 * 86_400_000))).toEqual({ perm: 'alarms', action: 'ask' })
+  })
+
+  // the second reading of long-1227, 27 December 2026: Capacitor keeps one refusal on Android 13 and later as 'prompt-with-rationale'
+  // (LocalNotificationsPlugin.kt, Bridge.java), read as «not asked yet»: no card came, and the adhan stood on in the app, silent
+  it('refused once on Android: the card opens the settings; the journey itself may still ask; no answer at all: the card asks', async () => {
+    s.live = true
+    s.late = { supported: false, auth: 'unsupported', scheduled: 0 } as unknown as Answer
+    s.store.set('muslim.firstRun.v1', JSON.stringify({ v: 140, kind: 'fresh', at: new Date().toISOString() }))
+    vi.resetModules()
+    const J = await import('../../web/src/native/permission-journey-device')
+    const day = 86_400_000
+    J.saveLedger({ v: 1, asked: { notifications: { at: new Date().toISOString(), state: 'denied' } }, dismissed: {}, done: { at: new Date().toISOString(), how: 'start', kind: 'fresh' } })
+    const card = (days: number) => J.cardNow(new Date(Date.now() + days * day + 60_000))
+    s.display = 'prompt-with-rationale'
+    expect(await card(1)).toEqual({ perm: 'notifications', action: 'settings' })
+    expect(await J.checkPerm('notifications')).toBe('prompt')
+    s.display = 'denied'
+    expect(await card(2)).toEqual({ perm: 'notifications', action: 'settings' })
+    s.display = 'prompt'
+    expect(await card(3)).toEqual({ perm: 'notifications', action: 'ask' })
+    s.display = 'granted'
+    s.place = 'prompt-with-rationale'
+    expect(await card(5)).toEqual({ perm: 'location', action: 'settings' })
+    s.place = 'granted'
+    expect(await card(7)).toBeNull()
   })
 
   it('«لاحقًا» after a late «authorized»: no Fajr alarm set, nothing saved for it', async () => {
