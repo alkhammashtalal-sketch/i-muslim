@@ -15,7 +15,8 @@ import { DECOR, measure, scan, type Finding } from './helpers/rules-scan'
 //   edge     no card on the side of the screen, unless it is named full-bleed;
 //   spacing  no letter-spacing on Arabic; no Latin inside an Arabic line;
 //   centre   the framed controls' words centred by their ink (on the Mac alone, with the phone's fonts).
-// What it does not see: a page past its first nine half screens (about 3,800 points), and one control drawn over another.
+// What it does not see: of a page longer than its first eight half screens (2,500 points at 320, 3,800 at 390), what stands between
+// them and its end; and one control drawn over another.
 // The home has its own, in every look (spacing-talal1216.spec.ts, home-top-talal1216.spec.ts), and the top of a page that moves its own
 // (daily-top-1225.spec.ts). A finding known and answered stands in rules-screens-1225-known.json with its reason; what is not there falls.
 //   cd web && npx vite --port <p> & BASE_URL=http://localhost:<p> [RULES_ONLY=times,books] [RULES_OUT=<dir>] npx playwright test e2e/rules-screens-1225.spec.ts --project=mobile
@@ -141,7 +142,7 @@ for (const style of ['ornate', 'ink'] as const)
             })
             const max = await scroller.evaluate((e) => e.scrollHeight - e.clientHeight)
             const step = Math.max(200, Math.floor(s.h / 2))
-            for (let y = 0, n = 0; n < 9; y = Math.min(max, y + step), n++) {
+            for (let y = 0, n = 0; n < 9; y = n === 7 ? max : Math.min(max, y + step), n++) {
               await scroller.evaluate((e, y) => ((e as HTMLElement).scrollTop = y), y)
               await frames(page)
               const within = (await page.locator('dialog[open]').count()) ? 'dialog[open]' : undefined

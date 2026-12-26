@@ -308,7 +308,7 @@ function MihrabPage({ v, light }: { v: RamadanView; light: 'day' | 'night' }) {
                     </div>
                   </div>
                   <div ref={table} className="rm-scroll" tabIndex={0} role="region" aria-labelledby="rm-table-h">
-                    <table className="rm-table" data-testid="ramadan-table" data-view={all ? 'all' : 'suhoor'}>
+                    <table className="rm-table" data-testid="ramadan-table" data-view={all ? 'all' : 'suhoor'} data-narrow={narrow || undefined}>
                       <thead>
                         <tr>
                           <th scope="col">{R.colDay}</th>

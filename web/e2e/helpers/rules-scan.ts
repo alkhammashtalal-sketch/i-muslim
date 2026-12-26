@@ -101,6 +101,10 @@ export function scan(o: { at: number; decor: string; top: number; bottom: number
     }
     return past(a, b) || past(b, a)
   }
+  /** Rolls down by design; not a shelf that rolls sideways and is a few points short of what stands in it (its overflow-y is then
+   *  «auto» too, by the engine's own reckoning): what it cuts is cut. */
+  const down = (x: Element, s: CSSStyleDeclaration) =>
+    /(auto|scroll)/.test(s.overflowY) && x.scrollHeight > x.clientHeight + 1 && !(/(auto|scroll)/.test(s.overflowX) && x.scrollWidth > x.clientWidth + 1 && x.scrollHeight - x.clientHeight < 24)
   /** What a thing's windows show of it: what they have rolled past their sides is out of the reader's sight (null: all of it). */
   const inWindows = (e: Element, r: R): R | null => {
     const v = { left: r.left, top: r.top, right: r.right, bottom: r.bottom }
@@ -113,7 +117,7 @@ export function scan(o: { at: number; decor: string; top: number; bottom: number
       at = s.position
       const c = x.getBoundingClientRect()
       if (/(auto|scroll)/.test(s.overflowX) && x.scrollWidth > x.clientWidth + 1) [v.left, v.right] = [Math.max(v.left, c.left), Math.min(v.right, c.right)]
-      if (/(auto|scroll)/.test(s.overflowY) && x.scrollHeight > x.clientHeight + 1) [v.top, v.bottom] = [Math.max(v.top, c.top), Math.min(v.bottom, c.bottom)]
+      if (down(x, s)) [v.top, v.bottom] = [Math.max(v.top, c.top), Math.min(v.bottom, c.bottom)]
       if (v.right - v.left < 1 || v.bottom - v.top < 1) return null
     }
     return v
@@ -182,7 +186,7 @@ export function scan(o: { at: number; decor: string; top: number; bottom: number
       // a table wider than the phone, a shelf, a page: what their own window has rolled past its side is not cut by the card round it
       const w = x.getBoundingClientRect()
       if (/(auto|scroll)/.test(s.overflowX) && x.scrollWidth > x.clientWidth + 1) r = { ...r, left: Math.max(r.left, w.left), right: Math.min(r.right, w.right) }
-      if (/(auto|scroll)/.test(s.overflowY) && x.scrollHeight > x.clientHeight + 1) r = { ...r, top: Math.max(r.top, w.top), bottom: Math.min(r.bottom, w.bottom) }
+      if (down(x, s)) r = { ...r, top: Math.max(r.top, w.top), bottom: Math.min(r.bottom, w.bottom) }
       if (r.right <= r.left || r.bottom <= r.top) return null
       const paint = s.contain.includes('paint') || s.contain === 'strict' || s.contain === 'content'
       const hx = s.overflowX === 'hidden' || s.overflowX === 'clip' || paint

@@ -46,6 +46,25 @@ describe('a word is never wider than the box it stands in', () => {
   })
 })
 
+describe('the Ramadan table’s first view stands whole (daily/ramadan/narrow.ts)', () => {
+  it('narrow, the fast’s title has two lines, and on the smallest phones its columns are closer', () => {
+    const css = read('v2/occasions-art/ramadan-mihrab.css')
+    expect(rule(css, '.rmh .rm-table[data-narrow] thead th:last-child')).toBe('white-space: normal;')
+    expect(css).toMatch(/@media \(max-width: 340px\) \{\s*\.rmh \.rm-table\[data-narrow\] th,\s*\.rmh \.rm-table\[data-narrow\] td \{\s*padding-left: 4px;\s*padding-right: 4px;/)
+    expect(read('v2/occasions-art/RamadanMihrab.tsx')).toContain('data-narrow={narrow || undefined}')
+  })
+})
+
+describe('the interface’s faces (main.tsx)', () => {
+  it('are asked for with the first drawing, never before the language’s own words, which it waits for', () => {
+    const main = read('main.tsx')
+    const at = main.indexOf('document.fonts?.load(')
+    expect(at).toBeGreaterThan(main.indexOf('const start = () =>'))
+    expect(at).toBeLessThan(main.indexOf('createRoot('))
+    expect(main.indexOf('document.fonts', at + 1)).toBe(-1)
+  })
+})
+
 describe('the digits of the words we write (0072-add152: each language’s own)', () => {
   const files: string[] = []
   const walk = (d: string) => {

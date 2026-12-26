@@ -109,6 +109,11 @@ for (const lang of INTERFACE_LANGS)
         const f = await page.evaluate(check)
         const here = [...new Set([...g, ...f])].filter((x) => !known(x)).map((x) => `${at}: ${x}`)
         for (const x of await page.evaluate(brokenWords)) if (!known(x)) here.push(`${at}: ${x}`)
+        // The suhoor and the iftar whole on the screen, nothing dragged (daily/ramadan/narrow.ts); from 390 the fast's length too, but
+        // where its longest word is wider than the room left («Длительность», «давомийлиги», «നോമ്പിന്റെ»).
+        const heads = await page.locator('[data-testid=ramadan-table][data-view=suhoor] thead th').evaluateAll((ths) => ths.map((e) => ({ t: e.textContent, l: e.getBoundingClientRect().left, r: e.getBoundingClientRect().right })))
+        for (const [i, h] of heads.entries())
+          if ((h.l < -1 || h.r > width + 1) && (i < heads.length - 2 || (width >= 390 && !['ru', 'uz', 'ml'].includes(lang)))) here.push(`${at}: the first view's column past the phone ${Math.round(h.l)}..${Math.round(h.r)} «${h.t}»`)
         const wide = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth)
         if (wide > 0) here.push(`${at}: the page ${wide} px wider than the phone`)
         for (const q of sections)

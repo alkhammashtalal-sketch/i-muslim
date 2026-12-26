@@ -44,11 +44,11 @@ else
 // components/keyboard-viewport.ts): the column follows the visual viewport, the document is never lifted under the clock.
 watchKeyboardViewport()
 
-// The interface's faces asked for as the app begins, not once its first words are laid out: in by the first drawing, no line
-// changes its height under the reader («مواقيت الصلاة» on a first visit stood a line lower until they came). Nothing waits for them.
-for (const w of [400, 500, 600]) void document.fonts?.load(`${w} 16px 'IBM Plex Sans Arabic'`, langDir(initialLang()) === 'rtl' ? 'ا a' : 'a').catch(() => undefined)
-
-const start = () =>
+const start = () => {
+  // The interface's faces asked for as the app begins to draw, not once its first words are laid out: in by the first drawing, no
+  // line changes its height under the reader («مواقيت الصلاة» on a first visit stood a line lower until they came). Nothing waits for
+  // them; and they come after the language's own words, which the first drawing does wait for (a first visit on a slow line).
+  for (const w of [400, 500, 600]) void document.fonts?.load(`${w} 16px 'IBM Plex Sans Arabic'`, langDir(initialLang()) === 'rtl' ? 'ا a' : 'a').catch(() => undefined)
   createRoot(document.getElementById('root')!).render(
     <StrictMode>
       <PageStands>
@@ -56,6 +56,7 @@ const start = () =>
       </PageStands>
     </StrictMode>,
   )
+}
 // The iOS simulator's approval shots of the date card's sky, in test builds only (VITE_SKY_TEST=1; sky-test.ts); with
 // VITE_THEME_INK=on, «حبر» marked after the shot's day and settings are set, as in the app (the simulator's shots of it).
 if (import.meta.env.VITE_SKY_TEST)
