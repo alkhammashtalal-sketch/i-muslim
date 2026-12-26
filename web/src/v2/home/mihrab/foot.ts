@@ -122,13 +122,13 @@ export const staysLow = (foot: number, bar: number, s: number, low: boolean, cle
  *  would send it to and fro for ever, and React ends a page that draws itself again without rest (in English at the phone's largest text
  *  the whole home was gone: round 51995730940). The third turn is the one under the table, where nothing is behind the app's bar.
  *  Turns with a second's rest between them are the page's own changes, its fonts come or its text made larger, and are not counted
- *  together; a line that is held stays so. Whether it may turn at `now`; pure but for `t`, the page's own count. */
+ *  together; a line that is held under the table stays so. Whether it may turn at `now`; pure but for `t`, the page's own count. */
 export const TURNS = 3
 const REST = 1000
 export type Turns = { of: string; n: number; at: number }
 export const NO_TURNS: Readonly<Turns> = { of: '', n: 0, at: 0 }
 export function mayTurn(t: Turns, of: string, to: boolean, now: number): boolean {
-  if (t.of !== of || (t.n < TURNS && now - t.at > REST)) [t.of, t.n] = [of, 0]
+  if (t.of !== of || ((to || t.n < TURNS) && now - t.at > REST)) [t.of, t.n] = [of, 0]
   if (t.n >= TURNS && !to) return false
   t.n++
   t.at = now
@@ -215,8 +215,7 @@ export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasi
   const turns = useRef<Turns>({ ...NO_TURNS })
   useLayoutEffect(() => {
     if (!on) {
-      // the page left, for an answer or another look: it is laid anew when it is back (the first measures of a page are of parts not yet
-      // at their size, and take two turns of the three each time)
+      // the page left, for an answer or another look: it is laid anew when it is back, and its turns are counted from none
       turns.current = { ...NO_TURNS }
       return set(0)
     }
@@ -263,7 +262,8 @@ export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasi
     }
     const [again, end] = notWhileTyping(page, run)
     run()
-    afterFonts(again)
+    // (with the fonts in, afterFonts would measure again at once, and count each turn twice)
+    if (document.fonts?.status === 'loading') afterFonts(again)
     window.addEventListener('resize', again)
     // the next prayer's name, another at each prayer, and when, another at each minute; and the band over them, whose title may come
     // to one line once its face is in (a Russian one)

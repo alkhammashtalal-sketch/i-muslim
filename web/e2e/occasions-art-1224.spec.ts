@@ -553,11 +553,15 @@ for (const [w, h, top, bottom, langs, both] of [
 
 // The line's words are made to fit their pill as it is put on the page (fit.ts); an answer left for the home puts it there anew, under
 // the hint or under the prayers' table (review-ink-1226.md, seventh reading, 2). 320 points wide, on the first of May: most of these lines
-// are longer than the pill.
-for (const h of [640, 844])
-  test(`the next occasion’s line, 320 by ${h}: fitted to its pill as the home comes, and again once an answer is left for it`, async ({ page }) => {
+// are longer than the pill; and 390 by 844, the most common phone, for the line's place (ninth reading, 3).
+for (const [w, h, top, bottom] of [
+  [320, 640, 20, 0],
+  [320, 844, 20, 0],
+  [390, 844, 47, 34],
+] as const)
+  test(`the next occasion’s line, ${w} by ${h}: fitted to its pill as the home comes, and again once an answer is left for it`, async ({ page }) => {
     test.setTimeout(300_000)
-    await phone(page, [320, h, 20])
+    await phone(page, [w, h, top], bottom)
     const line = () =>
       page.evaluate(() => {
         const f = document.querySelector<HTMLElement>('[data-testid=mihrab-occasion] .mh-fit')
@@ -606,9 +610,9 @@ for (const h of [640, 844])
       expect(again.old, `${lang}: a line put on the page anew`).toBe(false)
       if (JSON.stringify(again) !== JSON.stringify(first)) out.push(`${lang}: ${JSON.stringify(first)}, and after an answer ${JSON.stringify(again)}`)
     }
-    console.log('FITTED', h, fitted, 'under the table', low)
+    console.log('FITTED', w, h, fitted, 'under the table', low)
     expect(out).toEqual([])
-    expect(fitted, 'lines longer than their pill').toBeGreaterThan(4)
+    if (w === 320) expect(fitted, 'lines longer than their pill').toBeGreaterThan(4)
   })
 
 // Android 17's keyboard makes the window shorter: the hero went from 574 to 511 under the reader's finger, and back

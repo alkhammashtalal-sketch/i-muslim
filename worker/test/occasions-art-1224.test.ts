@@ -529,8 +529,14 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
     expect([low, turned]).toEqual([true, TURNS + 4])
     // the page's own changes, at rest between them (its fonts come, its text made larger and small again), are never counted together
     for (let i = 0; i < 12; i++) expect(mayTurn(t, 'd', i % 2 === 0, 920_000 + i * 1500), `${i}`).toBe(true)
+    // a line that came to rest over the table on its third turn too: made larger and small again, minutes later, it comes back
+    const over = { ...NO_TURNS }
+    for (const [i, to] of [false, true, false].entries()) expect(mayTurn(over, 'e', to, 1_000_000 + i)).toBe(true)
+    expect([over.n, mayTurn(over, 'e', true, 1_100_000), mayTurn(over, 'e', false, 1_200_000)]).toEqual([TURNS, true, true])
     // and the home left for an answer begins anew: an SE's line came back under the table (run 52014634249, 320 by 640)
     expect(read('web/src/v2/home/mihrab/foot.ts')).toMatch(/if \(!on\) \{[^}]*turns\.current = \{ \.\.\.NO_TURNS \}/)
+    // the app's top bar gone before the first measure
+    expect(read('web/src/v2/home/mihrab/MihrabHome.tsx')).toMatch(/useLayoutEffect\(\(\) => \{\n    if \(preview\) return\n    const root = document\.documentElement\n    root\.dataset\.homeLook/)
     const css = read('web/src/v2/home/mihrab/mihrab.css')
     // the row the line stands in is no higher than the line at the phone's largest text, in both its places
     expect(css).toMatch(/\.mh-body-top,\n\.mh-occ-low \{[^}]*font-size: 16px;\n\}/)

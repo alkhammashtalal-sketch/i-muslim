@@ -621,8 +621,9 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
   const gDate = new Intl.DateTimeFormat(numberLocale(lang, { ca: 'gregory' }), { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(now)
   const s = HOME[lang]
 
-  // the page around it: the look's name for the CSS (the app's top bar gives way to the hero's own header on the home)
-  useEffect(() => {
+  // the page around it: the look's name for the CSS (the app's top bar gives way to the hero's own header on the home). A layout effect,
+  // before the foot's: with that bar still there the page's first measure stood seventy points too low, on every way back to the home
+  useLayoutEffect(() => {
     if (preview) return
     const root = document.documentElement
     root.dataset.homeLook = 'mihrab'
