@@ -689,10 +689,11 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
   const footOn = home && !preview && S.hero.startsWith('mihrab-') && S.band === 'band-kaaba'
   const onItsDay = import.meta.env.VITE_OCC_LANTERNS === 'on' && !!occNow
   // the next occasion's line, fitted to its place before the foot measures it there: useFit's effect is the first of the two. Fitted
-  // again whenever the line is put on the page anew: its words, its place, an answer left for the home, an occasion's day over
+  // again whenever the line is put on the page anew: its words, its place, an answer left for the home, an occasion's day over, another
+  // card of the next prayer chosen in «صمّم صفحتك»
   const lowState = useState(false)
   const occRef = useRef<HTMLSpanElement>(null)
-  useFit(occRef, undefined, [occ?.occasion.key, occ?.days, unsaid, lang, lowState[0], home, footOn, onItsDay])
+  useFit(occRef, undefined, [occ?.occasion.key, occ?.days, unsaid, lang, lowState[0], home, footOn, onItsDay, S.next])
   // the hero's foot, shorter where the app's bar would cover what is first under the belt (foot.ts)
   const [cut, setCut, low] = useFoot(outer, footOn, onItsDay, s430, `${occ?.occasion.key ?? ''} ${occ?.days ?? ''} ${unsaid} ${lang} ${kaaba?.state ?? ''} ${line.today?.maghrib.getTime() ?? ''}`, lowState)
   // the occasion's words centred in their pill by their ink (CLAUDE.md §8; ink-frames-rules8.ts)

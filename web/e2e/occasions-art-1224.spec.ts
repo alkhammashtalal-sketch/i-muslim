@@ -13,7 +13,7 @@ import { ORNATE } from '../playwright.config'
 
 test.use({ storageState: ORNATE, serviceWorkers: 'block', timezoneId: 'Asia/Riyadh' })
 const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city', country: 'SA' }
-const WHEN = { dark: '2027-01-25T21:00:00+03:00', dusk: '2027-01-25T17:15:00+03:00', night: '2027-02-15T21:01:00+03:00', day: '2027-02-15T10:00:00+03:00', fitr: '2027-03-09T10:00:00+03:00', adha: '2027-05-16T10:00:00+03:00', normal: '2027-01-25T10:00:00+03:00', late: '2027-01-25T15:20:00+03:00', white: '2027-01-22T10:00:00+03:00', doubt: '2027-03-08T18:50:00+03:00' }
+const WHEN = { long: '2027-05-01T10:00:00+03:00', dark: '2027-01-25T21:00:00+03:00', dusk: '2027-01-25T17:15:00+03:00', night: '2027-02-15T21:01:00+03:00', day: '2027-02-15T10:00:00+03:00', fitr: '2027-03-09T10:00:00+03:00', adha: '2027-05-16T10:00:00+03:00', normal: '2027-01-25T10:00:00+03:00', late: '2027-01-25T15:20:00+03:00', white: '2027-01-22T10:00:00+03:00', doubt: '2027-03-08T18:50:00+03:00' }
 const PHONES = [
   [320, 640, 0],
   [375, 667, 20],
@@ -552,7 +552,8 @@ for (const [w, h, top, bottom, langs, both] of [
   })
 
 // The line's words are made to fit their pill as it is put on the page (fit.ts); an answer left for the home puts it there anew, under
-// the hint or under the prayers' table (review-ink-1226.md, seventh reading, 2). 320 points wide: many lines are longer than the pill.
+// the hint or under the prayers' table (review-ink-1226.md, seventh reading, 2). 320 points wide, on the first of May: most of these lines
+// are longer than the pill.
 for (const h of [640, 844])
   test(`the next occasion’s line, 320 by ${h}: fitted to its pill as the home comes, and again once an answer is left for it`, async ({ page }) => {
     test.setTimeout(300_000)
@@ -569,7 +570,7 @@ for (const h of [640, 844])
     const out: string[] = []
     let [fitted, low] = [0, 0]
     for (const lang of ['ar', 'en', 'es', 'fr', 'ms', 'de', 'pt', 'ru', 'ta', 'vi']) {
-      await open(page, 'normal', `/?lang=${lang}`, { runs: true })
+      await open(page, 'long', `/?lang=${lang}`, { runs: true })
       await page.waitForSelector('[data-testid=mihrab-occasion]')
       await page.evaluate(() => document.fonts.ready)
       await page.waitForTimeout(700)
@@ -583,10 +584,11 @@ for (const h of [640, 844])
         const [fit, wrap] = [f.style.getPropertyValue('--fit'), 'wrap' in f.dataset]
         f.style.removeProperty('--fit')
         delete f.dataset.wrap
-        const wide = f.scrollWidth
+        const cs = getComputedStyle(f.parentElement!)
+        const [wide, room] = [f.scrollWidth, f.parentElement!.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight)]
         if (fit) f.style.setProperty('--fit', fit)
         if (wrap) f.dataset.wrap = ''
-        return { wide, room: f.parentElement!.clientWidth - 32 }
+        return { wide, room }
       })
       if (first.fit) {
         fitted++
@@ -606,7 +608,7 @@ for (const h of [640, 844])
     }
     console.log('FITTED', h, fitted, 'under the table', low)
     expect(out).toEqual([])
-    expect(fitted, 'lines longer than their pill').toBeGreaterThan(1)
+    expect(fitted, 'lines longer than their pill').toBeGreaterThan(4)
   })
 
 // Android 17's keyboard makes the window shorter: the hero went from 574 to 511 under the reader's finger, and back
