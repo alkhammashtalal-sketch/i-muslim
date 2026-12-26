@@ -336,3 +336,18 @@ for (const t of TIMES)
         await shot(page, `under-${t.light}-${s.key}-${lang}-end`)
         await seamless(page, `${t.light} the end`)
       })
+
+// PROBE, never merged
+test.only('PROBE paper', async ({ page }, info) => {
+  const t = TIMES.find((x) => x.light === 'night')!
+  await open(page, SIZES[2], 'ar', 1, t.at)
+  await page.getByTestId('ask-premium').evaluate((e) => e.scrollTo({ top: e.scrollHeight }))
+  await page.waitForTimeout(1300)
+  const a = await page.screenshot({ animations: 'disabled' })
+  await page.getByTestId('ak-composer').evaluate((e) => ((e as HTMLElement).style.visibility = 'hidden'))
+  const b = await page.screenshot({ animations: 'disabled' })
+  await info.attach('with', { body: a, contentType: 'image/png' })
+  await info.attach('without', { body: b, contentType: 'image/png' })
+  console.log('SEEN boxes', JSON.stringify(await boxes(page)))
+  console.log('SEEN edge', JSON.stringify(await page.evaluate(() => { const out: string[] = []; for (const x of [4, 6, 8, 312, 314, 316]) for (let y = 440; y < 568; y += 6) { const e = document.elementFromPoint(x, y); const s = `${e?.tagName}.${(e as HTMLElement)?.className}`; if (out.at(-1)?.split('|')[1] !== s) out.push(`${x},${y}|${s}`) } return out })))
+})

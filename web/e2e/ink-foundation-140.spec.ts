@@ -491,3 +491,35 @@ test('6. the bar\'s words over the night of «حبر», measured on the screen: 
   if (SHOTS) fs.writeFileSync(path.join(SHOTS, 'bar-contrast-night.txt'), `${out.join('\n')}\n`)
   expect(low).toEqual([])
 })
+
+// PROBE, never merged
+test.only('PROBE home and settings', async ({ page }, info) => {
+  const d = DEVICES[0]
+  const shots: Buffer[] = []
+  for (const style of ['ink', 'ornate', 'ink'] as const) {
+    await open(page, d, 'ar', 'day', '/', { style })
+    shots.push(await page.screenshot({ animations: 'disabled', caret: 'hide' }))
+    console.log('SEEN home', style, JSON.stringify(await page.evaluate(() => [...document.querySelectorAll('.mh-top, .mh-next, .mh-next-name, .mh-next-in, .mh-occ, .mh-times, .mh-hero, .mh-ask, .mh-label, [data-testid=home-occasion], .mh-band-title, .mh-date, .mh-page > *')].map((e) => { const b = e.getBoundingClientRect(); return `${e.className || e.tagName}|${b.x.toFixed(1)},${b.y.toFixed(1)} ${b.width.toFixed(1)}x${b.height.toFixed(1)}|${getComputedStyle(e).transform}|${(e.textContent ?? '').slice(0, 40)}` }))))
+  }
+  await info.attach('home-ink', { body: shots[0], contentType: 'image/png' })
+  await info.attach('home-ornate', { body: shots[1], contentType: 'image/png' })
+  await info.attach('home-ink-again', { body: shots[2], contentType: 'image/png' })
+  const { inflateSync } = await import('node:zlib')
+  void inflateSync
+  for (const [a, b, n] of [[shots[0], shots[1], 'ink-ornate'], [shots[0], shots[2], 'ink-ink']] as const)
+    console.log('SEEN diff', n, JSON.stringify(await page.evaluate(async ([a, b]) => {
+      const load = (s: string) => new Promise<HTMLImageElement>((ok) => { const i = new Image(); i.onload = () => ok(i); i.src = 'data:image/png;base64,' + s })
+      const px = async (s: string) => { const i = await load(s); const c = document.createElement('canvas'); c.width = i.width; c.height = i.height; const k = c.getContext('2d')!; k.drawImage(i, 0, 0); return { w: i.width, h: i.height, d: k.getImageData(0, 0, i.width, i.height).data } }
+      const [p, q] = [await px(a), await px(b)]
+      const rows: Record<number, [number, number, number]> = {}
+      for (let y = 0; y < p.h; y++) for (let x = 0; x < p.w; x++) { const i = (y * p.w + x) * 4; if (Math.max(Math.abs(p.d[i] - q.d[i]), Math.abs(p.d[i + 1] - q.d[i + 1]), Math.abs(p.d[i + 2] - q.d[i + 2])) > 16) { const k = Math.floor(y / 40) * 20; const r = (rows[k] ??= [0, 9999, 0]); r[0]++; r[1] = Math.min(r[1], x / 2); r[2] = Math.max(r[2], x / 2) } }
+      return rows
+    }, [a.toString('base64'), b.toString('base64')] as const)))
+  for (const style of ['ink', 'ornate'] as const) {
+    await open(page, d, 'ar', 'day', '/ask', { style })
+    await page.locator('[data-testid=aq-settings], [data-testid=ak-settings]').filter({ visible: true }).first().click()
+    await page.waitForTimeout(1200)
+    console.log('SEEN settings', style, JSON.stringify(await page.evaluate(() => [...document.querySelectorAll('dialog[open]')].map((e) => [e.className, [...e.querySelectorAll('[data-testid]')].map((x) => x.getAttribute('data-testid')).slice(0, 60)]))))
+    await info.attach(`settings-${style}`, { body: await page.screenshot({ animations: 'disabled' }), contentType: 'image/png' })
+  }
+})

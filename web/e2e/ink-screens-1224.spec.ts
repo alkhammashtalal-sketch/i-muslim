@@ -1888,3 +1888,32 @@ test('42. from the touch of a button to the next one’s 8 and more, where they 
     }
   expect(bad).toEqual([])
 })
+
+// PROBE, never merged
+test.only('PROBE stars and bar', async ({ page }, info) => {
+  const x = SCREENS.find((s) => s.key === 'selftest')!
+  await open(page, x, { style: 'ornate', at: 'night', w: 390, h: 844, safe: 47, bottom: 34 })
+  for (let k = 0; k < 6; k++) {
+    const r = await page.evaluate(() => {
+      const out: string[] = []
+      const dots = [...document.querySelectorAll('.tl-stars circle, .nc-stars circle')].map((c) => { const b = c.getBoundingClientRect(); return { c: c.closest('svg')!.getAttribute('class'), x: b.x + b.width / 2, y: b.y + b.height / 2, r: b.width / 0.24 } })
+      const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT)
+      for (let n = w.nextNode(); n; n = w.nextNode()) {
+        const p = n.parentElement!
+        if (!/اختبر حفظك/.test(n.textContent ?? '') || p.closest('script, style') || !p.checkVisibility()) continue
+        const g = document.createRange(); g.selectNodeContents(n)
+        for (const b of g.getClientRects()) out.push(`text <${p.tagName} ${p.className}> in ${p.closest('[class]')?.parentElement?.className} ${b.x.toFixed(0)},${b.y.toFixed(0)} ${b.width.toFixed(0)}x${b.height.toFixed(0)}`)
+      }
+      return { out, dots: dots.filter((d) => d.y > -20 && d.y < 260).map((d) => `${d.c} ${d.x.toFixed(0)},${d.y.toFixed(0)} r${d.r.toFixed(1)}`), scrollers: [...document.querySelectorAll('.ik-scroll, .dt-screen, main, .scroll')].map((e) => `${e.className} ${e.scrollTop}/${e.scrollHeight}/${e.clientHeight}`) }
+    })
+    console.log('SEEN stars', k, JSON.stringify(r))
+    if (k < 3) await info.attach(`selftest-${k}`, { body: await page.screenshot({ animations: 'disabled' }), contentType: 'image/png' })
+    await page.evaluate(() => { const e = [...document.querySelectorAll<HTMLElement>('.ik-scroll, .dt-screen, main, .scroll')].find((y) => /(auto|scroll)/.test(getComputedStyle(y).overflowY) && y.scrollHeight > y.clientHeight + 1); if (e) e.scrollTop += e.clientHeight * 0.37 + 7 })
+    await page.waitForTimeout(400)
+  }
+  for (const route of ['/today/adhkar?part=mawaqif', '/books', '/quran', '/quran/112', '/#about'])
+    for (const style of ['ink', 'ornate'] as const) {
+      await open(page, at(route, 'body'), { style, at: 'night' })
+      console.log('SEEN nav', style, route, JSON.stringify(await page.evaluate(() => [...document.querySelectorAll('.v2-nav')].map((e) => { const b = e.getBoundingClientRect(); const c = getComputedStyle(e); return [e.className, c.display, c.visibility, c.opacity, b.y, b.height] }))))
+    }
+})
