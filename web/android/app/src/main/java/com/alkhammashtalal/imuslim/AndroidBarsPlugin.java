@@ -9,11 +9,9 @@ import android.os.Build;
 import android.view.DisplayCutout;
 import android.view.View;
 import android.view.WindowInsets;
-import androidx.annotation.RequiresApi;
 import androidx.core.view.ViewCompat;
 import com.getcapacitor.JSArray;
 import com.getcapacitor.JSObject;
-import com.getcapacitor.Logger;
 import com.getcapacitor.Plugin;
 import com.getcapacitor.PluginCall;
 import com.getcapacitor.PluginMethod;
@@ -107,26 +105,7 @@ public class AndroidBarsPlugin extends Plugin {
     }
 
     private void askRoom() {
-        if (getActivity() == null) return;
-        View decor = getActivity().getWindow().getDecorView();
-        ViewCompat.requestApplyInsets(decor);
-        // Asked again the window answers from what it holds, and what it holds can be the bars as they were in between: five changes of
-        // twenty-four on Android 14 were left without the gesture bar's room though it was asked for twice (the run of 26 Dec 2026).
-        // The phone itself knows its bars: where the two differ, the page is laid out by the phone's.
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.R) decor.post(() -> roomOfThePhone(decor));
-    }
-
-    @RequiresApi(Build.VERSION_CODES.R)
-    private void roomOfThePhone(View decor) {
-        if (getActivity() == null) return;
-        WindowInsets held = decor.getRootWindowInsets();
-        // with the keyboard up the page's room is the keyboard's: not touched
-        if (held == null || held.isVisible(WindowInsets.Type.ime())) return;
-        WindowInsets phone = getActivity().getWindowManager().getCurrentWindowMetrics().getWindowInsets();
-        int bars = WindowInsets.Type.systemBars() | WindowInsets.Type.displayCutout();
-        if (held.getInsets(bars).equals(phone.getInsets(bars))) return;
-        Logger.info("AndroidBars", "the window held " + held.getInsets(bars) + ", the phone has " + phone.getInsets(bars));
-        decor.dispatchApplyWindowInsets(phone);
+        if (getActivity() != null) ViewCompat.requestApplyInsets(getActivity().getWindow().getDecorView());
     }
 
     private void apply() {
