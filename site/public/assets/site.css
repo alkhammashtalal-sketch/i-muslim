@@ -647,7 +647,6 @@ figure.feature-shot img {
   border: 1px solid var(--border);
   font-weight: 600;
 }
-.lg-badge.lg-reviewed,
 .lg-badge.lg-A {
   border-color: transparent;
   background: #e7f2ea;
