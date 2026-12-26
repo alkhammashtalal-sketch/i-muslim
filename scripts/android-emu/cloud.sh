@@ -345,7 +345,7 @@ back() {
 bars() {
   ready
   log "the web view: $(sh_ dumpsys webviewupdate | grep -m1 'Current WebView' | tr -d '\r')"
-  timeout 3000 node "$HERE/page.mjs" bars || { [ $? = 124 ] && log "FAIL the bars: not done in 50 minutes"; BAD=1; }
+  timeout 6000 node "$HERE/page.mjs" bars || { [ $? = 124 ] && log "FAIL the bars: not done in 100 minutes"; BAD=1; }
   crashes
 }
 

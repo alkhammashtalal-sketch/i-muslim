@@ -423,7 +423,7 @@ async function walk(lang) {
  *  view goes under the bars, by design: there its own safe area must hold the clock's height. */
 async function bars() {
   const HOLD = `(() => { window.__h = []; if (!window.__held) { window.__held = 1; addEventListener('resize', () => window.__h.push(innerHeight)) } return 1 })()`
-  const STATE = `JSON.stringify({ h: innerHeight, screen: screen.height, safe: (() => { const d = document.createElement('div'); d.style.cssText = 'position:fixed;visibility:hidden;height:env(safe-area-inset-top)'; document.body.appendChild(d); const v = d.getBoundingClientRect().height; d.remove(); return Math.round(v) })(), seen: (window.__h || []).slice(0, 12) })`
+  const STATE = `JSON.stringify({ h: innerHeight, away: document.visibilityState !== 'visible', screen: screen.height, safe: (() => { const d = document.createElement('div'); d.style.cssText = 'position:fixed;visibility:hidden;height:env(safe-area-inset-top)'; document.body.appendChild(d); const v = d.getBoundingClientRect().height; d.remove(); return Math.round(v) })(), seen: (window.__h || []).slice(0, 12) })`
   const state = async () => JSON.parse(await js(STATE))
   const PAGES = ['/today/times', '/', '/quran', '/today/ramadan', '/ask', '/', '/books', '/quran/36', '/', '/today/adhkar', '/']
   // the pages at a run in rounds of their own, the last: on Android 14 it is there that the emulator program ends (a segmentation
@@ -446,9 +446,10 @@ async function bars() {
       say(`${clear ? 'PASS' : 'FAIL'} ${name}: opened ${own} of ${s.screen} high, ${under ? `under the bars, its safe area ${s.safe}` : 'between the bars'}`)
       const same = async (what, keep = false) => {
         s = await state()
-        const ok = s.h === own && (keep || s.seen.every((h) => h === own))
+        // a page in the background proves nothing (Android 10, 25 December: 28 passes of 48 were asked of one)
+        const ok = !s.away && s.h === own && (keep || s.seen.every((h) => h === own))
         if (!ok) (bad++, quiet(() => shot(`bars-${lang}-${what.replace(/[^a-z]+/gi, '-').slice(0, 30)}`)))
-        say(`${ok ? 'PASS' : 'FAIL'} ${name} ${what}: ${s.h}${s.seen.length ? ` (given in between: ${s.seen.join(' ')})` : ''}`)
+        say(`${ok ? 'PASS' : 'FAIL'} ${name} ${what}: ${s.away ? 'the app is in the background, ' : ''}${s.h}${s.seen.length ? ` (given in between: ${s.seen.join(' ')})` : ''}`)
         await js(HOLD)
       }
       await js(HOLD)
@@ -462,9 +463,12 @@ async function bars() {
       await same('through the pages')
       await go('/')
       await tap('[data-testid=mihrab-settings]')
+      // (open before Back is pressed: on a slow machine Back came first and sent the app away)
+      await until('the settings open', `document.querySelector('dialog[open]')`)
       await sleep(1500)
       await same('the settings over the home')
       await back()
+      await until('the settings closed', `!document.querySelector('dialog[open]')`)
       await sleep(1500)
       for (const n of [1, 2, 3]) {
         sh('cmd uimode night yes')
@@ -480,7 +484,8 @@ async function bars() {
       await press('the question’s box', `document.querySelector('textarea')`).catch(() => {})
       await sleep(3000)
       const typing = await state()
-      if (typing.h === own) say(`   ${name}: the keyboard did not come (or lies over the page)`)
+      // (this web view is older than 140 here, or lies under the bars: in both the keyboard takes its part of the page)
+      if (typing.h === own) (bad++, say(`FAIL ${name}: the keyboard did not come`))
       if (/mInputShown=true/.test(quiet(() => sh('dumpsys input_method')))) await back()
       await sleep(3000)
       await same(`the keyboard come (${typing.h}) and gone`, true)
@@ -512,6 +517,25 @@ async function bars() {
     }
   }
   quiet(() => sh('cmd uimode night no'))
+  // thirty openings from nothing: the room the bars are given as the app begins was missed in one of seven (Android 10)
+  let off = 0
+  let from = 0
+  for (let i = 0; i < 30; i++) {
+    try {
+      seed({ lang: i % 2 ? 'en' : 'ar', content: i % 2 ? 'en' : 'ar' })
+      await start()
+      await sleep(1500)
+      const s = await state()
+      const under = s.h >= s.screen - 4
+      if (!from) from = s.h
+      if (s.away || s.h !== from || (under ? s.safe < 20 : s.h > s.screen - 40)) (off++, say(`   opening ${i + 1}: ${s.h} of ${s.screen}, its safe area ${s.safe}${s.away ? ', in the background' : ''}`))
+    } catch (e) {
+      off++
+      say(`   opening ${i + 1}: stopped, ${e.message.split('\n')[0]}`)
+    }
+  }
+  if (off) bad++
+  say(`${off ? 'FAIL' : 'PASS'} thirty openings: ${30 - off} between the bars, or under them with their room, ${from} high`)
 }
 
 // ---- what is drawn while a person types
@@ -591,6 +615,7 @@ async function typing(homes = 0) {
       await pic(name)
       const it = JSON.parse(await js(PLACE))
       const seen = it.top >= 0 && it.foot <= it.window
+      if (!seen) bad++
       say(`${seen ? 'PASS' : 'FAIL'} ${name}: the field at ${it.top} to ${it.foot} of the ${it.window} the keyboard leaves${it.focus ? '' : ', without the focus'}; the page at ${it.at}`)
       for (const w of JSON.parse(await js('JSON.stringify(window.__moves || [])')).slice(0, seen ? 12 : 60)) say(`      ${w}`)
       if (homes) for (const w of JSON.parse(await js('JSON.stringify(window.__frames || [])'))) say(`      | ${w}`)
@@ -618,6 +643,8 @@ async function typing(homes = 0) {
 }
 
 const what = process.argv[2]
+// the phone's own keyboard comes though the emulator has one of its own (Android 10's image kept it away)
+if (['typing', 'bars'].includes(what)) quiet(() => sh('settings put secure show_ime_with_hard_keyboard 1'))
 if (what === 'typing') {
   await typing(Number(process.argv[3]) || 0)
   process.exit(bad ? 1 : 0)
