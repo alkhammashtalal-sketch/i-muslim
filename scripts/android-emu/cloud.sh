@@ -77,7 +77,8 @@ build() {
     python3 -I - "$APP/web/android/app/src/main" <<'P'
 import pathlib,re,sys
 for p in pathlib.Path(sys.argv[1],'java').rglob('*.java'):
-    s=p.read_text(encoding='utf-8'); t=re.sub(r'\n *\.setActivity\(AppIconPlugin\.entry\(ctx\)\)','',s).replace('AppActivity.class','MainActivity.class')
+    if p.name=='AppActivity.java': continue
+    s=p.read_text(encoding='utf-8'); t=re.sub(r'\n *\.setActivity\(AppIconPlugin\.entry\(ctx\)\)','',re.sub(r'\bAppActivity\b','MainActivity',s))
     if t!=s: p.write_text(t,encoding='utf-8')
 p=sys.argv[1]+'/AndroidManifest.xml'; s=open(p,encoding='utf-8').read()
 s,n=re.subn(r'\s*<activity-alias\b.*?</activity-alias>','',s,flags=re.S)
@@ -86,7 +87,8 @@ assert n==3 and m==1,(n,m)
 s=s.replace('".AppActivity"','".MainActivity"')
 open(p,'w',encoding='utf-8').write(s)
 P
-    bash "$APP/web/scripts/android-build.sh" debug > "$OUT/gradle-old.log" 2>&1 && cp "$APP/web/android/app/build/outputs/apk/debug/app-debug.apk" "$OUT/apk/app-old.apk"
+    bash "$APP/web/scripts/android-build.sh" debug > "$OUT/gradle-old.log" 2>&1 && cp "$APP/web/android/app/build/outputs/apk/debug/app-debug.apk" "$OUT/apk/app-old.apk" ||
+      { echo "the older app did not build" >> "$RES"; grep -E 'error:|FAILURE|What went wrong' -A4 "$OUT/gradle-old.log" | head -60; return 1; }
     git -C "$APP" checkout -- web/android/app/src/main
   fi
   bash "$APP/web/scripts/android-build.sh" debug > "$OUT/gradle.log" 2>&1 || { echo "android build failed" >> "$RES"; grep -E 'error:|FAILURE|What went wrong' -A4 "$OUT/gradle.log" | head -60; return 1; }
