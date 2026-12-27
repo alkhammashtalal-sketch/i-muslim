@@ -46,6 +46,7 @@ import bouazziUrl from './fonts/BouazziMaghribi-Regular.ttf?url'
 // The five of r7 register their drawings and sizes (./designs-r7.ts).
 import { BOUAZZI, MP, REEM_KUFI, SCHEHERAZADE } from './designs-r7'
 import { joinOf } from '../daily/arabic-marks'
+import { wholeNumber } from '../../quran/whole-number'
 /** For the review's measures (e2e/cards-ill-check.ts): the designs' frames as this module sees them. */
 export { illShape } from './illuminated'
 export { textShape } from './templates'
@@ -370,7 +371,7 @@ function widthOf(ctx: CanvasRenderingContext2D, t: string): number {
 
 /** A waqf mark, the sajda mark ۩ or an ayah's number, written apart in source (أ)'s text: kept on the line of the word
  *  before it (add-on 0072-add158 §2.5: «۩ ١٥» of 13:15 opened a line of its own in «المخطوطة» and «الورق»). */
-const CLINGS = /^[\u06D6-\u06DD\u06E9\u0660-\u0669]+$/
+const CLINGS = /^[\u06D6-\u06DD\u06E9\u0660-\u0669\u202E\u202C]+$/
 
 /** A separator between the parts of a source line never ends a line: it goes down with the word after it; and a
  *  version («1.7.0») never starts one: it stays with the word before it (decision 75: «موسوعة الأحاديث النبوية المترجمة
@@ -479,7 +480,7 @@ function headingShown(b: Block, heading: string): boolean {
 const partTag = (lang: string, place: string, i: number, n: number) => (katibehFor(place) ? `${digitsOf('ar', i)} من ${digitsOf('ar', n)}` : `${digitsOf(lang, i)} / ${digitsOf(lang, n)}`)
 /** The end of an ayah as the Complex's face draws it: its number, which this face draws in the end-of-ayah ornament
  *  (r3: the ayah's last part carries it, a part that does not end the ayah none). */
-const ayahEnd = (num: string) => ` ${num}`
+const ayahEnd = (num: string) => ` ${wholeNumber(num, HAFS)}`
 
 /** A line's ink, column by column from its left end: its highest and lowest point about its middle. Cached, the
  *  least recently used dropped first (a long text's layout measures the same lines again and again). */

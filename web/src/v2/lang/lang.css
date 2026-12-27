@@ -209,11 +209,22 @@
   flex: 1 1 9em;
   min-width: min(9em, 100%);
 }
+/* The chosen language's row keeps its check at its end: in English the wide badge left it no place there, and it stood under the name
+ * (27 Dec 2026, e2e/lang-tick-1227.spec.ts). The name asks for less there, and takes what is left. */
+.lp-row[aria-pressed='true'] > .lp-text {
+  flex: 1 1 5em;
+  min-width: min-content;
+}
 .lp-row > .lp-badge,
 .lp-badges {
   flex: 0 1 auto;
   min-width: 0;
   max-width: 100%;
+}
+/* and a wide badge there wraps its own words (Indonesian, French, Malay …) before the check has to leave the name's side */
+.lp-row[aria-pressed='true'] > .lp-badge,
+.lp-row[aria-pressed='true'] > .lp-badges {
+  max-width: calc(100% - 5rem - 44px);
 }
 .lp-badge {
   white-space: normal;
@@ -230,8 +241,14 @@
     flex-wrap: wrap;
     row-gap: 2px;
   }
-  .lp-row .lp-text {
+  .lp-row > .lp-text,
+  .lp-row[aria-pressed='true'] > .lp-text {
     flex: 1 1 60%;
+    min-width: min(9em, 100%);
+  }
+  .lp-row[aria-pressed='true'] > .lp-badge,
+  .lp-row[aria-pressed='true'] > .lp-badges {
+    max-width: 100%;
   }
   /* Under the name, two badges line up on its side, as one badge does. */
   .lp-badges {

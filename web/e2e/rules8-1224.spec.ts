@@ -22,6 +22,8 @@ import { paperLightLayers } from '../src/v2/daily/names/paper-light'
 //            the paper plain with no city; nothing moves;
 //   gap      the library's links at least 8 pt apart (16 Dec §7.3), each by what it paints, its lists open;
 //   latin    no Latin inside an Arabic line of «المصادر» and «المكتبة» (§8): a Latin name stands in its own element.
+// On the store's build alone (web/scripts/gate-specs.mjs): in the premium one a phone with no look kept opens in «حبر», whose pages are
+// others (ink-rules-140, ink-screens-1224).
 //   cd web && npx vite --port <p> & BASE_URL=http://localhost:<p> [SHOTS=<dir>] npx playwright test e2e/rules8-1224.spec.ts --project=mobile --workers=1
 test.skip(/workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never a deployed link')
 test.skip(({ isMobile }) => !isMobile, 'phone width: the mobile project')

@@ -293,7 +293,9 @@ describe('1–3. nothing missing, nothing new: «المسلم الجديد»', (
     const { HafsAyah } = await import('../../web/src/theme/newmuslim/HafsAyah')
     const a = AYAT['quran:47:19' as keyof typeof AYAT]
     const until = render('ar', h(HafsAyah, { sura: 47, aya: 19, text: a.text }))
-    expect(until.replace(/<\/?span[^>]*>/g, '')).toBe(`<p class="ma ma-text" lang="ar" dir="rtl" data-face="text" data-ayah="quran:47:19" role="text">${a.text}</p>`)
+    expect(until.replace(/<\/?span[^>]*>/g, '')).toBe(`<p class="ma ma-text" lang="ar" dir="rtl" data-face="text" data-ayah="quran:47:19">${a.text}</p>`)
+    // one box in its frame, and one stop for VoiceOver
+    expect(until).toMatch(/^<p [^>]*><span role="text">.*<\/span><\/p>$/s)
     // a pause mark, written apart from its word in our data, never begins a line: in every ayah of the steps
     for (const id of Object.keys(AYAT)) {
       const x = AYAT[id as keyof typeof AYAT]

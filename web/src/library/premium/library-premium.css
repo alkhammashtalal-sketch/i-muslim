@@ -531,6 +531,9 @@
   flex: none;
   display: flex;
   flex-direction: column;
+  /* said, though it is the rule: before Chrome 83 a button's own is «start», and its parts were as narrow as nothing: a spine
+   * with no title on Android 10 */
+  align-items: stretch;
   width: calc(var(--w) * var(--k));
   height: calc(var(--h) * var(--k));
   margin: 0;

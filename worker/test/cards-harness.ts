@@ -667,7 +667,7 @@ class FakeImage {
 const g = globalThis as Record<string, unknown>
 g.document = {
   createElement: (tag: string) => (tag === 'canvas' ? new FakeCanvas() : {}),
-  fonts: { load: async () => [], add: noop, addEventListener: noop },
+  fonts: { load: async () => [], check: () => true, add: noop, addEventListener: noop },
   documentElement: { dir: 'rtl' },
 }
 g.Image = FakeImage
