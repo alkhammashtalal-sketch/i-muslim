@@ -3,7 +3,7 @@ import { createRequire } from 'node:module'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { latinParts } from '../../web/src/v2/sources/latin-runs'
-import { BAND_INK, BAR_INK, DAILY_INK, HEAD_INK, LIB_INK, OCC_INK, PAGE_INK, QURAN_INK, SOURCES_INK } from '../../web/src/v2/ink-frames-rules8'
+import { BAND_INK, BAR_INK, DAILY_INK, HEAD_INK, LANG_INK, LIB_INK, OCC_INK, PAGE_INK, QURAN_INK, SOURCES_INK } from '../../web/src/v2/ink-frames-rules8'
 import { css74 } from '../../web/android-css74'
 import data from '../../data/sources.json'
 import library from '../../data/library.json'
@@ -71,6 +71,7 @@ describe('the audits’ frames centred by their ink, each watched where it is dr
     expect(BAND_INK).toEqual({ '.mh-band-h': 'y' })
     expect(BAR_INK).toEqual({ '.v2-lang-pill': 'both' })
     expect(LIB_INK).toEqual({ '.lib-actions .sr-btn': 'both' })
+    expect(LANG_INK).toEqual({ '.lp-text': 'y', '.lp-badge': 'y' })
     expect(SOURCES_INK).toEqual({ '.sr-row': 'y' })
     expect(DAILY_INK).toEqual({ '.dt-btn': 'both', '.dt-now-tag': 'both', '.dt-source': 'y' })
     expect(QURAN_INK).toEqual({ '.rd-shortcut': 'y' })
@@ -117,6 +118,8 @@ describe('the audits’ frames centred by their ink, each watched where it is dr
     expect(app).toContain('const pageInk = useInk(false, PAGE_INK)')
     expect(app).toContain('<div ref={pageInk} className={`shell')
     expect(read('web/src/library/Library.tsx')).toContain('const ink = useInk(false, LIB_INK)')
+    expect(read('web/src/v2/lang/LangPicker.tsx')).toContain('const ink = useInk(true, LANG_INK)')
+    expect(read('web/src/v2/lang/LangPicker.tsx')).toContain('<div ref={ink} role="search"')
     expect(read('web/src/v2/sources/Sources.tsx')).toContain('const ink = useInk(true, SOURCES_INK)')
     // the day's screens all through their frame (Screen.tsx), so the qibla's file stays as it was (qibla-premium-140)
     const screen = read('web/src/v2/daily/Screen.tsx')

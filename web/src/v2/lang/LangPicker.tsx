@@ -13,6 +13,8 @@ import { lazy, useEffect, useMemo, useRef, useState } from 'react'
 import { numberLocale, useI18n } from '../../i18n'
 import { Screen } from '../daily/Screen'
 import { InStyle } from '../in-style'
+import { LANG_INK } from '../ink-frames-rules8'
+import { useInk } from '../use-ink'
 import { IcCheck, IcClear, IcGlobe, IcHand, IcInfo, IcLock, IcSearch } from './icons'
 import { highlightOrWhole, searchLangs, type Hit } from './search'
 import { deviceLang, isServed, loadWorldNames, MEANINGS_ONLY, servedRows, shownBadges, worldNamesGen, worldRows, type Badge, type LangRow } from './served'
@@ -129,6 +131,8 @@ export function LangPicker({ content, onPick }: { content: string; onPick: (code
   const byCode = useMemo(() => new Map([...rows, ...world].map((r) => [r.code, r])), [rows, world])
   const [q, setQ] = useState('')
   const input = useRef<HTMLInputElement>(null)
+  // the rows' and the badges' words by their ink, from the search's parent: the page's own children sit there in both styles
+  const ink = useInk(true, LANG_INK)
   const device = useMemo(() => deviceLang(), [])
   const prev = useMemo(() => previousChoice(), [])
   const last = prev && (isServed(prev) || isWorldLang(prev)) && prev !== device ? prev : null
@@ -146,7 +150,7 @@ export function LangPicker({ content, onPick }: { content: string; onPick: (code
 
   const page = (
     <Screen title={s.title} still>
-      <div role="search" className={`lp-search${q ? ' is-on' : ''}`}>
+      <div ref={ink} role="search" className={`lp-search${q ? ' is-on' : ''}`}>
         <span className="lp-search-ic" aria-hidden="true">
           <IcSearch />
         </span>

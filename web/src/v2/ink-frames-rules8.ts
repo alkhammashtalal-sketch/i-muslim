@@ -49,6 +49,10 @@ export const PAGE_INK: Record<string, InkAxes> = {
     ).map(([sel, axes]) => [`:root:not([data-style='ink']) ${sel}`, axes]),
   ),
 }
+/** «اللغة», in both styles: a row's name with its line (every script stands otherwise in its line: Assamese 6.8 px high, Spanish 3.6 low) and
+ *  its badges, up and down. A locked first screen: the coordinator's yes of 27 December 2026 11:40 (item 37), the size, the colours and the
+ *  order as they were; its references are taken with the others. */
+export const LANG_INK: Record<string, InkAxes> = { '.lp-text': 'y', '.lp-badge': 'y' }
 /** «المكتبة»: «اقرأ» and «افتح المصدر» with their icons (3.5 px off, low in Arabic and high in Latin letters). */
 export const LIB_INK: Record<string, InkAxes> = { '.lib-actions .sr-btn': 'both' }
 /** «المصادر»: each row's name and line together in the row (3 to 6 px low), up and down (their start kept). */
