@@ -95,8 +95,17 @@ async function press(what, thing, ms = 45_000) {
     was = now
   }
   if (!p) throw new Error(`${what} did not come to rest under the finger in ${ms / 1000} s`)
-  await cdp('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [p] })
-  await cdp('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] })
+  // what the page itself heard is kept: on a machine that draws a frame in seconds the finger's going up comes long after its
+  // coming down, and the web view takes that for a long press, not a tap (Android 10, 27 December: both buttons of the first
+  // opening's page pressed, no click in the page, and nothing asked of the phone). Pressed again as a person would, and said.
+  await js(`(() => { const e = ${thing}; const h = (window.__heard = []); for (const k of ['touchstart', 'touchend', 'touchcancel', 'contextmenu', 'click']) document.addEventListener(k, (v) => (e.contains(v.target) || v.target.contains(e)) && h.push(k), { capture: true, once: true }) })()`)
+  for (let n = 1; ; n++) {
+    await Promise.all([cdp('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [p] }), cdp('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] })])
+    let heard = []
+    for (let end = Date.now() + 8000; Date.now() < end && !heard.includes('click'); await sleep(250)) heard = JSON.parse(await js(`JSON.stringify(window.__heard ?? ['click'])`).catch(() => '[]'))
+    if (heard.includes('click')) return n > 1 && say(`   ${what}: pressed ${n} times before the page took it for a tap`)
+    if (n === 4) throw new Error(`${what}: pressed ${n} times, and the page heard ${heard.join(', ') || 'nothing'}`)
+  }
 }
 
 const SETTINGS = (extra) => ({ lang: 'ar', content: 'ar', fontSize: 'md', simple: false, ...extra })
@@ -117,8 +126,20 @@ function seed(settings = {}, { told = true } = {}) {
   sh(`chown -R ${uid}:${uid} /data/data/${ID}/shared_prefs && restorecon -R /data/data/${ID}/shared_prefs`)
 }
 async function start(link, { welcome = false } = {}) {
-  sh(link ? `am start -W -a android.intent.action.VIEW -d '${link}' -n ${ID}/.MainActivity` : `am start -W -n ${ID}/.MainActivity`)
-  await attach()
+  const open = () => sh(link ? `am start -W -a android.intent.action.VIEW -d '${link}' -n ${ID}/.MainActivity` : `am start -W -n ${ID}/.MainActivity`)
+  open()
+  try {
+    await attach()
+  } catch (e) {
+    // the phone itself may end the app: Google's services bring themselves up to date in the first minutes of a new phone, and
+    // every app that reads its fonts goes down with them (Android 14, 27 December: «depends on provider … FontsProvider in dying
+    // proc com.google.android.gms.persist»). Opened again then, once, and said; any other end of it is the app's own
+    const by = quiet(() => sh(`logcat -d -s ActivityManager:I | grep 'Killing .*${ID}/' | grep 'depends on provider' | tail -1`), '').trim()
+    if (pid() || !by) throw e
+    say(`   the phone ended the app as it opened, and it is opened again: ${by.slice(by.indexOf('Killing'))}`)
+    open()
+    await attach()
+  }
   await until('the app drawn', `document.querySelector('.shell') && document.readyState === 'complete'`, 60_000)
   // the phone's own part of the app is a file of its own, read after the page is drawn; the back button is heard from it on
   // (NativeDevice.tsx). On these slow machines that is seconds after the first picture
