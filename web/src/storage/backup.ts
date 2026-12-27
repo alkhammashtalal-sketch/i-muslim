@@ -32,7 +32,12 @@ export const backupFileName = (now = new Date()) => `muslim-backup-${now.toISOSt
 
 export type Parsed = { ok: true; data: Record<string, string>; keys: number } | { ok: false; reason: 'size' | 'json' | 'shape' | 'key' | 'value' }
 
-/** Strict: the file must be this app's backup, version 1, with only the app's own keys and each value valid JSON. */
+/** A value kept as a plain word, not JSON: a share card's design, size and face, «مظهر المناسبات» turned off, the Eid day
+ *  its gold fell. One of them used to make the whole file «not a backup» on the new phone (review, 27 December). */
+const WORD = /^[\w:.-]{1,64}$/
+
+/** Strict: the file must be this app's backup, version 1, with only the app's own keys and each value valid JSON or a
+ *  plain word. */
 export function parseBackup(text: string): Parsed {
   if (typeof text !== 'string' || text.length === 0 || text.length > MAX_FILE) return { ok: false, reason: 'size' }
   let o: unknown
@@ -55,10 +60,12 @@ export function parseBackup(text: string): Parsed {
     if (!inBackup(k)) return { ok: false, reason: 'key' }
     const v = (d as Record<string, unknown>)[k]
     if (typeof v !== 'string' || v.length > MAX_VALUE) return { ok: false, reason: 'value' }
-    try {
-      JSON.parse(v)
-    } catch {
-      return { ok: false, reason: 'value' }
+    if (!WORD.test(v)) {
+      try {
+        JSON.parse(v)
+      } catch {
+        return { ok: false, reason: 'value' }
+      }
     }
     data[k] = v
   }

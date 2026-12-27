@@ -175,6 +175,12 @@ export function saveMyFasts(f: MyFasts) {
     deviceStorage.setItem(MY_FASTS_KEY, JSON.stringify(readFasts(f)))
   } catch {}
 }
+/** A fast made up, marked or taken back in «أهدافي»: its day in the calendar with it, so it is not marked there a second
+ *  time the next day. */
+export function markMade(day: string, on: boolean) {
+  const f = loadMyFasts()
+  if (f.made.includes(day) !== on) saveMyFasts({ ...f, made: on ? [...f.made, day].sort() : f.made.filter((x) => x !== day) })
+}
 export const dayKey = (d: Ymd) => `${d.y}-${String(d.m).padStart(2, '0')}-${String(d.d).padStart(2, '0')}`
 export const ymdOfDate = (d: Date): Ymd => ({ y: d.getFullYear(), m: d.getMonth() + 1, d: d.getDate() })
 export const toggleDay = (list: readonly string[], key: string) => (list.includes(key) ? list.filter((x) => x !== key) : [...list, key].sort())

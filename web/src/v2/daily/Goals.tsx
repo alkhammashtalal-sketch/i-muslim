@@ -15,6 +15,7 @@
 // on) and under every goal (or its times, days and end once on), and «احفظ وأضف تذكيرًا» beside «أضف»; a goal's details
 // show under its name and in its alerts. The words come with the reminder's lazy part (goal-reminder-strings.ts), in the
 // app only.
+import { useToday } from './use-today'
 import { lazy, Suspense, useEffect, useState } from 'react'
 import type { GoalReminderText } from './goal-reminder-strings'
 import { Sheet } from '../../components/Sheet'
@@ -114,7 +115,7 @@ function GoalsBefore() {
   // thirty days by default (the council, 24 December, item 23): forty, for Fajr, was read as the hadith of the forty prayers,
   // which Ibn Baz held weak (binbaz.org.sa/fatwas/8698, as the council's sharia critic noted it); a goal already kept stays as it is
   const [target, setTarget] = useState(30)
-  const today = localDay()
+  const today = useToday()
   const update = (g: Goal[], plan = false) => {
     setGoals(g)
     saveGoals(g)

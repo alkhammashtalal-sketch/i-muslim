@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { dayTimes } from '../../web/src/daily/prayer'
 import { registerPack } from '../../web/src/i18n/pack-core'
 import { TODAY } from '../../web/src/v2/daily/strings-today'
-import { BOX, SUN_CLEAR, clearOfSun, labelWidth, labelsOf, nextOf, skyOf, sunOf, uOf, KINDS, type Box, type Label, type Times } from '../../web/src/v2/home/mihrab/sunpath'
+import { BOX, SUN_CLEAR, clearOfSun, labelWidth, labelsOf, nextOf, pathOf, skyOf, sunOf, uOf, KINDS, type Box, type Label, type Times } from '../../web/src/v2/home/mihrab/sunpath'
 
 // The sun beside the prayers' names on the home's path (24 Dec 2026): from about 10 to 2 of every day the disc stood on
 // «الظهر ١٢:٠٧»'s first digits and on the D of «Dhuhr 12:04» (the occasions' shots, home-day-i13-ar.png and home-fitr-i13-en.png), and
@@ -100,6 +100,21 @@ describe('the sun never stands on a prayer’s name', () => {
     const dhuhr = after.find((l) => l.k === 'dhuhr')!
     expect(dhuhr.x + dhuhr.y).toBeGreaterThan(before[1].x + before[1].y)
     expect(after.filter((l) => l.k !== 'dhuhr')).toEqual(before.filter((l) => l.k !== 'dhuhr'))
+  })
+
+  it('the path goes down beside «المغرب» clear of its first letter, long hero and short, in the 32 languages', () => {
+    for (const [, box] of LOOKS) for (const dip of [1, 0.3]) {
+      const b = { ...box, dip }
+      const at = (hm: string) => new Date(`2027-02-10T${hm}:00+03:00`)
+      const T: Times = { fajr: at('05:11'), sunrise: at('06:31'), dhuhr: at('12:07'), asr: at('15:21'), maghrib: at('17:44'), isha: at('19:44') }
+      const pts = pathOf(0.06, 0.95, b, 600).d.slice(1).split(' L').map((p) => p.split(' ').map(Number))
+      for (const { g, w } of WRITTEN)
+        for (const l of labelsOf(T, uOf(T, at('21:30')), 'fajr', true, b).filter((x) => x.k === 'maghrib')) {
+          const r = rect(l, w[l.k])
+          const air = Math.min(...pts.map(([x, y]) => Math.hypot(Math.max(r.x0 - x, 0, x - r.x1), Math.max(r.y0 - y, 0, y - r.y1))))
+          expect(air, `${g} ${l.k} dip ${dip}`).toBeGreaterThan(2)
+        }
+    }
   })
 
   it('no sun, no move; and a name that nothing touches is the board’s own', () => {

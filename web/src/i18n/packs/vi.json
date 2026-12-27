@@ -713,7 +713,7 @@
   "label.fastDhulHijjah": "Nhắc mười ngày của Dhul Hijjah",
   "when.fastArafah": "Tối ngày 8 Dhul Hijjah, {n} phút sau Maghrib",
   "when.fastAshura": "Tối ngày 8 và 9 Muharram, {n} phút sau Maghrib",
-  "when.fastShawwal": "Tối ngày Eid al-Fitr, {n} phút sau Maghrib, một lời nhắc",
+  "when.fastShawwal": "Tối ngày Eid al-Fitr hoặc ngày hôm sau, {n} phút sau Maghrib, một lời nhắc",
   "when.fastDhulHijjah": "Tối ngày cuối của Dhul Qa'dah, {n} phút sau Maghrib",
   "title.fastArafah": "Nhịn chay Ngày Arafah",
   "title.fastAshura": "Nhịn chay Tasu'a và Ashura",
@@ -3813,7 +3813,7 @@
   "cardNotifications": "Thông báo của ứng dụng này đang tắt nên Azan không thể đến với bạn.",
   "cardLocation": "Vị trí chưa được cho phép. Hãy chọn thành phố, hoặc bật trong Cài đặt.",
   "cardAlarms": "Báo thức chưa được cho phép nên Azan theo chế độ im lặng.",
-  "cardExact": "«Báo thức và lời nhắc» chưa được cho phép nên Azan có thể trễ vài phút.",
+  "cardExact": "«Báo thức và lời nhắc» chưa được cho phép nên Azan có thể trễ đến một giờ.",
   "cardDnd": "Azan không được nghe thấy trong chế độ Không làm phiền cho đến khi bạn cho phép.",
   "cardAllow": "Cho phép ngay"
  },

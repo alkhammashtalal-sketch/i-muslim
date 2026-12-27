@@ -38,7 +38,7 @@ import { isFollowUp, prevOf, searchTextOf, type Prev } from './followup'
 import type { Env } from './index'
 import { sameBytes, sha256Hex } from './lib/keys.ts'
 import { stripTags, tokenize } from './lib/normalize.ts'
-import { bump, newCallRefusal, type NewCallRefusal } from './limits'
+import { bump, newCallRefusal, overBurst, type NewCallRefusal } from './limits'
 import { callLlm, defaultSettings, llmMode, type LlmResult, type LlmSettings } from './llm'
 import { blockIds, blockMessages, BLOCK_MAX } from './hadith-block'
 import { meaningLang, meaningsOf } from './meaning'
@@ -516,7 +516,7 @@ export async function handleAsk(request: Request, env: Env, deps: AskDeps = DEFA
   } catch (e) {
     if (!(e instanceof NeedModel)) throw e
   }
-  const input: JobInput = { body, isEval, base: held.base ?? null, retrieved: held.retrieved ?? null }
+  const input: JobInput = { body, isEval, base: held.base ?? null, retrieved: held.retrieved ?? null, ...(!isEval && (await overBurst(env, request)) ? { behind: true } : {}) }
   try {
     const stub = env.ASK_JOBS!.get(env.ASK_JOBS!.idFromName(QUEUE_NAME))
     const res = await stub.fetch('https://queue/enqueue', { method: 'POST', body: JSON.stringify(input) })

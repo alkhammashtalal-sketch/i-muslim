@@ -80,6 +80,20 @@ describe('Android’s adhan guards on a fake clock (F4)', () => {
   it.skipIf(!javac)('request codes: no clash over two years, apart from the adhan’s and the suhoor’s', () => {
     expect(run('codes')).toEqual({ clash: 0 })
   })
+  it.skipIf(!javac)('an idle phone: Fajr rings at its second on every Android; on 10 and 11 the guards, which share the exact alarm’s one in nine minutes there, are not set (the review of 27 Dec, finding 1)', () => {
+    expect(run('idle')).toEqual({ sdk29: 0, sdk30: 0, sdk31: 0, sdk34: 0, sdk36: 0, were: true })
+    // every guard goes through this one way, the first and each hop
+    const p = code(`${PKG}/adhan/AdhanAlarmPlugin.java`)
+    expect(p.match(/setAndAllowWhileIdle\(/g)).toHaveLength(1)
+    expect(p).toMatch(/static void setGuard\([^)]*\) \{\s*if \(!AdhanGuardRules\.guards\(Build\.VERSION\.SDK_INT\)\) return;/)
+  })
+  it.skipIf(!javac)('the clock set ahead delivers at once every alarm it passed: none past half an hour rings, as the guards’ own rule (the review of 27 Dec, finding 7); an alarm of 1.3.4’s, with no time of its own, as before', () => {
+    expect(run('tooLate')).toEqual({ onTime: false, late: false, clockAhead: true, noTime: false })
+    const r = code(`${PKG}/adhan/AdhanReceiver.java`)
+    const gate = r.indexOf('if ((ACTION_ALARM.equals(a) || ACTION_NOTE.equals(a)) && AdhanGuardRules.tooLate(at, System.currentTimeMillis())) {')
+    expect(gate).toBeGreaterThan(0)
+    expect(gate).toBeLessThan(r.indexOf('AdhanAlarmPlugin.claim('))
+  })
   it.skipIf(!javac)('72 hours with the grant: every prayer once, exact, the guards silent', () => {
     expect(run('never')).toMatchObject({ missed: 0, twice: 0, late: 0, inexact: 0, tooLate: 0 })
     expect(run('guardFirst')).toMatchObject({ missed: 0, twice: 0, late: 0, inexact: 0, tooLate: 0 })
@@ -130,6 +144,13 @@ describe('the native side (F4)', () => {
     expect(plugin).toContain('if (am != null) cancelAll(ctx, am, id);')
     // no words in the code (they come from the page): CLAUDE.md §4, native-langs-0072-add160
     expect(plugin).not.toMatch(/"(Dhuhr|Asr|Prayer|الظهر|العصر)"/)
+  })
+  it('a recording that is gone from the phone (a new edition took its place, the app closed before it planned again): the prayer comes as its notification, and a restart does not drop it (the review of 27 Dec, finding 6)', () => {
+    const service = code(`${PKG}/adhan/AdhanService.java`)
+    expect(service).toMatch(/!f\.exists\(\) \|\| !play\(f, [^{]*\{\s*AdhanAlarmPlugin\.notifyPrayer\(this, intent\);\s*stopNow\(\);/)
+    expect(service).toMatch(/catch \(Exception e\) \{\s*return false;/)
+    expect(plugin).toContain('if (!note && !SOUND.matcher(file).matches()) continue;')
+    expect(plugin).not.toContain('.exists()')
   })
   it('one sound per prayer: a ring by any of the three alarms takes the prayer first; once rung, all three are cancelled', () => {
     expect(receiver.match(/if \(!AdhanAlarmPlugin\.claim\(ctx, id, at\)\) return;/g)).toHaveLength(2)

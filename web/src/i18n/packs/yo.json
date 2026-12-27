@@ -688,7 +688,7 @@
   "label.fastDhulHijjah": "Iranti ọjọ mẹwaa Dhul Hijjah",
   "when.fastArafah": "Alẹ ọjọ 8 Dhul Hijjah, iṣẹju {n} lẹhin Maghrib",
   "when.fastAshura": "Alẹ ọjọ 8 ati 9 Muharram, iṣẹju {n} lẹhin Maghrib",
-  "when.fastShawwal": "Alẹ ọjọ Eid al-Fitr, iṣẹju {n} lẹhin Maghrib, iranti kan",
+  "when.fastShawwal": "Alẹ ọjọ Eid al-Fitr tabi ọjọ keji rẹ, iṣẹju {n} lẹhin Maghrib, iranti kan",
   "when.fastDhulHijjah": "Alẹ ọjọ ikẹhin Dhul Qa'dah, iṣẹju {n} lẹhin Maghrib",
   "title.fastArafah": "Awẹ Ọjọ Arafah",
   "title.fastAshura": "Awẹ Tasu'a ati Ashura",
@@ -3788,7 +3788,7 @@
   "cardNotifications": "Ìfitónilétí ohun èlò yìí wà ní pípa, nítorí náà ìpè àdúà kò lè dé ọ.",
   "cardLocation": "A kò fún ibùdó ní àṣẹ. Yan ìlú rẹ, tàbí tàn án nínú Ètò.",
   "cardAlarms": "A kò fún ìdágìrì ní àṣẹ, nítorí náà ìpè àdúà ń tẹ̀lé ipò ìdákẹ́.",
-  "cardExact": "A kò fún «Ìdágìrì àti ìrántí» ní àṣẹ, nítorí náà ìpè àdúà lè pẹ́ ní ìṣẹ́jú díẹ̀.",
+  "cardExact": "A kò fún «Ìdágìrì àti ìrántí» ní àṣẹ, nítorí náà ìpè àdúà lè pẹ́ tó wákàtí kan.",
   "cardDnd": "A kò ní gbọ́ ìpè àdúà ní ipò Má ṣe yọ mí lẹ́nu títí o fi fún un ní àṣẹ.",
   "cardAllow": "Fààyè gbà báyìí"
  },

@@ -755,7 +755,7 @@
   "label.fastDhulHijjah": "Lembrete dos dez dias de Dhul-Hijjah",
   "when.fastArafah": "Na noite de 8 de Dhul-Hijjah, {n} minutos depois do Maghrib",
   "when.fastAshura": "Nas noites de 8 e 9 de Muharram, {n} minutos depois do Maghrib",
-  "when.fastShawwal": "Na noite do Eid al-Fitr, {n} minutos depois do Maghrib, um só lembrete",
+  "when.fastShawwal": "Na noite do Eid al-Fitr ou do dia seguinte, {n} minutos depois do Maghrib, um só lembrete",
   "when.fastDhulHijjah": "Na noite do último dia de Dhul-Qa'dah, {n} minutos depois do Maghrib",
   "title.fastArafah": "O jejum do Dia de Arafah",
   "title.fastAshura": "O jejum de Tasu'a e Ashura",
@@ -3895,7 +3895,7 @@
   "cardNotifications": "As notificações desta app estão desligadas, por isso o adhan não chega até si.",
   "cardLocation": "A localização não está permitida. Escolha a sua cidade ou ative-a nas Definições.",
   "cardAlarms": "Os alarmes não estão permitidos, por isso o adhan segue o modo silêncio.",
-  "cardExact": "«Alarmes e lembretes» não está permitido, por isso o adhan pode chegar alguns minutos atrasado.",
+  "cardExact": "«Alarmes e lembretes» não está permitido, por isso o adhan pode chegar até uma hora atrasado.",
   "cardDnd": "O adhan não se ouve em Não incomodar até o permitir.",
   "cardAllow": "Permitir agora"
  },

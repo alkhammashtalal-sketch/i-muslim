@@ -269,6 +269,8 @@ type Check = { name: string; pass: boolean | null; detail: string }
 
 // ---------------------------------------------------------------------------------------------------------------------
 // Android's AlarmManager side (modelled; see the head)
+/** AdhanGuardRules.AHEAD, the app's own number. */
+const GUARDS_AHEAD = Number(/int AHEAD = (\d+);/.exec(fs.readFileSync(path.resolve(import.meta.dirname, '../../web/android/app/src/main/java/com/alkhammashtalal/imuslim/adhan/AdhanGuardRules.java'), 'utf8'))![1])
 class AndroidModel {
   exact = true
   /** The page's SuhoorAlarm.configure and enable calls, as on the iPhone (scenario 4e). */
@@ -316,9 +318,9 @@ class AndroidModel {
     public java: Lines,
     public now: () => number,
   ) {}
-  async wanted(on: boolean, slots: O[], g: number | null, ramadanOn = true): Promise<O[]> {
+  async wanted(on: boolean, slots: O[], g: number | null, ramadanOn = true, now = this.now()): Promise<O[]> {
     const sl = slots.map((s) => `${s.day},${Math.round(s.at)},${Math.round(s.fajr)},${s.globals?.length ? s.globals.join(';') : '-'}${s.ramadan ? ',r' : ''}`).join(' ')
-    return JSON.parse(await this.java.send(`X ${on ? 1 : 0} ${this.now()} 14 ${g === null ? 'N' : g} ${ramadanOn ? 1 : 0} ${sl}`.trim()))
+    return JSON.parse(await this.java.send(`X ${on ? 1 : 0} ${now} 14 ${g === null ? 'N' : g} ${ramadanOn ? 1 : 0} ${sl}`.trim()))
   }
   /** SuhoorStore.readGlobal's answer (the app's SuhoorRules.parseGlobal and parseRamadanOn on the server's body). */
   async readServer() {
@@ -333,17 +335,18 @@ class AndroidModel {
     }
   }
   async suhoorArm(saved: O | null) {
+    const was = new Map(this.suhoorSet)
     this.suhoorSet.clear()
     const s = saved ?? this.suhoorSaved ?? {}
     if (saved) {
       // SuhoorStore.keepGlobal(g, at): the fresher of the page's (its read time) and this side's own read (occasions-148)
       const at = typeof saved.globalAt === 'number' ? Math.trunc(saved.globalAt) : -1
-      if (typeof saved.global === 'number' && (await this.java.send(`F ${at} ${this.suhoorGlobalAt}`)) === 'true') {
+      if (typeof saved.global === 'number' && (await this.java.send(`F ${at} ${this.suhoorGlobalAt} ${this.now()}`)) === 'true') {
         this.suhoorGlobal = Math.max(-2, Math.min(2, saved.global))
         if (at >= 0) this.suhoorGlobalAt = at
       }
       // SuhoorStore.keepRamadanOn: the page's switch by the same rule (occasions-148 review)
-      if (typeof saved.ramadanOn === 'boolean' && (await this.java.send(`F ${at} ${this.suhoorRamadanOnAt}`)) === 'true') {
+      if (typeof saved.ramadanOn === 'boolean' && (await this.java.send(`F ${at} ${this.suhoorRamadanOnAt} ${this.now()}`)) === 'true') {
         this.suhoorRamadanOn = saved.ramadanOn
         if (at >= 0) this.suhoorRamadanOnAt = at
       }
@@ -351,9 +354,11 @@ class AndroidModel {
     }
     const g = this.suhoorGlobal ?? (typeof s.global === 'number' ? Math.max(-2, Math.min(2, s.global)) : null)
     const ramadanOn = this.suhoorRamadanOn ?? (typeof s.ramadanOn === 'boolean' ? s.ramadanOn : true)
+    // SuhoorRules.due: one that rings within the minute and is wanted still stays as it was set
+    for (const w of await this.wanted(!!s.on, s.slots ?? [], g, ramadanOn, this.now() - MIN)) if (w.at <= this.now() + MIN && was.has(w.day)) this.suhoorSet.set(w.day, was.get(w.day)!)
     for (const w of await this.wanted(!!s.on, s.slots ?? [], g, ramadanOn)) this.suhoorSet.set(w.day, { day: w.day, at: w.at, fajr: w.fajr, exact: this.exact })
     const sl = (s.slots ?? []).map((x: O) => `${x.day},${Math.round(x.at)},${Math.round(x.fajr)},-`).join(' ')
-    const r = Number(await this.java.send(`R ${s.on ? 1 : 0} ${this.now()} ${sl}`.trim()))
+    const r = Number(await this.java.send(`R ${s.on ? 1 : 0} ${this.now()} ${this.exact ? 1 : 0} ${sl}`.trim()))
     this.suhoorRefresh = r > 0 ? r : null
     if (!s.on) this.suhoorSnooze = null
     return this.suhoorSet.size
@@ -375,11 +380,22 @@ class AndroidModel {
       if (setsExact === 'true' && !note) this.adhanArmed.set(o.id, { id: o.id, at: o.at, prayer: o.prayer, file: o.file })
       if (setsExact === 'true' && note) this.adhanNotes.set(o.id, o)
       // the guard at its first hop (AdhanGuardRules.guardAt), delivered as late as the system's window allows (latest)
-      this.adhanGuards.set(o.id, { item: o, at: Number((await this.java.send(`T ${Math.round(o.at)} ${this.now()}`)).split(' ')[1]) })
+      // the nearest ones' only (AdhanGuardRules.AHEAD), the next as each prayer leaves (guardNext)
+      if (kept.length < GUARDS_AHEAD) await this.guard(o)
       kept.push(o)
     }
     this.adhanSaved = kept
     return this.adhanArmed.size
+  }
+  async guard(o: O) {
+    this.adhanGuards.set(o.id, { item: o, at: Number((await this.java.send(`T ${Math.round(o.at)} ${this.now()}`)).split(' ')[1]) })
+  }
+  /** AdhanAlarmPlugin.dropDone: the prayer leaves the kept list, and the first one ahead with no guard gets its own. */
+  async dropDone(id: number) {
+    this.adhanSaved = this.adhanSaved.filter((o) => o.id !== id)
+    this.adhanGuards.delete(id)
+    const next = this.adhanSaved[GUARDS_AHEAD - 1]
+    if (next) await this.guard(next)
   }
   goalItems: O[] = []
   /** SuhoorStore.nearSuhoor (the app's SuhoorRules.nearSuhoor through javac, occasions-148): a goal alarm at `t` within
@@ -595,19 +611,17 @@ class AndroidModel {
     const shown = this.notif === 'granted'
     this.deliveries.push({ type: 'notification', kind: n.kind, due: n.at, at: n.at, sound: n.sound, shown, sounded: shown && !!n.sound, exact: n.exact, id: n.id, addedAt: n.addedAt, text: n.text, source: 'LocalNotifications' })
   }
-  fireAdhan(a: { id: number; at: number; prayer: string; file: string }) {
+  async fireAdhan(a: { id: number; at: number; prayer: string; file: string }) {
     this.adhanArmed.delete(a.id)
-    this.adhanSaved = this.adhanSaved.filter((o) => o.id !== a.id)
-    this.adhanGuards.delete(a.id) // dropDone cancels the guard
+    await this.dropDone(a.id)
     // AdhanService: a foreground service on the alarm stream; its notification is hidden without the permission (the
     // sound plays: an assumption to confirm on a device)
     this.deliveries.push({ type: 'alarm', kind: 'adhan', prayer: a.prayer, due: a.at, at: a.at, sound: a.file, shown: this.notif === 'granted', sounded: true, exact: true, id: a.id, source: 'AdhanService' })
   }
   /** AdhanReceiver.ACTION_NOTE: the prayer's own notification, set exact by the plugin after a re-grant. */
-  fireNote(n: O) {
+  async fireNote(n: O) {
     this.adhanNotes.delete(n.id)
-    this.adhanSaved = this.adhanSaved.filter((o) => o.id !== n.id)
-    this.adhanGuards.delete(n.id)
+    await this.dropDone(n.id)
     const shown = this.notif === 'granted'
     this.deliveries.push({ type: 'notification', kind: n.prayer, prayer: n.prayer, due: n.at, at: n.at, sound: String(n.chan || 'default'), shown, sounded: shown, exact: true, id: n.id, source: 'AdhanReceiver(note)' })
   }
@@ -630,7 +644,7 @@ class AndroidModel {
       const shown = this.notif === 'granted'
       this.deliveries.push({ type: 'notification', kind: o.note ? o.prayer : 'adhan', prayer: o.prayer, due: o.at, at: this.now(), sound: String(o.chan || 'default'), shown, sounded: shown, exact: false, id, source: 'AdhanGuard' })
     }
-    if (kept) this.adhanSaved = this.adhanSaved.filter((x) => x.id !== id)
+    if (kept) await this.dropDone(id)
   }
   guardActs: string[] = []
   async fireSuhoor(s: { day: string; at: number; fajr: number; exact: boolean }, kind: string) {
@@ -747,7 +761,7 @@ class IosPhone {
           for (const n of o.notifications ?? []) S.words.set(`${n.id}@${new Date(n.schedule?.at ?? n.at).getTime()}`, `${n.title}\n${n.body}`)
           self.applies.push({ t: Date.now(), notifications: JSON.parse(JSON.stringify(o.notifications ?? [])) })
           try {
-            return await self.call({ op: 'apply', notifications: o.notifications ?? [], ...(o.moon ? { moon: o.moon } : {}) })
+            return await self.call({ op: 'apply', notifications: o.notifications ?? [], ...(o.moon ? { moon: o.moon } : {}), ...(o.later ? { later: o.later } : {}) })
           } finally {
             self.inFlight--
           }
@@ -2456,6 +2470,7 @@ async function perScenario(w: World, r: Result): Promise<Check[]> {
       out.push({ name: 'from the first open after hour 10: nothing pending, AdhanService empty, the choice kept', pass: afterOpen ? afterOpen.ln === 0 && afterOpen.adhan === 0 && afterOpen.bells === 5 : null, detail: `${JSON.stringify(afterOpen)}; first open ${firstOpen ?? '?'}` })
       const restored = w.marks.afterBackOpen
       out.push({ name: 'from the first open after hour 40: the same set as before hour 10 (equal ids, nothing past)', pass: restored ? restored.sameIdsKind : null, detail: JSON.stringify(restored) })
+      out.push({ name: 'and «open the app» moved on with it, before the last of the prayers planned now', pass: restored ? restored.renewMoved : null, detail: JSON.stringify(restored?.renew) })
       break
     }
     case '12': {
@@ -2548,6 +2563,7 @@ async function perScenario(w: World, r: Result): Promise<Check[]> {
 }
 
 // Marks taken around the opens of 11 (the set after the first open past hours 10 and 40)
+const RENEW = 2_000_000_285 // android/far-prayers.ts RENEW_ID (this file reads the app's code from its own build)
 const origOpen = World.prototype.open
 World.prototype.open = async function (this: World, why?: string) {
   await origOpen.call(this, why)
@@ -2559,12 +2575,16 @@ World.prototype.open = async function (this: World, why?: string) {
       const now = this.now()
       const has = (m: Map<number, { at: number }>, id: number, t: number) => m.get(id)?.at === t
       // what was set before hour 10 and is still ahead now: the same id at the same time again (the window moved on)
-      const lnAhead = (b.ln as [number, number][]).filter(([, t]) => t > now)
+      // («افتح التطبيق لتحديث المواقيت» is not of them: each open moves it on to the end of the days it has just planned, far-prayers.ts;
+      //  asked of it is that, and that it is there once)
+      const lnAhead = (b.ln as [number, number][]).filter(([id, t]) => t > now && id !== RENEW)
+      const renew = [(b.ln as [number, number][]).find(([id]) => id === RENEW)?.[1] ?? 0, this.and.ln.get(RENEW)?.at ?? 0]
+      const renewMoved = renew[0] > 0 && renew[1] > renew[0] && [...this.and.adhanArmed.values()].every((n) => n.at < renew[1] + 86_400_000)
       const adAhead = (b.adhan as [number, number][]).filter(([, t]) => t > now)
       const lnMissing = lnAhead.filter(([id, t]) => !has(this.and!.ln, id, t))
       const adMissing = adAhead.filter(([id, t]) => !has(this.and!.adhanArmed, id, t))
       const past = [...this.and.ln.values()].filter((n) => n.at <= now).length + [...this.and.adhanArmed.values()].filter((n) => n.at <= now).length
-      this.marks.afterBackOpen = { at: stamp(now), ln: this.and.ln.size, adhan: this.and.adhanArmed.size, aheadBefore: { ln: lnAhead.length, adhan: adAhead.length }, missing: { ln: lnMissing.length, adhan: adMissing.length }, past, sameIdsKind: lnMissing.length === 0 && adMissing.length === 0 && past === 0 && this.and.adhanArmed.size > 0 }
+      this.marks.afterBackOpen = { at: stamp(now), ln: this.and.ln.size, adhan: this.and.adhanArmed.size, aheadBefore: { ln: lnAhead.length, adhan: adAhead.length }, missing: { ln: lnMissing.length, adhan: adMissing.length }, renew: renew.map(stamp), renewMoved, past, sameIdsKind: lnMissing.length === 0 && adMissing.length === 0 && past === 0 && this.and.adhanArmed.size > 0 }
     }
   }
 }

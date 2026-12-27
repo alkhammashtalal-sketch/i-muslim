@@ -108,6 +108,33 @@ export function earlyText(of, ramadanOf) {
   return `هذا اليوم قبل يوم التقويم بيوم، وبه يكون ${w.last} ${days} يومًا (في التقويم ${of.month}).${days < 29 ? ' ولا يكون الشهر أقل من 29، فراجع نص الإعلان قبل الكتابة.' : ''}`
 }
 
+/** What is typed by hand, beside the date, for a day that does not agree with one announced before it. */
+export const CHECKED_WORD = 'راجعت البيان'
+export const saysChecked = (typed) => (typed ?? '').trim().replace(/\s+/g, ' ') === CHECKED_WORD
+/** The months between two of the three, by the first of the two, and how many days they may be. */
+const BETWEEN = {
+  'ramadan fitr': ['رمضان', 'والشهر 29 أو 30'],
+  'fitr adha': ['شوال وذو القعدة معًا', 'والشهران من 58 إلى 60'],
+  'ramadan adha': ['رمضان وشوال وذو القعدة معًا', 'والأشهر الثلاثة من 87 إلى 90'],
+}
+/** What the person is told of a day that leaves a month of 28 or 31 days with what the server holds of the same year (`heldOf`: the
+ *  day announced under a key): one of the two was typed wrong, or the court put the first right. Empty where they agree. The announcement
+ *  is the judge, so it is written all the same, once its word is typed. */
+export function oddText(of, date, heldOf) {
+  const two = (n) => String(n).padStart(2, '0')
+  const names = Object.keys(WHICH)
+  return names.flatMap((other) => {
+    const held = other === of.which ? null : heldOf(`${of.key.slice(0, 4)}-${two(WHICH[other].month)}-${two(WHICH[other].day)}`)
+    if (!held) return []
+    const [a, b] = [[other, held], [of.which, date]].sort(([x], [y]) => names.indexOf(x) - names.indexOf(y))
+    const [from, to] = [a, b].map(([which, day]) => at(addDays(day, 1 - WHICH[which].day)))
+    const [days, months] = [Math.round((to - from) / DAY), WHICH[b[0]].month - WHICH[a[0]].month]
+    if (days >= 29 * months && days <= 30 * months) return []
+    const [name, may] = BETWEEN[`${a[0]} ${b[0]}`]
+    return [`تنبيه: المكتوب على الخادم أن ${WHICH[other].ar} ${TEXT(held)}، فيكون ${name} ${days} يومًا، ${may}. راجع نص الإعلان، وما كُتب قبله.`]
+  })
+}
+
 /** May this date be written now? `{ ok: true, of }`, or `{ ok: false, why }` in the words the person reads (`early`: the date is one
  *  it takes, and its evening has not come). The day before the calendar's is taken here, and the tool asks its word for it. */
 export function check(which, date, now, ramadanOf) {

@@ -389,6 +389,32 @@ describe('the seasons\' fasting reminders (B16, relay/w1/topics/calendar-premium
       expect(x.body.split('\n')[0], l).not.toContain('{')
     }
   })
+  it('its switch says both evenings it may come on, the Eid’s or the one after, in the 32 languages', () => {
+    // «or», in each: outside the Kingdom, and before the Eid is announced, it comes the evening after (the test above)
+    const OR: Record<string, string> = {
+      ar: ' أو ', en: ' or ', ur: ' یا ', id: ' atau ', ms: ' atau ', tr: ' veya ', fr: ' ou ', es: ' o ', bn: ' বা ', hi: ' या ', am: ' ወይም ', az: ' və ya ', bs: ' ili ', de: ' oder ', fa: ' یا ', ha: ' ko ',
+      it: ' o ', ja: 'か', ku: ' یان ', ml: 'യോ ', ps: ' یا ', pt: ' ou ', ru: ' или ', so: ' ama ', sw: ' au ', ta: ' அல்லது ', th: 'หรือ', tl: ' o ', uz: ' ёки ', vi: ' hoặc ', yo: ' tabi ', zh: '或',
+    }
+    for (const l of BUILT) {
+      const f = path.resolve(import.meta.dirname, `../../web/src/i18n/packs/${l}.json`)
+      const when: string = fs.existsSync(f)
+        ? JSON.parse(fs.readFileSync(f, 'utf8'))['web/src/native/season-reminder-strings.ts#SEASON_REMINDER_TEXT']['when.fastShawwal']
+        : (SEASON_REMINDER_TEXT as Record<string, { when: { fastShawwal: string } }>)[l].when.fastShawwal
+      // before its minutes: the day it is of
+      const day = when.split(/\{(?:n|min)\}/)[0]
+      expect(day, l).toContain(OR[l])
+      expect(when, l).toMatch(l === 'ar' ? /\{min\}/ : /\{n\}/)
+    }
+  })
+  it('Indonesian names each evening by the day it comes before: «malam 8» there is read as the night that opens the eighth', () => {
+    // as its white days' line already did
+    expect(REMINDER_TEXT.id.fastBidWhen).toMatch(/^Malam sebelum /)
+    for (const k of SEASON_IDS) expect(SEASON_REMINDER_TEXT.id.when[k], k).toMatch(/^Malam sebelum /)
+    expect(SEASON_REMINDER_TEXT.id.when.fastArafah).toContain('hari Arafah')
+    expect(SEASON_REMINDER_TEXT.id.when.fastAshura).toMatch(/Tasu’a .*malam sebelum Asyura/)
+    expect(SEASON_REMINDER_TEXT.id.when.fastShawwal).toContain('2 atau 3 Syawal')
+    expect(SEASON_REMINDER_TEXT.id.when.fastDhulHijjah).toContain('1 Zulhijah')
+  })
   it('one fasting reminder an evening: a season before the white days and the Monday and Thursday', () => {
     // every season evening with all on: the season's alone, and some of them fall before a Monday or a Thursday
     const both = on({ fastMonThu: true, fastBid: true, fastArafah: true, fastAshura: true, fastShawwal: true, fastDhulHijjah: true })
@@ -612,5 +638,35 @@ describe.skipIf(!process.env.REMINDER_REVIEW)('review texts', () => {
       out[l].settings = [{ title: '', body: JSON.stringify(REMINDER_TEXT[l]), url: '', when: '' }]
     }
     fs.writeFileSync(process.env.REMINDER_REVIEW!, JSON.stringify(out, null, 1))
+  })
+})
+
+describe('Android shows a reminder whole when it is opened, its hadith with its grade and source (the review of 27 Dec, finding 4)', () => {
+  const year = (lang: string) =>
+    [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].flatMap((m) =>
+      planAlerts({ place: RIYADH, bells: ALL, ward: true, method: 'UmmAlQura', asr: 'shafi', lang, adhkarTexts: TEXTS, adhkar: { ...ADHKAR_DEFAULTS, morning: true, evening: true }, extra: on({ friday: true, fastBid: true, fastMonThu: true, nameDay: true }), now: new Date(Date.UTC(2027, m, 8, 9)) }),
+    )
+  it('every text past its one line is given again as the text it opens to, in every language; a short one, and the iPhone’s, are as they were', async () => {
+    const { ONE_LINE } = await import('../../web/src/native/android/notify-android')
+    let long = 0
+    for (const lang of BUILT) {
+      for (const a of year(lang)) {
+        const n = toNotification(a, false, 'android') as { body: string; largeBody?: string }
+        const cut = a.body.length > ONE_LINE || a.body.includes('\n')
+        expect(n.largeBody, `${lang} ${a.kind}`).toBe(cut ? a.body : undefined)
+        expect(n.body).toBe(a.body)
+        if (cut) long++
+        expect('largeBody' in toNotification(a, false, 'ios'), `${lang} ${a.kind}`).toBe(false)
+      }
+    }
+    // the fasting days' own texts, of several lines, are among them
+    expect(long).toBeGreaterThan(BUILT.length * 100)
+    const ar = year('ar').filter((a) => a.kind === 'fastMonThu' || a.kind === 'fastBid')
+    expect(ar.some((a) => a.body.split('\n').length > 2)).toBe(REMINDER_VIRTUE)
+  })
+  it('the plugin opens a notification to its largeBody (BigTextStyle) and to nothing without it', () => {
+    const kt = (f: string) => fs.readFileSync(path.join(ROOT, `web/node_modules/@capacitor/local-notifications/android/src/main/kotlin/com/capacitorjs/plugins/localnotifications/${f}`), 'utf8')
+    expect(kt('LocalNotification.kt')).toContain('n.largeBody = jsonObject.getString("largeBody")')
+    expect(kt('LocalNotificationManager.kt')).toMatch(/if \(localNotification\.largeBody != null\) \{\s*mBuilder\.setStyle\(\s*NotificationCompat\.BigTextStyle\(\)\s*\.bigText\(localNotification\.largeBody\)/)
   })
 })

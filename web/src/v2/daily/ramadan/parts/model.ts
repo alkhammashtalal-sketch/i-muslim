@@ -11,7 +11,7 @@ import { reminderOf, ymdOf } from '../../../../daily/goal-reminders'
 import { dayTimes, ymdIn, type LatLng, type PrayerOptions, type Ymd } from '../../../../daily/prayer'
 import { occasionOnDay, type OccasionConfig } from '../../../../occasions/engine'
 import type { SuhoorSlot } from '../../../../native/suhoor'
-import { KHATMA_COUNTS, khatmaCounts, khatmaGoalId, khatmaPlan, startKhatma, todayPortion, withKhatmaGoal, type KhatmaPlan, type RamadanSpan } from '../../../ramadan/khatma'
+import { KHATMA_COUNTS, goOnPlan, khatmaCounts, khatmaGoalId, khatmaPlan, startKhatma, todayPortion, withKhatmaGoal, type KhatmaPlan, type RamadanSpan } from '../../../ramadan/khatma'
 import { pageOf, portions } from '../../../reading/meta'
 import type { Ward } from '../../../reading/store'
 import { KHATMA_MIN_DAYS } from '../../../wird/model'
@@ -88,7 +88,8 @@ export function khatmaCard(span: RamadanSpan | null, goals: readonly Goal[], war
   return {
     kind: p ? 'running' : 'finished',
     count: Math.max(1, Math.floor(days / ward.days)),
-    every: ward.days,
+    // a khatma gone on with from its place (goOnPlan) is cut for the whole Mushaf and ends in the month's days left
+    every: Math.min(ward.days, days),
     pages: Math.ceil(604 / ward.days),
     portion: p && { from: p.from, first: p.page, last: pageOf(...p.to) },
     done: Math.min(ward.done, portions(ward.days).length),
@@ -116,9 +117,12 @@ export const sheetCounts = (state: KhatmaCard, left: number): number[] => {
 }
 /** An edit that changes neither the count nor the place: the plan stands as it is. */
 export const planStands = (state: KhatmaCard, c: KhatmaChoice) => state.kind !== 'none' && !c.fresh && c.count === state.count
+/** «أكمل من حيث وقفت» with one khatma: the rest of the Mushaf over the days left (khatma.ts goOnPlan). */
+const goesOn = (ward: Ward, span: RamadanSpan, c: KhatmaChoice) => !c.fresh && wardRunning(ward) && planFor(span, c.count).count === 1
 /** The days of one khatma and its pages a day, as the sheet's choice would have them. */
-export function planShown(state: KhatmaCard, span: RamadanSpan, c: KhatmaChoice): { every: number; pages: number } {
+export function planShown(state: KhatmaCard, span: RamadanSpan, c: KhatmaChoice, ward?: Ward): { every: number; pages: number } {
   if (state.kind !== 'none' && planStands(state, c)) return { every: state.every, pages: state.pages }
+  if (ward && goesOn(ward, span, c)) return { every: Math.max(KHATMA_MIN_DAYS, span.left), pages: goOnPlan(ward, span.left).pagesPerDay }
   const p = planFor(span, c.count)
   return { every: p.every, pages: p.pagesPerDay }
 }
@@ -130,7 +134,7 @@ export function khatmaSaved(i: { ward: Ward; goals: readonly Goal[]; span: Ramad
   const had = i.goals.find((g) => g.id === khatmaGoalId(i.span.year))
   const next = withKhatmaGoal(i.goals, i.span, i.title, i.today, i.at, i.now, stands && had ? begunOn(had, i.span) : undefined)
   return {
-    ward: stands ? null : startKhatma(i.ward, planFor(i.span, i.choice.count), wardRunning(i.ward) ? i.choice.fresh : true),
+    ward: stands ? null : startKhatma(i.ward, goesOn(i.ward, i.span, i.choice) ? goOnPlan(i.ward, i.span.left) : planFor(i.span, i.choice.count), wardRunning(i.ward) ? i.choice.fresh : true),
     goals: i.rings ? next : quietKhatmaGoal(next, i.span.year),
   }
 }

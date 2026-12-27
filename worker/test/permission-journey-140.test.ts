@@ -232,3 +232,29 @@ describe('the journey\'s words in every language', () => {
     expect(JOURNEY_TEXT.ar.cardOpen).toBe('فعّل من الإعدادات')
   })
 })
+
+describe('Android without «Alarms & reminders»: the card says how late the adhan may come (the review of 27 Dec, finding 10)', () => {
+  // The system may hold an inexact alarm back «within one hour of the supplied trigger time» (developer.android.com
+  // «Schedule alarms»; SuhoorRules.java HELD_MAX_MS): «some minutes» promised less than what may happen.
+  const MINUTES: Record<string, RegExp> = {
+    ar: /دقائق/, en: /minute/, ur: /منٹ/, id: /menit/, ms: /minit/, tr: /dakika/, fr: /minute/, es: /minuto/, bn: /মিনিট/, hi: /मिनट/,
+    am: /ደቂቃ/, az: /dəqiqə/, bs: /minut/, ckb: /خولەک/, de: /Minute/, fa: /دقیقه/, fil: /minuto/, ha: /mintuna/, it: /minut/, ja: /数分/, ml: /മിനിറ്റ്/,
+    ps: /دقیقې/, pt: /minuto/, ru: /минут/, so: /daqiiqo/, sw: /dakika/, ta: /நிமிட/, th: /นาที/, uz: /дақиқа/, vi: /phút/, yo: /ìṣẹ́jú/, zh: /分钟/,
+  }
+  it('up to an hour, in every language of the interface; no language left with «some minutes»', async () => {
+    const { JOURNEY_TEXT } = await import('../../web/src/native/journey-strings')
+    const { LANG_REGISTRY } = await import('../../shared/langs')
+    const built = LANG_REGISTRY.filter((l) => l.status === 'built').map((l) => l.code as string)
+    expect(built).toHaveLength(32)
+    const alias: Record<string, string> = { ku: 'ckb', tl: 'fil' }
+    const texts = built.map((l) => JOURNEY_TEXT[l].cardExact)
+    expect(new Set(texts).size).toBe(32)
+    for (const l of built) {
+      const minutes = MINUTES[alias[l] ?? l]
+      expect(minutes, l).toBeTruthy()
+      expect(JOURNEY_TEXT[l].cardExact, l).not.toMatch(minutes)
+    }
+    expect(JOURNEY_TEXT.ar.cardExact).toBe('المنبّهات والتذكيرات غير مسموحة، فقد يتأخر الأذان حتى ساعة.')
+    expect(JOURNEY_TEXT.en.cardExact).toBe('Alarms & reminders is not allowed, so the adhan may come up to an hour late.')
+  })
+})

@@ -131,6 +131,10 @@
 .rci-dl .dl-card > button {
   order: 5;
 }
+/* the two side by side of one height and on one line, whichever of the two words is the longer */
+.rci-dl .dl-card > button {
+  align-self: stretch;
+}
 .rci-dl .dl-actions {
   gap: 10px;
   margin-top: 8px;

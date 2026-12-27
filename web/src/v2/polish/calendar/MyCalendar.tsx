@@ -17,6 +17,8 @@ import { dayTimes } from '../../../daily/prayer'
 import { dayKey, nextOccurrence, toggleDay, ymdOfDate, type EventBasis, type EventRemind, type EventRepeat, type MyEvent, type MyEvents, type MyFasts } from '../../../native/my-calendar'
 import { MY_CALENDAR_TEXT } from '../../../native/my-calendar-strings'
 import type { DayWord, Eids } from '../../../occasions/eid-rule'
+import { adjustOwed, madeUp, qadaLeft } from '../../wird/model'
+import { qadaStore, todayStore } from '../../wird/stores'
 import { statusOf } from '../../daily/fasting-line'
 import type { FastDay } from '../../daily/fasting-model'
 import { gregorianText, hijriWritten, num, timeOf } from '../../daily/format'
@@ -85,6 +87,20 @@ export function DayExtras({
   const t = MY_CALENDAR_TEXT[lang]
   const times = suhoorIftar(date, lang, inRamadan)
   const key = dayKey(ymdOfDate(date))
+  // «قضاء رمضان» has one count, «أهدافي»'s (wird/stores.ts): a day marked here is one made up there, and today marked
+  // there («صمت قضاءً اليوم») reads as marked here
+  const qada = qadaStore.use()
+  const day = todayStore.use()
+  const isToday = key === dayKey(ymdOfDate(today))
+  const made = isToday ? day.made === key : fasts.made.includes(key)
+  const flipMade = () => {
+    onFasts({ ...fasts, made: made ? fasts.made.filter((x) => x !== key) : [...new Set([...fasts.made, key])].sort() })
+    qadaStore.set(madeUp(qada, made))
+    if (isToday) {
+      const { made: _, ...rest } = day
+      todayStore.set(made ? rest : { ...day, made: key })
+    }
+  }
   const sw = (id: string, label: string, on: boolean, flip: () => void) => (
     <div className="row cp-switch-row">
       <span className="row-label" id={id}>
@@ -111,7 +127,7 @@ export function DayExtras({
       )}
       {canIntend(date, today, fast, inRamadan, word) && sw('cp-intend', t.intend, intended, () => onIntend(!intended))}
       {canMarkFasted(date, today, fast) && sw('cp-fasted', t.fasted, fasts.fasted.includes(key), () => onFasts({ ...fasts, fasted: toggleDay(fasts.fasted, key) }))}
-      {canMarkFasted(date, today, fast) && (fasts.owed > 0 || fasts.made.includes(key)) && sw('cp-made', t.madeUp, fasts.made.includes(key), () => onFasts({ ...fasts, made: toggleDay(fasts.made, key) }))}
+      {canMarkFasted(date, today, fast) && (qadaLeft(qada) > 0 || made) && sw('cp-made', t.madeUp, made, flipMade)}
       {dayEvents.map((e) => (
         <button type="button" key={e.id} className="cp-tile cp-mine-event" data-testid={`cp-my-${e.id}`} onClick={() => onEditEvent(e)}>
           <span className="cp-diamond" aria-hidden="true" />
@@ -258,12 +274,14 @@ export function MyEventsSheet({ events, today, offset, onNew, onEdit, onClose }:
   )
 }
 
-/** «صيامي»: the days fasted this month, and «قضاء رمضان». */
-export function FastsSheet({ fasts, monthKeys, today, onFasts, onClose }: { fasts: MyFasts; monthKeys: string[]; today: Date; onFasts: (f: MyFasts) => void; onClose: () => void }) {
+/** «صيامي»: the days fasted this month, and «قضاء رمضان», its count «أهدافي»'s own (wird/stores.ts qadaStore): two counts
+ *  of the same fasts said 6 there and 0 here (review, 27 December). */
+export function FastsSheet({ fasts, monthKeys, today, onClose }: { fasts: MyFasts; monthKeys: string[]; today: Date; onClose: () => void }) {
   const { lang } = useI18n()
   const t = MY_CALENDAR_TEXT[lang]
   const titleId = useId()
   const count = monthKeys.filter((k) => fasts.fasted.includes(k) || fasts.made.includes(k)).length
+  const qada = qadaStore.use()
   return (
     <CpSheet labelledBy={titleId} testId="cp-fasts-sheet" onClose={onClose} head={<CpSheetHead id={titleId} medal={<MoonDisc date={today} r={15} />} title={t.tileFasts} sub={t.monthCount.replace('{n}', num(count, lang))} onClose={onClose} closeId="cp-fasts-close" />}>
       <div className="cp-form">
@@ -271,18 +289,18 @@ export function FastsSheet({ fasts, monthKeys, today, onFasts, onClose }: { fast
           <h3 className="cp-qada-title">{t.qadaTitle}</h3>
           <div className="cp-qada-row">
             <span className="cp-field-k">{t.qadaOwed}</span>
-            <button type="button" className="cp-nav cp-step" aria-label={t.less} data-testid="cp-qada-less" disabled={fasts.owed <= 0} onClick={() => onFasts({ ...fasts, owed: Math.max(0, fasts.owed - 1) })}>
+            <button type="button" className="cp-nav cp-step" aria-label={t.less} data-testid="cp-qada-less" disabled={qadaLeft(qada) === 0} onClick={() => qadaStore.set(adjustOwed(qada, -1))}>
               −
             </button>
             <span className="cp-qada-n" data-testid="cp-qada-owed">
-              {num(fasts.owed, lang)}
+              {num(qada.owed, lang)}
             </span>
-            <button type="button" className="cp-nav cp-step" aria-label={t.more} data-testid="cp-qada-more" disabled={fasts.owed >= 60} onClick={() => onFasts({ ...fasts, owed: Math.min(60, fasts.owed + 1) })}>
+            <button type="button" className="cp-nav cp-step" aria-label={t.more} data-testid="cp-qada-more" disabled={qada.owed >= 9999} onClick={() => qadaStore.set({ ...adjustOwed(qada, 1), shown: true })}>
               +
             </button>
           </div>
           <p className="cp-qada-made" data-testid="cp-qada-made">
-            {t.qadaMade}: {num(fasts.made.length, lang)} / {num(fasts.owed, lang)}
+            {t.qadaMade}: {num(qada.made, lang)} / {num(qada.owed, lang)}
           </p>
           <p className="cp-note">{t.qadaHint}</p>
         </section>

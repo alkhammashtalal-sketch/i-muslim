@@ -111,9 +111,9 @@ describe('the night after Sha’ban’s twenty-ninth, nobody having said: Ramada
     said = [[ALWAYS, file()]]
     const p = await phone('riyadh')
     expect(await open(p, '2027-02-05T21:30:00+03:00')).toMatchObject({ card: expect.stringMatching(/^رمضان ١٤٤٨ يبقى على رمضان ٣ أيام /), line: 'ramadan 3', unsaid: false })
-    // by day the card still counts; the line under the date, which knows no Maghrib, waits from the morning, as on Ramadan's own
-    expect(await open(p, '2027-02-06T16:00:00+03:00')).toMatchObject({ card: expect.stringMatching(/^رمضان ١٤٤٨ يبقى على رمضان يومان /), line: null, unsaid: true, widget: null })
-    for (const t of ['2027-02-06T18:50:00+03:00', '2027-02-06T21:30:00+03:00']) expect(await open(p, t), t).toEqual({ ...waiting(p, '١٤٤٨'), widget: null })
+    // the card waits from the morning with the line under the date (27 December 2026: it said «يومان» all that day of a month
+    // that may begin the next)
+    for (const t of ['2027-02-06T09:00:00+03:00', '2027-02-06T16:00:00+03:00', '2027-02-06T18:50:00+03:00', '2027-02-06T21:30:00+03:00']) expect(await open(p, t), t).toEqual({ ...waiting(p, '١٤٤٨'), widget: null })
     expect(await open(p, '2027-02-07T02:00:00+03:00')).toMatchObject(waiting(p, '١٤٤٨'))
     // and from its Fajr the day is Sha'ban's thirtieth
     expect(await open(p, '2027-02-07T09:00:00+03:00')).toMatchObject({ look: false, card: expect.stringMatching(/^رمضان ١٤٤٨ يبقى على رمضان يوم واحد /), line: 'ramadan 1', unsaid: false })

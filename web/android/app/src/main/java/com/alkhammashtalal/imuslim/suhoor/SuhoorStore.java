@@ -9,10 +9,13 @@ import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
 import android.media.AudioAttributes;
+import android.media.RingtoneManager;
 import android.net.Uri;
 import android.os.Build;
 import java.util.ArrayList;
+import java.util.HashSet;
 import java.util.List;
+import java.util.Set;
 import org.json.JSONArray;
 import org.json.JSONObject;
 
@@ -103,7 +106,7 @@ public final class SuhoorStore {
     static void keepGlobal(Context ctx, int g, long at) {
         if (g == SuhoorRules.NO_GLOBAL) return;
         SharedPreferences sp = prefs(ctx);
-        if (!SuhoorRules.fresher(at, sp.getLong("globalAt", -1))) return;
+        if (!SuhoorRules.fresher(at, sp.getLong("globalAt", -1), System.currentTimeMillis())) return;
         SharedPreferences.Editor e = sp.edit().putInt("global", Math.max(-2, Math.min(2, g)));
         if (at >= 0) e.putLong("globalAt", at);
         e.apply();
@@ -125,7 +128,7 @@ public final class SuhoorStore {
     static void keepRamadanOn(Context ctx, int on, long at) {
         if (on < 0) return;
         SharedPreferences sp = prefs(ctx);
-        if (!SuhoorRules.fresher(at, sp.getLong("ramadanOnAt", -1))) return;
+        if (!SuhoorRules.fresher(at, sp.getLong("ramadanOnAt", -1), System.currentTimeMillis())) return;
         SharedPreferences.Editor e = sp.edit().putBoolean("ramadanOn", on == 1);
         if (at >= 0) e.putLong("ramadanOnAt", at);
         e.apply();
@@ -142,7 +145,7 @@ public final class SuhoorStore {
     static void keepEids(Context ctx, SuhoorRules.Eids e, long at) {
         if (e == null || at < 0) return;
         SharedPreferences sp = prefs(ctx);
-        if (!SuhoorRules.fresher(at, sp.getLong("eidsAt", -1))) return;
+        if (!SuhoorRules.fresher(at, sp.getLong("eidsAt", -1), System.currentTimeMillis())) return;
         sp.edit().putString("eidFitr", e.fitr).putString("eidAdha", e.adha).putLong("eidsAt", at).apply();
     }
 
@@ -229,26 +232,35 @@ public final class SuhoorStore {
         else am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, at, p);
     }
 
-    /** Keep `saved` (null: what is kept), cancel what was set, set the next days. Returns how many are set. */
+    /** Keep `saved` (null: what is kept), cancel what was set but one due within the minute, set the next days. Returns how
+     *  many are set. */
     static synchronized int arm(Context ctx, JSONObject saved) {
         AlarmManager am = ctx.getSystemService(AlarmManager.class);
         if (am == null) return 0;
         SharedPreferences sp = prefs(ctx);
         JSONObject s = saved != null ? saved : saved(ctx);
-        try {
-            JSONArray old = new JSONArray(sp.getString("set", "[]"));
-            for (int i = 0; i < old.length(); i++) {
-                PendingIntent p = alarmIntent(ctx, old.optInt(i), null, false, PendingIntent.FLAG_NO_CREATE);
-                if (p != null) am.cancel(p);
-            }
-        } catch (Exception ignored) {}
-        JSONArray set = new JSONArray();
-        int n = 0;
         if (saved != null) keepGlobal(ctx, saved.has("global") ? saved.optInt("global") : SuhoorRules.NO_GLOBAL, saved.optLong("globalAt", -1));
         if (saved != null && saved.has("ramadanOn")) keepRamadanOn(ctx, saved.optBoolean("ramadanOn", true) ? 1 : 0, saved.optLong("globalAt", -1));
         JSONObject said = saved == null ? null : saved.optJSONObject("eids");
         if (said != null) keepEids(ctx, new SuhoorRules.Eids(said.isNull("fitr") ? null : said.optString("fitr"), said.isNull("adha") ? null : said.optString("adha")), saved.optLong("globalAt", -1));
         long now = System.currentTimeMillis();
+        // one due within the minute, and still wanted by what was just read, stays as it was set (SuhoorRules.due)
+        Set<Integer> due = new HashSet<>();
+        for (SuhoorRules.Slot slot : SuhoorRules.due(s.optBoolean("on"), slots(s), now, global(ctx, s), ramadanOn(ctx, s), eids(ctx))) due.add(SuhoorRules.code(slot.day, false));
+        JSONArray set = new JSONArray();
+        try {
+            JSONArray old = new JSONArray(sp.getString("set", "[]"));
+            for (int i = 0; i < old.length(); i++) {
+                int code = old.optInt(i);
+                if (due.contains(code)) {
+                    set.put(code);
+                    continue;
+                }
+                PendingIntent p = alarmIntent(ctx, code, null, false, PendingIntent.FLAG_NO_CREATE);
+                if (p != null) am.cancel(p);
+            }
+        } catch (Exception ignored) {}
+        int n = 0;
         long first = -1;
         for (SuhoorRules.Slot slot : SuhoorRules.wanted(s.optBoolean("on"), slots(s), now, SuhoorRules.DAYS, global(ctx, s), ramadanOn(ctx, s), eids(ctx))) {
             int code = SuhoorRules.code(slot.day, false);
@@ -266,10 +278,10 @@ public final class SuhoorStore {
         PendingIntent was = nearIntent(ctx, 0, PendingIntent.FLAG_NO_CREATE);
         if (was != null) am.cancel(was);
         long near = first > 0 && !exact(ctx) && mayWake(ctx) ? SuhoorRules.nearAt(now, first) : -1;
-        // the server's offset read again six hours before the next candidate day (an inexact alarm: no permission)
+        // the server's offset read again before the next candidate day (SuhoorRules.READ_BEFORE_MS; an inexact alarm: no permission)
         PendingIntent old = refreshIntent(ctx, PendingIntent.FLAG_NO_CREATE);
         if (old != null) am.cancel(old);
-        long refresh = SuhoorRules.refreshAt(s.optBoolean("on"), slots(s), now);
+        long refresh = SuhoorRules.refreshAt(s.optBoolean("on"), slots(s), now, exact(ctx));
         try {
             if (near > 0) am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, near, nearIntent(ctx, first, PendingIntent.FLAG_UPDATE_CURRENT));
             if (refresh > 0) am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, refresh, refreshIntent(ctx, PendingIntent.FLAG_UPDATE_CURRENT));
@@ -311,9 +323,16 @@ public final class SuhoorStore {
         if (p != null) am.cancel(p);
     }
 
-    /** The calm tone the app carries, or null for the phone's alarm sound. */
+    /** The calm tone where the person chose it, or null for the phone's alarm sound; and the calm tone too where the phone
+     *  has no alarm sound («None» in its settings): the suhoor is never silent. */
     static Uri sound(Context ctx) {
-        if (!"gentle".equals(saved(ctx).optString("sound"))) return null;
+        Uri phone = RingtoneManager.getActualDefaultRingtoneUri(ctx, RingtoneManager.TYPE_ALARM);
+        boolean none = phone == null || phone.toString().isEmpty();
+        return none || "gentle".equals(saved(ctx).optString("sound")) ? calm(ctx) : null;
+    }
+
+    /** The calm tone the app carries. */
+    static Uri calm(Context ctx) {
         int res = ctx.getResources().getIdentifier("muslim_calm", "raw", ctx.getPackageName());
         return res == 0 ? null : Uri.parse("android.resource://" + ctx.getPackageName() + "/" + res);
     }

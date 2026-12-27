@@ -23,6 +23,7 @@ import { useContext, useLayoutEffect, useMemo, useRef, useState, type AnimationE
 import { langMeta, useI18n } from '../../../i18n'
 import { hijriParts } from '../../../daily/hijri'
 import { civilOf, dayWord } from '../../../occasions/eid-rule'
+import { cardHijri } from '../../home/occasions'
 import type { CalendarView } from '../../daily/Calendar'
 import { eventsOfDate, sameDay, type CalDay } from '../../daily/calendar-model'
 import { AddDaySheet } from '../../daily/DeviceCalendarSheets'
@@ -179,7 +180,7 @@ export default function CalendarPremium({ v }: { v: CalendarView }) {
     const days = on ? [...new Set([...intended, key])].sort() : intended.filter((x) => x !== key)
     setIntended(days)
     const next = { ...loadSuhoorPrefs(), days }
-    if (native) void import('../../../native/device').then((d) => d.applySuhoor(next, lang)).catch(() => saveSuhoorPrefs(next))
+    if (native) void import('../../../native/device').then((d) => d.applySuhoor(next, lang)).then((r) => r === 'no_place' && saveSuhoorPrefs(next)).catch(() => saveSuhoorPrefs(next))
     else saveSuhoorPrefs(next)
   }
   const monthKeys = useMemo(() => month.map((d) => keyOf(d.date)), [month])
@@ -206,7 +207,8 @@ export default function CalendarPremium({ v }: { v: CalendarView }) {
   const tomorrow = local(today, 1)
   const tomorrowFast = useMemo(() => fastDayLocal(tomorrow, offset, eids, today), [tomorrow.getTime(), offset, eids])
   const tLine = tomorrowLine(tomorrowFast, tomorrow.getDay(), lang)
-  const next = useMemo(() => upcoming(today, offset, eids), [today.getTime(), offset, eids])
+  const { unsaid } = useMemo(() => cardHijri(lang, new Date(), offset, eids), [lang, today.getTime(), offset, eids])
+  const next = useMemo(() => upcoming(today, offset, eids, unsaid), [today.getTime(), offset, eids, unsaid])
   const sep = lang === 'ar' || lang === 'ur' ? '، ' : ', '
 
   const page = (
@@ -445,7 +447,7 @@ export default function CalendarPremium({ v }: { v: CalendarView }) {
           onClose={() => setEditing(null)}
         />
       )}
-      {fastsOpen && <FastsSheet fasts={myFasts} monthKeys={monthKeys} today={today} onFasts={saveFasts} onClose={() => setFastsOpen(false)} />}
+      {fastsOpen && <FastsSheet fasts={myFasts} monthKeys={monthKeys} today={today} onClose={() => setFastsOpen(false)} />}
       {remind && <FastRemindSheet date={today} ex={ex} setEx={setEx} onClose={() => setRemind(false)} />}
       {v.sheets}
     </PremiumPage>

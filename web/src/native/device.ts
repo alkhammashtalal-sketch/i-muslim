@@ -18,15 +18,16 @@ import { loadAdhkarReminders, loadExtraReminders, loadOccasions, loadPreAlert, l
 import type { StoryPrefs } from './story-notif'
 import type { WirdReminder } from './wird-reminder'
 import type { OccasionPrefs } from './occasions'
-import { loadSoundPrefs, loadTimeSensitive, saveSoundPrefs, saveTimeSensitive, type SoundChoice } from './alert-sounds'
-import { prepareSounds, timeSensitiveSetting } from './alert-sounds-device'
+import { loadSoundPrefs, loadTimeSensitive, saveSoundPrefs, saveTimeSensitive, type Ready, type SoundChoice } from './alert-sounds'
+import { deviceReady, prepareSounds, timeSensitiveSetting } from './alert-sounds-device'
 import type { AdhkarReminders, AdhkarTexts } from './bells'
 import { alertQueue, applyLocal, reschedule, soundOf, type AlertPrefs, type ApplyResult } from './notify'
 import type { ExtraReminders } from './reminders'
 import type { PreAlert } from './pre-prayer'
 import { platform } from './platform'
 import { WIDGET_STRINGS } from './widget-strings'
-import { syncWidgets } from './widget-data'
+import { syncTimes, syncWidgets } from './widget-data'
+import { inAMoment } from './moment'
 import { fullPrayers, loadAdhanPrefs, saveAdhanPrefs, type AdhanPrefs } from './adhan-prefs'
 import { adhanCaps } from './adhan-device'
 import type { Caps } from './adhan-sound'
@@ -55,11 +56,19 @@ const ctxOf = async (place: Place | null, lang: string, choice = loadSoundPrefs(
   // iPhone: the prayer notifications' buttons in the interface language, before the plan that names their category
   // (add-on 0072-add278 §1; prayer-actions.ts). Never on Android (CLAUDE.md §14).
   if (platform() === 'ios') await import('./prayer-actions').then((m) => m.configurePrayerActions(lang)).catch(() => undefined)
-  const ready = await prepareSounds(choice, lang).catch(() => ({}))
+  // iPhone: what comes over the network is waited for a moment only, then the plan goes by what the phone holds, and the
+  // late news plans again (moment.ts; the review of 27 Dec: a first open with a weak network had no alert for a minute),
+  // in the language asked for last: the person may have changed it on the welcome while the news was on its way.
+  const moment = platform() === 'ios' ? inAMoment(() => void rescheduleAlerts(asked)) : null
+  const sounds = prepareSounds(choice, lang).catch(() => ({}) as Ready)
+  const announced = loadServerHijri().catch(() => lastServerHijri())
+  const held = () => deviceReady().then((r) => r.ready, () => ({}) as Ready)
+  // (a file that did not come leaves the plan as it is: only one that came, or another edition, is news)
+  const ready = moment ? await moment(sounds, held, (late, had) => Object.entries(late).some(([k, v]) => had[k] !== v)) : await sounds
   // The calendar's and the date card's Hijri offset (as the widgets take it, widget-data.ts), for al-ayyam al-bid.
   const userOffset = loadHijriOffset()
   // One read of the server's file: the offset, when it was read, and the occasions' kill switches (occasions-148).
-  const server = await loadServerHijri().catch(() => lastServerHijri())
+  const server = moment ? await moment(announced, lastServerHijri, (late, had) => JSON.stringify(late) !== JSON.stringify(had)) : await announced
   const globalOffset = server.offset
   const hijriOffset = totalOffset(userOffset, globalOffset)
   // the two Eids announced to the person (occasions/eid-rule.ts): no alert speaks of one but by it
@@ -125,7 +134,7 @@ const alarmsAfter = (ctx: Ctx, bell = false) => async (plan: PlannedAlert[]) => 
     const items = withGuards(plan, adhanItems(plan, a.prefs, a.caps, ctx.sound.ready, ctx.lang, ctx.sound.choice), (x) => soundOf(x, 'android', planB, ctx.timeSensitive, ctx.lang).channelId)
     await scheduleAdhan(items, ctx.lang, a.prefs.volume)
   } else if (ctx.platform === 'ios') {
-    const { configureAdhanAlarm, configureAlarmItems } = await import('./adhan-alarm-ios')
+    const { adhanAlarmReady, configureAdhanAlarm, configureAlarmItems } = await import('./adhan-alarm-ios')
     const { ADHAN_TEXT } = await import('./adhan-strings')
     const stop = (ADHAN_TEXT[ctx.lang] ?? ADHAN_TEXT.ar).stop
     const bells = new Set(plan.map((x) => x.kind))
@@ -136,12 +145,13 @@ const alarmsAfter = (ctx: Ctx, bell = false) => async (plan: PlannedAlert[]) => 
       // «منبّه الفجر» on: Fajr is its own (no second alarm at Fajr, also before the native side renews).
       const fajrAlarm = (await import('./fajr-alarm')).loadAlarmPrefs().on
       // The alarms take their times from the widgets' file: written first, so they are this plan's times (a new place
-      // or day), and the native side's «no adhan twice» matches each notification to its alarm. Twice: a write already
-      // running when the plan changed is followed by one that started after it. A bell moves no time: its tap goes by the
-      // file the open, or the change before it in the queue, has written, so the alarm goes or comes with no wait for it.
+      // or day), and the native side's «no adhan twice» matches each notification to its alarm. The times are waited for,
+      // the file's texts a moment only (widget-data.ts syncTimes). A bell moves no time: its tap goes by the file the open,
+      // or the change before it in the queue, has written, so the alarm goes or comes with no wait for it. Where nothing
+      // rings from the file (no alert planned, before iOS 26, alarms not allowed) it is written beside the plan.
       if (!bell) {
-        await syncWidgets().catch(() => undefined)
-        await syncWidgets().catch(() => undefined)
+        if (bells.size && (await adhanAlarmReady())) await syncTimes()
+        else void syncWidgets().catch(() => undefined)
       }
       await configureAlarmItems(alwaysAlarmItems(a.prefs, ctx.sound.choice, bells, fajrAlarm), stop, false)
       return
@@ -197,7 +207,11 @@ export function applyExtraReminders(next: ExtraReminders, lang: string): Promise
 export function applyMyEvents(next: MyEvents, lang: string): Promise<ApplyResult> {
   return queue.tap(async () => {
     const p = prefsOf(loadPushPrefs(), loadAdhkarReminders())
-    return tapLocal({ ...p, calendar: { events: next, intended: p.calendar?.intended ?? loadSuhoorPrefs().days } }, await ctxOf(savedPlace(), lang), (x) => saveMyEvents(x.calendar?.events ?? next), lang)
+    const r = await tapLocal({ ...p, calendar: { events: next, intended: p.calendar?.intended ?? loadSuhoorPrefs().days } }, await ctxOf(savedPlace(), lang), (x) => saveMyEvents(x.calendar?.events ?? next), lang)
+    // the occasion is the person's own: with the notifications refused or no place chosen its reminder does not come, and
+    // the occasion is kept (or gone) all the same (review, 27 December: it was lost at the next opening)
+    if (r !== 'ok') saveMyEvents(next)
+    return r
   })
 }
 
@@ -240,9 +254,13 @@ export async function applyTimeSensitive(on: boolean, lang: string) {
   await rescheduleAlerts(lang)
 }
 
+/** The language the last plan was asked in. */
+let asked = 'ar'
+
 /** Plan the alerts again from the saved choice, place and settings (launch, return to the foreground, a change),
  *  read when its turn in the queue comes. Calls that arrive while one is waiting are folded into it. */
 export function rescheduleAlerts(lang: string): Promise<number> {
+  asked = lang
   return queue.reschedule(async () => {
     const ctx = await ctxOf(savedPlace(), lang)
     // The goals' reminders (add-on 0072-add280): their alarms first, then their notifications in the one budget.

@@ -118,6 +118,9 @@ describe('off: the two screens as they were (ramadan-148)', () => {
         .replace(/\}\n\s*\{countSepOf\(lang\)\}\n\s*\{/g, '} · {')
         // the one line that names v2/in-style.tsx («حبر»'s drawing beside this one), which does nothing by being read
         .replace("import { InStyle } from '../in-style'\n", '')
+        // the day read again on a page left open past midnight, in every build (the review of the whole, 27 December 2026)
+        .replace(/import \{ useToday \} from '[./a-z]*use-today'\n/, '')
+        .replace(/= useToday\(\)/g, '= localDay()')
         // a portion of one ayah says its number once, in every build (that council's third round, item 14)
         .replace('  // (a portion of one ayah has its number once)\n', '')
         .replace("${a[1] === b[1] ? '' : `–${n(b[1])}`}`", '–${n(b[1])}`')

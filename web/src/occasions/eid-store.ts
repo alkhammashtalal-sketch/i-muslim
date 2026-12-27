@@ -15,7 +15,7 @@ let now: Eids | null = null
 let key = ''
 // (when the file was read is part of what is known: a month's first days are settled by a read made in them, eid-rule.ts `told`; an
 // app left open for days read its screens by the first of its reads, and its reminders by the last)
-const keyOf = (e: Eids) => JSON.stringify([e.fitr, e.adha, e.kingdom, e.at, e.named, hijriCalendarKey()])
+const keyOf = (e: Eids) => JSON.stringify([e.fitr, e.adha, e.kingdom, e.away, e.at, e.named, hijriCalendarKey()])
 const subs = new Set<() => void>()
 const wordOf = (e: Eids) => JSON.stringify([e.fitr, e.adha, hijriCalendarKey()])
 let word = ''

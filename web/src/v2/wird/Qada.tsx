@@ -3,6 +3,8 @@
 // the day to «قضاء الصيام», and the source as an ayah in the reader (Al-Baqarah 184); the count kept by the user, with
 // one more, one less and «صمت اليوم قضاءً». No fatwa text. The count goes to the user's own iCloud; the reason stays
 // on this device, for that day.
+import { markMade } from '../../native/my-calendar'
+import { useToday } from '../daily/use-today'
 import { useI18n } from '../../i18n'
 import { navigate, quranPath } from '../../quran/route'
 import { fill, num } from '../daily/format'
@@ -12,7 +14,7 @@ import { lastServerHijri } from '../daily/store'
 import { announcedHijri, NO_EID_DAYS, occasionOn, type EidDays } from '../../occasions/engine'
 import { useEids } from '../../occasions/eid-store'
 import { useOccasions } from '../../occasions/occasion-store'
-import { adjustOwed, FAST_REASONS, fastNotToday, localDay, madeUp, qadaLeft, type FastReason } from './model'
+import { adjustOwed, FAST_REASONS, fastNotToday, madeUp, qadaLeft, type FastReason } from './model'
 import { qadaStore, todayStore } from './stores'
 import { WIRD, type WirdStrings } from './strings'
 import './wird.css'
@@ -50,8 +52,8 @@ export function RamadanFastCard() {
   const ts = todayStore.use()
   const q = qadaStore.use()
   const inRamadan = useRamadanToday(h)
+  const today = useToday()
   if (!h || !inRamadan) return null
-  const today = localDay()
   const chosen = ts.fast?.day === today ? ts.fast.reason : null
   const pick = (r: FastReason) => {
     const out = fastNotToday(q, ts, today, r, h.year)
@@ -98,9 +100,9 @@ export function QadaCard({ force = false }: { force?: boolean }) {
   const ts = todayStore.use()
   const h = useHijriToday()
   const inRamadan = useRamadanToday(h)
+  const today = useToday()
   if (!force && !q.owed && !q.shown && !inRamadan) return null
   const left = qadaLeft(q)
-  const today = localDay()
   const madeToday = ts.made === today
   return (
     <section className="dt-card wd-card" aria-labelledby="wd-qada" data-testid="qada">
@@ -134,9 +136,11 @@ export function QadaCard({ force = false }: { force?: boolean }) {
               qadaStore.set(madeUp(q, true))
               const { made: _, ...rest } = ts
               todayStore.set(rest)
+              if (import.meta.env.VITE_POLISH_CALENDAR === 'on') markMade(today, false)
             } else {
               qadaStore.set(madeUp(q))
               todayStore.set({ ...ts, made: today })
+              if (import.meta.env.VITE_POLISH_CALENDAR === 'on') markMade(today, true)
             }
           }}
           data-testid="qada-made"

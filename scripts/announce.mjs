@@ -10,17 +10,18 @@
 //   --env v11        the test server in place of the app's (i-muslim-next)
 //   --confirm <date> the confirmation given beforehand (.github/workflows/announce.yml), in place of the question
 //   --early <word>   and the word a day before the calendar's asks for beside the date (announce/rule.mjs EARLY_WORD)
+//   --checked <word> and the word asked for where the day leaves a month of 28 or 31 days with one announced before (CHECKED_WORD)
 //
 // In order: the date's rule (announce/rule.mjs), the live file, what the app will say in Riyadh, in the first of the countries
 // added and in Karachi (the app's own functions, announce/say.ts), the date typed again (and for a day
-// before the calendar's its word), the writing, and the live file read until it says the same. What is
+// before the calendar's, or one that does not agree with what was announced before it, its word), the writing, and the live file read until it says the same. What is
 // written is one value of the Worker, HIJRI_ANNOUNCED, through the guard scripts/wr.sh: no code and no other file is
 // deployed, and the value is taken back as quickly. The server lays it over its own file (worker/src/app-files.ts).
 import { spawnSync } from 'node:child_process'
 import path from 'node:path'
 import process from 'node:process'
 import readline from 'node:readline/promises'
-import { announcement, check, dateText, EARLY_WORD, earlyText, knownZone, leftOut, namesOf, saysEarly, WHICH, zoneText } from './announce/rule.mjs'
+import { announcement, check, CHECKED_WORD, dateText, EARLY_WORD, earlyText, knownZone, leftOut, namesOf, oddText, saysChecked, saysEarly, WHICH, zoneText } from './announce/rule.mjs'
 
 const ROOT = path.resolve(import.meta.dirname, '..')
 export const SERVERS = { next: 'https://i-muslim-next.alkhammashtalal.workers.dev', v11: 'https://i-muslim-v11.alkhammashtalal.workers.dev' }
@@ -29,13 +30,14 @@ const USAGE = 'node scripts/announce.mjs <ramadan|fitr|adha> <YYYY-MM-DD> [--zon
 
 /** The arguments: the words, and the options with a value or without; null for an option it does not know. */
 export function args(list) {
-  const o = { words: [], env: 'next', show: false, confirm: null, early: null, zones: null }
+  const o = { words: [], env: 'next', show: false, confirm: null, early: null, checked: null, zones: null }
   for (let i = 0; i < list.length; i++) {
     const a = list[i]
     if (a === '--show') o.show = true
     else if (a === '--env') o.env = list[++i] ?? ''
     else if (a === '--confirm') o.confirm = list[++i] ?? ''
     else if (a === '--early') o.early = list[++i] ?? ''
+    else if (a === '--checked') o.checked = list[++i] ?? ''
     else if (a === '--zones') o.zones = (list[++i] ?? '').split(/[,،\s]+/).filter(Boolean)
     else if (a.startsWith('-')) return null
     else o.words.push(a)
@@ -85,8 +87,8 @@ export async function run(list, d) {
   }
   const before = file?.announced
   if (!before || typeof before !== 'object') return stop('الخادم الحي لا يعرف الإعلان بعد: يُنشر خادم 1.4.0 أولًا. لم أكتب شيئًا.')
-  const ramadanOf = (key) => dayOf(before[key])
-  if (!undo) rule = check(which, date, d.now, ramadanOf)
+  const heldOf = (key) => dayOf(before[key])
+  if (!undo) rule = check(which, date, d.now, heldOf)
   if (!rule.ok && !(rule.early && o.show)) return stop(rule.why)
   const { of } = rule
   if (undo && !before[of.key]) return stop(`لا إعلان مكتوب لـ${ar}.`)
@@ -112,9 +114,12 @@ export async function run(list, d) {
   d.print(`  على الخادم الآن: ${held ? dateText(held) + places(others) : 'لا إعلان'}`)
   d.print(`  بعد الكتابة: ${date ? dateText(date) + places(zones) : 'لا إعلان'}`)
   if (date && held && held !== date && others.length) d.print('  البلدان المكتوبة كانت لليوم السابق، فتُزال معه.')
-  if (early && !undo) d.print(`  ${earlyText(of, ramadanOf)}`)
+  if (early && !undo) d.print(`  ${earlyText(of, heldOf)}`)
   // (whoever writes it from the phone gives the word beforehand, and reads it here)
   if (early && !undo && o.show) d.print(`  ولكتابته تُكتب مع التاريخ كلمة تأكيده: ${EARLY_WORD}`)
+  const odd = undo ? [] : oddText(of, date, heldOf)
+  for (const line of odd) d.print(`  ${line}`)
+  if (odd.length && o.show) d.print(`  ولكتابته تُكتب مع التاريخ كلمة المراجعة: ${CHECKED_WORD}`)
   for (const c of o.zones ? leftOut(zones) : []) d.print(`  تنبيه: ${c.name} لها توقيتات أخرى لم تُكتب: ${c.zones.join('، ')}`)
   d.print('')
   try {
@@ -130,6 +135,8 @@ export async function run(list, d) {
   // a day before the calendar's: its word too, unless the server holds that day already (countries added to it)
   if (early && !undo && held !== date && !saysEarly(o.confirm === null ? await d.ask(`اليوم قبل يوم التقويم. إن كان هذا نص الإعلان فاكتب: ${EARLY_WORD}\n`) : o.early))
     return stop(`اليوم قبل يوم التقويم، ولم تُكتب كلمة تأكيده («${EARLY_WORD}»)، فلم أكتب شيئًا.`)
+  if (odd.length && held !== date && !saysChecked(o.confirm === null ? await d.ask(`الأيام لا تستقيم مع ما كُتب قبله (التنبيه أعلاه). إن راجعت نص الإعلان وكان هذا يومه فاكتب: ${CHECKED_WORD}\n`) : o.checked))
+    return stop(`الأيام لا تستقيم مع ما كُتب قبله، ولم تُكتب كلمة المراجعة («${CHECKED_WORD}»)، فلم أكتب شيئًا.`)
   const w = await d.write(o.env, after)
   if (!w.ok) return stop(`لم يُكتب شيء. ما قاله الأمر:\n${w.text}`)
   d.print('\nكُتب. أقرأ الملف الحي…')

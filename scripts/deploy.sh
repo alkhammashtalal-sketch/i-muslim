@@ -6,7 +6,7 @@
 #
 # In order:
 #   1. the checks: the Worker's type-check and its tests;
-#   2. the build of the interface;
+#   2. the build of the interface, with «حديث اليوم» in each language made first from the main folder's data/processed;
 #   3. the deploy from the clean worktree (`wrangler deploy`, which also applies Durable Object migrations);
 #   4. the smoke check (scripts/smoke-next.sh) on the env's own URL;
 #   5. if the smoke check fails: back to the version that was deployed before, recorded before step 3;
@@ -75,7 +75,20 @@ echo "deploy: $ENV_NAME serves $PREV now; commit $SHA from a clean worktree"
 (cd "$WT/worker" && npm ci --silent)
 # 1. The checks, then 2. the build.
 (cd "$WT/worker" && npm run typecheck && nice -n 5 npm test -- --maxWorkers=2)  # the load rules (Talal 29 Nov 23:01): two workers, not one per core
+# «حديث اليوم» in each language (hadith-day/<lang>.json) is made from data/processed, which is outside git and so not in a clean
+# worktree: a deploy without it left the apps the app's own page in the file's place (27 Dec 2026). Taken from the main folder;
+# no data there, or one language missing from the build, and nothing is deployed. (A commit before the check goes as it was.)
+DAY_FILES=""
+if [ -f "$WT/web/scripts/day-files-check.mjs" ]; then
+  DAY_FILES=1
+  DAY_DATA="${DATA_DIR:-$MAIN/data}"
+  for f in hadith.jsonl hadith-day.sql; do
+    [ -s "$DAY_DATA/processed/$f" ] || { echo "❌ deploy: $DAY_DATA/processed/$f is not here, so «حديث اليوم» would have no languages; not deployed (DATA_DIR=<the main folder>/data)" >&2; exit 1; }
+  done
+  (cd "$WT" && DATA_DIR="$DAY_DATA" node scripts/ingest/hadith-day-bundle.mjs)
+fi
 (cd "$WT/web" && npm run build)
+[ -z "$DAY_FILES" ] || node "$WT/web/scripts/day-files-check.mjs" "$WT/web/dist"
 
 # A commit older than env v11 has no v11 section: it takes HEAD's file for the deploy alone (as scripts/deploy-v11.sh).
 if [ "$ENV_NAME" = "v11" ] && ! grep -q '"v11"' "$WT/worker/wrangler.jsonc"; then
@@ -91,7 +104,7 @@ VID="$(grep -oE 'Current Version ID: [0-9a-f-]{36}' "$OUT" | awk '{print $4}' ||
 # 4. The smoke check on the env itself.
 ok=0
 if [ "${DEPLOY_TEST_FAIL_SMOKE:-}" != "1" ]; then
-  for i in 1 2 3 4 5 6; do bash "$ROOT/scripts/smoke-next.sh" "$URL" && { ok=1; break; }; sleep 5; done
+  for i in 1 2 3 4 5 6; do DAY_FILES="$DAY_FILES" bash "$ROOT/scripts/smoke-next.sh" "$URL" && { ok=1; break; }; sleep 5; done
 else
   echo "deploy: DEPLOY_TEST_FAIL_SMOKE=1: the smoke check is made to fail, to test the way back"
 fi

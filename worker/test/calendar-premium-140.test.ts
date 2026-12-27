@@ -941,13 +941,16 @@ describe('the four arbiters in one plan (merge with ramadan-148, then the chain 
   ]
   const DAY = 86_400_000
   type Sent = { id: number; at: number; kind: string; json: string }
-  function fakeSystem(ios: boolean) {
+  // `far`: on Android the five prayers go on past the plan's 64, to thirty days (android/far-prayers.ts, the review of 27 Dec):
+  // taken apart here, so the plan's own 64 are held to every rule below as before
+  function fakeSystem(ios: boolean, far: ReadonlySet<number>) {
     const sent: Sent[] = []
+    const past: Sent[] = []
     const take = (ns: { id: number; schedule: { at: Date }; extra: Record<string, unknown> }[]) => {
       for (const n of ns) {
         // (d) one id once
-        if (sent.some((p) => p.id === n.id)) throw new Error(`duplicate id ${n.id}`)
-        sent.push({ id: n.id, at: n.schedule.at.getTime(), kind: String(n.extra.kind), json: JSON.stringify(n) })
+        if (sent.some((p) => p.id === n.id) || past.some((p) => p.id === n.id)) throw new Error(`duplicate id ${n.id}`)
+        ;(far.has(n.id) ? past : sent).push({ id: n.id, at: n.schedule.at.getTime(), kind: String(n.extra.kind), json: JSON.stringify(n) })
       }
       // (c) iOS keeps 64
       if (sent.length > 64) throw new Error(`${sent.length} pending`)
@@ -961,7 +964,7 @@ describe('the four arbiters in one plan (merge with ramadan-148, then the chain 
       checkExactNotificationSetting: async () => ({ exact_alarm: 'granted' }),
       ...(ios ? { apply: async ({ notifications }: { notifications: never[] }) => take(notifications) } : {}),
     }
-    return { sent, api: api as never }
+    return { sent, past, api: api as never }
   }
   it('6 cities × 14 moments × 2 settings × iOS and Android × (no goals, goals, goal alarms), the suhoor as notifications: the adhan, suhoor and goal alerts exactly as with the switches off, but the adhans a week away that give their places to days intended; only the farthest others give way; ≤ 64; every id once and in its range', async () => {
     const B = await import('../../web/src/native/bells')
@@ -973,6 +976,7 @@ describe('the four arbiters in one plan (merge with ramadan-148, then the chain 
     const { goalAlertId } = await import('../../web/src/daily/goal-reminders')
     const { nmAlertId } = await import('../../web/src/starter/new-muslim/premium/nm-reminder')
     const { reschedule } = await import('../../web/src/native/notify')
+    const { farPrayers, RENEW_ID } = await import('../../web/src/native/android/far-prayers')
     let events = C.readEvents(null)
     for (let d = 1; d <= 30; d++) events = C.addEvent(events, { name: `م${d}`, basis: d % 3 ? 'hijri' : 'gregorian', y: d % 3 ? 1448 : 2026, m: 1, d, repeat: 'monthly', remind: (['day', 'dayBefore', 'weekBefore'] as const)[d % 3], time: `${String(7 + (d % 12)).padStart(2, '0')}:15` })
     const ex = { ...EXTRA_DEFAULTS, friday: true, fastBid: true, fastMonThu: true, nameDay: true }
@@ -1012,17 +1016,21 @@ describe('the four arbiters in one plan (merge with ramadan-148, then the chain 
                     }
               // the switches off: the settings' plan, the suhoor and the goals as every build budgets them
               for (const f of FLAGS) vi.stubEnv(f, 'off')
-              const off = fakeSystem(ios)
+              const input = { ...settings, place, method: ctx.method, asr: ctx.asr, lang: ctx.lang, hijriOffset: 0, adhkarTexts: ctx.adhkarTexts, now } as never
+              // and the one notice before the last of them
+              const far = new Set(ios ? [] : [...farPrayers(B.planAlerts(input), input).map((a) => a.id), RENEW_ID])
+              const off = fakeSystem(ios, far)
               await reschedule(off.api, settings as never, { ...ctx, suhoor: sOf([]) } as never, now, undefined, goals() as never)
               // the three on, each with something to plan
               for (const f of FLAGS) vi.stubEnv(f, 'on')
               const mosque = { id: 'm', name: 'مسجد', street: null, lat: place.lat + 0.003, lng: place.lng }
               const prefs = { ...settings, extra: { ...(('extra' in settings && settings.extra) || EXTRA_DEFAULTS), ...seasons }, mosque: { mine: mosque, jumua: mosque, leave: { on: true, min: 10, prayers: ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'] } }, calendar: { events, intended } }
               const nm = [0, 1, 2].map((k) => ({ id: nmAlertId(B.addDays(today, k)), at: now.getTime() + k * DAY + 5 * 3_600_000, kind: 'newmuslim' as const, title: 'اليوم ٤', body: '', url: '/learn' }))
-              const on = fakeSystem(ios)
+              const on = fakeSystem(ios, far)
               const onSuhoor = sOf(intended)
               await reschedule(on.api, prefs as never, { ...ctx, suhoor: onSuhoor, nm, eventWords: eventWords('ar') } as never, now, undefined, goals() as never)
               for (const f of FLAGS) vi.stubEnv(f, 'off')
+              for (const s of [off, on]) expect(new Set(s.past.map((p) => p.id)), tag).toEqual(far)
               cases++
               for (const p of on.sent) seen.add(p.kind.startsWith('leave') ? 'leave' : p.kind)
               // (a) the adhan, suhoor and goal alerts of the switches off, exactly, notification by notification; and

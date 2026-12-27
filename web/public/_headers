@@ -32,3 +32,9 @@
 # request and kept on the phone. Public files, no credentials, nothing personal: open to any origin, as /mushaf/* is.
 /uthmani/*
   Access-Control-Allow-Origin: *
+
+# «حديث اليوم» in each language, HadeethEnc's rows as published (scripts/ingest/hadith-day-bundle.mjs): the phone apps
+# (capacitor://localhost, https://localhost) keep the reader's own for reading with no connection (web/src/native/offline.ts
+# dayFile). Public files, no credentials, nothing personal: open to any origin, as /sounds/* is.
+/hadith-day/*
+  Access-Control-Allow-Origin: *

@@ -22,10 +22,6 @@ export type Cutout = { kind: 'island' | 'notch' | 'hole'; rect: Rect | null }
 /** The chain painting's own chain, shown from under the cutout (painting px of 1320 × 2857): the sprite's box. The links
  *  above the hook's ring (rows 270–284) were x 652–667 in rows 0–269; the sprite is wider so its edges lie on lapis. */
 export const CHAIN = { src: '/art/welcome-flower-chain.webp', x: 644, y: 0, w: 32, h: 286 } as const
-/** Over the clear sky (skyOf) the sprite's outer columns hidden on each side: its links are columns 10–21 of 32 and their
- *  dark edge one more; past it are the ends of the painting's own sprigs (rows 150–195 and 240–244), which with the rest
- *  of them under the sky stood cut beside the chain. */
-export const CHAIN_SIDE = 9
 /** The chain's axis in the painting (px of 1320), and the hook's ring (its top). */
 export const CHAIN_X = 659.5
 export const HOOK_TOP = 270
@@ -112,12 +108,12 @@ export function capPath(x: number, y: number): string {
 
 // The island's setting (relay/w1/topics/welcome-island.md; Talal 15 December 10:45 on the flower arch «هذا الي عجبني
 // لاكن محتاج تشوف حل لتصميم الايلاند الي فوق», and 10:48 «هذا» on option A: island-options/A-gold-setting.png).
-//   - Round a Dynamic Island measured in ./island.tsx: a patch of clear sky (below) and the gold frame of option A, the
-//     chain leaving the frame's foot on its middle; the frame in place of the cap and the darkening.
-//   - A notch measured in NOTCHES (even one whose key is shared: the sky is soft, it needs no exact frame): the sky
-//     alone, the chain whole under the notch as before; no frame (notches.md: a key fits more than one notch).
-//   - Android's punch hole: the sky alone, the cap as before.
-//   - Anything not measured: as before, nothing added.
+//   - Round a Dynamic Island measured in ./island.tsx: the clear sky (below) and the gold frame of option A, the chain
+//     leaving the frame's foot on its middle; the frame in place of the cap and the darkening.
+//   - A notch: the clear sky, the chain whole under the notch as before; no frame (notches.md: a key fits more than one
+//     notch). An iPhone measured in neither table takes the usual notch's or island's place (skyCutOf): the sky needs no
+//     exact frame, for an element is whole or gone.
+//   - Android's punch hole: the clear sky where the hole comes to an element, the cap as before.
 // iOS gives a web view no word of the island growing (a call, a live activity): the safe area, the window's size and
 // the page's events stay the same, and UIKit has no public island frame or state, even natively. So the frame stays
 // as it is (item 5: «إن لم يكن في WebView إشارة موثوقة لذلك، يبقى الإطار»); the island grows over it as over the
@@ -156,22 +152,60 @@ export function frameOf(island: Rect): Frame {
   return { cx, cy, inner, outer, foot: outer.y + outer.h, dots, dashes }
 }
 
-/** The clear sky round the cutout (item 2), in points: from the screen's top edge to 78 down, from 37 left of the cutout
- *  to 37 right of it; its sides and foot fading out over their last 9 (the top is the screen's edge). The ground is the
- *  painting's own lapis (SKY_SRC, design/welcome-flower/make-sky.py: one piece of 900 × 280 painting px, at the
- *  painting's scale from the patch's top left corner, larger than every patch, so no seam; its mirror images beyond it
- *  only on a larger patch). Over the painting, under the chain: the chain and the lantern stay. */
-export const SKY = { side: 37, foot: 78, feather: 9, w: 900, h: 280 } as const
+/** The clear sky round the cutout (item 2; 27 December 2026). It was a rectangle of sky with soft sides laid over the
+ *  painting: on the notch iPhones and on Android it cut the gold filigree in two straight lines and left the lower halves
+ *  of the white flowers under it. Now no element is ever cut: each sprig, star and flower is whole or wholly gone, both
+ *  of its pair together, and only where the cutout or its frame comes to it. One lossless sheet (design/welcome-flower/
+ *  make-clear.py): the painting's own lapis carried on where the element stood, the element's outline its alpha.
+ *  x, y, w, h: the piece in the painting (px of 1320); sx, sy: on the sheet; the table is the script's own print. */
 export const SKY_SRC = '/art/welcome-flower-sky.webp'
-export function skyOf(cut: Rect, artTop = 0): Rect {
-  // never above the painting (the flower arch hangs from the top of a screen taller than it, artBox's `top`, so this is
-  // the screen's top there too)
-  const y = Math.max(0, artTop)
-  return { x: cut.x - SKY.side, y, w: cut.w + 2 * SKY.side, h: Math.max(0, SKY.foot - y) }
+export type ClearPiece = { of: 'sprigs' | 'stars' | 'flowers1' | 'flowers2'; x: number; y: number; w: number; h: number; sx: number; sy: number }
+export const CLEAR: { w: number; h: number; pieces: readonly ClearPiece[] } = {
+  w: 527,
+  h: 262,
+  pieces: [
+    { of: 'sprigs', x: 355, y: 46, w: 260, h: 146, sx: 0, sy: 0 },
+    { of: 'sprigs', x: 706, y: 43, w: 259, h: 168, sx: 264, sy: 0 },
+    { of: 'stars', x: 458, y: 119, w: 60, h: 63, sx: 0, sy: 172 },
+    { of: 'stars', x: 805, y: 119, w: 58, h: 64, sx: 64, sy: 172 },
+    { of: 'flowers1', x: 598, y: 126, w: 48, h: 78, sx: 126, sy: 172 },
+    { of: 'flowers1', x: 674, y: 125, w: 49, h: 79, sx: 178, sy: 172 },
+    { of: 'flowers2', x: 566, y: 170, w: 59, h: 86, sx: 231, sy: 172 },
+    { of: 'flowers2', x: 696, y: 170, w: 58, h: 86, sx: 294, sy: 172 },
+  ],
 }
-
-/** A notch measured in NOTCHES, its key shared or not: the sky's place (the cap waits for an exact frame, notchOf). */
-export function notchSkyOf(w: number, h: number, top: number): Rect | null {
+/** The room a piece leaves the cutout, in points; its element, inside its shadow, stands a point or two further in. */
+export const CLEAR_GAP = 1
+/** The pieces to lay on this screen: every pair with a piece the cutout comes to. `keep`: the cutout's own parts in the
+ *  screen's points (an island's frame and its dashes, a notch, a hole and its cap); `box`: the painting on the screen. */
+export function clearOf(keep: readonly Rect[], box: { left: number; top: number; width: number }): ClearPiece[] {
+  const s = box.width / 1320
+  const met = new Set<ClearPiece['of']>()
+  for (const p of CLEAR.pieces) {
+    const x = box.left + p.x * s
+    const y = box.top + p.y * s
+    if (keep.some((k) => k.x - CLEAR_GAP < x + p.w * s && k.x + k.w + CLEAR_GAP > x && k.y - CLEAR_GAP < y + p.h * s && k.y + k.h + CLEAR_GAP > y)) met.add(p.of)
+  }
+  return CLEAR.pieces.filter((p) => met.has(p.of))
+}
+/** What the elements keep clear of: the frame round an island and the dashes at its sides; the cap under a hole. */
+export function keepOf(cut: Cutout): Rect[] {
+  const c = cut.rect
+  if (!c) return []
+  if (cut.kind === 'island') {
+    const f = frameOf(c)
+    return [f.outer, ...f.dashes.map((d) => ({ x: d.x1, y: d.y - FRAME.dashStroke / 2, w: d.x2 - d.x1, h: FRAME.dashStroke }))]
+  }
+  return cut.kind === 'hole' ? [c, { x: c.x + c.w / 2 - CAP.w / 2, y: c.y + c.h, w: CAP.w, h: CAP.ringY + CAP.ring }] : [c]
+}
+/** An iPhone's cutout for the clear sky: measured where it is (an island, a notch even with a shared key), else the usual
+ *  one by the top inset, wide enough for every model: a notch (222 × 34, the 12's, the widest measured by the simulator's
+ *  drawings) from 44 to 53, an island (126 × 37, 14 down) above that. Null under a status bar with no cutout. */
+export function skyCutOf(w: number, h: number, top: number, island: Rect | null): Cutout | null {
+  if (island) return { kind: 'island', rect: island }
   const r = (n: number) => Math.round(n)
-  return NOTCHES.find((k) => k.w === r(w) && k.h === r(h) && k.top === r(top))?.notch ?? null
+  const notch = NOTCHES.find((k) => k.w === r(w) && k.h === r(h) && k.top === r(top))?.notch
+  if (notch) return { kind: 'notch', rect: notch }
+  if (top < 44) return null
+  return top < 54 ? { kind: 'notch', rect: { x: w / 2 - 111, y: 0, w: 222, h: 34 } } : { kind: 'notch', rect: { x: w / 2 - 63, y: 14, w: 126, h: 37 } }
 }

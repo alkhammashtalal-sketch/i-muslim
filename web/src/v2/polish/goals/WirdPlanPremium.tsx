@@ -15,6 +15,7 @@
 //     الخطة») and «أوقف الخطة أيامًا».
 // Every action is the plan's own (wird/model.ts, wird/stores.ts, hifz-store addPages and shiftDue), so the plan is stored
 // under the same key in the same shape. Motion: the lines of the preview change in gold on the tokens (≤ 200 ms).
+import { useToday } from '../../daily/use-today'
 import { useMemo, useState, type ReactNode } from 'react'
 import { Sheet } from '../../../components/Sheet'
 import { FIVE, type Five } from '../../../daily/prayed'
@@ -35,7 +36,7 @@ import { READING } from '../../reading/strings'
 import { isolate } from '../../reading/useSuraNames'
 import { HadithQuote } from '../../wird/HadithQuote'
 import { TAAHADU } from '../../wird/hadiths'
-import { DEFAULT_AFTER, LINE_CHOICES, finishDay, isPaused, localDay, markToday, resumePlan, todayPortion, type Lines, type Part, type Plan, type What } from '../../wird/model'
+import { DEFAULT_AFTER, LINE_CHOICES, finishDay, isPaused, markToday, resumePlan, todayPortion, type Lines, type Part, type Plan, type What } from '../../wird/model'
 import { makePlan, rangeOf } from '../../wird/days'
 import { PENDING } from '../../wird/pending'
 import { planStore } from '../../wird/stores'
@@ -126,7 +127,7 @@ function Setup() {
   const [withKhatma, setWithKhatma] = useState(false)
   const [picking, setPicking] = useState(false)
   const what: What = kind === 'sura' ? { kind, n: sn } : { kind, n: jn }
-  const today = localDay()
+  const today = useToday()
   const draft = useMemo(() => makePlan(what, lines, after, withKhatma, today), [kind, sn, jn, lines, after, withKhatma, today]) // eslint-disable-line react-hooks/exhaustive-deps
   const { from, to } = rangeOf(what)
   const days = daysLeft(draft)
@@ -274,7 +275,7 @@ function Today({ plan }: { plan: Plan }) {
   const G = GOALS_PREMIUM_TEXT[lang]
   const R = READING[lang]
   const { n, range, suras } = useNames()
-  const today = localDay()
+  const today = useToday()
   const [pause, setPause] = useState(false)
   const [asking, setAsking] = useState(false)
   const [editing, setEditing] = useState(false)

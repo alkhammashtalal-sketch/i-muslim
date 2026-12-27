@@ -216,7 +216,7 @@ describe('5. the ten places that name an Eid or end Ramadan', () => {
       ['v2/home/sky/full/SkyFull.tsx', /const eids = useEids\(\)[\s\S]*cardHijri\(lang, now, offset, eids\)[\s\S]*unsaid \? \(/],
       ['v2/home/mihrab/MihrabHome.tsx', /const eids = useEids\(\)[\s\S]*cardHijri\(lang, now, offset, eids\)[\s\S]*unsaid \? \(/],
       ['v2/home/builder/thumb-text.tsx', /const eids = useEids\(\)[\s\S]*cardHijri\(lang, now, offset, eids\)/],
-      ['v2/polish/calendar/CalendarPremium.tsx', /fastDayLocal\(tomorrow, offset, eids, today\)[\s\S]*upcoming\(today, offset, eids\)[\s\S]*word=\{dayWord\(civilOf\(sheetDay\.date\), offset, eids, civilOf\(today\)\)\}[\s\S]*inRamadan=\{ramadanOn\(sheetDay\.date, offset, eids\)\}/],
+      ['v2/polish/calendar/CalendarPremium.tsx', /fastDayLocal\(tomorrow, offset, eids, today\)[\s\S]*upcoming\(today, offset, eids, unsaid\)[\s\S]*word=\{dayWord\(civilOf\(sheetDay\.date\), offset, eids, civilOf\(today\)\)\}[\s\S]*inRamadan=\{ramadanOn\(sheetDay\.date, offset, eids\)\}/],
       ['v2/polish/calendar/MyCalendar.tsx', /!word\?\.noFast && !word\?\.unsure[\s\S]*canIntend\(date, today, fast, inRamadan, word\)/],
       ['native/widget-data.ts', /const eids = knownEids\(server, place\?\.timeZone\)[\s\S]*occasionOf\(lang, noon, hijriOffset, eids\)[\s\S]*cardHijri\(lang, noon, offset, eids\)/],
       ['v2/daily/ramadan/ramadan-model.ts', /ramadanMayGoOn\(d, offset, eids\)/],

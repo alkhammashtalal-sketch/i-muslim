@@ -84,8 +84,11 @@ export type Upcoming =
   | { kind: 'occasion'; days: number; first: Date; key: OccasionKey }
 
 /** «القادم»: the home's next occasion first when it is neither of the two (an Eid, Arafah, Ashura, a sacred month), then
- *  the white days and Ramadan, nearest first. `eids`: what is known of the two Eids (home/occasions.ts nextOccasion). */
-export function upcoming(today: Date, offset: number, eids: Eids = NO_EIDS): Upcoming[] {
+ *  the white days and Ramadan, nearest first. `eids`: what is known of the two Eids (home/occasions.ts nextOccasion).
+ *  `unsaid`: the day may be Ramadan's or an Eid's with nobody having said (cardHijri): nothing is counted, as the home's
+ *  line counts nothing, or the thirtieth of Ramadan said «رمضان ١٤٤٩ بعد ٣٢٥ يومًا» (review, 27 December). */
+export function upcoming(today: Date, offset: number, eids: Eids = NO_EIDS, unsaid = false): Upcoming[] {
+  if (unsaid) return []
   const t = at(today, 0)
   const out: Upcoming[] = []
   const w = nextWhiteDays(t, offset)

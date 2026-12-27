@@ -22,9 +22,8 @@ import { useNow } from '../daily/prayer-state'
 import { useCornerMode } from './corner-fit'
 import { dailyAyah } from './daily-ayah'
 import { SkyLayers } from './SkyLayers'
-import { totalOffset } from '../../daily/hijri'
 import { IcChevron } from '../daily/icons'
-import { loadGlobalOffset, loadHijriOffset } from '../daily/store'
+import { useHijriOffset } from '../daily/hijri-offset'
 import { useEids } from '../../occasions/eid-store'
 import { byCalendar, cardHijri, occasionWhen, SIGHTED } from './occasions'
 import { courtLine } from '../daily/court-line'
@@ -62,21 +61,6 @@ const FastingSheet = lazy(whenOnline(() => import('../daily/FastingSheet').then(
 //   3. «حديث اليوم»: the hadith (a part; the whole text on its page), its grade badge and attribution.
 // The ayah and hadith cards are plain paper in the painting's colours; a card whose text did not arrive is not shown
 // (V2 rule 3). Whether the painting may be cut is CLAUDE.md §8's question, Talal's to answer.
-
-/** The Hijri offset the calendar page applies (the user's, and the global one set after the Supreme Court's
- *  announcement); the card's disc and its occasion line both take it (add-on 0071-add15 §3). */
-function useHijriOffset() {
-  const [user] = useState(loadHijriOffset)
-  const [global, setGlobal] = useState(0)
-  useEffect(() => {
-    let alive = true
-    loadGlobalOffset().then((n) => alive && setGlobal(n))
-    return () => {
-      alive = false
-    }
-  }, [])
-  return totalOffset(user, global)
-}
 
 /** Whether the occasion line and the «غدًا» line name the same day: the Eids, Arafah, Ashura, the white days, the ten
  *  days of Dhul-Hijjah, the first of Ramadan. */

@@ -616,7 +616,7 @@
   "label.fastDhulHijjah": "Zilhiccənin on günü xatırlatması",
   "when.fastArafah": "8 Zilhiccə axşamı, məğribdən {n} dəqiqə sonra",
   "when.fastAshura": "8 və 9 Məhərrəm axşamları, məğribdən {n} dəqiqə sonra",
-  "when.fastShawwal": "Ramazan bayramı axşamı, məğribdən {n} dəqiqə sonra, bir xatırlatma",
+  "when.fastShawwal": "Ramazan bayramının və ya ertəsi günün axşamı, məğribdən {n} dəqiqə sonra, bir xatırlatma",
   "when.fastDhulHijjah": "Zilqədənin son günü axşamı, məğribdən {n} dəqiqə sonra",
   "title.fastArafah": "Ərəfə günü orucu",
   "title.fastAshura": "Tasua və Aşura orucu",
@@ -3736,7 +3736,7 @@
   "cardNotifications": "Bu tətbiqin bildirişləri bağlıdır, ona görə azan sizə çatmaz.",
   "cardLocation": "Məkana icazə verilməyib. Şəhərinizi seçin və ya Ayarlardan açın.",
   "cardAlarms": "Zəngli saatlara icazə verilməyib, ona görə azan səssiz rejimə tabedir.",
-  "cardExact": "«Zəngli saatlar və xatırlatmalar»a icazə verilməyib, ona görə azan bir neçə dəqiqə gecikə bilər.",
+  "cardExact": "«Zəngli saatlar və xatırlatmalar»a icazə verilməyib, ona görə azan bir saata qədər gecikə bilər.",
   "cardDnd": "Siz icazə verməyənə qədər Narahat etməyin rejimində azan eşidilmir.",
   "cardAllow": "İndi icazə ver"
  },

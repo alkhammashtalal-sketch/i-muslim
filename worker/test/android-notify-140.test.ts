@@ -13,7 +13,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { beforeEach, describe, expect, it, vi } from 'vitest'
 
-type Pending = { id: number; at: number; kind?: string }
+type Pending = { id: number; at: number; kind?: string; n?: Record<string, unknown> }
 const phone = vi.hoisted(() => {
   const store = new Map<string, string>()
   Object.defineProperty(globalThis, 'localStorage', {
@@ -36,6 +36,10 @@ const phone = vi.hoisted(() => {
     pending: [] as Pending[],
     /** AdhanService's kept alarms (AdhanAlarmPlugin.schedule replaces them all). */
     adhan: [] as { id: number; prayer: string }[],
+    /** Everything AdhanService.schedule was last given, the notes (a guard alone) too. */
+    given: [] as { id: number; at: number; prayer: string; note?: boolean }[],
+    /** «Alarms & reminders» granted. */
+    exact: true,
     /** Every call that reached the native side, «Plugin.method». */
     calls: [] as string[],
     /** The iPhone's AlertPlan.apply calls (the plan in one call). */
@@ -75,16 +79,17 @@ const phone = vi.hoisted(() => {
         if (state.display !== 'granted') throw new Error('schedule() without the permission')
         for (const n of o.notifications ?? []) {
           if (state.pending.some((p) => p.id === n.id)) throw new Error(`duplicate id ${n.id}`)
-          state.pending.push({ id: n.id, at: new Date(n.schedule!.at).getTime(), kind: n.extra?.kind })
+          state.pending.push({ id: n.id, at: new Date(n.schedule!.at).getTime(), kind: n.extra?.kind, n })
         }
         return { notifications: (o.notifications ?? []).map((n) => ({ id: n.id })) }
       },
-      checkExactNotificationSetting: () => ({ exact_alarm: 'granted' }),
+      checkExactNotificationSetting: () => ({ exact_alarm: state.exact ? 'granted' : 'denied' }),
     },
     AdhanService: {
-      status: () => ({ exact: true, sdk: 34 }),
+      status: () => ({ exact: state.exact, sdk: 34 }),
       schedule: (o) => {
         // a `note` item is only a guard for a prayer the plugin's notification rings (AdhanGuardRules, F4), no adhan alarm
+        state.given = (o.items ?? []) as unknown as typeof state.given
         state.adhan = (o.items ?? []).filter((i) => !(i as { note?: boolean }).note).map((i) => ({ id: i.id, prayer: i.prayer }))
         return { scheduled: state.adhan.length }
       },
@@ -160,6 +165,8 @@ beforeEach(() => {
   s.asked = 0
   s.pending = []
   s.adhan = []
+  s.given = []
+  s.exact = true
   s.calls = []
   s.applied = []
   s.files = false
@@ -490,6 +497,217 @@ describe('the integration line (defaults-int-140): the review\'s condition 2 and
     expect(at('wardTapped()')).toBeLessThan(at('applyAlerts({ ...loadPushPrefs(), ward: on }, { place: savedPlace()'))
     expect(at('applyAlerts({ ...loadPushPrefs(), ward: on }')).toBeLessThan(at('setWard({ reminder: on })'))
     expect(at("if (res === 'no_place') return")).toBeLessThan(at('setWard({ reminder: on })'))
+  })
+})
+
+describe('a phone left closed (the review of 27 Dec, finding 2): Android has nothing that plans again in the background, so its prayers go on to thirty days', () => {
+  const FIVE = ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha']
+  const DAY = 86_400_000
+  const JEDDAH = { ...RIYADH, lat: 21.543, lng: 39.173, name: 'Jeddah' }
+  /** Every reminder of a new install (first-run-defaults.ts), as saved choices. */
+  const everything = async () => {
+    const { saveExtraReminders, saveOccasions } = await import('../../web/src/native/alert-prefs')
+    const { EXTRA_DEFAULTS } = await import('../../web/src/native/reminders')
+    savePushPrefs({ bells: FIVE as never, ward: false })
+    saveAdhkarReminders({ morning: true, evening: true, morningMin: 15, eveningMin: 15 })
+    saveExtraReminders({ ...EXTRA_DEFAULTS, friday: true, fastBid: true, fastMonThu: true, nameDay: true })
+    saveOccasions({ on: true, off: [] })
+  }
+  const prayers = () => s.pending.filter((p) => FIVE.includes(p.kind!))
+  const days = (xs: { at: number }[]) => (Math.max(...xs.map((x) => x.at)) - Date.now()) / DAY
+  const others = () => s.pending.filter((p) => !FIVE.includes(p.kind!) && p.kind !== 'renew')
+  const notice = () => s.pending.filter((p) => p.kind === 'renew')
+
+  it('through the adhan service and as notifications alike: each of the five every day for thirty, each once; nothing else goes past the plan’s 64', async () => {
+    await everything()
+    for (const files of [true, false]) {
+      s.files = files
+      await device.rescheduleAlerts('ar')
+      // what rings a prayer: the service's alarm where the recording is on the phone, else its notification
+      const ring = files ? s.given.filter((x) => !x.note) : prayers()
+      expect(files ? prayers() : s.given.filter((x) => !x.note)).toEqual([])
+      expect(days(ring)).toBeGreaterThan(29)
+      expect(days(ring)).toBeLessThanOrEqual(30)
+      expect(new Set(ring.map((x) => x.id)).size).toBe(ring.length)
+      const sorted = [...ring].sort((a, b) => a.at - b.at)
+      expect(ring).toEqual(sorted)
+      // five a day with none left out: no gap longer than Isha to Fajr
+      for (let i = 1; i < sorted.length; i++) expect(sorted[i].at - sorted[i - 1].at).toBeLessThan(11 * 3600_000)
+      expect(ring.length).toBeGreaterThanOrEqual(148)
+      // the other reminders are the plan's own, beside its prayers, within its 64
+      const near = ring.filter((x) => x.at <= Date.now() + 7 * DAY).length
+      expect(others().length).toBeGreaterThan(0)
+      expect(others().length).toBeLessThanOrEqual(64 - near)
+      expect(new Set(s.given.map((x) => x.id & 0xffff)).size).toBe(s.given.length)
+    }
+  })
+
+  it('the alarms an app may have (500): at their most, with the goals’ and the suhoor’s, under 400', async () => {
+    await everything()
+    const { ANDROID_GOAL_ALARMS } = await import('../../web/src/native/goal-device')
+    const java = read('web/android/app/src/main/java/com/alkhammashtalal/imuslim/adhan/AdhanGuardRules.java')
+    const guards = Number(/int AHEAD = (\d+);/.exec(java)![1])
+    const suhoor = Number(/int DAYS = (\d+);/.exec(read('web/android/app/src/main/java/com/alkhammashtalal/imuslim/suhoor/SuhoorRules.java'))![1])
+    for (const files of [true, false]) {
+      s.files = files
+      await device.rescheduleAlerts('ar')
+      // the plugin's notifications and the service's exact alarms, the guards, the goals, the suhoor with its reads and a snooze, the widgets'
+      expect(s.pending.length + s.adhan.length + guards + ANDROID_GOAL_ALARMS + suhoor + 5 + 1).toBeLessThan(400)
+    }
+    // the native side sets the nearest guards alone, and the next as each prayer leaves its list
+    const plugin = read('web/android/app/src/main/java/com/alkhammashtalal/imuslim/adhan/AdhanAlarmPlugin.java')
+    expect(plugin).toMatch(/if \(kept\.length\(\) < AdhanGuardRules\.AHEAD\)\s*try \{\s*setGuard\(/)
+    expect(plugin.slice(plugin.indexOf('static synchronized void dropDone'))).toMatch(/left\.optJSONObject\(AdhanGuardRules\.AHEAD - 1\);\s*if \(am != null && next != null\) setGuard\(/)
+  })
+
+  it('another city, a bell turned off, all off, the permission withdrawn: the far days follow at once, none left from before; ten opens change nothing', async () => {
+    for (const files of [true, false]) {
+      s.files = files
+      s.pending = []
+      s.display = 'granted'
+      s.store.set('muslim.place.v1', JSON.stringify(RIYADH))
+      await everything()
+      await device.rescheduleAlerts('ar')
+      const at = () => [...s.given.map((x) => `${x.id}@${x.at}`), ...s.pending.map((x) => `${x.id}@${x.at}`)].sort()
+      const riyadh = at()
+      for (let i = 0; i < 10; i++) await device.rescheduleAlerts('ar')
+      expect(at()).toEqual(riyadh)
+      // the prayers of Jeddah alone, to the last of the thirty days
+      s.store.set('muslim.place.v1', JSON.stringify(JEDDAH))
+      await device.rescheduleAlerts('ar')
+      const { dayTimes, ymdIn } = await import('../../web/src/daily/prayer')
+      const { loadPrayerPrefs } = await import('../../web/src/v2/daily/store')
+      const p = loadPrayerPrefs(JEDDAH as never)
+      for (const x of files ? s.given : prayers().map((n) => ({ ...n, prayer: n.kind! }))) {
+        const day = ymdIn(new Date(x.at), 'Asia/Riyadh')
+        expect(x.at, `${x.prayer} ${JSON.stringify(day)}`).toBe(dayTimes(JEDDAH, day, { method: p.method as never, asr: p.asr as never, adjust: p.adjust })[x.prayer as 'fajr'].getTime())
+      }
+      // Fajr off: none of its days stays, near or far
+      expect(await device.applyNativeAlerts({ bells: FIVE.slice(1) as never, ward: false }, JEDDAH as never, 'ar')).toBe('ok')
+      expect(s.given.some((x) => x.prayer === 'fajr') || s.pending.some((x) => x.kind === 'fajr')).toBe(false)
+      expect(days(files ? s.given : prayers())).toBeGreaterThan(29)
+      // the permission withdrawn: nothing stays
+      s.display = 'denied'
+      await device.rescheduleAlerts('ar')
+      expect([s.given, s.pending]).toEqual([[], []])
+    }
+  })
+
+  it('and before the last of them one quiet notification says to open the app, in the widgets’ own words: once, moved by every plan, gone with the bells, the city or the permission', async () => {
+    const { RENEW_ID } = await import('../../web/src/native/android/far-prayers')
+    const { WIDGET_STRINGS } = await import('../../web/src/native/widget-strings')
+    const last = () => Math.max(0, ...[...s.given, ...prayers()].map((x) => x.at))
+    for (const files of [true, false]) {
+      s.files = files
+      s.display = 'granted'
+      s.pending = []
+      s.store.set('muslim.place.v1', JSON.stringify(RIYADH))
+      await everything()
+      for (const lang of ['ar', 'en', 'ur']) {
+        for (let i = 0; i < 3; i++) await device.rescheduleAlerts(lang)
+        expect(notice()).toHaveLength(1)
+        const [x] = notice()
+        expect(x).toMatchObject({ id: RENEW_ID, n: { body: WIDGET_STRINGS[lang as 'ar'].openApp, extra: { url: '/today/times', kind: 'renew' }, smallIcon: 'ic_stat_muslim' } })
+        // the reminders' channel, never an adhan's; no sound named of its own
+        expect(String(x.n!.channelId ?? '')).not.toMatch(/adhan|entry|p-/)
+        expect(x.n).not.toHaveProperty('sound')
+        // before the prayers end, by a day at the most, in the daylight of the place
+        expect(x.at).toBeLessThan(last())
+        expect(last() - x.at).toBeLessThan(24 * 3600_000)
+        const hour = new Date(x.at + 3 * 3600_000).getUTCHours()
+        expect(hour).toBeGreaterThanOrEqual(10)
+        expect(hour).toBeLessThan(12)
+        // more than an hour from every adhan (Android 10 and 11 in the «rare» bucket: one alarm an hour)
+        for (const a of [...s.given, ...prayers()]) expect(Math.abs(a.at - x.at)).toBeGreaterThan(3600_000)
+      }
+      // another city: the same one, at that city's hour
+      const riyadh = notice()[0].at
+      s.store.set('muslim.place.v1', JSON.stringify(JEDDAH))
+      await device.rescheduleAlerts('ar')
+      expect(notice().map((x) => x.id)).toEqual([RENEW_ID])
+      expect(notice()[0].at).not.toBe(riyadh)
+      // the five bells off, the adhkar and the others still on: no adhan to end, no notice
+      expect(await device.applyNativeAlerts({ bells: [], ward: false }, JEDDAH as never, 'ar')).toBe('ok')
+      expect(others().length).toBeGreaterThan(0)
+      expect(notice()).toEqual([])
+      expect(await device.applyNativeAlerts({ bells: ['sunrise'] as never, ward: false }, JEDDAH as never, 'ar')).toBe('ok')
+      expect(notice()).toEqual([])
+      expect(await device.applyNativeAlerts({ bells: ['isha'], ward: false }, JEDDAH as never, 'ar')).toBe('ok')
+      expect(notice()).toHaveLength(1)
+      s.display = 'denied'
+      await device.rescheduleAlerts('ar')
+      expect(s.pending).toEqual([])
+    }
+    phone.os('ios')
+    s.display = 'granted'
+    await everything()
+    await device.rescheduleAlerts('ar')
+    expect(s.applied.at(-1)!.some((n) => n.id === RENEW_ID || (n.extra as { kind?: string }).kind === 'renew')).toBe(false)
+  })
+
+  it('the notice in every city and month: always before the last prayer, and never within nine minutes of any (Android 10 and 11 hold back what follows sooner); its words in all 32 languages', async () => {
+    const { farPrayers, renewNotice } = await import('../../web/src/native/android/far-prayers')
+    const { planAlerts } = await import('../../web/src/native/bells')
+    const { LANG_REGISTRY } = await import('../../shared/langs')
+    const cities = [RIYADH, { lat: 51.5, lng: -0.12, timeZone: 'Europe/London' }, { lat: 59.9, lng: 10.75, timeZone: 'Europe/Oslo' }, { lat: 40.7, lng: -74, timeZone: 'America/New_York' }, { lat: -6.2, lng: 106.8, timeZone: 'Asia/Jakarta' }, { lat: -33.87, lng: 151.2, timeZone: 'Australia/Sydney' }]
+    for (const place of cities)
+      for (let m = 0; m < 12; m++)
+        for (const h of [1, 7, 13, 19])
+          for (const bells of [FIVE, ['fajr'], ['maghrib', 'isha']]) {
+            const now = new Date(Date.UTC(2027, m, 9, h))
+            const input = { place, bells, ward: false, method: 'MuslimWorldLeague', asr: 'shafi', lang: 'ar', now } as unknown as Parameters<typeof planAlerts>[0]
+            const plan = planAlerts(input)
+            const all = [...plan, ...farPrayers(plan, input)]
+            const x = renewNotice(all, input)!
+            const tag = `${place.timeZone} ${now.toISOString()} ${bells}`
+            expect(x.at, tag).toBeLessThan(all.at(-1)!.at)
+            expect(all.at(-1)!.at - x.at, tag).toBeLessThan(26 * 3600_000)
+            expect(x.at - now.getTime(), tag).toBeGreaterThan(20 * DAY)
+            expect(Math.min(...all.map((a) => Math.abs(a.at - x.at))), tag).toBeGreaterThan(9 * 60_000)
+          }
+    const built = LANG_REGISTRY.filter((l) => l.status === 'built').map((l) => l.code as string)
+    // the later languages' strings, as the app loads the chosen one's (pack-load.ts)
+    const { registerPack } = await import('../../web/src/i18n/pack-core')
+    for (const f of fs.readdirSync(path.join(ROOT, 'web/src/i18n/packs'))) registerPack(f.replace('.json', ''), JSON.parse(read(`web/src/i18n/packs/${f}`)))
+    const now = new Date('2027-02-10T09:00:00Z')
+    const words = built.map((lang) => {
+      const input = { place: RIYADH, bells: FIVE, ward: false, method: 'UmmAlQura', asr: 'shafi', lang, now } as unknown as Parameters<typeof planAlerts>[0]
+      return renewNotice(planAlerts(input), input)!.body
+    })
+    expect(new Set(words).size).toBe(32)
+    expect(words[built.indexOf('ar')]).toBe('افتح التطبيق لتحديث المواقيت')
+  })
+
+  it('no sunrise and no other reminder past the plan, one bell alone as before (its sixty days), no bell no prayer', async () => {
+    const { farPrayers, FAR_DAYS } = await import('../../web/src/native/android/far-prayers')
+    const { planAlerts } = await import('../../web/src/native/bells')
+    const now = new Date('2027-02-10T09:00:00Z')
+    const input = (bells: string[]) => ({ place: RIYADH, bells, ward: true, method: 'UmmAlQura', asr: 'shafi', lang: 'ar', now }) as Parameters<typeof planAlerts>[0]
+    const far = (bells: string[]) => farPrayers(planAlerts(input(bells)), input(bells))
+    expect(new Set(far(['sunrise', ...FIVE]).map((a) => a.kind))).toEqual(new Set(FIVE))
+    expect(far(['fajr'])).toEqual([])
+    expect(far(['sunrise'])).toEqual([])
+    expect(far([])).toEqual([])
+    const all = far(FIVE)
+    expect(all.every((a) => a.at > planAlerts(input(FIVE)).filter((x) => x.kind !== 'ward').at(-1)!.at && a.at <= now.getTime() + FAR_DAYS * DAY)).toBe(true)
+  })
+
+  it('«فحص الأذان» counts the plan’s own alerts, never «١٥٠ من ٦٤» with a cross', async () => {
+    await everything()
+    s.exact = false
+    await device.rescheduleAlerts('ar')
+    expect(s.pending.length).toBeGreaterThan(150)
+    const { readCheck } = await import('../../web/src/native/adhan-check-device')
+    const r = await readCheck('ar')
+    expect(r!.rows.find((x) => x.id === 'count')).toMatchObject({ ok: true, n: 64 })
+  })
+
+  it('the iPhone’s plan stays within its 64', async () => {
+    phone.os('ios')
+    await everything()
+    await device.rescheduleAlerts('ar')
+    expect(s.applied.at(-1)!.length).toBeLessThanOrEqual(64)
+    expect(Math.max(...s.applied.at(-1)!.map((n) => new Date((n.schedule as { at: string }).at).getTime()))).toBeLessThan(Date.now() + 15 * DAY)
   })
 })
 

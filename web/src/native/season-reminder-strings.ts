@@ -31,7 +31,7 @@ const SEASON_REMINDER_TEXT_BASE: Record<BaseLang, SeasonReminderText> = {
     when: {
       fastArafah: 'مساء الثامن من ذي الحجة، بعد المغرب {min}',
       fastAshura: 'مساء الثامن والتاسع من محرم، بعد المغرب {min}',
-      fastShawwal: 'مساء يوم عيد الفطر، بعد المغرب {min}، تذكير واحد',
+      fastShawwal: 'مساء يوم عيد الفطر أو اليوم الذي بعده، بعد المغرب {min}، تذكير واحد',
       fastDhulHijjah: 'مساء آخر يوم من ذي القعدة، بعد المغرب {min}',
     },
     title: { fastArafah: 'صيام يوم عرفة', fastAshura: 'صيام تاسوعاء وعاشوراء', fastShawwal: 'صيام ست من شوال', fastDhulHijjah: 'عشر ذي الحجة' },
@@ -46,7 +46,7 @@ const SEASON_REMINDER_TEXT_BASE: Record<BaseLang, SeasonReminderText> = {
     when: {
       fastArafah: 'The evening of 8 Dhul-Hijjah, {n} minutes after Maghrib',
       fastAshura: 'The evenings of 8 and 9 Muharram, {n} minutes after Maghrib',
-      fastShawwal: 'The evening of Eid al-Fitr, {n} minutes after Maghrib, one reminder',
+      fastShawwal: 'The evening of Eid al-Fitr or of the day after it, {n} minutes after Maghrib, one reminder',
       fastDhulHijjah: 'The evening of the last day of Dhul-Qa’dah, {n} minutes after Maghrib',
     },
     title: { fastArafah: 'Fasting the Day of Arafah', fastAshura: 'Fasting Tasu’a and Ashura', fastShawwal: 'Fasting six days of Shawwal', fastDhulHijjah: 'The ten days of Dhul-Hijjah' },
@@ -61,7 +61,7 @@ const SEASON_REMINDER_TEXT_BASE: Record<BaseLang, SeasonReminderText> = {
     when: {
       fastArafah: 'آٹھ ذو الحجہ کی شام، مغرب کے {n} منٹ بعد',
       fastAshura: 'آٹھ اور نو محرم کی شام، مغرب کے {n} منٹ بعد',
-      fastShawwal: 'عید الفطر کی شام، مغرب کے {n} منٹ بعد، ایک ہی یاد دہانی',
+      fastShawwal: 'عید الفطر یا اس کے اگلے دن کی شام، مغرب کے {n} منٹ بعد، ایک ہی یاد دہانی',
       fastDhulHijjah: 'ذو القعدہ کے آخری دن کی شام، مغرب کے {n} منٹ بعد',
     },
     title: { fastArafah: 'یومِ عرفہ کا روزہ', fastAshura: 'تاسوعا اور عاشورا کے روزے', fastShawwal: 'شوال کے چھ روزے', fastDhulHijjah: 'ذو الحجہ کے دس دن' },
@@ -74,10 +74,10 @@ const SEASON_REMINDER_TEXT_BASE: Record<BaseLang, SeasonReminderText> = {
     off: 'Tidak ada pengingat aktif',
     label: { fastArafah: 'Pengingat puasa hari Arafah', fastAshura: 'Pengingat puasa Tasu’a dan Asyura', fastShawwal: 'Pengingat puasa enam hari Syawal', fastDhulHijjah: 'Pengingat sepuluh hari Zulhijah' },
     when: {
-      fastArafah: 'Malam 8 Zulhijah, {n} menit setelah Magrib',
-      fastAshura: 'Malam 8 dan 9 Muharam, {n} menit setelah Magrib',
-      fastShawwal: 'Malam hari Idulfitri, {n} menit setelah Magrib, satu pengingat',
-      fastDhulHijjah: 'Malam hari terakhir Zulkaidah, {n} menit setelah Magrib',
+      fastArafah: 'Malam sebelum hari Arafah, {n} menit setelah Magrib',
+      fastAshura: 'Malam sebelum Tasu’a dan malam sebelum Asyura, {n} menit setelah Magrib',
+      fastShawwal: 'Malam sebelum 2 atau 3 Syawal, {n} menit setelah Magrib, satu pengingat',
+      fastDhulHijjah: 'Malam sebelum 1 Zulhijah, {n} menit setelah Magrib',
     },
     title: { fastArafah: 'Puasa hari Arafah', fastAshura: 'Puasa Tasu’a dan Asyura', fastShawwal: 'Puasa enam hari Syawal', fastDhulHijjah: 'Sepuluh hari Zulhijah' },
     intendTitle: 'Puasa yang Anda niatkan',
@@ -91,7 +91,7 @@ const SEASON_REMINDER_TEXT_BASE: Record<BaseLang, SeasonReminderText> = {
     when: {
       fastArafah: 'Petang 8 Zulhijjah, {n} minit selepas Maghrib',
       fastAshura: 'Petang 8 dan 9 Muharam, {n} minit selepas Maghrib',
-      fastShawwal: 'Petang hari Aidilfitri, {n} minit selepas Maghrib, satu peringatan',
+      fastShawwal: 'Petang hari Aidilfitri atau sehari selepasnya, {n} minit selepas Maghrib, satu peringatan',
       fastDhulHijjah: 'Petang hari terakhir Zulkaedah, {n} minit selepas Maghrib',
     },
     title: { fastArafah: 'Puasa hari Arafah', fastAshura: 'Puasa Tasu’a dan Asyura', fastShawwal: 'Puasa enam hari Syawal', fastDhulHijjah: 'Sepuluh hari Zulhijjah' },
@@ -106,7 +106,7 @@ const SEASON_REMINDER_TEXT_BASE: Record<BaseLang, SeasonReminderText> = {
     when: {
       fastArafah: '8 Zilhicce akşamı, akşam namazından {n} dakika sonra',
       fastAshura: '8 ve 9 Muharrem akşamları, akşam namazından {n} dakika sonra',
-      fastShawwal: 'Ramazan Bayramı akşamı, akşam namazından {n} dakika sonra, bir hatırlatma',
+      fastShawwal: 'Ramazan Bayramı’nın veya ertesi günün akşamı, akşam namazından {n} dakika sonra, bir hatırlatma',
       fastDhulHijjah: 'Zilkade’nin son günü akşamı, akşam namazından {n} dakika sonra',
     },
     title: { fastArafah: 'Arefe günü orucu', fastAshura: 'Tasua ve Aşure orucu', fastShawwal: 'Şevval’in altı günü orucu', fastDhulHijjah: 'Zilhicce’nin on günü' },
@@ -121,7 +121,7 @@ const SEASON_REMINDER_TEXT_BASE: Record<BaseLang, SeasonReminderText> = {
     when: {
       fastArafah: 'Le soir du 8 Dhou al-Hijja, {n} minutes après le Maghrib',
       fastAshura: 'Les soirs du 8 et du 9 Mouharram, {n} minutes après le Maghrib',
-      fastShawwal: 'Le soir de l’Aïd al-Fitr, {n} minutes après le Maghrib, un seul rappel',
+      fastShawwal: 'Le soir de l’Aïd al-Fitr ou du lendemain, {n} minutes après le Maghrib, un seul rappel',
       fastDhulHijjah: 'Le soir du dernier jour de Dhou al-Qiʿda, {n} minutes après le Maghrib',
     },
     title: { fastArafah: 'Le jeûne du jour de ʿArafa', fastAshura: 'Le jeûne de Tasouʿa et ʿAchoura', fastShawwal: 'Le jeûne de six jours de Chawwal', fastDhulHijjah: 'Les dix jours de Dhou al-Hijja' },
@@ -136,7 +136,7 @@ const SEASON_REMINDER_TEXT_BASE: Record<BaseLang, SeasonReminderText> = {
     when: {
       fastArafah: 'La tarde del 8 de Dhul Hiyya, {n} minutos después del Magrib',
       fastAshura: 'Las tardes del 8 y el 9 de Muharram, {n} minutos después del Magrib',
-      fastShawwal: 'La tarde del Eid al-Fitr, {n} minutos después del Magrib, un solo recordatorio',
+      fastShawwal: 'La tarde del Eid al-Fitr o del día siguiente, {n} minutos después del Magrib, un solo recordatorio',
       fastDhulHijjah: 'La tarde del último día de Dhul Qa’da, {n} minutos después del Magrib',
     },
     title: { fastArafah: 'El ayuno del día de Arafah', fastAshura: 'El ayuno de Tasu’a y Ashura', fastShawwal: 'El ayuno de seis días de Shawwal', fastDhulHijjah: 'Los diez días de Dhul Hiyya' },
@@ -151,7 +151,7 @@ const SEASON_REMINDER_TEXT_BASE: Record<BaseLang, SeasonReminderText> = {
     when: {
       fastArafah: '৮ যিলহজের সন্ধ্যায়, মাগরিবের {n} মিনিট পরে',
       fastAshura: '৮ ও ৯ মুহাররমের সন্ধ্যায়, মাগরিবের {n} মিনিট পরে',
-      fastShawwal: 'ঈদুল ফিতরের সন্ধ্যায়, মাগরিবের {n} মিনিট পরে, একটি রিমাইন্ডার',
+      fastShawwal: 'ঈদুল ফিতরের বা তার পরের দিনের সন্ধ্যায়, মাগরিবের {n} মিনিট পরে, একটি রিমাইন্ডার',
       fastDhulHijjah: 'যিলকদের শেষ দিনের সন্ধ্যায়, মাগরিবের {n} মিনিট পরে',
     },
     title: { fastArafah: 'আরাফার দিনের রোজা', fastAshura: 'তাসুআ ও আশুরার রোজা', fastShawwal: 'শাওয়ালের ছয় রোজা', fastDhulHijjah: 'যিলহজের দশ দিন' },
@@ -166,7 +166,7 @@ const SEASON_REMINDER_TEXT_BASE: Record<BaseLang, SeasonReminderText> = {
     when: {
       fastArafah: '8 ज़ुल-हिज्जा की शाम, मग़रिब के {n} मिनट बाद',
       fastAshura: '8 और 9 मुहर्रम की शाम, मग़रिब के {n} मिनट बाद',
-      fastShawwal: 'ईद-उल-फ़ित्र की शाम, मग़रिब के {n} मिनट बाद, एक ही रिमाइंडर',
+      fastShawwal: 'ईद-उल-फ़ित्र या उसके अगले दिन की शाम, मग़रिब के {n} मिनट बाद, एक ही रिमाइंडर',
       fastDhulHijjah: 'ज़ुल-क़ादा के आख़िरी दिन की शाम, मग़रिब के {n} मिनट बाद',
     },
     title: { fastArafah: 'अरफ़ा के दिन का रोज़ा', fastAshura: 'तासूआ और आशूरा के रोज़े', fastShawwal: 'शव्वाल के छह रोज़े', fastDhulHijjah: 'ज़ुल-हिज्जा के दस दिन' },

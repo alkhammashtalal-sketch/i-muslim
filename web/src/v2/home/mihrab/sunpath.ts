@@ -85,7 +85,8 @@ export function labelsOf(t: Times, nowU: number, next: PrayerKey | null, night: 
     if (k === 'asr') return { k, x: x + 11, y: y - 5, anchor: 'start', next: bold }
     if (k === 'maghrib') {
       if (Math.abs(sx - x) < 30 && alt(nowU) > -0.05 && !night) return { k, x: sx - 16, y: sy - 14, anchor: 'end', next: bold }
-      return { k, x: x - 10, y: y - 10 - 3 * flat, anchor: 'end', next: bold }
+      // its first letter clear of the path going down beside it (27 December 2026: at 10 the line crossed the alif)
+      return { k, x: x - 18, y: y - 10 - 3 * flat, anchor: 'end', next: bold }
     }
     return { k, x: x - 13, y: y + 4 + 7 * flat, anchor: 'end', next: bold }
   })

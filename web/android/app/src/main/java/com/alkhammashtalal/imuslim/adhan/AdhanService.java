@@ -114,15 +114,16 @@ public class AdhanService extends Service {
         int type = Build.VERSION.SDK_INT >= Build.VERSION_CODES.Q ? ServiceInfo.FOREGROUND_SERVICE_TYPE_MEDIA_PLAYBACK : 0;
         ServiceCompat.startForeground(this, NOTIFICATION, n, type);
         File f = file == null ? null : new File(soundsDir(this), file);
-        if (f == null || !AdhanAlarmPlugin.SOUND.matcher(f.getName()).matches() || !f.exists()) {
+        // The recording gone (a new edition took its place and the app closed before it planned again) or not playing: the
+        // prayer's own notification on its channel, never silence.
+        if (f == null || !AdhanAlarmPlugin.SOUND.matcher(f.getName()).matches() || !f.exists() || !play(f, Math.max(0f, Math.min(1f, volume)))) {
+            AdhanAlarmPlugin.notifyPrayer(this, intent);
             stopNow();
-            return START_NOT_STICKY;
         }
-        play(f, Math.max(0f, Math.min(1f, volume)));
         return START_NOT_STICKY;
     }
 
-    private void play(File f, float volume) {
+    private boolean play(File f, float volume) {
         release();
         try {
             player = new MediaPlayer();
@@ -137,8 +138,7 @@ public class AdhanService extends Service {
             player.prepare();
             player.start();
         } catch (Exception e) {
-            stopNow();
-            return;
+            return false;
         }
         // The volume keys end the adhan (remote volume handling: the system hands this session the keys).
         session = new MediaSession(this, "adhan");
@@ -157,6 +157,7 @@ public class AdhanService extends Service {
             }
         });
         session.setActive(true);
+        return true;
     }
 
     private void release() {

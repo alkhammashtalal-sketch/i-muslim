@@ -50,8 +50,7 @@ import { IcChevron, IcChevronPrev } from '../icons'
 import { openToday } from '../Screen'
 import { HadithBlock, useTools } from '../ToolParts'
 import { fill } from '../strings-tools'
-import { loadGlobalOffset, loadHijriOffset } from '../store'
-import { totalOffset } from '../../../daily/hijri'
+import { useHijriOffset } from '../hijri-offset'
 import { getToolHadith, type ToolHadith } from '../api'
 import { cardPlan, contextRequired, contextText, heartOf, meaningHadithRef, meaningHadithShown, quoteAttribution, quoteOrigin, quoteSite, quoteSource, riyadhNoon, shownCount, shownQuotes, type SectionKey } from './name-card-model'
 import { getNameAyah, NAMES_PATH, namePath, numLabel, type NameEnriched, type NameEntry, type NamePair, type NameQuote, type NameQuoted, type NameReadings, type NameRef, type QuotedItem } from './name-day-api'
@@ -98,20 +97,6 @@ type Props = {
   day: string | null
   /** The home: the rest is still loading («أكمل القراءة» waits for it). */
   pending?: boolean
-}
-
-/** The Hijri offset the calendar and the home's date card apply (the user's and the global one): the same date here. */
-function useHijriOffset() {
-  const [user] = useState(loadHijriOffset)
-  const [global, setGlobal] = useState(0)
-  useEffect(() => {
-    let alive = true
-    loadGlobalOffset().then((n) => alive && setGlobal(n))
-    return () => {
-      alive = false
-    }
-  }, [])
-  return totalOffset(user, global)
 }
 
 const go = (path: string, home: boolean) => (e: MouseEvent) => {

@@ -115,6 +115,14 @@ enum SuhoorPlanCore {
         return at <= fajr - snoozeMarginMs ? at : nil
     }
 
+    /// What a press on «غفوة» gets. The button is offered as the ring begins and may be pressed minutes later, when ten more no
+    /// longer fit: then the alarm again two minutes before Fajr (clear of its adhan), when that is still a minute away; else nil.
+    static func pressedAt(now: Double, fajr: Double) -> Double? {
+        if let at = snoozeAt(now: now, fajr: fajr) { return at }
+        let last = fajr - apartMs
+        return last >= now + leadMs ? last : nil
+    }
+
     /// Whether an alarm ringing at `at` may show «غفوة».
     static func canSnooze(at: Double, fajr: Double) -> Bool { snoozeAt(now: at, fajr: fajr) != nil }
 
@@ -177,17 +185,23 @@ enum SuhoorPlanCore {
         guard v.isFinite, v == v.rounded() else { return nil }
         return clampGlobal(Int(v))
     }
+    /// A read's time as it may be believed at `now`; nil for one dated after now: the phone's clock was set ahead when it was
+    /// made, and set back since, and such a date would refuse every read until its own day came (the server's review of 27
+    /// Dec, 5). Five minutes are left for a clock the network sets right. As Android's SuhoorRules.dated and `fresher`.
+    static func dated(_ at: Double?, now: Double) -> Double? { at.flatMap { $0 > now + 300_000 ? nil : $0 } }
+    /// Whether a value read at `at` (nil: no time) replaces the one kept, read at `had`.
+    static func fresher(_ at: Double?, than had: Double?, now: Double) -> Bool {
+        guard let kept = dated(had, now: now) else { return true }
+        return (dated(at, now: now) ?? -.infinity) >= kept
+    }
     /// When the value kept was read from the server (ms, this phone's clock; occasions-148, fake-clock F2).
     static let globalAtKey = "muslim.hijri.global.at"
     /// Keep a value read (the page's, or the background's); nil keeps the last one. `at`: when it was read from the
     /// server. An older read never replaces a newer one (the page offline at an open sends its last good value, which
     /// may be older than this side's background read), and a value with no time (the page never read the server)
-    /// never replaces one read with a time.
-    static func keepGlobal(_ n: Int?, at: Double? = nil, _ d: UserDefaults = .standard) {
-        guard let n = n else { return }
-        if let had = d.object(forKey: globalAtKey) as? Double {
-            guard let at = at, at >= had else { return }
-        }
+    /// never replaces one read with a time (`fresher`).
+    static func keepGlobal(_ n: Int?, at: Double? = nil, _ d: UserDefaults = .standard, now: Double = Date().timeIntervalSince1970 * 1000) {
+        guard let n = n, fresher(at, than: d.object(forKey: globalAtKey) as? Double, now: now) else { return }
         d.set(clampGlobal(n), forKey: globalKey)
         if let at = at { d.set(at, forKey: globalAtKey) }
     }
@@ -212,11 +226,8 @@ enum SuhoorPlanCore {
         return (r?["on"] as? Bool) != false
     }
     /// Keep a switch read, by keepGlobal's rule: an older read never replaces a newer one, one without a time never one with.
-    static func keepRamadanOn(_ b: Bool?, at: Double? = nil, _ d: UserDefaults = .standard) {
-        guard let b = b else { return }
-        if let had = d.object(forKey: ramadanOnAtKey) as? Double {
-            guard let at = at, at >= had else { return }
-        }
+    static func keepRamadanOn(_ b: Bool?, at: Double? = nil, _ d: UserDefaults = .standard, now: Double = Date().timeIntervalSince1970 * 1000) {
+        guard let b = b, fresher(at, than: d.object(forKey: ramadanOnAtKey) as? Double, now: now) else { return }
         d.set(b, forKey: ramadanOnKey)
         if let at = at { d.set(at, forKey: ramadanOnAtKey) }
     }
@@ -249,9 +260,8 @@ enum SuhoorPlanCore {
         return Eids(fitr: day("eidFitr"), adha: day("eidAdha"))
     }
     /// Keep the Eids read, by keepGlobal's rule: an older read never replaces a newer one.
-    static func keepEids(_ e: Eids?, at: Double, _ d: UserDefaults = .standard) {
-        guard let e = e, let data = try? JSONEncoder().encode(e) else { return }
-        if let had = d.object(forKey: eidsAtKey) as? Double, at < had { return }
+    static func keepEids(_ e: Eids?, at: Double, _ d: UserDefaults = .standard, now: Double = Date().timeIntervalSince1970 * 1000) {
+        guard let e = e, let data = try? JSONEncoder().encode(e), fresher(at, than: d.object(forKey: eidsAtKey) as? Double, now: now) else { return }
         d.set(data, forKey: eidsKey)
         d.set(at, forKey: eidsAtKey)
     }
@@ -300,18 +310,31 @@ enum SuhoorPlanCore {
     static let moonKey = "muslim.moon.v1"
     /// The address the page gave, when it is one of the web.
     static func webAddress(_ s: String?) -> String? { s.flatMap { $0.hasPrefix("https://") || $0.hasPrefix("http://") ? $0 : nil } }
-    static func loadMoon(_ d: UserDefaults = .standard) -> Moon? {
-        d.data(forKey: moonKey).flatMap { try? JSONDecoder().decode(Moon.self, from: $0) }
+    static func loadMoon(_ d: UserDefaults = .standard, key: String = moonKey) -> Moon? {
+        d.data(forKey: key).flatMap { try? JSONDecoder().decode(Moon.self, from: $0) }
     }
     /// The page's list with each plan; nil (nothing depends on the offset): nothing kept.
-    static func saveMoon(_ m: Moon?, _ d: UserDefaults = .standard) {
-        if let m = m, !m.items.isEmpty, let data = try? JSONEncoder().encode(m) { d.set(data, forKey: moonKey) } else { d.removeObject(forKey: moonKey) }
+    static func saveMoon(_ m: Moon?, _ d: UserDefaults = .standard, key: String = moonKey) {
+        if let m = m, !m.items.isEmpty, let data = try? JSONEncoder().encode(m) { d.set(data, forKey: key) } else { d.removeObject(forKey: key) }
     }
+    /// The prayers and the suhoor of the days after the page's plan (web/src/native/later-ios.ts), in the same form and by the same
+    /// rule: the nearest first into the room the alerts gone by have left, with no page to plan them. A prayer is right under
+    /// every offset. Eight of the 64 are left for the calls to fast and the suhoor that an announcement brings.
+    static let laterKey = "muslim.later.v1"
+    static let laterCap = 56
     /// The next one ahead, for the time of the background refresh; nil when none is.
     static func moonNext(_ m: Moon?, now: Double) -> Double? { m?.items.map(\.at).filter { $0 > now }.min() }
     /// The refresh asked for this long before the next one, never sooner than half an hour from now.
     static let moonBeforeMs: Double = 3 * 3_600_000
     static func moonRefreshAt(_ m: Moon?, now: Double) -> Double? { moonNext(m, now: now).map { Swift.max($0 - moonBeforeMs, now + 1_800_000) } }
+    /// The same for the suhoor's alarms (iOS 26), before the next night whose day is a fast under some of the server's offsets and
+    /// not under others (the first of Ramadan, the thirtieth, the white days), whichever is in force now: without it the read
+    /// came twelve hours after the last, and an Eid announced in the evening let the suhoor ring on its morning (the review of
+    /// 27 Dec). The other nights keep the twelve hours, so the system's budget for refreshes is there on these.
+    static func suhoorRefreshAt(_ s: Saved?, now: Double) -> Double? {
+        guard let s = s, s.on, let next = s.slots.filter({ $0.at > now && ($0.globals.map { Set($0).count < 5 } ?? false) }).map(\.at).min() else { return nil }
+        return Swift.max(next - moonBeforeMs, now + 1_800_000)
+    }
     /// Before iOS 26: a suhoor's notification on a day announced as an Eid (offByEid) is right under no number. The day is the
     /// place's at that moment, but for one that rings before midnight (a Fajr soon after it, 90 minutes before): that one is
     /// of the next day's fast, which its id names (web/src/native/bells.ts alertId: the day's number, DAY_SLOTS of them each).
@@ -367,7 +390,9 @@ enum SuhoorPlanCore {
         c.remove.removeAll { id in c.add.contains { $0.id == id } }
         return c
     }
-    static func currentGlobalAt(_ d: UserDefaults = .standard) -> Double? { d.object(forKey: globalAtKey) as? Double }
+    static func currentGlobalAt(_ d: UserDefaults = .standard, now: Double = Date().timeIntervalSince1970 * 1000) -> Double? {
+        dated(d.object(forKey: globalAtKey) as? Double, now: now)
+    }
 
     // MARK: an alarm stopped
 

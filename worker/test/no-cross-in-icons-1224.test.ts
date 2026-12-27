@@ -1,7 +1,8 @@
 // No icon of the app holds a cross (24 December 2026: the headstone of «زيارة القبور» had one on it, since 14 October).
 // Every drawing in web/src and every Android vector is read as strokes: two straight ones that cross near a right angle,
 // each going on past the other on both sides, are a cross. Two signs are «+» and nothing else, named here; «×» (both
-// strokes slanting) is no cross.
+// strokes slanting) is no cross. And every path kept as a string, in an object, a script or a style sheet's address, wherever it is drawn
+// from (27 December 2026: «العشاء» in «حبر» had one beside its crescent, its path a line of an object: prayer-icons.tsx).
 import fs from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
@@ -9,6 +10,9 @@ import { describe, expect, it } from 'vitest'
 const ROOT = path.resolve(import.meta.dirname, '../..')
 /** «+»: add to the home screen (the browser's own sign), and add an item. */
 const PLUS = ['web/src/components/Icons.tsx M12 8v8M8 12h8', 'web/src/v2/daily/icons.tsx M12 6v12 M6 12h12', 'web/src/theme/kit/icons.tsx M12 5.5v13M5.5 12h13']
+
+/** The same sign in the paths kept as strings: the sky's own zoom, a lesson's row that opens, the reader's «more». */
+const PLUS_KEPT = ['web/src/theme/kit/icons.tsx M12 5.5v13M5.5 12h13', 'web/src/theme/lessons/lessons-ink.css M5.6 9h6.8M9 5.6v6.8', 'web/src/theme/reader/sheets-ink.css M12 5.5v13M5.5 12h13', 'web/src/components/Icons.tsx M12 8v8M8 12h8', 'web/src/v2/home/sky/viewer/SkyWhole.tsx M12 5v14M5 12h14']
 
 type Stroke = [x0: number, y0: number, x1: number, y1: number]
 /** A path's straight strokes, in the drawing's own units (a curve only moves the pen). */
@@ -83,13 +87,19 @@ const drawings = (s: string) => {
   const run = /(?:<(?:path|line|rect|circle|ellipse|polyline|polygon)\b[^>]*>\s*)+/g
   return [...(s.match(block) ?? []), ...(s.replace(block, '\n;\n').match(run) ?? [])]
 }
-function* files(dir: string): Generator<string> {
+function* files(dir: string, kind = /\.(tsx?|svg|xml)$/): Generator<string> {
   for (const e of fs.readdirSync(path.join(ROOT, dir), { withFileTypes: true })) {
     const p = `${dir}/${e.name}`
-    if (e.isDirectory()) yield* files(p)
-    else if (/\.(tsx?|svg|xml)$/.test(e.name)) yield p
+    if (e.isDirectory()) yield* files(p, kind)
+    else if (kind.test(e.name)) yield p
   }
 }
+/** Every string of a file that is a path whole, however it is kept: `isha: '…'`, an array's, a `d` in a style sheet's data address. */
+export const kept = (s: string): string[] => [
+  ...new Set(
+    [...s.replace(/%3C/gi, '<').replace(/%3E/gi, '>').replace(/%2C/gi, ',').replace(/%20/g, ' ').matchAll(/(?<=["'`])\s*[Mm]\s*-?[\d.](?:[\d\s.,+-]|[MmLlHhVvCcSsQqTtAaZz])*(?=["'`])/g)].map((m) => m[0].trim()),
+  ),
+]
 
 describe('no cross in an icon', () => {
   it('the reader of strokes sees one: the headstone as it was, two bars, two lines; and not a «T», a door, or «×»', () => {
@@ -117,5 +127,21 @@ describe('no cross in an icon', () => {
     }
     expect(read).toBeGreaterThan(200)
     expect(found.sort()).toEqual([...PLUS].sort())
+  })
+  it('nor in a path kept as a string: an object’s, a script’s, a style sheet’s', () => {
+    // «العشاء» as it was, and the same in an address of a style sheet
+    const isha = "isha: 'M17.5 14.5A6.5 6.5 0 0 1 9.5 6.5a6.5 6.5 0 1 0 8 8zM18 5v2M17 6h2',"
+    expect(kept(isha).map((d) => crosses(strokes(d)).length)).toEqual([1])
+    expect(kept(`mask: url("data:image/svg+xml,%3Csvg viewBox='0 0 24 24'%3E%3Cpath d='M12 5v14M5 12h14'/%3E%3C/svg%3E")`)).toEqual(['M12 5v14M5 12h14'])
+    expect(kept("const a = 'Maghrib', b = 'm', c = 'M'").length).toBe(0)
+    const found: string[] = []
+    let read = 0
+    for (const f of files('web/src', /\.(tsx?|jsx?|mjs|css)$/))
+      for (const d of kept(fs.readFileSync(path.join(ROOT, f), 'utf8'))) {
+        read++
+        if (crosses(strokes(d)).length) found.push(`${f} ${d}`)
+      }
+    expect(read).toBeGreaterThan(500)
+    expect(found.sort()).toEqual([...PLUS_KEPT].sort())
   })
 })

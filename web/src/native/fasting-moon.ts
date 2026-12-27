@@ -14,7 +14,7 @@
 // Pure: worker/test/fasting-moon-1224.test.ts; the native rules: SuhoorPlanCore.swift moonPlan, SuhoorRules.java moon*.
 import { byComputation, totalOffset } from '../daily/hijri'
 import type { Ymd } from '../daily/prayer'
-import { dayWord, NO_EIDS, onceTold, settledBy, type Eids } from '../occasions/eid-rule'
+import { byNumber, dayWord, NO_EIDS, onceTold, settledBy, type Eids } from '../occasions/eid-rule'
 import { DAY_SLOTS, type PlannedAlert } from './bells'
 import { GLOBAL_OFFSETS, type SuhoorAlert } from './suhoor'
 
@@ -42,8 +42,8 @@ function dayOf(id: number, k = 0): Ymd {
 }
 
 /** What is known of the Eids under a number of the server's, for a plan made under it: the month's word come, and the Kingdom's
- *  calendar by that number where its announcements are the person's. */
-export const eidsUnder = (eids: Eids, global: number): Eids => ({ ...onceTold(eids), ...(eids.kingdom === undefined ? {} : { kingdom: global }) })
+ *  calendar by that number, whether its announcements are the person's or not. */
+export const eidsUnder = (eids: Eids, global: number): Eids => byNumber(onceTold(eids), global)
 
 /** The time from which a read of the server's offset settles a call to fast (occasions/eid-rule.ts settledBy, the one judge), or
  *  undefined when it waits for none, or is not a call: «لا يُصام», Ramadan. By the latest offset the alert is right for. */

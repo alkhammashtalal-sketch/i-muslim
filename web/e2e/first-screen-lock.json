@@ -576,5 +576,20 @@
       "state": "not taken: the references stand as they were, and are renewed once with the others after the last head"
     },
     "files": {}
+  },
+  "welcome-arch-1227": {
+    "approval": "27 ديس 13:45، المنسّق: سماء قوس الترحيب حول الكاميرا (`bc44c7069`): كل غصن أو نجمة أو زهرة تلمس الثقب تظهر كاملة أو تختفي كاملة، بدل القطع المستقيم. لا تغيير في اللون ولا الكلام ولا ترتيب العناصر. أقرب إلى خيار طلال «أ» في 15 ديسمبر.",
+    "approvedBy": "w1-coordinator",
+    "date": "2026-12-27T13:45+03:00",
+    "relay": [
+      "relay/w1/QUEUE.md (27 ديس 13:45، 2)",
+      "relay/w1/0072-review-queue/welcome-arch-1227/"
+    ],
+    "words": "معتمد. وصور المحاكي للأجهزة الثلاثة تدخل لوحة طلال.",
+    "change": "bc44c7069: the welcome arch's painted sky round the camera, on a phone that has a hole or a notch there. A sprig, a star or a flower that touches the hole is drawn whole or not at all; the straight cut through the painting is gone",
+    "pictures": {
+      "state": "not taken: the references are taken with no hole and stand as they were; the simulator's pictures of three phones go on Talal's board"
+    },
+    "files": {}
   }
 }

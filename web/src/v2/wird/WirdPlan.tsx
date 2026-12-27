@@ -3,6 +3,7 @@
 // ends of ayat, with the approximate Hijri day of the end. Under the setting, once: «تعاهدوا هذا القرآن» as our data
 // has it (HadeethEnc 5907). Then: today's portion, «أوقف الخطة أيامًا» with no reason asked (A6), and the days ahead.
 // Pages memorised enter the review cards (FSRS, quran/mushaf/hifz-store.ts). No counter, no streak.
+import { useToday } from '../daily/use-today'
 import { lazy, Suspense, useId, useMemo, useState } from 'react'
 import { Sheet } from '../../components/Sheet'
 import { useI18n } from '../../i18n'
@@ -95,7 +96,7 @@ function Setup() {
   const [after, setAfter] = useState<Record<Part, Five>>(DEFAULT_AFTER)
   const [withKhatma, setWithKhatma] = useState(false)
   const what: What = kind === 'sura' ? { kind, n: sn } : { kind, n: jn }
-  const today = localDay()
+  const today = useToday()
   const draft = useMemo(() => makePlan(what, lines, after, withKhatma, today), [kind, sn, jn, lines, after, withKhatma, today]) // eslint-disable-line react-hooks/exhaustive-deps
   const { from, to } = rangeOf(what)
   const end = at(finishDay(draft, today))
@@ -252,7 +253,7 @@ function Current({ plan }: { plan: Plan }) {
   const W = WIRD[lang]
   const T = TODAY[lang]
   const { n, range } = useNames()
-  const today = localDay()
+  const today = useToday()
   const [pause, setPause] = useState(false)
   const [asking, setAsking] = useState(false)
   const paused = isPaused(plan, today)

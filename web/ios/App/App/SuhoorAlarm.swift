@@ -50,7 +50,7 @@ enum SuhoorAlarmScheduler {
         let title = LocalizedStringResource(stringLiteral: slot.sub.isEmpty ? s.title : "\(s.title) · \(slot.sub)")
         let snooze = AlarmButton(text: LocalizedStringResource(stringLiteral: s.snooze), textColor: .white, systemImageName: "zzz")
         let stop = AlarmButton(text: LocalizedStringResource(stringLiteral: s.stop), textColor: .white, systemImageName: "stop.circle")
-        // «غفوة» only while ten more minutes still ring before Fajr.
+        // «غفوة» only where ten more minutes still ring before Fajr.
         let withSnooze = SuhoorPlanCore.canSnooze(at: ringAt, fajr: slot.fajr)
         let alert: AlarmPresentation.Alert
         if #available(iOS 26.1, *) {
@@ -118,14 +118,15 @@ enum SuhoorAlarmScheduler {
         return Result(scheduled: scheduled, limit: limit)
     }
 
-    /// «غفوة»: the day's alarm stopped, again in ten minutes under the snooze id, if that still rings before Fajr.
+    /// «غفوة»: the day's alarm stopped, again in ten minutes under the snooze id, or, pressed late in the ring, two minutes
+    /// before Fajr (SuhoorPlanCore.pressedAt).
     static func snooze(day: String, fajr: Double, now: Date = Date()) async {
         guard let main = SuhoorPlanCore.alarmID(day: day), let later = SuhoorPlanCore.alarmID(day: day, snooze: true) else { return }
         try? AlarmManager.shared.stop(id: main)
         try? AlarmManager.shared.stop(id: later)
         try? AlarmManager.shared.cancel(id: later)
         let nowMs = now.timeIntervalSince1970 * 1000
-        guard let at = SuhoorPlanCore.snoozeAt(now: nowMs, fajr: fajr), let s = SuhoorPlanCore.load(), s.on else {
+        guard let at = SuhoorPlanCore.pressedAt(now: nowMs, fajr: fajr), let s = SuhoorPlanCore.load(), s.on else {
             AlertLogStore.event("suhoor snooze refused (past Fajr) day=\(day)")
             return
         }

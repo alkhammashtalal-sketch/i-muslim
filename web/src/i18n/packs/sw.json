@@ -646,7 +646,7 @@
   "label.fastDhulHijjah": "Ukumbusho wa siku kumi za Dhul Hijja",
   "when.fastArafah": "Jioni ya tarehe 8 Dhul Hijja, dakika {n} baada ya Magharibi",
   "when.fastAshura": "Jioni za tarehe 8 na 9 Muharram, dakika {n} baada ya Magharibi",
-  "when.fastShawwal": "Jioni ya Idi al-Fitr, dakika {n} baada ya Magharibi, ukumbusho mmoja",
+  "when.fastShawwal": "Jioni ya Idi al-Fitr au ya siku inayofuata, dakika {n} baada ya Magharibi, ukumbusho mmoja",
   "when.fastDhulHijjah": "Jioni ya siku ya mwisho ya Dhul Qaada, dakika {n} baada ya Magharibi",
   "title.fastArafah": "Kufunga Siku ya Arafa",
   "title.fastAshura": "Kufunga Tasua na Ashura",
@@ -3766,7 +3766,7 @@
   "cardNotifications": "Arifa za programu hii zimezimwa, kwa hiyo adhana haiwezi kukufikia.",
   "cardLocation": "Mahali hapajaruhusiwa. Chagua mji wako, au pawashe kwenye Mipangilio.",
   "cardAlarms": "Kengele hazijaruhusiwa, kwa hiyo adhana inafuata hali ya kimya.",
-  "cardExact": "«Kengele na vikumbusho» haijaruhusiwa, kwa hiyo adhana inaweza kuchelewa dakika chache.",
+  "cardExact": "«Kengele na vikumbusho» haijaruhusiwa, kwa hiyo adhana inaweza kuchelewa hadi saa moja.",
   "cardDnd": "Adhana haisikiki katika hali ya Usisumbue hadi uiruhusu.",
   "cardAllow": "Ruhusu sasa"
  },

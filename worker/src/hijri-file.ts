@@ -7,7 +7,10 @@
 // Eid typed is two days away, and the day between is «٣٠ رمضان», a day of fasting; held back with the Eid, every phone wrote
 // «١ شوال» on it and the published versions «عيد الفطر اليوم» (the recheck of 24 December). So from 19:00 of the evening its
 // month can first be spoken of, the month's shift goes into `months`, where the operator has not written it; and Dhul-Hijjah's
-// with the announcement that begins it, ten days before the Adha.
+// with the announcement that begins it, ten days before the Adha. It stays there once the Eid is said: its day is the Kingdom's
+// word, and a phone elsewhere goes by `months` alone. So does a month on Umm al-Qura's own day where the months named before it
+// would carry it off that day: words that leave a month of 28 or 31 days, where the later one stands for everyone (Shawwal 1449 a
+// day early, Dhul-Hijjah on its day: from the evening of Arafah, Karachi went a day ahead of it, 27 December 2026).
 // And for the readers of one number (the versions before `months`, and the native alarms, which know `offset` alone): where the
 // file has `months`, `offset` is the shift of the month it is about now, with the Eid the Kingdom announced; so Ramadan's never
 // stands in Shawwal, with nobody to set it back. Read once at night it serves the next day: from 19:00 of a 29th it is the
@@ -68,7 +71,8 @@ export function hijriFileAt(text: string, now: number): string {
     // the evening of the 29th before its month, at the earliest: the day before the month's first, or two when it is completed
     if (!month || !months || !kingdoms(e) || now < from - NTH[key] * DAY_MS) continue
     const name = monthKey(month.month)
-    if (name in months || Math.abs(month.shift) > 2 || (said && !month.shift)) continue
+    if (name in months || Math.abs(month.shift) > 2) continue
+    if (said && !month.shift && !shiftOf(calendarOf(shiftsOf(months)), month.month)) continue
     months[name] = month.shift
     file.months = months
     changed = true

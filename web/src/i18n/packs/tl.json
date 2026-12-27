@@ -698,7 +698,7 @@
   "label.fastDhulHijjah": "Paalala sa sampung araw ng Dhul-Ḥijjah",
   "when.fastArafah": "Gabi ng ika-8 ng Dhul-Ḥijjah, {n} minuto pagkatapos ng Maghrib",
   "when.fastAshura": "Mga gabi ng ika-8 at ika-9 ng Muḥarram, {n} minuto pagkatapos ng Maghrib",
-  "when.fastShawwal": "Gabi ng ʿĪd al-Fiṭr, {n} minuto pagkatapos ng Maghrib, isang paalala",
+  "when.fastShawwal": "Gabi ng ʿĪd al-Fiṭr o ng kasunod na araw, {n} minuto pagkatapos ng Maghrib, isang paalala",
   "when.fastDhulHijjah": "Gabi ng huling araw ng Dhul-Qaʿdah, {n} minuto pagkatapos ng Maghrib",
   "title.fastArafah": "Pag-aayuno sa Araw ng ʿArafah",
   "title.fastAshura": "Pag-aayuno sa Tāsūʿā' at ʿĀshūrā'",
@@ -3818,7 +3818,7 @@
   "cardNotifications": "Sarado ang mga notification ng app na ito, kaya hindi ka maaabot ng adhan.",
   "cardLocation": "Hindi pinapayagan ang lokasyon. Piliin ang iyong lungsod, o buksan ito sa Settings.",
   "cardAlarms": "Hindi pinapayagan ang mga alarm, kaya sumusunod ang adhan sa silent mode.",
-  "cardExact": "Hindi pinapayagan ang «Mga alarm at paalala», kaya maaaring mahuli ng ilang minuto ang adhan.",
+  "cardExact": "Hindi pinapayagan ang «Mga alarm at paalala», kaya maaaring mahuli nang hanggang isang oras ang adhan.",
   "cardDnd": "Hindi maririnig ang adhan sa Huwag Istorbohin hangga’t hindi mo ito pinapayagan.",
   "cardAllow": "Payagan ngayon"
  },
