@@ -654,7 +654,7 @@ describe('webview74-polyfills.js: the gap of a flex box (Chrome 84)', () => {
   })
   it('and its box shows where the writing is: the searches of the reciters and of the Mushaf as the languages’ own', () => {
     for (const [f, box] of [['src/v2/lang/lang.css', '.lp-search'], ['src/v2/reading/reading.css', '.rd-search'], ['src/v2/polish/reciters/reciters-premium.css', '.rcp .rd-search'], ['src/theme/kit/kit.css', '.ik-search'], ['src/v2/answer/answer.css', '.composer:not(.is-home) form']] as const)
-      expect(read(f), box).toMatch(new RegExp(`(?:^|\\n)${box.replace(/[.()]/g, '\\$&')}:focus-within \\{\\n\\s*(?:border-color|box-shadow|outline): `))
+      expect(read(f), box).toMatch(new RegExp(`(?:^|\\n)${box.replace(/[.()]/g, '\\$&')}:focus-within \\{\\n\\s*(?:border-color|box-shadow|outline):\\s`))
   })
   it('on a second line, over it alone', () => {
     const c = two()
