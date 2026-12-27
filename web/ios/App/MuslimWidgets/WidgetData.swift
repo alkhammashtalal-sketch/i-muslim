@@ -20,16 +20,17 @@ struct SeasonWord: Codable, Equatable {
 
 extension WidgetData {
     /// The windows that stand: the file's, and with a word newer than it the word's own Eids in the place of the file's, each from
-    /// its day's Fajr to its Maghrib, and no Ramadan past the Maghrib before Eid al-Fitr.
+    /// its day's Fajr to its Maghrib, and no Ramadan past the Maghrib before Eid al-Fitr. A file with no `season` at all is of a person
+    /// who turned the occasions' look off (or of a build without it): nothing hangs, whatever the word says.
     func seasons(_ word: SeasonWord?) -> [SeasonWindow] {
-        WidgetData.seasons(season ?? [], word, built: built) { date, key in
+        WidgetData.seasons(season, word, built: built) { date, key in
             days.first { $0.date == date }?.times.first { $0.key == key }?.at
         } before: { date in days.last { $0.date < date }?.date }
     }
 
     /// The same over the days' times alone: `at` a day's prayer, `before` the day before one, as far as the file goes.
-    static func seasons(_ mine: [SeasonWindow], _ word: SeasonWord?, built: Double, _ at: (String, String) -> Double?, before: (String) -> String?) -> [SeasonWindow] {
-        guard !mine.isEmpty || word != nil else { return [] }
+    static func seasons(_ file: [SeasonWindow]?, _ word: SeasonWord?, built: Double, _ at: (String, String) -> Double?, before: (String) -> String?) -> [SeasonWindow] {
+        guard let mine = file else { return [] }
         guard let w = word, w.at > built else { return mine }
         var out: [SeasonWindow] = []
         for (kind, date) in [("eidFitr", w.fitr), ("eidAdha", w.adha)] {

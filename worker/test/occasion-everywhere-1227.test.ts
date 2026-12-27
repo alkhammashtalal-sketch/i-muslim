@@ -136,7 +136,7 @@ describe('the widgets’ windows, what they cost and whose word they follow', ()
     const eve = maghrib('2027-05-15')
     const long = [{ kind: 'eidAdha', from: eve, to: maghrib('2027-05-19') }]
     const one = (d: string) => [{ kind: 'eidAdha', from: fajr(d), to: maghrib(d) }]
-    const asked = (season: object[], word: object | null) => JSON.parse(execFileSync(path.join(dir, 'season'), [JSON.stringify({ days, season, word })], { encoding: 'utf8' }))
+    const asked = (season: object[] | undefined, word: object | null) => JSON.parse(execFileSync(path.join(dir, 'season'), [JSON.stringify({ days, season, word })], { encoding: 'utf8' }))
     expect(asked(long, { adha: '2027-05-16', at: 2 })).toEqual(long)
     expect(asked(one('2027-05-16'), { adha: '2027-05-16', at: 2 })).toEqual(one('2027-05-16'))
     expect(asked(long, { adha: '2027-05-17', at: 2 })).toEqual(one('2027-05-17'))
@@ -144,6 +144,12 @@ describe('the widgets’ windows, what they cost and whose word they follow', ()
     // a word older than the file, or none: the file's
     expect(asked(long, { adha: '2027-05-17', at: 0 })).toEqual(long)
     expect(asked(long, null)).toEqual(long)
+    // no occasion near, the look on: the word's Eid hangs its star
+    expect(asked([], { adha: '2027-05-16', at: 2 })).toEqual(one('2027-05-16'))
+    expect(asked([], null)).toEqual([])
+    // the look turned off in the settings, or not in the build: the file has no `season`, and no word hangs anything
+    expect(asked(undefined, { fitr: '2027-05-15', adha: '2027-05-16', at: 2 })).toEqual([])
+    expect(asked(undefined, null)).toEqual([])
   }, 240_000)
 })
 
