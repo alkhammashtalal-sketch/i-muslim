@@ -198,6 +198,20 @@ describe('the Android guards', () => {
     expect(s).toMatch(/player\.start\(\);\s*return true;\s*\} catch \(Exception e\) \{\s*release\(\);\s*return false;/)
     expect(fs.existsSync(path.join(ROOT, 'web/android/app/src/main/res/raw/muslim_calm.wav'))).toBe(true)
   })
+  it('the notifications refused, so no «إيقاف» anywhere: the volume keys end the ring, there alone; and turned off in the app while it rings, it stops (the review of 27 Dec, finding 8)', () => {
+    const s = code(`${PKG}/suhoor/SuhoorService.java`)
+    const keys = s.slice(s.indexOf('private void keys()'), s.indexOf('private void release()'))
+    // with the notifications allowed the keys stay the phone's own volume, as before
+    expect(keys).toContain('if (session != null || NotificationManagerCompat.from(this).areNotificationsEnabled()) return;')
+    expect(keys).toMatch(/public void onAdjustVolume\(int direction\) \{\s*SuhoorStore\.noteStop\(SuhoorService\.this\);\s*stopNow\(\);/)
+    expect(keys).toContain('session.setActive(true);')
+    expect(s).toMatch(/play\(\);\s*keys\(\);\s*handler\.postDelayed\(/)
+    // and they are given back whenever the ring ends
+    for (const m of ['private void stopNow()', 'public void onDestroy()']) expect(s.slice(s.indexOf(m)).split('}')[0], m).toContain('endKeys();')
+    const pl = code(`${PKG}/suhoor/SuhoorAlarmPlugin.java`)
+    const off = pl.slice(pl.indexOf('public void configure('), pl.indexOf('public void enable('))
+    expect(off).toContain('if (!s.optBoolean("on")) getContext().stopService(new Intent(getContext(), SuhoorService.class));')
+  })
   it('the manifest and the plugin', () => {
     const m = read('web/android/app/src/main/AndroidManifest.xml')
     expect(m).toContain('android:name=".suhoor.SuhoorService"')

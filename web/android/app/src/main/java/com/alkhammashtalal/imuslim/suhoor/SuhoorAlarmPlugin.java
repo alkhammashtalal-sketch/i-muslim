@@ -1,5 +1,6 @@
 package com.alkhammashtalal.imuslim.suhoor;
 
+import android.content.Intent;
 import com.getcapacitor.JSArray;
 import com.getcapacitor.JSObject;
 import com.getcapacitor.Plugin;
@@ -84,6 +85,8 @@ public class SuhoorAlarmPlugin extends Plugin {
             call.resolve(r);
             return;
         }
+        // turned off while it rings: it stops too, not only the days ahead
+        if (!s.optBoolean("on")) getContext().stopService(new Intent(getContext(), SuhoorService.class));
         SuhoorStore.channel(getContext());
         JSObject r = new JSObject();
         r.put("scheduled", SuhoorStore.arm(getContext(), s));
