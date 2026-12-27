@@ -9,7 +9,9 @@ import { asPhone } from './helpers/as-phone'
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never the live link')
 test.beforeEach(() => test.skip(test.info().project.name !== 'mobile', 'the phone alone'))
 
-const DAY = new Date('2026-11-19T10:00:00+03:00')
+// «حبر» is the paper from Fajr to Maghrib and the night after it; with no place kept, from 06:00 to 18:00 (theme/ink-engine.ts). «مزخرف»
+// has the night's sky with no place at any hour. So an update is opened in the morning here, and a new install in the evening.
+const AT = { 'by day': new Date('2026-11-19T10:00:00+03:00'), fresh: new Date('2026-11-19T22:00:00+03:00') }
 for (const [w, h, top, foot] of [
   [320, 568, 20, 0],
   [390, 844, 47, 34],
@@ -22,7 +24,7 @@ for (const [w, h, top, foot] of [
         const page = await ctx.newPage()
         await (await ctx.newCDPSession(page)).send('Emulation.setSafeAreaInsetsOverride' as never, { insets: { top, bottom: foot, left: 0, right: 0 } } as never)
         await asPhone(page, { notifications: 'prompt', place: 'prompt', alarmKit: true })
-        await page.clock.setFixedTime(DAY)
+        await page.clock.setFixedTime(AT[kind])
         await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
         await page.route((u) => u.pathname.startsWith('/api/'), (r) => r.abort())
         await page.addInitScript(
@@ -42,8 +44,7 @@ for (const [w, h, top, foot] of [
         await expect(page.getByTestId('journey-perms')).toBeVisible()
         const sc = page.locator('.ji .ji-scroll')
         await expect(sc, 'drawn by «حبر»').toHaveCount(1)
-        if (kind === 'fresh') await expect(page.getByTestId('journey')).toHaveAttribute('data-light', 'night')
-        else await expect(page.getByTestId('journey')).not.toHaveAttribute('data-light', 'night')
+        await expect(page.getByTestId('journey')).toHaveAttribute('data-light', kind === 'fresh' ? 'night' : 'day')
         await page.evaluate(() => document.fonts.ready)
         await page.waitForTimeout(800)
         const area = () => page.screenshot({ clip: { x: 0, y: 0, width: w, height: top } })
