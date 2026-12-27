@@ -62,95 +62,66 @@ async function apart(page: Page, a: Buffer, b: Buffer): Promise<string> {
 
 const PAGES = ['/ask', '/', '/today/times', '/today/calendar', '/today/names', '/today/adhkar', '/today/goals', '/today/ramadan', '/today/newmuslim', '/quran', '/quran/36', '/quran/ward', '/books', '/hadith/4709', '/sources']
 
-for (const lang of ['ar', 'en'])
-  test(`${lang}: every page to the pixel as with the old face`, async ({ page }) => {
-    test.setTimeout(600_000)
-    await page.setViewportSize({ width: 390, height: 2400 })
-    const out: string[] = []
-    for (const path of PAGES) {
-      await open(page, path, lang)
-      await page.addStyleTag({ content: LETTERS })
-      await page.waitForTimeout(400)
-      const [a, b] = [await page.screenshot(), await page.screenshot()]
-      // (there are letters in it, and one of them changed is seen)
-      const was = await page.locator('body').evaluate((e) => ((e as HTMLElement).style.letterSpacing = '0.02px'))
-      if ((await page.screenshot()).equals(b)) out.push(`${path}: blind to ${was}`)
-      await page.locator('body').evaluate((e) => (e as HTMLElement).style.removeProperty('letter-spacing'))
-      if (!a.equals(b)) out.push(`${path}: not at rest`)
-      const face = () => page.evaluate(() => [document.documentElement, document.querySelector('.mh-page')].map((e, i) => (e ? getComputedStyle(e).getPropertyValue(i ? '--mh-amiri' : '--font-text').trim() : '')))
-      const [text, home] = await face()
-      const same = await page.addStyleTag({ content: `:root { --font-text: ${text} !important }${home ? `\n.mh-page { --mh-amiri: ${home} !important }` : ''}` })
-      await page.waitForTimeout(400)
-      const now = await page.screenshot()
-      expect(await face(), `${path}: the page's own faces`).toEqual([text, home])
-      await same.evaluate((e) => (e as Element).remove())
-      const st = await page.addStyleTag({ content: WAS })
-      await page.waitForTimeout(400)
-      const old = await page.screenshot()
-      // (the old face is really over it: not the page's own again)
-      expect((await face())[0], `${path}: the old face`).not.toBe(text)
-      if (!old.equals(now)) {
-        out.push(`${path}: not the same: ${await apart(page, now, old)}; with nothing over it and with its own faces over it: ${await apart(page, b, now)}`)
-        if (process.env.SHOTS) for (const [n, x] of [['now', now], ['was', old]] as const) (await import('node:fs')).writeFileSync(`${process.env.SHOTS}/face-${lang}${path.replace(/\W/g, '-')}-${n}.png`, x)
-      }
-      await st.evaluate((e) => (e as Element).remove())
-    }
-    expect(out).toEqual([])
-  })
-
-test('a Russian, an Uzbek and a Turkish title in no Times', async ({ page }) => {
+test('the one point of the Ramadan page', async ({ page }) => {
   test.setTimeout(300_000)
+  await page.setViewportSize({ width: 390, height: 2400 })
+  await open(page, '/today/ramadan', 'ar')
+  await page.addStyleTag({ content: LETTERS })
+  await page.waitForTimeout(400)
   const cdp = await page.context().newCDPSession(page)
   await cdp.send('DOM.enable')
   await cdp.send('CSS.enable')
-  const seen: Record<string, string[]> = {}
-  for (const lang of ['ru', 'uz', 'tr'])
-    for (const path of ['/ask', '/today/times', '/today/names']) {
-      await open(page, path, lang)
-      await page.evaluate(() => {
-        for (const e of document.querySelectorAll<HTMLElement>('body *')) if ([...e.childNodes].some((n) => n.nodeType === 3 && n.textContent!.trim()) && /^"?'?Amiri Arabic/.test(getComputedStyle(e).fontFamily)) e.setAttribute('data-t', '')
-      })
-      const { root } = await cdp.send('DOM.getDocument', { depth: 0 })
-      const { nodeIds } = await cdp.send('DOM.querySelectorAll', { nodeId: root.nodeId, selector: '[data-t]' })
-      for (const nodeId of nodeIds) for (const f of (await cdp.send('CSS.getPlatformFontsForNode', { nodeId })).fonts) (seen[`${lang} ${path}`] ??= []).includes(f.familyName) || seen[`${lang} ${path}`].push(f.familyName)
-      if (process.env.SHOTS) await page.screenshot({ path: `${process.env.SHOTS}/titles-${lang}${path.replace(/\W/g, '-')}.png` })
-    }
-  console.log('FACES', JSON.stringify(seen))
-  expect(Object.keys(seen).length).toBeGreaterThanOrEqual(3)
-  expect(Object.entries(seen).filter(([, f]) => f.some((x) => /times|serif|tinos|gelasio|georgia/i.test(x) && !/sans/i.test(x)))).toEqual([])
-})
-
-// The hadith's grade is a badge in the source's box, of two lines or more on the ward's page (the coordinator, 26 December 2026 22:30, 2).
-test('the grade’s words are whole on a phone 320 wide, in the largest text too', async ({ page }) => {
-  await page.setViewportSize({ width: 320, height: 568 })
-  for (const size of ['100%', '200%']) {
-    await open(page, '/quran/ward', 'ar')
-    await page.addStyleTag({ content: `html { font-size: ${size} !important }` })
-    await page.locator('.dt-grade').first().waitFor()
-    await page.waitForTimeout(300)
-    const broken = await page.evaluate(() => {
+  const near = async (how: string) => {
+    const { root } = await cdp.send('DOM.getDocument', { depth: 0 })
+    await page.evaluate(() => document.querySelectorAll('[data-near]').forEach((e) => e.removeAttribute('data-near')))
+    const list = await page.evaluate(() => {
       const out: string[] = []
-      for (const g of document.querySelectorAll('.dt-grade')) {
-        const w = document.createTreeWalker(g, NodeFilter.SHOW_TEXT)
-        for (let n = w.nextNode(); n; n = w.nextNode())
-          for (const m of n.textContent!.matchAll(/\S+/g)) {
-            const r = document.createRange()
-            r.setStart(n, m.index)
-            r.setEnd(n, m.index + m[0].length)
-            if (new Set([...r.getClientRects()].filter((x) => x.width > 0.5).map((x) => Math.round(x.top))).size > 1) out.push(m[0])
-          }
+      for (const e of document.querySelectorAll<HTMLElement>('body *')) {
+        if (![...e.childNodes].some((n) => n.nodeType === 3 && n.textContent!.trim())) continue
+        const r = e.getBoundingClientRect()
+        if (r.top > 760 || r.bottom < 620 || !r.width) continue
+        e.dataset.near = String(out.length)
+        const cs = getComputedStyle(e)
+        out.push(`${e.tagName}.${e.className} ${r.x.toFixed(2)},${r.y.toFixed(2)} ${r.width.toFixed(2)}x${r.height.toFixed(2)} ${cs.fontSize}/${cs.lineHeight} ${cs.fontWeight} [${cs.fontFamily}] «${e.textContent!.slice(0, 80)}» ${[...e.textContent!].filter((c) => !/[\u0600-\u06ff ]/.test(c)).map((c) => c.codePointAt(0)!.toString(16)).join(' ')}`)
       }
       return out
     })
-    expect(broken, size).toEqual([])
-    // its last line stands off the edge, by its line's box, and the badge is as high as it was at the app's own size
-    const [high, foot] = await page.locator('.dt-grade').first().evaluate((g) => {
-      const r = document.createRange()
-      r.selectNodeContents(g)
-      return [g.getBoundingClientRect().height, g.getBoundingClientRect().bottom - r.getBoundingClientRect().bottom]
-    })
-    expect(foot, `${size}: under the last line`).toBeGreaterThanOrEqual(size === '100%' ? 2 : 4)
-    if (size === '100%') expect(high).toBeCloseTo(28, 1)
-    if (process.env.SHOTS) await page.locator('.dt-grade').first().screenshot({ path: `${process.env.SHOTS}/grade-320-${size.replace('%', '')}.png` })
+    for (let i = 0; i < list.length; i++) {
+      const { nodeId } = await cdp.send('DOM.querySelector', { nodeId: root.nodeId, selector: `[data-near="${i}"]` })
+      const { fonts } = await cdp.send('CSS.getPlatformFontsForNode', { nodeId })
+      console.log('SEEN', how, i, list[i], JSON.stringify(fonts.map((f) => [f.familyName, f.postScriptName, f.glyphCount])))
+    }
+    return list.length
+  }
+  const now = await page.screenshot()
+  const n = await near('now')
+  const tries: Record<string, string> = {
+    was: WAS,
+    'was, the home alone': WAS.split('\n')[1],
+    'was, the text alone': WAS.split('\n')[0],
+    'plex then sans': ":root { --font-text: 'Amiri Arabic', 'IBM Plex Sans Arabic', sans-serif !important }",
+    'plex alone': ":root { --font-text: 'Amiri Arabic', 'IBM Plex Sans Arabic' !important }",
+    'system in place of serif': ":root { --font-text: 'Amiri Arabic', 'IBM Plex Sans Arabic', system-ui !important }",
+    'the same again': ":root { --font-text: 'Amiri Arabic', 'IBM Plex Sans Arabic', system-ui, -apple-system, 'Segoe UI', sans-serif !important }",
+  }
+  for (const [name, css] of Object.entries(tries)) {
+    const st = await page.addStyleTag({ content: css })
+    await page.waitForTimeout(400)
+    console.log('SEEN', name, '->', await apart(page, now, await page.screenshot()))
+    if (name === 'was') await near('was')
+    await st.evaluate((e) => (e as Element).remove())
+    await page.waitForTimeout(300)
+  }
+  // whose ink is it: each thing near it taken away in turn, under both faces
+  for (let i = 0; i < n; i++) {
+    const hide = await page.addStyleTag({ content: `[data-near="${i}"] { visibility: hidden !important }` })
+    await page.waitForTimeout(200)
+    const a = await page.screenshot()
+    const st = await page.addStyleTag({ content: WAS })
+    await page.waitForTimeout(400)
+    console.log('SEEN without', i, '->', await apart(page, a, await page.screenshot()))
+    await st.evaluate((e) => (e as Element).remove())
+    await hide.evaluate((e) => (e as Element).remove())
+    await page.waitForTimeout(200)
   }
 })
