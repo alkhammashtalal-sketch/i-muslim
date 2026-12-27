@@ -103,7 +103,7 @@ public final class SuhoorStore {
     static void keepGlobal(Context ctx, int g, long at) {
         if (g == SuhoorRules.NO_GLOBAL) return;
         SharedPreferences sp = prefs(ctx);
-        if (!SuhoorRules.fresher(at, sp.getLong("globalAt", -1))) return;
+        if (!SuhoorRules.fresher(at, sp.getLong("globalAt", -1), System.currentTimeMillis())) return;
         SharedPreferences.Editor e = sp.edit().putInt("global", Math.max(-2, Math.min(2, g)));
         if (at >= 0) e.putLong("globalAt", at);
         e.apply();
@@ -125,7 +125,7 @@ public final class SuhoorStore {
     static void keepRamadanOn(Context ctx, int on, long at) {
         if (on < 0) return;
         SharedPreferences sp = prefs(ctx);
-        if (!SuhoorRules.fresher(at, sp.getLong("ramadanOnAt", -1))) return;
+        if (!SuhoorRules.fresher(at, sp.getLong("ramadanOnAt", -1), System.currentTimeMillis())) return;
         SharedPreferences.Editor e = sp.edit().putBoolean("ramadanOn", on == 1);
         if (at >= 0) e.putLong("ramadanOnAt", at);
         e.apply();
@@ -142,7 +142,7 @@ public final class SuhoorStore {
     static void keepEids(Context ctx, SuhoorRules.Eids e, long at) {
         if (e == null || at < 0) return;
         SharedPreferences sp = prefs(ctx);
-        if (!SuhoorRules.fresher(at, sp.getLong("eidsAt", -1))) return;
+        if (!SuhoorRules.fresher(at, sp.getLong("eidsAt", -1), System.currentTimeMillis())) return;
         sp.edit().putString("eidFitr", e.fitr).putString("eidAdha", e.adha).putLong("eidsAt", at).apply();
     }
 

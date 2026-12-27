@@ -235,12 +235,18 @@ public class SuhoorRulesMain {
             case "fresher": {
                 // occasions-148 (fake-clock F2): an older read never replaces a newer one
                 o.append("\"fresher\":[")
-                 .append(SuhoorRules.fresher(3000, -1)).append(',')
-                 .append(SuhoorRules.fresher(-1, -1)).append(',')
-                 .append(SuhoorRules.fresher(3000, 5000)).append(',')
-                 .append(SuhoorRules.fresher(-1, 5000)).append(',')
-                 .append(SuhoorRules.fresher(5000, 5000)).append(',')
-                 .append(SuhoorRules.fresher(7000, 5000)).append(']');
+                 .append(SuhoorRules.fresher(3000, -1, 9000)).append(',')
+                 .append(SuhoorRules.fresher(-1, -1, 9000)).append(',')
+                 .append(SuhoorRules.fresher(3000, 5000, 9000)).append(',')
+                 .append(SuhoorRules.fresher(-1, 5000, 9000)).append(',')
+                 .append(SuhoorRules.fresher(5000, 5000, 9000)).append(',')
+                 .append(SuhoorRules.fresher(7000, 5000, 9000)).append("],\"clock\":[")
+                 // set a month ahead and back: the read kept from then refuses nothing, and one of the page's from then replaces nothing
+                 .append(SuhoorRules.fresher(9000, 9000 + 30 * DAY, 9000)).append(',')
+                 .append(SuhoorRules.fresher(9000 + 30 * DAY, 8000, 9000)).append(',')
+                 .append(SuhoorRules.fresher(-1, 9000 + 30 * DAY, 9000)).append(',')
+                 .append(SuhoorRules.fresher(9000 + 4 * MIN, 9000, 9000)).append(',')
+                 .append(SuhoorRules.dated(9000 + 30 * DAY, 9000)).append(']');
                 break;
             }
             case "near": {

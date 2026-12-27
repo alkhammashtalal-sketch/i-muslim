@@ -18,7 +18,7 @@ import java.util.List;
 //   U <start> <fajr>                            → ringUntil
 //   C <day> <snooze 0|1>                        → code
 //   N <t> <lastRing> <on 0|1> <global|N> <slot>… → nearSuhoor (a goal alarm at t within 2 min of a suhoor alarm)
-//   F <at> <had>                                 → fresher (a server offset read at `at` replaces one read at `had`)
+//   F <at> <had> <now>                           → fresher (a server offset read at `at` replaces one read at `had`)
 //   X <on 0|1> <now> <max> <global|N> <ramadanOn 0|1> <slot>… → wanted, the Ramadan days dropped while «ramadan» is off
 //                                                  (slot: as W's, with ",r" after for a Ramadan day; occasions-148 review)
 //   M <id> <at> <g1;g2> <needs|0> <pending 0|1> <global|N> <readAt> <now> → moonStep (a fasting notification by the offset)
@@ -125,7 +125,7 @@ public class FakeClockSuhoorServer {
                     break;
                 }
                 case "F":
-                    out.println(SuhoorRules.fresher(Long.parseLong(p[1]), Long.parseLong(p[2])));
+                    out.println(SuhoorRules.fresher(Long.parseLong(p[1]), Long.parseLong(p[2]), Long.parseLong(p[3])));
                     break;
                 default:
                     out.println("null");

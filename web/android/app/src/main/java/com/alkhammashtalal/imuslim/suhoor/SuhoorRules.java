@@ -260,12 +260,20 @@ public final class SuhoorRules {
     /** No goal «منبّه» within this of a suhoor alarm (suhoor.ts SUHOOR_GOAL_APART_MS; GoalActionsCore.swift `apart`). */
     public static final long GOAL_APART_MS = 2 * 60_000L;
 
+    /** A read's time as it may be believed at `now`: -1 (no time) for one dated after now. The phone's clock was set ahead
+     *  when it was made, and set back since: such a date would refuse every read until its own day came (the server's
+     *  review of 27 Dec, 5). Five minutes are left for a clock the network sets right. */
+    public static long dated(long at, long now) {
+        return at > now + 5 * 60_000L ? -1 : at;
+    }
+
     /** Whether a server offset read at `at` (ms; -1: no time, the page never read the server) replaces the one kept,
      *  read at `had` (-1: none kept with a time). An older read never replaces a newer one (occasions-148, fake-clock F2:
      *  a page offline at an open sends its last good value, which may be older than this side's own read). */
-    public static boolean fresher(long at, long had) {
-        if (had < 0) return true;
-        return at >= 0 && at >= had;
+    public static boolean fresher(long at, long had, long now) {
+        long kept = dated(had, now);
+        if (kept < 0) return true;
+        return dated(at, now) >= kept;
     }
 
     /** Whether a goal's alarm at `t` would come within GOAL_APART_MS of a suhoor alarm: the one that rang last (`lastRing`,

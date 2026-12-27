@@ -338,12 +338,12 @@ class AndroidModel {
     if (saved) {
       // SuhoorStore.keepGlobal(g, at): the fresher of the page's (its read time) and this side's own read (occasions-148)
       const at = typeof saved.globalAt === 'number' ? Math.trunc(saved.globalAt) : -1
-      if (typeof saved.global === 'number' && (await this.java.send(`F ${at} ${this.suhoorGlobalAt}`)) === 'true') {
+      if (typeof saved.global === 'number' && (await this.java.send(`F ${at} ${this.suhoorGlobalAt} ${this.now()}`)) === 'true') {
         this.suhoorGlobal = Math.max(-2, Math.min(2, saved.global))
         if (at >= 0) this.suhoorGlobalAt = at
       }
       // SuhoorStore.keepRamadanOn: the page's switch by the same rule (occasions-148 review)
-      if (typeof saved.ramadanOn === 'boolean' && (await this.java.send(`F ${at} ${this.suhoorRamadanOnAt}`)) === 'true') {
+      if (typeof saved.ramadanOn === 'boolean' && (await this.java.send(`F ${at} ${this.suhoorRamadanOnAt} ${this.now()}`)) === 'true') {
         this.suhoorRamadanOn = saved.ramadanOn
         if (at >= 0) this.suhoorRamadanOnAt = at
       }
