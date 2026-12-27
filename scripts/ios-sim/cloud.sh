@@ -13,6 +13,8 @@
 #           the unit suite refuses pictures drawn from other code), for a person to look at and commit
 #   journey what the first opening of 1.4.0 tells, with real presses and the phone's own requests (journey/JourneyUITests.swift)
 #   swift   no simulator: all the Swift compiled, the units that build it, the fake clock's 72 hours twice (27 Dec 2026, 12:50)
+#   widgets every widget of the home screen at every size, in Ramadan and on Eid al-Fitr (Talal, 27 Dec 2026 15:30), by the extension's own
+#           views inside the simulator (widgets/SeasonRender.swift), and what stands under the ornament counted; LIST: the languages
 # cloud.sh build | cloud.sh kb | cloud.sh shots | cloud.sh journey | cloud.sh looks. APP: the checkout of the code under test. OUT: what is uploaded.
 # WORK: the simulator tests' own build, not uploaded. A run starts from an empty machine, so nothing is ever deleted here.
 # THE DATA: data/processed is not in git (CLAUDE.md §7), so the app is built without the offline copy, as in ios-duo.yml:
@@ -266,7 +268,28 @@ swift() {
   return $bad
 }
 
-case "${1:-}" in build | kb | shots | journey | looks | swift) ;; *) echo "cloud.sh build | kb | shots | journey | looks | swift" >&2; exit 2 ;; esac
+# The samples are the file the app writes, made here by the app's own code from our own server (v11); nothing of it is uploaded but pictures.
+widgets() {
+  local here w src sdk langs=${LIST:-ar en ml}; here=$(cd "$(dirname "$0")" && pwd)
+  { date; git -C "$APP" log --oneline -1; xcodebuild -version | tr '\n' ' '; uname -m; } > "$RES"
+  { (cd "$APP/worker" && npm ci) && (cd "$APP/web" && npm ci); } > "$OUT/npm.log" 2>&1 || { echo "npm ci failed" >> "$RES"; tail -20 "$OUT/npm.log"; return 1; }
+  cp "$here/widgets/season-samples.test.ts" "$APP/worker/test/zz-season-samples.test.ts"
+  (cd "$APP/worker" && SEASON_SAMPLES="$WORK/samples" SEASON_LANGS="$langs" NO_COLOR=1 npx vitest run --maxWorkers=1 test/zz-season-samples.test.ts) > "$OUT/samples.log" 2>&1 || { echo "no samples" >> "$RES"; tail -30 "$OUT/samples.log" >> "$RES"; return 1; }
+  grep -E '^(ar|en|[a-z]{2}) season' "$OUT/samples.log" >> "$RES"
+  w=$APP/web/ios/App/MuslimWidgets; src=$WORK/season-src; mkdir -p "$src/main"
+  cp "$w"/*.swift "$src/"; for f in FastingCountdown TasbihSession PrayerCountdown OpenPageIntent PrayerPlan SkyArt; do cp "$APP/web/ios/App/Shared/$f.swift" "$src/"; done
+  sed -i '' 's/^@main$//' "$src/Widgets.swift"; cp "$here/widgets/SeasonRender.swift" "$src/main/main.swift"
+  sdk=$(xcrun --sdk iphonesimulator --show-sdk-path)
+  xcrun --sdk iphonesimulator swiftc -O -target "$(uname -m)-apple-ios17.0-simulator" -sdk "$sdk" -D MAWAQIF_REVIEWED -o "$WORK/season-render" "$src"/*.swift "$src/main/main.swift" > "$OUT/swiftc.log" 2>&1
+  [ -x "$WORK/season-render" ] || { echo "the renderer was not built" >> "$RES"; grep error: "$OUT/swiftc.log" | sort -u | head -20 >> "$RES"; return 1; }
+  UDID=$(sim create widgets "com.apple.CoreSimulator.SimDeviceType.${DEVICE:-iPhone-17-Pro-Max}" "com.apple.CoreSimulator.SimRuntime.${RUNTIME:-iOS-26-2}") || return 1
+  sim boot "$UDID"; sim bootstatus "$UDID" -b > /dev/null
+  within 3600 xcrun simctl spawn "$UDID" "$WORK/season-render" "$w" "$WORK/samples" "$OUT/widgets" "${langs// /,}" > "$OUT/render.log" 2>&1; local r=$?
+  tail -80 "$OUT/render.log" >> "$RES"; ls "$OUT/widgets" | wc -l >> "$RES"
+  return $r
+}
+
+case "${1:-}" in build | kb | shots | journey | looks | swift | widgets) ;; *) echo "cloud.sh build | kb | shots | journey | looks | swift | widgets" >&2; exit 2 ;; esac
 "$1"; r=$?
 [ -n "$UDID" ] && sim shutdown "$UDID" > /dev/null 2>&1
 [ "$1" = build ] || date >> "$RES"
