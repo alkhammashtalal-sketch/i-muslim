@@ -538,6 +538,19 @@ describe('webview74-polyfills.js: the gap of a flex box (Chrome 84)', () => {
     expect(row('rtl', {}, item('rtl'), item('ltr'))).toEqual([{}, { 'margin-right': '8px' }])
     expect(row('ltr', { flexDirection: 'row-reverse' }, item('ltr'), item('rtl'))).toEqual([{}, { 'margin-right': '8px' }])
   })
+  // the situations and the adhkar in «حبر»: the grade stands before who relates the hadith by its `order`, and «صحيح» lay against «رواه مسلم»
+  it('by the order the items stand in, not by their place in the page', () => {
+    const [by, grade, more] = [new Box({}, ''), new Box({ order: '-1' }, ''), new Box({}, '')]
+    run(new Box({ display: 'flex', columnGap: '12px' }, '.row', [by, grade, more]))
+    expect([by, grade, more].map((b) => b.set)).toEqual([{ 'margin-right': '12px' }, {}, { 'margin-right': '12px' }])
+  })
+  // the qibla's rows and the calendar's «القادم»: the arrow and the day are pushed to the row's end by an auto margin
+  it('an item pushed away by an auto margin: the gap is on the far side of the one before it', () => {
+    const pushed = Object.assign(new Box({}, ''), { computedStyleMap: () => ({ get: (p: string) => (p === 'margin-right' ? 'auto' : '0px') }) })
+    const [words, last] = [new Box({}, ''), new Box({}, '')]
+    run(new Box({ display: 'flex', columnGap: '12px' }, '.row', [words, pushed, last]))
+    expect([words, pushed, last].map((b) => b.set)).toEqual([{ 'margin-left': '12px' }, {}, { 'margin-right': '12px' }])
+  })
   it('a child with no box of its own leaves its place to what is in it: the sura’s name, its order and its count', () => {
     const [name, order, count, aside] = [new Box({}, ''), new Box({}, ''), new Box({}, ''), new Box({}, '')]
     const inner = new Box({ display: 'contents' }, '', [name, order, count])
@@ -587,6 +600,8 @@ describe('webview74-polyfills.js: the gap of a flex box (Chrome 84)', () => {
       ['v2/home/sky/look-settings.css', '.v2-look', '.v2-look-pic'],
       ['v2/home/builder/builder.css', '.bd-opt.is-big', '.bd-opt.is-big .bd-opt-pic'],
       ['v2/polish/settings/settings-premium.css', '.sp-ornate .sp-look-th', '.sp-ornate .sp-look-pic'],
+      // the books' spines: no title and no gold lines on Android 10 (the walk's pictures, 27 December 2026)
+      ['library/premium/library-premium.css', '.lbp-sp', '.lbp-cap'],
     ]) {
       const of = (sel: string) => css(file).match(new RegExp(`(?:^|\\})\\s*${sel.replace(/\./g, '\\.')} \\{([^}]*)\\}`))?.[1] ?? ''
       expect(of(pic), pic).toMatch(/width: 100%/)

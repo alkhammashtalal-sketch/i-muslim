@@ -581,6 +581,16 @@ test('4. 44 to the finger; the title in the middle; the end above the bar; the f
       if (Math.abs(t.off) > 1) bad.push(`${at}: the title ${t.off.toFixed(1)} from the middle`)
       if (t.top < 47) bad.push(`${at}: the title under the clock, ${t.top.toFixed(1)}`)
       const frames = page.locator('.ik-page').locator('.ik-btn, .ik-chip, .ik-seg button, .ai-time .ik-star, .mq-stage, .mq-nx, .ni-md, .li .stage .cap, .li .stage .noface, .li .cd-make, .li .pm-mode-btn, .sb-sc').filter({ visible: true })
+      // a text a frame is laid round is one piece (kit.css .ik-framed is a column): in two, a word stands on a line of its own
+      // («شَيْءٍ ۖ» in a name's ayah, 27 December 2026)
+      for (const b of await page.evaluate(() =>
+        [...document.querySelectorAll<HTMLElement>('.ik-page .ik-framed')]
+          .filter((e) => e.checkVisibility() && /flex$/.test(getComputedStyle(e).display))
+          .map((e) => [...e.childNodes].filter((k) => (k.nodeType === 3 ? !!k.textContent?.trim() : k instanceof HTMLSpanElement && !/^(absolute|fixed)$/.test(getComputedStyle(k).position))))
+          .filter((k) => k.length > 1)
+          .map((k) => `a framed text in ${k.length} pieces: ${k.map((x) => x.textContent?.trim().slice(0, 14)).join(' | ')}`),
+      ))
+        bad.push(`${at}: ${b}`)
       const some = await frames.count()
       for (let i = 0; i < Math.min(some, 14); i++) for (const b of await offCentre(page, frames.nth(i))) bad.push(`${at}: ${b}`)
       const end = await page.evaluate(() => {

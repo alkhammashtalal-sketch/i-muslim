@@ -48,7 +48,8 @@ const ORIGINAL = { theme: meta('theme-color')?.content ?? '#9FC0E8', scheme: met
  *  welcome says of its own top; nothing on the home (null), which speaks for itself. While «الإعدادات» or the first opening
  *  covers a page (coverHome), this is what is at the top, over that page's word. */
 let clock: { word: ReturnType<typeof clockOver>; rank: Rank } | null = null
-function statusBar(night: boolean | null) {
+/** `page`: the page's own colour, for an Android web view that ends at the bars. */
+function statusBar(night: boolean | null, page?: string) {
   const rank = covered ? OVER.layer : OVER.style
   if (clock && (night === null || clock.rank !== rank)) {
     clock.word.drop()
@@ -56,8 +57,9 @@ function statusBar(night: boolean | null) {
   }
   if (night === null) return
   const ground = night ? 'night' : 'paper'
-  if (clock) clock.word.to(ground)
-  else clock = { word: clockOver(ground, rank), rank }
+  const ends = { top: page, bottom: page }
+  if (clock) clock.word.to(ground, ends)
+  else clock = { word: clockOver(ground, rank, ends), rank }
 }
 
 /** The home and the welcome keep their look in both styles (Talal 15 Dec 10:16 «لا خل الرأيسية مثل ما هي»; CLAUDE.md §8's
@@ -86,7 +88,7 @@ export function coverHome(on: boolean) {
   if (!shown) return
   if (moved) applyInk(shown)
   // over a page of the style nothing changes but whose word the clock takes
-  else if (shown.style === 'ink') statusBar(shown.variant === 'night')
+  else if (shown.style === 'ink') statusBar(shown.variant === 'night', themeColorOf(shown))
 }
 /** A question asked on the home is answered at the home's own address («/», App.tsx), and what shows is «اسأل», a page of the style
  *  (theme/ask/AskInk.tsx): the home's mark is off while it shows. With it on, every shared rule of «حبر» stood aside there: the texts'
@@ -127,7 +129,7 @@ export function applyInk(s: InkState) {
   }
   meta('theme-color')?.setAttribute('content', themeColorOf(s))
   meta('color-scheme')?.setAttribute('content', s.variant === 'night' ? 'dark' : 'light')
-  statusBar(s.variant === 'night')
+  statusBar(s.variant === 'night', themeColorOf(s))
 }
 
 let started: ReturnType<typeof createInkSwitch> | null = null

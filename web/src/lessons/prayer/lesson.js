@@ -677,7 +677,7 @@ function quranBlock(say, withAudio) {
   const showTafsir = () => {
     const A = DATA.quran[state.ayah]
     tafsir.replaceChildren(
-      h('p', { class: 'src', style: 'margin:0' }, h('strong', { text: t.tafsirH(A.ref) })),
+      h('p', { class: 'src', style: 'margin:0' }, h('strong', { text: t.tafsirH(state.lang === 'ar' ? ar(A.ref) : `${A.sura}:${A.aya}`) })),
       ayahPart(A, 'muyassar', 'p', { class: 'ar', lang: 'ar', dir: 'rtl' }),
       h('p', { class: 'src' }, h('span', { text: t.quranSrc }), h('a', { href: A.url_muyassar, target: '_blank', rel: 'noopener', text: t.openTafsir })),
     )

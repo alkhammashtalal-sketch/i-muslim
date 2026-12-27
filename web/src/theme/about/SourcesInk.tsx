@@ -3,6 +3,7 @@
 // when the reader's style is «حبر». The page is its own (v2/sources/Sources.tsx), handed here whole, word for word: its
 // opening in the headpiece, then its rows, its groups, what it follows, «وجدت خطأ؟», the fonts' line, the du'a and its sheets.
 import type { ReactNode } from 'react'
+import { SOURCES_INK } from '../../v2/ink-frames-rules8'
 import { InkDivider, InkHeadpiece, InkMarks, InkPage } from '../kit'
 import { tied } from './tied'
 import './sources-ink.css'
@@ -10,7 +11,8 @@ import './sources-ink.css'
 export default function SourcesInk({ title, children }: { title: string; children: ReactNode }) {
   const all = children as ReactNode[]
   return (
-    <InkPage title={title} testId="sources-ink" className="sri">
+    // (the rows centred by the page's own watch: Sources.tsx watches from the opening's place, which here is the headpiece alone)
+    <InkPage title={title} testId="sources-ink" className="sri" frames={SOURCES_INK}>
       <InkHeadpiece>
         <div className="ik-opening">{tied(all[0])}</div>
       </InkHeadpiece>

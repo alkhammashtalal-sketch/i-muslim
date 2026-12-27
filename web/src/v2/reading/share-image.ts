@@ -7,6 +7,7 @@
 // harakat and dotted the final yeh. Every other text (the sura's title, the name, a hadith, a saying) stays in Amiri.
 import { HAFS, inkSpacing, LINE_GAP, loadHafs } from '../cards/draw'
 import { joinOf } from '../daily/arabic-marks'
+import { wholeNumber } from '../../quran/whole-number'
 import type { StoreMark } from './store-mark'
 import { drawQr, qrModules } from './store-qr'
 
@@ -52,7 +53,7 @@ function wrap(ctx: CanvasRenderingContext2D, text: string | string[], width: num
 
 /** A waqf mark, the sajda mark or the ayah's number, written apart in source (أ)'s text: kept on the line of the word
  *  before it (the cards' rule, ../cards/draw.ts wrapText, with ۩ too: al-Alaq 19 would open a line with it). */
-const CLINGS = /^[\u06D6-\u06DD\u06E9\u0660-\u0669]+$/
+const CLINGS = /^[\u06D6-\u06DD\u06E9\u0660-\u0669\u202E\u202C]+$/
 
 /** The ayah's lines that fit `width`, breaking between words only, a mark or the number never at a line's head. */
 function wrapAyah(ctx: CanvasRenderingContext2D, text: string, width: number): string[] {
@@ -85,7 +86,7 @@ async function hafsReady(text: string) {
  *  (`fits` false: the smallest, which does not). `up` and `down`: its ink over the first line's middle and under the
  *  last's. The context's baseline is the middle, its direction right to left. */
 export function fitAyah(ctx: CanvasRenderingContext2D, text: string, num: string, from: number, min: number, maxW: number, maxH: number, lh: number) {
-  const full = `${text.trim()} ${num}`
+  const full = `${text.trim()} ${wholeNumber(num, HAFS)}`
   let out = { size: from, font: '', lines: [] as string[], lh: 0, up: 0, down: 0, height: Infinity, fits: false }
   for (let size = from; size >= min; size -= 2) {
     const font = `400 ${size}px ${HAFS}`
