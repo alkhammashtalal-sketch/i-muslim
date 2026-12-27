@@ -571,7 +571,7 @@
     ],
     "words": "نعم، وسّط كلمات صفحة «اللغة» بالأداة نفسها، وتدخل مع الصور المرجعية. وزر اللغة في الرئيسية كما صححته.",
     "change": "the languages' names and their badges by their ink, up and down, inside rows of the same height (web/src/v2/ink-frames-rules8.ts LANG_INK); on «يومك» the word of the language button in the middle of its pill. No size, colour or order is changed",
-    "alsoMoved": "of another kind than the ink's: a row of one line whose check's place wraps under a wide badge («Filipino» in English at 390) had its words 4.3 px over the middle of the row, and stands in it (align-content of .lp-row, lang.css). Told to the coordinator, item 39 of for-coordinator-1225.md, with what was found beside it and not changed: the check under the name there",
+    "alsoMoved": "of another kind than the ink's: a row of one line whose check's place wraps under a wide badge («Filipino» in English at 390) had its words 4.3 px over the middle of the row, and stands in it (align-content of .lp-row, lang.css). Told to the coordinator, item 39 of for-coordinator-1225.md, with what was found beside it and not changed: the chosen language's check comes under its name there, and its words stand 11.5 px over the middle of their row",
     "pictures": {
       "state": "not taken: the references stand as they were, and are renewed once with the others after the last head"
     },
