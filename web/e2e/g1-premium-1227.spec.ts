@@ -118,7 +118,7 @@ const lined = (page: Page, within = '#main') =>
   )
 
 const GOALS = (lang: string) => [
-  { id: 'pg1', title: lang === 'en' ? 'Read a juz' : 'قراءة جزء', createdAt: '2026-12-01', doneDays: ['2026-12-01', '2026-12-03', '2026-12-05', '2026-12-08'], target: 30, reminder: { on: true, times: ['18:30'], repeat: { type: 'weekly', days: [4] }, sound: 'default', message: '' } },
+  { id: 'pg1', title: lang === 'en' ? 'Read a juz' : 'قراءة جزء', createdAt: '2026-12-01', doneDays: ['2026-12-01', '2026-12-03', '2026-12-05', '2026-12-08'], target: 30, reminder: { on: true, times: ['18:30'], repeat: 'weekdays', weekdays: [4], start: '2026-12-01', span: { kind: 'none' }, style: 'notification', sound: 'calm', message: '', slot: 0 } },
 ]
 for (const look of ['ink', 'ornate'] as const) {
   test.describe(look === 'ink' ? '«حبر»' : '«مزخرف»', () => {
@@ -180,9 +180,11 @@ for (const look of ['ink', 'ornate'] as const) {
               await page.goto(`/today/qibla?lang=${lang}`)
               await ready(page)
             }
-            await expect(page.locator('#main'), at).toContainText('طائف')
+            // the qibla's page in «مزخرف» has the place in a button over its main part (QiblaPremium.tsx qp-placebtn)
+            const whole = at === 'qibla' && look === 'ornate' ? page.getByTestId('qp-page') : page.locator('#main')
+            await expect(whole, at).toContainText('طائف')
             await rest(page, 900)
-            expect(await page.locator('#main').innerText(), `${at}: the city's English name`).not.toMatch(/\bTa['’]?if\b/i)
+            expect(await whole.innerText(), `${at}: the city's English name`).not.toMatch(/\bTa['’]?if\b/i)
           }
         })
       test(`4 the adhkar: no green but the grade's, no line under a button (${lang}, ${w})`, async ({ page }) => {
