@@ -24,7 +24,7 @@
         // an item's own margin under nothing brings it nearer by design (a heading's count, 4 of its 10): the margin the fill-in wrote on it is
         // the gap with that one in it
         const m = parseFloat(kids[i].style.marginLeft || kids[i].style.marginRight), want = m < gap ? Math.max(m, 0) : gap
-        if (apart < want - 1.5) out.push(name(kids[i - 1]) + ' and ' + name(kids[i]) + ' ' + Math.round(apart * 10) / 10 + ' apart, not ' + want)
+        if (apart < want - 1.5) out.push(name(kids[i - 1]) + ' and ' + name(kids[i]) + ' ' + Math.round(apart * 10) / 10 + ' apart, not ' + want + ' (in ' + name(e) + ': «' + [kids[i - 1], kids[i]].map((k) => (k.textContent || '').trim().slice(0, 24)).join('» «') + '»)')
       }
     }
     // a text the frame is laid round is one piece (theme/kit/kit.css .ik-framed, a column): in two, a word stands on a line of its own
