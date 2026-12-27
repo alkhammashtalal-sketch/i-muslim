@@ -25,6 +25,12 @@ describe('a row of the known answers', () => {
     expect(known('books', 'near: button.lbp-sp[library-spine] and button.lbp-sp[library-spine] 2.0 px apart')).toBe(true)
     expect(known('books', 'near: button.lbp-sp[library-spine] and button.lbp-all 2.0 px apart')).toBe(false)
   })
+  it('lets off a day’s number as far as the days stand, 3 px up in every cell, and no further', () => {
+    const day = (off: string) => `390×844 centre: button.dt-cal-day «12 20: above/under ${off} px in 52`.slice('390×844 '.length)
+    expect(known('calendar', day('7.0/13.8'))).toBe(true)
+    expect(known('calendar', day('5.0/20.0'))).toBe(false)
+    expect(known('calendar', 'centre: button.dt-chip «12 20: above/under 7.0/13.8 px in 52')).toBe(false)
+  })
   it('lets off a point or two of a title’s face on its spine, not a title cut', () => {
     expect(known('books', 'clip: «رياض الصالحين» (span) cut 1.8 px by span.lbp-spt.is-more')).toBe(true)
     expect(known('books', 'clip: «رياض الصالحين» (span) cut 9.4 px by span.lbp-spt.is-more')).toBe(false)

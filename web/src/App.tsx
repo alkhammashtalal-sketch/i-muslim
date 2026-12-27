@@ -55,7 +55,7 @@ import { watchBleed } from './components/bleed'
 import { OnceOpened, warmScreens, whenOnline } from './lazy-screens'
 import { WORD_MEANINGS_SOURCE } from './v2/daily/flags'
 import { useInk } from './v2/use-ink'
-import { BAR_INK } from './v2/ink-frames-rules8'
+import { BAR_INK, PAGE_INK } from './v2/ink-frames-rules8'
 
 // Inside the iOS/Android app only (reply 0033 §ب3): local alerts, a tapped alert's page, the meanings kept offline.
 // Everything not on the welcome or the first screen of «يومك» is loaded when first opened (add-on 0072-add160 §ب12;
@@ -606,6 +606,8 @@ export default function App() {
   }, [])
   // the bar's language button centred by its ink (CLAUDE.md §8; ink-frames-rules8.ts): its header watched
   const barInk = useInk(true, BAR_INK)
+  // the grades, the badges and the reader's choices on every page (PAGE_INK): the shell watched
+  const pageInk = useInk(false, PAGE_INK)
 
   const suggestionChips = (
     <div className="suggestions">
@@ -733,7 +735,7 @@ export default function App() {
   return (
     <I18nContext.Provider value={i18n}>
       {/* While the welcome is up (a modal over everything), the page behind it takes no focus nor touch (0055 ب). */}
-      <div className={`shell${showNav ? ' has-v2-nav' : ''}${inHadith ? ' is-hadith' : ''}`} inert={Boolean(welcome && !inLang) || journey} data-answer={turns.length > 0 || undefined}>
+      <div ref={pageInk} className={`shell${showNav ? ' has-v2-nav' : ''}${inHadith ? ' is-hadith' : ''}`} inert={Boolean(welcome && !inLang) || journey} data-answer={turns.length > 0 || undefined}>
         <aside className="aside" aria-hidden="true">
           <p className="aside-name wordmark" lang="ar">
             مسلم

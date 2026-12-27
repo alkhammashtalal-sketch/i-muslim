@@ -35,6 +35,7 @@ export const LBP_FRAMES: Record<string, InkAxes> = {
   '.lbp-rd': 'both',
   '.lbp .rd-tabs > button': 'both',
   '.lbp-tjw-chev': 'both',
+  '.lbp-tjw-t': 'y',
   '.lbp-cta': 'both',
   '.lbp-cta2': 'both',
   '.lbp-close': 'both',

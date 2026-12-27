@@ -195,6 +195,11 @@ describe('android-css74.ts', () => {
     expect(css74('.card{border:1px solid red}')).toBe('.card{border:1px solid red}')
     // over the app's one class, under the lesson's id
     expect(LESSON74).toMatch(/\.lsn-frame \.card\{border:0;display:block\}/)
+    // under the ids, over «حبر»'s four classes: the button's inner line; and the step bar in one column is not the app's whole page
+    for (const l of ['prayer', 'wudu', 'hajj']) for (const c of ['.btn', '.column']) expect(LESSON74).toMatch(new RegExp(`#lsn-${l} \\${c}[,{]`))
+    expect(LESSON74).toMatch(/\.column\{width:auto;max-width:none;height:auto;padding:0;background:none\}/)
+    // every class of the lessons' own words that the app dresses too with one class: named there, or without a rule that shows
+    expect(read('src/lessons/stepper-fit.js')).toContain("nav.classList.toggle('column'")
   })
   it('groups of one condition that follow each other are one', () => {
     const M = '@supports not (top:max(1px,2px))'
@@ -478,7 +483,8 @@ describe('webview74-polyfills.js: the gap of a flex box (Chrome 84)', () => {
     appendChild() {}
     removeChild() {}
   }
-  const HEAD: { textContent?: string }[] = []
+  /** The rules of the sheets the page has adopted: a <style> of a script the app's policy refuses. */
+  const ADOPTED: string[] = []
   const HEARD: Record<string, (e: object) => void> = {}
   let ROOT: Box
   /** The polyfill in a page of these boxes, `by` what each is found by: a class in a style sheet, or its own style. */
@@ -491,12 +497,15 @@ describe('webview74-polyfills.js: the gap of a flex box (Chrome 84)', () => {
       document: {
         documentElement: (ROOT = new Box({}, '')),
         createElement: () => new Box({}, ''),
-        getElementById: () => null,
-        head: { appendChild: (e: object) => void HEAD.push(e) },
         styleSheets: [{ cssRules: [rule] }],
         querySelectorAll: (sel: string) => boxes.filter((b) => sel.split(',').some((s) => (s.startsWith('[style*=') ? b.by.includes(s.slice(9, -2)) : b.by === s))),
       },
       getComputedStyle: (b: Box, pseudo?: string) => pseudo ? { display: 'block', position: 'static', getPropertyValue: () => '0px', ...b.drawn[pseudo] } : ({ display: 'block', position: 'static', direction: 'rtl', flexDirection: 'row', flexWrap: 'nowrap', getPropertyValue: () => '0px', ...b.css }),
+      CSSStyleSheet: class {
+        replaceSync(t: string) {
+          ADOPTED.push(t)
+        }
+      },
       ResizeObserver: class {},
       MutationObserver: class {
         observe() {}
@@ -542,13 +551,13 @@ describe('webview74-polyfills.js: the gap of a flex box (Chrome 84)', () => {
     const [a, b, c, d] = [box(both, two()), box({ ':before': { content: '""', position: 'absolute' }, ':after': { content: 'none' } }, two()), box(both, two(), { flexDirection: 'column' }), box(both, [])]
     run(a, b, c, d)
     expect([a, b, c, d].map((x) => [x.at['data-gap74'], x.set])).toEqual([
-      ['b-left a-right', { '--gap74b': '10px', '--gap74a': '10px' }],
+      ['b a', { '--gap74b': '0px 0px 0px 10px', '--gap74a': '0px 10px 0px 0px' }],
       [undefined, {}],
-      ['b-bottom a-top', { '--gap74b': '10px', '--gap74a': '10px' }],
-      ['b-left', { '--gap74b': '10px' }],
+      ['b a', { '--gap74b': '0px 0px 10px 0px', '--gap74a': '10px 0px 0px 0px' }],
+      ['b', { '--gap74b': '0px 0px 0px 10px' }],
     ])
     expect(a.kids.map((k) => k.set)).toEqual([{}, { 'margin-right': '10px' }])
-    expect(HEAD.map((e) => e.textContent).join('')).toContain('[data-gap74~=b-left]:before{margin-left:var(--gap74b)!important}')
+    expect(ADOPTED.join('')).toContain('[data-gap74~=b]:before{margin:var(--gap74b)!important}[data-gap74~=a]:after{margin:var(--gap74a)!important}')
   })
   // the tasbih's phrases on Android 10: «لا إله إلا الله» lay against «الله أكبر», in a line it had room in without its gap alone
   it('an item that begins a line stays in it, though without its gap it has room in the line above', () => {
@@ -560,9 +569,42 @@ describe('webview74-polyfills.js: the gap of a flex box (Chrome 84)', () => {
     expect(kids.map((k) => k.set)).toEqual([{}, { 'margin-right': '8px', 'margin-left': '8px' }, { 'margin-top': '8px' }])
     expect(c.offsetTop).toBe(48)
   })
+  // the steps of the Hajj lesson on Android 10: a dot of 6 px, back in the line above with the row gap of 4 px over it, stood lower than its
+  // line's own middle and was taken for a dot of the next one; it lay against the dot before it
+  it('and so does one lower than the line it went back to by no more than the row gap it was given', () => {
+    const [a, b, c] = [new Box({}, ''), new Box({}, ''), new Box({}, '')]
+    const kids = [a, b, c]
+    for (const k of kids) k.offsetHeight = 6
+    Object.defineProperty(c, 'offsetTop', { get: () => (c.set['margin-right'] || b.set['margin-left'] ? 6 : 0) + parseFloat(c.set['margin-top'] ?? '0') })
+    run(new Box({ display: 'flex', flexWrap: 'wrap', columnGap: '4px', rowGap: '4px' }, '.row', kids))
+    expect(kids.map((k) => k.set)).toEqual([{}, { 'margin-right': '4px', 'margin-left': '4px' }, { 'margin-top': '4px' }])
+    expect(c.offsetTop).toBe(10)
+  })
+  // the ready designs in the settings on Android 10: each picture as narrow as its own name («Default» half the others)
+  it('a button that draws a picture as wide as itself is not a centred column: before Chrome 83 that makes its children as narrow as its words', () => {
+    const css = (f: string) => read(`src/${f}`).replace(/\/\*[\s\S]*?\*\//g, '')
+    for (const [file, button, pic] of [
+      ['v2/home/sky/look-settings.css', '.v2-look', '.v2-look-pic'],
+      ['v2/home/builder/builder.css', '.bd-opt.is-big', '.bd-opt.is-big .bd-opt-pic'],
+      ['v2/polish/settings/settings-premium.css', '.sp-ornate .sp-look-th', '.sp-ornate .sp-look-pic'],
+    ]) {
+      const of = (sel: string) => css(file).match(new RegExp(`(?:^|\\})\\s*${sel.replace(/\./g, '\\.')} \\{([^}]*)\\}`))?.[1] ?? ''
+      expect(of(pic), pic).toMatch(/width: 100%/)
+      expect(of(button), button).toMatch(/align-items: stretch/)
+    }
+  })
+  // 27 December 2026, the independent review: the fill-ins wrote their rules in a <style> of their own, which the app's policy refuses, and so did
+  // the 1439 print's palettes (web/e2e/csp-styles-1227.spec.ts). sky-test.ts is a tool of the tests alone
+  it('no script of the app writes a <style>, nor a style attribute into markup: its content policy refuses both', () => {
+    expect(read('public/_headers')).toMatch(/style-src 'self';/)
+    const made = (fs.readdirSync(path.join(WEB, 'src'), { recursive: true }) as string[]).filter((f) => /\.(?:tsx?|js)$/.test(f) && /createElement\((['"`])style\1\)|<style[ >]|setAttribute(?:NS)?\([^)]*(['"`])style\2|\sstyle=\\?["']/.test(read(`src/${f}`).replace(/\/\*[\s\S]*?\*\/|^\s*\/\/.*$/gm, '')))
+    expect(made).toEqual(['sky-test.ts'])
+  })
   it('no ring round what a finger touched, and the ring again once a key moves the focus', () => {
     run()
-    expect(HEAD.some((e) => e.textContent === 'html[data-touch74] :focus:not(input):not(textarea):not(select){outline:0}')).toBe(true)
+    // (but the dashed edge of «هدف خاص بك», an outline that is no ring)
+    expect(ADOPTED.join('')).toContain('html[data-touch74] :focus:not(input):not(textarea):not(select):not(.is-own){outline:0}')
+    expect(read('src/v2/polish/goals/goals-premium.css')).toMatch(/\.gp-chip\.is-own \{[^}]*outline: 1\.4px dashed/)
     const touched = () => ROOT.hasAttribute('data-touch74')
     expect(touched()).toBe(false)
     HEARD.pointerdown({})
@@ -571,6 +613,12 @@ describe('webview74-polyfills.js: the gap of a flex box (Chrome 84)', () => {
     HEARD.keydown({ key: 'Unidentified' })
     expect(touched()).toBe(true)
     HEARD.keydown({ key: 'Tab' })
+    expect(touched()).toBe(false)
+    // any key brings it back, but the letters typed in a field
+    HEARD.pointerdown({})
+    HEARD.keydown({ key: 'a', target: { tagName: 'TEXTAREA' } })
+    expect(touched()).toBe(true)
+    HEARD.keydown({ key: 'Escape', target: { tagName: 'DIV' } })
     expect(touched()).toBe(false)
   })
   it('on a second line, over it alone', () => {

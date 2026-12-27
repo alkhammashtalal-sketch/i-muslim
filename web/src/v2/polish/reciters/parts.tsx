@@ -40,6 +40,7 @@ export const RCP_FRAMES: Record<string, InkAxes> = {
   '.rcp-pz': 'both',
   '.rcp .rd-chip': 'both',
   '.rcp .dl-actions > button': 'both',
+  '.rcp .dl-card > button': 'both',
   '.rcp .dl-range-open': 'both',
   '.rcp-danger': 'both',
 }

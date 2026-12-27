@@ -208,7 +208,7 @@
   justify-content: space-between;
   width: 100%;
   min-height: 48px;
-  margin: 8px 0 6px;
+  margin: 8px 0;
   padding: 0 14px;
   border-radius: 14px;
   border: 1px solid var(--hairline);

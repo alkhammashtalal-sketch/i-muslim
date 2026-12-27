@@ -163,6 +163,10 @@
 .bd-opt.is-off .bd-opt-pic {
   opacity: 0.45;
 }
+/* (stretch: the picture's 100% is of the button, not of its words, before Chrome 83: look-settings.css .v2-look) */
+.bd-opt.is-big {
+  align-items: stretch;
+}
 .bd-opt.is-big .bd-opt-pic {
   width: 100%;
 }

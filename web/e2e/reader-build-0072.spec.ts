@@ -1,6 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
-import { expect, test, type Page } from '@playwright/test'
+import { expect, test, webkit, type Page } from '@playwright/test'
+import { WELCOMED } from '../playwright.config'
 import { fontsHere, installPrints, pageWords, routeCdn, routeSync } from './helpers/packages'
 import { closeSheet, openOptions, openRow } from './helpers/reader-options'
 // The options of the text reader are the rows of «…» since its new screen (approved by Talal 24 December, reader-1224):
@@ -179,10 +180,22 @@ test('the riwayat are in the same list: Warsh opens the Complex\'s Warsh text, w
   })
 })
 
+/** The print's palettes as the page has them: in the sheet it adopts (palettes.ts), written as before. */
+const paletteRules = (page: Page) =>
+  page.evaluate(() =>
+    [...document.styleSheets, ...document.adoptedStyleSheets]
+      .flatMap((s) => [...s.cssRules].map((r) => r.cssText))
+      .filter((t) => t.startsWith('@font-palette-values'))
+      .join('\n')
+      .replace(/"/g, "'")
+      .replace(/rgba\(0, 0, 0, 0\)/g, 'transparent')
+      .replace(/rgb\((\d+), (\d+), (\d+)\)/g, (_, r, g, b) => `#${[r, g, b].map((n) => Number(n).toString(16).padStart(2, '0')).join('')}`),
+  )
+
 test('«التجويد»: the font\'s own palettes, plain, Dar al-Maarifa, simplified with its key', async ({ page }) => {
   await prefs(page, { tajweedMode: 'off' })
   await open(page, '/quran/page/50')
-  const rules = () => page.locator('#mushaf-palettes').evaluate((s) => s.textContent ?? '')
+  const rules = () => paletteRules(page)
   const used = () => page.locator('.mw').first().evaluate((el) => getComputedStyle(el).fontPalette)
   expect(await used()).toMatch(/--mp-QCFv4p50-off-cream/)
   expect(await rules()).toMatch(/--mp-QCFv4p50-off-cream \{ font-family: 'QCF v4 p50'; base-palette: 3; override-colors: 14 transparent; \}/)
@@ -202,8 +215,82 @@ test('the paper colours: night darkens the page and takes the font\'s night pale
   await open(page, '/quran/page/50')
   expect(await page.locator('section.mp').evaluate((el) => getComputedStyle(el).backgroundColor)).toBe('rgb(22, 19, 15)')
   expect(await page.locator('.mw').first().evaluate((el) => getComputedStyle(el).fontPalette)).toMatch(/-off-night/)
-  expect(await page.locator('#mushaf-palettes').evaluate((s) => s.textContent ?? '')).toMatch(/-off-night \{ font-family: 'QCF v4 p50'; base-palette: 4; override-colors: 14 transparent; \}/)
+  expect(await paletteRules(page)).toMatch(/-off-night \{ font-family: 'QCF v4 p50'; base-palette: 4; override-colors: 14 transparent; \}/)
 })
+
+/** What is drawn on the lines of words alone (no ayah's end mark in them): the share of their ink that has a colour, and whether the ink is lighter than the paper. */
+async function drawn(page: Page) {
+  const lines = page.locator('.mp-line:has(.mw):not(:has(.mw-end))')
+  const out = { ink: 0, coloured: 0, light: 0 }
+  for (let i = 0; i < Math.min(4, await lines.count()); i++) {
+    const shot = (await lines.nth(i).screenshot()).toString('base64')
+    const n = await page.evaluate(async (b64) => {
+      const img = new Image()
+      img.src = `data:image/png;base64,${b64}`
+      await img.decode()
+      const c = document.createElement('canvas')
+      c.width = img.width
+      c.height = img.height
+      const g = c.getContext('2d')!
+      g.drawImage(img, 0, 0)
+      const d = g.getImageData(0, 0, c.width, c.height).data
+      const paper = [d[0], d[1], d[2]]
+      const n = { ink: 0, coloured: 0, light: 0 }
+      for (let k = 0; k < d.length; k += 4) {
+        const far = d[k] + d[k + 1] + d[k + 2] - paper[0] - paper[1] - paper[2]
+        const own = Math.max(d[k], d[k + 1], d[k + 2]) - Math.min(d[k], d[k + 1], d[k + 2])
+        if (Math.abs(far) < 240 && own < 90) continue
+        n.ink++
+        if (own > 90) n.coloured++
+        if (far > 0) n.light++
+      }
+      return n
+    }, shot)
+    out.ink += n.ink
+    out.coloured += n.coloured
+    out.light += n.light
+  }
+  return { ink: out.ink, coloured: out.coloured / out.ink, light: out.light / out.ink }
+}
+
+// What the reader sees, not the rule alone: the policy refused the palettes until 27 December 2026, and every rule's test passed on a server that sends none (this one's sends none either: the policy's own test is csp-styles-1227.spec.ts)
+for (const engine of ['the phone project’s Chrome', 'WebKit'] as const) {
+  test(`the 1439 print as drawn in ${engine}: plain with «التجويد» off, its colours when chosen, light letters on the night’s paper`, async ({ page: own, baseURL }) => {
+    test.skip(engine === 'WebKit' && !fs.existsSync(webkit.executablePath()), 'Playwright WebKit is not installed (npx playwright install webkit)')
+    const browser = engine === 'WebKit' ? await webkit.launch({ channel: undefined }) : null
+    const page = browser ? await (await browser.newContext({ baseURL, storageState: WELCOMED, viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, serviceWorkers: 'block' })).newPage() : own
+    try {
+      if (browser) {
+        await routeCdn(page)
+        await routeSync(page, 'off')
+        await page.goto('/quran?lang=ar')
+        expect((await installPrints(page, ['v4'])).map((v) => v.status)).toEqual(['ready'])
+      }
+      const seen: Record<string, { ink: number; coloured: number; light: number }> = {}
+      await expect(page.getByTestId('welcome')).toHaveCount(0)
+      for (const [name, p] of [
+        ['off', { tajweedMode: 'off' }],
+        ['marifa', { tajweedMode: 'marifa' }],
+        ['off-night', { tajweedMode: 'off', paper: 'night' }],
+      ] as const) {
+        await page.evaluate((v) => localStorage.setItem('imuslim.reader.v1', JSON.stringify(v)), { edition: 'v4', ...p })
+        await open(page, '/quran/page/50')
+        await page.evaluate(() => document.fonts.ready)
+        seen[name] = await drawn(page)
+        if (SHOTS) await page.screenshot({ path: `${SHOTS}/print1439-${name}-${browser ? 'webkit' : 'chrome'}.png` })
+      }
+      const said = JSON.stringify(seen)
+      expect(seen.off.ink, said).toBeGreaterThan(2000)
+      expect(seen.off.coloured, said).toBeLessThan(0.005)
+      expect(seen.marifa.coloured, said).toBeGreaterThan(0.02)
+      expect(seen['off-night'].coloured, said).toBeLessThan(0.005)
+      expect(seen.off.light, said).toBeLessThan(0.01)
+      expect(seen['off-night'].light, said).toBeGreaterThan(0.99)
+    } finally {
+      await browser?.close()
+    }
+  })
+}
 
 test('the 1405 print: listed, chosen, and page 50 drawn in its own QCF V1 font from the server\'s V1 codes', async ({ page }) => {
   await open(page, '/quran/page/50')
