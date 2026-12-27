@@ -876,6 +876,18 @@ class World {
   serverAt: { t: number; g: number }[] = [{ t: T0, g: 0 }]
   placeAt: { t: number; place: typeof RIYADH | null }[] = []
   suhoorOnAt: number | null = null
+  /** What the widgets hang by the file the phone holds, asked every half hour and written when it changes ('none': nothing; '': no
+   *  file with a season in it). The file is the last the app wrote, so between two opens it says what it said. */
+  hung: { t: number; kind: string }[] = []
+  hang(t: number) {
+    const json = this.ios?.widgetJson ?? this.and?.widgetJson
+    const season = json ? (JSON.parse(json) as { season?: { kind: string; from: number; to: number }[] }).season : undefined
+    const kind = season ? (season.find((x) => x.from <= t && t < x.to)?.kind ?? 'none') : ''
+    if (this.hung.at(-1)?.kind !== kind) this.hung.push({ t, kind })
+  }
+  hungAt(t: number): string {
+    return this.hung.filter((x) => x.t <= t).at(-1)?.kind ?? ''
+  }
   notes: string[] = []
   /** What the page had of the server's Hijri file after each open. */
   hijriRead: { t: number; kept: (string | undefined)[] }[] = []
@@ -921,6 +933,10 @@ class World {
       S.handlers = this.and.handlers()
     }
     vi.stubEnv('VITE_POLISH_CALENDAR', this.sc.calendar ? 'on' : '')
+    // the widgets' lantern and star are in the file the phone holds (Talal, 27 December 2026)
+    vi.stubEnv('VITE_OCC_WIDGETS', SET === 'occasions' ? 'on' : '')
+    // and the two Eids' look, as in the build that goes out (web/release-flags.json): announced, it turns the app
+    vi.stubEnv('VITE_OCC_LANTERNS', SET === 'occasions' ? 'on' : '')
     vi.resetModules()
     this.page = await loadPage()
   }
@@ -1920,6 +1936,7 @@ async function runScenario(sc: Sc): Promise<Result> {
     }
     if (m > 0 && localMin(t) === 0 && [7, 13, 21].includes(localHour(t)) && !blocked(sc.noOpens, m) && !evs.some((x) => x.m === m && /open/.test(x.name))) await w.open()
     if (w.ios && localMin(t) === 30 && localHour(t) % 2 === 1 && !blocked(sc.noBg, m)) await w.background()
+    if (SET === 'occasions' && m % 30 === 0) w.hang(t)
     if (m === at(2) + 30 && w.ios && sc.update) w.marks.afterUpdate = await w.ios.call({ op: 'state' })
   }
   // the report
@@ -2160,7 +2177,7 @@ function invariants(w: World, r: Result): Result['invariants'] {
     inv['D the 64 hold 7 whole days of the five (defaults)'] = { checked: c9, fails: i9 }
   }
   // occasions-148 (run 2): O1 the occasion shown is the announced date's, O2 never switched under a reading or a prayer,
-  // O3 nothing but Ramadan and the last ten ever shows (the Eids and the rest stay off in this build)
+  // O3 nothing but Ramadan, the last ten and an Eid the server has named, in its own hours, ever shows
   if (w.occLog.length) {
     const o1: string[] = []
     const o2: string[] = []
@@ -2178,12 +2195,12 @@ function invariants(w: World, r: Result): Result['invariants'] {
         c2o++
         if (!may || e.reading) o2.push(`${stamp(e.t)} ${e.trigger}${e.atRest ? ' at rest' : ''}${e.quiet ? ' in a prayer’s quiet' : ''}${e.reading ? ' during a reading' : ''}: ${e.before.join(',') || 'none'} → ${e.after.join(',') || 'none'}`)
       }
-      const odd = e.after.filter((k) => k !== 'ramadan' && k !== 'lastTen')
+      const odd = e.after.filter((k) => k !== 'ramadan' && k !== 'lastTen' && !(/^eid/.test(k) && truthAt(w, e.t).includes(k)))
       if (odd.length) o3.push(`${stamp(e.t)}: ${odd.join(', ')} shown`)
     }
     inv['O1 the occasion shown is the announced date’s (Maghrib, the kill switch)'] = { checked: c1o, fails: o1, note: `${w.occLog.length} triggers; offline ones not checked: ${w.occLog.filter((e) => e.offline).length}` }
     inv['O2 no switch under a reading or a prayer'] = { checked: c2o, fails: o2, note: `changes: ${w.occLog.filter((e) => e.before !== null && JSON.stringify(e.before) !== JSON.stringify(e.after)).map((e) => `${stamp(e.t)} ${e.trigger} → ${e.after.join(',') || 'none'}`).join(' | ') || 'none'}` }
-    inv['O3 only Ramadan and the last ten (the Eids and the rest off)'] = { checked: w.occLog.length, fails: o3 }
+    inv['O3 only Ramadan, the last ten and an Eid announced, in its hours'] = { checked: w.occLog.length, fails: o3 }
   }
   return inv
 }
@@ -2233,6 +2250,14 @@ function truthAt(w: World, t: number): string[] {
     const said = [cfg.eidFitr, cfg.eidAdha].some((x) => x?.on === true && !!(x as { date?: string }).date)
     if (ended && !said && hijriOf(ended)?.day === 29 && hijriOf(gov)?.day === 1) gov = ended
   }
+  // an Eid by the server's word alone: on the day it names, from the place's Fajr to its Maghrib, and nothing else with it
+  if (place)
+    for (const k of ['eidFitr', 'eidAdha']) {
+      const x = cfg[k] as { on?: boolean; date?: string } | undefined
+      if (x?.on !== true || !x.date) continue
+      const b = bellsOn(w, place, x.date)
+      if (t >= b.fajr.getTime() && t < b.maghrib.getTime()) return [k]
+    }
   const h = hijriOf(gov)
   const out: string[] = []
   if (h?.month === 9 && cfg.ramadan?.on !== false) {
@@ -2338,7 +2363,7 @@ async function perScenario(w: World, r: Result): Promise<Check[]> {
       },
     }
     // the rest of the year: the evenings a call to fast came and those of «لا يُصام», the suhoor's days, and the page ordinary throughout
-    // (the two Eids' identities are not built yet: DELIVERY-1.4 §1.9). In the days never marked only the week's own
+    // (an Eid's look comes by the announcement alone: O17 and O18). In the days never marked only the week's own
     // Mondays and Thursdays and the white days speak (12 Rabi' al-Awwal 1449 is the eve of the 13th).
     const YEAR: Record<string, { calls: string[]; notFasted: string[]; suhoor: string[]; not: string[] }> = {
       // was calls 9 and 10 Mar, «لا يُصام» 8 Mar: by the calendar alone 9 Mar may be 30 Ramadan and 10 Mar the Eid, so no
@@ -2380,9 +2405,37 @@ async function perScenario(w: World, r: Result): Promise<Check[]> {
       out.push({ name: `the suhoor on these days and no other: ${y.suhoor.join(', ') || 'none'}`, pass: same(days, y.suhoor), detail: days.join(', ') || 'none' })
       const tomorrow = (e: string) => new Date(Date.parse(`${e}T12:00:00Z`) + 24 * HOUR).toISOString().slice(0, 10)
       if (y.not.length) out.push({ name: `no call to fast and no suhoor for ${y.not.join(', ')}`, pass: !y.not.some((n) => days.includes(n) || calls.some((x) => tomorrow(x.on) === n)), detail: say(calls) })
-      out.push({ name: 'nothing but Ramadan turns the app', pass: w.occLog.every((e) => e.after.every((k) => k === 'ramadan' || k === 'lastTen')) && (['O9', 'O17', 'O18'].includes(base) || w.occLog.every((e) => e.after.length === 0)), detail: `${w.occLog.length} looks` })
+// the Eid announced turns it on its own day, from its Fajr to its Maghrib, and at no other hour
+      const eid = ({ O17: '2027-03-09', O18: '2027-03-10' } as Record<string, string>)[base]
+      const ofEid = (t: number) => {
+        if (!eid) return false
+        const b = bellsOn(w, w.placeIn(t)!, eid)
+        return t >= b.fajr.getTime() && t < b.maghrib.getTime()
+      }
+      const wrong = w.occLog.filter((e) => !e.after.every((k) => k === 'ramadan' || k === 'lastTen' || (k === 'eidFitr' && ofEid(e.t))))
+      out.push({ name: eid ? 'nothing but Ramadan and the Eid announced, in its own hours, turns the app' : 'nothing but Ramadan turns the app', pass: wrong.length === 0 && (['O9', 'O17', 'O18'].includes(base) || w.occLog.every((e) => e.after.length === 0)) && (!eid || w.occLog.some((e) => e.after.includes('eidFitr'))), detail: `${w.occLog.length} looks; ${wrong.map((e) => `${stamp(e.t)} ${e.after.join(',')}`).join(' | ') || 'none wrong'}; the Eid's: ${w.occLog.filter((e) => e.after.includes('eidFitr')).map((e) => stamp(e.t)).join(', ') || 'none'}` })
     }
     if (want[base]) out.push(want[base]())
+    // the widgets' lantern and star over the same hours (the item of 27 December 2026 16:25, 7), the days written by hand
+    const HANG: Record<string, [number, number, number, number, string][]> = {
+      O1: [[2027, 1, 21, 12, 'none'], [2027, 1, 22, 22, 'none'], [2027, 1, 23, 19, 'none']],
+      // Ramadan from the Maghrib of 6 Feb
+      O2: [[2027, 2, 5, 22, 'none'], [2027, 2, 6, 12, 'none'], [2027, 2, 6, 20, 'ramadan'], [2027, 2, 7, 12, 'ramadan'], [2027, 2, 8, 12, 'ramadan']],
+      // Ramadan from the Maghrib of 8 Feb, said at 16:00 on the 7th, thirty days of Sha’ban complete: the file of 13:00 has the calendar's
+      // evening, and the open at 21:00 takes it back (the widget knows what the phone knew at the last open)
+      O3: [[2027, 2, 6, 22, 'none'], [2027, 2, 7, 12, 'none'], [2027, 2, 7, 19, 'ramadan'], [2027, 2, 7, 23, 'none'], [2027, 2, 8, 12, 'none'], [2027, 2, 8, 20, 'ramadan'], [2027, 2, 9, 12, 'ramadan']],
+      // nobody has said the Eid: the lantern through the night, and nothing from the Fajr of 9 March, no star
+      O5: [[2027, 3, 8, 12, 'ramadan'], [2027, 3, 8, 23, 'ramadan'], [2027, 3, 9, 12, 'none'], [2027, 3, 10, 12, 'none'], [2027, 3, 11, 12, 'none']],
+      O9: [[2027, 3, 8, 12, 'ramadan'], [2027, 3, 9, 12, 'none'], [2027, 3, 10, 12, 'none']],
+      // the Eid on 9 March, said at 19:05 on the 8th and the app opened after it: its star from its Fajr to its Maghrib
+      O17: [[2027, 3, 8, 12, 'ramadan'], [2027, 3, 8, 23, 'none'], [2027, 3, 9, 8, 'eidFitr'], [2027, 3, 9, 17, 'eidFitr'], [2027, 3, 9, 20, 'none'], [2027, 3, 10, 12, 'none']],
+      // Ramadan of thirty, the Eid on 10 March
+      O18: [[2027, 3, 8, 23, 'ramadan'], [2027, 3, 9, 23, 'none'], [2027, 3, 10, 8, 'eidFitr'], [2027, 3, 10, 20, 'none'], [2027, 3, 11, 12, 'none']],
+    }
+    if (HANG[base]) {
+      const at_ = HANG[base].map(([y, m, d, h, k]) => ({ t: riyadh(y, m, d, h, 1), k }))
+      out.push({ name: `the widgets hang: ${HANG[base].map(([, m, d, h, k]) => `${d}/${m} ${h}:00 ${k}`).join(', ')}`, pass: at_.every((x) => w.hungAt(x.t) === x.k), detail: w.hung.map((x) => `${stamp(x.t)} ${x.kind || '(no season in the file)'}`).join(' | ') })
+    }
     return out
   }
   switch (r.id) {
