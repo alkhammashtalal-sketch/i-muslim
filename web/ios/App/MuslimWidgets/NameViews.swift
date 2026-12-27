@@ -856,7 +856,7 @@ struct NameMediumView<Btn: View>: View {
                         .padding(.bottom, 10 * s)
                         .padding(.horizontal, 14 * s)
                     }
-                    InsetFrame(color: fullColor ? MW.frameOnPaper : Color.white.opacity(0.35), s: s, season: .besideMedallion)
+                    InsetFrame(color: fullColor ? MW.frameOnPaper : Color.white.opacity(0.35), s: s, season: .besideMedallion(size, s))
                 }
             }
         } else {
@@ -984,12 +984,14 @@ struct NameInlineView: View {
 /// and place. Arabic in every language. The saying is a short quote (one to three lines): it shrinks to fit, and is
 /// never cut.
 struct SalafView: View {
-    /// The occasion's ornament after «من أقوال السلف»; in the large one between it and the saying's topic.
-    static func spot(_ topic: String, large: Bool) -> SeasonSpot {
+    /// The occasion's ornament after «من أقوال السلف»; in the large one between it and the saying's topic. In the medium one, where «النص
+    /// بالعربية» stands under the head (`note`, every language but Arabic), in the free corner: from the middle it came down to that line.
+    static func spot(_ topic: String, _ width: CGFloat, large: Bool, note: Bool) -> SeasonSpot {
+        if note && !large { return .hang(11) }
         let pad: CGFloat = large ? 22 : 16
         let title = MWInk.width("من أقوال السلف", font: "Amiri-Bold", large ? 18 : 14)
         let end = large ? pad + MWInk.width(topic, font: MWFont.plexName(.semibold), 11) : 8
-        return .between(Board.medium.width, start: pad + title, end: end, large ? 11 : 8.5)
+        return .between(width, start: pad + title, end: end, large ? 11 : 10)
     }
 
     var data: WidgetData?
@@ -1001,7 +1003,7 @@ struct SalafView: View {
     var body: some View {
         let board = family == .large ? Board.large : Board.medium
         if let data = data, let c = NameNow.salaf(data, date) {
-            MWCanvas(board: board, rtl: true, lang: "ar") { s, _ in
+            MWCanvas(board: board, rtl: true, lang: "ar") { s, size in
                 ZStack {
                     if fullColor { PaperBackground(s: s) }
                     VStack(spacing: (family == .large ? 10 : 4) * s) {
@@ -1058,7 +1060,7 @@ struct SalafView: View {
                     }
                     .padding(.vertical, (family == .large ? 18 : 10) * s)
                     .padding(.horizontal, (family == .large ? 22 : 16) * s)
-                    InsetFrame(color: fullColor ? MW.frameOnPaper : Color.white.opacity(0.35), s: s, season: Self.spot(c.topic, large: family == .large))
+                    InsetFrame(color: fullColor ? MW.frameOnPaper : Color.white.opacity(0.35), s: s, season: Self.spot(c.topic, size.width / s, large: family == .large, note: data.lang != "ar"))
                 }
             }
         } else {

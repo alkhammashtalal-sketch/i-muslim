@@ -500,7 +500,7 @@ struct AdhkarPagesView: View {
             let scope = AdhkarNavStore.scope(family: family, ids: ids)
             let kept = nav ?? AdhkarNavStore.load(scope, UserDefaults(suiteName: WidgetStore.group))
             let st = AdhkarNav.resolve(interactive ? kept : AdhkarNavState(), ids: cats.map(\.id), family: family)
-            MWCanvas(board: board, rtl: data.rtl, lang: data.lang) { s, _ in
+            MWCanvas(board: board, rtl: data.rtl, lang: data.lang) { s, size in
                 ZStack {
                     if fullColor { PaperBackground(s: s) }
                     if let id = st.section, let c = cats.first(where: { $0.id == id }) {
@@ -508,7 +508,7 @@ struct AdhkarPagesView: View {
                     } else {
                         list(data, cats, st, scope, s)
                     }
-                    InsetFrame(color: fullColor ? MW.frameOnPaper : Color.white.opacity(0.35), s: s, season: spot(AdhkarLook(data), cats.first { $0.id == st.section }, back: AdhkarNav.hasList(cats.map(\.id))))
+                    InsetFrame(color: fullColor ? MW.frameOnPaper : Color.white.opacity(0.35), s: s, season: spot(AdhkarLook(data), cats.first { $0.id == st.section }, back: AdhkarNav.hasList(cats.map(\.id)), size.width / s))
                 }
             }
         } else {
@@ -518,26 +518,26 @@ struct AdhkarPagesView: View {
             let c = AdhkarPagesModel.fallback(lang: look.lang)
             let scope = AdhkarNavStore.fallbackScope(family: family)
             let kept = nav ?? AdhkarNavStore.load(scope, UserDefaults(suiteName: WidgetStore.group))
-            MWCanvas(board: board, rtl: look.rtl, lang: look.lang) { s, _ in
+            MWCanvas(board: board, rtl: look.rtl, lang: look.lang) { s, size in
                 ZStack {
                     if fullColor { PaperBackground(s: s) } else { Color.clear }
                     section(look, c, back: false, interactive ? kept : AdhkarNavState(), scope, s)
-                    InsetFrame(color: fullColor ? MW.frameOnPaper : Color.white.opacity(0.35), s: s, season: spot(look, c, back: false))
+                    InsetFrame(color: fullColor ? MW.frameOnPaper : Color.white.opacity(0.35), s: s, season: spot(look, c, back: false, size.width / s))
                 }
             }
         }
     }
 
-    /// The occasion's ornament from the band: at its end over the large list; between the name and the end over the medium one; over a
-    /// section between its name and its count («١ / ١٢»). In the small one's low band there is no room for it.
-    private func spot(_ data: AdhkarLook, _ c: WidgetData.AdhkarCat?, back: Bool) -> SeasonSpot {
-        if small || (large && c == nil) { return large ? .hang(11) : .none }
-        let pad: CGFloat = large ? 20 : 16
-        let name = MWInk.width(c?.name ?? data.listName, font: MWFont.plexName(.bold), large ? 22 : 17)
-        guard let c = c else { return .between(board.width, start: pad + name, end: 8, 8) }
+    /// The occasion's ornament from the large one's band: at its end over the list; over a section between its name and its count («١ / ١٢»).
+    /// In the small one's band and the medium one's, 36 points high with the gold at its foot, there is no room for one large enough to be seen.
+    private func spot(_ data: AdhkarLook, _ c: WidgetData.AdhkarCat?, back: Bool, _ width: CGFloat) -> SeasonSpot {
+        guard large else { return .none }
+        // in from the corner, where the line runs level: as high as it can hang, clear of the band's gold edge
+        guard let c = c else { return .at(x: 20, w: 10) }
+        let name = MWInk.width(c.name, font: MWFont.plexName(.bold), 22)
         let n = MWDigits.write(c.items.count, data.digits)
         let count = MWInk.width("\(n) / \(n)", font: MWFont.plexName(.semibold), 12)
-        return .between(board.width, start: pad + (back ? (large ? 38 : 34) : 0) + name, end: pad + count, large ? 11 : 9)
+        return .between(width, start: 20 + (back ? 38 : 0) + name, end: 20 + count, 11)
     }
 
     // MARK: the list
@@ -703,9 +703,10 @@ struct AdhkarPagesView: View {
 
     // MARK: the band, the buttons
 
-    /// No star on the name nor on the count; none at all where the occasion's ornament hangs between them.
+    /// No star on the name nor on the count; none at all where the occasion's ornament hangs between them (the list's hangs in the corner,
+    /// which every sky keeps clear for it: SeasonMark.sky).
     private func noStars(_ counted: Bool) -> [SkyClear] {
-        if season != nil && !small && (counted || !large) { return [.rect(0, 0, 1, 1)] }
+        if season != nil && large && counted { return [.rect(0, 0, 1, 1)] }
         return counted ? [.rect(0, 0, 0.7, 1), .rect(0.76, 0, 0.24, 1)] : [.rect(0, 0, 0.7, 1)]
     }
 

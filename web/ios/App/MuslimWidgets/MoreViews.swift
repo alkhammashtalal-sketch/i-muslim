@@ -583,7 +583,7 @@ struct QudsiView: View {
                         .padding(.bottom, 10 * s)
                     }
                 }
-                .overlay(InsetFrame(color: MW.frameOnPaper, s: s, season: .hang(large ? 14 : 11)))
+                .overlay(InsetFrame(color: MW.frameOnPaper, s: s, season: .hang(large ? 14 : 10.5)))
                 .accessibilityElement(children: .contain)
             }
         } else {
@@ -688,7 +688,7 @@ struct WirdView: View {
         let board = medium ? Board.medium : Board.small
         if let data = data, let more = data.more {
             PaperCard(board: board, rtl: data.rtl, lang: data.lang,
-                      season: medium ? .hang(13) : .corner(title: more.wird?.title ?? "", .bold, 12.5, 12)) { s, _ in
+                      season: medium ? .hang(13) : .corner(title: more.wird?.title ?? "", .bold, 12.5, 12, or: .corner(title: more.wird?.title ?? "", .bold, 12.5, 10))) { s, _ in
                 if let w = more.wird {
                     if medium {
                         HStack(spacing: 14 * s) {
@@ -817,7 +817,7 @@ struct KhatmaView: View {
     var body: some View {
         if let data = data, let more = data.more, let k = more.khatma {
             PaperCard(board: Board.small, rtl: data.rtl, lang: data.lang,
-                      season: .corner(title: k.title, .bold, 12.5, 12)) { s, _ in
+                      season: .corner(title: k.title, .bold, 12.5, 12, or: .corner(title: k.title, .bold, 12.5, 10))) { s, _ in
                 VStack(spacing: 6 * s) {
                     Text(k.title)
                         .font(MWFont.plex(12.5 * s, .bold))
@@ -852,7 +852,7 @@ struct FastingDaysView: View {
         if let data = data, let block = data.more?.iftar, case .counting(let day) = IftarPlan.state(block, now: date.ms) {
             // A fasting day, from its Fajr to its Maghrib: the time left until iftar (Ramadan 1.4.0). The small lantern ends above the title.
             PaperCard(board: board, rtl: data.rtl, lang: data.lang,
-                      season: medium ? .hang(16) : .corner(title: block.title, .bold, 12.5, 12, or: .hang(9))) { s, _ in
+                      season: medium ? .hang(16) : .corner(title: block.title, .bold, 12.5, 12, or: .hang(10))) { s, _ in
                 VStack(spacing: 4 * s) {
                     Text(block.title)
                         .font(MWFont.plex((medium ? 15 : 12.5) * s, .bold))
@@ -877,7 +877,7 @@ struct FastingDaysView: View {
             let coming = more.fasting.filter { $0.date >= today }
             // after the head's words («تقويم الصيام»: the moon before it and its space are 18), above the days
             let room: CGFloat = board.width - 34 - MWInk.width(more.labels.fasting, font: MWFont.plexName(.bold), 12.5)
-            PaperCard(board: board, rtl: data.rtl, lang: data.lang, season: room < 32 ? .none : .hang(medium ? 11 : 9)) { s, _ in
+            PaperCard(board: board, rtl: data.rtl, lang: data.lang, season: room < 33 ? .none : .hang(medium ? 11 : 10)) { s, _ in
                 VStack(alignment: .leading, spacing: 5 * s) {
                     HStack(spacing: 6 * s) {
                         Image(systemName: "moon")

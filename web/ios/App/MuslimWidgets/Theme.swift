@@ -215,13 +215,15 @@ enum SeasonSpot: Equatable {
     case none, slim(CGFloat), hang(CGFloat), shamsa, at(x: CGFloat, w: CGFloat)
 
     /// On the lapis of the medallion's square in the medium «آية اليوم» and «اسم الله لليوم», at its corner beside the paper: no word
-    /// comes there in any language (the square is 179 of the board, the gold line 2, the paper 199).
-    static let besideMedallion: SeasonSpot = .at(x: 218, w: 13)
+    /// comes there in any language. By the box itself (`size`, at the scale `s`), not by the board: the square is as wide as the box is
+    /// high, and a box is wider than the board's 380 by 179 in «السماء» (LookMat), where 218 stood on the gold line and on the paper.
+    static func besideMedallion(_ size: CGSize, _ s: CGFloat) -> SeasonSpot { .at(x: (size.width - size.height) / s + 18, w: 13) }
 
     /// From the open middle of a head whose two ends hold words: `start` and `end` are how far they reach from the widget's two edges
-    /// (MWInk.width with the padding), `board` its width, all in board points. Eight points clear on each side at the least, else `or`.
-    static func between(_ board: CGFloat, start: CGFloat, end: CGFloat, _ w: CGFloat, or other: SeasonSpot = .none) -> SeasonSpot {
-        let gap = board - start - end
+    /// (MWInk.width with the padding), `width` the box's own (its width over the scale, not the board's), all in board points. Eight points
+    /// clear on each side at the least, else `or`.
+    static func between(_ width: CGFloat, start: CGFloat, end: CGFloat, _ w: CGFloat, or other: SeasonSpot = .none) -> SeasonSpot {
+        let gap = width - start - end
         return gap >= w * 1.4 + 16 ? .at(x: end + gap / 2, w: w) : other
     }
 
@@ -272,6 +274,11 @@ struct SeasonMark: View {
         }
     }
 
+    /// Large enough on this phone to be seen for what it is: a lantern 22 of the phone's points high under the frame's line (its chain's first
+    /// point is on it), a star 8.5 wide. On the iPhone SE a widget is four fifths of the board, and what is whole on a large phone is a speck
+    /// there (web/scripts/season-gap.py, 27 December 2026).
+    static func seen(_ kind: String, width: CGFloat) -> Bool { kind == "ramadan" ? width * ratio(kind) >= 23.2 : width >= 8.5 }
+
     /// No star of the sky behind it or against its foot: the end's upper corner, 44 by 66 of the board's points, kept clear in every sky
     /// while it hangs (SkyStars, in parts of the box).
     static func sky(_ season: String?, in box: CGSize, s: CGFloat) -> [SkyClear] {
@@ -287,7 +294,7 @@ struct SeasonMark: View {
     }
 
     var body: some View {
-        if let kind = season, fullColor, showsBackground, let b = Self.box(kind, spot) {
+        if let kind = season, fullColor, showsBackground, let b = Self.box(kind, spot), Self.seen(kind, width: b.width * s) {
             Color.clear
                 .overlay(alignment: .topTrailing) {
                     images.image(Self.picture(kind))
