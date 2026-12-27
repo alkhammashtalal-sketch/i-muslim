@@ -117,6 +117,30 @@ describe('the audits’ frames centred by their ink, each watched where it is dr
     expect(nudge).toMatch(/new MutationObserver\(\(list\) => \{\n\s+if \(list\.some\(\(m\) => m\.type !== 'attributes' \|\| m\.attributeName !== 'class' \|\| nearFrame\(m\.target as Element, sels\)\)\) soon\(\)/)
   })
 
+  it('a field’s line is measured once for a face, and once more when a face comes late (a line of the stand-in’s is another height)', async () => {
+    const { lineOf } = await import('../../web/src/v2/ink-nudge')
+    const kept = { document: globalThis.document, window: globalThis.window }
+    let over = 3
+    let boxes = 0
+    const heard: (() => void)[] = []
+    const g = globalThis as Record<string, unknown>
+    g.window = { devicePixelRatio: 2 }
+    g.document = {
+      body: { appendChild: () => void boxes++ },
+      createElement: () => ({ style: {}, getBoundingClientRect: () => ({ top: 10, height: 25 }), remove: () => undefined }),
+      createRange: () => ({ selectNodeContents: () => undefined, getBoundingClientRect: () => ({ top: 10 + over }) }),
+      fonts: { addEventListener: (e: string, f: () => void) => void (e === 'loadingdone' && heard.push(f)) },
+    }
+    try {
+      expect([lineOf('16px Plex', '25px')?.over, lineOf('16px Plex', '25px')?.over, boxes]).toEqual([3, 3, 1])
+      over = 0
+      expect([lineOf('16px Plex', '25px')?.over, heard.length]).toEqual([3, 1])
+      heard[0]()
+      expect([lineOf('16px Plex', '25px')?.over, lineOf('16px Plex', '25px')?.over, boxes, heard.length]).toEqual([0, 0, 2, 1])
+    } finally {
+      Object.assign(g, kept)
+    }
+  })
   it('a section’s title is centred in its cartouche as it is drawn: its box is as far under the band’s as the picture is', () => {
     const band = read('web/src/v2/home/mihrab/TitleBand.tsx')
     const [, up, more] = band.match(/viewBox=\{`0 -(\d+) \$\{W\} \$\{hh \+ (\d+)\}`\}/)!

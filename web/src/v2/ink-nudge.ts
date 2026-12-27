@@ -69,10 +69,16 @@ function timeText(v: string): string {
 
 /** A line of this face at this line height, as the engine lays it: its height, and how far under its top the letters' own box begins. Half
  *  of what is over the face's height, but in whole pixels of the engine's, rounded down: a whole point where a browser imitates a phone's
- *  screen (the checks: «8:30 AM» stood 1.4 px high, 27 December 2026), a third of one on a phone. Read once for each. */
+ *  screen (the checks: «8:30 AM» stood 1.4 px high, 27 December 2026), a third of one on a phone. Read once for each, and again when a
+ *  face comes late (the stand-in's line is another): the pass that `loadingdone` asks for is drawn after this. */
 const leads = new Map<string, { height: number; over: number } | null>()
-function lineOf(font: string, height: string): { height: number; over: number } | null {
+let leadsWatched = false
+export function lineOf(font: string, height: string): { height: number; over: number } | null {
   const key = `${font}|${height}|${window.devicePixelRatio}`
+  if (!leadsWatched) {
+    leadsWatched = true
+    document.fonts?.addEventListener?.('loadingdone', () => leads.clear())
+  }
   let l = leads.get(key)
   if (l === undefined) {
     const box = document.createElement('div')
