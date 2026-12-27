@@ -468,6 +468,8 @@ enum MSArt {
         // the heading's column up to the frame (gen_rtl.py avoids it from the box's top): nothing above the label either
         var column = geo.keep(rtl: rtl, span: 0.52)
         column.y0 = 0
+        // and to the frame at its start: a star there read as a full stop before «Next prayer» (the pictures of 27 December 2026)
+        if rtl { column.x1 = Double(W) } else { column.x0 = 0 }
         let keep: [SunDir.Rect] = geo.top > 0 ? [column] : []
         let box = SunDir.Rect(x0: Double(24 * sc), y0: Double(18 * sc), x1: Double(W - 24 * sc), y1: Double(hz - 12 * sc))
         dots(p, SunDir.dots(seed: UInt32(geo.W + geo.H) &* 2_654_435_761 | 1, n: n, box: box, avoid: keep + [moonBox, horizon] + avoid))
