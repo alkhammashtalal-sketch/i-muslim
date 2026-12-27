@@ -107,18 +107,28 @@ const greens = (page: Page, within = '#main') =>
       })
       .map((el) => `${el.tagName.toLowerCase()}.${[...el.classList].join('.')}: ${(el.textContent ?? '').trim().slice(0, 24)}`)
   }, within)
-/** A button of the page with a line under its words (a source's reference, a link inside a text, keeps its line). */
+/** A button of the page with a line under its words (a source's reference, a link inside a text, keeps its line). «حبر»'s own text link
+ *  has a hairline under it by its approved design (topics/design-system-ink.md, «الرابط النصي: خط رفيع تحته»): the settings' «كل
+ *  التصاميم» alone (`.sp-link`), and in the colour of that hairline, `--edge`; any other line, or that one in any other colour, is a fault. */
 const lined = (page: Page, within = '#main') =>
   page.evaluate(
     (root) =>
       [...document.querySelectorAll<HTMLElement>(`${root} button, ${root} .text-link, ${root} .dhikr-virtue .src a, ${root} .adhkar-times .src a, ${root} .dhikr-hisn .src a, ${root} .dhikr-wording a`)]
         .filter((el) => el.getClientRects().length && !!el.textContent?.trim() && getComputedStyle(el).textDecorationLine.includes('underline'))
+        .filter((el) => {
+          if (document.documentElement.dataset.style !== 'ink' || !el.matches('.sp-link')) return true
+          const was = el.style.outlineColor
+          el.style.outlineColor = 'var(--edge)'
+          const edge = getComputedStyle(el).outlineColor
+          el.style.outlineColor = was
+          return getComputedStyle(el).textDecorationColor !== edge
+        })
         .map((el) => `${el.tagName.toLowerCase()}.${[...el.classList].join('.')}: ${(el.textContent ?? '').trim().slice(0, 24)}`),
     within,
   )
 
 const GOALS = (lang: string) => [
-  { id: 'pg1', title: lang === 'en' ? 'Read a juz' : 'قراءة جزء', createdAt: '2026-12-01', doneDays: ['2026-12-01', '2026-12-03', '2026-12-05', '2026-12-08'], target: 30, reminder: { on: true, times: ['18:30'], repeat: { type: 'weekly', days: [4] }, sound: 'default', message: '' } },
+  { id: 'pg1', title: lang === 'en' ? 'Read a juz' : 'قراءة جزء', createdAt: '2026-12-01', doneDays: ['2026-12-01', '2026-12-03', '2026-12-05', '2026-12-08'], target: 30, reminder: { on: true, times: ['18:30'], repeat: 'weekdays', weekdays: [4], start: '2026-12-01', span: { kind: 'none' }, style: 'notification', sound: 'calm', message: '', slot: 0 } },
 ]
 for (const look of ['ink', 'ornate'] as const) {
   test.describe(look === 'ink' ? '«حبر»' : '«مزخرف»', () => {
@@ -180,9 +190,11 @@ for (const look of ['ink', 'ornate'] as const) {
               await page.goto(`/today/qibla?lang=${lang}`)
               await ready(page)
             }
-            await expect(page.locator('#main'), at).toContainText('طائف')
+            // the qibla's page in «مزخرف» has the place in a button over its main part (QiblaPremium.tsx qp-placebtn)
+            const whole = at === 'qibla' && look === 'ornate' ? page.getByTestId('qp-page') : page.locator('#main')
+            await expect(whole, at).toContainText('طائف')
             await rest(page, 900)
-            expect(await page.locator('#main').innerText(), `${at}: the city's English name`).not.toMatch(/\bTa['’]?if\b/i)
+            expect(await whole.innerText(), `${at}: the city's English name`).not.toMatch(/\bTa['’]?if\b/i)
           }
         })
       test(`4 the adhkar: no green but the grade's, no line under a button (${lang}, ${w})`, async ({ page }) => {

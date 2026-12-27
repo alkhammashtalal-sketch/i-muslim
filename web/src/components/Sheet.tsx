@@ -9,6 +9,16 @@ type Props = { open: boolean; onClose: () => void; title: string; /** A small li
 /** Stops a React event at the sheet: React passes a portal's and a dialog's events up its own tree, not the page's. */
 export const stopUp = (e: SyntheticEvent) => e.stopPropagation()
 
+/** The focus came by a key, as the browser rings it. An engine without `:focus-visible` (Chrome before 86: Android 10's own web view;
+ *  WebKit before 15.4) throws at the selector: no ring there, and no key. */
+export function ringed(el: Element): boolean {
+  try {
+    return el.matches(':focus-visible')
+  } catch {
+    return false
+  }
+}
+
 /** What a sheet is opened from, where it has the focus with no ring: a finger's press, not a key's. */
 function pressed(): HTMLElement | null {
   const el = document.activeElement as HTMLElement | null

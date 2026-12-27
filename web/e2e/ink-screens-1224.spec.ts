@@ -528,8 +528,9 @@ for (const text of [1, 1.5])
       expect(bad).toEqual([])
     })
 
-/** A control's place for the finger: its box, and what its ::after adds round it. Links inside a line of text are exempt
- *  (WCAG 2.5.8). */
+/** A control's place for the finger: its box, and what its ::after adds round it; one still short of 44 is asked for by the finger
+ *  itself, 21.5 to each side of its middle (the tajweed's switch has its room in ::before). Links inside a line of text are
+ *  exempt (WCAG 2.5.8). */
 const small = (page: Page) =>
   page.evaluate(() => {
     const out: string[] = []
@@ -543,7 +544,16 @@ const small = (page: Page) =>
         w = Math.max(w, parseFloat(a.width))
         h = Math.max(h, parseFloat(a.height))
       }
-      if (w < 43.5 || h < 43.5) out.push(`${(e.getAttribute('aria-label') ?? e.textContent ?? '').trim().slice(0, 24)} ${w.toFixed(0)}×${h.toFixed(0)}`)
+      if (w >= 43.5 && h >= 43.5) continue
+      const were: [Element, number, number][] = []
+      for (let u = e.parentElement; u; u = u.parentElement) were.push([u, u.scrollTop, u.scrollLeft])
+      e.scrollIntoView({ block: 'center', behavior: 'instant' })
+      const b = e.getBoundingClientRect(), [x, y] = [b.left + b.width / 2, b.top + b.height / 2]
+      const its = ([dx, dy]: number[]) => e.contains(document.elementFromPoint(x + dx, y + dy))
+      const answers = [[-21.75, 0], [21.75, 0], [0, -21.75], [0, 21.75]].every(its)
+      for (const [u, top, left] of were) (u.scrollTop = top, u.scrollLeft = left)
+      if (answers) continue
+      out.push(`${(e.getAttribute('aria-label') ?? e.textContent ?? '').trim().slice(0, 24)} ${w.toFixed(0)}×${h.toFixed(0)}`)
     }
     return [...new Set(out)]
   })

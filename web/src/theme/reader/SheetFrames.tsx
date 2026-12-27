@@ -15,7 +15,7 @@ const SHEET_FRAMES: Record<string, InkAxes> = {
   '.rd-stepper button': 'both',
   '.rd-asbab-btn': 'both',
   '.cd-make': 'both',
-  ':is(.actions, .ayah-nav, .word-nav, .ms-offline) > .btn:not(.btn-quiet)': 'both',
+  '.actions > .btn:not(.btn-quiet), .ayah-nav > .btn:not(.btn-quiet), .word-nav > .btn:not(.btn-quiet), .ms-offline > .btn:not(.btn-quiet)': 'both',
   '.word-listen': 'both',
   '.rdd-mushaf': 'y',
   '.np-tile': 'y',

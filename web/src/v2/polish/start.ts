@@ -74,7 +74,7 @@ function fadeBeforeBar() {
     // (talal-1216 §4, mihrab.css) and «المخطوطة المذهّبة» (codex.css). Read from the look's marks, not the computed
     // style: sync runs on the page's mutations, and a style read there forced a second style pass in every scrolled
     // frame (review of 61e442068)
-    fade.classList.toggle('no-rails', !!document.querySelector(".mh-page.is-paper:is([data-look='mihrab'], [data-hero='codex1-hero'])"))
+    fade.classList.toggle('no-rails', !!document.querySelector(".mh-page.is-paper[data-look='mihrab'], .mh-page.is-paper[data-hero='codex1-hero']"))
     layGround()
     if (n && n.offsetHeight) fade.style.setProperty('--pg1-bar', `${n.offsetHeight}px`)
     atRest()
@@ -85,7 +85,7 @@ function fadeBeforeBar() {
   // first points of the scroll, from REST over the bar to its whole height (polish-g1.css)
   let over = 0
   function atRest(home: Element | null = document.querySelector('.scroll.is-home')) {
-    const px = home?.querySelector('.mh-page:is([data-line], [data-occ])') ? Math.min(OVER, REST + Math.max(0, home.scrollTop)) : OVER
+    const px = home?.querySelector('.mh-page[data-line], .mh-page[data-occ]') ? Math.min(OVER, REST + Math.max(0, home.scrollTop)) : OVER
     if (px !== over) fade.style.setProperty('--pg1-over', `${(over = px)}px`)
   }
   addEventListener('scroll', (e) => e.target instanceof Element && e.target.matches('.scroll.is-home') && atRest(e.target), { capture: true, passive: true })

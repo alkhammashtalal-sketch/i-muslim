@@ -204,9 +204,10 @@ describe('the premium page’s own ground, fade and cartouche', () => {
 describe('Chrome 74 (the web view Android 10 came with)', () => {
   it('keeps the plain size a rule has of its own', () => {
     expect(css74('.a{font-size:17px;font-size:min(17px,7.5vw)}')).toBe('.a{font-size:17px;font-size:min(17px,7.5vw)}')
-    // none of its own, or one it cannot read either: as before
-    expect(css74('.a{width:min(62vw,260px)}')).toBe('.a{width:62vw;width:min(62vw,260px)}')
-    expect(css74('.a{width:100dvh;width:min(62vw,260px)}')).toBe('.a{width:100vh;width:100dvh;width:62vw;width:min(62vw,260px)}')
+    // none of its own, or one it cannot read either: the nearest of the two, held to the other in those web views alone
+    const held = '@supports not (top:max(1px,2px)){.a{max-width:260px}}'
+    expect(css74('.a{width:min(62vw,260px)}')).toBe(`.a{width:62vw;width:min(62vw,260px)}${held}`)
+    expect(css74('.a{width:100dvh;width:min(62vw,260px)}')).toBe(`.a{width:100vh;width:100dvh;width:62vw;width:min(62vw,260px)}${held}`)
     // before it, not after
     expect(css74('.a{width:min(62vw,260px);width:9px}')).toBe('.a{width:62vw;width:min(62vw,260px);width:9px}')
     // a colour is the page's, by night too
@@ -246,7 +247,7 @@ describe('Chrome 74 (the web view Android 10 came with)', () => {
       expect(values(css, '.tp-rart', prop), prop).toEqual([want])
       expect(values(css, '.tp-rart', prop, known), prop).toEqual([`clamp(0px, var(--whole), ${want})`])
       // what it is at the usual text, by its own clamp()
-      expect(plainValue(`clamp(0px, 4495.5px, ${want})`)).toBe('4495.5px')
+      expect(plainValue(`clamp(0px, 4495.5px, ${want})`)).toBe(want)
     }
   })
 })

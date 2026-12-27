@@ -17,6 +17,20 @@
     }
   }
 
+  // Blob.text and Blob.arrayBuffer (Chrome 76), a file's too: the backup read again in the settings (src/storage/BackupSettings.tsx,
+  // where every good one was refused as a bad file) and the question by voice (src/voice/wav.ts, which could not be read at all).
+  if (typeof Blob !== 'undefined' && typeof Response !== 'undefined')
+    ['text', 'arrayBuffer'].forEach(function (how) {
+      if (typeof Blob.prototype[how] === 'function') return
+      Object.defineProperty(Blob.prototype, how, {
+        value: function () {
+          return new Response(this)[how]()
+        },
+        writable: true,
+        configurable: true,
+      })
+    })
+
   // replaceChildren (Chrome 86): the «علّمني» lessons (src/lessons/*/lesson.js).
   var replaceChildren = function replaceChildren() {
     while (this.lastChild) this.removeChild(this.lastChild)
@@ -114,6 +128,34 @@
   //    written on the element itself has no rule: found by its style (the tasbih's «إعادة», the share sheet's two choices).
   // Again whenever the page, a size or the style sheets change. A web view that has both features never runs this.
   var inPage = typeof document !== 'undefined' && typeof CSS !== 'undefined'
+  // A sheet of these fill-ins' own rules, which the page adopts (Chrome 73): the app's content policy (style-src 'self') refuses a <style> a
+  // script writes.
+  var rules = function (text) {
+    var sheet = new CSSStyleSheet()
+    sheet.replaceSync(text)
+    document.adoptedStyleSheets = Array.prototype.slice.call(document.adoptedStyleSheets || []).concat(sheet)
+  }
+  // :focus-visible (Chrome 86): Chrome 74 draws its ring round whatever has the focus, so a button kept it after a finger's touch. None after a
+  // touch, until a key moves the focus (any key outside a field, Tab and the arrows in one); a field keeps its own, and
+  // «هدف خاص بك» its dashed edge, an outline that is no ring.
+  if (inPage && !CSS.supports('selector(:focus-visible)')) {
+    rules('html[data-touch74] :focus:not(input):not(textarea):not(select):not(.is-own){outline:0}')
+    addEventListener(
+      'pointerdown',
+      function () {
+        if (!document.documentElement.hasAttribute('data-touch74')) document.documentElement.setAttribute('data-touch74', '')
+      },
+      true
+    )
+    addEventListener(
+      'keydown',
+      function (e) {
+        var field = e.target && /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName || '')
+        if (e.key === 'Tab' || /^Arrow/.test(e.key) || (!field && e.key && e.key !== 'Unidentified')) document.documentElement.removeAttribute('data-touch74')
+      },
+      true
+    )
+  }
   var hasAspect = !inPage || CSS.supports('aspect-ratio', '1 / 1')
   var hasFlexGap = !inPage || (function () {
     var f = document.createElement('div')
@@ -205,22 +247,16 @@
     // The margins this pass wants: el -> { property: px }, the element's own margin on that side plus the gap; none on a
     // side whose margin is auto (it takes the free space, as with a real gap). Our own margins are taken off first.
     var want = new Map()
-    var physical = function (el, prop) {
-      if (prop.indexOf('inline') < 0) return prop
-      var rtl = getComputedStyle(el).direction === 'rtl'
-      return (prop === 'margin-inline-start') !== rtl ? 'margin-left' : 'margin-right'
-    }
     var own = function (el, prop) {
-      var side = physical(el, prop)
       if (typeof el.computedStyleMap === 'function') {
         try {
-          var v = el.computedStyleMap().get(side)
+          var v = el.computedStyleMap().get(prop)
           if (v && String(v) === 'auto') return null
         } catch {
           // a property the Typed OM of this web view does not know: the computed value alone
         }
       }
-      return parseFloat(getComputedStyle(el).getPropertyValue(side)) || 0
+      return parseFloat(getComputedStyle(el).getPropertyValue(prop)) || 0
     }
     var put = function (el, prop, px) {
       var w = want.get(el) || {}
@@ -238,10 +274,27 @@
           if (/\S/.test(c.data)) out.push(c)
         } else if (c.nodeType === 1) {
           var cs = getComputedStyle(c)
-          if (cs.display !== 'none' && cs.position !== 'absolute' && cs.position !== 'fixed') out.push(c)
+          // a child with no box of its own (display: contents): what is in it are the items (a sura's name, its order and its count)
+          if (cs.display === 'contents') out = out.concat(items(c))
+          else if (cs.display !== 'none' && cs.position !== 'absolute' && cs.position !== 'fixed') out.push(c)
         }
       }
       return out
+    }
+    // A margin on a box's own ::before or ::after, which no style of an element reaches: its name in data-gap74, its four margins in a variable.
+    if (!hasFlexGap) rules('[data-gap74~=b]:before{margin:var(--gap74b)!important}[data-gap74~=a]:after{margin:var(--gap74a)!important}')
+    var marked = []
+    var mark = function (el, which, ps, side, gap) {
+      if (marked.indexOf(el) < 0) marked.push(el)
+      el.setAttribute('data-gap74', ((el.getAttribute('data-gap74') || '') + ' ' + which).trim())
+      el.style.setProperty(
+        '--gap74' + which,
+        ['margin-top', 'margin-right', 'margin-bottom', 'margin-left']
+          .map(function (m) {
+            return (parseFloat(ps.getPropertyValue(m)) || 0) + (m === side ? gap : 0) + 'px'
+          })
+          .join(' ')
+      )
     }
     var applyGaps = function () {
       spaced.forEach(function (props, el) {
@@ -249,6 +302,12 @@
       })
       spaced = new Map()
       want = new Map()
+      marked.forEach(function (el) {
+        el.removeAttribute('data-gap74')
+        el.style.removeProperty('--gap74b')
+        el.style.removeProperty('--gap74a')
+      })
+      marked = []
       var boxes = []
       if (gapSelector) {
         try {
@@ -266,10 +325,20 @@
         var gap = parseFloat(column ? cs.rowGap : cs.columnGap)
         var list = items(boxes[b])
         var wrap = !column && cs.flexWrap !== 'nowrap' && parseFloat(cs.rowGap) > 0
-        if (wrap) wraps.push({ list: list, row: parseFloat(cs.rowGap) })
+        // the side an item starts on is the box's, not its own: an Arabic word in an English line has its start at its right
+        var start = cs.direction === 'rtl' ? 'margin-right' : 'margin-left'
+        var end = cs.direction === 'rtl' ? 'margin-left' : 'margin-right'
+        if (wrap) wraps.push({ list: list, row: parseFloat(cs.rowGap), gap: gap || 0, after: reverse ? end : start, end: reverse ? start : end })
         if (!(gap > 0)) continue
-        var after = column ? (reverse ? 'margin-bottom' : 'margin-top') : reverse ? 'margin-inline-end' : 'margin-inline-start'
-        var before = column ? (reverse ? 'margin-top' : 'margin-bottom') : reverse ? 'margin-inline-start' : 'margin-inline-end'
+        var after = column ? (reverse ? 'margin-bottom' : 'margin-top') : reverse ? end : start
+        var before = column ? (reverse ? 'margin-top' : 'margin-bottom') : reverse ? start : end
+        // what the box draws before and after its items is an item too: the ornament of a Ramadan heading lay against its first letter
+        var drawn = [':before', ':after'].map(function (which) {
+          var ps = getComputedStyle(boxes[b], which)
+          return ps.content && ps.content !== 'none' && ps.content !== 'normal' && ps.display !== 'none' && ps.position !== 'absolute' && ps.position !== 'fixed' ? ps : null
+        })
+        if (drawn[0] && (list.length || drawn[1])) mark(boxes[b], 'b', drawn[0], before, gap)
+        if (drawn[1] && list.length) mark(boxes[b], 'a', drawn[1], after, gap)
         for (var i = 1; i < list.length; i++) {
           if (list[i].nodeType === 1) put(list[i], after, gap)
           else if (list[i - 1].nodeType === 1) put(list[i - 1], before, gap)
@@ -279,6 +348,7 @@
       // A wrapping row: an item that starts a line has no start margin, and the lines after the first the row gap. An item
       // that is only lower in its line (a short value centred beside a name of two lines) starts none: a line starts at an
       // item whose middle is under all that the line in hand holds.
+      var starters = []
       for (var w = 0; w < wraps.length; w++) {
         var l = wraps[w].list
         var line = 0
@@ -297,11 +367,24 @@
           if (line > 1) put(l[k], 'margin-top', wraps[w].row)
           if (starts && l[k - 1].nodeType === 1) {
             var m = want.get(l[k])
-            if (m) delete m['margin-inline-start']
+            if (m) delete m[wraps[w].after]
+            starters.push([l[k - 1], l[k], wraps[w]])
           }
         }
       }
       if (wraps.length) set()
+      // Without that margin the item may have room in the line above, against the last one there («الله أكبر» and «لا إله إلا الله» on the tasbih): the
+      // gap is then on that one's far side, and the item goes back to its line.
+      var again = false
+      for (var s = 0; s < starters.length; s++) {
+        var last = starters[s][0]
+        var first = starters[s][1]
+        if (first.offsetTop + (first.offsetHeight || 0) / 2 < last.offsetTop + (last.offsetHeight || 0)) {
+          put(last, starters[s][2].end, starters[s][2].gap)
+          again = true
+        }
+      }
+      if (again) set()
     }
     var set = function () {
       spaced.forEach(function (props, el) {
@@ -333,7 +416,7 @@
       })
     }
     new MutationObserver(function (list) {
-      for (var m = 0; m < list.length; m++) if (list[m].attributeName !== 'style') return later()
+      for (var m = 0; m < list.length; m++) if (list[m].attributeName !== 'style' && list[m].attributeName !== 'data-gap74') return later()
     }).observe(document.documentElement, { childList: true, subtree: true, attributes: true })
     addEventListener('resize', later)
     addEventListener('load', later)

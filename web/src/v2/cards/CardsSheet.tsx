@@ -20,7 +20,7 @@ import { useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type Keyb
 import { useDrag } from '@use-gesture/react'
 import { lockAcross, releaseTo } from '../../paging/drag'
 import { withPageFaces } from './page-face'
-import { Sheet } from '../../components/Sheet'
+import { ringed, Sheet } from '../../components/Sheet'
 import { useI18n } from '../../i18n'
 import { isNative } from '../../native/platform'
 import { deviceStorage } from '../../storage/device'
@@ -697,7 +697,7 @@ export function CardsSheet({ open, onClose, deck: given }: Props) {
         <div
           className="cd-fan-wrap"
           // the keyboard's focus stills it (a tap's focus, and the focus a closed card sheet gives back, do not)
-          onFocus={(e) => setFocusIn(e.target.matches(':focus-visible'))}
+          onFocus={(e) => setFocusIn(ringed(e.target))}
           onBlur={(e) => {
             if (!e.currentTarget.contains(e.relatedTarget as Node | null)) setFocusIn(false)
           }}

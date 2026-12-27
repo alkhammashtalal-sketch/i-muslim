@@ -25,7 +25,7 @@ import { useInkVariant } from './use-variant'
 import './kit.css'
 
 /** What answers a press with the phone's light tap (the reader's own switch for vibration, as the adhkar's). */
-const TAP = '.ik-ib, .ik-btn, .ik-chip, .ik-seg button, .ik-row.is-link, .ik-row-go:is(a, button), .ik-tap'
+const TAP = '.ik-ib, .ik-btn, .ik-chip, .ik-seg button, .ik-row.is-link, a.ik-row-go, button.ik-row-go, .ik-tap'
 
 type Props = {
   title: string
