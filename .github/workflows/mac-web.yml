@@ -45,8 +45,31 @@ on:
 permissions:
   contents: read
 jobs:
+  # only=sizes: the two apps' folders built with the store's switches and with the premium's, and every file with its bytes
+  # (without data/ both miss the same files, so what the premium adds is read between the two lists)
+  sizes:
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.only == 'sizes' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with: { ref: '${{ inputs.ref }}' }
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with: { node-version: '24' }
+      - run: cd worker && npm ci
+      - run: cd web && npm ci
+      - run: |
+          cd web && mkdir -p ../sizes
+          for set in store premium; do for app in ios android; do
+            [ $app = android ] && export MUSLIM_NATIVE_PLATFORM=android || unset MUSLIM_NATIVE_PLATFORM
+            RELEASE_FLAGS=$set npx vite build --mode native --outDir "$RUNNER_TEMP/$set-$app" --emptyOutDir --logLevel error
+            (cd "$RUNNER_TEMP/$set-$app" && find . -type f -printf '%s %P\n' | sort -k2) > "../sizes/$set-$app.txt"
+            awk -v n="$set $app" '{s+=$1} END {print n, NR, s}' "../sizes/$set-$app.txt"
+          done; done
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        with: { name: sizes, path: sizes/, retention-days: 14 }
   specs:
-    if: ${{ github.event_name == 'workflow_dispatch' }}
+    if: ${{ github.event_name == 'workflow_dispatch' && inputs.only != 'sizes' }}
     runs-on: macos-15
     timeout-minutes: 120
     strategy:
