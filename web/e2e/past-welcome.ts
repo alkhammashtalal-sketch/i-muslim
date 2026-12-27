@@ -1,4 +1,4 @@
-import type { Page } from '@playwright/test'
+import { expect, type Page } from '@playwright/test'
 
 // The app shows the welcome page on every launch on its home (Talal, 1 November 12:31, add-on 0072-add62 §1). The specs
 // that run the build as the iOS/Android app (a faked Capacitor platform) are about what lies behind it: whenever the
@@ -17,3 +17,7 @@ export async function keepWhatWas(page: Page) {
 }
 /** The same whenever that page is up, before the test's next action or assertion. */
 export const pastJourney = (page: Page) => page.addLocatorHandler(page.getByTestId('journey-later'), () => keepWhatWas(page))
+/** After «ابدأ», with `pastJourney` on: the app is closed to the finger and the keys from that moment, and the page over it comes a
+ *  little later (it is read then). What a test does in between goes nowhere (a question filled in was dropped: 27 December 2026); no
+ *  person can, the page being over the whole screen. */
+export const appOpen = (page: Page) => expect(page.locator('.shell[inert]')).toHaveCount(0, { timeout: 20_000 })

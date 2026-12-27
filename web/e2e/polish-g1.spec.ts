@@ -13,6 +13,7 @@
 //   SHOTS=<dir> saves every scene (the «before» or «after» by the build) for the contact sheets, and the home's sky
 //   alternatives for defects 8 and 9 (shots only: the home is locked; the page is changed in the browser, not in code).
 //   ink measures go to <dir>/ink.txt. PW_WEBKIT=1 runs the same in WebKit (the iPhone's engine).
+//   (the store's switches beside it, never the premium build's: there these pages are drawn by other code, with its own specs)
 //     cd web && VITE_POLISH_G1=on npx vite build --outDir <on> && npx vite preview --outDir <on> --port 5246
 //     BASE_URL=http://localhost:5246 POLISH_G1=1 SHOTS=<dir> npx playwright test e2e/polish-g1.spec.ts --project=mobile
 import fs from 'node:fs'
@@ -25,6 +26,7 @@ import { pastWelcome } from './past-welcome'
 import { ORNATE } from '../playwright.config'
 
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never the live link')
+test.skip(process.env.RELEASE_FLAGS === 'premium', 'its own build: the premium one draws these pages by other switches (gate-specs.mjs STORE)')
 test.skip(!HAVE_ROWS, 'data/processed (the rows the adhkar come from) is not in this tree')
 test.beforeEach(({}, info) => test.skip(info.project.name !== 'mobile', 'phone widths: the mobile project'))
 test.use({ storageState: ORNATE, serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', bypassCSP: true })

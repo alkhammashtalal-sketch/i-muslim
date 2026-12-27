@@ -129,7 +129,7 @@ describe('the gate’s two runs (web/scripts/gate-specs.mjs)', () => {
   })
   it('the specs GitHub skips for want of files outside git are named, every file whose skip at its top speaks of them', () => {
     const data = { store: run('data', 'store'), premium: run('data', 'premium') }
-    expect(data.premium.sort()).toEqual(['adhkar-focus-140', 'lessons-istiraha-140', 'lessons-premium-140', 'polish-g1', 'tasbih-premium-140'].map((f) => `e2e/${f}.spec.ts`))
+    expect(data.premium.sort()).toEqual(['adhkar-focus-140', 'lessons-istiraha-140', 'lessons-premium-140', 'tasbih-premium-140'].map((f) => `e2e/${f}.spec.ts`))
     expect(data.store).toContain('e2e/ink-webkit-140.spec.ts')
     for (const f of all) {
       const top = read(`web/${f}`).replace(/^test\.skip\(\n([\s\S]*?)\n\)/gm, (x) => x.replace(/\n/g, ' ')).split('\n').filter((l) => /^test\.skip\(.*(?:data\/|web\/public|the native build|the page fonts|no built data)/.test(l) && !l.includes('review shots only'))

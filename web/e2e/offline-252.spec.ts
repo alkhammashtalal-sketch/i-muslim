@@ -2,7 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { DIST, nativeApp } from './helpers/native-offline'
-import { pastJourney } from './past-welcome'
+import { appOpen, pastJourney } from './past-welcome'
 
 // The offline audit of the 1.3.1 regression (add-on 0072-add252 §3.3, «airplane mode on a fresh install»): the native
 // build as the iPhone app on a fresh profile that has never been online, the network off from the first request
@@ -27,6 +27,7 @@ async function open(page: Page, url: string) {
   if (await start.waitFor({ timeout: 3000 }).then(() => true, () => false)) {
     await start.click()
     await start.waitFor({ state: 'hidden' })
+    await appOpen(page)
   }
 }
 const asked = (page: Page) => page.evaluate(() => (window as unknown as { __failed: string[] }).__failed)
@@ -53,7 +54,9 @@ for (const lang of ['ar', 'en'] as const)
     await noAlert(page)
     // the qudsi and day-hadith routes are never asked (the widgets' refresh asks /api/adhkar/hadith network-first and
     // takes the app's copy when refused: offline.ts networkFirst)
-    expect(refused.filter((u) => /\/api\/(qudsi|today|hadith\/)/.test(u))).toEqual([])
+    // and out of Arabic the widgets' sixty days: their hadith is in that language's pack, not in the app (native/widget-data.ts), and
+    // is asked for as soon as the reminders on from the first opening have the widgets written
+    expect(refused.filter((u) => /\/api\/(qudsi|today|hadith\/)/.test(u) && !(lang !== 'ar' && u.endsWith('/api/today/days')))).toEqual([])
     expect((await asked(page)).filter((u) => /qudsi|today/.test(u))).toEqual([])
   })
 

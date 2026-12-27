@@ -3,7 +3,7 @@ import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { DIST, nativeApp, type NetAnswer } from './helpers/native-offline'
 import ar from '../src/i18n/ar'
-import { pastJourney } from './past-welcome'
+import { appOpen, pastJourney } from './past-welcome'
 
 // «ماذا لو سقط الخادم كله (الأذان، المصحف، الأذكار، القبلة تعمل؟)» (24 December 2026, relay/w1/topics/final-review-1224.md
 // أ2): the native build with a phone that has its connection and a server that is not there, in three ways: the Worker
@@ -53,6 +53,7 @@ async function open(page: Page, url: string) {
   if (await start.waitFor({ timeout: 3000 }).then(() => true, () => false)) {
     await start.click()
     await start.waitFor({ state: 'hidden' })
+    await appOpen(page)
   }
 }
 

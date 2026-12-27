@@ -236,7 +236,8 @@ for (const [w, h] of [
         await page.waitForTimeout(500)
         const say = (x: string) => bad.push(`${lang}: ${x}`)
         // its own scroller: the page behind it is never the wider
-        const over = await j.evaluate((e) => e.scrollWidth - e.clientWidth)
+        const sc = j.locator('.jr-sc')
+        const over = await sc.evaluate((e) => e.scrollWidth - e.clientWidth)
         if (over > 0) say(`wider than the screen by ${over}`)
         const seen = async (y: number, most: number) => {
           if (y === 0 || y >= most) await test.info().attach(`journey-${kind.replace(' ', '-')}-${lang}-${w}-${y ? 'foot' : 'top'}`, { body: await page.screenshot(), contentType: 'image/png' })
@@ -255,7 +256,7 @@ for (const [w, h] of [
           expect([...(await walk(page, lang, '[data-testid="journey"]'))], 'the planted pair').toContain('near: button and button 3.0 px apart')
           await j.evaluate(() => document.getElementById('planted')!.remove())
         }
-        await j.evaluate((e) => (e.scrollTop = e.scrollHeight))
+        await sc.evaluate((e) => (e.scrollTop = e.scrollHeight))
         const [a, b] = [(await page.getByTestId('journey-start').boundingBox())!, (await page.getByTestId('journey-later').boundingBox())!]
         for (const x of [a, b]) if (x.height < 44 || x.x < 0 || x.x + x.width > w || x.y + x.height > h) say(`a button at ${JSON.stringify(x)}`)
         if (b.y - (a.y + a.height) < 8) say(`the buttons ${(b.y - (a.y + a.height)).toFixed(1)} apart`)
