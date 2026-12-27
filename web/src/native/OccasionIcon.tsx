@@ -1,10 +1,11 @@
 // The one question of «أيقونة المناسبات» (occasion-icon.ts), and what follows it: mounted by App.tsx in the apps only. Asked when the home
-// page is at rest, three seconds after it settles, never under a reading, a question or another page, and once: both answers
-// are kept. The page is «يتوفر إصدار جديد»'s own, approved (v2/update/update.css): the medallion with the icon in its paper disc
+// page is at rest, three seconds after it settles, never under a reading, a question or another page, nor round a prayer's
+// time, nor on the day the app was installed; and once: both answers are kept. The page is «يتوفر إصدار جديد»'s own, approved (v2/update/update.css): the medallion with the icon in its paper disc
 // (larger: it is what is asked about), the title, one text, one filled button, and the other answer as words under it (Android's back button is that answer).
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { langDir } from '../../../shared/langs'
 import { isLang } from '../i18n'
+import { quietNow } from '../occasions/occasion-store'
 import { useDaySky } from '../v2/daily/day-clock'
 import { lightOf } from '../v2/home/wcard/wcard-model'
 import { useOccasionArt } from '../v2/occasions-art/look'
@@ -102,6 +103,8 @@ export default function OccasionIcon({ lang, atRest }: { lang: string; atRest: b
         timer = setTimeout(look, SETTLE_MS)
         return
       }
+      // round a prayer's time neither the question nor the phone's own notice of a change: the next time the home is at rest
+      if (quietNow()) return
       void followOccasion(occ).then((icon) => alive && icon && setAsk(icon))
     }
     return () => {

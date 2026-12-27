@@ -8,6 +8,7 @@
 //
 // This file is the rule and what is kept; OccasionIcon.tsx asks, at rest on the home page alone.
 import { deviceStorage } from '../storage/device'
+import { firstRun } from './first-run-defaults'
 import { platform } from './platform'
 import { APP_ICONS, currentAppIcon, isOccIcon, setAppIcon, type AnyIconId, type AppIconId, type OccIconId } from './app-icon'
 
@@ -43,6 +44,14 @@ export const iconInBuild = (): boolean => import.meta.env.VITE_OCC_ICON === 'on'
 
 export type Step = { do: 'nothing' } | { do: 'ask'; icon: OccIconId } | { do: 'set'; icon: AnyIconId; kept: Kept }
 
+/** Not on the day the app was installed: that day has the welcome and its permissions already. */
+export const SETTLED_MS = 24 * 3_600_000
+export function newHere(now = Date.now()): boolean {
+  const f = firstRun(deviceStorage)
+  const at = f?.kind === 'fresh' ? Date.parse(f.at) : NaN
+  return Number.isFinite(at) && now >= at && now - at < SETTLED_MS
+}
+
 /** What is due: `now` the icon up, `kept` what is kept, `occ` the occasion shown (null: none, or this build changes no icon). */
 export function iconStep(now: AnyIconId, kept: Kept, occ: OccIconId | null): Step {
   if (occ && kept.wish === 'on') return now === occ ? { do: 'nothing' } : { do: 'set', icon: occ, kept: { ...kept, own: isOccIcon(now) ? (kept.own ?? 'ornate') : now } }
@@ -61,7 +70,7 @@ export async function followOccasion(occ: OccIconId | null): Promise<OccIconId |
     const now = await currentAppIcon()
     if (now === null) return null
     const s = iconStep(now, keptIcon(), iconInBuild() ? occ : null)
-    if (s.do === 'ask') return s.icon
+    if (s.do === 'ask') return newHere() ? null : s.icon
     if (s.do === 'set' && (await setAppIcon(s.icon))) keepIcon(s.kept)
     return null
   } finally {

@@ -130,6 +130,18 @@ describe('the icon: asked once, follows, and returns to the person’s own', () 
       expect(b).toEqual({ do: 'set', icon: 'eid', kept: { wish: 'on', own } })
     }
   })
+  it('not on the day the app was installed, nor round a prayer’s time', async () => {
+    const { deviceStorage } = await import('../../web/src/storage/device')
+    const { newHere } = await import('../../web/src/native/occasion-icon')
+    const read_ = vi.spyOn(deviceStorage, 'getItem').mockImplementation((k: string) => (k === 'muslim.firstRun.v1' ? JSON.stringify({ v: 140, kind: 'fresh', at: '2027-02-10T10:00:00.000Z' }) : null))
+    expect([newHere(Date.parse('2027-02-10T12:00:00Z')), newHere(Date.parse('2027-02-11T10:00:01Z'))]).toEqual([true, false])
+    read_.mockImplementation((k: string) => (k === 'muslim.firstRun.v1' ? JSON.stringify({ v: 140, kind: 'upgrade', at: '2027-02-10T10:00:00.000Z' }) : null))
+    expect(newHere(Date.parse('2027-02-10T12:00:00Z'))).toBe(false)
+    read_.mockRestore()
+    const c = read('web/src/native/OccasionIcon.tsx')
+    expect(c.indexOf('if (quietNow()) return')).toBeGreaterThan(0)
+    expect(c.indexOf('if (quietNow()) return')).toBeLessThan(c.indexOf('followOccasion(occ).then('))
+  })
   it('called off, turned off, or a build without it: an occasion’s icon left up goes back, and to the ordinary one when nothing is kept', () => {
     expect(run('eid', { wish: 'on', own: 'classic' }, null)).toEqual({ do: 'set', icon: 'classic', kept: { wish: 'on' } })
     expect(run('ramadan', { wish: 'off', own: 'ivory' }, 'ramadan')).toEqual({ do: 'set', icon: 'ivory', kept: { wish: 'off' } })

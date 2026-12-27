@@ -98,6 +98,7 @@ export const SETTINGS_KEYS: readonly string[] = [
   'muslim.icloud.v1', // «مزامنة آي كلاود» (cloud.ts SYNC_KEY), this device's switch
   'muslim.haptics.v1', // «اهتزاز الأذكار» (adhkar/focus/haptics.ts)
   'muslim.occasions.look.v1', // «مظهر المناسبات» (islamic-art-1224.md, v2/occasions-art/look.ts)
+  'muslim.occasions.icon.v1', // «أيقونة المناسبات»: the answer, and the icon to return to while an occasion's is up (native/occasion-icon.ts)
   // The adhkar widget's categories and their order (add-on 0072-add247 §1.4, native/widget-adhkar.ts): a choice made in
   // the widget's own settings, which the system keeps with the widget and the extension writes to the App Group at each
   // reload; the app only reads it back. A setting, kept (decision 104), and an erase here would come back at the next
