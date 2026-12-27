@@ -81,7 +81,9 @@ test.describe('0072-add18: «التنبيهات» in the app’s settings', () =
     await shot(page, 'settings-ar', sec)
     await calm.click()
     await expect(calm).toHaveAttribute('aria-checked', 'true')
-    await expect.poll(() => page.evaluate(() => localStorage.getItem('muslim.alertSound.v1'))).toBe('{"prayer":"calm"}')
+    // «asked»: the page of what is newly on settles the question of the sound, so its sheet never comes after it (1.4.0,
+    // native/first-run-defaults.ts, settleSoundQuestion)
+    await expect.poll(() => page.evaluate(() => JSON.parse(localStorage.getItem('muslim.alertSound.v1') ?? 'null'))).toEqual({ prayer: 'calm', asked: true })
   })
 
   test('the morning reminder: on from a tap, its minutes, and the plan carries it with the calm tone', async ({ page }) => {

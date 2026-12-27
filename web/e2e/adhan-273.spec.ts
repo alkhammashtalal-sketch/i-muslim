@@ -143,7 +143,8 @@ for (const lang of ['ar', 'en'] as const) {
     await expect(list).toBeVisible()
     await expect(list.getByRole('radio')).toHaveCount(6) // add275: Hakim too, his Fajr clip carried
     await expect(sec.getByTestId('adhan-muezzin-doha')).toHaveAttribute('aria-checked', 'true')
-    for (const b of await list.locator('.muezzin-pick, .sound-listen').all()) expect((await b.boundingBox())!.height).toBeGreaterThanOrEqual(44)
+    // to a hundredth of a point: the browser's own halves gave 43.999755859375 for a row of 44 once (52043330431)
+    for (const b of await list.locator('.muezzin-pick, .sound-listen').all()) expect(Math.round((await b.boundingBox())!.height * 100) / 100).toBeGreaterThanOrEqual(44)
     expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0)
     if (SHOTS) {
       await list.evaluate((e) => e.scrollIntoView({ block: 'center' }))
