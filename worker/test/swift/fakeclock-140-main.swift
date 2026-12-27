@@ -182,7 +182,7 @@ final class Phone {
         moon.items = moon.items.map { SuhoorPlanCore.moonItem($0, eids, zone: suhoor?.zone) }
         let g = SuhoorPlanCore.currentGlobal(suhoor, defaults)
         let ch = SuhoorPlanCore.moonPlan(moon, pending: pending.values.map { SuhoorPlanCore.MoonPending(id: $0.item.id, at: $0.item.at, kind: $0.item.kind) }, global: g,
-                                         readAt: SuhoorPlanCore.currentGlobalAt(defaults), ramadanOn: SuhoorPlanCore.currentRamadanOn(suhoor, defaults), now: now,
+                                         readAt: SuhoorPlanCore.currentGlobalAt(defaults, now: now), ramadanOn: SuhoorPlanCore.currentRamadanOn(suhoor, defaults), now: now,
                                          keep: Core.prayers.union(["sunrise", "suhoor"]))
         for id in ch.remove { pending[id] = nil }
         for i in ch.add {
@@ -381,12 +381,12 @@ final class Phone {
         let url = (suhoor?.on == true ? suhoor?.hijriUrl : nil) ?? SuhoorPlanCore.loadMoon(defaults)?.hijriUrl
         if reason == "background", let u = url, u.hasPrefix("http"), serverGlobal != nil {
             let s = suhoor
-            if let g = serverGlobal { SuhoorPlanCore.keepGlobal(g, at: now, defaults) } // read now (SuhoorGlobalOffset.refresh); a failed read keeps the last value
+            if let g = serverGlobal { SuhoorPlanCore.keepGlobal(g, at: now, defaults, now: now) } // read now (SuhoorGlobalOffset.refresh); a failed read keeps the last value
             // the Eids announced, from the same answer
-            if let data = answer?.data(using: .utf8) { SuhoorPlanCore.keepEids(SuhoorPlanCore.parseEids(data, zones: SuhoorPlanCore.ownZones(s, phone: "Asia/Riyadh")), at: now, defaults) }
+            if let data = answer?.data(using: .utf8) { SuhoorPlanCore.keepEids(SuhoorPlanCore.parseEids(data, zones: SuhoorPlanCore.ownZones(s, phone: "Asia/Riyadh")), at: now, defaults, now: now) }
             // the «ramadan» switch from the same answer (occasions-148 review), and before iOS 26 the pending Ramadan
             // suhoor notifications taken away while it is off
-            if serverGlobal != nil { SuhoorPlanCore.keepRamadanOn(serverRamadanOn ?? true, at: now, defaults) }
+            if serverGlobal != nil { SuhoorPlanCore.keepRamadanOn(serverRamadanOn ?? true, at: now, defaults, now: now) }
             let on = SuhoorPlanCore.currentRamadanOn(s, defaults)
             let ids = SuhoorPlanCore.dropRamadan(pending.map { (id: $0.key, kind: $0.value.item.kind, ramadan: $0.value.ramadan) }, on: on)
             for id in ids { pending[id] = nil }
@@ -519,7 +519,7 @@ while let line = readLine(strippingNewline: true) {
                                            ramadan: (i["ramadan"] as? Bool) == true ? true : nil, json: String(data: d, encoding: .utf8) ?? "")
         }
         SuhoorPlanCore.saveMoon(mo == nil ? nil : SuhoorPlanCore.Moon(hijriUrl: str(mo?["hijriUrl"]), items: items), defaults)
-        if let mo = mo { SuhoorPlanCore.keepGlobal(num(mo["global"]).map { Int($0) }, at: num(mo["globalAt"]), defaults) }
+        if let mo = mo { SuhoorPlanCore.keepGlobal(num(mo["global"]).map { Int($0) }, at: num(mo["globalAt"]), defaults, now: phone.now) }
         let applied = phone.applyNow((m["notifications"] as? [[String: Any]]) ?? [])
         phone.moonNow()
         emit(applied)
@@ -569,8 +569,8 @@ while let line = readLine(strippingNewline: true) {
             emit(["scheduled": 0]); break
         }
         phone.suhoor = s
-        SuhoorPlanCore.keepGlobal(s.global, at: num(m["globalAt"]), defaults) // SuhoorAlarm.configure/enable (occasions-148)
-        SuhoorPlanCore.keepRamadanOn(s.ramadanOn, at: num(m["globalAt"]), defaults)
+        SuhoorPlanCore.keepGlobal(s.global, at: num(m["globalAt"]), defaults, now: phone.now) // SuhoorAlarm.configure/enable (occasions-148)
+        SuhoorPlanCore.keepRamadanOn(s.ramadanOn, at: num(m["globalAt"]), defaults, now: phone.now)
         if !phone.ios26 { emit(["scheduled": 0]); break }
         let r = phone.renew()
         emit(["ok": true, "scheduled": r.suhoor])

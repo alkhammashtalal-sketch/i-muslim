@@ -236,6 +236,32 @@ case "fresher":
     d.removePersistentDomain(forName: "suhoor-148-fresher")
     out(["first": first, "afterOlder": afterOlder, "afterUntimed": afterUntimed, "afterNewer": afterNewer])
 
+case "clock":
+    // the review of 27 Dec: the phone's clock was set a month ahead when a read was made, then set back
+    let d = UserDefaults(suiteName: "suhoor-148-clock")!
+    d.removePersistentDomain(forName: "suhoor-148-clock")
+    let now = 9000.0, ahead = now + 30 * DAY
+    typealias C = SuhoorPlanCore
+    C.keepGlobal(0, at: ahead, d, now: ahead)
+    C.keepRamadanOn(true, at: ahead, d, now: ahead)
+    C.keepEids(C.Eids(), at: ahead, d, now: ahead)
+    // no call to fast takes that date for the month's word
+    let readAt = C.currentGlobalAt(d, now: now) == nil
+    // the announcement, read now, is taken: the offset, the switch, the Eid
+    C.keepGlobal(1, at: now, d, now: now)
+    C.keepRamadanOn(false, at: now, d, now: now)
+    C.keepEids(C.Eids(fitr: "2027-03-09"), at: now, d, now: now)
+    let taken: [Any] = [C.currentGlobal(nil, d) ?? 99, C.currentRamadanOn(nil, d), C.currentEids(d).fitr ?? "none", C.currentGlobalAt(d, now: now) ?? -1]
+    // the page's own value kept from then replaces nothing
+    C.keepGlobal(-2, at: ahead, d, now: now + 1000)
+    C.keepEids(C.Eids(), at: ahead, d, now: now + 1000)
+    let stands: [Any] = [C.currentGlobal(nil, d) ?? 99, C.currentEids(d).fitr ?? "none"]
+    d.removePersistentDomain(forName: "suhoor-148-clock")
+    // the same answers as Android's (worker/test/java/SuhoorRulesMain.java «fresher»)
+    let rule = [C.fresher(9000, than: ahead, now: 9000), C.fresher(ahead, than: 8000, now: 9000), C.fresher(nil, than: ahead, now: 9000),
+                C.fresher(9000 + 4 * MIN, than: 9000, now: 9000), C.fresher(nil, than: 5000, now: 9000), C.fresher(3000, than: 5000, now: 9000)]
+    out(["readAt": readAt, "taken": taken, "stands": stands, "rule": rule])
+
 case "ramadanOff":
     // occasions-148 review: the server's «ramadan» off reaches the alarms with the app closed
     let d = UserDefaults(suiteName: "suhoor-148-ramadan")!

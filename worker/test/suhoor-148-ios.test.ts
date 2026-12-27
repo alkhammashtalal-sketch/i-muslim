@@ -139,6 +139,17 @@ describe('the server’s offset and the alarm stopped', () => {
   it.skipIf(!swiftc)('occasions-148 (fake-clock F2): the fresher of the page’s read and the background’s is kept, never an older one', () => {
     expect(run('fresher')).toEqual({ first: 0, afterOlder: -1, afterUntimed: -1, afterNewer: 1 })
   })
+  it.skipIf(!swiftc)('a phone whose clock was once set ahead takes the announcement again: the offset, the «ramadan» switch and the Eids; as Android', () => {
+    expect(run('clock')).toEqual({ readAt: true, taken: [1, false, '2027-03-09', 9000], stands: [1, '2027-03-09'], rule: [true, false, true, true, false, false] })
+  })
+  it('each value kept goes by that one rule, and the call to fast’s wait too', () => {
+    const c = code(`${APP}/SuhoorPlanCore.swift`)
+    expect(c).toContain('at.flatMap { $0 > now + 300_000 ? nil : $0 }')
+    for (const k of ['globalAtKey', 'ramadanOnAtKey', 'eidsAtKey']) expect(c, k).toContain(`fresher(at, than: d.object(forKey: ${k}) as? Double, now: now) else { return }`)
+    expect(c).toContain('dated(d.object(forKey: globalAtKey) as? Double, now: now)')
+    // read nowhere past the rule
+    expect(c.match(/AtKey\) as\? Double/g)).toHaveLength(4)
+  })
   it.skipIf(!swiftc)('the last alarm stopped is kept, never moved back', () => {
     expect(run('stop')).toEqual({ none: true, last: 2000 })
   })

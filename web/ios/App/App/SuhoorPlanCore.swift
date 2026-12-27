@@ -177,17 +177,23 @@ enum SuhoorPlanCore {
         guard v.isFinite, v == v.rounded() else { return nil }
         return clampGlobal(Int(v))
     }
+    /// A read's time as it may be believed at `now`; nil for one dated after now: the phone's clock was set ahead when it was
+    /// made, and set back since, and such a date would refuse every read until its own day came (the server's review of 27
+    /// Dec, 5). Five minutes are left for a clock the network sets right. As Android's SuhoorRules.dated and `fresher`.
+    static func dated(_ at: Double?, now: Double) -> Double? { at.flatMap { $0 > now + 300_000 ? nil : $0 } }
+    /// Whether a value read at `at` (nil: no time) replaces the one kept, read at `had`.
+    static func fresher(_ at: Double?, than had: Double?, now: Double) -> Bool {
+        guard let kept = dated(had, now: now) else { return true }
+        return (dated(at, now: now) ?? -.infinity) >= kept
+    }
     /// When the value kept was read from the server (ms, this phone's clock; occasions-148, fake-clock F2).
     static let globalAtKey = "muslim.hijri.global.at"
     /// Keep a value read (the page's, or the background's); nil keeps the last one. `at`: when it was read from the
     /// server. An older read never replaces a newer one (the page offline at an open sends its last good value, which
     /// may be older than this side's background read), and a value with no time (the page never read the server)
-    /// never replaces one read with a time.
-    static func keepGlobal(_ n: Int?, at: Double? = nil, _ d: UserDefaults = .standard) {
-        guard let n = n else { return }
-        if let had = d.object(forKey: globalAtKey) as? Double {
-            guard let at = at, at >= had else { return }
-        }
+    /// never replaces one read with a time (`fresher`).
+    static func keepGlobal(_ n: Int?, at: Double? = nil, _ d: UserDefaults = .standard, now: Double = Date().timeIntervalSince1970 * 1000) {
+        guard let n = n, fresher(at, than: d.object(forKey: globalAtKey) as? Double, now: now) else { return }
         d.set(clampGlobal(n), forKey: globalKey)
         if let at = at { d.set(at, forKey: globalAtKey) }
     }
@@ -212,11 +218,8 @@ enum SuhoorPlanCore {
         return (r?["on"] as? Bool) != false
     }
     /// Keep a switch read, by keepGlobal's rule: an older read never replaces a newer one, one without a time never one with.
-    static func keepRamadanOn(_ b: Bool?, at: Double? = nil, _ d: UserDefaults = .standard) {
-        guard let b = b else { return }
-        if let had = d.object(forKey: ramadanOnAtKey) as? Double {
-            guard let at = at, at >= had else { return }
-        }
+    static func keepRamadanOn(_ b: Bool?, at: Double? = nil, _ d: UserDefaults = .standard, now: Double = Date().timeIntervalSince1970 * 1000) {
+        guard let b = b, fresher(at, than: d.object(forKey: ramadanOnAtKey) as? Double, now: now) else { return }
         d.set(b, forKey: ramadanOnKey)
         if let at = at { d.set(at, forKey: ramadanOnAtKey) }
     }
@@ -249,9 +252,8 @@ enum SuhoorPlanCore {
         return Eids(fitr: day("eidFitr"), adha: day("eidAdha"))
     }
     /// Keep the Eids read, by keepGlobal's rule: an older read never replaces a newer one.
-    static func keepEids(_ e: Eids?, at: Double, _ d: UserDefaults = .standard) {
-        guard let e = e, let data = try? JSONEncoder().encode(e) else { return }
-        if let had = d.object(forKey: eidsAtKey) as? Double, at < had { return }
+    static func keepEids(_ e: Eids?, at: Double, _ d: UserDefaults = .standard, now: Double = Date().timeIntervalSince1970 * 1000) {
+        guard let e = e, let data = try? JSONEncoder().encode(e), fresher(at, than: d.object(forKey: eidsAtKey) as? Double, now: now) else { return }
         d.set(data, forKey: eidsKey)
         d.set(at, forKey: eidsAtKey)
     }
@@ -367,7 +369,9 @@ enum SuhoorPlanCore {
         c.remove.removeAll { id in c.add.contains { $0.id == id } }
         return c
     }
-    static func currentGlobalAt(_ d: UserDefaults = .standard) -> Double? { d.object(forKey: globalAtKey) as? Double }
+    static func currentGlobalAt(_ d: UserDefaults = .standard, now: Double = Date().timeIntervalSince1970 * 1000) -> Double? {
+        dated(d.object(forKey: globalAtKey) as? Double, now: now)
+    }
 
     // MARK: an alarm stopped
 
