@@ -22,15 +22,25 @@ extension WidgetData {
     /// The windows that stand: the file's, and with a word newer than it the word's own Eids in the place of the file's, each from
     /// its day's Fajr to its Maghrib, and no Ramadan past the Maghrib before Eid al-Fitr.
     func seasons(_ word: SeasonWord?) -> [SeasonWindow] {
-        guard let mine = season else { return [] }
+        WidgetData.seasons(season ?? [], word, built: built) { date, key in
+            days.first { $0.date == date }?.times.first { $0.key == key }?.at
+        } before: { date in days.last { $0.date < date }?.date }
+    }
+
+    /// The same over the days' times alone: `at` a day's prayer, `before` the day before one, as far as the file goes.
+    static func seasons(_ mine: [SeasonWindow], _ word: SeasonWord?, built: Double, _ at: (String, String) -> Double?, before: (String) -> String?) -> [SeasonWindow] {
+        guard !mine.isEmpty || word != nil else { return [] }
         guard let w = word, w.at > built else { return mine }
-        func at(_ day: Day, _ key: String) -> Double? { day.times.first { $0.key == key }?.at }
         var out: [SeasonWindow] = []
         for (kind, date) in [("eidFitr", w.fitr), ("eidAdha", w.adha)] {
-            guard let date = date, let day = days.first(where: { $0.date == date }), let from = at(day, "fajr"), let to = at(day, "maghrib"), from < to else { continue }
-            out.append(SeasonWindow(kind: kind, from: from, to: to))
+            guard let date = date, let from = at(date, "fajr"), let to = at(date, "maghrib"), from < to else { continue }
+            // The file's own window of that same day stands: begun at the Maghrib before, or longer than the day, as the server's file had
+            // it when the app was open (web/src/occasions/engine.ts eidNow).
+            let eve = before(date).flatMap { at($0, "maghrib") }
+            let same = mine.first { $0.kind == kind && ($0.from == from || $0.from == eve) && $0.to >= to }
+            out.append(same ?? SeasonWindow(kind: kind, from: from, to: to))
         }
-        let eve = w.fitr.flatMap { f in days.last { $0.date < f } }.flatMap { at($0, "maghrib") }
+        let eve = w.fitr.flatMap(before).flatMap { at($0, "maghrib") }
         for r in mine where r.kind == "ramadan" {
             let to = eve.map { min($0, r.to) } ?? r.to
             if r.from < to { out.append(SeasonWindow(kind: r.kind, from: r.from, to: to)) }
@@ -47,7 +57,10 @@ extension WidgetData {
     /// The moments the ornament comes or goes in the next three days, for the timelines: an entry stands at each.
     func seasonEdges(after now: Date, word: SeasonWord? = SeasonWord.kept()) -> [Date] {
         let t = now.timeIntervalSince1970 * 1000
-        return seasons(word).flatMap { [$0.from, $0.to] }.filter { $0 > t && $0 < t + 72 * 3_600_000 }.map { Date(timeIntervalSince1970: $0 / 1000) }
+        // (in steps with their types said: whole, the compiler gave it up as too long to work out)
+        let until: Double = t + 72 * 3_600_000
+        let edges: [Double] = seasons(word).flatMap { (w: SeasonWindow) -> [Double] in [w.from, w.to] }
+        return edges.filter { $0 > t && $0 < until }.map { Date(timeIntervalSince1970: $0 / 1000) }
     }
 
     /// A timeline's moments with the ornament's own among them.

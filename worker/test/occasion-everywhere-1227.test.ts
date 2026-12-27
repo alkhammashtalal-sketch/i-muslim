@@ -105,6 +105,48 @@ describe('the reviewer’s two questions about an Eid’s look are the server’
   })
 })
 
+describe('the widgets’ windows, what they cost and whose word they follow', () => {
+  it('sixty days ahead make no new formatter for every hour asked: one a zone', () => {
+    const real = Intl.DateTimeFormat
+    let made = 0
+    const spy = vi.spyOn(Intl, 'DateTimeFormat').mockImplementation(((...a: ConstructorParameters<typeof Intl.DateTimeFormat>) => (made++, new real(...a))) as never)
+    seasonWindows(ctx(at('2027-01-20', 12)), 60)
+    const first = made
+    made = 0
+    seasonWindows(ctx(at('2027-01-21', 12)), 60)
+    spy.mockRestore()
+    // (it was a thousand, a fifth of a second at every writing of the widgets' file)
+    expect([first <= 6, made]).toEqual([true, 0])
+  })
+  let swiftc = true
+  try {
+    execFileSync('xcrun', ['--find', 'swiftc'], { stdio: 'ignore' })
+  } catch {
+    swiftc = false
+  }
+  it.skipIf(!swiftc)('the iPhone’s, after the server’s word in the background: the file’s own window of that same day stands, a day moved is its Fajr to its Maghrib, one called off is gone', () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'season-1227-'))
+    fs.copyFileSync(path.join(import.meta.dirname, 'swift/season-1227-main.swift'), path.join(dir, 'main.swift'))
+    const ios = path.join(ROOT, 'web/ios/App')
+    execFileSync('xcrun', ['swiftc', '-o', path.join(dir, 'season'), `${ios}/MuslimWidgets/WidgetData.swift`, `${ios}/Shared/PrayerPlan.swift`, path.join(dir, 'main.swift')], { stdio: 'pipe' })
+    const days = Array.from({ length: 6 }, (_, k) => {
+      const date = `2027-05-${14 + k}`
+      return { date, fajr: fajr(date), maghrib: maghrib(date) }
+    })
+    const eve = maghrib('2027-05-15')
+    const long = [{ kind: 'eidAdha', from: eve, to: maghrib('2027-05-19') }]
+    const one = (d: string) => [{ kind: 'eidAdha', from: fajr(d), to: maghrib(d) }]
+    const asked = (season: object[], word: object | null) => JSON.parse(execFileSync(path.join(dir, 'season'), [JSON.stringify({ days, season, word })], { encoding: 'utf8' }))
+    expect(asked(long, { adha: '2027-05-16', at: 2 })).toEqual(long)
+    expect(asked(one('2027-05-16'), { adha: '2027-05-16', at: 2 })).toEqual(one('2027-05-16'))
+    expect(asked(long, { adha: '2027-05-17', at: 2 })).toEqual(one('2027-05-17'))
+    expect(asked(long, { at: 2 })).toEqual([])
+    // a word older than the file, or none: the file's
+    expect(asked(long, { adha: '2027-05-17', at: 0 })).toEqual(long)
+    expect(asked(long, null)).toEqual(long)
+  }, 240_000)
+})
+
 describe('the icon: asked once, follows, and returns to the person’s own', () => {
   const run = (now: Parameters<typeof iconStep>[0], kept: Kept, occ: Parameters<typeof iconStep>[2]) => iconStep(now, kept, occ)
   it('out of an occasion nothing is asked and nothing changes; in the first one the question, and after either answer never again', () => {
@@ -141,6 +183,19 @@ describe('the icon: asked once, follows, and returns to the person’s own', () 
     const c = read('web/src/native/OccasionIcon.tsx')
     expect(c.indexOf('if (quietNow()) return')).toBeGreaterThan(0)
     expect(c.indexOf('if (quietNow()) return')).toBeLessThan(c.indexOf('followOccasion(occ).then('))
+  })
+  it('nor on the day an update showed its own first pages', async () => {
+    const { deviceStorage } = await import('../../web/src/storage/device')
+    const { newHere } = await import('../../web/src/native/occasion-icon')
+    const read_ = vi.spyOn(deviceStorage, 'getItem').mockImplementation((k: string) => (k === 'muslim.journey.v1' ? JSON.stringify({ v: 1, asked: {}, dismissed: {}, done: { at: '2027-02-10T10:00:00.000Z', how: 'start', kind: 'upgrade' } }) : null))
+    expect([newHere(Date.parse('2027-02-10T10:00:09Z')), newHere(Date.parse('2027-02-11T10:00:01Z'))]).toEqual([true, false])
+    read_.mockRestore()
+  })
+  it('the settings’ four ask which icon is up at the press, not what it was when the page was opened, and are drawn anew with it', () => {
+    const s = read('web/src/native/AppIconSettings.tsx')
+    expect(s.indexOf('const up = await currentAppIcon()')).toBeGreaterThan(s.indexOf('const pick = async'))
+    expect(s).toContain('if (up && isOccIcon(up)) ownIconChosen()')
+    expect(s).toContain('onKeptIcon(read)')
   })
   it('called off, turned off, or a build without it: an occasion’s icon left up goes back, and to the ordinary one when nothing is kept', () => {
     expect(run('eid', { wish: 'on', own: 'classic' }, null)).toEqual({ do: 'set', icon: 'classic', kept: { wish: 'on' } })
@@ -273,5 +328,55 @@ describe('Android’s icon', () => {
     const manifest = read('web/android/app/src/main/AndroidManifest.xml')
     for (const [, alias] of [...j.matchAll(/\{ "[A-Za-z]*", "(Icon[A-Za-z]+)" \}/g)]) expect(manifest).toContain(`android:name=".${alias}"`)
     expect(read('web/android/app/src/main/java/com/alkhammashtalal/imuslim/MainActivity.java')).toContain('registerPlugin(AppIconPlugin.class);')
+  })
+})
+
+// (last: it takes the modules anew)
+describe('the icon, on the phone', () => {
+  it('the person’s own is kept before it is taken down, let go only once it is up again, and put back as it was where the phone refuses', async () => {
+    vi.resetModules()
+    vi.stubEnv('VITE_OCC_ICON', 'on')
+    const did: string[] = []
+    let icon = 'ivory'
+    let allows = true
+    vi.doMock('../../web/src/storage/device', () => {
+      const m = new Map([['muslim.occasions.icon.v1', JSON.stringify({ wish: 'on' })]])
+      return { deviceStorage: { getItem: (k: string) => m.get(k) ?? null, setItem: (k: string, v: string) => (did.push(`keep ${v}`), void m.set(k, v)), removeItem: (k: string) => void m.delete(k) } }
+    })
+    vi.doMock('../../web/src/native/app-icon', async (real) => ({
+      ...((await real()) as object),
+      currentAppIcon: async () => icon,
+      setAppIcon: async (i: string) => {
+        did.push(`set ${i}`)
+        if (allows) icon = i
+        return allows
+      },
+    }))
+    const { followOccasion, keptIcon, ownIconChosen } = await import('../../web/src/native/occasion-icon')
+    allows = false
+    await followOccasion('ramadan')
+    expect(did).toEqual(['keep {"wish":"on","own":"ivory"}', 'set ramadan', 'keep {"wish":"on"}'])
+    allows = true
+    did.length = 0
+    await followOccasion('ramadan')
+    expect(did).toEqual(['keep {"wish":"on","own":"ivory"}', 'set ramadan'])
+    did.length = 0
+    allows = false
+    await followOccasion(null)
+    expect([did, keptIcon()]).toEqual([['set ivory'], { wish: 'on', own: 'ivory' }])
+    allows = true
+    did.length = 0
+    await followOccasion(null)
+    expect(did).toEqual(['set ivory', 'keep {"wish":"on"}'])
+    // chosen by hand in the occasion: the occasions leave the icon alone from then on
+    await followOccasion('eid')
+    icon = 'classic'
+    ownIconChosen()
+    expect(await followOccasion('eid')).toBeNull()
+    expect([icon, keptIcon()]).toEqual(['classic', { wish: 'off' }])
+    vi.doUnmock('../../web/src/storage/device')
+    vi.doUnmock('../../web/src/native/app-icon')
+    vi.unstubAllEnvs()
+    vi.resetModules()
   })
 })

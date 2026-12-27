@@ -303,15 +303,20 @@ describe('on: every row of SettingsSheet is in the premium page', () => {
     expect(src).toMatch(/<Sheet open=\{lookOpen\} onClose=\{\(\) => setLookOpen\(false\)\} title=\{sky\.section\}>\n\s*<LookSettings\n/)
     expect(src).toMatch(/onClick=\{\(\) => openLook\(\)\} data-testid="sp-look-all"/)
     expect(execFileSync('git', ['diff', '--stat', BASE, '--', 'web/src/native/FajrAlarmSettings.tsx', 'web/src/storage', ':!web/src/storage/erase.ts', ':!web/src/storage/backup.ts', 'web/src/trust', ':!web/src/trust/DisputedBadge.tsx', ':!web/src/trust/ReviewedBox.tsx', 'web/src/v2/answer', ':!web/src/v2/answer/answer.css', ':!web/src/v2/answer/HadithBox.tsx', ':!web/src/v2/answer/Clarify.tsx', ':!web/src/v2/answer/ReplyAyah.tsx', ':!web/src/v2/answer/TafsirBox.tsx', 'web/src/anylang', ':!web/src/anylang/ready-ui/ko.json', ':!web/src/anylang/ui-pack.ts', ':!web/src/anylang/WorldSettings.tsx', ':!web/src/anylang/DraftMtNote.tsx', ':!web/src/anylang/anylang.css', ...WORDS.map((f) => `:!${f}`)], { cwd: ROOT, encoding: 'utf8' })).toBe('')
-    // AppIconSettings.tsx differs by the occasions' icon alone (Talal, 27 December 2026): an icon chosen while it is up stands, and
-    // the grid of four is the iPhone's, now that Android's plugin answers too
+    // AppIconSettings.tsx differs by the occasions' icon alone (Talal, 27 December 2026): an icon chosen while it is up stands, the one
+    // up is asked of the phone at the press and again when the occasions change it, and the grid of four is the iPhone's, now that
+    // Android's plugin answers too
     const icons = read('web/src/native/AppIconSettings.tsx')
       .replace(/^\/\/[^\n]*\n/gm, '')
       .replace("isOccIcon, setAppIcon, type AnyIconId, type AppIconId }", 'setAppIcon, type AppIconId }')
-      .replace("import { ownIconChosen } from './occasion-icon'\nimport { isAndroid } from './platform'\n", '')
+      .replace("import { onKeptIcon, ownIconChosen } from './occasion-icon'\nimport { isAndroid } from './platform'\n", '')
       .replace('useState<AnyIconId | null>', 'useState<AppIconId | null>')
       .replace('if (current === null || isAndroid()) return null', 'if (current === null) return null')
-      .replace(/ {4}if \(ok\) \{\n {6}\/\/ while an occasion's[^\n]*\n {6}if \(isOccIcon\(current\)\) ownIconChosen\(\)\n {6}setCurrent\(id\)\n {4}\} else setFailed\(true\)\n/, '    if (ok) setCurrent(id)\n    else setFailed(true)\n')
+      .replace(/ {4}const read = \(\) => void (currentAppIcon\(\)[^\n]*)\n {4}read\(\)\n {4}\/\/[^\n]*\n {4}const off = onKeptIcon\(read\)\n([\s\S]*?) {6}off\(\)\n/, '    void $1\n$2')
+      .replace('if (busy) return\n', 'if (busy || id === current) return\n')
+      .replace(/ {4}\/\/ the one on the Home Screen now[^\n]*\n {4}const up = await currentAppIcon\(\)\n/, '')
+      .replace('const ok = id === up || (await setAppIcon(id))', 'const ok = await setAppIcon(id)')
+      .replace(/ {4}if \(ok\) \{\n {6}\/\/ while an occasion's[^\n]*\n {6}if \(up && isOccIcon\(up\)\) ownIconChosen\(\)\n {6}setCurrent\(id\)\n {4}\} else setFailed\(true\)\n/, '    if (ok) setCurrent(id)\n    else setFailed(true)\n')
     expect(icons).toBe(execFileSync('git', ['show', `${BASE}:web/src/native/AppIconSettings.tsx`], { cwd: ROOT, encoding: 'utf8' }).replace(/^\/\/[^\n]*\n/gm, ''))
     for (const f of WORDS) expect(beforeArList(f, read(f)), f).toBe(execFileSync('git', ['show', `${BASE}:${f}`], { cwd: ROOT, encoding: 'utf8' }))
     // ReviewedBox.tsx differs by how a version is written alone, the one way of every version (25 December 2026, version-text.ts)

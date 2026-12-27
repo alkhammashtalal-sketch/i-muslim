@@ -395,6 +395,12 @@ describe('the server lays it over its file (src/hijri-announced.ts)', () => {
     expect(JSON.parse(FILE).announced).toEqual({})
   })
 
+  it('how long an Eid’s look stands and from when are the file’s own, kept under an announcement', () => {
+    const f = JSON.parse(FILE) as { occasions: Record<string, object> }
+    f.occasions.eidAdha = { on: false, switchAt: 'maghrib', days: 4 }
+    expect(sent({ [ADHA]: '2027-05-16' }, '2027-05-15T20:00', JSON.stringify(f)).occasions.eidAdha).toEqual({ switchAt: 'maghrib', days: 4, on: true, date: '2027-05-16', zones: ['Asia/Riyadh'] })
+    expect(sent({ [ADHA]: '2027-05-16' }, '2027-05-15T20:00').occasions.eidAdha).toEqual({ on: true, date: '2027-05-16', zones: ['Asia/Riyadh'] })
+  })
   it('Ramadan names its month: 0 on the calendar’s day, −1 a day later', () => {
     expect(sent({ [RAMADAN]: '2027-02-08' }, '2027-02-06T20:00')).toMatchObject({ months: { '1448-09': 0 }, offset: 0, announced: { [RAMADAN]: '2027-02-08' } })
     expect(sent({ [RAMADAN]: '2027-02-09' }, '2027-02-08T20:00')).toMatchObject({ months: { '1448-09': -1 }, offset: -1 })

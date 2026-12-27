@@ -5,7 +5,7 @@ import { useEffect, useState } from 'react'
 import type { Lang } from '../../../shared/api'
 import { APP_ICONS, currentAppIcon, isOccIcon, setAppIcon, type AnyIconId, type AppIconId } from './app-icon'
 import { APP_ICON_TEXT } from './app-icon-strings'
-import { ownIconChosen } from './occasion-icon'
+import { onKeptIcon, ownIconChosen } from './occasion-icon'
 import { isAndroid } from './platform'
 
 export function AppIconSettings({ lang }: { lang: Lang }) {
@@ -15,21 +15,27 @@ export function AppIconSettings({ lang }: { lang: Lang }) {
   const [failed, setFailed] = useState(false)
   useEffect(() => {
     let alive = true
-    void currentAppIcon().then((c) => alive && setCurrent(c))
+    const read = () => void currentAppIcon().then((c) => alive && setCurrent(c))
+    read()
+    // «أيقونة المناسبات» in this same page changes it too
+    const off = onKeptIcon(read)
     return () => {
       alive = false
+      off()
     }
   }, [])
   if (current === null || isAndroid()) return null
 
   const pick = async (id: AppIconId) => {
-    if (busy || id === current) return
+    if (busy) return
     setBusy(true)
     setFailed(false)
-    const ok = await setAppIcon(id)
+    // the one on the Home Screen now, not the one read when the page was opened: an occasion may have changed it since
+    const up = await currentAppIcon()
+    const ok = id === up || (await setAppIcon(id))
     if (ok) {
       // while an occasion's icon was up: the choice stands, and the occasions leave it alone
-      if (isOccIcon(current)) ownIconChosen()
+      if (up && isOccIcon(up)) ownIconChosen()
       setCurrent(id)
     } else setFailed(true)
     setBusy(false)

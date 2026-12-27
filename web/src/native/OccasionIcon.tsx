@@ -115,7 +115,8 @@ export default function OccasionIcon({ lang, atRest }: { lang: string; atRest: b
   if (!ask || !occ) return null
   return (
     <OccasionIconPage
-      icon={ask}
+      // (left open from Ramadan into the Eid: the Eid's own)
+      icon={occ}
       lang={lang}
       onAnswer={(yes) => {
         setAsk(null)

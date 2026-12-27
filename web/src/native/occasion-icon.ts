@@ -9,6 +9,7 @@
 // This file is the rule and what is kept; OccasionIcon.tsx asks, at rest on the home page alone.
 import { deviceStorage } from '../storage/device'
 import { firstRun } from './first-run-defaults'
+import { JOURNEY_KEY, readLedger } from './permission-journey'
 import { platform } from './platform'
 import { APP_ICONS, currentAppIcon, isOccIcon, setAppIcon, type AnyIconId, type AppIconId, type OccIconId } from './app-icon'
 
@@ -44,12 +45,15 @@ export const iconInBuild = (): boolean => import.meta.env.VITE_OCC_ICON === 'on'
 
 export type Step = { do: 'nothing' } | { do: 'ask'; icon: OccIconId } | { do: 'set'; icon: AnyIconId; kept: Kept }
 
-/** Not on the day the app was installed: that day has the welcome and its permissions already. */
+/** Not on the day the app was installed, nor on the day an update's own first pages were shown: that day has its questions already. */
 export const SETTLED_MS = 24 * 3_600_000
 export function newHere(now = Date.now()): boolean {
   const f = firstRun(deviceStorage)
-  const at = f?.kind === 'fresh' ? Date.parse(f.at) : NaN
-  return Number.isFinite(at) && now >= at && now - at < SETTLED_MS
+  const near = (at: string | undefined) => {
+    const t = at ? Date.parse(at) : NaN
+    return Number.isFinite(t) && now >= t && now - t < SETTLED_MS
+  }
+  return near(f?.kind === 'fresh' ? f.at : undefined) || near(readLedger(deviceStorage.getItem(JOURNEY_KEY)).done?.at)
 }
 
 /** What is due: `now` the icon up, `kept` what is kept, `occ` the occasion shown (null: none, or this build changes no icon). */
@@ -71,7 +75,15 @@ export async function followOccasion(occ: OccIconId | null): Promise<OccIconId |
     if (now === null) return null
     const s = iconStep(now, keptIcon(), iconInBuild() ? occ : null)
     if (s.do === 'ask') return newHere() ? null : s.icon
-    if (s.do === 'set' && (await setAppIcon(s.icon))) keepIcon(s.kept)
+    if (s.do !== 'set') return null
+    // the person's own is kept before it is taken down (the app may be closed under the phone's notice of the change); on the way back it is
+    // let go only once it is up
+    const was = keptIcon()
+    const going = isOccIcon(s.icon)
+    if (going) keepIcon(s.kept)
+    const done = await setAppIcon(s.icon)
+    if (done !== going) keepIcon(done ? s.kept : was)
+    else if (done) for (const f of subs) f()
     return null
   } finally {
     busy = false
