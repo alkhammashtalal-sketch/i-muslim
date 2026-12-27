@@ -108,7 +108,7 @@ async function press(what, thing, ms = 45_000) {
       sh(`input tap ${Math.round(p.x * w.d)} ${Math.round((p.y + (w.up || 24)) * w.d)}`)
     } else await Promise.all([cdp('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [p] }), cdp('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] })])
     let heard = []
-    for (let end = Date.now() + 8000; Date.now() < end && !heard.includes('click'); await sleep(250)) heard = JSON.parse(await js(`JSON.stringify(window.__heard ?? ['click'])`).catch(() => '[]'))
+    for (let end = Date.now() + 8000; Date.now() < end && !heard.includes('click'); await sleep(250)) heard = JSON.parse(await js(`JSON.stringify(window.__heard || ['click'])`).catch(() => '[]'))
     if (heard.includes('click')) return n > 1 && say(`   ${what}: pressed ${n} times before the page took it for a tap${byPhone ? ', the last by the phone’s own finger' : ''}`)
     byPhone = !heard.length
     if (n === 4) throw new Error(`${what}: pressed ${n} times, and the page heard ${heard.join(', ') || 'nothing'}`)
