@@ -34,6 +34,13 @@
  *  every rule of the app's own on a dialog still wins. */
 export const UA74 = '@supports not (color:revert){dialog{position:fixed;top:0;bottom:0}}'
 
+/** The lessons take off what the app's own classes give theirs with `all: revert` (Chrome 84): on Chrome 74 the app's gold edge stood round
+ *  a lesson's card, and its inner line in every button (27 December 2026). Over the app's class, under the lesson's own rule (its
+ *  id); at the head of a lesson's own style sheet. */
+export const LESSON74 =
+  '@supports not (color:revert){.lsn-frame .card{border:0;display:block}.lsn-frame .btn{box-shadow:none;justify-content:flex-start}.lsn-frame .listen,.lsn-frame .tool{flex-direction:row}' +
+  '.lsn-frame .badge{display:inline;padding:0;border:0;font-size:inherit;font-weight:inherit;color:inherit}}'
+
 /** Chrome 74's own copy of a rule: a web view of Chrome 84 or newer skips it (`revert` arrived in Chrome 84). */
 export const GATE = '@supports not (color:revert)'
 
@@ -161,7 +168,8 @@ export function reads74(sel: string): boolean {
   return true
 }
 
-const MAX_SPLIT = 64
+// (four links by the twenty-one languages written from the right are 84: the arrow of a source's link in G1)
+const MAX_SPLIT = 128
 
 /** The selector as Chrome 74 can read it: :is()/:-webkit-any() of compound parts written out, :not() of a list as
  *  :not() of each. The list may still hold selectors Chrome 74 cannot read (reads74 sorts them out). */
@@ -183,8 +191,19 @@ export function rewriteSelector(sel: string): string[] {
   if (m) {
     const end = closing(sel, m.index + 3)
     const parts = splitTop(sel.slice(m.index + 4, end), ',').map((p) => p.trim())
-    if (parts.every((p) => COMPOUND.test(p)) && parts.length <= MAX_SPLIT) {
-      const out = parts.flatMap((p) => rewriteSelector(sel.slice(0, m.index) + p + sel.slice(end + 1)))
+    // A part of several compounds (`.b .c`) is the same written out where :is() begins the selector, and nearly so where a space
+    // stands before it: `.a :is(.b .c)` is a .c in an .a and in a .b, written `.a .b .c`, or `.a .c` where the .b is the .a itself. (With such a
+    // part the whole rule was lost on Chrome 74: the reader's choice of the mushaf's font did nothing on Android 10, 27 December 2026.)
+    const before = sel.slice(0, m.index)
+    const outer = splitWords(before)
+    const written = parts.map((p) => {
+      if (COMPOUND.test(p)) return p
+      if (before && !/[^\s>+~]\s$/.test(before)) return undefined
+      const [first, ...rest] = splitWords(p)
+      return outer.includes(first) && !/^[>+~]/.test(rest[0]) ? rest.join(' ') : p
+    })
+    if (written.every((p) => p !== undefined) && parts.length <= MAX_SPLIT) {
+      const out = written.flatMap((p) => rewriteSelector(before + p + sel.slice(end + 1)))
       if (out.length <= MAX_SPLIT) return out
     }
   }
@@ -225,7 +244,7 @@ export const PHONES = [phone(360, 640), phone(412, 843)]
 const WIDE = [phone(720, 360), phone(900, 1280)]
 const WIDE_AT = '@media (min-width:600px)'
 
-export type On = { prop?: string; phones?: Record<string, number>[]; vars?: Record<string, string> }
+export type On = { prop?: string; phones?: Record<string, number>[]; vars?: Record<string, string>; limit?: string }
 
 /** The argument of min()/max()/clamp() that stands for it in Chrome 74 (it reads none of the three): the one that comes
  *  nearest to what the function gives on both phones, a fixed size before one that grows with the screen where they come as
@@ -235,7 +254,11 @@ export type On = { prop?: string; phones?: Record<string, number>[]; vars?: Reco
  *  fixed size, for clamp() the preferred value. Never an argument Chrome 74 cannot read either; env() of the bars is 0
  *  there: the page is kept between them. */
 function pick(fn: string, args: string[], on: On): string {
-  const tall = /height|top|bottom|^row-gap$|block/.test(on.prop ?? '')
+  // the other of the two is the rule's own limit (`width: min(100%, 560px); max-width: 100%`): this one is the size
+  if (fn === 'min' && args.length === 2 && on.limit && args.includes(on.limit)) return args[args[0] === on.limit ? 1 : 0]
+  // A share of a height is not known here, nor is one of a grid's own width, where the size beside it is what gives fewer columns when
+  // the words are large (`minmax(max(4.6rem, 22%), 1fr)`: 22% was four of them at any size).
+  const tall = /height|top|bottom|^row-gap$|block|^grid/.test(on.prop ?? '')
   const sizes = (on.phones ?? PHONES).map((p) => (tall ? { ...p, '%': NaN } : p))
   const worth = args.map((a) => sizes.map((p) => lengthOn(a, p, on.vars) ?? NaN))
   if (worth.flat().every(Number.isFinite) && (fn !== 'clamp' || args.length === 3)) {
@@ -251,8 +274,10 @@ function pick(fn: string, args: string[], on: On): string {
   const ok = args.filter((a) => !NEW_UNITS.test(a) && !/env\(/.test(a))
   const pool = ok.length ? ok : args
   if (fn === 'clamp') return pool.includes(args[1]) ? args[1] : pool[0]
-  if (fn === 'max') return pool.find((a) => FIXED.test(a)) ?? pool[0]
-  return pool.find((a) => VIEWPORT.test(a)) ?? pool.find((a) => FIXED.test(a)) ?? pool[0]
+  // (a fixed size may stand inside another of them: `min(100%, max(8.4rem, 50% - 4px))`)
+  const fixed = () => pool.find((a) => FIXED.test(a)) ?? pool.map((a) => plainValue(a, on)).find((a) => FIXED.test(a))
+  if (fn === 'max') return fixed() ?? pool[0]
+  return pool.find((a) => VIEWPORT.test(a)) ?? fixed() ?? pool[0]
 }
 
 const isCall = (v: string, names: RegExp) => names.test(v) && closing(v, v.indexOf('(')) === v.length - 1
@@ -377,6 +402,8 @@ export function customPlain(value: string): { gate: string; value: string } | un
 /** The properties a web view 74 does not know at all: whatever they hold is dropped, and what stands before them holds. */
 const UNKNOWN = /^(?:inset(?:-(?:inline|block)(?:-start|-end)?)?|(?:margin|padding|border)-(?:inline|block)|aspect-ratio|translate|scale|rotate)$/
 
+/** The limit the rule itself gives its width or height. */
+const limitOf = (d: Decl, decls: Decl[]) => (/^(?:width|height)$/.test(d.prop) ? decls.find((o) => o.prop === `max-${d.prop}` && reads(o.value))?.value : undefined)
 const varsOf = (decls: Decl[]) => Object.fromEntries(decls.filter((d) => d.prop.startsWith('--')).map((d) => [d.prop, d.value]))
 
 /** A width or a height that is one of two sizes, whole: `width: min(100%, 22rem)` is 22rem wide and `max-width: 100%`; with
@@ -501,7 +528,7 @@ export function plainDecls(decls: Decl[]): Decl[] {
     } else if (d.prop === 'overflow-wrap' && d.value === 'anywhere') {
       if (!decls.some((o) => o.prop === 'word-break' || (o !== d && o.prop === 'overflow-wrap'))) out.push({ ...d, value: 'break-word' })
     } else if (UNREADABLE.test(d.value) && !own(d)) {
-      const plain = plainValue(d.value, { prop: d.prop, vars: varsOf(decls) })
+      const plain = plainValue(d.value, { prop: d.prop, vars: varsOf(decls), limit: limitOf(d, decls) })
       if (plain !== d.value && !UNREADABLE.test(plain)) out.push({ ...d, value: plain })
     }
     out.push(d)
@@ -534,6 +561,9 @@ function rewrite(nodes: Node[]): Node[] {
       out.push(n)
       if (for74.length) out.push({ kind: 'group', prelude: GATE, children: [{ kind: 'rule', prelude: for74.join(','), body }] })
     }
+    // A <summary> that is no list item has no marker (Chrome 89); Chrome 74 draws its triangle whatever its display.
+    const bare = decls.some((d) => d.prop === 'display' && !/list-item|none/.test(d.value)) ? for74.filter((s) => /(?:^|[\s>+~])summary$/.test(s)) : []
+    if (bare.length) out.push({ kind: 'group', prelude: GATE, children: [{ kind: 'rule', prelude: bare.map((s) => `${s}::-webkit-details-marker`).join(','), body: 'display:none' }] })
     for (const d of decls) {
       if (!for74.length) break
       const c = d.prop.startsWith('--') ? customPlain(d.value) : undefined
@@ -552,5 +582,16 @@ function rewrite(nodes: Node[]): Node[] {
 /** The CSS file as WebView 74 needs it, unchanged for a modern web view (everything added is a fallback it overrides,
  *  or inside GATE). */
 export function css74(css: string): string {
-  return print(rewrite(parse(css)))
+  return (/#lsn-[\w-]+ :where\([^{}]*\{\s*all:\s*revert/.test(css) ? LESSON74 : '') + print(joined(rewrite(parse(css))))
+}
+
+/** Groups of the same condition one after another, as one. */
+function joined(nodes: Node[]): Node[] {
+  const out: Node[] = []
+  for (const n of nodes) {
+    const last = out[out.length - 1]
+    if (n.kind === 'group' && last?.kind === 'group' && last.prelude === n.prelude && n.prelude.startsWith('@supports not (')) out[out.length - 1] = { ...last, children: [...last.children, ...n.children] }
+    else out.push(n)
+  }
+  return out.map((n) => (n.kind === 'group' ? { ...n, children: joined(n.children) } : n))
 }

@@ -7,7 +7,7 @@ import path from 'node:path'
 import vm from 'node:vm'
 import ts from 'typescript'
 import { describe, expect, it } from 'vitest'
-import { css74, customPlain, GATE, gateFor, insetLonghands, lengthOn, parse, parseDecls, PHONES, plainValue, print, px360, reads74, rewriteSelector, splitWords, takenUnread, UA74 } from '../../web/android-css74'
+import { css74, customPlain, GATE, gateFor, insetLonghands, LESSON74, lengthOn, parse, plainDecls, parseDecls, PHONES, plainValue, print, px360, reads74, rewriteSelector, splitWords, takenUnread, UA74 } from '../../web/android-css74'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const WEB = path.join(ROOT, 'web')
@@ -57,6 +57,8 @@ describe('the Android build for WebView 74, apart from the iPhone build', () => 
           const call = n.parent && ts.isCallExpression(n.parent) && ts.isPropertyAccessExpression(n.parent.expression) ? n.parent.expression.name.text : ''
           const direct = /^(querySelector(All)?|closest|matches)$/.test(call)
           if (direct) asked++
+          // CSS.supports() is how such a selector is asked about: it answers, and never throws
+          if (call === 'supports' && /^selector\(.*\)$/.test(n.text)) return
           // where the text is the selector of a call, every new pseudo-class; elsewhere (a constant, a table's key, a property, a piece of a
           // longer one) the ones no other text holds. A piece may end inside a bracket: read as far as it goes
           if (direct || /:(?:is|where|has|not|dir)\(|:(?:focus-visible|modal|autofill|popover-open|user-valid|user-invalid)(?![\w-])/.test(n.text)) {
@@ -92,7 +94,12 @@ describe('android-css74.ts', () => {
     expect(rewriteSelector('.t:not(:-webkit-any(:lang(ar),:lang(ur))):before')).toEqual(['.t:not(:lang(ar)):not(:lang(ur)):before'])
     expect(rewriteSelector('.t:not(:is(:lang(ar),:lang(ur)))')).toEqual(['.t:not(:lang(ar)):not(:lang(ur))'])
     expect(rewriteSelector('.a:not(:is(.b.c,.d))')).toEqual(['.a:not(:is(.b.c,.d))'])
-    expect(rewriteSelector('.a :is(svg,svg *)')).toEqual(['.a :is(svg,svg *)'])
+    // a part of several compounds, after a space or at the head; not one held to a compound or a child, where it would say another thing
+    expect(rewriteSelector('.a :is(svg,svg *)')).toEqual(['.a svg', '.a svg *'])
+    expect(rewriteSelector(':root[data-quran-font=hafs] :is(.mushaf-text,.ayah-sheet .sacred-reader)')).toEqual([':root[data-quran-font=hafs] .mushaf-text', ':root[data-quran-font=hafs] .ayah-sheet .sacred-reader'])
+    expect(rewriteSelector(':is(.b .c,.d) .x')).toEqual(['.b .c .x', '.d .x'])
+    expect(rewriteSelector('.a .p[x] :is(.q,.a .r)')).toEqual(['.a .p[x] .q', '.a .p[x] .r'])
+    for (const as of ['.a>:is(.b .c,.d)', '.a:is(.b .c,.d)', '.a > :is(.b .c, .d)']) expect(rewriteSelector(as), as).toEqual([as])
   })
   it('gives plain values for min(), max(), clamp(), dvh and color-mix() of two colours', () => {
     expect(plainValue('max(16px, env(safe-area-inset-top)) 16px')).toBe('16px 16px')
@@ -127,7 +134,33 @@ describe('android-css74.ts', () => {
     expect(css74('.a{width:max(200px,min(50vw,300px))}')).toBe(`.a{width:200px;width:max(200px,min(50vw,300px))}${M}{.a{width:50vw;min-width:200px;max-width:300px}}`)
     // where the rule has a limit of its own, or a plain size of its own, that one stands
     expect(css74('.a{max-width:90%;width:min(100%,560px)}')).toBe('.a{max-width:90%;width:100%;width:min(100%,560px)}')
+    // and where that limit is one of the two, the size is the other: the books' sheet, 560 on a tablet
+    expect(css74('.a{width:min(100%,560px);max-width:100%}')).toBe('.a{width:560px;width:min(100%,560px);max-width:100%}')
     expect(css74('.a{width:200px;width:min(100%,560px)}')).toBe('.a{width:200px;width:min(100%,560px)}')
+  })
+  it('a share of a grid’s width is not told: the tiles of «الأذكار» and «المكتبة» are fewer when the words are large', () => {
+    const min = (f: string) => /grid-template-columns:([^;}]*22%[^;}]*)/.exec(css74(read(f).replace(/\/\*[\s\S]*?\*\//g, '').replace(/max\(4\.6rem, 22%\)/, 'max(4.6rem,22%)')))
+    for (const f of ['src/theme/adhkar/adhkar-ink.css', 'src/theme/library/library-ink.css']) expect(min(f), f).not.toBeNull()
+    for (const v of ['repeat(auto-fill,minmax(max(4.6rem,22%),1fr))', 'repeat(auto-fit,minmax(max(4.6rem,22%),1fr))']) expect(plainValue(v, { prop: 'grid-template-columns' })).toBe(v.replace('max(4.6rem,22%)', '4.6rem'))
+    expect(plainValue('repeat(auto-fit,minmax(min(100%,max(8.4rem,calc(50% - 4px))),1fr))', { prop: 'grid-template-columns' })).toBe('repeat(auto-fit,minmax(8.4rem,1fr))')
+    // every grid of the app's sheets with such a function: what stands before it for these web views keeps no share
+    const files = (fs.readdirSync(path.join(WEB, 'src'), { recursive: true }) as string[]).filter((f) => f.endsWith('.css'))
+    const grids: string[] = []
+    const look = (f: string, nodes: ReturnType<typeof parse>): void => {
+      for (const n of nodes) {
+        if (n.kind === 'group') look(f, n.children)
+        if (n.kind !== 'rule') continue
+        const decls = parseDecls(n.body)
+        for (const d of plainDecls(decls)) if (d.prop === 'grid-template-columns' && !decls.includes(d)) grids.push(`${path.basename(f)}: ${d.value}`)
+      }
+    }
+    for (const f of files) look(f, parse(read(`src/${f}`).replace(/\/\*[\s\S]*?\*\//g, '')))
+    expect([...new Set(grids.map((g) => g.split(':')[0]))].sort()).toEqual(['adhkar-ink.css', 'ask-premium.css', 'display.css', 'larger-text.css', 'library-ink.css', 'nm-premium.css'])
+    expect(grids.filter((g) => /%/.test(g))).toEqual([])
+  })
+  it('a summary laid out as a row has no triangle, one that is a list item keeps its own', () => {
+    expect(css74('.a>summary,.b summary{display:flex}')).toBe(`.a>summary,.b summary{display:flex}${GATE}{.a>summary::-webkit-details-marker,.b summary::-webkit-details-marker{display:none}}`)
+    for (const c of ['.a summary{color:red}', '.a summary{display:list-item}', '.sh-summary{display:flex}', '.a summary svg{display:flex}']) expect(css74(c)).toBe(c)
   })
   it('every size of the app’s own sheets that can be worked out is right on both phones, but the two that are named', () => {
     const files = (fs.readdirSync(path.join(WEB, 'src'), { recursive: true }) as string[]).filter((f) => f.endsWith('.css'))
@@ -152,6 +185,21 @@ describe('android-css74.ts', () => {
     expect(held).toBeGreaterThanOrEqual(35)
     // the books' sheet, 22 px too high of 742 on the larger phone; the opening ornament, 12 px too wide on the narrow one
     expect(off.sort()).toEqual(['kit.css max-width: calc(min(250px, 66vw) + (1rem - 16px) * 5.5)', 'library-premium.css max-height: min(88dvh, 720px)'])
+  })
+  // `all: revert` (Chrome 84) is how a lesson takes off the app's own classes: without it the app's gold edge stood round its card
+  it('gives a lesson’s own sheet what takes the app’s card and button off it, and no other sheet', () => {
+    for (const l of ['prayer', 'wudu', 'hajj']) {
+      const src = read(`src/lessons/${l}/lesson.css`).replace(/\/\*[\s\S]*?\*\//g, '')
+      expect(css74(src).startsWith(LESSON74), l).toBe(true)
+    }
+    expect(css74('.card{border:1px solid red}')).toBe('.card{border:1px solid red}')
+    // over the app's one class, under the lesson's id
+    expect(LESSON74).toMatch(/\.lsn-frame \.card\{border:0;display:block\}/)
+  })
+  it('groups of one condition that follow each other are one', () => {
+    const M = '@supports not (top:max(1px,2px))'
+    expect(css74('.a{width:min(100%,9px)}.b{color:red}')).toBe(`.a{width:9px;width:min(100%,9px)}${M}{.a{max-width:100%}}.b{color:red}`)
+    expect(css74('.a{--x:min(1px,2px);--y:min(3px,4px)}')).toBe(`.a{--x:min(1px,2px);--y:min(3px,4px)}${M}{.a{--x:1px}.a{--y:3px}}`)
   })
   it('adds fallbacks before the declaration, a Chrome 74 copy behind GATE, and the polyfill marks', () => {
     expect(css74('.a{width:min(62vw,260px)}')).toBe(`.a{width:62vw;width:min(62vw,260px)}@supports not (top:max(1px,2px)){.a{max-width:260px}}`)
@@ -409,6 +457,12 @@ describe('webview74-polyfills.js: the gap of a flex box (Chrome 84)', () => {
     offsetHeight = 0
     scrollHeight = 0
     set: Record<string, string> = {}
+    drawn: Record<string, Record<string, string>> = {}
+    at: Record<string, string> = {}
+    getAttribute = (n: string) => this.at[n] ?? null
+    setAttribute = (n: string, v: string) => void (this.at[n] = v)
+    removeAttribute = (n: string) => void delete this.at[n]
+    hasAttribute = (n: string) => n in this.at
     style = {
       cssText: '',
       getPropertyValue: (p: string) => this.set[p] ?? '',
@@ -424,6 +478,9 @@ describe('webview74-polyfills.js: the gap of a flex box (Chrome 84)', () => {
     appendChild() {}
     removeChild() {}
   }
+  const HEAD: { textContent?: string }[] = []
+  const HEARD: Record<string, (e: object) => void> = {}
+  let ROOT: Box
   /** The polyfill in a page of these boxes, `by` what each is found by: a class in a style sheet, or its own style. */
   const run = (...boxes: Box[]) => {
     const rule = { type: 1, selectorText: '.row', style: { getPropertyValue: (p: string) => (p === '--gap74' ? '1' : '') } }
@@ -432,18 +489,20 @@ describe('webview74-polyfills.js: the gap of a flex box (Chrome 84)', () => {
       setTimeout,
       CSS: { supports: () => false },
       document: {
-        documentElement: new Box({}, ''),
+        documentElement: (ROOT = new Box({}, '')),
         createElement: () => new Box({}, ''),
+        getElementById: () => null,
+        head: { appendChild: (e: object) => void HEAD.push(e) },
         styleSheets: [{ cssRules: [rule] }],
         querySelectorAll: (sel: string) => boxes.filter((b) => sel.split(',').some((s) => (s.startsWith('[style*=') ? b.by.includes(s.slice(9, -2)) : b.by === s))),
       },
-      getComputedStyle: (b: Box) => ({ display: 'block', position: 'static', direction: 'rtl', flexDirection: 'row', flexWrap: 'nowrap', getPropertyValue: () => '0px', ...b.css }),
+      getComputedStyle: (b: Box, pseudo?: string) => pseudo ? { display: 'block', position: 'static', getPropertyValue: () => '0px', ...b.drawn[pseudo] } : ({ display: 'block', position: 'static', direction: 'rtl', flexDirection: 'row', flexWrap: 'nowrap', getPropertyValue: () => '0px', ...b.css }),
       ResizeObserver: class {},
       MutationObserver: class {
         observe() {}
       },
       requestAnimationFrame: (f: () => void) => f(),
-      addEventListener: () => {},
+      addEventListener: (type: string, f: (e: object) => void) => void (HEARD[type] = f),
       innerWidth: 390,
     })
   }
@@ -469,6 +528,50 @@ describe('webview74-polyfills.js: the gap of a flex box (Chrome 84)', () => {
     expect(row('ltr', {}, item('ltr'), item('rtl'), item('ltr'))).toEqual([{}, { 'margin-left': '8px' }, { 'margin-left': '8px' }])
     expect(row('rtl', {}, item('rtl'), item('ltr'))).toEqual([{}, { 'margin-right': '8px' }])
     expect(row('ltr', { flexDirection: 'row-reverse' }, item('ltr'), item('rtl'))).toEqual([{}, { 'margin-right': '8px' }])
+  })
+  it('a child with no box of its own leaves its place to what is in it: the sura’s name, its order and its count', () => {
+    const [name, order, count, aside] = [new Box({}, ''), new Box({}, ''), new Box({}, ''), new Box({}, '')]
+    const inner = new Box({ display: 'contents' }, '', [name, order, count])
+    run(new Box({ display: 'flex', columnGap: '6px' }, '.row', [inner, aside]))
+    expect([inner, name, order, count, aside].map((b) => b.set)).toEqual([{}, {}, { 'margin-right': '6px' }, { 'margin-right': '6px' }, { 'margin-right': '6px' }])
+  })
+  // the headings of the Ramadan page on Android 10: the ornament a heading draws before its words lay against them
+  it('between the items and what the box draws before and after them', () => {
+    const box = (drawn: Record<string, Record<string, string>>, kids: Box[], css: Record<string, string> = {}) => Object.assign(new Box({ display: 'flex', columnGap: '10px', rowGap: '10px', ...css }, '.row', kids), { drawn })
+    const both = { ':before': { content: '""' }, ':after': { content: '""' } }
+    const [a, b, c, d] = [box(both, two()), box({ ':before': { content: '""', position: 'absolute' }, ':after': { content: 'none' } }, two()), box(both, two(), { flexDirection: 'column' }), box(both, [])]
+    run(a, b, c, d)
+    expect([a, b, c, d].map((x) => [x.at['data-gap74'], x.set])).toEqual([
+      ['b-left a-right', { '--gap74b': '10px', '--gap74a': '10px' }],
+      [undefined, {}],
+      ['b-bottom a-top', { '--gap74b': '10px', '--gap74a': '10px' }],
+      ['b-left', { '--gap74b': '10px' }],
+    ])
+    expect(a.kids.map((k) => k.set)).toEqual([{}, { 'margin-right': '10px' }])
+    expect(HEAD.map((e) => e.textContent).join('')).toContain('[data-gap74~=b-left]:before{margin-left:var(--gap74b)!important}')
+  })
+  // the tasbih's phrases on Android 10: «لا إله إلا الله» lay against «الله أكبر», in a line it had room in without its gap alone
+  it('an item that begins a line stays in it, though without its gap it has room in the line above', () => {
+    const [a, b, c] = [new Box({}, ''), new Box({}, ''), new Box({}, '')]
+    const kids = [a, b, c]
+    for (const k of kids) k.offsetHeight = 40
+    Object.defineProperty(c, 'offsetTop', { get: () => (c.set['margin-right'] || b.set['margin-left'] ? 48 : 0) + (c.set['margin-top'] ? 0 : 0) })
+    run(new Box({ display: 'flex', flexWrap: 'wrap', columnGap: '8px', rowGap: '8px' }, '.row', kids))
+    expect(kids.map((k) => k.set)).toEqual([{}, { 'margin-right': '8px', 'margin-left': '8px' }, { 'margin-top': '8px' }])
+    expect(c.offsetTop).toBe(48)
+  })
+  it('no ring round what a finger touched, and the ring again once a key moves the focus', () => {
+    run()
+    expect(HEAD.some((e) => e.textContent === 'html[data-touch74] :focus:not(input):not(textarea):not(select){outline:0}')).toBe(true)
+    const touched = () => ROOT.hasAttribute('data-touch74')
+    expect(touched()).toBe(false)
+    HEARD.pointerdown({})
+    expect(touched()).toBe(true)
+    // the keys of the keyboard on the glass move no focus
+    HEARD.keydown({ key: 'Unidentified' })
+    expect(touched()).toBe(true)
+    HEARD.keydown({ key: 'Tab' })
+    expect(touched()).toBe(false)
   })
   it('on a second line, over it alone', () => {
     const c = two()

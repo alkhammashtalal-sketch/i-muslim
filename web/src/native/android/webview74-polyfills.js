@@ -128,6 +128,27 @@
   //    written on the element itself has no rule: found by its style (the tasbih's «إعادة», the share sheet's two choices).
   // Again whenever the page, a size or the style sheets change. A web view that has both features never runs this.
   var inPage = typeof document !== 'undefined' && typeof CSS !== 'undefined'
+  // :focus-visible (Chrome 86): Chrome 74 draws its ring round whatever has the focus, so a button kept it after a finger's touch. None after a
+  // touch, until a key moves the focus (Tab, an arrow); a field keeps its own.
+  if (inPage && !CSS.supports('selector(:focus-visible)')) {
+    var ring = document.createElement('style')
+    ring.textContent = 'html[data-touch74] :focus:not(input):not(textarea):not(select){outline:0}'
+    document.head.appendChild(ring)
+    addEventListener(
+      'pointerdown',
+      function () {
+        if (!document.documentElement.hasAttribute('data-touch74')) document.documentElement.setAttribute('data-touch74', '')
+      },
+      true
+    )
+    addEventListener(
+      'keydown',
+      function (e) {
+        if (e.key === 'Tab' || /^Arrow/.test(e.key)) document.documentElement.removeAttribute('data-touch74')
+      },
+      true
+    )
+  }
   var hasAspect = !inPage || CSS.supports('aspect-ratio', '1 / 1')
   var hasFlexGap = !inPage || (function () {
     var f = document.createElement('div')
@@ -246,10 +267,30 @@
           if (/\S/.test(c.data)) out.push(c)
         } else if (c.nodeType === 1) {
           var cs = getComputedStyle(c)
-          if (cs.display !== 'none' && cs.position !== 'absolute' && cs.position !== 'fixed') out.push(c)
+          // a child with no box of its own (display: contents): what is in it are the items (a sura's name, its order and its count)
+          if (cs.display === 'contents') out = out.concat(items(c))
+          else if (cs.display !== 'none' && cs.position !== 'absolute' && cs.position !== 'fixed') out.push(c)
         }
       }
       return out
+    }
+    // A margin on a box's own ::before or ::after, which no style of an element reaches: its name in data-gap74, its size in a variable.
+    var marked = []
+    var mark = function (el, which, side, px) {
+      if (!document.getElementById('gap74')) {
+        var sheet = document.createElement('style')
+        sheet.id = 'gap74'
+        sheet.textContent = ['top', 'right', 'bottom', 'left']
+          .map(function (s) {
+            return '[data-gap74~=b-' + s + ']:before{margin-' + s + ':var(--gap74b)!important}[data-gap74~=a-' + s + ']:after{margin-' + s + ':var(--gap74a)!important}'
+          })
+          .join('')
+        document.head.appendChild(sheet)
+      }
+      if (marked.indexOf(el) < 0) marked.push(el)
+      var name = which + '-' + side.slice(7)
+      el.setAttribute('data-gap74', ((el.getAttribute('data-gap74') || '') + ' ' + name).trim())
+      el.style.setProperty('--gap74' + which, px + 'px')
     }
     var applyGaps = function () {
       spaced.forEach(function (props, el) {
@@ -257,6 +298,12 @@
       })
       spaced = new Map()
       want = new Map()
+      marked.forEach(function (el) {
+        el.removeAttribute('data-gap74')
+        el.style.removeProperty('--gap74b')
+        el.style.removeProperty('--gap74a')
+      })
+      marked = []
       var boxes = []
       if (gapSelector) {
         try {
@@ -277,10 +324,17 @@
         // the side an item starts on is the box's, not its own: an Arabic word in an English line has its start at its right
         var start = cs.direction === 'rtl' ? 'margin-right' : 'margin-left'
         var end = cs.direction === 'rtl' ? 'margin-left' : 'margin-right'
-        if (wrap) wraps.push({ list: list, row: parseFloat(cs.rowGap), after: reverse ? end : start })
+        if (wrap) wraps.push({ list: list, row: parseFloat(cs.rowGap), gap: gap || 0, after: reverse ? end : start, end: reverse ? start : end })
         if (!(gap > 0)) continue
         var after = column ? (reverse ? 'margin-bottom' : 'margin-top') : reverse ? end : start
         var before = column ? (reverse ? 'margin-top' : 'margin-bottom') : reverse ? start : end
+        // what the box draws before and after its items is an item too: the ornament of a Ramadan heading lay against its first letter
+        var drawn = [':before', ':after'].map(function (which) {
+          var ps = getComputedStyle(boxes[b], which)
+          return ps.content && ps.content !== 'none' && ps.content !== 'normal' && ps.display !== 'none' && ps.position !== 'absolute' && ps.position !== 'fixed' ? ps : null
+        })
+        if (drawn[0] && (list.length || drawn[1])) mark(boxes[b], 'b', before, (parseFloat(drawn[0].getPropertyValue(before)) || 0) + gap)
+        if (drawn[1] && list.length) mark(boxes[b], 'a', after, (parseFloat(drawn[1].getPropertyValue(after)) || 0) + gap)
         for (var i = 1; i < list.length; i++) {
           if (list[i].nodeType === 1) put(list[i], after, gap)
           else if (list[i - 1].nodeType === 1) put(list[i - 1], before, gap)
@@ -290,6 +344,7 @@
       // A wrapping row: an item that starts a line has no start margin, and the lines after the first the row gap. An item
       // that is only lower in its line (a short value centred beside a name of two lines) starts none: a line starts at an
       // item whose middle is under all that the line in hand holds.
+      var starters = []
       for (var w = 0; w < wraps.length; w++) {
         var l = wraps[w].list
         var line = 0
@@ -309,10 +364,23 @@
           if (starts && l[k - 1].nodeType === 1) {
             var m = want.get(l[k])
             if (m) delete m[wraps[w].after]
+            starters.push([l[k - 1], l[k], wraps[w]])
           }
         }
       }
       if (wraps.length) set()
+      // Without that margin the item may have room in the line above, against the last one there («الله أكبر» and «لا إله إلا الله» on the tasbih): the
+      // gap is then on that one's far side, and the item goes back to its line.
+      var again = false
+      for (var s = 0; s < starters.length; s++) {
+        var last = starters[s][0]
+        var first = starters[s][1]
+        if (first.offsetTop + (first.offsetHeight || 0) / 2 < last.offsetTop + (last.offsetHeight || 0)) {
+          put(last, starters[s][2].end, starters[s][2].gap)
+          again = true
+        }
+      }
+      if (again) set()
     }
     var set = function () {
       spaced.forEach(function (props, el) {
@@ -344,7 +412,7 @@
       })
     }
     new MutationObserver(function (list) {
-      for (var m = 0; m < list.length; m++) if (list[m].attributeName !== 'style') return later()
+      for (var m = 0; m < list.length; m++) if (list[m].attributeName !== 'style' && list[m].attributeName !== 'data-gap74') return later()
     }).observe(document.documentElement, { childList: true, subtree: true, attributes: true })
     addEventListener('resize', later)
     addEventListener('load', later)
