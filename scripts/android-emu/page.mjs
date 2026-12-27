@@ -153,6 +153,22 @@ async function start(link, { welcome = false } = {}) {
   await until('the phone’s own part of the app', `performance.getEntriesByType('resource').some((e) => /NativeDevice-[\\w-]+\\.js/.test(e.name))`, 60_000)
   await sleep(2500)
   if (!welcome) await enter()
+  await drawn()
+}
+/** The app draws at its own pace: two frames asked for and given within half a second, three times running. These machines have no
+ *  graphics card, and the first pictures of a page take 9 to 17 seconds each (Android 17, runs 51688000684 and 52053458761, the
+ *  code of 24 and 27 December alike); a press in that time is dropped by the phone itself after 5 seconds («Input dispatching timed
+ *  out»), which says nothing of the button. What the wait was is said when it is long. */
+async function drawn() {
+  const from = Date.now()
+  for (let good = 0; good < 3; ) {
+    const t = Date.now()
+    await js(`new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(() => r(1))))`)
+    good = Date.now() - t < 500 ? good + 1 : 0
+    if (Date.now() - from > 90_000) throw new Error('the app never drew two frames within half a second')
+    await sleep(300)
+  }
+  if (Date.now() - from > 5000) say(`   the first pictures took ${Math.round((Date.now() - from) / 1000)} s to draw`)
 }
 /** The welcome stands over the app at every launch by its icon (CLAUDE.md §8), and the back button there leaves the app, as
  *  back.ts says. The app is entered as a person enters it, by «ابدأ»: the round of 25 Dec 2026 went on under the welcome and
