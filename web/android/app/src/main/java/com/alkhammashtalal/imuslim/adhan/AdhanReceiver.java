@@ -29,6 +29,10 @@ public class AdhanReceiver extends BroadcastReceiver {
         String a = intent.getAction();
         int id = intent.getIntExtra("id", 0);
         long at = intent.getLongExtra("at", 0);
+        if ((ACTION_ALARM.equals(a) || ACTION_NOTE.equals(a)) && AdhanGuardRules.tooLate(at, System.currentTimeMillis())) {
+            AdhanAlarmPlugin.dropDone(ctx, id);
+            return;
+        }
         if (ACTION_ALARM.equals(a)) {
             // It already rang by its guard (this one came more than two minutes late): one sound per prayer.
             if (!AdhanAlarmPlugin.claim(ctx, id, at)) return;

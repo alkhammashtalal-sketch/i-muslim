@@ -265,6 +265,12 @@ public class AdhanGuardMain {
                 // what the guards did there before (the review of 27 Dec, finding 1)
                 o.put("were", idleFajr(30, true, 500) > 8 * MIN);
                 break;
+            case "tooLate":
+                o.put("onTime", AdhanGuardRules.tooLate(at, at));
+                o.put("late", AdhanGuardRules.tooLate(at, at + AdhanGuardRules.LATE_MAX_MS));
+                o.put("clockAhead", AdhanGuardRules.tooLate(at, at + 5 * HOUR));
+                o.put("noTime", AdhanGuardRules.tooLate(0, at));
+                break;
             case "never":
                 o.putAll(run(-1, -1, 0));
                 break;

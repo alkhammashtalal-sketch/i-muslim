@@ -110,6 +110,12 @@ public final class AdhanGuardRules {
         return GUARD_BASE + (id & 0xFFFF);
     }
 
+    /** Whether an alarm arrives too late to be its prayer's call (LATE_MAX_MS): the phone's clock set ahead delivers at once
+     *  every alarm it passed. `at` 0: an alarm set by 1.3.4, which did not carry its time. */
+    public static boolean tooLate(long at, long now) {
+        return at > 0 && now - at > LATE_MAX_MS;
+    }
+
     /**
      * @param note   the prayer rings by the plugin's notification (its sound is not the adhan's service), not by an adhan
      *               alarm of this app

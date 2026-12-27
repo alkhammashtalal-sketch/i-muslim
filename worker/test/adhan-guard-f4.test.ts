@@ -87,6 +87,13 @@ describe('Android’s adhan guards on a fake clock (F4)', () => {
     expect(p.match(/setAndAllowWhileIdle\(/g)).toHaveLength(1)
     expect(p).toMatch(/static void setGuard\([^)]*\) \{\s*if \(!AdhanGuardRules\.guards\(Build\.VERSION\.SDK_INT\)\) return;/)
   })
+  it.skipIf(!javac)('the clock set ahead delivers at once every alarm it passed: none past half an hour rings, as the guards’ own rule (the review of 27 Dec, finding 7); an alarm of 1.3.4’s, with no time of its own, as before', () => {
+    expect(run('tooLate')).toEqual({ onTime: false, late: false, clockAhead: true, noTime: false })
+    const r = code(`${PKG}/adhan/AdhanReceiver.java`)
+    const gate = r.indexOf('if ((ACTION_ALARM.equals(a) || ACTION_NOTE.equals(a)) && AdhanGuardRules.tooLate(at, System.currentTimeMillis())) {')
+    expect(gate).toBeGreaterThan(0)
+    expect(gate).toBeLessThan(r.indexOf('AdhanAlarmPlugin.claim('))
+  })
   it.skipIf(!javac)('72 hours with the grant: every prayer once, exact, the guards silent', () => {
     expect(run('never')).toMatchObject({ missed: 0, twice: 0, late: 0, inexact: 0, tooLate: 0 })
     expect(run('guardFirst')).toMatchObject({ missed: 0, twice: 0, late: 0, inexact: 0, tooLate: 0 })
