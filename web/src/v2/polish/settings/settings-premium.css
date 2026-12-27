@@ -134,7 +134,8 @@ dialog.sp-dialog.sp-ornate::backdrop {
 }
 .sp-ornate .sp-search:focus-within {
   box-shadow:
-    inset 0 0 0 2px #1e3a6b,
+    inset 0 0 0 1px #c9a24a,
+    inset 0 0 0 2.5px #1e3a6b,
     0 3px 10px rgba(70, 48, 12, 0.08);
 }
 .sp-ornate .sp-clear {
