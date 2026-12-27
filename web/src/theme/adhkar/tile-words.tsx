@@ -22,12 +22,20 @@ const PLACES: [Lang, string][] = [
   ['az', 'İnsan|lardan kəffa|rəsi Qəbir|ləri'],
   ['uz', 'Ҳожат|хона Одам|лардан қўрққа|нингизда каффо|рати Қабр|ларни табрик|лаш'],
 ]
+// Malayalam and Tamil: between two letters whole with their vowels, where print goes on with no hyphen
+const BARE: [Lang, string][] = [
+  ['ml', 'നമസ്കാര|ത്തിനുള്ള അവസാനി|പ്പിക്കൽ ഭയപ്പെ|ടുമ്പോൾ അനു|ശോചനം സന്ദർ|ശിക്കൽ നോമ്പു|തുറ'],
+  ['ta', 'நோயாளி|யைச் அஞ்சும்|போது'],
+]
 const SOFT = '\u00ad'
+const NONE = '\u200b'
 
 /** A situation's name with its places in it; without a page (the units) it is as it is written. */
 export function tileName(name: string, lang: Lang, page = typeof CSS !== 'undefined'): string {
-  const words = page && PLACES.find((p) => p[0] === lang)?.[1]
-  return words ? words.split(' ').reduce((s, p) => s.replace(p.replace('|', ''), p.replace('|', SOFT)), name) : name
+  if (!page) return name
+  const at = (list: [Lang, string][], mark: string, to: string) =>
+    (list.find((p) => p[0] === lang)?.[1].split(' ') ?? []).reduce((s, p) => s.replace(p.replace('|', ''), p.replace('|', mark)), to)
+  return at(PLACES, SOFT, at(BARE, NONE, name))
 }
 
 /** The name on its tile; the link itself is named by `name`, without the places. */
@@ -37,7 +45,7 @@ export function TileName({ name, lang }: { name: string; lang: Lang }) {
   return s.split(' ').map((w, i) => (
     <Fragment key={i}>
       {i > 0 && ' '}
-      {w.includes(SOFT) ? <span className="ai-tile-w">{w}</span> : w}
+      {w.includes(SOFT) || w.includes(NONE) ? <span className="ai-tile-w">{w}</span> : w}
     </Fragment>
   ))
 }

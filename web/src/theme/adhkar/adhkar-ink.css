@@ -80,8 +80,9 @@
 }
 /* the two of fasting: half a line each, between hairlines (mawaqif/ink/ink-2-scrolled.png) */
 .ai-grid.is-wide {
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 0 16px;
+  /* one under the other where the letters are large, so that no word is cut beside its star */
+  grid-template-columns: repeat(auto-fit, minmax(8rem, 1fr));
+  gap: 10px 16px;
 }
 .ai-grid.is-wide li {
   border-top: 1px solid var(--hair);
