@@ -12,8 +12,9 @@ import type { MoonNative } from './fasting-moon'
 import type { NotifyApi } from './notify'
 
 type Plugin = {
-  /** `moon`: the fasting alerts that follow the server's Hijri offset (fasting-moon.ts), kept with the plan. */
-  apply(o: { notifications: Record<string, unknown>[]; moon?: MoonNative }): Promise<{ added: number; removed: number; kept: number; dropped: number; migrated: number; silenced: number; refused: number }>
+  /** `moon`: the fasting alerts that follow the server's Hijri offset (fasting-moon.ts), kept with the plan; `later`: the
+   *  prayers and the suhoor of the days after it (later-ios.ts), in the same form. Absent: the native side forgets its own. */
+  apply(o: { notifications: Record<string, unknown>[]; moon?: MoonNative; later?: MoonNative }): Promise<{ added: number; removed: number; kept: number; dropped: number; migrated: number; silenced: number; refused: number }>
   /** «انسخ السجل» (the alert log, point 7): its text, on the device only, and how many alerts it holds. */
   log(): Promise<{ text: string; count: number }>
   /** Release safety (ج)4: the alerts the system delivered more than two minutes after their time (numbers only). */

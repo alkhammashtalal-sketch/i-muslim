@@ -9,7 +9,7 @@ import { deviceStorage } from '../storage/device'
 import { ALARM_TEXT } from './alarm-strings'
 import { platform } from './platform'
 import { usable, type Ready, type SoundManifest } from './alert-sounds'
-import { DEFAULT_MUEZZIN, type Muezzin } from './adhan-prefs'
+import { DEFAULT_MUEZZIN, loadAdhanPrefs, muezzinFor, type Muezzin } from './adhan-prefs'
 import { alarmId, shortId } from './adhan-sound'
 
 export type AlarmSound = 'default' | 'adhan'
@@ -73,6 +73,8 @@ export type AlarmSoundDeps = {
   /** The short adhan's files on the phone, downloaded and verified when missing (alert-sounds-device.ts). */
   prepare: () => Promise<Ready>
   setSound: (o: { sound: string | null; stop: string }) => Promise<unknown>
+  /** The muezzin chosen for Fajr; without it Doha's. */
+  muezzin?: () => Muezzin
 }
 
 /** Back in the app (NativeDevice.tsx, after the alerts' own renewal): with the alarm on and «الأذان مرة» chosen, the
@@ -85,7 +87,7 @@ export async function refreshAlarmSound(stop: string, deps: AlarmSoundDeps): Pro
   if (!prefs.on || prefs.sound !== 'adhan') return false
   const a = await deps.available().catch(() => null)
   if (!a?.supported || !a.on) return false
-  const file = alarmSoundFile('adhan', await deps.prepare().catch(() => ({})))
+  const file = alarmSoundFile('adhan', await deps.prepare().catch(() => ({})), deps.muezzin?.())
   if (!file || file === prefs.file) return false
   await deps.setSound({ sound: file, stop })
   deps.save({ ...prefs, file })
@@ -110,5 +112,6 @@ export function refreshAlarmSoundNow(lang: string): Promise<boolean> {
     available: () => FajrAlarm.available(),
     prepare: async () => (await import('./alert-sounds-device')).prepareSounds('adhan', lang),
     setSound: (o) => FajrAlarm.setSound(o),
+    muezzin: () => muezzinFor(loadAdhanPrefs(), 'fajr'),
   }).catch(() => false)
 }

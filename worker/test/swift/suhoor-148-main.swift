@@ -20,8 +20,8 @@ func slots(_ n: Int, minutes: Double = 45) -> [SuhoorPlanCore.Slot] {
         return SuhoorPlanCore.Slot(day: dayKey(k), at: fajr - minutes * MIN, fajr: fajr, sub: "أذان الفجر")
     }
 }
-func saved(_ on: Bool = true, n: Int = 29, sound: String = "default", title: String = "السحور") -> SuhoorPlanCore.Saved {
-    SuhoorPlanCore.Saved(on: on, sound: sound, title: title, stop: "إيقاف", snooze: "غفوة", channel: "منبّه السحور", slots: slots(n))
+func saved(_ on: Bool = true, n: Int = 29, sound: String = "default", title: String = "السحور", minutes: Double = 45) -> SuhoorPlanCore.Saved {
+    SuhoorPlanCore.Saved(on: on, sound: sound, title: title, stop: "إيقاف", snooze: "غفوة", channel: "منبّه السحور", slots: slots(n, minutes: minutes))
 }
 
 /// A fake AlarmKit: id → (time, alerting).
@@ -64,7 +64,7 @@ final class FakeKit {
         let main = SuhoorPlanCore.alarmID(day: day)!, later = SuhoorPlanCore.alarmID(day: day, snooze: true)!
         alarms[main] = nil
         alarms[later] = nil
-        guard let at = SuhoorPlanCore.snoozeAt(now: now, fajr: fajr) else { return nil }
+        guard let at = SuhoorPlanCore.pressedAt(now: now, fajr: fajr) else { return nil }
         alarms[later] = (at, false)
         return at
     }
@@ -121,6 +121,19 @@ case "snooze":
         chains.append(["minutes": minutes, "rings": times.count, "last": fajr - times.last!, "firstCanSnooze": SuhoorPlanCore.canSnooze(at: times[0], fajr: fajr)])
     }
     out(["chains": chains, "refusedAt": SuhoorPlanCore.snoozeAt(now: fajr - 10.5 * MIN, fajr: fajr) == nil, "edge": SuhoorPlanCore.snoozeAt(now: fajr - 11 * MIN, fajr: fajr) ?? -1])
+
+case "pressed":
+    // the review of 27 Dec: fifteen minutes before Fajr, «غفوة» pressed late in the ring: it comes again before Fajr, once
+    let fajr = base
+    func press(_ before: Double) -> Double { SuhoorPlanCore.pressedAt(now: fajr - before * MIN, fajr: fajr).map { (fajr - $0) / MIN } ?? -1 }
+    let k = FakeKit()
+    k.renew(saved(minutes: 15), now: base - DAY)
+    k.tick(fajr - 15 * MIN)
+    let again = k.snooze(day: dayKey(0), fajr: fajr, now: fajr - 10 * MIN) ?? -1
+    k.renew(saved(minutes: 15), now: fajr - 9 * MIN)
+    k.tick(fajr - 2 * MIN)
+    out(["before": [15.0, 11, 10.9, 10, 5, 3, 2.9, 1, 0, -1].map(press), "again": (fajr - again) / MIN, "rung": k.rung.count, "beforeFajr": k.rung.allSatisfy { $0.at < fajr },
+         "furtherSnooze": SuhoorPlanCore.canSnooze(at: again, fajr: fajr)])
 
 case "off":
     let k = FakeKit()
@@ -236,6 +249,45 @@ case "fresher":
     d.removePersistentDomain(forName: "suhoor-148-fresher")
     out(["first": first, "afterOlder": afterOlder, "afterUntimed": afterUntimed, "afterNewer": afterNewer])
 
+case "clock":
+    // the review of 27 Dec: the phone's clock was set a month ahead when a read was made, then set back
+    let d = UserDefaults(suiteName: "suhoor-148-clock")!
+    d.removePersistentDomain(forName: "suhoor-148-clock")
+    let now = 9000.0, ahead = now + 30 * DAY
+    typealias C = SuhoorPlanCore
+    C.keepGlobal(0, at: ahead, d, now: ahead)
+    C.keepRamadanOn(true, at: ahead, d, now: ahead)
+    C.keepEids(C.Eids(), at: ahead, d, now: ahead)
+    // no call to fast takes that date for the month's word
+    let readAt = C.currentGlobalAt(d, now: now) == nil
+    // the announcement, read now, is taken: the offset, the switch, the Eid
+    C.keepGlobal(1, at: now, d, now: now)
+    C.keepRamadanOn(false, at: now, d, now: now)
+    C.keepEids(C.Eids(fitr: "2027-03-09"), at: now, d, now: now)
+    let taken: [Any] = [C.currentGlobal(nil, d) ?? 99, C.currentRamadanOn(nil, d), C.currentEids(d).fitr ?? "none", C.currentGlobalAt(d, now: now) ?? -1]
+    // the page's own value kept from then replaces nothing
+    C.keepGlobal(-2, at: ahead, d, now: now + 1000)
+    C.keepEids(C.Eids(), at: ahead, d, now: now + 1000)
+    let stands: [Any] = [C.currentGlobal(nil, d) ?? 99, C.currentEids(d).fitr ?? "none"]
+    d.removePersistentDomain(forName: "suhoor-148-clock")
+    // the same answers as Android's (worker/test/java/SuhoorRulesMain.java «fresher»)
+    let rule = [C.fresher(9000, than: ahead, now: 9000), C.fresher(ahead, than: 8000, now: 9000), C.fresher(nil, than: ahead, now: 9000),
+                C.fresher(9000 + 4 * MIN, than: 9000, now: 9000), C.fresher(nil, than: 5000, now: 9000), C.fresher(3000, than: 5000, now: 9000)]
+    out(["readAt": readAt, "taken": taken, "stands": stands, "rule": rule])
+
+case "refreshAt":
+    // the review of 27 Dec: the server read again three hours before the night whose day a number moves (the first of Ramadan
+    // and the thirtieth here), not twelve hours after the last read; the other nights ask for nothing of their own
+    var s = saved(n: 30)
+    for k in 0..<30 { s.slots[k].globals = k == 0 ? [0, 1, 2] : k == 29 ? [-2, -1, 0] : [-2, -1, 0, 1, 2] }
+    func hours(_ now: Double, _ x: SuhoorPlanCore.Saved?) -> Double { SuhoorPlanCore.suhoorRefreshAt(x, now: now).map { ($0 - now) / 3_600_000 } ?? -1 }
+    let first = s.slots[0].at, last = s.slots[29].at
+    var plain = s, off = s
+    for k in 0..<30 { plain.slots[k].globals = k % 2 == 0 ? nil : [-2, -1, 0, 1, 2] }
+    off.on = false
+    out(["eve": hours(first - 10 * 3_600_000, s), "near": hours(first - 2 * 3_600_000, s), "month": abs(hours(first + 1000, s) - (last - first - 1000) / 3_600_000 + 3) < 0.001,
+         "eveOfEid": hours(last - 10 * 3_600_000, s), "after": hours(last + 1000, s), "plain": hours(first - 10 * 3_600_000, plain), "off": hours(first - 10 * 3_600_000, off), "none": hours(first, nil)])
+
 case "ramadanOff":
     // occasions-148 review: the server's «ramadan» off reaches the alarms with the app closed
     let d = UserDefaults(suiteName: "suhoor-148-ramadan")!
@@ -295,6 +347,48 @@ case "eidMidnight":
     // the ids of the suhoors of 15 to 20 May 2027 (the page's: bells.ts alertId), each rung the evening before
     let ids = CommandLine.arguments[2].split(separator: ",").map(String.init)
     out(["left": zip(14...19, ids).map { evening($0, $1) }, "sameDay": evening(19, ids[4]), "noNumber": evening(19, "a")])
+
+case "closed":
+    // the review of 27 Dec: the app not opened for sixty days, before iOS 26. The page's plan held a week of the five prayers and a
+    // daily reminder beside them; the days after it are its list (web/src/native/later-ios.ts), put in by the background refresh, every
+    // twelve hours here (AlertPlanner.moonNow later). The thirtieth suhoor is one number's alone, and the number moves away from it.
+    typealias C = SuhoorPlanCore
+    let every = [-2, -1, 0, 1, 2]
+    let kinds = ["fajr", "dhuhr", "asr", "maghrib", "isha"], hours = [0.0, 7, 10, 13, 15]
+    let start = base - 3_600_000
+    var all: [C.MoonItem] = []
+    for k in 0..<60 {
+        for (n, kind) in kinds.enumerated() { all.append(C.MoonItem(id: "\(k * 32 + n + 1)", at: base + Double(k) * DAY + hours[n] * 3_600_000, kind: kind, globals: every)) }
+        if k < 30 { all.append(C.MoonItem(id: "\(k * 32 + 20)", at: base + Double(k) * DAY - 45 * MIN, kind: "suhoor", globals: k == 29 ? [0] : every, ramadan: true)) }
+    }
+    all.sort { $0.at < $1.at }
+    let inPlan = 8
+    let cut = base + Double(inPlan) * DAY - 3_600_000
+    let later = C.Moon(items: all.filter { $0.at >= cut })
+    var held: [C.MoonPending] = []
+    for i in all where i.at < cut { held.append(C.MoonPending(id: i.id, at: i.at, kind: i.kind)) }
+    for k in 0..<inPlan { held.append(C.MoonPending(id: "\(k * 32 + 30)", at: base + Double(k) * DAY + 3_600_000, kind: "adhkarMorning")) }
+    let planned = held.count
+    let d = UserDefaults(suiteName: "suhoor-148-later")!
+    d.removePersistentDomain(forName: "suhoor-148-later")
+    C.saveMoon(later, d, key: C.laterKey)
+    let kept = C.loadMoon(d, key: C.laterKey) == later && C.loadMoon(d) == nil
+    var rung: [String: Int] = [:], most = held.count, addedAfterFull = 0
+    var t = start
+    while t < base + 60 * DAY {
+        let ch = C.moonPlan(C.loadMoon(d, key: C.laterKey), pending: held, global: t > base + 20 * DAY ? -1 : 0, readAt: t, ramadanOn: true, now: t, keep: ["fajr", "dhuhr", "asr", "maghrib", "isha", "sunrise", "suhoor"], cap: C.laterCap)
+        if held.count >= C.laterCap { addedAfterFull += ch.add.count }
+        held.removeAll { ch.remove.contains($0.id) }
+        held += ch.add.map { C.MoonPending(id: $0.id, at: $0.at, kind: $0.kind) }
+        most = max(most, held.count)
+        t += 12 * 3_600_000
+        for p in held where p.at! <= t { rung[p.id, default: 0] += 1 }
+        held.removeAll { $0.at! <= t }
+    }
+    C.saveMoon(nil, d, key: C.laterKey)
+    let gone = d.data(forKey: C.laterKey) == nil
+    d.removePersistentDomain(forName: "suhoor-148-later")
+    out(["kept": kept, "gone": gone, "planned": planned, "missed": all.filter { rung[$0.id] == nil }.map(\.id), "twice": rung.values.filter { $0 > 1 }.count, "most": most, "over": addedAfterFull])
 
 case "justRang":
     // occasions-148 (fake-clock run 2, inv 7): a suhoor that rang under two minutes ago still keeps a goal away

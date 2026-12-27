@@ -278,6 +278,15 @@ function storedLook(): unknown {
   }
 }
 
+/** What of the block follows the place and the days alone, nothing read for it: the weather's place, the fasting days and the
+ *  count to iftar. */
+export const placeParts = (now: Date, lang: Lang, place: { lat: number; lng: number } | null, days: Pick<WidgetDay, 'date' | 'start' | 'weekday' | 'gregorianShort' | 'times'>[], hijriOffset: number, eids: Eids): Pick<WidgetMore, 'geo' | 'weather' | 'fasting' | 'iftar'> => ({
+  geo: place ? { lat: round1(place.lat), lng: round1(place.lng) } : null,
+  weather: place ? keptHours(place.lat, place.lng, now.getTime()) : null,
+  fasting: fastingDays(days, hijriOffset, lang, eids.at ?? null, undefined, eids),
+  iftar: widgetIftar(days, hijriOffset, loadSuhoorPrefs(), lang, { ...lastServerHijri(), eids }),
+})
+
 /** The block of the file (see the file's head). `days`: the widgets' days already built (their dates and starts). */
 export async function buildMore(
   now: Date,
@@ -320,13 +329,10 @@ export async function buildMore(
       shareSub: H.shareSub,
       shareApp: H.shareApp,
     },
-    geo: place ? { lat: round1(place.lat), lng: round1(place.lng) } : null,
-    weather: place ? keptHours(place.lat, place.lng, now.getTime()) : null,
+    ...placeParts(now, lang, place, days, hijriOffset, eids),
     qudsiDays: await qudsiWidgetDays(lang, content, now.getTime()).catch(() => []),
     wird: wirdOf(plan, localDay(now), plan ? duePages(now) : [], ward, lang, sura),
     khatma: khatmaOf(ward, lang, sura),
-    fasting: fastingDays(days, hijriOffset, lang, eids.at ?? null, undefined, eids),
-    iftar: widgetIftar(days, hijriOffset, loadSuhoorPrefs(), lang, { ...lastServerHijri(), eids }),
     links: widgetLinks(lang),
     share: { url: 'imuslim://card/shareAjr' },
     // add-on 0072-add264: under each dhikr outside Arabic, how to say it and its meaning (the content language's files)

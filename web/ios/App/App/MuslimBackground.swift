@@ -97,6 +97,8 @@ enum MuslimBackground {
         if !renewed { await AlertPlanner.sync(reason) }
         // The goals' reminders of the days ahead into the room the 64 leave, never in a prayer's place (add280 §4).
         await AlertSerial.run { await GoalActions.topUp() }
+        // Then the prayers and the suhoor of the days after the page's plan, for a phone whose app is not opened (later-ios.ts).
+        if reason == "background" { await AlertSerial.run { await AlertPlanner.moonNow(later: true) } }
         if #available(iOS 16.2, *) { await PrayerCountdownRunner.endPast() }
         schedule()
     }
@@ -118,12 +120,16 @@ enum MuslimBackground {
         if FajrAlarmConfig.load().on { needed = true }
         // «منبّه السحور» (Ramadan 1.4.0): its days ahead kept by the same refresh.
         if SuhoorPlanCore.load()?.on == true { needed = true }
-        // A fasting alert that follows the server's Hijri offset (fasting-moon.ts): the offset read again before it comes.
-        if let next = SuhoorPlanCore.moonRefreshAt(SuhoorPlanCore.loadMoon(), now: Date().timeIntervalSince1970 * 1000) {
+        // A fasting alert or a suhoor alarm that follows the server's Hijri offset (fasting-moon.ts): the offset read again
+        // before it comes.
+        let nowMs = Date().timeIntervalSince1970 * 1000
+        if let next = [SuhoorPlanCore.moonRefreshAt(SuhoorPlanCore.loadMoon(), now: nowMs), SuhoorPlanCore.suhoorRefreshAt(SuhoorPlanCore.load(), now: nowMs)].compactMap({ $0 }).min() {
             let d = Date(timeIntervalSince1970: next / 1000)
             earliest = min(earliest ?? Date().addingTimeInterval(12 * 3600), d)
             needed = true
         }
+        // The prayers of the days after the page's plan (later-ios.ts), added as the week behind them empties.
+        if UserDefaults.standard.data(forKey: SuhoorPlanCore.laterKey) != nil { needed = true }
         // The goals' reminders kept for the days ahead (add-on 0072-add280 §4).
         if !GoalActionsCore.items(.standard).isEmpty || !GoalActionsCore.items(.standard, key: GoalActionsCore.alarmItemsKey).isEmpty { needed = true }
         guard needed else { return }

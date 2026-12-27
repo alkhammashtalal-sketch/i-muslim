@@ -84,7 +84,11 @@ final class PrayerActions: NSObject, UNUserNotificationCenterDelegate {
                 // The reminder of the same prayer, if one is waiting, is no longer needed.
                 center.removePendingNotificationRequests(withIdentifiers: [PrayerActionsCore.snoozeID(m)])
             }
-            completionHandler()
+            // The app is not opened by it: a later prayer into the place this one left (AlertPlanner.moonNow).
+            Task { @MainActor in
+                await AlertSerial.run { await AlertPlanner.moonNow(later: true) }
+                completionHandler()
+            }
             return
         }
         let id = mark.map(PrayerActionsCore.snoozeID) ?? PrayerActionsCore.snoozeID(original: request.identifier)

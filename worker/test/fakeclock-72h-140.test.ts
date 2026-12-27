@@ -761,7 +761,7 @@ class IosPhone {
           for (const n of o.notifications ?? []) S.words.set(`${n.id}@${new Date(n.schedule?.at ?? n.at).getTime()}`, `${n.title}\n${n.body}`)
           self.applies.push({ t: Date.now(), notifications: JSON.parse(JSON.stringify(o.notifications ?? [])) })
           try {
-            return await self.call({ op: 'apply', notifications: o.notifications ?? [], ...(o.moon ? { moon: o.moon } : {}) })
+            return await self.call({ op: 'apply', notifications: o.notifications ?? [], ...(o.moon ? { moon: o.moon } : {}), ...(o.later ? { later: o.later } : {}) })
           } finally {
             self.inFlight--
           }

@@ -18,13 +18,13 @@ let saved = SuhoorPlanCore.Saved(on: true, sound: "default", title: "", stop: ""
 let suite = "eid-doubt-\(getpid())"
 let d = UserDefaults(suiteName: suite)!
 d.removePersistentDomain(forName: suite)
-SuhoorPlanCore.keepGlobal(saved.global, at: now - 1, d)
-SuhoorPlanCore.keepEids(SuhoorPlanCore.Eids(fitr: page[0], adha: page[1]), at: now - 1, d)
+SuhoorPlanCore.keepGlobal(saved.global, at: now - 1, d, now: now)
+SuhoorPlanCore.keepEids(SuhoorPlanCore.Eids(fitr: page[0], adha: page[1]), at: now - 1, d, now: now)
 if lines[1] != "-" {
     let answer = Data(lines[1].utf8)
-    SuhoorPlanCore.keepGlobal(SuhoorPlanCore.parseGlobal(answer), at: now, d)
-    SuhoorPlanCore.keepEids(SuhoorPlanCore.parseEids(answer, zones: zones), at: now, d)
-    SuhoorPlanCore.keepRamadanOn(SuhoorPlanCore.parseRamadanOn(answer), at: now, d)
+    SuhoorPlanCore.keepGlobal(SuhoorPlanCore.parseGlobal(answer), at: now, d, now: now)
+    SuhoorPlanCore.keepEids(SuhoorPlanCore.parseEids(answer, zones: zones), at: now, d, now: now)
+    SuhoorPlanCore.keepRamadanOn(SuhoorPlanCore.parseRamadanOn(answer), at: now, d, now: now)
 }
 for s in SuhoorPlanCore.wanted(saved, now: now, defaults: d) { print("\(s.day)\t\(s.sub)") }
 d.removePersistentDomain(forName: suite)
