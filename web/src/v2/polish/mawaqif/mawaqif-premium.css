@@ -100,7 +100,19 @@
 .pe[data-light='night'] .mq-segwrap {
   background: none;
 }
-/* held under the header (held-switch.ts data-stuck): the night's band, so what scrolls under it does not show */
+/* held under the header (held-switch.ts data-stuck): its band stands 16 px up under the header's foot, whose last 14 melt
+ * (painted-header.css): a row cut in two was seen through them. The switch does not move, for the margin gives what the band takes */
+.mq-segwrap[data-stuck] {
+  top: calc(env(safe-area-inset-top) + 102px);
+  margin-top: -6px;
+  padding-top: 22px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .mq-segwrap[data-stuck] {
+    top: calc(env(safe-area-inset-top) + 160px);
+  }
+}
+/* and the night's band, so what scrolls under it does not show */
 .pe[data-light='night'] .mq-segwrap[data-stuck] {
   background: rgba(13, 28, 64, 0.97);
 }

@@ -215,6 +215,11 @@ for (const d of DEVICES)
           await expect(wrap).toHaveAttribute('data-stuck', '')
           await settle(page)
           await expect(wrap).toHaveCSS('background-color', 'rgba(13, 28, 64, 0.97)')
+          // the head stays, and the band reaches under its foot, which melts over its last 14
+          const hd = await page.getByTestId('painted-header').boundingBox()
+          expect(Math.round(hd!.y)).toBe(0)
+          expect((await wrap.boundingBox())!.y).toBeLessThanOrEqual(hd!.y + hd!.height - 14)
+          expect((await page.getByTestId('mp-switch').boundingBox())!.y).toBeGreaterThanOrEqual(hd!.y + hd!.height - 0.5)
           await shot(page, `list-${tag}-7-held`)
         })
 

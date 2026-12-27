@@ -205,6 +205,9 @@ for (const d of DEVICES)
         expect(Math.round(hd!.height)).toBe(d.safe + 118)
         expect(sw!.y).toBeGreaterThanOrEqual(hd!.y + hd!.height - 0.5)
         expect(sw!.y).toBeLessThan(hd!.y + hd!.height + 12)
+        // its band under the head's foot, which melts over its last 14: no row is seen between the two
+        const band = await page.locator('.mq-segwrap').boundingBox()
+        expect(band!.y).toBeLessThanOrEqual(hd!.y + hd!.height - 14)
         await shot(page, `mawaqif-${tag}-2-scrolled`)
         // the end: the last card wholly above where the floating bar stands (its height, 22 px over the edge and the
         // home indicator's area), whether it is shown or hidden by the scroll at that moment
