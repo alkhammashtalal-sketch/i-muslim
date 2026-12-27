@@ -44,7 +44,7 @@ describe('the queue: a question whose model never answers', () => {
     vi.restoreAllMocks()
   })
 
-  it('ends after ten turns, in minutes, as an error every version knows; its words are gone, and no more is paid for it', async () => {
+  it('is kept for twenty minutes and more, and ends inside the app’s half hour as an error every version knows; its words are gone, and no more is paid for it', async () => {
     const s = sql()
     let alarm: number | null = null
     let calls = 0
@@ -56,16 +56,20 @@ describe('the queue: a question whose model never answers', () => {
     const { id } = (await (await q.fetch(new Request('https://queue/enqueue', { method: 'POST', body: JSON.stringify({ body: { q: 'سؤال', lang: 'ar' }, isEval: false, base: null, retrieved: found }) }))).json()) as { id: string }
     const began = Date.now()
     const view = async () => (await (await q.fetch(new Request(`https://queue/job/${id}`))).json()) as JobView
-    for (let i = 0; i < 40 && (await view()).state !== 'done'; i++) {
+    // («ما يرفض أي سؤال، ما يتراجع»: a model away for twenty minutes has lost nobody's question)
+    let lost = Infinity
+    for (let i = 0; i < 80 && (await view()).state !== 'done'; i++) {
       vi.setSystemTime(Math.max(Date.now(), alarm ?? 0))
       alarm = null
       await q.alarm()
+      if ((await view()).state === 'done') lost = Date.now() - began
     }
     const v = await view()
     expect(v).toMatchObject({ state: 'done', status: 500 })
     expect(JSON.parse(v.result!)).toEqual({ type: 'error', code: 'server', message: '' })
     expect(calls).toBe(TRIES_MAX)
-    expect(Date.now() - began).toBeLessThan(6 * 60_000)
+    expect(lost).toBeGreaterThan(20 * 60_000)
+    expect(lost).toBeLessThan(28 * 60_000)
     expect(s.exec('SELECT input FROM jobs WHERE id = ?', id).toArray()[0].input).toBeNull()
     alarm = null
     vi.setSystemTime(Date.now() + 3_600_000)
