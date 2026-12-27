@@ -116,14 +116,14 @@ export function ramadanShownState(now: Date, timeZone: string, offset: number, s
   return { ...gov, phase: 'off', dayN: undefined }
 }
 
-/** The night, Maghrib to Fajr, of a day that may be Ramadan's first with nobody having said (eid-rule.ts mayBeFirst). Without a
- *  place there is no Maghrib to wait from: the whole of Sha'ban's twenty-ninth waits, as the line under the date does (home/occasions.ts
- *  cardHijri), or its evening would say «يومان» of a month that may begin with it; and from midnight the civil day, as the look goes there. */
+/** Sha'ban's twenty-ninth, its day and its night to Fajr, while nobody has said whether Ramadan begins tomorrow (eid-rule.ts
+ *  mayBeFirst): the whole day waits, as the line over the card does (home/occasions.ts cardHijri), and not from Maghrib alone, or the
+ *  card said «يومان» all that day of a month that may begin the next (review, 27 December). Without a place there is no Fajr to end
+ *  its night: the civil day alone, as the look goes there. */
 function eveOfDoubt(now: Date, today: Ymd, offset: number, times: DayTimes | null, eids: Eids): boolean {
   const t = times?.(today)
   if (!t || !Number.isFinite(t.fajr) || !Number.isFinite(t.maghrib)) return mayBeFirst(addDays(today, 1), offset, eids)
-  if (now.getTime() < t.fajr) return mayBeFirst(today, offset, eids)
-  return now.getTime() >= t.maghrib && mayBeFirst(addDays(today, 1), offset, eids)
+  return (now.getTime() < t.fajr && mayBeFirst(today, offset, eids)) || mayBeFirst(addDays(today, 1), offset, eids)
 }
 
 /** The home's card shows from 1 Sha'ban to the last day of Ramadan. */

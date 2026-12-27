@@ -6,14 +6,21 @@ import { totalOffset } from '../../daily/hijri'
 import { lastGlobalOffset, loadGlobalOffset, loadHijriOffset } from './store'
 
 export function useHijriOffset(): number {
-  const [user] = useState(loadHijriOffset)
+  // read again when it is set in the settings, which open over the home: the date under them moves at once
+  const [user, setUser] = useState(loadHijriOffset)
   // the last good read kept on the device first (occasions-148 review), never 0 while the server's answer is on its way
   const [global, setGlobal] = useState(lastGlobalOffset)
   useEffect(() => {
     let alive = true
-    loadGlobalOffset().then((n) => alive && setGlobal(n))
+    const again = () => {
+      setUser(loadHijriOffset())
+      loadGlobalOffset().then((n) => alive && setGlobal(n))
+    }
+    again()
+    window.addEventListener('muslim:hijri', again)
     return () => {
       alive = false
+      window.removeEventListener('muslim:hijri', again)
     }
   }, [])
   return totalOffset(user, global)

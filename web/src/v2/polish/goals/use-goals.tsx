@@ -2,6 +2,7 @@
 // «حبر»), read only with their lazy chunks in a build with VITE_POLISH_GOALS=on. Nothing here is drawn but the sheets, which
 // are the app's own and the same in both. The goals, the prayers' log and the day's state are stored as before
 // (daily/goals.ts, daily/prayed.ts, wird/stores.ts): the same keys, the same shapes, the same reminders.
+import { useToday } from '../../daily/use-today'
 import { Suspense, useEffect, useMemo, useState, type ReactNode } from 'react'
 import { Sheet } from '../../../components/Sheet'
 import { GOALS_EVENT, loadGoals, saveGoals, setDone, type Goal } from '../../../daily/goals'
@@ -18,7 +19,7 @@ import { deviceStorage } from '../../../storage/device'
 import { feel } from '../../daily/adhkar/focus/haptics'
 import { fill, num, plural } from '../../daily/format'
 import type { GoalReminderText } from '../../daily/goal-reminder-strings'
-import { ADHKAR_PRESET, GoalConflict, GoalReminderSheet, localDay, remindersHere, replan, TARGETS, type AdhkarPart } from '../../daily/Goals'
+import { ADHKAR_PRESET, GoalConflict, GoalReminderSheet, remindersHere, replan, TARGETS, type AdhkarPart } from '../../daily/Goals'
 import { IcBook, IcTarget } from '../../daily/icons'
 import { usePlace } from '../../daily/place'
 import { logDay, useMinute } from '../../daily/Prayed'
@@ -89,7 +90,7 @@ export function useHifzRows(): { href: string; open: () => void; icon: ReactNode
   const plan = planStore.use()
   const suras = useSuras()
   const { ward } = useReading()
-  const today = localDay()
+  const today = useToday()
   const n = (x: number) => num(x, lang)
   const memorised = useMemo(() => hifzCards(JUZ_KEYS, deviceStorage).length > 0, [])
   let planLine: string | null = null
@@ -143,7 +144,7 @@ export function useGoalsPage() {
   const [title, setTitle] = useState('')
   // thirty by default, as in daily/Goals.tsx; a goal already kept stays as it is
   const [target, setTarget] = useState(30)
-  const today = localDay()
+  const today = useToday()
   const update = (g: Goal[], plan = false) => {
     setGoals(g)
     saveGoals(g)

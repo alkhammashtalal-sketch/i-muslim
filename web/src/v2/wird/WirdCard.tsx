@@ -2,6 +2,7 @@
 // «يومك», home/yourday/model.ts): shown only when the reader has a memorisation plan; a reader without one sees no
 // change. Each part of the day's portion under the prayer it follows: the new portion, the review that is due, and
 // the khatma's portion when the reader shows it. No counter and no streak: what is not done today waits.
+import { useToday } from '../daily/use-today'
 import { useMemo } from 'react'
 import { useI18n } from '../../i18n'
 import { mushafPagePath, navigate } from '../../quran/route'
@@ -16,7 +17,7 @@ import { portions } from '../reading/meta'
 import { useReading } from '../reading/store'
 import { isolate, useSuras } from '../reading/useSuraNames'
 import { FIVE, type Five } from '../../daily/prayed'
-import { isPaused, localDay, todayPortion, type Part, type Pos } from './model'
+import { isPaused, todayPortion, type Part, type Pos } from './model'
 import { planStore } from './stores'
 import { WIRD } from './strings'
 import { countSepOf } from '../../i18n/digits'
@@ -32,7 +33,7 @@ export function WirdCard() {
   const plan = planStore.use()
   const { ward } = useReading()
   const suras = useSuras()
-  const today = localDay()
+  const today = useToday()
   const due = useMemo(() => (plan ? duePages() : []), [plan])
   if (!plan) return null
   const n = (x: number) => num(x, lang)

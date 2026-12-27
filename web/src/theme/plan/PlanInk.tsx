@@ -11,6 +11,7 @@
 //     filled button (paused: «استأنف الخطة»).
 //   - The filled button of each stands at the screen's foot, near the thumb, whatever the page's length (the council's third
 //     round, 14: it was 1,239 points down); the illumination's divider under the title.
+import { useToday } from '../../v2/daily/use-today'
 import { useId, useMemo, useState, type ReactNode } from 'react'
 import { Sheet } from '../../components/Sheet'
 import { FIVE, type Five } from '../../daily/prayed'
@@ -35,7 +36,7 @@ import { isolate } from '../../v2/reading/useSuraNames'
 import { makePlan, rangeOf } from '../../v2/wird/days'
 import { HadithQuote } from '../../v2/wird/HadithQuote'
 import { TAAHADU } from '../../v2/wird/hadiths'
-import { DEFAULT_AFTER, finishDay, isPaused, LINE_CHOICES, localDay, markToday, resumePlan, todayPortion, type Lines, type Part, type Plan, type What } from '../../v2/wird/model'
+import { DEFAULT_AFTER, finishDay, isPaused, LINE_CHOICES, markToday, resumePlan, todayPortion, type Lines, type Part, type Plan, type What } from '../../v2/wird/model'
 import { PENDING } from '../../v2/wird/pending'
 import { planStore } from '../../v2/wird/stores'
 import { WIRD } from '../../v2/wird/strings'
@@ -145,7 +146,7 @@ function Setup() {
   const [withKhatma, setWithKhatma] = useState(false)
   const [picking, setPicking] = useState(false)
   const what: What = kind === 'sura' ? { kind, n: sn } : { kind, n: jn }
-  const today = localDay()
+  const today = useToday()
   const draft = useMemo(() => makePlan(what, lines, after, withKhatma, today), [kind, sn, jn, lines, after, withKhatma, today]) // eslint-disable-line react-hooks/exhaustive-deps
   const { from, to } = rangeOf(what)
   const days = daysLeft(draft)
@@ -318,7 +319,7 @@ function Today({ plan }: { plan: Plan }) {
   const G = GOALS_PREMIUM_TEXT[lang]
   const R = READING[lang]
   const { n, range, suras } = useNames()
-  const today = localDay()
+  const today = useToday()
   const [pause, setPause] = useState(false)
   const [asking, setAsking] = useState(false)
   const [editing, setEditing] = useState(false)

@@ -1,6 +1,7 @@
 // «جلسة خمس دقائق» (board B8; add-on 0072-add154 §٣): three steps from the reader's own portion (review a page that is
 // due, hold today's new lines, listen to them twice), the time approximate and never counted down. Above them, the one
 // hadith of this screen: «أدومها وإن قل» as HadeethEnc 66227 has it, up to these words.
+import { useToday } from '../daily/use-today'
 import { lazy, useMemo, type ReactNode } from 'react'
 import { useI18n } from '../../i18n'
 import { mushafPagePath, navigate, quranPath } from '../../quran/route'
@@ -13,7 +14,7 @@ import { IcChevron } from '../daily/icons'
 import { pageOf } from '../reading/meta'
 import { HadithQuote } from './HadithQuote'
 import { ADWAMUHA } from './hadiths'
-import { localDay, next, todayPortion, type Plan } from './model'
+import { next, todayPortion, type Plan } from './model'
 import { planStore } from './stores'
 import { WIRD_PLAN } from './strings-plan'
 import { WIRD } from './strings'
@@ -38,7 +39,7 @@ export function FiveMinutes() {
   const P = WIRD_PLAN[lang]
   const W = WIRD[lang]
   const plan = planStore.use()
-  const today = localDay()
+  const today = useToday()
   const due = useMemo(() => duePages(), [])
   const held = heldPortion(plan, today)
   const reviewPage = due[0] ?? (held ? pageOf(...held.from) : null)
