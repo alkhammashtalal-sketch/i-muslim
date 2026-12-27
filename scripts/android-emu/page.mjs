@@ -521,6 +521,10 @@ const HERO = `(() => { const e = document.querySelector('[data-testid=mihrab-her
 const TURNED = `JSON.stringify((() => { const out = [], w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let n, seen = 0; const r = document.createRange(); while ((n = w.nextNode()) && seen < 600) { const t = n.data, m = /[0-9A-Za-z\u0660-\u0669\u06f0-\u06f9]{2,}/.exec(t); if (!m || !n.parentElement || !n.parentElement.getClientRects().length) continue; seen++; const at = (i) => (r.setStart(n, i), r.setEnd(n, i + 1), r.getBoundingClientRect()); const a = at(m.index), b = at(m.index + 1); if (a.width && b.width && Math.abs(a.top - b.top) < 3 && b.left < a.left - 0.5) out.push(t.trim().slice(0, 40)) } return out.slice(0, 4) })())`
 /** The reader's bar at its foot, where the page has one: in the screen (it stood under it on Android 10: its place a max() with an env()). */
 const BAR = `(() => { const e = document.querySelector('.rdr-foot'); if (!e || getComputedStyle(e).display === 'none') return ''; const b = e.getBoundingClientRect(); return b.height > 0 && b.bottom <= innerHeight + 7 && b.top < innerHeight - 20 ? '' : 'from ' + Math.round(b.top) + ' to ' + Math.round(b.bottom) + ' of ' + innerHeight })()`
+/** What stands out of its frame (a bordered or a rounded box of its own ground, that nothing scrolls or cuts), and what has lost the gap its
+ *  row gives it (framed.js, in words Chrome 74 reads). On Android 10 the sura's name stood 36 points out of the frame of its ayah, and
+ *  «صحيح» lay against «متفق عليه» (27 December): the walk of that morning passed both, and the pictures showed them. */
+const FRAMED = `JSON.stringify(${fs.readFileSync(new URL('framed.js', import.meta.url), 'utf8').trim()})`
 /** The page's own scroller moved by that much: the tallest there is. */
 const DOWN = (y) => `(() => { const s = [document.scrollingElement, ...document.querySelectorAll('*')].filter((e) => e && e.scrollHeight > e.clientHeight + 40 && (e === document.scrollingElement || /auto|scroll/.test(getComputedStyle(e).overflowY))).sort((a, b) => b.clientHeight * b.clientWidth - a.clientHeight * a.clientWidth || b.scrollHeight - a.scrollHeight)[0]; if (!s) return 0; const was = s.scrollTop; s.scrollTop = was + ${y}; return s.scrollTop - was })()`
 const picture = async (name) => {
@@ -566,7 +570,8 @@ async function walk(lang) {
       const hero = key === 'home' ? await js(HERO) : null
       const turned = JSON.parse(await js(TURNED))
       const bar = await js(BAR)
-      all.pages[key] = { ...s, flat, hero, turned, bar, thrown: [...thrown] }
+      const framed = JSON.parse(await js(FRAMED))
+      all.pages[key] = { ...s, flat, hero, turned, bar, framed, thrown: [...thrown] }
       await picture(`walk-${lang}-${key}`)
       if ((await js(DOWN(800))) > 60) (await sleep(700), await picture(`walk-${lang}-${key}-down`))
       if (['home', 'quran', 'times', 'ask'].includes(key)) shot(`walk-${lang}-${key}-phone`)
@@ -576,7 +581,7 @@ async function walk(lang) {
       // the same boxes as the page before it: that page still stands there, whatever the address says
       const same = JSON.stringify(s.boxes) === before
       before = JSON.stringify(s.boxes)
-      why = same && last !== '=' ? 'the page before it still stands there' : hero !== null && hero < 300 ? `the home’s top is ${hero} high` : turned.length ? `digits in the wrong order: ${turned.join(' | ')}` : bar ? `the reader’s bar is not in the screen: ${bar}` : flat.length ? `nothing of the height of ${flat.join(', ')}` : s.letters < 20 ? `nothing to read on it (${s.letters} letters)` : ![to, ...also].includes(s.at) ? `it is at ${s.at}` : thrown.length ? `threw ${thrown.length}: ${thrown[0]}` : past.length ? `past the phone's side: ${past.slice(0, 3).join(', ')}` : ''
+      why = same && last !== '=' ? 'the page before it still stands there' : hero !== null && hero < 300 ? `the home’s top is ${hero} high` : turned.length ? `digits in the wrong order: ${turned.join(' | ')}` : framed.length ? `out of its place: ${framed.join(' | ')}` : bar ? `the reader’s bar is not in the screen: ${bar}` : flat.length ? `nothing of the height of ${flat.join(', ')}` : s.letters < 20 ? `nothing to read on it (${s.letters} letters)` : ![to, ...also].includes(s.at) ? `it is at ${s.at}` : thrown.length ? `threw ${thrown.length}: ${thrown[0]}` : past.length ? `past the phone's side: ${past.slice(0, 3).join(', ')}` : ''
       if (touch) (await back(), await sleep(1800))
     } catch (e) {
       why = `stopped, ${e.message.split('\n')[0]}`
