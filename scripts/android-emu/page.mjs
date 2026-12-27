@@ -275,6 +275,19 @@ async function journey() {
     await until('the page closed', `!${J}`, 60_000)
     await sleep(3000)
     shot('update-after')
+    // on web views 124 and 133 the paper under the belt showed the top of the home a second time (27 December): does it pass by
+    // itself, does it pass when the page is moved, and does the page's own picture hold it
+    await sleep(8000)
+    shot('update-after-8s')
+    const own = await cdp('Page.captureScreenshot', { format: 'png' }).catch((e) => say(`   no picture of the page's own (${e.message})`))
+    if (own?.data) fs.writeFileSync(path.join(OUT, 'update-after-own.png'), Buffer.from(own.data, 'base64'))
+    for (const [from, to] of [[600, 250], [250, 620]]) {
+      await cdp('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x: 200, y: from }] })
+      for (let i = 1; i <= 8; i++) (await cdp('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [{ x: 200, y: from + ((to - from) * i) / 8 }] }), await sleep(40))
+      await cdp('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] })
+      await sleep(2500)
+    }
+    shot('update-after-moved')
     is((await js(HERO)) >= 300, 'the home behind it is whole, its top too', `${await js(HERO)} high`)
     is((await js(TURNED)) === '[]', 'every number’s digits in their order', await js(TURNED))
     const done = (await kept('muslim.journey.v1'))?.done
