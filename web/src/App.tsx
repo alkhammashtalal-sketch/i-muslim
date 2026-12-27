@@ -29,6 +29,7 @@ import { goBack, openToday } from './v2/daily/Screen'
 import { Welcome } from './v2/welcome/Welcome'
 import type { OfflineFound } from './offline-search/client'
 import offlineSearch from './config/offline-search.json'
+import { useOfflineLineOwned } from './offline-line/own'
 import { launchWelcome, markWelcomeSeen, WELCOME_EVENT } from './v2/welcome/seen'
 import { followsEnd, keepScrolls, keepSheet, pageReady, restoreScrolls, resumeAfterEnd, sayDrawn } from './native/page-resume'
 import { journeyWanted } from './native/defaults-boot'
@@ -359,6 +360,7 @@ export default function App() {
   const [reportQuotes, setReportQuotes] = useState<Quote[]>([])
   const [howFound, setHowFound] = useState<AnswerResponse | null>(null)
   const online = useOnline()
+  const ownLine = useOfflineLineOwned()
   const view = useHashView()
   const route = useRoute()
   const inLibrary = view === 'chat' && (route.view === 'quran' || route.view === 'books')
@@ -785,8 +787,9 @@ export default function App() {
           </header>
           )}
 
-          {/* (in a sura being read it is the reading's own, under its bar: ReaderParts.tsx) */}
-          {!online && !premiumAsk && !inReading && (
+          {/* (in a sura being read it is the reading's own, under its bar: ReaderParts.tsx; a page with its own head to the screen's
+              top says it under that head: offline-line/own.ts) */}
+          {!online && !premiumAsk && !inReading && !ownLine && (
             <div className="banner banner-offline" role="status">
               {t.offline}
             </div>

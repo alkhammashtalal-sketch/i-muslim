@@ -16,6 +16,7 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, type HTMLAttributes, type ReactNode, type RefObject } from 'react'
 import { IconChevronBack } from '../../components/Icons'
 import { useI18n } from '../../i18n'
+import { OfflineLine } from '../../offline-line/OfflineLine'
 import { feel } from '../../v2/daily/adhkar/focus/haptics'
 import { goBack } from '../../v2/daily/Screen'
 import { TODAY } from '../../v2/daily/strings-today'
@@ -38,6 +39,8 @@ type Props = {
   /** Where «back» goes; none: where the reader came from inside the app, else the home (Screen.tsx goBack). */
   onBack?: () => void
   className?: string
+  /** Whether there is a connection, where the page is told (`p.online`); none: asked of the phone (the line under the head). */
+  online?: boolean
   /** More frames centred by their ink: the screen's own constant, the same object at every render. */
   frames?: Record<string, InkAxes>
   foot?: ReactNode
@@ -53,7 +56,7 @@ type Props = {
   children: ReactNode
 }
 
-export function InkPage({ title, titleLang, testId, end, lead, onBack = goBack, className, frames, foot, pinned, pageRef, stageRef, stage, inMain = false, children }: Props) {
+export function InkPage({ title, titleLang, testId, end, lead, onBack = goBack, className, frames, online, foot, pinned, pageRef, stageRef, stage, inMain = false, children }: Props) {
   const { lang } = useI18n()
   const variant = useInkVariant()
   const page = useRef<HTMLDivElement>(null)
@@ -114,6 +117,7 @@ export function InkPage({ title, titleLang, testId, end, lead, onBack = goBack, 
       root.removeAttribute('data-ik-foot')
     }
   }, [footed])
+  const off = <OfflineLine className="ik-off" testId="ik-off" online={online} />
   return (
     <div ref={setPage} className={`ik-page${className ? ` ${className}` : ''}`} data-light={variant} data-testid={testId} onClick={(e) => e.target instanceof Element && e.target.closest(TAP) && feel('tap')}>
       <header className="ik-head" data-testid="ik-head">
@@ -130,9 +134,13 @@ export function InkPage({ title, titleLang, testId, end, lead, onBack = goBack, 
       <div className="ik-body">
         <div {...stage} ref={setScroller} className="dt-screen ik-scroll" data-pinned={pinned ? '' : undefined} data-foot={foot ? '' : undefined}>
           {inMain ? (
-            <div className="ik-main">{children}</div>
+            <div className="ik-main">
+              {off}
+              {children}
+            </div>
           ) : (
             <main id="main" className="ik-main">
+              {off}
               {children}
             </main>
           )}

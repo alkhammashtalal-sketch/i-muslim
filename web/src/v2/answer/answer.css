@@ -994,14 +994,13 @@ dialog.v2-sheet::backdrop {
 }
 .composer:not(.is-home) textarea {
   border: 0;
+  /* the ring is the form's, below; said here and not for :focus-visible alone, which Android 10's web view does not know: it drew its own */
+  outline: none;
   box-shadow: none;
   background: transparent;
   min-height: 44px;
   padding: 10px 14px;
   font-size: 1rem;
-}
-.composer:not(.is-home) textarea:focus-visible {
-  outline: none;
 }
 .composer:not(.is-home) form:focus-within {
   outline: 2px solid var(--focus);

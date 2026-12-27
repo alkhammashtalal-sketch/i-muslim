@@ -92,12 +92,18 @@ test('«reduce motion»: the scene stays a still picture, the film opens as befo
   await ctx.close()
 })
 
-test('its words and play marks sit on the middle of their frames, and the picture is whole', async ({ page }) => {
-  for (const url of ['/?lang=ar', '/en/', '/bn/', '/ja/']) {
+for (const url of ['/?lang=ar', '/en/', '/bn/', '/ja/'])
+  test(`its words and play marks sit on the middle of their frames, and the picture is whole: ${url}`, async ({ page }) => {
     await toFilm(page, url)
     await page.evaluate(() => document.fonts.ready)
     await page.evaluate(() => document.querySelector('#filmOpen')!.scrollIntoView({ block: 'center', behavior: 'instant' }))
     await page.waitForTimeout(700)
+    // the scene held still: it plays behind the button's glass, and what moved between the two pictures of a frame was taken for its ink
+    await page.evaluate(() => {
+      const v = document.querySelector<HTMLVideoElement>('#filmScene')!
+      Object.defineProperty(v, 'play', { value: () => Promise.resolve() })
+      v.pause()
+    })
     const mine = (await inkOf(page, ['.cin-go i', '.cin-go'])).filter((r) => /cin-go|tofilm/.test(r.what))
     expect(mine.length, url).toBeGreaterThan(1)
     for (const r of mine) {
@@ -107,5 +113,4 @@ test('its words and play marks sit on the middle of their frames, and the pictur
     const box = (await page.locator('.cin-pic').boundingBox())!
     expect(box.width / box.height, url).toBeCloseTo(16 / 9, 1)
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth), `${url}: no side scroll`).toBe(true)
-  }
-})
+  })

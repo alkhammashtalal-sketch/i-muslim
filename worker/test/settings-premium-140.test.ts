@@ -182,8 +182,11 @@ describe('off: the settings as they were (ramadan-148)', () => {
       .replace('{!inReading && !inToday && !inLang', '{!inToday && !inLang')
       .replace(/ {10}\{inReading && <div id="reading-(?:top|foot)"[^\n]*\n/g, '')
       .replace("className={`scroll reader${inReading ? ' is-reading' : ''}`}", 'className="scroll reader"')
-      .replace(/ {10}\{\/\* \(in a sura being read it is the reading's own, under its bar[^\n]*\n/, '')
-      .replace('{!online && !premiumAsk && !inReading && (', '{!online && !premiumAsk && (')
+      .replace(/ {10}\{\/\* \(in a sura being read it is the reading's own, under its bar[\s\S]*?\*\/\}\n/, '')
+      // (and of every page with its own head to the phone's top edge, which says it under that head: offline-line/own.ts, 27 December 2026)
+      .replace("import { useOfflineLineOwned } from './offline-line/own'\n", '')
+      .replace('  const ownLine = useOfflineLineOwned()\n', '')
+      .replace('{!online && !premiumAsk && !inReading && !ownLine && (', '{!online && !premiumAsk && (')
       // the name Android's back button finds «سؤال جديد» by (play-back-1210, native/android/back.ts)
       .replace('aria-label={t.newChat} data-testid="new-chat">', 'aria-label={t.newChat}>')
       // and the answer it clears in either design of «اسأل» (24 Dec): the shell's mark, and the event App.tsx hears
@@ -333,9 +336,10 @@ describe('on: every row of SettingsSheet is in the premium page', () => {
     expect(near).toBe(execFileSync('git', ['show', `${BASE}:web/src/v2/answer/Clarify.tsx`], { cwd: ROOT, encoding: 'utf8' }))
     // answer.css differs by the row of the sources' buttons: 8 points between two of them (CLAUDE.md §8), taken from their sides, and
     // each 44 wide at the least (25 December 2026); and by the answer's last part, «إن أردت تفصيلًا أكثر», a line over it and no longer a
-    // card in the answer's card (26 December 2026)
+    // card in the answer's card (26 December 2026); and by the question's box, whose field has no ring of its own in any web view, the
+    // box's being the one (Android 10 drew its own orange one inside it, 27 December 2026)
     const row = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/v2/answer/answer.css'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[+-](?![+-])\s*(?!\/\*)\S/.test(l))
-    expect(row).toEqual(['-  gap: 6px;', '+  gap: 8px;', '-  padding: 0 12px;', '+  padding: 0 11px;', '+  min-width: 44px;', '+  justify-content: center;', '+  padding: 8px 0 0;', '+  border-width: 1px 0 0;', '+  border-radius: 0;'])
+    expect(row).toEqual(['-  gap: 6px;', '+  gap: 8px;', '-  padding: 0 12px;', '+  padding: 0 11px;', '+  min-width: 44px;', '+  justify-content: center;', '+  padding: 8px 0 0;', '+  border-width: 1px 0 0;', '+  border-radius: 0;', '+  outline: none;', '-.composer:not(.is-home) textarea:focus-visible {', '-  outline: none;', '-}'])
     // DraftMtNote.tsx differs by the size of its words alone: 13 px in the language picker too (24 December 2026)
     const draft = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/anylang/DraftMtNote.tsx'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[+-](?![+-])/.test(l) && !/^[+-]\s*\/\//.test(l))
     expect(draft.map((l) => l.replace(/ = .*$/, '').replace(/\s+/g, ' '))).toEqual(['- const style', '+ const style'])

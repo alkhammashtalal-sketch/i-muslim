@@ -77,7 +77,6 @@ const AK_FRAMES: Record<string, InkAxes> = {
   '.ak .send': 'both',
   '.ak-ql': 'y',
   '.ak-who': 'y',
-  '.ak-offbar': 'both',
 }
 /** What the night's stars keep clear of entire (TimeLayers.tsx PageStars `whole`). */
 const AK_WHOLE = '.pe-frame, .ak-qb, .ak-sg, .ak-rcs, .ak .card, .ak-auto, .ak-svd, .ak-lod, .ak-offbar, .ak .composer, .ak-hero, .ak-who, .pe-h, .ak-priv, .disclaimer'
@@ -591,7 +590,7 @@ export default function AskPremium({ turns, renderRes, online, busy, onAsk, onOp
       <main id="main" className="pe-main ak-main">
         {light === 'night' && <TimeLayer part="stars" whole={AK_WHOLE} />}
         {!online && (
-          <p className="ak-offbar" role="status" data-testid="ak-offbar">
+          <p className="pe-offbar ak-offbar" role="status" data-testid="ak-offbar">
             <IcCloudOff />
             <span>{t.offline}</span>
           </p>
