@@ -84,6 +84,7 @@ for (const lang of ['ar', 'en'])
     await page.setViewportSize({ width: 390, height: 2400 })
     const out: string[] = []
     const seen: string[] = []
+    const having: string[] = []
     for (const path of PAGES) {
       await open(page, path, lang)
       await page.addStyleTag({ content: LETTERS })
@@ -96,6 +97,17 @@ for (const lang of ['ar', 'en'])
       if (!a.equals(b)) out.push(`${path}: not at rest`)
       const face = () => page.evaluate(() => [document.documentElement, document.querySelector('.mh-page')].map((e, i) => (e ? getComputedStyle(e).getPropertyValue(i ? '--mh-amiri' : '--font-text').trim() : '')))
       const [text, home] = await face()
+      // the page has words in that face, in the picture and with nothing over them
+      const has = await page.evaluate((faces) => {
+        const plain = (f: string) => f.replace(/["'\s]/g, '')
+        const of = faces.filter(Boolean).map(plain)
+        return [...document.querySelectorAll<HTMLElement>('body *')].some((e) => {
+          if (![...e.childNodes].some((n) => n.nodeType === 3 && n.textContent!.trim()) || !of.includes(plain(getComputedStyle(e).fontFamily))) return false
+          const q = e.getBoundingClientRect(), x = q.x + q.width / 2, y = q.y + q.height / 2
+          return q.width > 2 && x > 0 && y > 0 && x < innerWidth && y < innerHeight && e.contains(document.elementFromPoint(x, y))
+        })
+      }, [text, home])
+      if (has) having.push(path)
       const now = await drawn(page, `:root { --font-text: ${text} !important }${home ? `\n.mh-page { --mh-amiri: ${home} !important }` : ''}`)
       const old = await drawn(page, WAS)
       if (!(await drawn(page, `:root { --font-text: monospace !important }\n.mh-page { --mh-amiri: monospace !important }`)).equals(now)) seen.push(path)
@@ -105,8 +117,9 @@ for (const lang of ['ar', 'en'])
       }
     }
     expect(out).toEqual([])
-    // pages with a title in that face: another face is seen in them
-    expect(seen.length, `another face is seen in ${seen.join(' ')}`).toBeGreaterThanOrEqual(10)
+    // every page with words in that face: another face is seen in it (eight of them, run 52072484103)
+    expect(having.filter((q) => !seen.includes(q)), `with words in it: ${having.join(' ')}; another face is seen in ${seen.join(' ')}`).toEqual([])
+    expect(seen.length, `another face is seen in ${seen.join(' ')}`).toBeGreaterThanOrEqual(8)
   })
 
 test('a Russian, an Uzbek and a Turkish title in no Times', async ({ page }) => {
