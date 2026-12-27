@@ -9,6 +9,7 @@ import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
 import android.media.AudioAttributes;
+import android.media.RingtoneManager;
 import android.net.Uri;
 import android.os.Build;
 import java.util.ArrayList;
@@ -311,9 +312,16 @@ public final class SuhoorStore {
         if (p != null) am.cancel(p);
     }
 
-    /** The calm tone the app carries, or null for the phone's alarm sound. */
+    /** The calm tone where the person chose it, or null for the phone's alarm sound; and the calm tone too where the phone
+     *  has no alarm sound («None» in its settings): the suhoor is never silent. */
     static Uri sound(Context ctx) {
-        if (!"gentle".equals(saved(ctx).optString("sound"))) return null;
+        Uri phone = RingtoneManager.getActualDefaultRingtoneUri(ctx, RingtoneManager.TYPE_ALARM);
+        boolean none = phone == null || phone.toString().isEmpty();
+        return none || "gentle".equals(saved(ctx).optString("sound")) ? calm(ctx) : null;
+    }
+
+    /** The calm tone the app carries. */
+    static Uri calm(Context ctx) {
         int res = ctx.getResources().getIdentifier("muslim_calm", "raw", ctx.getPackageName());
         return res == 0 ? null : Uri.parse("android.resource://" + ctx.getPackageName() + "/" + res);
     }

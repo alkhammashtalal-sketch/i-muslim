@@ -184,6 +184,20 @@ describe('the Android guards', () => {
     expect(code(`${PKG}/suhoor/SuhoorStore.java`)).toContain('"muslim_calm"')
     for (const f of ['SuhoorService.java', 'SuhoorStore.java', 'SuhoorReceiver.java', 'SuhoorNote.java']) expect(code(`${PKG}/suhoor/${f}`)).not.toMatch(/adhan/i)
   })
+  it('the phone’s alarm sound «None», or a file that is gone: the calm tone the app carries, never a silent suhoor, by both ways of ringing (the review of 27 Dec, finding 5)', () => {
+    const st = code(`${PKG}/suhoor/SuhoorStore.java`)
+    const sound = st.slice(st.indexOf('static Uri sound(Context ctx)'), st.indexOf('static AudioAttributes alarmAudio()'))
+    // RingtoneManager.getDefaultUri never answers null for the alarm (it names the setting): what is set there is asked
+    expect(sound).toMatch(/Uri phone = RingtoneManager\.getActualDefaultRingtoneUri\(ctx, RingtoneManager\.TYPE_ALARM\);\s*boolean none = phone == null \|\| phone\.toString\(\)\.isEmpty\(\);/)
+    expect(sound).toContain('return none || "gentle".equals(saved(ctx).optString("sound")) ? calm(ctx) : null;')
+    expect(sound).toContain('getIdentifier("muslim_calm", "raw", ctx.getPackageName())')
+    // the notification's channel is made with the same answer, a channel of its own for each of the two sounds
+    expect(code(`${PKG}/suhoor/SuhoorNote.java`)).toContain('Uri gentle = SuhoorStore.sound(ctx);')
+    const s = code(`${PKG}/suhoor/SuhoorService.java`)
+    expect(s).toContain('if (!play(uri == null ? RingtoneManager.getDefaultUri(RingtoneManager.TYPE_ALARM) : uri)) play(SuhoorStore.calm(this));')
+    expect(s).toMatch(/player\.start\(\);\s*return true;\s*\} catch \(Exception e\) \{\s*release\(\);\s*return false;/)
+    expect(fs.existsSync(path.join(ROOT, 'web/android/app/src/main/res/raw/muslim_calm.wav'))).toBe(true)
+  })
   it('the manifest and the plugin', () => {
     const m = read('web/android/app/src/main/AndroidManifest.xml')
     expect(m).toContain('android:name=".suhoor.SuhoorService"')

@@ -96,11 +96,16 @@ public class SuhoorService extends Service {
         return START_NOT_STICKY;
     }
 
+    /** The chosen sound; and the calm tone the app carries where that one cannot play (the phone's alarm sound a file that
+     *  is gone), never silence. */
     private void play() {
-        release();
         Uri uri = SuhoorStore.sound(this);
-        if (uri == null) uri = RingtoneManager.getDefaultUri(RingtoneManager.TYPE_ALARM);
-        if (uri == null) uri = RingtoneManager.getDefaultUri(RingtoneManager.TYPE_NOTIFICATION);
+        if (!play(uri == null ? RingtoneManager.getDefaultUri(RingtoneManager.TYPE_ALARM) : uri)) play(SuhoorStore.calm(this));
+    }
+
+    private boolean play(Uri uri) {
+        release();
+        if (uri == null) return false;
         try {
             player = new MediaPlayer();
             player.setAudioAttributes(SuhoorStore.alarmAudio());
@@ -108,8 +113,10 @@ public class SuhoorService extends Service {
             player.setLooping(true);
             player.prepare();
             player.start();
+            return true;
         } catch (Exception e) {
             release();
+            return false;
         }
     }
 
