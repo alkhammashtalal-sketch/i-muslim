@@ -587,7 +587,7 @@ test('4. 44 to the finger; the title in the middle; the end above the bar; the f
       for (const b of await page.evaluate(() =>
         [...document.querySelectorAll<HTMLElement>('.ik-page .ik-framed')]
           .filter((e) => e.checkVisibility() && /flex$/.test(getComputedStyle(e).display))
-          .map((e) => [...e.childNodes].filter((k) => (k.nodeType === 3 ? !!k.textContent?.trim() : k instanceof HTMLSpanElement && !k.classList.contains('ik-framed-art') && !/^(absolute|fixed)$/.test(getComputedStyle(k).position))))
+          .map((e) => [...e.childNodes].filter((k) => (k.nodeType === 3 ? !!k.textContent?.trim() : k instanceof HTMLSpanElement && !(k.classList.contains('ik-framed-art') && !k.textContent?.trim()) && !/^(absolute|fixed)$/.test(getComputedStyle(k).position))))
           .filter((k) => k.length > 1)
           .map((k) => `a framed text in ${k.length} pieces: ${k.map((x) => x.textContent?.trim().slice(0, 14)).join(' | ')}`),
       ))
@@ -1938,34 +1938,50 @@ test('42. from the touch of a button to the next one’s 8 and more, where they 
   expect(bad).toEqual([])
 })
 
-test('43. a tile of «الأذكار» parts a word only between two syllables, in every language with spaces and an alphabet (the Android walk of 27 December 2026)', async ({ page, browserName }) => {
-  test.skip(browserName === 'webkit', 'WebKit parts a long word by its language’s rules (adhkar-ink.css)')
+test('43. a tile of «الأذكار» parts a word only between two syllables, and only one wider than its column, in every language with spaces and an alphabet (the Android walk of 27 December 2026)', async ({ page, browserName }) => {
   const x = SCREENS.find((s) => s.key === 'adhkar')!
   const bad: string[] = []
   let parted = 0
-  for (const lang of ['en', 'fr', 'de', 'it', 'pt', 'ms', 'tl', 'sw', 'so', 'az', 'ru', 'uz', 'ku', 'ar', 'fa', 'tr', 'id', 'es'])
-    for (const w of [360, 390, 412]) {
+  // (WebKit parts the words of the first six by its own rules, with no mark of the place in the text)
+  const own = ['en', 'fr', 'de', 'it', 'pt', 'ru']
+  for (const lang of [...(browserName === 'webkit' ? [] : own), 'ms', 'tl', 'sw', 'so', 'az', 'uz', 'ku', 'ar', 'fa', 'ur', 'ps', 'tr', 'id', 'es'])
+    for (const w of [360, 375, 390, 412, 430]) {
       await open(page, x, { style: 'ink', lang, w })
       const r = await page.evaluate(() => {
         const out: string[] = []
         const range = document.createRange()
         let n = 0
         for (const t of document.querySelectorAll<HTMLElement>('.ai-grid .ai-tile-t')) {
-          const node = t.firstChild as Text
-          const top = (i: number) => (range.setStart(node, i), range.setEnd(node, i + 1), range.getBoundingClientRect().top)
-          for (const m of node.data.matchAll(/[^\s/]{2,}/g))
-            for (let i = m.index + 1; i < m.index + m[0].length; i++) {
-              if (/[\u00ad\u200b]/.test(node.data[i]) || top(i) < top(m.index) + 4) continue
-              if (/[\u00ad\u200b-]/.test(node.data[i - 1])) n++
-              else out.push(`«${node.data.slice(m.index, i)} | ${node.data.slice(i, m.index + m[0].length)}»`)
-              break
+          const column = t.parentElement!.clientWidth
+          const walk = document.createTreeWalker(t, NodeFilter.SHOW_TEXT)
+          for (let node = walk.nextNode() as Text | null; node; node = walk.nextNode() as Text | null) {
+            const box = (i: number) => (range.setStart(node!, i), range.setEnd(node!, i + 1), range.getBoundingClientRect())
+            for (const m of node.data.matchAll(/[^\s/]{2,}/g)) {
+              const word = m[0].replace(/\u00ad/g, '')
+              let wide = 0
+              let line = box(m.index).top
+              for (let i = m.index; i < m.index + m[0].length; i++) {
+                if (node.data[i] === '\u00ad') continue
+                const b = box(i)
+                wide += b.width
+                if (b.top < line + 4) continue
+                line = b.top
+                if (/[\u00ad-]/.test(node.data[i - 1])) n++
+                else out.push(`«${node.data.slice(m.index, i)} | ${node.data.slice(i, m.index + m[0].length)}»`)
+              }
+              if (line > box(m.index).top + 4 && !word.includes('-') && wide < column - 1) out.push(`«${word}» parted, ${wide.toFixed(1)} in ${column}`)
             }
+          }
         }
         return { out, n }
       })
       parted += r.n
       bad.push(...r.out.map((l) => `${lang} ${w}: ${l}`))
     }
+  if (process.env.INK_SCREENS_OUT) {
+    fs.mkdirSync(process.env.INK_SCREENS_OUT, { recursive: true })
+    fs.writeFileSync(path.join(process.env.INK_SCREENS_OUT, 'tiles.txt'), `${parted} parted\n${bad.join('\n')}\n`)
+  }
   expect(bad).toEqual([])
   expect(parted, 'some were parted, at their place').toBeGreaterThan(0)
 })
