@@ -25,6 +25,8 @@
 #           qibla's line near the Kaaba
 #   closed  «يعمل والتطبيق مغلق», the row of the adhan's check and the card of the times page: the phone's own word, a device of Honor,
 #           and the app restricted by Android
+#   icon    the launcher's icon in Ramadan and back, on the phone's own home screen: the icon, the alarms, a widget, a pinned dhikr and an
+#           alert from before the change; on a new install, and on an app updated from one whose entry was MainActivity
 #   numbers every ayah's number from 1 to 286 as this web view draws it, in every look, read against this machine's own drawing
 #   tile    the home, whose pieces web views 124 to 134 show in the wrong place: as it is, and without one kind of thing at a time
 #   field   the question's field on the home, pressed eight times: over the keyboard or under it, and all that moves, frame by frame
@@ -67,6 +69,18 @@ build() {
   mkdir -p "$OUT/apk"
   if [ "${CHECK:-}" = place ]; then # the app a phone is updated from: this one, with the precise location in its manifest as 1.3.4 had it
     sed -i 's/\(ACCESS_FINE_LOCATION"\) tools:node="remove"/\1/' "$APP/web/android/app/src/main/AndroidManifest.xml"
+    bash "$APP/web/scripts/android-build.sh" debug > "$OUT/gradle-old.log" 2>&1 && cp "$APP/web/android/app/build/outputs/apk/debug/app-debug.apk" "$OUT/apk/app-old.apk"
+    git -C "$APP" checkout -- web/android/app/src/main/AndroidManifest.xml
+  fi
+  if [ "${CHECK:-}" = icon ]; then # the same app with its entry as every version to 1.3.4 had it: MainActivity itself, no aliases
+    python3 -I - "$APP/web/android/app/src/main/AndroidManifest.xml" <<'P'
+import re,sys
+p=sys.argv[1]; s=open(p,encoding='utf-8').read()
+s,n=re.subn(r'\s*<activity-alias\b.*?</activity-alias>','',s,flags=re.S)
+s,m=re.subn(r'category\.INFO"','category.LAUNCHER"',s,count=1)
+assert n==3 and m==1,(n,m)
+open(p,'w',encoding='utf-8').write(s)
+P
     bash "$APP/web/scripts/android-build.sh" debug > "$OUT/gradle-old.log" 2>&1 && cp "$APP/web/android/app/build/outputs/apk/debug/app-debug.apk" "$OUT/apk/app-old.apk"
     git -C "$APP" checkout -- web/android/app/src/main/AndroidManifest.xml
   fi
@@ -448,6 +462,11 @@ closed() {
   timeout 2400 node "$HERE/page.mjs" closed || { [ $? = 124 ] && log "FAIL closed: not done in 40 minutes"; BAD=1; }
   crashes
 }
+icon() {
+  ready
+  timeout 3600 node "$HERE/page.mjs" icon || { [ $? = 124 ] && log "FAIL icon: not done in 60 minutes"; BAD=1; }
+  crashes
+}
 numbers() {
   ready
   timeout 2400 node "$HERE/page.mjs" numbers || { [ $? = 124 ] && log "FAIL numbers: not done in 40 minutes"; BAD=1; }
@@ -470,7 +489,7 @@ walk() {
   crashes
 }
 
-case "${1:-}" in build | back | journey | bars | typing | field | cure | files | film | place | closed | numbers | tile | exact | audio | listen | restart | tap | walk) ;; *) echo "cloud.sh build | back | journey | bars | typing | field | exact | audio | listen | restart | tap | walk" >&2; exit 2 ;; esac
+case "${1:-}" in build | back | journey | bars | typing | field | cure | files | film | place | closed | icon | numbers | tile | exact | audio | listen | restart | tap | walk) ;; *) echo "cloud.sh build | back | journey | bars | typing | field | exact | audio | listen | restart | tap | walk" >&2; exit 2 ;; esac
 if [ "$1" != build ] && [ -z "${GPU:-}" ]; then # the round as a process of its own, once for each drawing mode until its phone lasts
   : "${API:?}" "${APK:?}"; date > "$RES"; r=99
   for g in $GPUS; do

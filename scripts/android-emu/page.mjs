@@ -13,6 +13,7 @@ import fs from 'node:fs'
 import zlib from 'node:zlib'
 import path from 'node:path'
 import { numbers } from './numbers.mjs'
+import { icon } from './icon.mjs'
 
 const ADB = path.join(process.env.ANDROID_HOME, 'platform-tools/adb')
 const ID = 'com.alkhammashtalal.imuslim'
@@ -1437,6 +1438,12 @@ if (what === 'numbers') {
     return b
   }
   await numbers({ js, seed, start, go, press, until, sh, picture: whole, screen: async (name) => (await sleep(4000), shot(name), fs.readFileSync(path.join(OUT, `${name}.png`))), say, png, fail: (s) => (bad++, say(`FAIL ${s}`)) }).catch((e) => (bad++, say(`FAIL the numbers stopped: ${e.message.split('\n')[0]}`)))
+  process.exit(bad ? 1 : 0)
+}
+if (what === 'icon') {
+  const is = (ok, name, more = '') => (ok || bad++, say(`${ok ? 'PASS' : 'FAIL'} ${name}${more && `: ${more}`}`))
+  await icon({ js, seed, start, press, until, sh, adb, say, shot, scene, front, quiet, sleep, ID, OUT, is })
+  say(bad ? `${bad} not as wanted` : 'all as wanted')
   process.exit(bad ? 1 : 0)
 }
 if (what === 'tile') {
