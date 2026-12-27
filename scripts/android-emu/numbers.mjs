@@ -110,9 +110,9 @@ function read(img, dpr) {
 }
 /** Two cells laid one on the other at the phone's own points, at the best of 25 places round their middles: the last word between numbers
  *  that differ by one small digit («٦٩» and «٦٦» at 11 points, where a third of a point aside weighs more than the digit). */
-function laid(a, b) {
+function laid(a, b, limit = Infinity) {
   const X = Math.round(a.cx - b.cx), Y = Math.round(a.cy - b.cy), n = a.side
-  let least = Infinity
+  let least = limit
   for (let sy = Y - 2; sy <= Y + 2; sy++) for (let sx = X - 2; sx <= X + 2; sx++) {
     let s = 0
     for (let y = 0; y < n && s < least; y++) for (let x = 0; x < n; x++) {
@@ -123,23 +123,73 @@ function laid(a, b) {
   }
   return least
 }
+/** A number in a face of separate digits, cut into them from left to right: an engine may set two of them nearer each other than another
+ *  does («٨٧» a point and a half on Android 10), and laid as one picture it was then read as «٨٢», right as it stood. */
+function digits({ v, side: n, most }) {
+  const mark = new Uint8Array(n * n), out = []
+  for (let i = 0; i < v.length; i++) {
+    if (mark[i] || v[i] <= most * 0.4) continue
+    const one = [], line = [i]
+    mark[i] = 1
+    while (line.length) {
+      const c = line.pop(), x = c % n, y = (c - x) / n
+      one.push(c)
+      for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) {
+        const q = x + dx, w = y + dy, k = w * n + q
+        if (q >= 0 && w >= 0 && q < n && w < n && !mark[k] && v[k] > most * 0.4) { mark[k] = 1; line.push(k) }
+      }
+    }
+    if (one.length < 3) continue
+    const xs = one.map((c) => c % n), ys = one.map((c) => Math.floor(c / n)), cx = (Math.min(...xs) + Math.max(...xs) + 1) / 2, cy = (Math.min(...ys) + Math.max(...ys) + 1) / 2
+    // the digit and its soft edge in a square of its own, and nothing of the one beside it
+    const m = Math.ceil(n * 0.6), ox = Math.round(cx - m / 2), oy = Math.round(cy - m / 2), only = new Float32Array(m * m), mine = new Set(one)
+    for (const c of one) for (let dy = -1; dy <= 1; dy++) for (let dx = -1; dx <= 1; dx++) {
+      const x = (c % n) + dx, y = Math.floor(c / n) + dy, k = y * n + x
+      if (x >= 0 && y >= 0 && x < n && y < n && x >= ox && y >= oy && x < ox + m && y < oy + m && (v[k] <= most * 0.4 || mine.has(k))) only[(y - oy) * m + x - ox] = v[k]
+    }
+    out.push({ v: only, side: m, most, cx: cx - ox, cy: cy - oy, at: cx })
+  }
+  return out.sort((a, b) => a.at - b.at)
+}
+/** The ten digits as this machine draws them, a few of each, from the numbers that fall into as many pieces as they have digits. */
+function tenOf(own) {
+  const ten = Array.from({ length: 10 }, () => [])
+  for (let i = 0; i < own.length; i++) {
+    const name = String(i + 1), cut = digits(own[i])
+    if (cut.length === name.length) cut.forEach((d, k) => ten[name[k]].length < 4 && ten[name[k]].push(d))
+  }
+  return ten.every((x) => x.length) ? ten : null
+}
+/** The number that is written, digit by digit from left to right, each as the one of the ten it lies on best. */
+const spelt = (cut, ten) => Number(cut.map((d) => { let best = Infinity, as = ''; ten.forEach((all, n) => all.forEach((x) => { const s = laid(d, x, best); if (s < best) (best = s, as = n) })); return as }).join(''))
 const off = (a, b) => { let s = 0; for (let i = 0; i < a.length; i++) { const d = a[i] - b[i]; s += d * d } return s }
 /** What the numbers are read as: the numbers that are not themselves, as «12 → 21». */
-export function misread(phone, own, dpr) {
-  const p = read(phone, dpr), o = read(own, dpr), wrong = []
+export function misread(phone, own, dpr, family = 'KFGQPC Hafs', told = (i) => i) {
+  // the Complex's face draws a number whole, ring and digits; the others write digit after digit, and there a number that falls into as many
+  // pieces as it has digits is read digit by digit (two that touch are one piece, and such a number is read whole)
+  const cells = read(phone, dpr), p = cells.map((_, i) => cells[told(i)]), o = read(own, dpr), wrong = []
   const lost = o.findIndex((x) => !x)
   if (lost >= 0) throw new Error(`this machine drew no ${lost + 1}`)
+  const ten = /KFGQPC Hafs/.test(family.split(',')[0]) ? null : tenOf(o)
   for (let i = 0; i < LAST; i++) {
     if (!p[i]) { wrong.push(`${i + 1} → nothing`); continue }
+    const cut = ten ? (p[i].digits ??= digits(p[i])) : []
+    if (cut.length === String(i + 1).length && ten) {
+      const as = spelt(cut, ten)
+      if (as !== i + 1) wrong.push(`${i + 1} → ${as}`)
+      continue
+    }
     // the eight it is most like of all the 286 by their shape, then the one of them it lies on best
-    const near = o.map((x, j) => [off(p[i].shape, x.shape), j]).sort((a, b) => a[0] - b[0]).slice(0, 8).map(([, j]) => [laid(p[i], o[j]), j]).sort((a, b) => a[0] - b[0])
-    if (near[0][1] !== i) wrong.push(`${i + 1} → ${near[0][1] + 1}`)
+    const like = o.map((x, j) => [off(p[i].shape, x.shape), j]).sort((a, b) => a[0] - b[0])
+    let best = Infinity, as = -1
+    for (const [, j] of like.slice(0, 8)) { const d = laid(p[i], o[j], best); if (d < best) (best = d, as = j) }
+    if (as !== i) wrong.push(`${i + 1} → ${as + 1}`)
   }
   return wrong
 }
 
 /** The round: `hands` are page.mjs's own (the phone's page, its picture, what is said and counted). */
-export async function numbers({ js, seed, start, go, picture, screen, say, fail, png }) {
+export async function numbers({ js, seed, start, go, press, until, sh, picture, screen, say, fail, png }) {
   const ink = ['is-reading', 'ayah-sheet', 'rdd-preview', 'mp-fallback', 'aq-reply', 'dhikr-ayat']
   let turns = null
   for (const [look, places] of [['ink', ink], ['ornate', ['mushaf-text', 'dhikr-ayat', '']]]) {
@@ -169,7 +219,7 @@ export async function numbers({ js, seed, start, go, picture, screen, say, fail,
           shot = png(shot)
           // Android 10's web view (74) gives no picture of its page: the phone's own screen then, which is what a person sees
         } else shot = fromCorner(png(chrome < 80 ? await screen(name) : await picture(name)))
-        const wrong = misread(shot, png(drawnHere(face, dpr)), dpr)
+        const wrong = misread(shot, png(drawnHere(face, dpr)), dpr, face.family)
         if (how === 'uncured') {
           turns = wrong.length
           if (chrome < 99 && wrong.length < 200) fail(`the check is blind: without the cure it reads only ${wrong.length} wrong on web view ${chrome}`)
@@ -182,5 +232,59 @@ export async function numbers({ js, seed, start, go, picture, screen, say, fail,
         fail(`${what}: ${e.message.split('\n')[0]}`)
       }
     }
+  }
+  // The phone's own font size: the old web view writes it on a canvas outside the page too, by which the app knows the ring, and at 1.15
+  // the cure stood off and the numbers were turned again (the reviewer's reading of Chromium 74, 27 December 2026). At each size the
+  // numbers are read again, and what a person sees is kept to be looked at: a real sura, a card by the app's own hand, and the welcome.
+  try {
+    for (const size of ['1.0', '1.15', '1.3']) {
+      sh(`settings put system font_scale ${size}`)
+      seed({ lang: 'ar', content: 'ar' }, { more: { 'muslim.style.v1': JSON.stringify({ style: 'ink', appearance: 'day' }) } })
+      try {
+        await start('imuslim://quran')
+        await go('/quran/2')
+        await new Promise((r) => setTimeout(r, 5000))
+        const { dpr, chrome, marked } = JSON.parse(await js(`JSON.stringify({ dpr: devicePixelRatio, chrome: Number((/Chrome\\/(\\d+)/.exec(navigator.userAgent) || [])[1]), marked: document.documentElement.hasAttribute('data-number-rtl') })`))
+        say(`== the phone's font size ${size}`)
+        if (marked !== chrome < 99) fail(`font size ${size}: the page is ${marked ? '' : 'not '}marked for the cure on web view ${chrome}`)
+        else say(`PASS font size ${size}: the page is ${marked ? '' : 'not '}marked for the cure`)
+        await js(`(() => { const e = [...document.querySelectorAll('.mkp-n')].find((x) => /\u0661\u0662/.test(x.textContent)); if (e) e.scrollIntoView({ block: 'center' }); return !!e })()`)
+        await new Promise((r) => setTimeout(r, 1500))
+        await screen(`numbers-sura-${size}`)
+        if (size !== '1.0')
+          for (const place of ['is-reading', 'dhikr-ayat']) {
+            const face = JSON.parse(await js(TABLE(place, 'as the app has it')))
+            await new Promise((r) => setTimeout(r, 1200))
+            const name = `numbers-ink-${place}-${size}`
+            const wrong = misread(fromCorner(png(chrome < 80 ? await screen(name) : await picture(name))), png(drawnHere(face, dpr)), dpr, face.family)
+            if (wrong.length) fail(`font size ${size}, .${place}: ${wrong.length} of ${LAST} read as another number: ${wrong.slice(0, 8).join(', ')}`)
+            else say(`PASS font size ${size}, .${place}: every number from 1 to ${LAST} reads as itself${face.turn ? ' (cured)' : ''}`)
+          }
+        // a card of 2:12, drawn by the app's own code; the first of its files is kept
+        await go('/quran/2/12')
+        await until('the ayah’s sheet', `document.querySelector('[data-testid=make-cards]')`, 60000)
+        await press('«صمّم بطاقة»', `document.querySelector('[data-testid=make-cards]')`)
+        await until('the card drawn', `document.querySelector('[data-testid=cards-preview][data-ready=true] img.cd-thumb')`, 90000)
+        await new Promise((r) => setTimeout(r, 3000))
+        await screen(`numbers-card-screen-${size}`)
+        const long = Number(await js(`(() => { const i = document.querySelector('[data-testid=cards-preview] img.cd-thumb'), c = document.createElement('canvas'); c.width = i.naturalWidth; c.height = i.naturalHeight; c.getContext('2d').drawImage(i, 0, 0); window.__card = c.toDataURL('image/png').split(',')[1]; return window.__card.length })()`))
+        let b = ''
+        for (let i = 0; i < long; i += 200_000) b += await js(`window.__card.slice(${i}, ${i + 200_000})`)
+        fs.writeFileSync(path.join(process.env.OUT, `numbers-card-${size}.png`), Buffer.from(b, 'base64'))
+        say(`   a card of 2:12 and the sura are kept to be looked at`)
+      } catch (e) {
+        fail(`font size ${size}: ${e.message.split('\n')[0]}`)
+      }
+      try {
+        seed({ lang: 'ar', content: 'ar' })
+        await start(null, { welcome: true })
+        await new Promise((r) => setTimeout(r, 4000))
+        await screen(`numbers-welcome-${size}`)
+      } catch (e) {
+        fail(`font size ${size}, the welcome: ${e.message.split('\n')[0]}`)
+      }
+    }
+  } finally {
+    sh('settings put system font_scale 1.0')
   }
 }

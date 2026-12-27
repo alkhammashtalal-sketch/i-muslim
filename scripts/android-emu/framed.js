@@ -46,7 +46,7 @@
     for (let m = words.exec(n.data); m; m = words.exec(n.data)) {
       const at = (i) => { r.setStart(n, i); r.setEnd(n, i + 1); return r.getBoundingClientRect() }
       const a = at(m.index), b = at(m.index + m[0].length - 1)
-      if (a.height > 0 && b.height > 0 && b.top > a.top + a.height / 2) { out.push('the word «' + m[0] + '» broken in two (' + name(p) + ')'); break }
+      if (a.height > 0 && b.height > 0 && b.top > a.top + a.height / 2) { out.push('the word «' + m[0] + '» broken in two (' + name(p) + ', ' + Math.round(a.top) + ' and ' + Math.round(b.top) + ', in «' + n.data.slice(Math.max(0, m.index - 14), m.index + 22).trim() + '»)'); break }
     }
   }
   // the ayah's number in the Complex's own ring, where this web view turns its digits round (12 drawn «٢١»): only as a run from right to left

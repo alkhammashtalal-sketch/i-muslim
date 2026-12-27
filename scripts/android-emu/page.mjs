@@ -525,8 +525,9 @@ const FLAT = `JSON.stringify([...document.querySelectorAll('main [style*="height
 const HERO = `(() => { const e = document.querySelector('[data-testid=mihrab-hero-box]'); return e ? Math.round(e.getBoundingClientRect().height) : -1 })()`
 /** Numbers whose digits stand in the wrong order: the home of Android 10 said «القبلة ٤٤٢°» for ٢٤٤° (27 December), and no check read the
  *  digits by their places. The first two digits or Latin letters side by side in a text, the second to the right of the first, in every script
- *  (its English page of the day's portion said «morF … ot …», and had passed). */
-const TURNED = `JSON.stringify((() => { const out = [], w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let n, seen = 0; const r = document.createRange(); while ((n = w.nextNode()) && seen < 600) { const t = n.data, m = /[0-9A-Za-z\u0660-\u0669\u06f0-\u06f9]{2,}/.exec(t); if (!m || !n.parentElement || !n.parentElement.getClientRects().length) continue; seen++; const at = (i) => (r.setStart(n, i), r.setEnd(n, i + 1), r.getBoundingClientRect()); const a = at(m.index), b = at(m.index + 1); if (a.width && b.width && Math.abs(a.top - b.top) < 3 && b.left < a.left - 0.5) out.push(t.trim().slice(0, 40)) } return out.slice(0, 4) })())`
+ *  (its English page of the day's portion said «morF … ot …», and had passed). An ayah's number in the Complex's face is one drawing with its
+ *  ring: on the web views that turn its digits it must stand in the cure (quran/whole-number.ts), and `numbers` reads it by its ink. */
+const TURNED = `JSON.stringify((() => { const out = [], w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let n, seen = 0; const r = document.createRange(); while ((n = w.nextNode()) && seen < 600) { const t = n.data, m = /[0-9A-Za-z\u0660-\u0669\u06f0-\u06f9]{2,}/.exec(t); if (!m || !n.parentElement || !n.parentElement.getClientRects().length) continue; seen++; const st = getComputedStyle(n.parentElement); if (/^.?KFGQPC Hafs/.test(st.fontFamily) && Number((/Chrome\\/(\\d+)/.exec(navigator.userAgent) || [])[1]) < 99) { if (st.unicodeBidi !== 'bidi-override') out.push(t.trim().slice(0, 40) + ' uncured'); continue } const at = (i) => (r.setStart(n, i), r.setEnd(n, i + 1), r.getBoundingClientRect()); const a = at(m.index), b = at(m.index + 1); if (a.width && b.width && Math.abs(a.top - b.top) < 3 && b.left < a.left - 0.5) out.push(t.trim().slice(0, 40)) } return out.slice(0, 4) })())`
 /** The reader's bar at its foot, where the page has one: in the screen (it stood under it on Android 10: its place a max() with an env()). */
 const BAR = `(() => { const e = document.querySelector('.rdr-foot'); if (!e || getComputedStyle(e).display === 'none') return ''; const b = e.getBoundingClientRect(); return b.height > 0 && b.bottom <= innerHeight + 7 && b.top < innerHeight - 20 ? '' : 'from ' + Math.round(b.top) + ' to ' + Math.round(b.bottom) + ' of ' + innerHeight })()`
 /** What stands out of its frame (a bordered or a rounded box of its own ground, that nothing scrolls or cuts), and what has lost the gap its
@@ -1431,7 +1432,7 @@ if (what === 'numbers') {
     fs.writeFileSync(path.join(OUT, `${name}.png`), b)
     return b
   }
-  await numbers({ js, seed, start, go, picture: whole, screen: async (name) => (await sleep(4000), shot(name), fs.readFileSync(path.join(OUT, `${name}.png`))), say, png, fail: (s) => (bad++, say(`FAIL ${s}`)) }).catch((e) => (bad++, say(`FAIL the numbers stopped: ${e.message.split('\n')[0]}`)))
+  await numbers({ js, seed, start, go, press, until, sh, picture: whole, screen: async (name) => (await sleep(4000), shot(name), fs.readFileSync(path.join(OUT, `${name}.png`))), say, png, fail: (s) => (bad++, say(`FAIL ${s}`)) }).catch((e) => (bad++, say(`FAIL the numbers stopped: ${e.message.split('\n')[0]}`)))
   process.exit(bad ? 1 : 0)
 }
 if (what === 'tile') {
