@@ -60,17 +60,39 @@ async function nextOpening(page: Page) {
   await expect(page.getByTestId('adhan-settings')).toBeVisible()
   await expect(page.getByTestId('journey')).toHaveCount(0)
 }
-/** §8's rules and the accessibility check on what is up, but what is known and answered. */
-async function sound(page: Page, name: string, lang: string) {
-  const sheet = (await page.locator('dialog[open]').count()) > 0
+/** From its top to its foot, half a screen at a time, §8's rules on what is up (rules-screens-1225's own walk): the page, or `within`,
+ *  a layer over it. `bottom` is the phone's safe area at the foot (none here), not a height: given the screen's it looks at nothing. */
+async function walk(page: Page, lang: string, within?: string, seen?: (y: number, most: number) => Promise<void>) {
   const found = new Set(await measure(page, lang))
-  const wide = page.viewportSize()!
-  const how = { decor: DECOR, top: 0, bottom: wide.height, asks: [], ...(sheet ? { within: 'dialog[open]' } : {}) }
-  for (const f of (await page.evaluate(scan, { at: 0, ...how })) as { kind: string; detail: string }[]) found.add(`${f.kind}: ${f.detail}`)
-  let axe = new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'])
-  if (sheet) axe = axe.include('dialog[open]')
-  for (const v of (await axe.analyze()).violations) if (v.impact === 'serious' || v.impact === 'critical') for (const n of v.nodes) found.add(`axe ${v.id}: ${n.target.join(' ')}`)
-  return [...found].filter((f) => !KNOWN.some((k) => letsOff(k, name, 'ornate', f)))
+  const box = await page.evaluateHandle((within) => {
+    const top = within ? document.querySelector(within)! : document
+    const all = [...top.querySelectorAll('*'), ...(within ? [top as Element] : [])].filter((e) => /(auto|scroll)/.test(getComputedStyle(e).overflowY) && e.scrollHeight > e.clientHeight + 4)
+    all.sort((a, b) => b.clientHeight * b.clientWidth - a.clientHeight * a.clientWidth)
+    return (all[0] ?? (within ? top : document.scrollingElement)) as Element
+  }, within)
+  const most = await box.evaluate((e) => e.scrollHeight - e.clientHeight)
+  const step = Math.max(200, Math.floor(page.viewportSize()!.height / 2))
+  for (let y = 0; ; y = Math.min(most, y + step)) {
+    await box.evaluate((e, y) => void (e.scrollTop = y), y)
+    await page.waitForTimeout(150)
+    for (const f of (await page.evaluate(scan, { at: Math.round(y), decor: DECOR, top: 0, bottom: 0, asks: [], within })) as { kind: string; detail: string }[]) found.add(`${f.kind}: ${f.detail}`)
+    await seen?.(y, most)
+    if (y >= most) break
+  }
+  await box.evaluate((e) => void (e.scrollTop = 0))
+  return found
+}
+/** What a screen reader and a weak eye would stop at, on what is up. */
+async function axe(page: Page, within?: string) {
+  let a = new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa', 'wcag22aa'])
+  if (within) a = a.include(within)
+  return (await a.analyze()).violations.filter((v) => v.impact === 'serious' || v.impact === 'critical').flatMap((v) => v.nodes.map((n) => `axe ${v.id}: ${n.target.join(' ')}`))
+}
+/** Both, but what is known and answered (rules-screens-1225-known.json). */
+async function sound(page: Page, name: string, lang: string) {
+  const sheet = (await page.locator('dialog[open]').count()) ? 'dialog[open]' : undefined
+  const found = [...(await walk(page, lang, sheet)), ...(await axe(page, sheet))]
+  return found.filter((f) => !KNOWN.some((k) => letsOff(k, name, 'ornate', f)))
 }
 
 test('an update: what is newly on is told once, each with its switch; «لاحقًا» asks the phone nothing, and all four told work', async ({ page }) => {
@@ -155,7 +177,9 @@ for (const lang of ['ar', 'en'] as const)
     await page.getByTestId('mihrab-settings').click()
     const alerts = page.getByTestId('alert-settings')
     await expect(alerts).toBeVisible()
-    await alerts.scrollIntoViewIfNeeded()
+    await expect(page.locator('html')).toHaveAttribute('lang', lang)
+    // it is all on: what follows is measured with its rows open
+    for (const k of ['morning', 'evening', 'friday', 'nameDay', 'occasions']) await expect(alerts.getByTestId(`alert-${k}`), k).toHaveAttribute('aria-checked', 'true')
     await page.waitForTimeout(700)
     expect(await sound(page, 'settings', lang), 'the settings').toEqual([])
     await page.goto('/today/times')
@@ -189,7 +213,7 @@ for (const [w, h] of [
 ] as const)
   for (const kind of ['upgrade', 'fresh'] as const)
     test(`the page at its longest: nothing past its side, cut, glued or a card in a card, and both buttons whole, in six languages (${kind}, ${w})`, async ({ browser }) => {
-      test.setTimeout(240_000)
+      test.setTimeout(300_000)
       const bad: string[] = []
       for (const lang of ['ar', 'en', 'de', 'ur', 'ta', 'bn']) {
         const ctx = await browser.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', storageState: NOTHING, baseURL: process.env.BASE_URL })
@@ -201,6 +225,7 @@ for (const [w, h] of [
         await start(page)
         const j = page.getByTestId('journey')
         await expect(j).toHaveAttribute('data-kind', kind)
+        await expect(j).toHaveAttribute('lang', lang)
         await expect(j.getByTestId('journey-fajr')).toBeVisible()
         await expect(j.getByTestId('journey-perms').getByRole('listitem')).toHaveCount(3)
         await page.evaluate(() => document.fonts.ready)
@@ -209,15 +234,24 @@ for (const [w, h] of [
         // its own scroller: the page behind it is never the wider
         const over = await j.evaluate((e) => e.scrollWidth - e.clientWidth)
         if (over > 0) say(`wider than the screen by ${over}`)
-        for (const f of await measure(page, lang)) say(f)
-        const most = await j.evaluate((e) => e.scrollHeight - e.clientHeight)
-        for (let y = 0; ; y = Math.min(y + h * 0.6, most)) {
-          await j.evaluate((e, y) => (e.scrollTop = y), y)
-          await page.waitForTimeout(150)
-          for (const f of (await page.evaluate(scan, { at: Math.round(y), decor: DECOR, top: 0, bottom: h, asks: [], within: '[data-testid="journey"]' })) as { kind: string; detail: string }[]) say(`${f.kind}: ${f.detail}`)
+        const seen = async (y: number, most: number) => {
           if (y === 0 || y >= most) await test.info().attach(`journey-${kind}-${lang}-${w}-${y ? 'foot' : 'top'}`, { body: await page.screenshot(), contentType: 'image/png' })
-          if (y >= most) break
         }
+        for (const f of await walk(page, lang, '[data-testid="journey"]', seen)) say(f)
+        if (w === 390) for (const f of await axe(page, '[data-testid="journey"]')) say(f)
+        // the measure sees what it is there for: two buttons set 3 px apart are found
+        if (lang === 'ar') {
+          await j.evaluate((e) => {
+            const p = document.createElement('p')
+            p.id = 'planted'
+            p.style.cssText = 'position:absolute;inset-block-start:200px;inset-inline-start:24px;margin:0;display:flex;gap:3px;z-index:9'
+            p.innerHTML = '<button style="background:#fff;color:#000;height:44px;width:80px">1</button><button style="background:#fff;color:#000;height:44px;width:80px">2</button>'
+            e.append(p)
+          })
+          expect([...(await walk(page, lang, '[data-testid="journey"]'))], 'the planted pair').toContain('near: button and button 3.0 px apart')
+          await j.evaluate(() => document.getElementById('planted')!.remove())
+        }
+        await j.evaluate((e) => (e.scrollTop = e.scrollHeight))
         const [a, b] = [(await page.getByTestId('journey-start').boundingBox())!, (await page.getByTestId('journey-later').boundingBox())!]
         for (const x of [a, b]) if (x.height < 44 || x.x < 0 || x.x + x.width > w || x.y + x.height > h) say(`a button at ${JSON.stringify(x)}`)
         if (b.y - (a.y + a.height) < 8) say(`the buttons ${(b.y - (a.y + a.height)).toFixed(1)} apart`)
