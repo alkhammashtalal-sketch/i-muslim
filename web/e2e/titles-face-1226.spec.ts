@@ -27,6 +27,37 @@ async function open(page: Page, path: string, lang: string) {
   await page.waitForTimeout(800)
 }
 
+/** Where two pictures of the page part, for the message: the box of it, how far, and what stands there. */
+async function apart(page: Page, a: Buffer, b: Buffer): Promise<string> {
+  return page.evaluate(
+    async ([x, y]) => {
+      const read = async (d: string) => {
+        const i = new Image()
+        i.src = `data:image/png;base64,${d}`
+        await i.decode()
+        const c = document.createElement('canvas')
+        ;[c.width, c.height] = [i.width, i.height]
+        const g = c.getContext('2d', { willReadFrequently: true })!
+        g.drawImage(i, 0, 0)
+        return g.getImageData(0, 0, c.width, c.height)
+      }
+      const [p, q] = [await read(x), await read(y)]
+      let [n, most, l, t, e, f] = [0, 0, 1e9, 1e9, -1, -1]
+      for (let k = 0; k < p.data.length; k += 4) {
+        const d = Math.max(Math.abs(p.data[k] - q.data[k]), Math.abs(p.data[k + 1] - q.data[k + 1]), Math.abs(p.data[k + 2] - q.data[k + 2]))
+        if (!d) continue
+        const [px, py] = [(k / 4) % p.width, Math.floor(k / 4 / p.width)]
+        ;[n, most, l, t, e, f] = [n + 1, Math.max(most, d), Math.min(l, px), Math.min(t, py), Math.max(e, px), Math.max(f, py)]
+      }
+      if (!n) return 'the same'
+      const s = p.width / innerWidth
+      const at = document.elementFromPoint((l + e) / 2 / s, (t + f) / 2 / s)
+      return `${n} points, ${most} of 255 at most, x ${l}–${e} y ${t}–${f}, in ${at?.tagName.toLowerCase()}.${at?.getAttribute('class') ?? ''} «${(at?.textContent ?? '').trim().slice(0, 60)}»`
+    },
+    [a.toString('base64'), b.toString('base64')],
+  )
+}
+
 const PAGES = ['/ask', '/', '/today/times', '/today/calendar', '/today/names', '/today/adhkar', '/today/goals', '/today/ramadan', '/today/newmuslim', '/quran', '/quran/36', '/quran/ward', '/books', '/hadith/4709', '/sources']
 
 for (const lang of ['ar', 'en'])
@@ -44,11 +75,13 @@ for (const lang of ['ar', 'en'])
       if ((await page.screenshot()).equals(b)) out.push(`${path}: blind to ${was}`)
       await page.locator('body').evaluate((e) => (e as HTMLElement).style.removeProperty('letter-spacing'))
       if (!a.equals(b)) out.push(`${path}: not at rest`)
+      await page.waitForTimeout(400)
+      const back = await page.screenshot()
       const st = await page.addStyleTag({ content: WAS })
       await page.waitForTimeout(400)
       const old = await page.screenshot()
       if (!old.equals(b)) {
-        out.push(`${path}: not the same`)
+        out.push(`${path}: not the same: ${await apart(page, b, old)}; and back from the other letters, before the old face: ${await apart(page, b, back)}`)
         if (process.env.SHOTS) for (const [n, x] of [['now', b], ['was', old]] as const) (await import('node:fs')).writeFileSync(`${process.env.SHOTS}/face-${lang}${path.replace(/\W/g, '-')}-${n}.png`, x)
       }
       await st.evaluate((e) => (e as Element).remove())
