@@ -32,14 +32,15 @@ const TABLE = (place, how) => `(async () => {
   const cut = ${JSON.stringify(how)}, ar = (n) => String(n).replace(/[0-9]/g, (d) => String.fromCharCode(0x660 + Number(d)))
   if (cut === 'canvas') {
     const c = document.createElement('canvas'), k = devicePixelRatio, x = c.getContext('2d'), face = '"KFGQPC Hafs"'
-    c.width = ${COLS * CELL} * k; c.height = 800 * k; c.style.cssText = 'display:block;width:${COLS * CELL}px;height:800px'
+    c.width = ${COLS * CELL + 2 * AT} * k; c.height = ${24 * CELL + 2 * AT} * k; x.fillStyle = '#fff'; x.fillRect(0, 0, c.width, c.height)
     x.font = '100px ' + face
     // as quran/whole-number.ts has it for the cards and the shared picture
     const turn = x.measureText('\\u0662\\u0665\\u0665').width > 1.5 * x.measureText('\\u0667').width
-    x.setTransform(k, 0, 0, k, 0, 0); x.font = '400 28px ' + face; x.textAlign = 'center'; x.direction = 'rtl'; x.fillStyle = '#6b4f16'
+    x.setTransform(k, 0, 0, k, ${AT} * k, ${AT} * k); x.font = '400 28px ' + face; x.textAlign = 'center'; x.direction = 'rtl'; x.fillStyle = '#6b4f16'
     for (let n = 1; n <= ${LAST}; n++) { const i = n - 1, t = ar(n); x.fillText(turn ? '\\u202E' + t + '\\u202C' : t, (i % ${COLS}) * ${CELL} + 16, Math.floor(i / ${COLS}) * ${CELL} + 22.75) }
-    w.appendChild(c)
-    return JSON.stringify({ family: face, size: 28, weight: '400', turn })
+    // the file it is saved as, which is how a card leaves the app (the emulator's screen shows no canvas at all)
+    window.__nums = c.toDataURL('image/png').split(',')[1]
+    return JSON.stringify({ family: face, size: 28, weight: '400', turn, file: window.__nums.length })
   }
   for (let n = 1; n <= ${LAST}; n++) {
     const i = n - 1, cell = document.createElement('div'), m = document.createElement('span'), t = document.createElement('span')
@@ -92,8 +93,23 @@ function read(img, dpr) {
       for (let j = 0; j < 3; j++) for (let q = 0; q < 3; q++) { const px = Math.floor(cx + (x + (q + 0.5) / 3 - N / 2) * k), py = Math.floor(cy + (y + (j + 0.5) / 3 - N / 2) * k); if (px >= 0 && py >= 0 && px < side && py < side) s += v[py * side + px]; c++ }
       out[y * N + x] = s / c / most
     }
-    return out
+    return { shape: out, v, side, most, cx, cy }
   })
+}
+/** Two cells laid one on the other at the phone's own points, at the best of 25 places round their middles: the last word between numbers
+ *  that differ by one small digit («٦٩» and «٦٦» at 11 points, where a third of a point aside weighs more than the digit). */
+function laid(a, b) {
+  const X = Math.round(a.cx - b.cx), Y = Math.round(a.cy - b.cy), n = a.side
+  let least = Infinity
+  for (let sy = Y - 2; sy <= Y + 2; sy++) for (let sx = X - 2; sx <= X + 2; sx++) {
+    let s = 0
+    for (let y = 0; y < n && s < least; y++) for (let x = 0; x < n; x++) {
+      const px = x - sx, py = y - sy, d = a.v[y * n + x] / a.most - (px >= 0 && py >= 0 && px < n && py < n ? b.v[py * n + px] / b.most : 0)
+      s += d * d
+    }
+    if (s < least) least = s
+  }
+  return least
 }
 const off = (a, b) => { let s = 0; for (let i = 0; i < a.length; i++) { const d = a[i] - b[i]; s += d * d } return s }
 /** What the numbers are read as: the numbers that are not themselves, as «12 → 21». */
@@ -103,9 +119,9 @@ export function misread(phone, own, dpr) {
   if (lost >= 0) throw new Error(`this machine drew no ${lost + 1}`)
   for (let i = 0; i < LAST; i++) {
     if (!p[i]) { wrong.push(`${i + 1} → nothing`); continue }
-    let best = 0, least = Infinity
-    for (let j = 0; j < LAST; j++) { const d = off(p[i], o[j]); if (d < least) (least = d, best = j) }
-    if (best !== i) wrong.push(`${i + 1} → ${best + 1}`)
+    // the eight it is most like of all the 286 by their shape, then the one of them it lies on best
+    const near = o.map((x, j) => [off(p[i].shape, x.shape), j]).sort((a, b) => a[0] - b[0]).slice(0, 8).map(([, j]) => [laid(p[i], o[j]), j]).sort((a, b) => a[0] - b[0])
+    if (near[0][1] !== i) wrong.push(`${i + 1} → ${near[0][1] + 1}`)
   }
   return wrong
 }
@@ -131,7 +147,14 @@ export async function numbers({ js, seed, start, go, picture, say, fail, png }) 
         const face = JSON.parse(await js(TABLE(place, how)))
         if (look === 'ink' && how !== 'canvas' && !/KFGQPC Hafs/.test(face.family.split(',')[0])) { fail(`${what}: its number is in «${face.family.split(',')[0]}»`); continue }
         await new Promise((r) => setTimeout(r, 1200))
-        const shot = await picture(`numbers-${look}-${how === 'canvas' ? 'canvas' : place || 'alone'}${how === 'uncured' ? '-uncured' : ''}`)
+        const name = `numbers-${look}-${how === 'canvas' ? 'canvas' : place || 'alone'}${how === 'uncured' ? '-uncured' : ''}`
+        let shot
+        if (face.file) {
+          let b = ''
+          for (let i = 0; i < face.file; i += 200_000) b += await js(`window.__nums.slice(${i}, ${i + 200_000})`)
+          shot = Buffer.from(b, 'base64')
+          fs.writeFileSync(path.join(process.env.OUT, `${name}.png`), shot)
+        } else shot = await picture(name)
         const wrong = misread(png(shot), png(drawnHere(face, dpr)), dpr)
         if (how === 'uncured') {
           turns = wrong.length
