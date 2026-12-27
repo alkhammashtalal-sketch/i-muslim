@@ -231,7 +231,9 @@ describe('its words, its switch, and where it stands', () => {
     for (const v of Object.values(OCC_ICON_TEXT.ar)) expect(v).not.toMatch(/[A-Za-z]/)
   })
   it('two switches of their own in the build’s list, on; the settings’ row stands under «مظهر المناسبات»; the question at rest on the home page alone, in the apps', () => {
-    for (const set of [FLAGS.store, FLAGS.premium] as Record<string, string>[]) expect([set.VITE_OCC_WIDGETS, ['on', 'ios'].includes(set.VITE_OCC_ICON)]).toEqual(['on', true])
+    // (the icon on Android alone since the night of 27 December 2026: on GitHub's iPhone simulator the Eid's never came and the person's own did
+    // not return after it, 52121863849 and 52135848696; the coordinator's rule: off on the iPhone until the reason is known)
+    for (const set of [FLAGS.store, FLAGS.premium] as Record<string, string>[]) expect([set.VITE_OCC_WIDGETS, set.VITE_OCC_ICON]).toEqual(['on', 'android'])
     expect(read('web/src/v2/occasions-art/LookRow.tsx')).toMatch(/\{s\.lookHint\}\s*<\/p>\s*<OccasionIconRow lang=\{lang\} \/>/)
     expect(read('web/src/App.tsx')).toMatch(/\{isNative\(\) && \(\s*<Suspense fallback=\{null\}>\s*<OccasionIcon lang=\{lang\} atRest=\{atRest\} \/>/)
     // «مظهر المناسبات» off or on: the widgets are written again
@@ -361,6 +363,14 @@ describe('Android’s icon', () => {
 
 // (last: it takes the modules anew)
 describe('the icon, on the phone', () => {
+  it('the switch: both systems, or one of them alone', async () => {
+    const { iconInBuild } = await import('../../web/src/native/occasion-icon')
+    const of = (v: string) => {
+      vi.stubEnv('VITE_OCC_ICON', v)
+      return ['ios', 'android'].filter((p) => iconInBuild(p))
+    }
+    expect([of('on'), of('ios'), of('android'), of('off'), of('')]).toEqual([['ios', 'android'], ['ios'], ['android'], [], []])
+  })
   it('the person’s own is kept before it is taken down, let go only once it is up again, and put back as it was where the phone refuses', async () => {
     vi.resetModules()
     vi.stubEnv('VITE_OCC_ICON', 'on')
