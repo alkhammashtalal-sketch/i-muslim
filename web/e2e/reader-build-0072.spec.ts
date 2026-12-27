@@ -257,7 +257,7 @@ async function drawn(page: Page) {
 for (const engine of ['the phone project’s Chrome', 'WebKit'] as const) {
   test(`the 1439 print as drawn in ${engine}: plain with «التجويد» off, its colours when chosen, light letters on the night’s paper`, async ({ page: own, baseURL }) => {
     test.skip(engine === 'WebKit' && !fs.existsSync(webkit.executablePath()), 'Playwright WebKit is not installed (npx playwright install webkit)')
-    const browser = engine === 'WebKit' ? await webkit.launch() : null
+    const browser = engine === 'WebKit' ? await webkit.launch({ channel: undefined }) : null
     const page = browser ? await (await browser.newContext({ baseURL, storageState: WELCOMED, viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, serviceWorkers: 'block' })).newPage() : own
     try {
       if (browser) {

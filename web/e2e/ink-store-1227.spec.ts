@@ -14,7 +14,7 @@ test.skip(!fs.existsSync(webkit.executablePath()), 'Playwright WebKit is not ins
 
 test('the 99 names in Urdu: once read, a pass over the page draws no word again', async ({ baseURL }) => {
   test.setTimeout(120_000)
-  const browser = await webkit.launch()
+  const browser = await webkit.launch({ channel: undefined })
   try {
     const page = await (await browser.newContext({ baseURL, storageState: WELCOMED, viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, serviceWorkers: 'block' })).newPage()
     await page.addInitScript(() => {
@@ -50,7 +50,7 @@ test('the 99 names in Urdu: once read, a pass over the page draws no word again'
 // «اللغة» is a locked first screen: its words are centred in their rows (LANG_INK), and the rows, the list and the page stand where they did.
 for (const lang of ['ar', 'en']) {
   test(`the languages' rows keep their height when their words are centred (${lang})`, async ({ page: own, baseURL }) => {
-    const browser = await webkit.launch()
+    const browser = await webkit.launch({ channel: undefined })
     try {
       const phone = await (await browser.newContext({ baseURL, storageState: WELCOMED, viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, serviceWorkers: 'block' })).newPage()
       for (const [engine, page] of [['WebKit', phone], ['Chrome', own]] as [string, Page][]) {
