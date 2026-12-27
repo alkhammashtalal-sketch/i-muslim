@@ -65,32 +65,42 @@ export function iconStep(now: AnyIconId, kept: Kept, occ: OccIconId | null): Ste
   return occ && !kept.wish ? { do: 'ask', icon: occ } : { do: 'nothing' }
 }
 
-let busy = false
+/** Which icon to return to, or none; the answer stays as it is now, whatever it was when the change began. */
+function keepOwn(own?: AppIconId) {
+  const { wish } = keptIcon()
+  keepIcon({ ...(wish && { wish }), ...(own && { own }) })
+}
+
+let busy: Promise<unknown> | null = null
 /** Does what is due; gives the icon to ask about, or null. Where the phone refuses the change, what is kept stays as it was, and it says so:
  *  iOS shows one notice of a change at a time, and refuses every other while that one stands («Resource temporarily unavailable», seen in
  *  the phone's own log on 27 December 2026). OccasionIcon.tsx tries again a minute on, and the next opening after it. */
 export async function followOccasion(occ: OccIconId | null): Promise<OccIconId | 'refused' | null> {
   // (the phone still at the last change, whose answer once took 20 s: looked at again)
   if (busy) return 'refused'
-  busy = true
+  const due = follow(occ)
+  busy = due
   try {
-    const now = await currentAppIcon()
-    if (now === null) return null
-    const s = iconStep(now, keptIcon(), iconInBuild() ? occ : null)
-    if (s.do === 'ask') return newHere() ? null : s.icon
-    if (s.do !== 'set') return null
-    // the person's own is kept before it is taken down (the app may be closed under the phone's notice of the change); on the way back it is
-    // let go only once it is up
-    const was = keptIcon()
-    const going = isOccIcon(s.icon)
-    if (going) keepIcon(s.kept)
-    const done = await setAppIcon(s.icon)
-    if (done !== going) keepIcon(done ? s.kept : was)
-    else if (done) for (const f of subs) f()
-    return done ? null : 'refused'
+    return await due
   } finally {
-    busy = false
+    busy = null
   }
+}
+async function follow(occ: OccIconId | null): Promise<OccIconId | 'refused' | null> {
+  const now = await currentAppIcon()
+  if (now === null) return null
+  const kept = keptIcon()
+  const s = iconStep(now, kept, iconInBuild() ? occ : null)
+  if (s.do === 'ask') return newHere() ? null : s.icon
+  if (s.do !== 'set') return null
+  // the person's own is kept before it is taken down (the app may be closed under the phone's notice of the change); on the way back it is
+  // let go only once it is up
+  const going = isOccIcon(s.icon)
+  if (going) keepOwn(s.kept.own)
+  const done = await setAppIcon(s.icon)
+  if (done !== going) keepOwn(done ? undefined : kept.own)
+  else if (done) for (const f of subs) f()
+  return done ? null : 'refused'
 }
 
 const SETTLE_MS = 3_000
@@ -133,9 +143,10 @@ export function watchIcon(o: { hidden: () => boolean; covered: () => boolean; qu
   }
 }
 
-/** The answer, or the settings' switch: kept, then followed at once. */
+/** The answer, or the settings' switch: kept, then followed at once; a change under way is waited for, and the last answer is the one followed. */
 export async function wishIcon(on: boolean, occ: OccIconId | null): Promise<void> {
   keepIcon({ ...keptIcon(), wish: on ? 'on' : 'off' })
+  while (busy) await busy.catch(() => undefined)
   await followOccasion(occ)
 }
 

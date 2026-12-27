@@ -478,6 +478,7 @@ describe('the icon, on the phone', () => {
     const did: string[] = []
     let icon = 'ivory'
     let allows = true
+    let slow: Promise<void> | null = null
     vi.doMock('../../web/src/storage/device', () => {
       const m = new Map([['muslim.occasions.icon.v1', JSON.stringify({ wish: 'on' })]])
       return { deviceStorage: { getItem: (k: string) => m.get(k) ?? null, setItem: (k: string, v: string) => (did.push(`keep ${v}`), void m.set(k, v)), removeItem: (k: string) => void m.delete(k) } }
@@ -487,11 +488,13 @@ describe('the icon, on the phone', () => {
       currentAppIcon: async () => icon,
       setAppIcon: async (i: string) => {
         did.push(`set ${i}`)
-        if (allows) icon = i
-        return allows
+        const yes = allows
+        if (slow) await slow
+        if (yes) icon = i
+        return yes
       },
     }))
-    const { followOccasion, keptIcon, ownIconChosen } = await import('../../web/src/native/occasion-icon')
+    const { followOccasion, keptIcon, ownIconChosen, wishIcon } = await import('../../web/src/native/occasion-icon')
     allows = false
     expect(await followOccasion('ramadan')).toBe('refused')
     expect(did).toEqual(['keep {"wish":"on","own":"ivory"}', 'set ramadan', 'keep {"wish":"on"}'])
@@ -513,6 +516,29 @@ describe('the icon, on the phone', () => {
     ownIconChosen()
     expect(await followOccasion('eid')).toBeNull()
     expect([icon, keptIcon()]).toEqual(['classic', { wish: 'off' }])
+    // turned off, or on again, while the phone is still at a change: the last answer stands, whatever the phone says, and is followed after it
+    for (const allowed of [true, false])
+      for (const last of [false, true]) {
+        icon = 'ivory'
+        await wishIcon(true, null)
+        let answer = () => {}
+        slow = new Promise<void>((r) => (answer = r))
+        allows = allowed
+        const first = followOccasion('ramadan')
+        await vi.waitFor(() => expect(did.at(-1)).toBe('set ramadan'))
+        expect(await followOccasion('ramadan'), 'a second look meanwhile').toBe('refused')
+        const second = [wishIcon(!last, 'ramadan'), wishIcon(last, 'ramadan')]
+        answer()
+        await first
+        slow = null
+        allows = true
+        await Promise.all(second)
+        await followOccasion('ramadan')
+        expect([icon, keptIcon()], `${allowed} ${last}`).toEqual(last ? ['ramadan', { wish: 'on', own: 'ivory' }] : ['ivory', { wish: 'off' }])
+        await wishIcon(false, 'ramadan')
+        expect([icon, keptIcon()]).toEqual(['ivory', { wish: 'off' }])
+        did.length = 0
+      }
     vi.doUnmock('../../web/src/storage/device')
     vi.doUnmock('../../web/src/native/app-icon')
     vi.unstubAllEnvs()
