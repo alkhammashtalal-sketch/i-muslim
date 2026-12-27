@@ -130,6 +130,9 @@ describe('the card of the times page', () => {
       expect(await card(0)).toBeNull()
       expect(await card(3)).toEqual({ perm: 'background', action: 'settings' })
       expect(await card(4)).toEqual({ perm: 'background', action: 'settings' })
+      // allowed again: the maker's card, answered before, does not come back with it
+      phone.bg = HONOR
+      expect(await card(5)).toBeNull()
     }
   })
   it('a maker in neither list: the row alone, no card', async () => {
@@ -169,7 +172,8 @@ describe('the words', () => {
     for (const [l, r] of Object.entries(BACKGROUND_TEXT)) {
       expect(r.row.length, l).toBeLessThan(48)
       expect(r.why, l).not.toMatch(/[!！]/)
-      if (['ar', 'ur', 'fa', 'ps', 'ku'].includes(l)) expect(r.row + r.why, l).not.toMatch(/[A-Za-z]/)
+      // each in the letters the app writes that language in: Uzbek in Cyrillic (i18n/digits.ts), which came in Latin letters at first
+      if (['ar', 'ur', 'fa', 'ps', 'ku', 'ru', 'uz', 'am', 'bn', 'hi', 'ta', 'ml', 'th', 'ja', 'zh'].includes(l)) expect(r.row + r.why, l).not.toMatch(/[A-Za-z]/)
     }
     expect(backgroundText('xx')).toBe(BACKGROUND_TEXT.ar)
   })

@@ -259,9 +259,11 @@ export async function cardNow(now = new Date()): Promise<{ perm: Perm; action: '
   const ledger = loadLedger()
   // «ليس الآن», or the maker's card answered, holds back what an app cannot know; restricted by Android itself since, it is told again,
   // once a day until it is not
+  // (the answer itself is kept: once Android lets the app work again, the maker's card already answered does not come back)
   const shut = ledger.dismissed.background
-  if (shut && Math.abs(now.getTime() - Date.parse(shut)) >= 86_400_000 && needed.includes('background') && (await (await import('./android/background')).closedNow()) === false) delete ledger.dismissed.background
-  const p = nextCard({ ledger, states, needed, hasPlace: !!savedPlace(), now })
+  let seen = ledger
+  if (shut && Math.abs(now.getTime() - Date.parse(shut)) >= 86_400_000 && needed.includes('background') && (await (await import('./android/background')).closedNow()) === false) seen = { ...ledger, dismissed: { ...ledger.dismissed, background: undefined } }
+  const p = nextCard({ ledger: seen, states, needed, hasPlace: !!savedPlace(), now })
   if (!p) return null
   saveLedger(cardShown(ledger, p, now))
   return { perm: p, action: cardAction(states[p]) }

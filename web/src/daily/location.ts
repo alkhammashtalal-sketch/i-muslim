@@ -106,10 +106,11 @@ async function locateNative(timeoutMs: number): Promise<Place> {
       new Promise<never>((_, reject) => (timer = setTimeout(() => reject(new Error('timeout')), timeoutMs + 1000))),
     ])
     return { lat: pos.coords.latitude, lng: pos.coords.longitude, timeZone: Intl.DateTimeFormat().resolvedOptions().timeZone, source: 'gps' }
-  } catch {
-    // Refused now or before («denied»), or no fix / location services off («unavailable»): the same two messages.
+  } catch (e) {
+    // Refused now or before («denied»), or no fix / location services off («unavailable»): the same two messages. By the plugin's own
+    // word first: refused once on Android the permission may still be asked for, and its state does not say «denied».
     const st = await Geolocation.checkPermissions().catch(() => null)
-    throw new Error(st && locationRefused(st) ? 'denied' : 'unavailable')
+    throw new Error((e as { code?: string } | null)?.code === 'OS-PLUG-GLOC-0003' || (st && locationRefused(st)) ? 'denied' : 'unavailable')
   } finally {
     clearTimeout(timer)
   }

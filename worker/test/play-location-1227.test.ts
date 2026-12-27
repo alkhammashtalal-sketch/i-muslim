@@ -21,7 +21,7 @@ const phone = vi.hoisted(() => {
       // Capacitor's Bridge.getPermissionStates: «location» is both permissions, so with the approximate one alone it is never «granted»
       if (method === 'requestPermissions') s.state = { location: s.says === 'granted' ? 'prompt' : s.says, coarseLocation: s.says }
       if (method !== 'getCurrentPosition') return s.state
-      if (!s.fix) throw new Error('OS-PLUG-GLOC-0010')
+      if (!s.fix) throw Object.assign(new Error('no place'), { code: s.code })
       return { timestamp: Date.now(), coords: { latitude: 24.69, longitude: 46.72, accuracy: 2000 } }
     },
   }
@@ -35,7 +35,7 @@ const read = (p: string) => fs.readFileSync(path.resolve(import.meta.dirname, '.
 
 beforeEach(() => {
   phone.calls.length = 0
-  Object.assign(phone, { state: { location: 'prompt', coarseLocation: 'prompt' }, says: 'granted', fix: true })
+  Object.assign(phone, { state: { location: 'prompt', coarseLocation: 'prompt' }, says: 'granted', fix: true, code: 'OS-PLUG-GLOC-0010' })
 })
 
 describe('Android: the approximate location alone', () => {
@@ -70,6 +70,11 @@ describe('Android: the approximate location alone', () => {
     await expect(L.locate()).rejects.toThrow('unavailable')
     phone.state = { location: 'denied', coarseLocation: 'denied' }
     await expect(L.locate()).rejects.toThrow('denied')
+    // refused this once, when Android would still ask again: a refusal too, by the plugin's word
+    phone.state = { location: 'prompt-with-rationale', coarseLocation: 'prompt-with-rationale' }
+    await expect(L.locate()).rejects.toThrow('unavailable')
+    phone.code = 'OS-PLUG-GLOC-0003'
+    await expect(L.locate()).rejects.toThrow('denied')
   })
   it('nothing in the app reads the two together for a refusal', () => {
     for (const f of ['web/src/v2/home/mihrab/Kaaba.tsx', 'web/src/v2/home/sky/QiblaGem.tsx', 'web/src/daily/location.ts', 'web/src/native/permission-journey-device.ts']) expect(read(f), f).not.toMatch(/\.location === 'denied'/)
@@ -87,6 +92,8 @@ describe('the qibla near the Kaaba', () => {
   it('said in every language, none left in another’s, and in the three drawings of the page before the direction’s words', () => {
     expect(Object.keys(N.NEAR_KAABA_TEXT).sort()).toEqual(Object.keys(ADHAN_CHECK_TEXT).sort())
     expect(new Set(Object.values(N.NEAR_KAABA_TEXT)).size).toBe(32)
+    // each in the letters the app writes that language in (Uzbek in Cyrillic)
+    for (const l of ['ar', 'ur', 'fa', 'ps', 'ku', 'ru', 'uz', 'am', 'bn', 'hi', 'ta', 'ml', 'th', 'ja', 'zh']) expect(N.NEAR_KAABA_TEXT[l], l).not.toMatch(/[A-Za-z]/)
     for (const l of ['ar', 'ur', 'fa', 'ps', 'ku']) expect(N.nearKaabaText(l), l).not.toMatch(/[A-Za-z]/)
     for (const f of ['web/src/v2/daily/Qibla.tsx', 'web/src/v2/polish/qibla/QiblaPremium.tsx']) {
       const s = read(f)
