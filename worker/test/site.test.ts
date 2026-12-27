@@ -6,6 +6,7 @@ import { spawnSync } from 'node:child_process'
 import crypto from 'node:crypto'
 import fs from 'node:fs'
 import path from 'node:path'
+import zlib from 'node:zlib'
 import { describe, expect, it } from 'vitest'
 import { NOTE_MAX, parseSourceReport } from '../src/report'
 import { REPORT_MONTHS, RETENTION, USAGE_DAYS } from '../src/retention'
@@ -254,14 +255,34 @@ describe('the pages', () => {
     for (const f of HTML) expect(read(f), f).not.toContain('qr-app-store')
   })
 
-  it('the date card of «يومك» is the approved B4 painting itself, byte for byte, now live (CLAUDE.md §8; add-ons 0072-add64 §1, 0072-add89 §1)', () => {
-    // The same hash as worker/test/sky-0071.test.ts pins for web/public/art/card-date-B4.webp (lossless WebP), at the
-    // app's own path, under the live card's sky (site/live/, worker/test/site-live-0072.test.ts).
-    const sha = crypto.createHash('sha256').update(fs.readFileSync(path.join(PUBLIC, 'art/card-date-B4.webp'))).digest('hex')
-    expect(sha).toBe(crypto.createHash('sha256').update(fs.readFileSync(path.join(ROOT, 'web/public/art/card-date-B4.webp'))).digest('hex'))
-    expect(sha).toBe('397a7b42d4c610a4add19a357e033104b13a6cc8e1f271055a89a185389e929b')
-    expect(read('art/card-date-B4.webp').slice(12, 16)).toBe('VP8L')
-    expect(fs.existsSync(path.join(PUBLIC, 'assets/card-date-B4.webp'))).toBe(false)
+  it('the live cards of add-on 0072-add89 are gone (no page had them since add209): no file of theirs is sent, and the approved painting is the app’s alone', () => {
+    for (const f of ['assets/live.js', 'assets/live.css', 'art']) expect(fs.existsSync(path.join(PUBLIC, f)), f).toBe(false)
+    expect(fs.existsSync(path.join(ROOT, 'site/live'))).toBe(false)
+    for (const f of [...HTML, 'app.js', 'tour.css', 'assets/site.css']) expect(read(f), f).not.toMatch(/assets\/live\.|["'(]\/art\//)
+  })
+
+  it('the first load of the home page stays under 1.5 MB on the wire (add-on 0072-add89 §4)', () => {
+    // what a phone loads before it scrolls: the page, its style sheet, its scripts and texts (sent compressed), the pictures that do
+    // not wait for the scroll, and the fonts of the style sheet that hold Arabic. 1.5 MB = 1,500,000 bytes here
+    const html = read(HOME)
+    const css = read('tour.css')
+    const eager = [...html.matchAll(/<img\b[^>]*>/g)].map((m) => m[0]).filter((t) => !/loading="lazy"/.test(t)).map((t) => t.match(/\bsrc="\/([^"?]+)/)?.[1])
+    const files = new Set([HOME, 'tour.css', 'facts.js', 'app.js', 'i18n/ar.json', ...eager.filter((f): f is string => !!f), ...[...css.matchAll(/url\((fonts\/[^)]*arabic-(?:arabic-)?\d+[^)]*)\)/g)].map((m) => m[1])])
+    const sizes = [...files].map((f) => [f, /\.(html|css|js|json|svg)$/.test(f) ? zlib.gzipSync(fs.readFileSync(path.join(PUBLIC, f)), { level: 6 }).length : fs.statSync(path.join(PUBLIC, f)).size] as const)
+    expect([...files].filter((f) => f.startsWith('fonts/')).length).toBeGreaterThan(2)
+    // and what the style sheet and the tour draw with them: its textures, and the first three steps' screens and their bar (app.js
+    // preload), in the language whose screens weigh most
+    const textures = [...css.matchAll(/url\((img\/[^)]+)\)/g)].map((m) => m[1])
+    expect(textures.length).toBeGreaterThan(2)
+    expect(read('app.js')).toContain('for (var k = from; k < Math.min(STEPS.length, from + 3); k++) shotsOf(STEPS[k]).forEach(warm);')
+    const steps = [...read('app.js').matchAll(/\{id:'[^']+', ch:'[^']+',[^}]*?scr:'([^']+)'/g)].map((m) => m[1]).filter((x) => x !== 'ramadan' || !read('facts.js').includes('"ramadan":[]')).slice(0, 3)
+    expect(steps).toEqual(['welcome', 'home', 'ask'])
+    const bytes = (f: string) => (fs.existsSync(path.join(PUBLIC, f)) ? fs.statSync(path.join(PUBLIC, f)).size : 0)
+    const langs = [...new Set(fs.readdirSync(path.join(PUBLIC, 'img/s')).map((f) => f.split('-')[0]))]
+    const heaviest = Math.max(...langs.map((l) => [...steps, 'nav'].reduce((n, x) => n + bytes(`img/s/${l}-${x}.webp`), 0)))
+    const total = sizes.reduce((n, [, b]) => n + b, 0) + textures.reduce((n, f) => n + bytes(f), 0) + heaviest
+    expect(heaviest).toBeGreaterThan(500_000)
+    expect(total, JSON.stringify({ sizes, heaviest })).toBeLessThan(1_500_000)
   })
 
   it('light only: no dark mode, ever, as in the app (add-on 0072-add64 §1)', () => {
@@ -279,8 +300,7 @@ describe('the pages', () => {
       expect(file.subarray(8, 12).toString(), x).toBe('WEBP')
       expect(file.length, x).toBeLessThan(160_000)
     }
-    // The screenshots stay light: under 1 MB in all. The B4 date card (902 KB) is outside this sum on purpose: it must stay
-    // the approved lossless file, byte for byte (CLAUDE.md §8; the test above).
+    // The screenshots stay light: under 1 MB in all.
     const total = fs.readdirSync(path.join(PUBLIC, 'assets/shots')).reduce((n, x) => n + fs.statSync(path.join(PUBLIC, 'assets/shots', x)).size, 0)
     expect(total).toBeLessThan(1_000_000)
   })
@@ -300,14 +320,13 @@ describe('the pages', () => {
     expect(read('fonts/LICENSE-ibm-plex-sans-arabic.txt')).toMatch(/SIL Open Font License, Version 1\.1/)
   })
 
-  it('the mark is the app icon alone, and the name is set in IBM Plex Sans Arabic (reply 0037 §4.3); Amiri only for the live card’s day and the home page of add209', () => {
+  it('the mark is the app icon alone, and the name is set in IBM Plex Sans Arabic (reply 0037 §4.3); Amiri only for the home page of add209', () => {
     const css = read('assets/site.css')
     expect(css).not.toMatch(/amiri/i)
-    // Amiri: the Arabic Bold and Regular the app self-hosts (the live cards, add-on 0072-add89 §1), and the Latin files
-    // of @fontsource/amiri 5.3.0 for the home page of add209 (tour.css), with the one OFL licence beside them.
+    // Amiri for the home page of add209 (tour.css): the Arabic Bold and Regular the app self-hosts, and the Latin files of
+    // @fontsource/amiri 5.3.0, with the one OFL licence beside them.
     expect(fs.readdirSync(path.join(PUBLIC, 'fonts')).filter((f) => /amiri/i.test(f)).sort()).toEqual(['LICENSE-amiri.txt', 'amiri-arabic-400-normal.woff2', 'amiri-arabic-700-normal.woff2', 'amiri-latin-400-italic.woff2', 'amiri-latin-400-normal.woff2', 'amiri-latin-700-normal.woff2'])
     expect(read('fonts/LICENSE-amiri.txt')).toMatch(/SIL Open Font License, Version 1\.1/)
-    expect(read('assets/live.css')).toMatch(/\.dc-day\{[^}]*font-family:var\(--font-text\)/)
     const rule = (sel: string) => css.match(new RegExp(`(?:^|\\n)${sel.replace(/\./g, '\\.')} \\{([^}]*)\\}`))![1]
     for (const sel of ['.wordmark', '.hero .name']) {
       expect(rule(sel), sel).toMatch(/font-family: var\(--font-ui\);/)

@@ -6,19 +6,6 @@ import { expect, test, type Page, type Request } from '@playwright/test'
 // with its real headers (so the page's CSP is enforced); the app's /api/report is stubbed, nothing is sent anywhere.
 //   cd web && BASE_URL=http://localhost:8852 npx playwright test -c playwright.site.config.ts
 const API = 'https://i-muslim-next.alkhammashtalal.workers.dev/api/report'
-/** The live date card's one request (site/live/date-card.ts): the global Hijri offset, stubbed here with the site's CORS. */
-const HIJRI = 'https://i-muslim-next.alkhammashtalal.workers.dev/api/config/hijri'
-/** The live name card's requests (site/live/name-card.ts), answered from two small copies of next's answers for
- *  2 November 2026 (e2e-site/fixtures/), whatever the day asked. */
-const NAMES = 'https://i-muslim-next.alkhammashtalal.workers.dev/api/names/day?*'
-const PASSAGE = 'https://i-muslim-next.alkhammashtalal.workers.dev/api/passage/*'
-const fixture = (f: string) => JSON.parse(fs.readFileSync(path.join(import.meta.dirname, 'fixtures', f), 'utf8'))
-const siteCors = () => ({ 'access-control-allow-origin': new URL(process.env.BASE_URL!).origin })
-test.beforeEach(async ({ page }) => {
-  await page.route(HIJRI, (r) => r.fulfill({ json: { offset: 0 }, headers: siteCors() }))
-  await page.route(NAMES, (r) => r.fulfill({ json: fixture('name-day-2026-11-02.json'), headers: siteCors() }))
-  await page.route(PASSAGE, (r) => r.fulfill({ json: fixture('passage-87-1.json'), headers: siteCors() }))
-})
 const SHOTS = process.env.SHOTS
 // The home pages (add-on 0072-add209's tour page, raised by add-on 0072-add277 into a page per language) have no «other
 // language» link but the language list; e2e-site/site277.spec.ts tests them. «/» follows the device's language, so the
@@ -74,7 +61,7 @@ for (const p of PAGES) {
     expect(await page.locator('html').getAttribute('dir')).toBe(p.lang === 'ar' ? 'rtl' : 'ltr')
     // Only this origin: no third-party script, style, font or image.
     const origin = new URL(baseURL!).origin
-    expect(requests.map((r) => r.url()).filter((u) => !u.startsWith(origin) && !u.startsWith('data:') && u !== HIJRI && !/^https:\/\/i-muslim-next\.alkhammashtalal\.workers\.dev\/api\/(names\/day\?|passage\/)/.test(u))).toEqual([])
+    expect(requests.map((r) => r.url()).filter((u) => !u.startsWith(origin) && !u.startsWith('data:'))).toEqual([])
     expect(problems).toEqual([])
     // The interface font is the self-hosted one, and it loaded.
     const sample = p.lang === 'ar' ? 'سياسة' : 'Privacy'
@@ -106,12 +93,6 @@ type Run = { text: string; color: string; large: boolean; rects: { x: number; y:
  *  large text (24 px, or 18.66 px bold). The texts are listed with their colours and boxes, then made transparent, and
  *  the page's own pixels behind each line are measured, so the sky's gradient counts where it lies under the text. */
 async function lowContrast(page: Page): Promise<string[]> {
-  // The home page's name card is built when it comes near the screen: build it first, so nothing moves while measuring.
-  if (await page.locator('.live-name').count()) {
-    await page.locator('#f-date').scrollIntoViewIfNeeded()
-    await page.locator('.live-name .nc').waitFor()
-    await page.locator('.nc-shamsa-art').evaluate((i) => (i as HTMLImageElement).decode().catch(() => undefined))
-  }
   await page.evaluate(() => document.fonts.ready)
   const runs: Run[] = await page.evaluate(() => {
     // All that the page can show: every answer open, and every message of the form.
@@ -123,9 +104,6 @@ async function lowContrast(page: Page): Promise<string[]> {
       const el = n.parentElement!
       // A disabled control is exempt (WCAG 1.4.3); the screen-reader name is not drawn.
       if (!n.textContent!.trim() || el.closest('.sr-only, [disabled], noscript, [hidden]')) continue
-      // The live name card is the app's card with the app's own stylesheet (name-card.css, imported whole); the app
-      // measures every text of it against its declared ground, by day and night (web/e2e/v2-0072-names-luxury.spec.ts).
-      if (el.closest('.live-name .nc')) continue
       // The tour page (add209, add277): inside the phone are the app's own pictures and their status bar, measured in
       // the app; «مسلم» in the header is the logotype (WCAG 1.4.3 exempts a logo's text).
       if (el.closest('.screen, .mark')) continue
@@ -133,10 +111,7 @@ async function lowContrast(page: Page): Promise<string[]> {
       if (cs.visibility === 'hidden' || cs.display === 'none') continue
       const range = document.createRange()
       range.selectNodeContents(n)
-      // The shamsa's day (the live date card): its glyph box in Amiri is taller than its line, so it reaches the
-      // disc's lapis ring, whose blue is the day's own ink; measured on its line box, as the app measures it
-      // (web/e2e/v2-0071-sky.spec.ts T6, the element's box).
-      const boxes = el.matches('.day-date .dc-day') ? [el.getBoundingClientRect()] : [...range.getClientRects()]
+      const boxes = [...range.getClientRects()]
       // a text scrolled out of its box (the designs' strip) is not drawn there: only what its scroller shows is measured
       let clip: DOMRect | null = null
       for (let a = el.parentElement; a; a = a.parentElement) if (getComputedStyle(a).overflowX !== 'visible' && a !== document.body && a !== document.documentElement) { clip = a.getBoundingClientRect(); break }
@@ -326,9 +301,7 @@ test('support in English sends the same shape', async ({ page }) => {
   expect(bodies).toEqual([{ kind: 'support', note: 'Thank you for the app.' }])
 })
 
-// The pre-add209 home page's tests (its live B4 date card, its «هو الله» card, its six skies, its three screens) went
-// with that page: since add-on 0072-add209 the home is the tour page, and none of those is on it (site/live is kept,
-// unit-tested by worker/test/site-live-0072.test.ts). The tour page's tests: e2e-site/site277.spec.ts.
+// The home page's own tests (the tour page, add-on 0072-add209): e2e-site/site277.spec.ts.
 
 test('a device set to dark still gets the light page (no dark mode, add-on 0072-add64 §1)', async ({ page }) => {
   await page.emulateMedia({ colorScheme: 'dark' })

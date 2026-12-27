@@ -1,6 +1,6 @@
 // The site's languages page (add-on 0072-add181 §6: «قائمة اللغات في التطبيق والموقع تُظهر درجة كل لغة»), in Arabic
 // and English, from shared/world-langs.json: every language a reader may choose, by its tier, as the app's picker
-// shows it (the 32 «مراجَعة»; then «كاملة», «القرآن والأساسيات», «أي لغة» for the languages that passed the model
+// shows it (the 32, by their count alone: their words are not reviewed by people, the coordinator, 25 Dec 14:03; then «كاملة», «القرآن والأساسيات», «أي لغة» for the languages that passed the model
 // quality test). Static files of the site Worker (prepared here; deployed only with the site, by window 1).
 //   node site/scripts/languages-page.mjs     (after a change of shared/world-langs.json; worker/test/site-277.test.ts
 //                                             fails until the two pages are the ones it writes)
@@ -18,9 +18,9 @@ const T = {
     title: 'اللغات — مسلم',
     h1: 'اللغات',
     lead: 'كل لغة في «مسلم» بدرجتها كما هي. نص الآية والحديث لا يُترجم آليًا أبدًا: يظهر بالعربية، ومعه ترجمة بشرية بلغتك أو بلغة مساندة تختارها.',
-    tier: { reviewed: 'مراجَعة', A: 'كاملة', B: 'القرآن والأساسيات', C: 'أي لغة' },
+    tier: { reviewed: '', A: 'كاملة', B: 'القرآن والأساسيات', C: 'أي لغة' },
     about: {
-      reviewed: 'الواجهة والمحتوى بعملنا المراجَع.',
+      reviewed: 'الواجهة والمحتوى بهذه اللغات، والترجمة الآلية موسومة في مكانها.',
       A: 'القرآن والأحاديث وشرحها بترجمة بشرية، والواجهة بترجمة آلية.',
       B: 'معاني القرآن بترجمة بشرية، والباقي بترجمة آلية.',
       C: 'الواجهة والشروح بترجمة آلية، والآية والحديث بالعربية بجانب ترجمة بشرية بلغة مساندة.',
@@ -41,9 +41,9 @@ const T = {
     title: 'Languages — Muslim',
     h1: 'Languages',
     lead: 'Every language of Muslim, with its level as it is. The text of an ayah or a hadith is never machine translated: it shows in Arabic, with a human translation in your language or in a support language you choose.',
-    tier: { reviewed: 'Reviewed', A: 'Complete', B: 'Quran and essentials', C: 'Any language' },
+    tier: { reviewed: '', A: 'Complete', B: 'Quran and essentials', C: 'Any language' },
     about: {
-      reviewed: 'The interface and the content are our reviewed work.',
+      reviewed: 'The interface and the content are in these languages, and machine translation is marked where it stands.',
       A: 'The Quran and the hadiths with their explanation in human translation; the interface by machine translation.',
       B: 'The meanings of the Quran in human translation; the rest by machine translation.',
       C: 'The interface and the explanations by machine translation; the ayah and the hadith in Arabic beside a human translation in a support language.',
@@ -76,7 +76,7 @@ function page(lang) {
       )
       .join('\n')
     return `    <section class="lg-tier" aria-labelledby="t-${tier}">
-      <h2 id="t-${tier}"><span class="lg-badge lg-${tier}">${esc(t.tier[tier])}</span> <span class="lg-count">${esc(t.count(rows.length))}</span></h2>
+      <h2 id="t-${tier}">${t.tier[tier] ? `<span class="lg-badge lg-${tier}">${esc(t.tier[tier])}</span> ` : ''}<span class="lg-count">${esc(t.count(rows.length))}</span></h2>
       <p class="lg-about">${esc(t.about[tier])}</p>
       <ul class="lg-list">
 ${items}
