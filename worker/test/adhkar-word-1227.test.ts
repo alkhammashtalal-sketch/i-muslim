@@ -19,7 +19,7 @@ const names = (l: Lang) => situations().map((x) => x.name[l])
 describe('a tile’s long word', () => {
   it('every place written is in a name of its language, and nothing else of the name changes', () => {
     const source = read('web/src/theme/adhkar/tile-words.tsx')
-    const rows = [...source.matchAll(/^ {2}([a-z]{2}): (['"])(.+)\2,$/gm)].map((m) => [m[1], m[3].split(' ')] as const)
+    const rows = [...source.matchAll(/^ {2}\['([a-z]{2})', (?:true|false), (['"])(.+)\2\],$/gm)].map((m) => [m[1], m[3].split(' ')] as const)
     expect(rows.length).toBe(12)
     for (const [lang, words] of rows) {
       const drawn = names(lang as Lang).map((n) => tileName(n, lang as Lang, 'other'))
