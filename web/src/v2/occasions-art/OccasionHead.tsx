@@ -4,6 +4,7 @@
 // only (MihrabHome.tsx), so its words and its styles are in no other build.
 import { useLayoutEffect, useRef, type MouseEvent } from 'react'
 import type { Lang } from '../../../../shared/api'
+import { machineUi, useI18n } from '../../i18n'
 import { fill } from '../daily/format'
 import { RAMADAN_PATH } from '../daily/ramadan/days-text'
 import { useFit } from '../home/mihrab/fit'
@@ -28,6 +29,7 @@ const to = (path: string, open: (p: string) => void) => ({ href: path, onClick: 
 
 /** `next`: the next prayer's name and when: its wait, or its hour where the count above runs to it (MihrabHome.tsx). */
 export default function OccasionHead({ o, lang, next, onOpen, onFoot }: { o: HomeOccasion; lang: Lang; next: { prayer: string; when: string }; onOpen: (path: string) => void; onFoot?: (cut: number) => void }) {
+  const { t } = useI18n()
   const big = useRef<HTMLParagraphElement>(null)
   // a layout effect after the lines' own (a child's come first): their sizes are set
   useLayoutEffect(() => {
@@ -50,6 +52,16 @@ export default function OccasionHead({ o, lang, next, onOpen, onFoot }: { o: Hom
       {meaning && (
         <p className="oh-meaning" data-testid="occ-meaning">
           <Line>{meaning}</Line>
+          {/* the meaning is our words: «ترجمة آلية» beside it in every language but the reviewed ones (CLAUDE.md §4), whole on
+              the line or under it */}
+          {machineUi(lang) && (
+            <>
+              {' '}
+              <span className="oh-mt" data-testid="occ-mt">
+                {t.badgeMT}
+              </span>
+            </>
+          )}
         </p>
       )}
       <a className="oh-next" {...to('/today/times', onOpen)} data-testid="occ-next">

@@ -19,6 +19,11 @@
 //   - Where the server's announcements are the person's (the Kingdom's zone), the days are kept clear by its calendar as
 //     well as by the person's own «±», which may be a day off it. Elsewhere its word of Dhul-Hijjah is not theirs: where the
 //     month began a day after the Kingdom's, the calendar's fourteenth is still a day of Tashreeq, so it is left with them.
+//   - And where the Kingdom began a month off Umm al-Qura, the calendar here goes by its word for everybody, but their country may have
+//     kept to Umm al-Qura (`unmoved`): at −1 the calendar's Arafah is that country's Adha, so it is named as one nobody has vouched
+//     for, and nobody is called to its fast (the review of 27 December). A country whose zones the file names has the Kingdom's word.
+//   - Elsewhere a day recommended by the person's own «±» alone, which the calendar without it has on an Eid or in Tashreeq, is
+//     theirs to know (a country a day after the Kingdom is most years): it is said with the line that the announcement decides (`byOwn`).
 //   - «عيد الفطر اليوم» in the home's line and the widgets goes by the civil day, midnight to midnight, as the date beside it
 //     does; the ornaments and the greeting go from the day's Fajr to its Maghrib (engine.ts eidNow).
 //   - The thirtieth of Sha'ban may be the first of Ramadan until the server names the month: in words read on it or the day
@@ -29,7 +34,7 @@
 // to iftar and «أيام الصيام» in the widgets (native/widget-iftar.ts `waits`, `undecided` here), and the list the phone keeps with
 // the app closed (native/fasting-moon.ts, `settledBy` here). None of them reckons it for itself (docs/HIJRI-RULE.md).
 // Pure: no clock, no storage. Nothing passed is nothing announced, so a place that forgets to ask says nothing.
-import { hijriParts, totalOffset } from '../daily/hijri'
+import { byComputation, hijriParts, totalOffset } from '../daily/hijri'
 import type { Ymd } from '../daily/prayer'
 import { announcedHijri, daysApart, eidDays, NO_EID_DAYS, type EidDays, type HijriDay, type OccasionConfig } from './engine'
 import { monthNumber, shiftsOf } from '../../../shared/hijri-months'
@@ -41,6 +46,8 @@ export type Eids = EidDays & {
   /** The server's own Hijri offset, where its announcements are the person's (0 where its word is in the calendar itself,
    *  daily/hijri.ts); absent elsewhere. */
   readonly kingdom?: number
+  /** Elsewhere, the same number: its announcements are not the person's, but the calendar here goes by them (`unmoved`). */
+  readonly away?: number
   /** The months the server's file names (shared/hijri-months.ts monthNumber): Shawwal among them once the court has completed
    *  Ramadan to thirty, so that day is its word and not the calendar's (`thirtieth`). */
   readonly named?: readonly number[]
@@ -55,7 +62,7 @@ export function eidsOf(server: { offset: number; occasions: OccasionConfig; at?:
   const here = announcing(server.occasions)
   // (a file of before `months`: its one number's month, v2/daily/store.ts)
   const named = server.months ? [...shiftsOf(server.months).keys()] : typeof server.of === 'number' ? [server.of] : []
-  return { ...eidDays(server.occasions, own), at: server.at ?? null, ...(own.some((z) => here.has(z)) ? { kingdom: totalOffset(0, server.offset) } : {}), ...(named.length ? { named } : {}) }
+  return { ...eidDays(server.occasions, own), at: server.at ?? null, [own.some((z) => here.has(z)) ? 'kingdom' : 'away']: totalOffset(0, server.offset), ...(named.length ? { named } : {}) }
 }
 
 export type EidName = 'eid_fitr' | 'eid_adha'
@@ -78,6 +85,9 @@ export type DayWord = {
    *  leaves in Sha'ban, in words read on it or the day before: it may be the first of Ramadan. Neither «لا يُصام» nor a call to
    *  its fast. */
   maybeRamadan: boolean
+  /** Elsewhere, in words read on it or the day before: by the person's own «±» alone it is clear of the Eids and Tashreeq; the calendar
+   *  without it has one of them there, or the day after one. What is said of its fast is said with the sighting's line. */
+  byOwn: boolean
 }
 
 type Dated = HijriDay & { readonly year?: number }
@@ -110,6 +120,14 @@ const mayBe = (h: HijriDay, off: readonly number[]) => (h.month === 10 && h.day 
 /** Whether a day may be the first of Ramadan, no word of the month having come. */
 const mayBegin = (h: Dated, eids: Eids) => h.month === 8 && h.day === 30 && !(h.year !== undefined && eids.kingdom !== undefined && eids.named?.includes(monthNumber(h.year, 9)))
 
+/** Umm al-Qura's own date of a day for who lives elsewhere, where the Kingdom's word has moved the calendar off it: their country may go
+ *  by that one. Null: the two are the same, or the Kingdom's word is theirs. */
+function unmoved(day: Ymd, eids: Eids): Dated | null {
+  if (eids.kingdom !== undefined || eids.away === undefined) return null
+  const [k, c] = [raw(day, eids.away), byComputation(() => raw(day, 0))]
+  return !k || !c || (k.day === c.day && k.month === c.month) ? null : c
+}
+
 /** The rule, from the calendar's date of a day (`h`, after the offsets). `read`: the civil day its words are read on (by
  *  default the day itself, the strictest: a widget's day, an entry of the phone's calendar). */
 export function dayWordOf(day: Ymd, h: HijriDay | null, eids: Eids = NO_EIDS, read: Ymd = day): DayWord | null {
@@ -123,15 +141,22 @@ export function dayWordOf(day: Ymd, h: HijriDay | null, eids: Eids = NO_EIDS, re
   const said = key && (announced || !near)
   // by the Kingdom's own calendar, where the person's «±» moves theirs off it
   const theirs = eids.kingdom === undefined || announced ? null : raw(day, eids.kingdom)
-  const maybeRamadan = near && !announced && (mayBegin(at, eids) || (at.month === 8 && !!theirs && (theirs.month === 9 || mayBegin(theirs, eids))))
+  // and elsewhere by Umm al-Qura, where the Kingdom has moved the month (not judged where no time is given)
+  const judged = near && !announced && eids.at !== undefined
+  const kept = judged ? unmoved(day, eids) : null
+  const eidThere = !!kept && forbidden(kept)
+  const maybeRamadan = near && !announced && (mayBegin(at, eids) || (at.month === 8 && (kept?.month === 9 || (!!theirs && (theirs.month === 9 || mayBegin(theirs, eids))))))
+  const noFast = announced ? forbidden(at) : maybeRamadan || eidThere || mayBe(at, drift(day, at, eids, near)) || (!!theirs && mayBe(theirs, drift(day, theirs, eids, near)))
+  const plain = judged && !noFast && eids.away !== undefined ? raw(day, eids.away) : null
   return {
     h: at,
     eid: said ? key : null,
     hidden: !!key && !said,
     announced,
-    noFast: announced ? forbidden(at) : maybeRamadan || mayBe(at, drift(day, at, eids, near)) || (!!theirs && mayBe(theirs, drift(day, theirs, eids, near))),
-    unsure: !announced && near && at.month === 12 && at.day === 9 && !told(day, at, eids),
+    noFast,
+    unsure: !announced && near && at.month === 12 && at.day === 9 && (eidThere || !told(day, at, eids)),
     maybeRamadan,
+    byOwn: !!plain && plain.day !== at.day && mayBe(plain, [-1, 0]),
   }
 }
 /** The same by the offset (the person's and the server's, hijri.ts totalOffset). */
@@ -148,6 +173,16 @@ export function ramadanDay(day: Ymd, offset: number): number {
   const last = raw(plus(day, -h.day), offset)
   return last?.month === 9 ? last.day + h.day : 0
 }
+/** The same by each calendar a person's country may go by: their own first, and elsewhere Umm al-Qura's where the Kingdom has begun the
+ *  month on another day (`unmoved`). The Kingdom's is asked for by itself (`kingdom`). */
+export function ramadanDays(day: Ymd, offset: number, eids: Eids): number[] {
+  const own = ramadanDay(day, offset)
+  if (eids.kingdom !== undefined || eids.away === undefined) return [own]
+  const kept = byComputation(() => ramadanDay(day, 0))
+  return kept === ramadanDay(day, eids.away) ? [own] : [own, kept]
+}
+/** Whether a day may be of Ramadan by a count (`ramadanDay`): its thirtieth may, until the Eid is announced. */
+export const inRamadan = (n: number) => n >= 1 && n <= 30
 /** Whether a day the calendar already gives to Shawwal may still be of Ramadan: no Eid is announced, and the Kingdom's calendar (the
  *  person's own where its announcements are not theirs) has it within the month's thirty. The month is over by the announcement. */
 export function ramadanMayGoOn(day: Ymd, offset: number, eids: Eids): boolean {
@@ -180,6 +215,10 @@ export function undecided(day: Ymd, offset: number, eids: Eids): boolean {
   const w = dayWord(day, offset, eids)
   if (!w || w.announced) return false
   if (thirtieth(day, offset, eids) === 'doubt') return true
+  // elsewhere, where the Kingdom has moved the month: a day of Ramadan by one calendar and not by the other, or an Eid's by Umm al-Qura
+  const kept = unmoved(day, eids)
+  const counts = ramadanDays(day, offset, eids)
+  if ((kept && forbidden(kept)) || (counts.length > 1 && counts.some(inRamadan) && counts.some((n) => n < 1 || n >= 30))) return true
   // after a month of thirty its first day is the Eid without a doubt
   const last = ramadanDay(day, eids.kingdom ?? offset)
   return (eids.kingdom === undefined ? [offset] : [offset, eids.kingdom]).some((by) => {
@@ -196,6 +235,8 @@ export function undecided(day: Ymd, offset: number, eids: Eids): boolean {
 /** What is known as it will be once the server's word of the month has reached the phone, the numbers the same: what is planned
  *  by it and not read yet waits (`settledBy`). */
 export const onceTold = (eids: Eids): Eids => (eids.at === undefined ? eids : { ...eids, at: Infinity })
+/** What is known as the plan of one of the server's numbers takes it, that number added to Umm al-Qura (native/fasting-moon.ts, suhoor.ts). */
+export const byNumber = (eids: Eids, global: number): Eids => (eids.kingdom !== undefined ? { ...eids, kingdom: global } : eids.away !== undefined ? { ...eids, away: global } : eids)
 /** For a call to a fast on a day, said on `read`, that the rule allows once the month's word has come: from when a read of the
  *  server's file that gives this same calendar settles it (ms), or undefined where it waits for none (the file names the month,
  *  or no month near the calendar's makes the day an Eid's). The phone keeps it with the call, for a read made with the app closed

@@ -8,7 +8,7 @@ import type { Lang } from '../../../../../shared/api'
 import { useI18n } from '../../../i18n'
 import { ymdIn } from '../../../daily/prayer'
 import { countdownAvailable, countLocale, FastingCountdown } from '../../../native/fasting-countdown'
-import { cut, fatwa } from '../fatwas'
+import { cut, fatwa, shownQuote } from '../fatwas'
 import { IcChevron } from '../icons'
 import { fill, gregorianText, num, timeOf, unparted } from '../format'
 import { PlaceSheet, usePlace, usePlaceName } from '../place'
@@ -408,11 +408,14 @@ export function LockCountdown({ countdown, now, lang, tz, placeName }: { countdo
   )
 }
 
-/** The first sentence of 11916's answer, cut from the stored text (fatwas.ts cut): none shown if it is not there. */
+/** What 11916 was asked, and the first sentence of its answer, each cut from the stored text (fatwas.ts cut): none shown if it is not
+ *  there. The answer's «هذا التفصيل» is of the question: alone under the app's own table, it read as if it were said of that table (the
+ *  review of 27 December). */
+const ASKED_11916 = 'وضعهم وقتًا للإمساك يسبق وقت آذان الفجر بربع ساعة، فهل لعملهم هذا أصل من السنة؟'
 const ANSWER_11916 = 'لا أعلم لهذا التفصيل أصلًا، بل الذي دل عليه الكتاب والسنة أن الإمساك يكون بطلوع الفجر'
 
-/** Ibn Baz 11916 «حكم الإمساكيات التي توزع في شهر رمضان», as stored from its page (data/fatwas.json): its first sentence, whose
- *  it is and its full link; the question, the whole answer and its three footnotes, unedited, folded (the council's decision,
+/** Ibn Baz 11916 «حكم الإمساكيات التي توزع في شهر رمضان», as stored from its page (data/fatwas.json): what was asked and the answer's
+ *  first sentence, whose it is and its full link; the question, the whole answer and its three footnotes, unedited, folded (the council's decision,
  *  24 December: open, it was a third of the page). */
 export function Fatwa11916({ lang }: { lang: Lang }) {
   const R = RAMADAN[lang]
@@ -420,10 +423,20 @@ export function Fatwa11916({ lang }: { lang: Lang }) {
   const f = fatwa('11916')
   if (!f) return null
   const said = cut(f.answer, ANSWER_11916)
+  const asked = said && cut(f.question, ASKED_11916)
   return (
     <section className="dt-card dt-pad" aria-labelledby="rm-fatwa-h" data-testid="ramadan-fatwa">
       <h2 id="rm-fatwa-h">{R.aboutSuhoor}</h2>
       <article className="dt-fatwa" data-fatwa="11916">
+        {asked && (
+          <>
+            <p className="dt-label">{s.question}</p>
+            <p className="dt-fatwa-text" lang="ar" dir="rtl" data-testid="fatwa-asked">
+              «{shownQuote({ text: asked, elided: true })}»
+            </p>
+            <p className="dt-label">{s.answer}</p>
+          </>
+        )}
         {said && (
           <p className="dt-fatwa-text" lang="ar" dir="rtl" data-testid="fatwa-said">
             «{said} …»

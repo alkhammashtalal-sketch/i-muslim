@@ -14,7 +14,7 @@ import { hijriParts } from '../daily/hijri'
 import type { DayTimes, Ymd } from '../daily/prayer'
 import { dayWord, forbidden, NO_EIDS, type Eids } from '../occasions/eid-rule'
 import { FAST_HADITHS, fastDayYmd, type FastReason } from '../v2/daily/fasting-model'
-import { tomorrowLine } from '../v2/daily/fasting-line'
+import { capital, tomorrowLine } from '../v2/daily/fasting-line'
 import { FAST } from '../v2/daily/strings-fasting'
 import { REMINDER_TEXT } from './reminder-strings'
 // The seasons' words (B16) only as a type: the premium planner (calendar-plan.ts) and screens hand them in, so a build
@@ -264,7 +264,7 @@ export function intendedReminder(day: Ymd, t: Pick<DayTimes, 'maghrib'>, r: Extr
   const line = tomorrowLine(fd, weekday(tomorrow), ((FAST as Record<string, unknown>)[L] ? L : 'ar') as keyof typeof FAST)
   const at = t.maghrib.getTime() + (r?.fastSeasonMin ?? EXTRA_DEFAULTS.fastSeasonMin) * 60_000
   if (!Number.isFinite(at)) return null
-  return { kind: SEASON_KIND, at, title: st.intendTitle, body: line?.text ?? st.intendLine, url: '/today/calendar' }
+  return { kind: SEASON_KIND, at, title: st.intendTitle, body: line ? [line.text, ...(line.sighting ? [line.sighting] : [])].join('\n') : st.intendLine, url: '/today/calendar' }
 }
 
 /** The reminders of one civil day of the place, after `now` (the planner keeps the 64). A season's reminder needs its
@@ -275,11 +275,13 @@ export function remindersOfDay(day: Ymd, t: Pick<DayTimes, 'sunrise' | 'maghrib'
   const L = REMINDER_TEXT[lang] ? lang : 'ar'
   const at = (k: ReminderKind) => t[ANCHOR[k]].getTime() + r[minKey(k)] * 60_000
   const out: ReminderAlert[] = []
-  const push = (kind: ReminderKind, title: string, line: string, when = at(kind)) => {
+  const push = (kind: ReminderKind, title: string, lines: string[], when = at(kind)) => {
     if (!Number.isFinite(when)) return
-    out.push({ kind, at: when, title, body: [line, ...hadithLines(kind, L, source)].join('\n'), url: reminderPath(kind) })
+    out.push({ kind, at: when, title, body: [...lines, ...hadithLines(kind, L, source)].join('\n'), url: reminderPath(kind) })
   }
-  if (r.friday && weekday(day) === 5) push('friday', s.fridayTitle, s.fridayLine)
+  // a call by the person's own «±» alone, near an Eid the calendar has without it: with the sighting's line (eid-rule.ts `byOwn`)
+  const decides = (fs: { sighting: string }) => (dayWord(nextDay(day), hijriOffset, eids, day)?.byOwn ? [capital(fs.sighting)] : [])
+  if (r.friday && weekday(day) === 5) push('friday', s.fridayTitle, [s.fridayLine])
   // A season first (add-on 19:10 §2): one fasting reminder an evening, so the Monday and Thursday one and the white
   // days' give way to it that evening, as the Monday and Thursday one gives way to the white days'.
   const season = seasonFor(day, hijriOffset, r, eids)
@@ -288,11 +290,11 @@ export function remindersOfDay(day: Ymd, t: Pick<DayTimes, 'sunrise' | 'maghrib'
     const st = seasonText ? (seasonText[L] ?? seasonText.ar) : null
     const line = fs.tomorrow.replace('{day}', fs.names[season.reason as keyof typeof fs.names]).replace('{status}', fs.status[season.reason === 'six_shawwal' ? 'recSix' : 'rec'])
     const when = t.maghrib.getTime() + r.fastSeasonMin * 60_000
-    if (st && Number.isFinite(when)) out.push({ kind: SEASON_KIND, at: when, title: st.title[season.id], body: [line, ...seasonHadithLines(season.reason, L)].join('\n'), url: '/today/calendar' })
+    if (st && Number.isFinite(when)) out.push({ kind: SEASON_KIND, at: when, title: st.title[season.id], body: [line, ...decides(fs), ...seasonHadithLines(season.reason, L)].join('\n'), url: '/today/calendar' })
   } else if (r.fastBid || r.fastMonThu) {
     // The day's line, then what the fasting calendar says of it (add-on 0072-add156 §2): «غدًا الاثنين: يُستحب صيامه».
     const fs = FAST[L as keyof typeof FAST] ?? FAST.ar
-    const said = (line: string) => fs.join.replace('{line}', line).replace('{status}', fs.status.rec)
+    const said = (line: string) => [fs.join.replace('{line}', line).replace('{status}', fs.status.rec), ...decides(fs)]
     const notice = fastNotice(day, hijriOffset, r, L, eids)
     if (notice) {
       const when = at(notice.kind)
@@ -306,7 +308,7 @@ export function remindersOfDay(day: Ymd, t: Pick<DayTimes, 'sunrise' | 'maghrib'
   }
   if (r.nameDay) {
     const when = at('nameDay')
-    if (Number.isFinite(when)) push('nameDay', s.nameTitle, nameOfRiyadhDay(riyadhDay(when)), when)
+    if (Number.isFinite(when)) push('nameDay', s.nameTitle, [nameOfRiyadhDay(riyadhDay(when))], when)
   }
   return out
 }

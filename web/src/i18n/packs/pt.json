@@ -755,7 +755,7 @@
   "label.fastDhulHijjah": "Lembrete dos dez dias de Dhul-Hijjah",
   "when.fastArafah": "Na noite de 8 de Dhul-Hijjah, {n} minutos depois do Maghrib",
   "when.fastAshura": "Nas noites de 8 e 9 de Muharram, {n} minutos depois do Maghrib",
-  "when.fastShawwal": "Na noite do Eid al-Fitr, {n} minutos depois do Maghrib, um só lembrete",
+  "when.fastShawwal": "Na noite do Eid al-Fitr ou do dia seguinte, {n} minutos depois do Maghrib, um só lembrete",
   "when.fastDhulHijjah": "Na noite do último dia de Dhul-Qa'dah, {n} minutos depois do Maghrib",
   "title.fastArafah": "O jejum do Dia de Arafah",
   "title.fastAshura": "O jejum de Tasu'a e Ashura",

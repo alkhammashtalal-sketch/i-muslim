@@ -166,6 +166,27 @@ describe('the strings and the fatwa', () => {
     const src = fs.readFileSync(path.resolve(import.meta.dirname, '../../scripts/i18n-check.mjs'), 'utf8')
     expect(src).toContain("'v2/daily/ramadan/strings-ramadan.ts', 'RAMADAN'")
   })
+  it('the question stands over the answer’s excerpt, both the stored words: «هذا التفصيل» is of what he was asked, not of our table', async () => {
+    const d = JSON.parse(fs.readFileSync(path.join(__dirname, '../../data/fatwas.json'), 'utf8'))
+    const f = d.fatwas.find((x: { number: string }) => x.number === '11916')
+    const { createElement: h } = await import('../../web/node_modules/react')
+    const { renderToStaticMarkup } = await import('../../web/node_modules/react-dom/server')
+    const { Fatwa11916 } = await import('../../web/src/v2/daily/ramadan/RamadanPage')
+    for (const lang of ['ar', 'en'] as const) {
+      const open = renderToStaticMarkup(h(Fatwa11916, { lang })).split('<details')[0]
+      const quotes = [...open.matchAll(/<p[^>]*lang="ar"[^>]*>«([^<]*)»<\/p>/g)].map((m) => m[1])
+      expect(quotes, lang).toHaveLength(2)
+      const [asked, said] = quotes.map((q) => q.replace(/^… | …$/g, ''))
+      // what he was asked of first: the time those people set a quarter of an hour before the adhan
+      expect(f.question).toContain(asked)
+      expect(asked).toMatch(/بربع ساعة، .*؟$/)
+      expect(f.answer.startsWith(said)).toBe(true)
+      expect(said).toContain('لهذا التفصيل')
+      // what was left out before the question and after the answer is told by «…»
+      expect(quotes[0].startsWith('… ') && quotes[1].endsWith(' …')).toBe(true)
+    }
+  })
+
   it('11916 is in data/fatwas.json for the page, and the page shows its stored words', () => {
     const d = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../../data/fatwas.json'), 'utf8'))
     const f = d.fatwas.find((x: { number: string }) => x.number === '11916')

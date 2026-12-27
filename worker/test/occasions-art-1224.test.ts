@@ -317,6 +317,25 @@ describe('the words and the moon', () => {
     expect(draw('en', { ...eid, big: '7 hours', greeting: false })).not.toContain('occ-meaning')
   })
 
+  it('its meaning is our words: «ترجمة آلية» beside it in every language but the two reviewed ones', async () => {
+    const { EID_GREETING } = await import('../../web/src/v2/occasions-art/home-occasion')
+    const { OCC_ART } = await import('../../web/src/v2/occasions-art/strings')
+    const { I18nContext, STRINGS } = await import('../../web/src/i18n')
+    const { createElement: h } = await import('../../web/node_modules/react')
+    const { renderToStaticMarkup } = await import('../../web/node_modules/react-dom/server')
+    const { default: Head } = await import('../../web/src/v2/occasions-art/OccasionHead')
+    const text = (x: string) => x.replace(/<[^>]+>/g, '').replace(/&#x27;/g, "'").replace(/\s+/g, ' ').trim()
+    for (const lang of ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'] as const) {
+      const t = STRINGS[lang]
+      const page = renderToStaticMarkup(h(I18nContext.Provider, { value: { lang, t, content: lang } }, h(Head, { o: { title: 'x', big: EID_GREETING, greeting: true }, lang, next: { prayer: 'P', when: 'W' }, onOpen: () => undefined })))
+      const line = page.match(/<p class="oh-meaning"[^>]*>(.*?)<\/p>/)?.[1]
+      // Arabic has no such line; English is reviewed
+      expect(line && text(line), lang).toBe(lang === 'ar' ? undefined : lang === 'en' ? OCC_ART.en.greetMeaning : `${OCC_ART[lang].greetMeaning} ${t.badgeMT}`)
+      // the greeting itself, the shaykh's words, has no mark
+      expect(text(page.match(/<p class="oh-big[^>]*>(.*?)<\/p>/)![1])).toBe(EID_GREETING)
+    }
+  })
+
   it('the lines in every built language, the next prayer’s with its two places', async () => {
     const { OCC_ART } = await import('../../web/src/v2/occasions-art/strings')
     for (const lang of ['ar', 'en', 'ur', 'id', 'ms', 'tr', 'fr', 'es', 'bn', 'hi'] as const) for (const k of ['look', 'lookHint', 'nextLine', 'suhoorIftar', 'allTimes', 'greetMeaning', 'eidGuidance'] as const) expect(OCC_ART[lang][k], `${lang} ${k}`).toBeTruthy()

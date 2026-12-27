@@ -28,7 +28,7 @@ import { SUHOOR_TEXT, type SuhoorText } from './suhoor-strings'
 import type { Lang } from '../../../shared/api'
 import { langTag } from '../../../shared/langs'
 import { hijriOfDay, occasionOn, type OccasionConfig } from '../occasions/engine'
-import { dayWord, NO_EIDS, ramadanDay, type DayWord, type Eids } from '../occasions/eid-rule'
+import { byNumber, dayWord, inRamadan, NO_EIDS, ramadanDay, ramadanDays, type DayWord, type Eids } from '../occasions/eid-rule'
 import { monthNumber } from '../../../shared/hijri-months'
 
 /** The minutes before the Fajr adhan the settings offer (spec §2; Q2 pending with Talal: one place to change). */
@@ -110,14 +110,21 @@ export type SuhoorReason = 'ramadan' | 'monThu' | 'white' | 'intended'
  *    - the server's word that the month is thirty (Shawwal named, worker/src/hijri-file.ts) leaves no doubt to say.
  *  Elsewhere the person's own calendar (`offset`), and its thirtieth in the same way, whether it calls that day «٣٠ رمضان» or
  *  «١ شوال»: the Kingdom's word is not theirs, so no word of their Eid reaches the phone, and it is always in doubt here.
+ *  And where the Kingdom began the month off Umm al-Qura, their country may have kept to that one: a day of Ramadan by either rings, for
+ *  nobody is left asleep on the first or the last of the obligation by another country's word (the review of 27 December). On a day one
+ *  of the two has before the month (`begins`) the line says what it is either way, the thirtieth of Sha'ban's (`thirtieth`).
  *  (`eids` not given at all: the calendar alone.) */
-function ramadanFast(day: Ymd, w: DayWord, offset: number, eids: Eids | undefined): { fast: boolean; doubt: boolean } {
+function ramadanFast(day: Ymd, w: DayWord, offset: number, eids: Eids | undefined): { fast: boolean; doubt: boolean; begins?: boolean } {
   const mine = w.h.month === 9
   if (w.announced) return { fast: mine, doubt: false }
   if (!eids) return { fast: mine, doubt: mine && w.h.day === 30 }
-  const n = ramadanDay(day, eids.kingdom ?? offset)
-  if (n < 1 || n > 30) return { fast: false, doubt: false }
-  if (eids.kingdom === undefined) return { fast: true, doubt: n === 30 }
+  if (eids.kingdom === undefined) {
+    const by = ramadanDays(day, offset, eids)
+    const fast = by.some(inRamadan)
+    return { fast, doubt: fast && by.some((n) => n >= 30), begins: fast && by.some((n) => n < 1) }
+  }
+  const n = ramadanDay(day, eids.kingdom)
+  if (!inRamadan(n)) return { fast: false, doubt: false }
   // (before its thirtieth, a day the person's «±» already gives to Shawwal is still Ramadan's)
   const over = w.h.month === 10
   const k = hijriOfDay(day, eids.kingdom)
@@ -176,7 +183,7 @@ export const GLOBAL_OFFSETS = [-2, -1, 0, 1, 2] as const
 export function suhoorSlotsByGlobal(i: Omit<SuhoorInput, 'offset'> & { user: number }): (SuhoorSlot & { globals: number[]; ramadan: boolean })[] {
   const by = new Map<string, SuhoorSlot & { globals: number[]; ramadan: boolean }>()
   for (const g of GLOBAL_OFFSETS)
-    for (const { doubt, ...s } of byComputation(() => suhoorSlots({ ...i, offset: totalOffset(i.user, g), ...(i.eids?.kingdom === undefined ? {} : { eids: { ...i.eids, kingdom: g } }) }))) {
+    for (const { doubt, ...s } of byComputation(() => suhoorSlots({ ...i, offset: totalOffset(i.user, g), ...(i.eids ? { eids: byNumber(i.eids, g) } : {}) }))) {
       // (here the page's own calendar is back)
       const end = s.reason === 'ramadan' ? settledEnd(s.day, totalOffset(i.user, 0), i.eids ?? NO_EIDS) : null
       if (end === 'past') continue
@@ -201,7 +208,8 @@ export function suhoorSlotsByGlobal(i: Omit<SuhoorInput, 'offset'> & { user: num
 function settledEnd(key: string, offset: number, eids: Eids): 'past' | 'told' | 'doubt' | null {
   const [y, m, d] = key.split('-').map(Number)
   const day = { y, m, d }
-  const n = ramadanDay(day, eids.kingdom ?? offset)
+  // (elsewhere, where the Kingdom has moved the month, the later of the two calendars: nobody's month is past before it)
+  const n = eids.kingdom === undefined ? Math.min(...ramadanDays(day, offset, eids)) : ramadanDay(day, eids.kingdom)
   const first = addDays(day, 1 - n)
   if (n < 30 || typeof eids.at !== 'number' || eids.at < Date.UTC(first.y, first.m - 1, first.d)) return null
   if (n > 30) return 'past'
@@ -213,7 +221,8 @@ function settledEnd(key: string, offset: number, eids: Eids): 'past' | 'told' | 
 export const ymdKey = (d: Ymd) => `${d.y}-${String(d.m).padStart(2, '0')}-${String(d.d).padStart(2, '0')}`
 
 /** One alarm: the fasting day (the place's date), when it rings and that day's Fajr adhan, both in ms. `doubt`: the thirtieth of
- *  Ramadan with no word yet of the Eid (ramadanFast); `eve`: a day intended near Ramadan (eveOf). */
+ *  Ramadan with no word yet of the Eid (ramadanFast); `eve`: a day intended near Ramadan (eveOf), or elsewhere the first of Ramadan by
+ *  one calendar and not by the other (ramadanFast `begins`). */
 export type SuhoorSlot = { day: string; at: number; fajr: number; reason: SuhoorReason; doubt?: true; eve?: SuhoorEve }
 /** The line a slot has in the place of its Fajr's, or null: the thirtieth in doubt, or a day intended near Ramadan. */
 const lineOf = (t: SuhoorText, s: SuhoorSlot) => (s.doubt ? t.doubt : s.eve ? t[s.eve] : null)
@@ -250,8 +259,9 @@ export function suhoorSlots(i: SuhoorInput): SuhoorSlot[] {
     const at = fajr - i.prefs.minutes * 60_000
     if (at <= now + SUHOOR_LEAD_MS) continue
     const w = reason === 'ramadan' ? dayWord(day, i.offset, i.eids) : null
-    const eve = reason === 'intended' ? eveOf(day, i.offset, i.eids ?? NO_EIDS) : undefined
-    out.push({ day: ymdKey(day), at, fajr, reason, ...(w && ramadanFast(day, w, i.offset, i.eids).doubt ? { doubt: true as const } : {}), ...(eve ? { eve } : {}) })
+    const r = w && ramadanFast(day, w, i.offset, i.eids)
+    const eve = reason === 'intended' ? eveOf(day, i.offset, i.eids ?? NO_EIDS) : r?.begins ? ('thirtieth' as const) : undefined
+    out.push({ day: ymdKey(day), at, fajr, reason, ...(r?.doubt ? { doubt: true as const } : {}), ...(eve ? { eve } : {}) })
   }
   return out
 }
