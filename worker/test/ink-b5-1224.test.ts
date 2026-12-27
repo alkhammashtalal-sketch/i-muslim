@@ -201,6 +201,15 @@ describe('2. the settings: one page, two dresses', () => {
     const walk = (d: string): string[] => fs.readdirSync(path.join(ROOT, d), { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(`${d}/${e.name}`) : /\.tsx?$/.test(e.name) ? [`${d}/${e.name}`] : []))
     for (const f of walk('web/src')) if (!users.includes(f) && f !== 'web/src/theme/ink-runtime.ts') expect(read(f), f).not.toMatch(/coverHome/)
   })
+  it('a conversation asked on the home, at the home’s own address, is a page of the style: the mark is off while it shows, whatever opens over it', () => {
+    const ask = read('web/src/theme/ask/AskInk.tsx')
+    expect(ask).toMatch(/useLayoutEffect\(\(\) => \{\n\s+askedOnHome\(true\)\n\s+return \(\) => askedOnHome\(false\)\n\s+\}, \[\]\)/)
+    const run = read('web/src/theme/ink-runtime.ts')
+    // its own word, apart from the settings' and the first opening's: closing one of those over it does not bring the mark back
+    expect(run).toContain('if (covered || asked) return false')
+    expect(run).toMatch(/export function askedOnHome\(on: boolean\) \{\n\s+asked = on\n/)
+    expect(run.match(/\basked = /g)).toHaveLength(2)
+  })
 })
 
 const SHEETS = ['reciters/reciters-ink.css', 'reciters/downloads-ink.css', 'settings/settings-ink.css', 'lang/lang-ink.css', 'about/about-ink.css', 'about/sources-ink.css'].map((f) => `web/src/theme/${f}`)

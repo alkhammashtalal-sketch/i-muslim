@@ -65,7 +65,7 @@ function statusBar(night: boolean | null) {
  *  hash). There the root carries data-ink-home, and every rule of «حبر» but the bottom bar's stands aside
  *  (tokens-ink.css, ink-components.css); the bars and the meta tags are the home's own. */
 export const atHome = () => {
-  if (covered) return false
+  if (covered || asked) return false
   if (welcomeLang && location.pathname !== LANGUAGE) welcomeLang = false
   return !!document.querySelector('.wl') || welcomeLang || (location.pathname === '/' && (location.hash === '' || location.hash === '#'))
 }
@@ -85,6 +85,15 @@ export function coverHome(on: boolean) {
   if (moved) applyInk(shown)
   // over a page of the style nothing changes but whose word the clock takes
   else if (shown.style === 'ink') statusBar(shown.variant === 'night')
+}
+/** A question asked on the home is answered at the home's own address («/», App.tsx), and what shows is «اسأل», a page of the style
+ *  (theme/ask/AskInk.tsx): the home's mark is off while it shows. With it on, every shared rule of «حبر» stood aside there: the texts'
+ *  names kept the other look's white pill, too tight for them, and the commentaries' their frames. */
+let asked = false
+export function askedOnHome(on: boolean) {
+  asked = on
+  const shown = started?.shown()
+  if (markHome() && shown) applyInk(shown)
 }
 function markHome(): boolean {
   const root = document.documentElement
