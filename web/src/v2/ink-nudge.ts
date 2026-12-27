@@ -15,7 +15,7 @@
 //   - a text button's underline is part of its ink, as it is drawn in the words' colour.
 // Across, only the frames centred both ways (`both`) move, by their whole ink; the others keep their start and end.
 // Started by useInk (use-ink.ts) on a page or sheet, read lazily with it.
-import { afterFonts, canvas, fontOf, inkBox, lettersOf, readsInk, svgInk, textInk, union, type Box, type InkAxes } from './ink-centre'
+import { afterFonts, canvas, fontOf, inkBox, lettersOf, readsInk, scaleOf, svgInk, textInk, union, type Box, type InkAxes } from './ink-centre'
 
 /** Each frame and its axes, for every page and sheet that watches (the settings, «أهدافي», a goal's reminder). */
 export const NUDGE_FRAMES: Record<string, InkAxes> = {
@@ -159,20 +159,22 @@ function planOf(frame: HTMLElement, axes: InkAxes, g: CanvasRenderingContext2D, 
   const f = frame.getBoundingClientRect()
   if (f.width < 1 || f.height < 1) return null
   const { words, lone, icons } = partsOf(frame, g)
+  // what is written on it is in its own size, and what is measured is on the screen (the home's head is drawn at 430 and made smaller)
+  const s = scaleOf(frame)
   if (!words && !icons.length) return null
   const fc = (f.top + f.bottom) / 2
-  const y = words ? round(fc - mid(words)) : 0
+  const y = words ? round((fc - mid(words)) / s) : 0
   const padY = lone ? 0 : y
   let x = 0
   if (axes === 'both') {
     let all = words
     for (const [, b] of icons) all = union(all, b)
-    x = round((f.left + f.right) / 2 - midX(all!))
+    x = round(((f.left + f.right) / 2 - midX(all!)) / s)
   }
   const shifts: Plan['shifts'] = []
   if (lone && y) shifts.push([lone, y])
   for (const [svg, b] of icons) {
-    const t = round(fc - mid(b) - padY)
+    const t = round((fc - mid(b)) / s - padY)
     if (t) shifts.push([svg, t])
   }
   if (!padY && !x) return { frame, shifts }

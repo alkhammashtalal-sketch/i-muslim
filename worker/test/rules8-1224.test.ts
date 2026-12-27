@@ -74,11 +74,21 @@ describe('the audits’ frames centred by their ink, each watched where it is dr
     expect(SOURCES_INK).toEqual({ '.sr-row': 'y' })
     expect(DAILY_INK).toEqual({ '.dt-btn': 'both', '.dt-now-tag': 'both', '.dt-source': 'y' })
     expect(QURAN_INK).toEqual({ '.rd-shortcut': 'y' })
-    // on every page of «مزخرف», one watch on the shell; «حبر»'s frames are its own, and an element both watch has one axis in the two lists,
-    // or it stood in one place or another by whichever ran last
-    const page = Object.fromEntries(Object.entries(PAGE_INK).map(([sel, axes]) => [sel.replace(":root:not([data-style='ink']) ", ''), axes]))
-    expect(Object.keys(page).every((sel) => !sel.startsWith(':root'))).toBe(true)
-    expect(page).toEqual({ '.grade-badge': 'y', '.tool-badge': 'y', '.badge': 'y', '.tool-btn': 'both', '.segmented button': 'both', '.rdd-mushaf': 'y', '.ms-row': 'y', '.btn-quiet': 'both', '.rd-primary': 'both', '.rd-secondary': 'both', '.v2-chip': 'both', '.nm-list a': 'y' })
+    // on every page, one watch on the shell; an element that a page's own list names too has one axis in the two, or it stood in one place or
+    // another by whichever ran last («أضف هدفًا», 1.5 px beside itself)
+    const ornate = ":root:not([data-style='ink']) "
+    expect(Object.fromEntries(Object.entries(PAGE_INK).filter(([sel]) => !sel.startsWith(ornate)))).toEqual({ '.grade-badge': 'y', '.tool-badge': 'y', '.badge': 'y', '.v2-pill': 'y', '.tool-btn': 'both', '.segmented button': 'both' })
+    const own = Object.fromEntries(Object.entries(PAGE_INK).filter(([sel]) => sel.startsWith(ornate)).map(([sel, axes]) => [sel.slice(ornate.length), axes]))
+    expect(own).toEqual({
+      '.rdd-mushaf': 'y', '.ms-row': 'y', '.btn-quiet': 'both', '.rd-primary': 'both', '.rd-secondary': 'both', '.rd-chip': 'both', '.rd-tabs > button': 'both',
+      '.v2-chip': 'both', '.dt-chip': 'both', '.nm-list a': 'y', '.lsn-frame .stepper .btn': 'both',
+    })
+    // the other lists of the app, as they are written: a selector that ends in one of these classes says the same axes
+    const lists = (fs.readdirSync(path.resolve(__dirname, '../../web/src'), { recursive: true }) as string[]).filter((f) => /\.tsx?$/.test(f) && !f.endsWith('ink-frames-rules8.ts')).map((f) => read(`web/src/${f}`)).filter((t) => /Record<string, InkAxes>/.test(t))
+    expect(lists.length).toBeGreaterThan(20)
+    const said = lists.flatMap((t) => [...t.matchAll(/^\s*'([^'\n]+)': '(both|y)',/gm)].map((m) => [m[1], m[2]] as const))
+    const last = (sel: string) => (/\./.test(sel.split(' ').at(-1)!) ? sel.split(' ').at(-1)! : sel)
+    for (const [sel, axes] of Object.entries(PAGE_INK).map(([a, b]) => [a.replace(ornate, ''), b] as const)) for (const [other, theirs] of said) if (last(other) === last(sel)) expect(theirs, `${other} beside ${sel}`).toBe(axes)
   })
 
   it('a section’s title is centred in its cartouche as it is drawn: its box is as far under the band’s as the picture is', () => {

@@ -15,27 +15,35 @@ export const OCC_INK: Record<string, InkAxes> = { '.mh-occ': 'both' }
 export const BAND_INK: Record<string, InkAxes> = { '.mh-band-h': 'y' }
 /** The bar's language button on every page under the short sky (the globe and «العربية», 2 px low). */
 export const BAR_INK: Record<string, InkAxes> = { '.v2-lang-pill': 'both' }
-/** On every page and sheet of the app, in «مزخرف»: a hadith's grade, «مطابق للمصدر», the translation's name, and the reader's choices (the
- *  mushafs, «الكلمة» and «الجذر», the fonts), 1 to 4 px off as the Mac's rules check found them (rules-screens-1225, 27 December 2026). «حبر» has
- *  frames of its own (theme/kit/frames.ts), and its home stands aside. A list told by the page's style: one watch, on the app's shell. */
-export const PAGE_INK: Record<string, InkAxes> = Object.fromEntries(
-  (
-    [
-      ['.grade-badge', 'y'],
-      ['.tool-badge', 'y'],
-      ['.badge', 'y'],
-      ['.tool-btn', 'both'],
-      ['.segmented button', 'both'],
-      ['.rdd-mushaf', 'y'],
-      ['.ms-row', 'y'],
-      ['.btn-quiet', 'both'],
-      ['.rd-primary', 'both'],
-      ['.rd-secondary', 'both'],
-      ['.v2-chip', 'both'],
-      ['.nm-list a', 'y'],
-    ] as const
-  ).map(([sel, axes]) => [`:root:not([data-style='ink']) ${sel}`, axes]),
-)
+/** On every page and sheet of the app: a hadith's grade, «مطابق للمصدر», the translation's name, and the choices and buttons with no list of
+ *  their own, 1 to 4 px off as the Mac's rules check found them (rules-screens-1225, 27 December 2026). One watch, on the app's shell. An
+ *  element that a page's own list names too has the same axes in both (worker/test/rules8-1224.test.ts). */
+export const PAGE_INK: Record<string, InkAxes> = {
+  '.grade-badge': 'y',
+  '.tool-badge': 'y',
+  '.badge': 'y',
+  '.v2-pill': 'y',
+  '.tool-btn': 'both',
+  '.segmented button': 'both',
+  // «حبر» has its own for these (theme/kit/frames.ts, theme/reader/SheetFrames.tsx), and its home stands aside
+  ...Object.fromEntries(
+    (
+      [
+        ['.rdd-mushaf', 'y'],
+        ['.ms-row', 'y'],
+        ['.btn-quiet', 'both'],
+        ['.rd-primary', 'both'],
+        ['.rd-secondary', 'both'],
+        ['.rd-chip', 'both'],
+        ['.rd-tabs > button', 'both'],
+        ['.v2-chip', 'both'],
+        ['.dt-chip', 'both'],
+        ['.nm-list a', 'y'],
+        ['.lsn-frame .stepper .btn', 'both'],
+      ] as const
+    ).map(([sel, axes]) => [`:root:not([data-style='ink']) ${sel}`, axes]),
+  ),
+}
 /** «المكتبة»: «اقرأ» and «افتح المصدر» with their icons (3.5 px off, low in Arabic and high in Latin letters). */
 export const LIB_INK: Record<string, InkAxes> = { '.lib-actions .sr-btn': 'both' }
 /** «المصادر»: each row's name and line together in the row (3 to 6 px low), up and down (their start kept). */
