@@ -22,10 +22,12 @@ const PLACES: [Lang, string][] = [
   ['az', 'İnsan|lardan kəffa|rəsi Qəbir|ləri'],
   ['uz', 'Ҳожат|хона Одам|лардан қўрққа|нингизда каффо|рати Қабр|ларни табрик|лаш'],
 ]
-// Malayalam and Tamil: between two letters whole with their vowels, where print goes on with no hyphen
+// Malayalam and Tamil: between two letters whole with their vowels, where print goes on with no hyphen. By the widths of Android's own faces for
+// them (Noto Sans), a quarter wider than the iPhone's: the last three and the last four of these are parted on Android alone, and no other of their words is wider
+// than the narrowest column, 4.6rem (the widest left: 73.6 and 72.8 points)
 const BARE: [Lang, string][] = [
-  ['ml', 'നമസ്കാര|ത്തിനുള്ള അവസാനി|പ്പിക്കൽ ഭയപ്പെ|ടുമ്പോൾ അനു|ശോചനം സന്ദർ|ശിക്കൽ നോമ്പു|തുറ'],
-  ['ta', 'நோயாளி|யைச் அஞ்சும்|போது'],
+  ['ml', 'നമസ്കാര|ത്തിനുള്ള അവസാനി|പ്പിക്കൽ ഭയപ്പെ|ടുമ്പോൾ അനു|ശോചനം സന്ദർ|ശിക്കൽ നോമ്പു|തുറ സ്വപ്ന|ങ്ങൾ ഇസ്തി|ഖാറ ശൗചാ|ലയം'],
+  ['ta', 'நோயாளி|யைச் அஞ்சும்|போது பள்ளி|வாசல் கப்ரு|களைச் இஸ்தி|காரா பிறை|யைக்'],
 ]
 const SOFT = '\u00ad'
 const NONE = '\u200b'
