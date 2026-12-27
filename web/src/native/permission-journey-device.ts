@@ -9,9 +9,9 @@ import { acceptDefaults, declineRows, DEFAULTS_LIVE, firstRun, journeyRows, type
 import { deviceStorage } from '../storage/device'
 import { cardAction, cardShown, dismissCard, journeyDue, JOURNEY_KEY, nextCard, readLedger, runJourney, skipJourney, stepsFor, type Device, type Features, type JourneyDeps, type JourneyLedger, type Perm, type PermState } from './permission-journey'
 import { loadPushPrefs } from '../v2/daily/push'
-import { loadAdhanPrefs } from './adhan-prefs'
+import { loadAdhanPrefs, modeFor } from './adhan-prefs'
 import { loadAlarmPrefs, saveAlarmPrefs } from './fajr-alarm'
-import { markSoundSheetAsked } from './alert-sounds'
+import { loadSoundPrefs, markSoundSheetAsked } from './alert-sounds'
 import { loadAdhkarReminders, loadExtraReminders, loadOccasions } from './alert-prefs'
 import { anyExtraOn } from './reminders'
 import { anyOccasionOn } from './occasions'
@@ -167,13 +167,19 @@ async function afterStep(p: Perm, s: PermState, lang: string, fajr: boolean): Pr
 }
 
 /** The Fajr alarm set, and saved on only once the native side has it (native/device.ts leaves Fajr out of the «always»
- *  alarms while the pref reads on, so «on» must never be saved without it). */
+ *  alarms while the pref reads on, so «on» must never be saved without it). «noData»: it has it, and sets the alarms when
+ *  the times are written, as the place was only just given. It rings the Fajr adhan of the chosen muezzin («يكون الأذان
+ *  دائمًا … مو منبه الجوال», adhan-prefs.ts `always`); a person who chose a calm tone or none for Fajr keeps the phone's. */
 async function enableFajr(lang: string): Promise<boolean> {
   const { FajrAlarm } = await import('./fajr-alarm')
   const { ALARM_TEXT } = await import('./alarm-strings')
-  const r = await FajrAlarm.enable({ sound: null, stop: (ALARM_TEXT[lang] ?? ALARM_TEXT.ar).stop })
-  if (r.ok) saveAlarmPrefs({ on: true, sound: 'default' })
-  return r.ok
+  const { alarmClip, ALWAYS_MODES } = await import('./adhan-always')
+  const adhan = loadAdhanPrefs()
+  const file = ALWAYS_MODES.includes(modeFor(adhan, 'fajr', loadSoundPrefs().prayer)) ? alarmClip('fajr', adhan) : null
+  const r = await FajrAlarm.enable({ sound: file, stop: (ALARM_TEXT[lang] ?? ALARM_TEXT.ar).stop })
+  const on = r.ok || r.error === 'noData'
+  if (on) saveAlarmPrefs(file ? { on: true, sound: 'adhan', file } : { on: true, sound: 'default' })
+  return on
 }
 
 /** The person's choices on the journey's screen: the rows switched off (an update's notice) and the Fajr alarm's switch
