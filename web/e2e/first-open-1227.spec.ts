@@ -206,12 +206,13 @@ for (const lang of ['ar', 'en'] as const)
     await expect(card).toHaveCount(0)
   })
 
-// the page at its longest: iOS 26, nothing allowed yet, on an update and on a new install
+// the page at its longest: iOS 26, nothing allowed yet, on an update and on a new install; its light is the night's while no place is kept,
+// so an update that kept its place stands beside them, on the day's paper
 for (const [w, h] of [
   [320, 568],
   [390, 844],
 ] as const)
-  for (const kind of ['upgrade', 'fresh'] as const)
+  for (const kind of ['upgrade', 'fresh', 'by day'] as const)
     test(`the page at its longest: nothing past its side, cut, glued or a card in a card, and both buttons whole, in six languages (${kind}, ${w})`, async ({ browser }) => {
       test.setTimeout(300_000)
       const bad: string[] = []
@@ -220,14 +221,17 @@ for (const [w, h] of [
         const page = await ctx.newPage()
         await asPhone(page, { notifications: 'prompt', place: 'prompt', alarmKit: true })
         await at(page)
-        if (kind === 'upgrade') await before(page, lang, false)
+        if (kind !== 'fresh') await before(page, lang, kind === 'by day')
         await page.goto(`/?lang=${lang}`)
         await start(page)
         const j = page.getByTestId('journey')
-        await expect(j).toHaveAttribute('data-kind', kind)
+        await expect(j).toHaveAttribute('data-kind', kind === 'fresh' ? 'fresh' : 'upgrade')
+        if (kind === 'by day') await expect(j).not.toHaveAttribute('data-light', 'night')
+        else await expect(j).toHaveAttribute('data-light', 'night')
         await expect(j).toHaveAttribute('lang', lang)
         await expect(j.getByTestId('journey-fajr')).toBeVisible()
-        await expect(j.getByTestId('journey-perms').getByRole('listitem')).toHaveCount(3)
+        await expect(j.getByTestId('journey-perms')).toBeVisible()
+        if (kind !== 'by day') await expect(j.getByTestId('journey-perms').getByRole('listitem')).toHaveCount(3)
         await page.evaluate(() => document.fonts.ready)
         await page.waitForTimeout(500)
         const say = (x: string) => bad.push(`${lang}: ${x}`)
@@ -235,7 +239,7 @@ for (const [w, h] of [
         const over = await j.evaluate((e) => e.scrollWidth - e.clientWidth)
         if (over > 0) say(`wider than the screen by ${over}`)
         const seen = async (y: number, most: number) => {
-          if (y === 0 || y >= most) await test.info().attach(`journey-${kind}-${lang}-${w}-${y ? 'foot' : 'top'}`, { body: await page.screenshot(), contentType: 'image/png' })
+          if (y === 0 || y >= most) await test.info().attach(`journey-${kind.replace(' ', '-')}-${lang}-${w}-${y ? 'foot' : 'top'}`, { body: await page.screenshot(), contentType: 'image/png' })
         }
         for (const f of await walk(page, lang, '[data-testid="journey"]', seen)) say(f)
         if (w === 390) for (const f of await axe(page, '[data-testid="journey"]')) say(f)
