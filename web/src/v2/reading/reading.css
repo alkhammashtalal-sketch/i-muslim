@@ -863,6 +863,10 @@
     0 1px 2px var(--sh1),
     0 12px 32px var(--sh2);
 }
+/* where the writing is: the box's own line, as the languages' search has it (lang.css); the field draws no ring */
+.rd-search:focus-within {
+  border-color: var(--primary);
+}
 .rd-search input {
   flex: 1;
   min-width: 0;
