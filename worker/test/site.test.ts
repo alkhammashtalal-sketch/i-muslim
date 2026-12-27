@@ -441,10 +441,23 @@ describe('the privacy policy', () => {
   const en = visibleText(read('en/privacy.html'))
 
   it('carries its date of last update', () => {
-    // the weather's line as 1.4.0 has the looks (25 December), the same day in all ten pages.
-    for (const p of POLICY) expect(read(p.file), p.file).toMatch(/<time datetime="2026-12-25">/)
-    expect(ar).toContain('آخر تحديث: ٢٥ ديسمبر ٢٠٢٦')
-    expect(en).toContain('Last updated: 25 December 2026')
+    // what the app asks our server by itself, said (27 December), the same day in all ten pages.
+    for (const p of POLICY) expect(read(p.file), p.file).toMatch(/<time datetime="2026-12-27">/)
+    expect(ar).toContain('آخر تحديث: ٢٧ ديسمبر ٢٠٢٦')
+    expect(en).toContain('Last updated: 27 December 2026')
+  })
+
+  it('names what the app asks our server for by itself, in every language: the announced date (closed too), the latest version, the texts', () => {
+    // web/src/v2/daily/store.ts and the phones' own reading of it, web/src/native/update-check.ts, web/src/native/offline.ts
+    const HIJRI: Record<string, RegExp> = { ar: /التاريخ الهجري المعلن \(/, en: /announced Hijri date \(/, ur: /ہجری تاریخ \(/, id: /Hijriah yang diumumkan \(/, ms: /Hijrah yang diumumkan \(/, tr: /hicri tarih \(/, fr: /date hégirienne annoncée \(/, es: /hégira anunciada \(/, bn: /হিজরি তারিখ \(/, hi: /हिजरी तारीख़ \(/ }
+    for (const p of POLICY) {
+      const line = read(p.file).split('id="p-server"')[1].match(/<p>([^<]+)<\/p>/)![1]
+      expect(line, p.file).toMatch(HIJRI[p.lang])
+      // three things after the first colon, then the rest, which the person asks for
+      expect(line.split(/ ?: ?/).length, p.file).toBe(3)
+    }
+    expect(ar).not.toContain('ولا يصل إليه شيء إلا حين تطلب')
+    expect(en).not.toContain('nothing reaches it unless')
   })
 
   it('names, in both languages, what part ب of reply 0033 asks for', () => {
