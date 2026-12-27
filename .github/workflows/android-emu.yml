@@ -36,6 +36,10 @@ on:
         description: 'the emulator’s drawing modes to try, in order (empty: cloud.sh’s own)'
         type: string
         default: ''
+      pages:
+        description: 'walk: a part of its pages («1/2», «2/2»), or pages by name («wudu hajj»); empty: all'
+        type: string
+        default: ''
 permissions:
   contents: read
 jobs:
@@ -88,6 +92,7 @@ jobs:
       RELEASE_FLAGS: ${{ inputs.flags || 'premium' }}
       CHECK: ${{ inputs.check || 'back' }}
       GPUS: ${{ inputs.gpus }}
+      PAGES: ${{ inputs.pages }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:

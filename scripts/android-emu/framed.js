@@ -4,6 +4,12 @@
   const old = Number((/Chrome\/(\d+)/.exec(navigator.userAgent) || [])[1]) < 84
   const top = [...document.querySelectorAll('dialog[open]')].pop() || document.querySelector('.shell') || document.body
   const seen = (e, s) => s.display !== 'none' && s.visibility !== 'hidden' && e.getClientRects().length
+  const held = (e) => {
+    const q = e.getBoundingClientRect(), c = getComputedStyle(e), top = q.top + parseFloat(c.paddingTop), bottom = q.bottom - parseFloat(c.paddingBottom)
+    return { left: q.left, right: q.right, top, bottom, height: bottom - top }
+  }
+  // in a box of one point, cut: what a screen reader alone reads, at whatever depth
+  const unseen = (e) => { for (let x = e, i = 0; x && i < 6; x = x.parentElement, i++) if (x.clientWidth <= 2 && getComputedStyle(x).position === 'absolute' && getComputedStyle(x).overflowX === 'hidden') return true; return false }
   const look = (e, frame) => {
     const s = getComputedStyle(e)
     if (!seen(e, s) || e.tagName === 'svg' || e.tagName === 'CANVAS') return
@@ -15,7 +21,8 @@
     if (old && flex && gap > 0) {
       const kids = [...e.children].filter((k) => { const c = getComputedStyle(k); return seen(k, c) && c.position !== 'absolute' && c.position !== 'fixed' && k.getBoundingClientRect().width > 0 && !(parseFloat(c.marginLeft) < 0 || parseFloat(c.marginRight) < 0) })
       for (let i = 1; i < kids.length; i++) {
-        const a = kids[i - 1].getBoundingClientRect(), b = kids[i].getBoundingClientRect()
+        // (what each holds, without its padding above and below: a link's frame for the finger, 23 points over its words, is no part of its line)
+        const a = held(kids[i - 1]), b = held(kids[i])
         // two lines of a row that wraps, though the boxes of one reach a little into the other's
         if (Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top) < Math.min(a.height, b.height) / 2) continue
         // (a link's frame for the finger is taller than its line and reaches back over the one before: it is on the next line if its middle is under all of that)
@@ -44,12 +51,12 @@
     const p = n.parentElement, s = p && getComputedStyle(p)
     if (!p || !seen(p, s) || /^(SCRIPT|STYLE|TEXTAREA)$/.test(p.tagName) || p.getBoundingClientRect().top > innerHeight * 3) continue
     // written from top to bottom (a book's back), or in the box of one point that a screen reader alone reads: each letter is under the last there
-    if (/^vertical/.test(s.writingMode) || [p, p.parentElement].some((x) => x && x.clientWidth <= 2 && getComputedStyle(x).position === 'absolute')) continue
+    if (/^vertical/.test(s.writingMode) || unseen(p)) continue
     const words = /[A-Za-z\u0621-\u064a\u0671-\u06d3]{2,24}(?![A-Za-z\u0610-\u06ed])/g
     for (let m = words.exec(n.data); m; m = words.exec(n.data)) {
       const at = (i) => { r.setStart(n, i); r.setEnd(n, i + 1); return r.getBoundingClientRect() }
       const a = at(m.index), b = at(m.index + m[0].length - 1)
-      if (a.height > 0 && b.height > 0 && b.top > a.top + a.height / 2) { out.push('the word «' + m[0] + '» broken in two (' + name(p) + ', ' + Math.round(a.top) + ' and ' + Math.round(b.top) + ', in «' + n.data.slice(Math.max(0, m.index - 14), m.index + 22).trim() + '»)'); break }
+      if (a.height > 0 && b.height > 0 && b.top > a.top + a.height / 2) { out.push('the word «' + m[0] + '» broken in two (' + [p.parentElement && p.parentElement.parentElement, p.parentElement, p].filter(Boolean).map((x) => name(x) + ' ' + Math.round(x.getBoundingClientRect().width)).join(' > ') + ', ' + Math.round(a.top) + ' and ' + Math.round(b.top) + ', in «' + n.data.slice(Math.max(0, m.index - 14), m.index + 22).trim() + '»)'); break }
     }
   }
   // the ayah's number in the Complex's own ring, where this web view turns its digits round (12 drawn «٢١»): only as a run from right to left

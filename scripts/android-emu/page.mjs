@@ -554,7 +554,13 @@ async function walk(lang) {
   all.agent = await js('navigator.userAgent')
   say(`== every page in «${lang}», ${(all.agent.match(/Android \d+/) || [''])[0]}, web view ${(all.agent.match(/Chrome\/[\d.]+/) || [''])[0]}`)
   let before = ''
-  for (const [key, ways, last] of WALK) {
+  // PAGES: a part of the list («2/2»: Android 10 does not reach its end in an hour), or pages by their names
+  const part = /^(\d+)\/(\d+)$/.exec(process.env.PAGES || ''), named = part ? [] : (process.env.PAGES || '').split(/\s+/).filter(Boolean)
+  const size = part ? Math.ceil(WALK.length / part[2]) : 0
+  const list = part ? WALK.slice((part[1] - 1) * size, part[1] * size) : named.length ? WALK.filter(([k]) => named.includes(k)) : WALK
+  if (!list.length) throw new Error(`no page of the walk is called «${process.env.PAGES}»`)
+  say(`   ${list.length} of its ${WALK.length} pages`)
+  for (const [key, ways, last] of list) {
     const [to, ...also] = ways.split('|')
     const touch = last === '=' ? '' : last
     let why = ''
