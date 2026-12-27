@@ -42,8 +42,9 @@ BARE = {'next-small': 'vi', 'wird-small': 'ru sw so tl ml vi', 'fastlist-small':
 # and at night alone: «الصيام» small is then the fasting's calendar itself
 BARE_AT_NIGHT = {'fasting-small': BARE['fastlist-small']}
 # by night two stars of the plain sky stand side by side beside the moon, 15.5 across together, and make way for the ornament: their place, in
-# points, where no view writes
+# points, where no view writes in a language read from the left (from the right the prayer's name stands there: no exception in those)
 TWO_STARS = {'sun-lapis-medium': (316, 28, 340, 48), 'sun-gilded-medium': (316, 28, 340, 48)}
+FROM_THE_RIGHT = {'ar', 'ur', 'fa', 'ps', 'ku'}
 
 
 def changed(a: np.ndarray, b: np.ndarray) -> np.ndarray:
@@ -123,7 +124,7 @@ def main() -> int:
                     bad.append(f'{name}: missing (the pictures are not of one size)'); continue
                 k = pics['plain'].width / SIZE[a.device][w.rsplit('-', 1)[1]]
                 px = {kind: np.asarray(p, int) for kind, p in pics.items()}
-                if lost(px['plain'], px['bare'], k, TWO_STARS.get(w, ()) if moment == 'night' else ()):
+                if lost(px['plain'], px['bare'], k, TWO_STARS.get(w, ()) if moment == 'night' and lang not in FROM_THE_RIGHT else ()):
                     bad.append(f'{name}: lost')
                 for kind in ('ramadan', 'eidFitr'):
                     r = measure(px[kind], px['bare'], pics['words'], k)
