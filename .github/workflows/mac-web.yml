@@ -1,0 +1,102 @@
+# Browser specs on GitHub's Mac (27 December 2026): the ink of a word in its frame is judged with the phone's fonts as the phone draws
+# them, so those checks skip themselves on GitHub's Linux and waited for the project's one Mac, where a turn is fifty minutes. Here the same
+# specs run on macos-15, in parts beside each other. The app is built without data/ (not in git, CLAUDE.md §7): what needs it stays with the
+# project's Mac. No signing, no secret.
+#   gh workflow run mac-web.yml --ref ios-sim-1224 -f ref=<full sha> -f flags=premium -f only="e2e/rules-screens-1225.spec.ts" -f grep=", ornate:" -f parts='[1,2,3,4]'
+name: mac-web
+run-name: "mac ${{ inputs.flags || 'store' }}: ${{ inputs.only || 'registering' }} on ${{ inputs.ref }}"
+on:
+  # the first push registers it; after it, by hand
+  push:
+    branches: ['ios-sim-12[0-9][0-9]']
+    paths: ['.github/workflows/mac-web.yml']
+  workflow_dispatch:
+    inputs:
+      ref:
+        description: 'the commit under test'
+        type: string
+        required: true
+      flags:
+        description: 'the build switches (web/release-flags.json)'
+        type: choice
+        options: [store, premium]
+        default: store
+      server:
+        description: 'dev: vite with the v11 server; preview: the build'
+        type: choice
+        options: [dev, preview]
+        default: dev
+      only:
+        description: 'the specs, with spaces between them'
+        type: string
+        required: true
+      grep:
+        description: 'of their tests, those whose name has this'
+        type: string
+        default: ''
+      pages:
+        description: 'for rules-screens: these pages alone, with commas between them (RULES_ONLY)'
+        type: string
+        default: ''
+      parts:
+        description: 'the parts it is shared between, as a list: [1] or [1,2,3,4,5]'
+        type: string
+        default: '[1]'
+permissions:
+  contents: read
+jobs:
+  specs:
+    if: ${{ github.event_name == 'workflow_dispatch' }}
+    runs-on: macos-15
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ${{ fromJSON(inputs.parts || '[1]') }}
+    env:
+      RELEASE_FLAGS: ${{ inputs.flags }}
+      SERVER: ${{ inputs.server }}
+      ONLY: ${{ inputs.only }}
+      GREP: ${{ inputs.grep }}
+      RULES_ONLY: ${{ inputs.pages }}
+      RULES_OUT: ${{ github.workspace }}/rules
+      SHOTS: ${{ github.workspace }}/shots
+      PART: ${{ matrix.part }}/${{ strategy.job-total }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with: { ref: '${{ inputs.ref }}' }
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with: { node-version: '24' }
+      - run: cd worker && npm ci
+      # the image has Google Chrome (images/macos/macos-15-arm64-Readme.md)
+      - run: cd web && npm ci && "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --version
+      - name: The specs
+        run: |
+          cd web
+          [ -n "$RULES_ONLY" ] || unset RULES_ONLY
+          if [ "$SERVER" = dev ]; then
+            (VITE_API_PROXY=https://i-muslim-v11.alkhammashtalal.workers.dev npx vite --port 8802 --strictPort > ../vite.log 2>&1 &)
+          else
+            npx vite build > /dev/null
+            if [ "$RELEASE_FLAGS" = premium ]; then
+              RELEASE_FLAGS=store npx vite build --outDir dist-store > /dev/null
+              (npx vite preview --outDir dist-store --port 8805 --strictPort > /dev/null 2>&1 &)
+              export OLD_URL=http://localhost:8805 POLISH_G1=1 ADHKAR_FOCUS=1
+            fi
+            (npx vite preview --port 8802 --strictPort > ../vite.log 2>&1 &)
+          fi
+          for i in $(seq 90); do curl -sf -o /dev/null http://localhost:8802/ && break; sleep 1; done
+          read -ra SPECS <<< "$ONLY"
+          EXTRA=(); [ -z "$GREP" ] || EXTRA=(--grep "$GREP")
+          BASE_URL=http://localhost:8802 PLAYWRIGHT_JSON_OUTPUT_NAME="$GITHUB_WORKSPACE/pw-mac-${{ matrix.part }}.json" npx playwright test "${SPECS[@]}" ${EXTRA[@]+"${EXTRA[@]}"} --project=mobile --shard="$PART" --workers=1 --reporter=list,json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
+        if: always()
+        with:
+          name: playwright-shard-${{ matrix.part }}
+          path: |
+            pw-*.json
+            vite.log
+            web/test-results/
+            shots/
+            rules/
+          retention-days: 14
