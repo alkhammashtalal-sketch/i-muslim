@@ -10,7 +10,7 @@ import type { Lang, PassageResponse } from '../../shared/api'
 import { appFileOf, REVIEWED_LANGS } from '../../shared/app-files'
 import { pushMessage } from '../../web/src/daily/notify-text'
 import { STRINGS } from '../../web/src/i18n'
-import { appCopyOf, fromAppCopy } from '../../web/src/native/app-copy'
+import { appCopyOf, ayatOf, fromAppCopy, type AyahTime } from '../../web/src/native/app-copy'
 import { planAlerts } from '../../web/src/native/bells'
 import { toNotification } from '../../web/src/native/notify'
 import { ASK_ABOVE_BYTES, createOffline, type Kv, type MeaningsStatus } from '../../web/src/native/offline'
@@ -239,10 +239,46 @@ describe('4. /config/hijri.json and the reviewed translations through /api/, the
     const vite = read('web/vite.config.ts')
     const native = vite.slice(vite.indexOf("name: 'muslim-native-shell'"), vite.indexOf('__ASK_MOCK__'))
     expect(vite.split('appCopyOf(').length).toBe(2)
-    expect(native).toContain("const explain = path.resolve(outDir, 'explain')")
-    expect(native).toContain('const copy = appCopyOf(`explain/${l}/${f}`, whole)')
+    expect(native).toContain("for (const top of ['explain', 'recitation']) {\n        const dir = path.resolve(outDir, top)")
+    expect(native).toContain('const copy = appCopyOf(`${top}/${l}/${f}`, whole)')
     expect(vite.match(/\bnative\s*\? nativeShell\b/g)).toHaveLength(1)
     expect(read('web/src/native/boot.ts')).toContain('return fromAppCopy(rel, text)')
+  })
+  it('the apps carry a sura’s timing with each end written once, and the player counts it out again: every reciter’s every file, to the letter', () => {
+    const dir = path.join(PUBLIC, 'recitation')
+    const [wrong, kept]: string[][] = [[], []]
+    let [files, ayat, saved] = [0, 0, 0]
+    for (const r of fs.readdirSync(dir).filter((x) => /^\d+$/.test(x)))
+      for (const f of fs.readdirSync(path.join(dir, r)).filter((x) => /^\d{1,3}\.json$/.test(x))) {
+        const rel = `recitation/${r}/${f}`
+        const whole = fs.readFileSync(path.join(PUBLIC, rel), 'utf8')
+        const copy = appCopyOf(rel, whole)
+        const t = JSON.parse(copy) as { ayat: AyahTime[] }
+        if (JSON.stringify({ ...t, ayat: ayatOf(t.ayat) }) !== whole) wrong.push(rel)
+        if (copy === whole) kept.push(rel)
+        files++
+        ayat += t.ayat.length
+        saved += Buffer.byteLength(whole) - Buffer.byteLength(copy)
+      }
+    expect(wrong).toEqual([])
+    expect(kept).toEqual([])
+    expect(files).toBeGreaterThan(10_000)
+    expect(ayat).toBeGreaterThan(500_000)
+    expect(saved).toBeGreaterThan(8_000_000)
+  })
+  it('… a silence between two ayat, a file that is not in that form, the reciter’s list; and the only place that reads a timing counts it out', () => {
+    const rel = 'recitation/20/112.json'
+    const t = '{"sura":112,"read":20,"audio":"x","ayat":[[1,4900,7540],[2,7540,10720],[3,11000,13080],[4,13000,16120]],"basmala":[0,4900]}'
+    expect(appCopyOf(rel, t)).toBe('{"sura":112,"read":20,"audio":"x","ayat":[[4900,2640],3180,[280,2080],[-80,3120]],"basmala":[0,4900]}')
+    expect(ayatOf(JSON.parse(appCopyOf(rel, t)).ayat)).toEqual([[1, 4900, 7540], [2, 7540, 10720], [3, 11000, 13080], [4, 13000, 16120]])
+    // as the web has it, and Quran Foundation's: untouched
+    expect(ayatOf([[1, 0, 10], [2, 12, 20]])).toEqual([[1, 0, 10], [2, 12, 20]])
+    expect(ayatOf([])).toEqual([])
+    for (const x of ['{"ayat":[[2,0,5]]}', '{"ayat":[[1,0,5.5]]}', '{"ayat":[[1,0]]}', '{"ayat":[1,2]}', '{"ayat": [[1,0,5]]}', '{"suras":[1]}', '{}']) expect(appCopyOf(rel, x), x).toBe(x)
+    for (const other of ['recitation/20/index.json', 'api/qf/recitation/20/112.json', 'recitation/x/1.json']) expect(appCopyOf(other, t), other).toBe(t)
+    expect(read('web/src/quran/recitation.ts')).toContain('.then((t) => ({ ...t, ayat: ayatOf(t.ayat) }))')
+    const src = (fs.readdirSync(path.join(WEB, 'src'), { recursive: true }) as string[]).filter((f) => /\.tsx?$/.test(f) && /`\/recitation\//.test(read(`web/src/${f}`)))
+    expect(src.sort()).toEqual(['quran/downloads.ts', 'quran/recitation.ts'])
   })
 })
 
