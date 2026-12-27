@@ -116,9 +116,11 @@ export const DEFAULT_ON: Readonly<Record<OccasionKey, boolean>> = Object.freeze(
 })
 
 /** The server's part (web/public/config/hijri.json `occasions`): per occasion its kill switch and its hour; and for the
- *  two Eids alone the day announced (`date`, a civil day, YYYY-MM-DD) and the time zones it was announced for (`zones`,
- *  IANA names). */
-export type OccasionConfig = Partial<Record<OccasionKey, { on?: boolean; switchAt?: SwitchAt; date?: string; zones?: string[] }>>
+ *  two Eids alone the day announced (`date`, a civil day, YYYY-MM-DD), the time zones it was announced for (`zones`,
+ *  IANA names), and how many days its look stands (`days`, 1 to 4; one when not said). `switchAt` «maghrib» begins an Eid at the
+ *  Maghrib before its day. Both wait for the Sharia reviewer (occasions.md §5, questions 1 and 2) and are the server's, so that his
+ *  answer needs no new version of the app; unsaid, an Eid is its day's Fajr to its Maghrib. */
+export type OccasionConfig = Partial<Record<OccasionKey, { on?: boolean; switchAt?: SwitchAt; date?: string; zones?: string[]; days?: number }>>
 
 const KEYS = new Set<string>(OCCASIONS.map((o) => o.key))
 /** The two Eids: shown by the server's announcement alone (eidNow), never by a date computed here. */
@@ -186,6 +188,7 @@ export function parseOccasionConfig(raw: unknown): OccasionConfig {
     if (isEid(k as OccasionKey)) {
       if (civilDay(x.date)) one.date = x.date as string
       // a list that is no list of names is nobody's, never everybody's
+      if (Number.isInteger(x.days) && (x.days as number) >= 1 && (x.days as number) <= 4) one.days = x.days as number
       if ('zones' in x) one.zones = Array.isArray(x.zones) ? x.zones.filter((z): z is string => typeof z === 'string') : []
     }
     out[k as OccasionKey] = one
@@ -261,9 +264,13 @@ export function eidNow(key: OccasionKey, c: OccasionContext): boolean {
   const zones = [c.timeZone, c.phoneZone ?? c.timeZone]
   const day = announcedDay(key, c.config, zones)
   if (!day || !occasionOn(key, c.config)) return false
-  if (zones.some((z) => daysApart(ymdIn(c.now, z), day) !== 0)) return false
-  const t = c.times?.(day)
-  return !!t && c.now.getTime() >= t.fajr && c.now.getTime() < t.maghrib
+  // (its look alone, from the evening before or for more than its day, where the server says so: OccasionConfig)
+  const eve = c.config[key]?.switchAt === 'maghrib'
+  const last = (c.config[key]?.days ?? 1) - 1
+  if (zones.some((z) => { const n = daysApart(day, ymdIn(c.now, z)); return n < (eve ? -1 : 0) || n > last })) return false
+  const from = eve ? c.times?.(addDays(day, -1))?.maghrib : c.times?.(day)?.fajr
+  const to = c.times?.(addDays(day, last))?.maghrib
+  return from !== undefined && to !== undefined && c.now.getTime() >= from && c.now.getTime() < to
 }
 
 /** On the night after a month's twenty-ninth, from its Maghrib to the next day's Fajr, while nobody has said whether the month goes

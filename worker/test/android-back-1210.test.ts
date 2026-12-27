@@ -265,8 +265,10 @@ describe('Android back button (Testers Community report, 10 Dec)', () => {
     }
     expect([...new Set(marked)].sort()).toEqual(['Builder', 'SkyCard', 'SkyViewer', 'SkyWhole', 'TafsirBox', 'TasbihInk', 'TasbihPremium'])
     // the builder's own two questions are inside it, and its Esc answers them; the new version's page is asked for before every
-    // mark; the rest are left as the welcome is
-    expect([...new Set(unmarked)].sort()).toEqual(['Builder', 'Journey', 'JourneyInk', 'UpdatePrompt', 'Welcome'])
+    // mark, and so is «أيقونة المناسبات»'s one question, which is that page (its «أبقِ أيقونتي» the back button's answer); the rest are
+    // left as the welcome is
+    expect([...new Set(unmarked)].sort()).toEqual(['Builder', 'Journey', 'JourneyInk', 'OccasionIcon', 'UpdatePrompt', 'Welcome'])
+    expect(fs.readFileSync(path.join(src, 'native/OccasionIcon.tsx'), 'utf8')).toMatch(/className=\{`up-page [\s\S]*className="up-later" onClick=\{\(\) => onAnswer\(false\)\}/)
     for (const f of new Set(marked)) expect(fs.readFileSync(path.join(src, files.find((x) => x.endsWith(`/${f}.tsx`))!), 'utf8'), f).toContain("'Escape'")
   })
 

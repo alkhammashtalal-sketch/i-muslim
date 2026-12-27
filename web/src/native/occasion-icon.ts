@@ -1,0 +1,104 @@
+// «أيقونة المناسبات» (Talal, 27 December 2026 15:30: «حتى أيقونة التطبيق لو تسوي لها شيء لرمضان وتتعدل تلقائيا مع دخلة رمضان أو
+// العيد وزي كذا أنا موافق، وبعد العيد وبعد رمضان وكذا خلاص ترجع زي ما كانت»): the icon follows the occasion the app shows
+// (occasions/occasion-store.ts: the server's announcement, its switch, «مظهر المناسبات»), and returns to the person's own.
+//
+// It is asked once, at the first occasion, and never again: the icon is the person's own Home Screen, and iOS shows its own notice
+// at every change, which nobody should meet unasked. After one «نعم» it changes and returns by itself. What it cannot do, and
+// says so: neither system lets it change with the app never opened, so it follows the first opening after Maghrib.
+//
+// This file is the rule and what is kept; OccasionIcon.tsx asks, at rest on the home page alone.
+import { deviceStorage } from '../storage/device'
+import { firstRun } from './first-run-defaults'
+import { JOURNEY_KEY, readLedger } from './permission-journey'
+import { platform } from './platform'
+import { APP_ICONS, currentAppIcon, isOccIcon, setAppIcon, type AnyIconId, type AppIconId, type OccIconId } from './app-icon'
+
+/** Kept with the other choices (a `muslim.*` key, so the backup file holds it). */
+export const ICON_KEY = 'muslim.occasions.icon.v1'
+/** `wish`: the answer, or none yet; `own`: the icon to return to, while an occasion's is up. */
+export type Kept = { wish?: 'on' | 'off'; own?: AppIconId }
+
+export function keptIcon(): Kept {
+  try {
+    const k = JSON.parse(deviceStorage.getItem(ICON_KEY) ?? '{}') as Kept
+    return { ...((k.wish === 'on' || k.wish === 'off') && { wish: k.wish }), ...(APP_ICONS.some((i) => i.id === k.own) && { own: k.own }) }
+  } catch {
+    return {}
+  }
+}
+const subs = new Set<() => void>()
+export function keepIcon(k: Kept) {
+  try {
+    deviceStorage.setItem(ICON_KEY, JSON.stringify(k))
+  } catch {
+    // no storage: asked again another day
+  }
+  for (const f of subs) f()
+}
+export const onKeptIcon = (f: () => void) => {
+  subs.add(f)
+  return () => void subs.delete(f)
+}
+
+/** Whether this build changes the icon on this phone: `VITE_OCC_ICON` «on» for both, «ios» or «android» for that one alone. */
+export const iconInBuild = (phone: string = platform()): boolean =>
+  import.meta.env.VITE_OCC_ICON === 'on' || (import.meta.env.VITE_OCC_ICON === 'ios' && phone === 'ios') || (import.meta.env.VITE_OCC_ICON === 'android' && phone === 'android')
+
+export type Step = { do: 'nothing' } | { do: 'ask'; icon: OccIconId } | { do: 'set'; icon: AnyIconId; kept: Kept }
+
+/** Not on the day the app was installed, nor on the day an update's own first pages were shown: that day has its questions already. */
+export const SETTLED_MS = 24 * 3_600_000
+export function newHere(now = Date.now()): boolean {
+  const f = firstRun(deviceStorage)
+  const near = (at: string | undefined) => {
+    const t = at ? Date.parse(at) : NaN
+    return Number.isFinite(t) && now >= t && now - t < SETTLED_MS
+  }
+  return near(f?.kind === 'fresh' ? f.at : undefined) || near(readLedger(deviceStorage.getItem(JOURNEY_KEY)).done?.at)
+}
+
+/** What is due: `now` the icon up, `kept` what is kept, `occ` the occasion shown (null: none, or this build changes no icon). */
+export function iconStep(now: AnyIconId, kept: Kept, occ: OccIconId | null): Step {
+  if (occ && kept.wish === 'on') return now === occ ? { do: 'nothing' } : { do: 'set', icon: occ, kept: { ...kept, own: isOccIcon(now) ? (kept.own ?? 'ornate') : now } }
+  // over, called off, or turned off: the person's own again, whatever put it there (a build without the switch too)
+  if (isOccIcon(now)) return { do: 'set', icon: kept.own ?? 'ornate', kept: { ...(kept.wish && { wish: kept.wish }) } }
+  return occ && !kept.wish ? { do: 'ask', icon: occ } : { do: 'nothing' }
+}
+
+let busy = false
+/** Does what is due; gives the icon to ask about, or null. Where the phone refuses the change, what is kept stays as it was, and the next
+ *  opening tries again. */
+export async function followOccasion(occ: OccIconId | null): Promise<OccIconId | null> {
+  if (busy) return null
+  busy = true
+  try {
+    const now = await currentAppIcon()
+    if (now === null) return null
+    const s = iconStep(now, keptIcon(), iconInBuild() ? occ : null)
+    if (s.do === 'ask') return newHere() ? null : s.icon
+    if (s.do !== 'set') return null
+    // the person's own is kept before it is taken down (the app may be closed under the phone's notice of the change); on the way back it is
+    // let go only once it is up
+    const was = keptIcon()
+    const going = isOccIcon(s.icon)
+    if (going) keepIcon(s.kept)
+    const done = await setAppIcon(s.icon)
+    if (done !== going) keepIcon(done ? s.kept : was)
+    else if (done) for (const f of subs) f()
+    return null
+  } finally {
+    busy = false
+  }
+}
+
+/** The answer, or the settings' switch: kept, then followed at once. */
+export async function wishIcon(on: boolean, occ: OccIconId | null): Promise<void> {
+  keepIcon({ ...keptIcon(), wish: on ? 'on' : 'off' })
+  await followOccasion(occ)
+}
+
+/** The person chose one of the four while an occasion's icon was up: that choice stands, and the occasions leave it alone. */
+export function ownIconChosen() {
+  const k = keptIcon()
+  if (k.own) keepIcon({ wish: 'off' })
+}

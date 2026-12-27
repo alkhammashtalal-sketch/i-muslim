@@ -48,7 +48,11 @@ export function withAnnounced(text: string, value: string | undefined): string {
     }
     // the Eid's day names its month by itself (hijri-file.ts)
     delete months[monthKey(a.month)]
-    occasions[a.what === 'fitr' ? 'eidFitr' : 'eidAdha'] = { on: true, date, zones: ['Asia/Riyadh', ...zones] }
+    const eid = a.what === 'fitr' ? 'eidFitr' : 'eidAdha'
+    const was = occasions[eid]
+    // (how long its look stands and from when are the file's own words, not the announcement's)
+    const look = isObject(was) ? Object.fromEntries(['switchAt', 'days'].filter((k) => k in was).map((k) => [k, was[k]])) : {}
+    occasions[eid] = { ...look, on: true, date, zones: ['Asia/Riyadh', ...zones] }
   }
   return Object.keys(announced).length ? JSON.stringify({ ...file, months, occasions, announced }) : text
 }

@@ -47,9 +47,13 @@ export type DayTimes = {
 
 const ORDER = ['fajr', 'sunrise', 'dhuhr', 'asr', 'maghrib', 'isha'] as const
 
+/** One formatter a zone, kept: making one is most of the cost, and the widgets' file asks for a civil date a thousand times. */
+const DAY_IN = new Map<string, Intl.DateTimeFormat>()
 /** The civil date (y, m, d) at a place, from an instant and the place's IANA time zone. */
 export function ymdIn(at: Date, timeZone: string): Ymd {
-  const p = new Intl.DateTimeFormat('en-CA', { timeZone, year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(at)
+  let f = DAY_IN.get(timeZone)
+  if (!f) DAY_IN.set(timeZone, (f = new Intl.DateTimeFormat('en-CA', { timeZone, year: 'numeric', month: '2-digit', day: '2-digit' })))
+  const p = f.formatToParts(at)
   const n = (t: string) => Number(p.find((x) => x.type === t)!.value)
   return { y: n('year'), m: n('month'), d: n('day') }
 }

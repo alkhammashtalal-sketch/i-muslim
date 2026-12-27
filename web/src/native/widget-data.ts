@@ -24,7 +24,7 @@ import { api } from '../api/base'
 import { dayTimes, ymdIn, type DayTimes, type Ymd } from '../daily/prayer'
 import { prayerWindows } from '../daily/prayer-window'
 import { nowShortText } from '../v2/daily/prayer-now-text'
-import { savedPlace, type Place } from '../daily/location'
+import { deviceZone, savedPlace, type Place } from '../daily/location'
 import { isLang, langMeta, STRINGS } from '../i18n'
 import { dailyAyah } from '../v2/home/daily-ayah'
 import { hijriDisc } from '../v2/home/hijri-disc'
@@ -34,6 +34,8 @@ import { totalOffset } from '../daily/hijri'
 import { lastServerHijri, loadHijriOffset, loadPrayerPrefs, loadServerHijri, prayerOptions } from '../v2/daily/store'
 import { knownEids } from '../occasions/eid-store'
 import { civilOf, dayWord, mayBeFirst, NO_EIDS, type Eids } from '../occasions/eid-rule'
+import { seasonWindows, type SeasonWindow } from '../occasions/season-windows'
+import { occasionLook } from '../v2/occasions-art/look'
 import { TODAY } from '../v2/daily/strings-today'
 import { getAdhkar, getToolHadith } from '../v2/daily/api'
 import { ADHKAR_SPLIT, countKey, loadCounts, MORNING_EVENING, partItems, type AdhkarPart as ListPart } from '../v2/daily/adhkar/adhkar-model'
@@ -123,6 +125,9 @@ export type WidgetData = {
   salafDays: WidgetSalafDay[]
   /** The widgets added in 1.3.1 (add-on 0072-add246; widget-more.ts). */
   more?: WidgetMore
+  /** When the widgets and the watch hang the occasion's small lantern or star (occasions/season-windows.ts); absent with «مظهر
+   *  المناسبات» off, with no place, and in a build without VITE_OCC_WIDGETS: the widgets are then as they were. */
+  season?: SeasonWindow[]
 }
 type AdhkarPart = { title: string; progress: string; none: string; fraction: number; url: string }
 export type MawaqifButton = { id: string; name: string; url: string }
@@ -385,6 +390,25 @@ export async function buildWidgetData(now = new Date(), opts: Patience = {}): Pr
   const { midnight: _m, lastThird: _l, morning, evening, of: _o, allAdhkar: _a, sunan: _s, names, ...labels } = w
   // (its texts not come in time: the file's own, with what follows the place and the days made now)
   const more = await wait<WidgetMore | undefined>(buildMore(now, lang, content, place, days, hijriOffset, eids).catch(() => undefined), () => (opts.previous?.more ? { ...opts.previous.more, ...placeParts(now, lang, place, days, hijriOffset, eids) } : undefined))
+  // (the engine's own context, as occasion-store.ts gives it to the pages)
+  const season: SeasonWindow[] | null =
+    import.meta.env.VITE_OCC_WIDGETS === 'on' && place && occasionLook()
+      ? seasonWindows(
+          {
+            now,
+            timeZone: place.timeZone,
+            offset: hijriOffset,
+            config: server.occasions,
+            times: (d) => {
+              const t = timesAt(d)
+              return { fajr: t.fajr.getTime(), maghrib: t.maghrib.getTime() }
+            },
+            named: eids.kingdom === undefined ? undefined : eids.named,
+            phoneZone: deviceZone() ?? undefined,
+          },
+          WIDGET_DAYS,
+        )
+      : null
   return {
     v: 1,
     lang,
@@ -398,6 +422,7 @@ export async function buildWidgetData(now = new Date(), opts: Patience = {}): Pr
     nameDays,
     salafDays,
     ...(more && { more }),
+    ...(season && { season }),
   }
 }
 

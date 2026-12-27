@@ -3897,6 +3897,17 @@
   "greetMeaning": "Allah akubali kutoka kwetu na kwako",
   "eidGuidance": "Mwongozo wake ﷺ siku ya Idi"
  },
+ "web/src/native/occasion-icon-strings.ts#OCC_ICON_TEXT": {
+  "row": "Aikoni ya siku maalumu",
+  "hint": "Katika Ramadhani na Idi mbili, aikoni ya programu hubadilika unapoifungua mara ya kwanza, kisha aikoni yako hurudi. iPhone yako huonyesha taarifa kila inapobadilika.",
+  "hintAndroid": "Katika Ramadhani na Idi mbili, aikoni ya programu hubadilika baada ya kuifungua na kutoka, kisha hurudi kama ilivyokuwa. Kwenye baadhi ya vifaa, aikoni inaweza kusogea kutoka mahali pake kwenye skrini ya mwanzo.",
+  "ramadan": "Aikoni ya Ramadhani",
+  "eid": "Aikoni ya Idi",
+  "text": "Je, tubadilishe aikoni ya programu katika Ramadhani na Idi mbili? Hubadilika yenyewe, kisha aikoni yako hurudi.",
+  "noteAndroid": "Kwenye baadhi ya vifaa, aikoni inaweza kusogea kutoka mahali pake kwenye skrini ya mwanzo.",
+  "yes": "Ndiyo, ibadilishe",
+  "no": "Acha aikoni yangu"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Maswali yako ya karibuni",
   "clearRecent": "Yafute",

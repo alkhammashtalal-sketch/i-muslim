@@ -3,6 +3,10 @@
 // holds it). And what the pages draw now: the occasions the engine shows (occasions/occasion-store.ts: the server's
 // announcement and switch, never under a reading or a prayer) through that switch.
 import { useSyncExternalStore } from 'react'
+import { savedPlace } from '../../daily/location'
+import { ymdIn } from '../../daily/prayer'
+import { isDayOf } from '../../occasions/eid-rule'
+import { useEids } from '../../occasions/eid-store'
 import { useOccasions } from '../../occasions/occasion-store'
 import { deviceStorage } from '../../storage/device'
 import { artOf, type OccasionArt } from './model'
@@ -26,6 +30,8 @@ export function setOccasionLook(on: boolean) {
     // no storage: the look stays on
   }
   for (const f of subs) f()
+  // the widgets' lantern or star goes and comes with it (native/widget-data.ts `season`; NativeDevice.tsx listens, in the apps)
+  if (typeof window !== 'undefined') window.dispatchEvent(new Event('muslim:widgets'))
 }
 const subscribe = (f: () => void) => {
   subs.add(f)
@@ -39,7 +45,12 @@ export function useOccasionArt(): OccasionArt | null {
 }
 /** An Eid announced, on its day, whatever «مظهر المناسبات» says: that switch turns the ornaments off, not the day. For what the home
  *  does not say on that morning (MihrabHome.tsx). */
-export const useEidDay = (): boolean => !!artOf(useOccasions(), true)?.set.startsWith('eid')
+export function useEidDay(): boolean {
+  const set = artOf(useOccasions(), true)?.set
+  const eids = useEids()
+  const zone = savedPlace()?.timeZone
+  return !!set && set !== 'ramadan' && !!zone && isDayOf(eids, set, ymdIn(new Date(), zone))
+}
 /** The morning of an Eid announced, from sunrise to Dhuhr, when its own prayer is prayed: no home says there that no prayer is due now,
  *  nor Dhuhr's sunnahs (the council, 24 December). `s`: the prayers' state the home draws from. */
 export const useEidMorning = (s: { now: { current?: string | null }; next: { name: string } } | null): boolean => useEidDay() && !!s && !s.now.current && s.next.name === 'dhuhr'

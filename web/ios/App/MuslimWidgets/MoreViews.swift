@@ -247,7 +247,8 @@ struct DaySmallView: View {
                     }
                     .padding(.horizontal, 14 * s)
                     .padding(.vertical, 13 * s)
-                    InsetFrame(color: MW.frameOnSky, s: s)
+                    // (no ornament: the weather stands in one corner and the day's name in the other)
+                    InsetFrame(color: MW.frameOnSky, s: s, season: .none)
                 }
                 .accessibilityElement(children: .combine)
             }
@@ -352,7 +353,7 @@ struct DayMediumView: View {
                     }
                     .padding(.horizontal, 20 * s)
                     .padding(.vertical, 16 * s)
-                    InsetFrame(color: MW.frameOnSky, s: s)
+                    InsetFrame(color: MW.frameOnSky, s: s, season: .hang(14))
                 }
                 .accessibilityElement(children: .combine)
             }
@@ -452,7 +453,7 @@ struct DayLargeView: View {
                         .padding(.horizontal, 16 * s)
                     }
                 }
-                .overlay(InsetFrame(color: MW.frameOnSky, s: s))
+                .overlay(InsetFrame(color: MW.frameOnSky, s: s, season: .hang(14)))
                 .accessibilityElement(children: .combine)
             }
         } else {
@@ -582,7 +583,7 @@ struct QudsiView: View {
                         .padding(.bottom, 10 * s)
                     }
                 }
-                .overlay(InsetFrame(color: MW.frameOnPaper, s: s))
+                .overlay(InsetFrame(color: MW.frameOnPaper, s: s, season: .hang(large ? 14 : 11)))
                 .accessibilityElement(children: .contain)
             }
         } else {
@@ -666,7 +667,7 @@ struct PaperCard<Content: View>: View {
                 ZStack {
                     PaperBackground(s: s)
                     content(s, size)
-                    InsetFrame(color: MW.frameOnPaper, s: s)
+                    InsetFrame(color: MW.frameOnPaper, s: s, season: .slim(14))
                 }
             }
         }
@@ -1075,7 +1076,7 @@ struct ShareAjrView: View {
                         }
                         .padding(14 * s)
                     }
-                    InsetFrame(color: MW.frameOnSky, s: s)
+                    InsetFrame(color: MW.frameOnSky, s: s, season: medium ? .hang(14) : .slim(14))
                 }
             }
         } else {

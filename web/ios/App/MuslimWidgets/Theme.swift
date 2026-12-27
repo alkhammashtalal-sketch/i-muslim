@@ -99,6 +99,34 @@ enum MWInk {
         let ascent = CTFontGetAscent(font), descent = CTFontGetDescent(font)
         return (descent - ascent) / 2 + (ink.maxY + ink.minY) / 2
     }
+
+    /// How wide a line stands, with the system's own letters where the font has none (Malayalam, Tamil, Bengali and others in Plex).
+    static func width(_ text: String, font name: String, _ size: CGFloat) -> CGFloat {
+        let key = NSAttributedString.Key(kCTFontAttributeName as String)
+        let line = CTLineCreateWithAttributedString(NSAttributedString(string: text, attributes: [key: CTFontCreateWithName(name as CFString, size, nil)]))
+        return CGFloat(CTLineGetTypographicBounds(line, nil, nil, nil))
+    }
+
+    /// The least width a name needs on two lines, broken between its words.
+    static func twoLines(_ name: String, _ size: CGFloat) -> CGFloat {
+        let words = name.split(whereSeparator: { $0.isWhitespace }).map(String.init)
+        let w = { (part: ArraySlice<String>) in width(part.joined(separator: " "), font: MWFont.plexName(.regular), size) }
+        guard words.count > 1 else { return w(words[...]) }
+        return (1..<words.count).map { max(w(words[..<$0]), w(words[$0...])) }.min() ?? 0
+    }
+
+    /// A prayer's name and its time in a row `room` wide, 6 between them, both at 15 where they fit: the name stands whole on two
+    /// lines at the most, no word of it broken. Where a long time («വൈകുന്നേരം 3:20») left it less than that it was drawn a letter to
+    /// a line (27 December 2026): both come down together then, neither under 9.5 while both can be.
+    static func row(name: String, time: String, room: CGFloat) -> (name: CGFloat, time: CGFloat) {
+        let word = twoLines(name, 15)
+        let clock = width(time, font: MWFont.plexName(.semibold), 15)
+        // (half a point is the room of a rounding)
+        let k = (room - 6.5) / max(1, word + clock)
+        if k >= 1 { return (15, 15) }
+        if k * 15 >= 9.5 { return (15 * k, 15 * k) }
+        return (max(8, 15 * (room - 6.5 - clock * 9.5 / 15) / max(1, word)), 9.5)
+    }
 }
 
 // MARK: - Images
@@ -156,20 +184,114 @@ struct InsetFrame: View {
     /// the two sides') stands on it. Whole, the line and the finial made a cross over a dome (the art critic, 24 December
     /// 2026); the shamsa itself is untouched. nil: the line whole.
     var shamsa: CGPoint? = nil
+    /// Where the occasion's ornament hangs from the line, while there is one (SeasonMark).
+    var season: SeasonSpot = .slim(18)
 
-    @ViewBuilder var body: some View {
-        if let c = shamsa {
-            line.mask(OpenAtFinials(shamsa: c, inset: inset * s, half: 9 * s).fill(style: FillStyle(eoFill: true)))
-                .allowsHitTesting(false)
-        } else {
-            line.allowsHitTesting(false)
+    var body: some View {
+        ZStack {
+            if let c = shamsa {
+                line.mask(OpenAtFinials(shamsa: c, inset: inset * s, half: 9 * s).fill(style: FillStyle(eoFill: true)))
+            } else {
+                line
+            }
+            SeasonMark(spot: shamsa == nil ? season : .shamsa, s: s)
         }
+        .allowsHitTesting(false)
     }
 
     private var line: some View {
         ContainerRelativeShape()
             .inset(by: inset * s)
             .strokeBorder(color, lineWidth: max(0.75, width * s))
+    }
+}
+
+// MARK: - The occasion's ornament (Talal, 27 December 2026 15:30: «وطبعا هذا الشيء يكون ماشي على كل حاجة احنا مسوينها، الوجت وغيره»)
+
+/// Where it hangs, at the end of the reading (the left in Arabic), from the frame's own line. Never over a text or a sign: `slim` keeps
+/// inside the room every view leaves between the frame and its words (`room`: the view's own padding there, in board points), whatever the
+/// language; `hang` is for the places that hold no text, with the ornament's width; `shamsa`, the corner beside the medallion.
+enum SeasonSpot: Equatable { case none, slim(CGFloat), hang(CGFloat), shamsa, at(x: CGFloat, w: CGFloat) }
+
+/// One small lantern in Ramadan, one small star on each Eid (the approved art, scripts/season-marks.py), and nothing on any other day.
+/// In full colour alone: in the tinted and the clear home screens, on the lock screen and in StandBy the widget is as it is all year.
+struct SeasonMark: View {
+    var spot: SeasonSpot
+    var s: CGFloat
+    @Environment(\.mwSeason) private var season
+    @Environment(\.mwFullColor) private var fullColor
+    @Environment(\.mwShowsBackground) private var showsBackground
+    @Environment(\.mwImages) private var images
+
+    /// Height over width of the pictures (scripts/season-marks.py prints them).
+    static func ratio(_ kind: String) -> CGFloat { kind == "ramadan" ? 3.107 : 1.444 }
+    static func picture(_ kind: String) -> String { kind == "ramadan" ? "season-ramadan" : kind == "eidFitr" ? "season-fitr" : "season-adha" }
+
+    /// The box in board points: `x` from the end's edge to the ornament, `y` from the top. The line's corner is a quarter of a circle of
+    /// about twenty points, so what hangs near the corner hangs lower.
+    static func box(_ kind: String, _ spot: SeasonSpot) -> CGRect? {
+        let lamp = kind == "ramadan"
+        func hung(_ x: CGFloat, _ w: CGFloat) -> CGRect {
+            let d = x + w / 2 - 6, r: CGFloat = 20
+            let drop = d < r ? r - (r * r - (r - d) * (r - d)).squareRoot() : 0
+            return CGRect(x: x, y: 5.4 + drop, width: w, height: w * ratio(kind))
+        }
+        switch spot {
+        case .none: return nil
+        case .slim(let room):
+            let w = min(10, room - 8.5)
+            guard w >= 5 else { return nil }
+            if lamp { return hung(7.5, w) }
+            // a star that small on a chain is a speck: it is set on the frame's corner, as a boss on a page's border
+            let d = min(12, room - 6.5)
+            guard d >= 6 else { return nil }
+            return CGRect(x: 11.9 - d / 2, y: 11.9 - d / 2, width: d, height: d)
+        case .hang(let w): return hung(lamp ? 10 : 11, lamp ? w : w * 1.4)
+        case .shamsa: return hung(10.5, lamp ? 13 : 18)
+        case .at(let x, let w): return hung(x - (lamp ? w : w * 1.4) / 2, lamp ? w : w * 1.4)
+        }
+    }
+
+    /// No star of the sky behind it or against its foot: the end's upper corner, 44 by 66 of the board's points, kept clear in every sky
+    /// while it hangs (SkyStars, in parts of the box).
+    static func sky(_ season: String?, in box: CGSize, s: CGFloat) -> [SkyClear] {
+        guard season != nil, box.width > 0, box.height > 0 else { return [] }
+        let w = min(1, 44 * s / box.width), h = min(1, 66 * s / box.height)
+        return [.rect(1 - w, 0, w, h)]
+    }
+
+    var body: some View {
+        if let kind = season, fullColor, showsBackground, let b = Self.box(kind, spot) {
+            Color.clear
+                .overlay(alignment: .topTrailing) {
+                    images.image(Self.picture(kind))
+                        .resizable()
+                        .interpolation(.high)
+                        .frame(width: b.width * s, height: b.width * Self.ratio(kind) * s)
+                        .frame(width: b.width * s, height: b.height * s, alignment: .bottom)
+                        .clipped()
+                        .padding(.trailing, b.minX * s)
+                        .padding(.top, b.minY * s)
+                }
+                .allowsHitTesting(false)
+                .accessibilityHidden(true)
+        }
+    }
+}
+
+private struct MWSeasonKey: EnvironmentKey {
+    #if MW_SEASON_RENDER
+    // the renderers' alone (scripts/widget-render*.sh with FLAGS=-D MW_SEASON_RENDER): every widget as on MW_SEASON's days
+    static let defaultValue: String? = ProcessInfo.processInfo.environment["MW_SEASON"]
+    #else
+    static let defaultValue: String? = nil
+    #endif
+}
+extension EnvironmentValues {
+    /// The occasion at the entry's moment (WidgetData.season): ramadan, eidFitr, eidAdha, or nil.
+    var mwSeason: String? {
+        get { self[MWSeasonKey.self] }
+        set { self[MWSeasonKey.self] = newValue }
     }
 }
 
@@ -361,11 +483,12 @@ struct SkyStars: View {
     var clear: [SkyClear] = []
     var seed: UInt32 = 1
     @Environment(\.layoutDirection) private var direction
+    @Environment(\.mwSeason) private var season
 
     var body: some View {
         GeometryReader { geo in
             let rtl = direction == .rightToLeft
-            let places = clear.map { c -> SkyClear in
+            let places = (clear + SeasonMark.sky(season, in: geo.size, s: s)).map { c -> SkyClear in
                 var m = c
                 if rtl { m.x = 1 - c.x - c.w }
                 return m

@@ -3907,6 +3907,17 @@
   "greetMeaning": "Allah Ya karɓa daga gare mu da kuma daga gare ka",
   "eidGuidance": "Shiriyarsa ﷺ a ranar Idi"
  },
+ "web/src/native/occasion-icon-strings.ts#OCC_ICON_TEXT": {
+  "row": "Alamar lokuta na musamman",
+  "hint": "A watan Ramadan da ranakun Idi biyu, alamar manhaja tana canzawa a karon farko da ka buɗe ta, sannan alamarka ta dawo. iPhone ɗinka yana nuna sanarwa a kowane canji.",
+  "hintAndroid": "A watan Ramadan da ranakun Idi biyu, alamar manhaja tana canzawa bayan ka buɗe manhajar ka fita, sannan ta koma yadda take. A wasu na’urori alamar na iya matsawa daga wurinta a babban shafin waya.",
+  "ramadan": "Alamar Ramadan",
+  "eid": "Alamar Idi",
+  "text": "Mu canza alamar manhaja a watan Ramadan da ranakun Idi biyu? Tana canzawa da kanta, sannan alamarka ta dawo.",
+  "noteAndroid": "A wasu na’urori alamar na iya matsawa daga wurinta a babban shafin waya.",
+  "yes": "E, a canza",
+  "no": "A bar alamata"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Tambayoyinka na kwanan nan",
   "clearRecent": "Goge su",

@@ -7,7 +7,7 @@ import { useMemo } from 'react'
 import type { Lang } from '../../../../shared/api'
 import type { Place } from '../../daily/location'
 import { ymdIn } from '../../daily/prayer'
-import { thirtieth } from '../../occasions/eid-rule'
+import { isDayOf, thirtieth } from '../../occasions/eid-rule'
 import { useEids } from '../../occasions/eid-store'
 import { useOccasionOffset } from '../../occasions/occasion-store'
 import { unparted } from '../daily/format'
@@ -55,7 +55,8 @@ export function useHomeOccasion(art: OccasionArt | null, lang: Lang, place: Plac
   // (`eids`: another list with every word of the server's, whose months' shifts move the calendar's days themselves)
   const month = useMemo(() => (ramadan && day ? ramadanOf(day, offset) : null), [ramadan, key, offset, eids]) // eslint-disable-line react-hooks/exhaustive-deps
   if (!art) return null
-  if (art.set !== 'ramadan') return { title: HOME[lang].occ.names[art.set === 'eidFitr' ? 'eid_fitr' : 'eid_adha'], big: EID_GREETING, greeting: true, eid: art.set }
+  // (the look begun at the Maghrib before, or left up after the day, by the server's file: the look alone, and the next prayer's own card)
+  if (art.set !== 'ramadan') return !day || !isDayOf(eids, art.set, day) ? null : { title: HOME[lang].occ.names[art.set === 'eidFitr' ? 'eid_fitr' : 'eid_adha'], big: EID_GREETING, greeting: true, eid: art.set }
   const c = place && month ? countdownAt(place, now, month.days, prayerOptions(prefs)) : null
   if (!c || thirtieth(ymdIn(c.at, place!.timeZone), offset, eids) === 'doubt') return null
   const R = RAMADAN[lang]

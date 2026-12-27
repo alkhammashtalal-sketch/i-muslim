@@ -4027,6 +4027,17 @@
   "greetMeaning": "Que Allah aceite de nós e de você",
   "eidGuidance": "A orientação dele ﷺ no Eid"
  },
+ "web/src/native/occasion-icon-strings.ts#OCC_ICON_TEXT": {
+  "row": "Ícone das ocasiões",
+  "hint": "No Ramadan e nos dois Eids, o ícone do app muda na primeira vez que você o abre e depois o seu volta. O seu iPhone mostra um aviso a cada mudança.",
+  "hintAndroid": "No Ramadan e nos dois Eids, o ícone do app muda depois que você o abre e sai dele, e depois volta a ser como antes. Em alguns aparelhos, o ícone pode sair do lugar na tela inicial.",
+  "ramadan": "Ícone do Ramadan",
+  "eid": "Ícone do Eid",
+  "text": "Vamos mudar o ícone do app no Ramadan e nos dois Eids? Ele muda sozinho e depois o seu volta.",
+  "noteAndroid": "Em alguns aparelhos, o ícone pode sair do lugar na tela inicial.",
+  "yes": "Sim, mudar",
+  "no": "Manter o meu ícone"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "As suas perguntas recentes",
   "clearRecent": "Apagá-las",

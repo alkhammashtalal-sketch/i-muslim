@@ -507,7 +507,7 @@ struct AdhkarPagesView: View {
                     } else {
                         list(data, cats, st, scope, s)
                     }
-                    InsetFrame(color: fullColor ? MW.frameOnPaper : Color.white.opacity(0.35), s: s)
+                    InsetFrame(color: fullColor ? MW.frameOnPaper : Color.white.opacity(0.35), s: s, season: AdhkarPagesView.spot(family, list: st.section == nil))
                 }
             }
         } else {
@@ -521,9 +521,19 @@ struct AdhkarPagesView: View {
                 ZStack {
                     if fullColor { PaperBackground(s: s) } else { Color.clear }
                     section(look, c, back: false, interactive ? kept : AdhkarNavState(), scope, s)
-                    InsetFrame(color: fullColor ? MW.frameOnPaper : Color.white.opacity(0.35), s: s)
+                    InsetFrame(color: fullColor ? MW.frameOnPaper : Color.white.opacity(0.35), s: s, season: AdhkarPagesView.spot(family, list: false))
                 }
             }
+        }
+    }
+
+    /// The occasion's ornament in the band over the list, whose end is empty; over a section its count stands there, so only what
+    /// fits beside it, and in the small one nothing.
+    static func spot(_ family: String, list: Bool) -> SeasonSpot {
+        switch family {
+        case "large": return list ? .hang(11) : .slim(17)
+        case "medium": return .slim(14)
+        default: return list ? .slim(14) : .none
         }
     }
 

@@ -30,7 +30,7 @@ import org.json.JSONObject;
  * - pin: one dhikr on the home screen, which Android confirms with the user first;
  * - copyLink: a dhikr's link for an NFC tag, onto Android's clipboard (an older web view refuses the page's own
  *   clipboard: «Write permission denied»);
- * Each opens the app's link (imuslim://…) in MainActivity, as a widget or an NFC tag does. The icon is the situation's
+ * Each opens the app's link (imuslim://…) in AppActivity, as a widget or an NFC tag does. The icon is the situation's
  * own line drawing (res/drawable/mq_*.xml) in the widgets' gold on their paper, inside the adaptive icon's safe zone.
  */
 @CapacitorPlugin(name = "AndroidShortcuts")
@@ -45,6 +45,7 @@ public class ShortcutsPlugin extends Plugin {
         List<ShortcutInfoCompat> list = new ArrayList<>();
         try {
             for (int i = 0; i < items.length(); i++) {
+                // under the entry the launcher has now, by name (AppIconPlugin.moveShortcuts)
                 ShortcutInfoCompat s = shortcut(items.getJSONObject(i), i);
                 if (s != null) list.add(s);
             }
@@ -97,8 +98,9 @@ public class ShortcutsPlugin extends Plugin {
         String url = o.optString("url", "");
         if (id.isEmpty() || label.isEmpty() || !url.startsWith("imuslim://")) return null;
         Context ctx = getContext();
-        Intent open = new Intent(Intent.ACTION_VIEW, Uri.parse(url), ctx, MainActivity.class);
+        Intent open = new Intent(Intent.ACTION_VIEW, Uri.parse(url), ctx, AppActivity.class);
         return new ShortcutInfoCompat.Builder(ctx, id)
+            .setActivity(AppIconPlugin.entry(ctx))
             .setShortLabel(label)
             .setLongLabel(label)
             .setIcon(IconCompat.createWithAdaptiveBitmap(icon(ctx, o.optString("icon", ""))))

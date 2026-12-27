@@ -21,7 +21,7 @@ import android.support.v4.media.session.PlaybackStateCompat;
 import androidx.core.app.NotificationCompat;
 import androidx.core.app.ServiceCompat;
 import androidx.core.content.ContextCompat;
-import com.alkhammashtalal.imuslim.MainActivity;
+import com.alkhammashtalal.imuslim.AppActivity;
 import com.alkhammashtalal.imuslim.R;
 
 /**
@@ -105,7 +105,7 @@ public class RecitationService extends Service {
                 }
             }
         );
-        Intent open = new Intent(this, MainActivity.class).addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP);
+        Intent open = new Intent(this, AppActivity.class).addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP);
         session.setSessionActivity(PendingIntent.getActivity(this, 0, open, PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT));
         session.setActive(true);
     }

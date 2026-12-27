@@ -9,6 +9,10 @@ import path from 'node:path'
 import { promisify } from 'node:util'
 import { afterAll, beforeAll, describe, expect, it, vi } from 'vitest'
 
+// the phone of a person in the Kingdom, its own zone too (occasions/eid-rule.ts eidsOf: an Eid announced here is not said to be the day of a
+// phone elsewhere), wherever this runs
+process.env.TZ = 'Asia/Riyadh'
+
 class MemStorage {
   m = new Map<string, string>()
   getItem = (k: string) => this.m.get(k) ?? null

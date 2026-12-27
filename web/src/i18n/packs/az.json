@@ -3867,6 +3867,17 @@
   "greetMeaning": "Allah bizdən də, sizdən də qəbul etsin",
   "eidGuidance": "Bayramda onun ﷺ yolu"
  },
+ "web/src/native/occasion-icon-strings.ts#OCC_ICON_TEXT": {
+  "row": "Mübarək günlərin ikonu",
+  "hint": "Ramazanda və iki bayramda tətbiqi ilk dəfə açanda ikonu dəyişir, sonra öz ikonunuz qayıdır. iPhone-unuz hər dəyişiklikdə bildiriş göstərir.",
+  "hintAndroid": "Ramazanda və iki bayramda tətbiqi açıb çıxandan sonra ikonu dəyişir, sonra əvvəlki halına qayıdır. Bəzi cihazlarda ikon əsas ekrandakı yerindən tərpənə bilər.",
+  "ramadan": "Ramazan ikonu",
+  "eid": "Bayram ikonu",
+  "text": "Ramazanda və iki bayramda tətbiqin ikonunu dəyişək? Özü dəyişir, sonra öz ikonunuz qayıdır.",
+  "noteAndroid": "Bəzi cihazlarda ikon əsas ekrandakı yerindən tərpənə bilər.",
+  "yes": "Bəli, dəyiş",
+  "no": "İkonum qalsın"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Son suallarınız",
   "clearRecent": "Hamısını sil",

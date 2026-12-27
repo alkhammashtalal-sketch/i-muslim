@@ -3901,6 +3901,17 @@
   "greetMeaning": "Neka Allah primi od nas i od vas",
   "eidGuidance": "Njegova uputa ﷺ za bajram"
  },
+ "web/src/native/occasion-icon-strings.ts#OCC_ICON_TEXT": {
+  "row": "Ikona za posebne dane",
+  "hint": "U ramazanu i na dva bajrama ikona aplikacije mijenja se kada je prvi put otvorite, a zatim se vraća vaša. Vaš iPhone prikazuje obavijest pri svakoj promjeni.",
+  "hintAndroid": "U ramazanu i na dva bajrama ikona aplikacije mijenja se nakon što otvorite aplikaciju i izađete iz nje, a zatim se vraća na staru. Na nekim uređajima ikona se može pomjeriti sa svog mjesta na početnom ekranu.",
+  "ramadan": "Ramazanska ikona",
+  "eid": "Bajramska ikona",
+  "text": "Da promijenimo ikonu aplikacije u ramazanu i na dva bajrama? Mijenja se sama, a zatim se vraća vaša.",
+  "noteAndroid": "Na nekim uređajima ikona se može pomjeriti sa svog mjesta na početnom ekranu.",
+  "yes": "Da, promijeni",
+  "no": "Zadrži moju ikonu"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Vaša nedavna pitanja",
   "clearRecent": "Obriši ih",

@@ -3890,6 +3890,17 @@
   "greetMeaning": "Alle ha naga aqbalo annaga iyo adigaba",
   "eidGuidance": "Hanuunkiisa ﷺ ee maalinta Ciidda"
  },
+ "web/src/native/occasion-icon-strings.ts#OCC_ICON_TEXT": {
+  "row": "Astaanta munaasabadaha",
+  "hint": "Ramadaanta iyo labada Ciid, astaanta barnaamijka way isbeddeshaa marka ugu horreysa ee aad furto, ka dibna astaantaada ayaa soo noqota. iPhone-kaagu wuxuu muujiyaa ogeysiis mar kasta oo ay isbeddesho.",
+  "hintAndroid": "Ramadaanta iyo labada Ciid, astaanta barnaamijka way isbeddeshaa ka dib markaad furto oo aad ka baxdo, ka dibna sidii hore ayay ku noqotaa. Qalabka qaarkood astaantu way ka dhaqaaqi kartaa booskeeda shaashadda hore.",
+  "ramadan": "Astaanta Ramadaanta",
+  "eid": "Astaanta Ciidda",
+  "text": "Ma beddelnaa astaanta barnaamijka Ramadaanta iyo labada Ciid? Iskeed ayay isu beddeshaa, ka dibna astaantaada ayaa soo noqota.",
+  "noteAndroid": "Qalabka qaarkood astaantu way ka dhaqaaqi kartaa booskeeda shaashadda hore.",
+  "yes": "Haa, beddel",
+  "no": "Astaantayda daa"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Su’aalahaagii ugu dambeeyay",
   "clearRecent": "Tirtir dhammaan",

@@ -3,7 +3,8 @@ import UIKit
 
 // «أيقونة التطبيق» in the settings (add-ons 0072-add30 §2 and 0072-add31 §2): the person chooses the Home Screen icon
 // among four, «المورّقة» (the primary AppIcon) and the three alternates «الصافية» (AppIconClassic), «المؤطّرة»
-// (AppIconFramed) and «العاجية» (AppIconIvory). The alternates are app icon sets in Assets.xcassets, listed in the build setting
+// (AppIconFramed) and «العاجية» (AppIconIvory). Two more follow the occasions and return (Talal, 27 December 2026;
+// web/src/native/occasion-icon.ts): AppIconRamadan and AppIconEid, never among the four. The alternates are app icon sets in Assets.xcassets, listed in the build setting
 // ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES, so actool writes CFBundleAlternateIcons into the built Info.plist
 // (developer.apple.com/documentation/xcode/configuring-your-app-icon, «Alternate App Icon Sets»).
 // UIApplication.setAlternateIconName shows the system's own notice of the change; it is not hidden. Registered in
@@ -17,7 +18,7 @@ public class AppIconPlugin: CAPPlugin, CAPBridgedPlugin {
         CAPPluginMethod(name: "set", returnType: CAPPluginReturnPromise)
     ]
     /** The alternates this build carries; anything else is refused before it reaches UIKit. */
-    private static let alternates: Set<String> = ["AppIconClassic", "AppIconFramed", "AppIconIvory"]
+    private static let alternates: Set<String> = ["AppIconClassic", "AppIconFramed", "AppIconIvory", "AppIconRamadan", "AppIconEid"]
 
     @objc func get(_ call: CAPPluginCall) {
         DispatchQueue.main.async {

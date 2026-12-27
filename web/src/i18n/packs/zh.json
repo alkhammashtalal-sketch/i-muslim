@@ -3807,6 +3807,17 @@
   "greetMeaning": "愿安拉接受我们和您的功修",
   "eidGuidance": "他 ﷺ 在节日的引导"
  },
+ "web/src/native/occasion-icon-strings.ts#OCC_ICON_TEXT": {
+  "row": "节庆图标",
+  "hint": "在莱麦丹月和两个尔德节期间，首次打开应用时图标会更换，之后恢复您自己的图标。每次更换时，您的 iPhone 会显示一条提示。",
+  "hintAndroid": "在莱麦丹月和两个尔德节期间，打开并退出应用后图标会更换，之后恢复原样。在部分设备上，图标在主屏幕上的位置可能会变动。",
+  "ramadan": "莱麦丹月图标",
+  "eid": "尔德节图标",
+  "text": "要在莱麦丹月和两个尔德节期间更换应用图标吗？图标会自动更换，之后恢复您自己的图标。",
+  "noteAndroid": "在部分设备上，图标在主屏幕上的位置可能会变动。",
+  "yes": "好，更换",
+  "no": "保留我的图标"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "你最近的问题",
   "clearRecent": "全部清除",

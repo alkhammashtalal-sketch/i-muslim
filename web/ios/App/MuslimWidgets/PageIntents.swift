@@ -183,7 +183,7 @@ struct AdhkarPagesProvider: AppIntentTimelineProvider {
         // The app's file changes with the language: read again at each day's start; with no adhkar to show (no file,
         // one that does not decode, or one older than build 32) the fixed dhikr shows and the file is read again soon.
         let next = AdhkarPagesModel.reload(data, now: now)
-        return Timeline(entries: [AdhkarEntry(date: now, data: data, ids: ids)], policy: .after(next))
+        return Timeline(entries: WidgetData.withSeason([now], data, now: now).map { AdhkarEntry(date: $0, data: data, ids: ids) }, policy: .after(next))
     }
 }
 

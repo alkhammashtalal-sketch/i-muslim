@@ -3,6 +3,7 @@ import Capacitor
 import Foundation
 import UserNotifications
 import SwiftUI
+import WidgetKit
 #if canImport(AlarmKit)
 import ActivityKit
 import AlarmKit
@@ -293,6 +294,18 @@ public class SuhoorAlarmPlugin: CAPPlugin, CAPBridgedPlugin {
 /// The server's Hijri offset read again where the page is not open (MuslimBackground.refresh): /api/config/hijri at the
 /// address the page gave, ten seconds at most; kept only when the answer is well formed, else the last value stands.
 enum SuhoorGlobalOffset {
+    /// The same Eids for the widgets (MuslimWidgets/WidgetData.swift SeasonWord): their star comes, moves or goes on the Eid's morning though
+    /// the app was not opened since it was announced. Drawn again only when what is said has changed.
+    private static func keepForWidgets(_ e: SuhoorPlanCore.Eids, at: Double) {
+        struct Word: Codable { var fitr: String?; var adha: String?; var at: Double }
+        guard let d = UserDefaults(suiteName: "group.com.alkhammashtalal.imuslim") else { return }
+        let key = "muslim.season.eids"
+        let was = d.data(forKey: key).flatMap { try? JSONDecoder().decode(Word.self, from: $0) }
+        guard let data = try? JSONEncoder().encode(Word(fitr: e.fitr, adha: e.adha, at: at)) else { return }
+        d.set(data, forKey: key)
+        if was?.fitr != e.fitr || was?.adha != e.adha { WidgetCenter.shared.reloadAllTimelines() }
+    }
+
     static func refresh() async {
         let s = SuhoorPlanCore.load()
         // while the suhoor is on, or any fasting alert follows the offset (web/src/native/fasting-moon.ts)
@@ -313,6 +326,7 @@ enum SuhoorGlobalOffset {
         let eids = SuhoorPlanCore.parseEids(data, zones: SuhoorPlanCore.ownZones(s))
         if let e = eids, e != SuhoorPlanCore.currentEids() { AlertLogStore.event("suhoor eids: \(e.fitr ?? "-") \(e.adha ?? "-")") }
         SuhoorPlanCore.keepEids(eids, at: now)
+        if let e = eids { keepForWidgets(e, at: now) }
         // The server's «ramadan» switch from the same answer (occasions-148 review): the alarms' renewal after this drops
         // the Ramadan days while it is off; before iOS 26 the pending Ramadan suhoor notifications go now.
         let was = SuhoorPlanCore.currentRamadanOn(s)

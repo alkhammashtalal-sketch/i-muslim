@@ -152,6 +152,24 @@ describe('an Eid’s morning with «مظهر المناسبات» off', () => {
     expect(await eidDay('2027-03-08T10:00:00+03:00', SAID, false)).toBe('<i>false</i>')
     expect(await eidDay('2027-03-09T10:00:00+03:00', undefined, false)).toBe('<i>false</i>')
   })
+  it('its look begun at the Maghrib before, or left up for more days, by the server’s file: the look alone, and the Eid is on its own day', async () => {
+    const LONG = { ...SAID, switchAt: 'maghrib', days: 3 }
+    const seen = async (iso: string) => {
+      const itself = await eidDay(iso, LONG, true)
+      const { shownOccasions } = await import('../../web/src/occasions/occasion-store')
+      const { useHomeOccasion } = await import('../../web/src/v2/occasions-art/home-occasion')
+      const { loadPrayerPrefs } = await import('../../web/src/v2/daily/store')
+      const { createElement: h } = await import('../../web/node_modules/react')
+      const { renderToStaticMarkup } = await import('../../web/node_modules/react-dom/server')
+      let said: { greeting: boolean } | null = null
+      renderToStaticMarkup(h(() => ((said = useHomeOccasion({ set: 'eidFitr', lastTen: false }, 'ar', RIYADH as never, loadPrayerPrefs(RIYADH as never), new Date(iso))), null)))
+      return [shownOccasions().includes('eidFitr'), itself === '<i>true</i>', (said as { greeting: boolean } | null)?.greeting ?? false]
+    }
+    expect(await seen('2027-03-08T20:00:00+03:00')).toEqual([true, false, false])
+    expect(await seen('2027-03-09T10:00:00+03:00')).toEqual([true, true, true])
+    expect(await seen('2027-03-11T10:00:00+03:00')).toEqual([true, false, false])
+    expect(await seen('2027-03-12T10:00:00+03:00')).toEqual([false, false, false])
+  })
   it('from the Eid’s sunrise to its Dhuhr alone, by the announcement', async () => {
     expect(await eidMorning('2027-03-09T10:00:00+03:00', SAID)).toBe('<i>true after_sunrise</i>')
     // its Fajr's own time, and from Dhuhr on: the ordinary lines

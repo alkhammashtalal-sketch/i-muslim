@@ -53,6 +53,12 @@ export type Eids = EidDays & {
   readonly named?: readonly number[]
 }
 export const NO_EIDS: Eids = NO_EID_DAYS
+/** Whether a civil day is the very day announced for an Eid: its look may begin at the Maghrib before or stay for more days
+ *  (engine.ts OccasionConfig), and what names it or greets stands on its day alone. */
+export const isDayOf = (eids: Eids, eid: 'eidFitr' | 'eidAdha', day: Ymd): boolean => {
+  const at = eid === 'eidFitr' ? eids.fitr : eids.adha
+  return !!at && daysApart(at, day) === 0
+}
 
 /** The zones the server announces for: the Kingdom's, and any the file names for an Eid. */
 const announcing = (cfg: OccasionConfig) => new Set(['Asia/Riyadh', ...(cfg.eidFitr?.zones ?? []), ...(cfg.eidAdha?.zones ?? [])])

@@ -13,7 +13,7 @@ import com.alkhammashtalal.imuslim.widget.WidgetBridgePlugin;
 import com.getcapacitor.BridgeActivity;
 
 /**
- * The Android app (reply 0066).
+ * The Android app (reply 0066). Android starts it as AppActivity; the name MainActivity is the ordinary icon's on the home screen (the manifest).
  * - Edge to edge on every Android version, as Android 15+ draws anyway: with a web view of 140 or newer, Capacitor gives
  *   the bars' heights to the page (env(safe-area-inset-*)) and the page goes under them, as on the iPhone. With an older
  *   one Capacitor keeps the page between the bars, which then show the window's background: the welcome page's sky at
@@ -39,6 +39,8 @@ public class MainActivity extends BridgeActivity {
         registerPlugin(VoicesPlugin.class);
         registerPlugin(AndroidCalendarPlugin.class);
         registerPlugin(AlertSoundsPlugin.class);
+        // «أيقونة المناسبات» (Talal, 27 December 2026): the launcher's icon in Ramadan and on the two Eids.
+        registerPlugin(AppIconPlugin.class);
         // «الأذان كاملًا» (add-on 0072-add163 §٣.3): exact alarms and the adhan service (adhan/).
         registerPlugin(com.alkhammashtalal.imuslim.adhan.AdhanAlarmPlugin.class);
         // The goals' reminders with «تم» and «ذكّرني» (add-on 0072-add280; goals/).
@@ -50,7 +52,7 @@ public class MainActivity extends BridgeActivity {
         // The system ended the app in the background, and gives its screen back with the intent that first opened it: a
         // tapped notification, widget or link is answered once, not again at every such return.
         if (savedInstanceState != null || (getIntent().getFlags() & Intent.FLAG_ACTIVITY_LAUNCHED_FROM_HISTORY) != 0)
-            setIntent(new Intent(Intent.ACTION_MAIN).setClass(this, MainActivity.class));
+            setIntent(new Intent(Intent.ACTION_MAIN).setClass(this, AppActivity.class));
         asLink(getIntent());
         super.onCreate(savedInstanceState);
         // Transparent bars with no scrim of the system's, in the light app's style (dark icons; the welcome page turns them
@@ -64,6 +66,28 @@ public class MainActivity extends BridgeActivity {
     protected void onNewIntent(Intent intent) {
         asLink(intent);
         super.onNewIntent(intent);
+    }
+
+    // How the person leaves the app, for the launcher's icon, which changes only after they did (AppIconPlugin): Android's own word for home
+    // and the recent apps, never given for a lock or a call; the back button on the home page (App.minimizeApp); and what the app
+    // opens itself, which that word is given for too.
+
+    @Override
+    protected void onUserLeaveHint() {
+        super.onUserLeaveHint();
+        AppIconPlugin.leaving();
+    }
+
+    @Override
+    public boolean moveTaskToBack(boolean nonRoot) {
+        AppIconPlugin.leaving();
+        return super.moveTaskToBack(nonRoot);
+    }
+
+    @Override
+    public void startActivityForResult(Intent intent, int requestCode, Bundle options) {
+        AppIconPlugin.opening();
+        super.startActivityForResult(intent, requestCode, options);
     }
 
     /** An NFC tag's imuslim:// link (AndroidManifest.xml NDEF_DISCOVERED) becomes the ordinary link Capacitor opens. */
