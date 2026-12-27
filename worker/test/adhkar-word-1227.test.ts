@@ -43,6 +43,13 @@ describe('a tile’s long word', () => {
         expect(n, n).not.toMatch(/(?:^|\s)\u200b|\u200b(?:\p{M}|\s|$)|[\u0D4D]\u200b/u)
       }
     expect(names('ml').filter((n) => tileName(n, 'ml', true) !== n).length).toBeGreaterThan(5)
+    // wider than the narrowest column in Android's Noto Sans alone (79.2, 76.0, 75.4; 88.1, 86.2, 84.3, 81.2): no browser check on a Mac sees them
+    for (const [lang, words] of [['ml', 'സ്വപ്നങ്ങൾ ഇസ്തിഖാറ ശൗചാലയം'], ['ta', 'பள்ளிவாசல் கப்ருகளைச் இஸ்திகாரா பிறையைக்']] as [Lang, string][])
+      for (const w of words.split(' ')) {
+        const name = names(lang).find((n) => n.split(' ').includes(w))
+        expect(name, w).toBeTruthy()
+        expect(tileName(name!, lang, true).split(' '), w).not.toContain(w)
+      }
   })
   it('the same places in every engine, none in the Arabic letter, and the name as it is written where there is no page', () => {
     expect(tileName('Congratulating a marriage', 'en', true)).toBe('Congratu\u00adlating a marriage')
