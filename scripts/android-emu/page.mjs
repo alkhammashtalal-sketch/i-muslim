@@ -150,7 +150,9 @@ async function start(link, { welcome = false } = {}) {
   await until('the app drawn', `document.querySelector('.shell') && document.readyState === 'complete'`, 60_000)
   // the phone's own part of the app is a file of its own, read after the page is drawn; the back button is heard from it on
   // (NativeDevice.tsx). On these slow machines that is seconds after the first picture
-  await until('the phone’s own part of the app', `performance.getEntriesByType('resource').some((e) => /NativeDevice-[\\w-]+\\.js/.test(e.name))`, 60_000)
+  const own = Date.now()
+  await until('the phone’s own part of the app', `performance.getEntriesByType('resource').some((e) => /NativeDevice-[\\w-]+\\.js/.test(e.name))`, 180_000)
+  if (Date.now() - own > 5000) say(`   the phone’s own part of the app came ${Math.round((Date.now() - own) / 1000)} s after its first picture`)
   await sleep(2500)
   if (!welcome) await enter()
   await drawn()
