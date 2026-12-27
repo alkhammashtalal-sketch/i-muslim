@@ -615,8 +615,10 @@ describe('a phone left closed (the review of 27 Dec, finding 2): Android has not
         expect(x.at).toBeLessThan(last())
         expect(last() - x.at).toBeLessThan(24 * 3600_000)
         const hour = new Date(x.at + 3 * 3600_000).getUTCHours()
-        expect(hour).toBeGreaterThanOrEqual(12)
-        expect(hour).toBeLessThan(15)
+        expect(hour).toBeGreaterThanOrEqual(10)
+        expect(hour).toBeLessThan(12)
+        // more than an hour from every adhan (Android 10 and 11 in the «rare» bucket: one alarm an hour)
+        for (const a of [...s.given, ...prayers()]) expect(Math.abs(a.at - x.at)).toBeGreaterThan(3600_000)
       }
       // another city: the same one, at that city's hour
       const riyadh = notice()[0].at
