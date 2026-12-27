@@ -20,6 +20,7 @@
 #   typing  what is drawn while a person types, in pictures: a plain page, the home, and the home without one kind of style at a time
 #   cure    the band of the home drawn twice over the keyboard (web views 124 to 134): as it is, and with two ways of drawing it anew
 #   files   a backup saved and read again, and a question by voice, on the web view the phone has
+#   film    the film Google Play asks for with the declaration of the foreground service of sound (fgs-media-playback.mp4)
 #   place   «استعمل موقعي» with the approximate location alone: allowed, refused, updated from an app that held the precise one; and the
 #           qibla's line near the Kaaba
 #   closed  «يعمل والتطبيق مغلق», the row of the adhan's check and the card of the times page: the phone's own word, a device of Honor,
@@ -416,6 +417,32 @@ place() {
   timeout 3000 node "$HERE/page.mjs" place || { [ $? = 124 ] && log "FAIL place: not done in 50 minutes"; BAD=1; }
   crashes
 }
+film() {
+  ready
+  sh_ settings put global window_animation_scale 1; sh_ settings put global transition_animation_scale 1
+  timeout 1500 node "$HERE/page.mjs" film || { [ $? = 124 ] && log "FAIL film: not done in 25 minutes"; BAD=1; }
+  crashes
+  [ -f "$OUT/film.json" ] || return
+  which ffmpeg > /dev/null || sudo apt-get install -y ffmpeg > "$OUT/ffmpeg.log" 2>&1
+  # the parts kept, one after another, a still held for as long as it was on the screen; and a sheet of the film, a picture for each second
+  python3 -I - "$OUT" <<'Y'
+import json,subprocess,sys,os
+out=sys.argv[1]; k=json.load(open(out+'/film.json')); parts=[]
+for a in k:
+    if parts and parts[-1]['file']==a['file'] and a['from']<=parts[-1]['to']+0.3: parts[-1]['to']=max(parts[-1]['to'],a['to'])
+    else: parts.append(dict(a))
+names=[]
+for i,p in enumerate(parts):
+    n=f"{out}/part-{i:02d}.mp4"; names.append(n)
+    subprocess.run(['ffmpeg','-y','-loglevel','error','-i',f"{out}/{p['file']}.mp4",'-vf',f"fps=30,tpad=stop_mode=clone:stop_duration=30,trim=start={p['from']:.2f}:end={p['to']:.2f},setpts=PTS-STARTPTS,format=yuv420p",'-an','-c:v','libx264','-crf','20',n],check=True)
+open(out+'/parts.txt','w').write(''.join(f"file '{n}'\n" for n in names))
+subprocess.run(['ffmpeg','-y','-loglevel','error','-f','concat','-safe','0','-i',out+'/parts.txt','-c','copy','-movflags','+faststart',out+'/fgs-media-playback.mp4'],check=True)
+for n in names: os.remove(n)
+s=subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',out+'/fgs-media-playback.mp4'],capture_output=True,text=True).stdout.strip()
+subprocess.run(['ffmpeg','-y','-loglevel','error','-i',out+'/fgs-media-playback.mp4','-vf','fps=1,scale=200:-1,tile=12x5','-frames:v','1',out+'/fgs-sheet.png'],check=True)
+open(out+'/result.txt','a').write(f"the film: {s} s, {len(parts)} parts: "+'; '.join(f"{p['what']} {p['to']-p['from']:.1f}" for p in parts)+'\n')
+Y
+}
 closed() {
   ready
   timeout 2400 node "$HERE/page.mjs" closed || { [ $? = 124 ] && log "FAIL closed: not done in 40 minutes"; BAD=1; }
@@ -443,7 +470,7 @@ walk() {
   crashes
 }
 
-case "${1:-}" in build | back | journey | bars | typing | field | cure | files | place | closed | numbers | tile | exact | audio | listen | restart | tap | walk) ;; *) echo "cloud.sh build | back | journey | bars | typing | field | exact | audio | listen | restart | tap | walk" >&2; exit 2 ;; esac
+case "${1:-}" in build | back | journey | bars | typing | field | cure | files | film | place | closed | numbers | tile | exact | audio | listen | restart | tap | walk) ;; *) echo "cloud.sh build | back | journey | bars | typing | field | exact | audio | listen | restart | tap | walk" >&2; exit 2 ;; esac
 if [ "$1" != build ] && [ -z "${GPU:-}" ]; then # the round as a process of its own, once for each drawing mode until its phone lasts
   : "${API:?}" "${APK:?}"; date > "$RES"; r=99
   for g in $GPUS; do

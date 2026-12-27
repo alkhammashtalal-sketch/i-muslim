@@ -8,7 +8,7 @@
 // shown, as at every launch by the icon (CLAUDE.md §8). `walk <language>`: every page of the app, one after another.
 // `bars`: the page's place between the phone's bars, whatever is done to them. `typing`: what is drawn while a person types.
 // Node alone (24: fetch and WebSocket are built in); nothing to install.
-import { execFileSync } from 'node:child_process'
+import { execFileSync, spawn } from 'node:child_process'
 import fs from 'node:fs'
 import zlib from 'node:zlib'
 import path from 'node:path'
@@ -912,6 +912,111 @@ function apart(phone, own) {
   }
   return Math.round(best * 10) / 10
 }
+/** The film Google Play asks for with the declaration of FOREGROUND_SERVICE_MEDIA_PLAYBACK (the coordinator's order of 27 December 2026
+ *  14:40): a sura played, the phone's home, the controls in the shade, the phone locked with the recitation going on, stopped; then the
+ *  adhan of the app's own plan with the phone locked, and its button. In English, for who reads it at Google. What is kept of each
+ *  recording is written in film.json, and cloud.sh puts it together. */
+async function film() {
+  const is = (ok, name, more = '') => (ok || bad++, say(`${ok ? 'PASS' : 'FAIL'} ${name}${more && `: ${more}`}`))
+  const uid = sh(`stat -c %u /data/data/${ID}`)
+  const runs = (s) => new RegExp(`${s}[\\s\\S]{0,2500}?isForeground=true`).test(quiet(() => sh(`dumpsys activity services ${ID}`)))
+  const sounds = () => new RegExp(`u/pid:${uid}/.*state:started`).test(quiet(() => sh('dumpsys audio')))
+  const wait = async (f, ms) => { for (const end = Date.now() + ms; Date.now() < end; await sleep(700)) if (f()) return true; return f() }
+  const keeps = []
+  const roll = async (file) => {
+    const p = spawn(ADB, ['shell', `screenrecord --size 540x1200 --bit-rate 4000000 --time-limit 175 /sdcard/${file}.mp4`], { stdio: 'ignore' })
+    for (const end = Date.now() + 20_000; Date.now() < end && !quiet(() => sh(`ls /sdcard/${file}.mp4`)).endsWith('.mp4'); await sleep(200));
+    const t0 = Date.now(), at = () => (Date.now() - t0) / 1000
+    return {
+      keep: (what, before, after) => (keeps.push({ file, what, from: Math.max(0, at() - before), to: at() + after }), sleep(after * 1000)),
+      end: async () => (quiet(() => sh('pkill -INT screenrecord')), await sleep(5000), p.kill(), adb('pull', `/sdcard/${file}.mp4`, path.join(OUT, `${file}.mp4`))),
+    }
+  }
+  /** The button of that word in the shade, pressed by the phone's own finger. */
+  const inShade = (word, name) => {
+    const said = quiet(() => sh('uiautomator dump /sdcard/u.xml')), xml = quiet(() => sh('cat /sdcard/u.xml'))
+    fs.writeFileSync(path.join(OUT, `${name}.xml`), xml)
+    const node = [...xml.matchAll(/<node [^>]*>/g)].map((x) => x[0]).find((x) => word.test(` ${(/ text="([^"]*)"/.exec(x) || [])[1]}|${(/content-desc="([^"]*)"/.exec(x) || [])[1]} `))
+    const b = node?.match(/bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"/)
+    if (b) sh(`input tap ${(+b[1] + +b[3]) >> 1} ${(+b[2] + +b[4]) >> 1}`)
+    else say(`   not in the shade (${said.split('\n')[0]}): ${[...xml.matchAll(/(?: text|content-desc)="([^"]+)"/g)].map((m) => m[1]).join(' | ').slice(0, 400)}`)
+    return !!b
+  }
+  const awake = async () => (sh('input keyevent KEYCODE_WAKEUP'), sleep(400))
+  const LISTEN = `[...document.querySelectorAll('button')].find((b) => b.getClientRects().length && /^Listen/.test((b.innerText || b.getAttribute('aria-label') || '').trim()))`
+  seed({ lang: 'en', content: 'en' }, { more: { 'muslim.push.v1': JSON.stringify({ bells: ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'], ward: false }), 'muslim.adhan.v1': JSON.stringify({ modes: { dhuhr: 'full', asr: 'full', maghrib: 'full', isha: 'full' } }) } })
+  sh(`appops set ${ID} SCHEDULE_EXACT_ALARM allow`)
+  await scene('the recitation', async () => {
+    await start('imuslim://quran/36')
+    await until('the sura', LISTEN, 60_000)
+    await sleep(9000)
+    const r = await roll('film-recitation')
+    await r.keep('the sura', 0, 1.5)
+    await press('«Listen»', LISTEN)
+    await r.keep('pressed', 2, 2)
+    is(await wait(sounds, 40_000), 'it plays')
+    await r.keep('it plays', 0.5, 3)
+    shot('film-1-plays')
+    sh('input keyevent HOME')
+    await r.keep('the phone’s home', 0.8, 2)
+    sh('cmd statusbar expand-notifications')
+    await r.keep('its controls in the shade', 0.8, 4)
+    shot('film-2-shade')
+    sh('cmd statusbar collapse')
+    sh('input keyevent KEYCODE_SLEEP')
+    await r.keep('locked', 0.8, 1)
+    await sleep(6000)
+    is(/mWakefulness=(Asleep|Dozing)/.test(sh('dumpsys power')) && runs('RecitationService') && sounds(), 'the phone asleep and locked, the recitation goes on in its foreground service')
+    await awake()
+    await r.keep('on the locked screen', 0.4, 5)
+    shot('film-3-locked')
+    quiet(() => sh('wm dismiss-keyguard'))
+    await sleep(1500)
+    sh('cmd statusbar expand-notifications')
+    await sleep(2500)
+    const there = inShade(/[ |](Stop|إيقاف)[ |]/, 'film-stop')
+    await r.keep('stopped', 1.5, 3)
+    shot('film-4-stopped')
+    is(there, '«Stop» is among its controls')
+    if (there) is((await wait(() => !runs('RecitationService'), 8000)) && !sounds(), 'the service is gone, and its controls with it')
+    sh('cmd statusbar collapse')
+    await r.end()
+  })
+  await scene('the adhan', async () => {
+    const plan = () => { try { return JSON.parse(quiet(() => sh(`cat /data/data/${ID}/shared_prefs/muslim.adhanAlarms.xml`)).match(/name="saved">([\s\S]*?)<\/string>/)[1].replaceAll('&quot;', '"').replaceAll('&amp;', '&')).items } catch { return [] } }
+    const now = () => +sh('date +%s') * 1000
+    await start('imuslim://today/times')
+    const next = () => plan().filter((x) => x.file && !x.note && x.at > now() + 60_000).sort((a, b) => a.at - b.at)[0]
+    is(await wait(() => !!next(), 150_000), 'the app has set the full adhan itself', JSON.stringify(next() ?? plan()[0] ?? 'nothing'))
+    const a = next()
+    if (!a) return
+    sh('input keyevent HOME')
+    sh('settings put global auto_time 0')
+    const d = new Date(a.at - 40_000).toISOString()
+    sh(`date -u ${d.slice(5, 7)}${d.slice(8, 10)}${d.slice(11, 13)}${d.slice(14, 16)}${d.slice(0, 4)}.${d.slice(17, 19)}`)
+    await sleep(3000)
+    const r = await roll('film-adhan')
+    await sleep(1500)
+    sh('input keyevent KEYCODE_SLEEP')
+    is(await wait(() => runs('AdhanService'), 150_000), 'at the prayer’s time, the app not opened, the adhan rings', `${Math.round((now() - a.at) / 1000)} s after it`)
+    await sleep(2000)
+    await awake()
+    await r.keep('the adhan on the locked screen', 0.4, 4)
+    shot('film-5-adhan-locked')
+    is(sounds(), 'it is heard')
+    quiet(() => sh('wm dismiss-keyguard'))
+    await sleep(1500)
+    sh('cmd statusbar expand-notifications')
+    await r.keep('its notification', 0.8, 3)
+    shot('film-6-adhan-shade')
+    is(inShade(/[ |](Stop|إيقاف)[ |]/, 'film-adhan-stop'), '«Stop» is on it')
+    await r.keep('stopped', 1, 2.5)
+    shot('film-7-adhan-stopped')
+    is((await wait(() => !runs('AdhanService'), 8000)) && !sounds(), 'the service is gone, and its notification with it')
+    await r.end()
+  })
+  fs.writeFileSync(path.join(OUT, 'film.json'), JSON.stringify(keeps, null, 1))
+}
 /** «استعمل موقعي» with the approximate location alone (the coordinator's order of 27 December 2026 14:40): allowed, refused, and on a phone
  *  updated from an app that held the precise one, allowed (OLD_APK: this same app with the permission in its manifest). Then the qibla's
  *  line near the Kaaba in both looks. */
@@ -1237,6 +1342,11 @@ if (what === 'typing') {
 }
 if (what === 'files') {
   await files()
+  say(bad ? `${bad} not as wanted` : 'all as wanted')
+  process.exit(bad ? 1 : 0)
+}
+if (what === 'film') {
+  await film()
   say(bad ? `${bad} not as wanted` : 'all as wanted')
   process.exit(bad ? 1 : 0)
 }
