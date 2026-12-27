@@ -81,7 +81,7 @@ describe('the audits’ frames centred by their ink, each watched where it is dr
     const own = Object.fromEntries(Object.entries(PAGE_INK).filter(([sel]) => sel.startsWith(ornate)).map(([sel, axes]) => [sel.slice(ornate.length), axes]))
     expect(own).toEqual({
       '.rdd-mushaf': 'y', '.ms-row': 'y', '.btn-quiet': 'both', '.rd-primary': 'both', '.rd-secondary': 'both', '.rd-source': 'y', '.rd-chip': 'both', '.rd-tabs > button': 'both',
-      '.v2-chip': 'both', '.dt-chip': 'both', '.nm-list a': 'y', '.lsn-frame .stepper .btn': 'both',
+      '.v2-chip': 'both', '.dt-chip': 'both', '.tool-chip': 'both', '.tool-badge-tr': 'y', '.dt-linkrow': 'y', '.rmh-seg button': 'both', '.nm-list a': 'y', '.lsn-frame .stepper .btn': 'both',
     })
     // the other lists of the app, as they are written: a selector that ends in one of these classes says the same axes
     const lists = (fs.readdirSync(path.resolve(__dirname, '../../web/src'), { recursive: true }) as string[]).filter((f) => /\.tsx?$/.test(f) && !f.endsWith('ink-frames-rules8.ts')).map((f) => read(`web/src/${f}`)).filter((t) => /Record<string, InkAxes>/.test(t))

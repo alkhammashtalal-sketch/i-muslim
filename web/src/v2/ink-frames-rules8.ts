@@ -39,6 +39,10 @@ export const PAGE_INK: Record<string, InkAxes> = {
         ['.rd-tabs > button', 'both'],
         ['.v2-chip', 'both'],
         ['.dt-chip', 'both'],
+        ['.tool-chip', 'both'],
+        ['.tool-badge-tr', 'y'],
+        ['.dt-linkrow', 'y'],
+        ['.rmh-seg button', 'both'],
         ['.nm-list a', 'y'],
         ['.lsn-frame .stepper .btn', 'both'],
       ] as const
