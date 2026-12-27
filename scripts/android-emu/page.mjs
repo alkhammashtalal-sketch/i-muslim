@@ -910,6 +910,84 @@ function apart(phone, own) {
   }
   return Math.round(best * 10) / 10
 }
+/** «يعمل والتطبيق مغلق»: the row of «فحص الأذان» and the card of the times page (android/background.ts, the coordinator's order of 27
+ *  December 2026 14:10). The phone's own word first (an emulator is Google's: it works closed, and there is no card); then a device of
+ *  Honor, whose name alone is told to the page (the rest is the phone's); then the app truly restricted by Android's own switch. */
+async function closed() {
+  const is = (ok, name, more = '') => (ok || bad++, say(`${ok ? 'PASS' : 'FAIL'} ${name}${more && `: ${more}`}`))
+  const ROW = `document.querySelector('[data-testid=adhan-check-background]')`, CARD = `document.querySelector('[data-testid=journey-card]')`
+  // the maker's name as the page asks for it, on every page of the app's process from here on
+  const maker = (name) => js(`(() => { const c = window.Capacitor, was = c.__was || (c.__was = c.nativePromise.bind(c)); c.nativePromise = (p, m, o) => was(p, m, o).then((r) => (p === 'AdhanService' && m === 'background' ? { ...r, maker: ${JSON.stringify(name)} } : r)); return 1 })()`)
+  const settled = () => sh('dumpsys activity activities | grep -E "topResumedActivity|mResumedActivity" | head -1').trim()
+  const restrict = (on) => sh(`cmd appops set ${ID} RUN_ANY_IN_BACKGROUND ${on ? 'ignore' : 'allow'}`)
+  const row = async (name) => {
+    await go('/')
+    await sleep(1500)
+    await press('the settings', `document.querySelector('[data-testid=mihrab-settings]')`)
+    await sleep(2000)
+    await js(`(() => { const b = document.querySelector('[aria-controls=sp-sound-panel][aria-expanded=false]'); if (b) b.click(); return 1 })()`)
+    await until('the row', ROW, 60_000)
+    await sleep(1500)
+    await js(`${ROW}.scrollIntoView({ block: 'center' })`)
+    await sleep(1500)
+    shot(`closed-${name}-row`)
+    return JSON.parse(await js(`JSON.stringify((() => { const e = ${ROW}, f = e.querySelector('button'), q = e.getBoundingClientRect(), w = e.querySelector('.adhan-check-text').getBoundingClientRect(), b = f && f.getBoundingClientRect(); return { ok: e.dataset.ok, words: e.innerText.replace(/\\s+/g, ' '), fix: !!f, apart: b ? Math.round(Math.max(b.top - w.bottom, b.left - w.right, w.left - b.right) * 10) / 10 : null, out: q.left < 0 || q.right > innerWidth } })())`))
+  }
+  const opens = async (what, thing, name) => {
+    await press(what, thing)
+    let page = ''
+    for (let end = Date.now() + 30_000; Date.now() < end && !/settings/i.test(page); await sleep(1000)) page = settled()
+    shot(`closed-${name}-settings`)
+    is(/settings/i.test(page), `${what} opens the phone's settings`, page.replace(/.*\{|\}.*/g, '').slice(0, 120))
+    sh('input keyevent 4')
+    for (let end = Date.now() + 30_000; Date.now() < end && !front(); await sleep(1000));
+    is(front(), 'and the back button comes back to the app')
+    await sleep(2500)
+  }
+  const times = async (name) => {
+    await go('/quran')
+    await sleep(800)
+    await go('/today/times')
+    await until('the times', `document.querySelector('.shell') && document.body.innerText.length > 200`)
+    await sleep(6000)
+    if (await js(`!!${CARD}`)) (await js(`${CARD}.scrollIntoView({ block: 'center' })`), await sleep(1200))
+    shot(`closed-${name}-times`)
+    return js(`${CARD} ? ${CARD}.dataset.perm : ''`)
+  }
+  for (const [lang, word] of [['ar', 'أونر'], ['en', 'Honor']]) {
+    await scene(`the phone's own word, then a device of ${word}, in ${lang}`, async () => {
+      restrict(false)
+      seed({ lang, content: lang })
+      await start('imuslim://quran')
+      say(`   the phone says: ${await js(`window.Capacitor.nativePromise('AdhanService', 'background', {}).then((r) => JSON.stringify(r))`)}`)
+      const own = await row(`${lang}-own`)
+      is(own.ok === 'true' && !own.fix, 'the emulator: it works closed, and nothing to press', JSON.stringify(own))
+      is((await times(`${lang}-own`)) !== 'background', 'and no card of it on the times page')
+      await maker('honor honor')
+      const r = await row(`${lang}-honor`)
+      is(r.ok === 'unknown' && r.fix && !r.out && (r.apart === null || r.apart >= 0), 'Honor: the row says it cannot be known, with its way', JSON.stringify(r))
+      await opens('the row’s button', `document.querySelector('[data-testid=adhan-check-background-fix]')`, `${lang}-honor-row`)
+      is((await times(`${lang}-honor`)) === 'background', 'the card on the times page')
+      await opens('the card’s button', `document.querySelector('[data-testid=journey-card-open]')`, `${lang}-honor-card`)
+      is((await times(`${lang}-honor-again`)) !== 'background', 'the card does not come again')
+    })
+  }
+  await scene('restricted by Android itself', async () => {
+    restrict(true)
+    seed({ lang: 'ar', content: 'ar' })
+    await start('imuslim://quran')
+    say(`   the phone says: ${await js(`window.Capacitor.nativePromise('AdhanService', 'background', {}).then((r) => JSON.stringify(r))`)}`)
+    const r = await row('restricted')
+    is(r.ok === 'false' && r.fix, 'the row says it does not work closed', JSON.stringify(r))
+    is((await times('restricted')) === 'background', 'the card on the times page')
+    await opens('the card’s button', `document.querySelector('[data-testid=journey-card-open]')`, 'restricted-card')
+    restrict(false)
+    await times('allowed')
+    const after = await row('allowed')
+    is(after.ok === 'true', 'allowed again in the settings: the row says it works', JSON.stringify(after))
+  })
+  restrict(false)
+}
 /** What the app reads out of a file: a backup saved by the app itself and read again by it on a phone without that goal, one that is no
  *  backup refused, and a question by voice, from what the phone's recorder made of a sound to what is sent and to the field (both were
  *  dead on Android 10's own web view, which has no Blob.text and no Blob.arrayBuffer: the reviewer, 27 December 2026). */
@@ -1049,6 +1127,11 @@ if (what === 'typing') {
 }
 if (what === 'files') {
   await files()
+  say(bad ? `${bad} not as wanted` : 'all as wanted')
+  process.exit(bad ? 1 : 0)
+}
+if (what === 'closed') {
+  await closed()
   say(bad ? `${bad} not as wanted` : 'all as wanted')
   process.exit(bad ? 1 : 0)
 }

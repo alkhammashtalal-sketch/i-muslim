@@ -20,6 +20,8 @@
 #   typing  what is drawn while a person types, in pictures: a plain page, the home, and the home without one kind of style at a time
 #   cure    the band of the home drawn twice over the keyboard (web views 124 to 134): as it is, and with two ways of drawing it anew
 #   files   a backup saved and read again, and a question by voice, on the web view the phone has
+#   closed  «يعمل والتطبيق مغلق», the row of the adhan's check and the card of the times page: the phone's own word, a device of Honor,
+#           and the app restricted by Android
 #   numbers every ayah's number from 1 to 286 as this web view draws it, in every look, read against this machine's own drawing
 #   tile    the home, whose pieces web views 124 to 134 show in the wrong place: as it is, and without one kind of thing at a time
 #   field   the question's field on the home, pressed eight times: over the keyboard or under it, and all that moves, frame by frame
@@ -396,6 +398,11 @@ files() {
   timeout 1800 node "$HERE/page.mjs" files || { [ $? = 124 ] && log "FAIL files: not done in 30 minutes"; BAD=1; }
   crashes
 }
+closed() {
+  ready
+  timeout 2400 node "$HERE/page.mjs" closed || { [ $? = 124 ] && log "FAIL closed: not done in 40 minutes"; BAD=1; }
+  crashes
+}
 numbers() {
   ready
   timeout 2400 node "$HERE/page.mjs" numbers || { [ $? = 124 ] && log "FAIL numbers: not done in 40 minutes"; BAD=1; }
@@ -418,7 +425,7 @@ walk() {
   crashes
 }
 
-case "${1:-}" in build | back | journey | bars | typing | field | cure | files | numbers | tile | exact | audio | listen | restart | tap | walk) ;; *) echo "cloud.sh build | back | journey | bars | typing | field | exact | audio | listen | restart | tap | walk" >&2; exit 2 ;; esac
+case "${1:-}" in build | back | journey | bars | typing | field | cure | files | closed | numbers | tile | exact | audio | listen | restart | tap | walk) ;; *) echo "cloud.sh build | back | journey | bars | typing | field | exact | audio | listen | restart | tap | walk" >&2; exit 2 ;; esac
 if [ "$1" != build ] && [ -z "${GPU:-}" ]; then # the round as a process of its own, once for each drawing mode until its phone lasts
   : "${API:?}" "${APK:?}"; date > "$RES"; r=99
   for g in $GPUS; do
