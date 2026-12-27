@@ -79,11 +79,19 @@ final class AskUITests: XCTestCase {
     }
     func same(_ a: [UInt8], _ name: String, _ what: String) {
         let d = apart(a, name)
-        check(d >= 0 && d < 4, "\(what) (\(String(format: "%.1f", d)) from \(name))")
+        check(d >= 0 && d < 2, "\(what) (\(String(format: "%.1f", d)) from \(name))")
     }
-    func other(_ a: [UInt8], _ names: [String], _ what: String) {
-        let d = names.map { apart(a, $0) }
-        check(d.allSatisfy { $0 > 8 }, "\(what) (" + zip(names, d).map { "\(String(format: "%.1f", $1)) from \($0)" }.joined(separator: ", ") + ")")
+    /** Another picture than each of those named, that were taken (the same one is 0.0 apart; the lantern alone in the arch, 7.1). The Home
+     *  Screen of a slow simulator takes its time: looked at again for a minute. */
+    func other(_ name: String, _ names: [String], _ what: String) {
+        var d = names.map { _ in -1.0 }
+        for _ in 0..<6 {
+            let a = home(name)
+            d = names.map { apart(a, $0) }
+            if d.allSatisfy({ $0 > 4 }) { break }
+            sleep(6)
+        }
+        check(d.allSatisfy { $0 > 4 }, "\(what) (" + zip(names, d).map { "\(String(format: "%.1f", $1)) from \($0)" }.joined(separator: ", ") + ")")
     }
 
     /** An ordinary day: the icon of the shop, no question, then «العاجية» chosen in the settings. */
@@ -94,8 +102,12 @@ final class AskUITests: XCTestCase {
         open()
         sleep(12)
         check(!yes.exists, "an ordinary day: nothing is asked")
-        let set = button(["الإعدادات"])
-        check(set.waitForExistence(timeout: 20), "the settings' button on the home")
+        let set = app.webViews.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS %@", "الإعدادات")).firstMatch
+        if !set.waitForExistence(timeout: 60) {
+            shot("choose-home")
+            say("   what the home has: " + app.webViews.buttons.allElementsBoundByIndex.prefix(12).map { $0.label }.joined(separator: " | "))
+        }
+        check(set.exists, "the settings' button on the home")
         set.tap()
         sleep(4)
         let ivory = app.webViews.descendants(matching: .any).matching(NSPredicate(format: "label BEGINSWITH %@", "العاجية")).firstMatch
@@ -105,7 +117,7 @@ final class AskUITests: XCTestCase {
         ivory.tap()
         _ = notice("choose", 10)
         shot("choose-after")
-        other(home("ivory"), ["first"], "«العاجية» is on the Home Screen")
+        other("ivory", ["first"], "«العاجية» is on the Home Screen")
         _ = first
     }
 
@@ -123,7 +135,7 @@ final class AskUITests: XCTestCase {
         check(!yes.exists, "«نعم»: the page closes")
         sleep(2)
         shot("asked-after")
-        other(home("ramadan"), ["ivory", "first"], "Ramadan's icon is on the Home Screen")
+        other("ramadan", ["ivory", "first"], "Ramadan's icon is on the Home Screen")
     }
     /** Opened again in Ramadan: no question, no notice, the same icon. */
     func testStays() {
@@ -138,7 +150,7 @@ final class AskUITests: XCTestCase {
         _ = notice("eid", 20)
         check(!yes.exists, "the Fitr: no question again")
         shot("eid-after")
-        other(home("eid"), ["ramadan", "ivory", "first"], "the Eid's icon is on the Home Screen, by itself")
+        other("eid", ["ramadan", "ivory", "first"], "the Eid's icon is on the Home Screen, by itself")
     }
     /** After it: the person's own, by itself. */
     func testBack() {

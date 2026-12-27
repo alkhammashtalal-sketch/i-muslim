@@ -242,16 +242,24 @@ icon() {
   local bad=0 here first='"muslim.firstRun.v1":"{\"v\":140,\"kind\":\"upgrade\",\"at\":\"2026-12-01T09:00:00.000Z\"}"'; here=$(cd "$(dirname "$0")" && pwd)
   rm -rf "$WORK/journey"; cp -R "$APP/scripts/ios-uitest/ask-tabbar-140" "$WORK/journey" && cp "$here/icon/IconUITests.swift" "$WORK/journey/AskUITests/AskUITests.swift"
   xcodebuild build-for-testing -project "$WORK/journey/AskUITests.xcodeproj" -scheme AskUITests -destination "id=$UDID" -derivedDataPath "$WORK/dd" > "$OUT/uitest-build.log" 2>&1 || { echo "ui test build failed" >> "$RES"; grep error: "$OUT/uitest-build.log" | head | tee -a "$RES"; return 1; }
-  day() { hook "$(printf '{"at":"%s+03:00","lang":"ar","place":%s,"store":{%s%s}}' "$1" "$PLACE" "$first" "${2:+,$2}")"; echo "== $1" >> "$RES"; }
+  day() { hook "$(printf '{"at":"%s+03:00","lang":"ar","place":%s,"store":{%s%s}%s}' "$1" "$PLACE" "$first" "${2:+,$2}" "${3:-}")"; echo "== $1${3:+ (another page)}" >> "$RES"; }
+  # what the app keeps of it, and what the phone said of the change
+  turned() {
+    local d; d=$(sim get_app_container "$UDID" "$ID" data) || return 0
+    echo "   kept after $1: $(plutil -p "$d/Library/Preferences/$ID.plist" 2> /dev/null | grep -F 'occasions.icon' | cut -c1-200)" >> "$RES"
+    { echo "== $1"; sim spawn "$UDID" log show --last 6m --style compact --predicate 'eventMessage CONTAINS[c] "alternate" AND eventMessage CONTAINS[c] "icon"' 2> /dev/null | tail -30 | cut -c1-400; } >> "$OUT/icon-phone.log"
+  }
   day 2027-01-20T10:00:00; press testChoose icon || bad=1
-  day 2027-02-10T10:00:00; press testAsked icon || bad=1
+  day 2027-02-10T10:00:00; press testAsked icon || bad=1; turned "«نعم»"
   day 2027-02-11T10:00:00; press testStays icon || bad=1
   # the Fitr as announced: the server's word as the phone keeps it, and the server itself (which has none) out of reach
   away
+  # (that word is read as the app starts, so it is opened once before; on another page, for the icon turns with the home at rest)
+  day 2027-03-09T10:00:00 "\"muslim.hijri.server.v1\":\"$(word fitr:2027-03-09 | sed 's/"/\\"/g')\"" ',"path":"/today/times"'
+  sim launch "$UDID" "$ID" > /dev/null; sleep 40; sim terminate "$UDID" "$ID" > /dev/null 2>&1
   day 2027-03-09T10:00:00 "\"muslim.hijri.server.v1\":\"$(word fitr:2027-03-09 | sed 's/"/\\"/g')\""
-  sim launch "$UDID" "$ID" > /dev/null; sleep 20; sim terminate "$UDID" "$ID" > /dev/null 2>&1
-  press testEid icon || bad=1
-  day 2027-03-12T10:00:00; press testBack icon || bad=1
+  press testEid icon || bad=1; turned "the Fitr"
+  day 2027-03-12T10:00:00; press testBack icon || bad=1; turned "the way back"
   echo "== a second person, on a new install" >> "$RES"
   sim uninstall "$UDID" "$ID"; sim install "$UDID" "$BIN"
   day 2027-02-10T10:00:00; press testNo icon || bad=1
