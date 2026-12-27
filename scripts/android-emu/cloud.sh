@@ -25,8 +25,9 @@
 #           qibla's line near the Kaaba
 #   closed  «يعمل والتطبيق مغلق», the row of the adhan's check and the card of the times page: the phone's own word, a device of Honor,
 #           and the app restricted by Android
-#   icon    the launcher's icon in Ramadan and back, on the phone's own home screen: the icon, the alarms, a widget, a pinned dhikr and an
-#           alert from before the change; on a new install, and on an app updated from one whose entry was MainActivity
+#   icon    the launcher's icon in Ramadan and back, on the phone's own home screen: the icon, the alarms, a widget, a pinned dhikr, a
+#           shortcut dragged from the icon's menu and an alert from before the change; what is no leaving of the app; on a new install, and
+#           on an app updated from one whose entry was MainActivity, the launcher running and not
 #   numbers every ayah's number from 1 to 286 as this web view draws it, in every look, read against this machine's own drawing
 #   tile    the home, whose pieces web views 124 to 134 show in the wrong place: as it is, and without one kind of thing at a time
 #   field   the question's field on the home, pressed eight times: over the keyboard or under it, and all that moves, frame by frame
@@ -72,17 +73,21 @@ build() {
     bash "$APP/web/scripts/android-build.sh" debug > "$OUT/gradle-old.log" 2>&1 && cp "$APP/web/android/app/build/outputs/apk/debug/app-debug.apk" "$OUT/apk/app-old.apk"
     git -C "$APP" checkout -- web/android/app/src/main/AndroidManifest.xml
   fi
-  if [ "${CHECK:-}" = icon ]; then # the same app with its entry as every version to 1.3.4 had it: MainActivity itself, no aliases
-    python3 -I - "$APP/web/android/app/src/main/AndroidManifest.xml" <<'P'
-import re,sys
-p=sys.argv[1]; s=open(p,encoding='utf-8').read()
+  if [ "${CHECK:-}" = icon ]; then # the same app with its entry as every version to 1.3.4 had it: MainActivity itself, no aliases, and shortcuts that name none
+    python3 -I - "$APP/web/android/app/src/main" <<'P'
+import pathlib,re,sys
+for p in pathlib.Path(sys.argv[1],'java').rglob('*.java'):
+    s=p.read_text(encoding='utf-8'); t=s.replace('AppIconPlugin.entry(getContext())','null').replace('AppActivity.class','MainActivity.class')
+    if t!=s: p.write_text(t,encoding='utf-8')
+p=sys.argv[1]+'/AndroidManifest.xml'; s=open(p,encoding='utf-8').read()
 s,n=re.subn(r'\s*<activity-alias\b.*?</activity-alias>','',s,flags=re.S)
 s,m=re.subn(r'category\.INFO"','category.LAUNCHER"',s,count=1)
 assert n==3 and m==1,(n,m)
+s=s.replace('".AppActivity"','".MainActivity"')
 open(p,'w',encoding='utf-8').write(s)
 P
     bash "$APP/web/scripts/android-build.sh" debug > "$OUT/gradle-old.log" 2>&1 && cp "$APP/web/android/app/build/outputs/apk/debug/app-debug.apk" "$OUT/apk/app-old.apk"
-    git -C "$APP" checkout -- web/android/app/src/main/AndroidManifest.xml
+    git -C "$APP" checkout -- web/android/app/src/main
   fi
   bash "$APP/web/scripts/android-build.sh" debug > "$OUT/gradle.log" 2>&1 || { echo "android build failed" >> "$RES"; grep -E 'error:|FAILURE|What went wrong' -A4 "$OUT/gradle.log" | head -60; return 1; }
   mkdir -p "$OUT/apk" && cp "$APP/web/android/app/build/outputs/apk/debug/app-debug.apk" "$OUT/apk/app.apk"
@@ -464,7 +469,7 @@ closed() {
 }
 icon() {
   ready
-  timeout 3600 node "$HERE/page.mjs" icon || { [ $? = 124 ] && log "FAIL icon: not done in 60 minutes"; BAD=1; }
+  timeout 9000 node "$HERE/page.mjs" icon || { [ $? = 124 ] && log "FAIL icon: not done in two and a half hours"; BAD=1; }
   crashes
 }
 numbers() {
