@@ -39,11 +39,23 @@ final class AskUITests: XCTestCase {
         shot("\(name)-top")
         say("   \(name) says: " + app.webViews.staticTexts.allElementsBoundByIndex.prefix(60).map { $0.label }.filter { !$0.isEmpty }.joined(separator: " | "))
         for _ in 0..<4 where !(later.exists && later.isHittable && later.frame.maxY < app.frame.maxY - 8) { app.swipeUp() }
-        sleep(1)
+        settle(later)
         shot("\(name)-foot")
         for (what, b) in [("موافق", ok), ("لاحقًا", later)] {
             check(b.isHittable && b.frame.height >= 43.5 && b.frame.maxY <= app.frame.maxY && b.frame.minX >= 0 && b.frame.maxX <= app.frame.maxX, "\(name): «\(what)» whole and under the finger \(b.frame)")
         }
+    }
+    /** At rest: a page thrown past its end comes back by itself, and a finger put where a button stood on the way lands beside it (27
+     *  December: «OK, start» 28 points higher than where it came to rest, and the phone was asked nothing). */
+    func settle(_ e: XCUIElement) {
+        var was = CGRect.zero, same = 0
+        for _ in 0..<40 where same < 3 {
+            let now = e.frame
+            same = now == was ? same + 1 : 0
+            was = now
+            usleep(400_000)
+        }
+        if same < 3 { say("   the page did not come to rest in 16 s") }
     }
     func gone(_ e: XCUIElement, _ s: TimeInterval) -> Bool {
         for _ in 0..<Int(s * 2) { if !e.exists { return true }; usleep(500_000) }

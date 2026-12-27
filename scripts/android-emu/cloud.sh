@@ -36,8 +36,11 @@ EPID=; WPID=; BAD=0
 # whose phone ends begins again with the next of these; and every word to the phone has an end of its own.
 # On 14 all three of the machine's modes end on a sura's page (a RenderThread of the emulator, 25 Dec 2026): there the
 # phone draws inside itself first («guest»), so nothing of its drawing runs in the emulator program.
+# 27 December: with «guest» too, nine rounds of nine on 14, and on the sura's page each time. So there the web view paints its
+# tiles by the processor («…-cpu»: its own flags, which a test image reads from a file), and only their putting together
+# goes through the machine: it says that the page works on 14, not how a phone's own graphics draw it.
 #   GPUS: the drawing modes to try, in order (emulator -help-gpu). GPU: the one of this round (set below, not by hand)
-A=${API:-0}; if [ "${A%%.*}" -ge 37 ]; then GPUS=${GPUS:-swiftshader_indirect swangle lavapipe}; elif [ "${A%%.*}" = 34 ]; then GPUS=${GPUS:-guest swangle lavapipe}; else GPUS=${GPUS:-swangle lavapipe swiftshader}; fi
+A=${API:-0}; if [ "${A%%.*}" -ge 37 ]; then GPUS=${GPUS:-swiftshader_indirect swangle lavapipe}; elif [ "${A%%.*}" = 34 ]; then GPUS=${GPUS:-swangle-cpu guest-cpu lavapipe}; else GPUS=${GPUS:-swangle lavapipe swiftshader}; fi
 adb_() { timeout "${T:-60}" "$ADB" "$@"; }
 sh_() { adb_ shell "$@"; }
 living() { case "$(ps -o stat= -p "$EPID" 2>/dev/null)" in '' | Z*) return 1 ;; esac; }
@@ -66,12 +69,13 @@ phone() { # the emulator of $API, booted, in Riyadh's time
   echo no | "$m/avdmanager" create avd -n "check-$GPU" -k "$img" -d pixel_6 --force > "$OUT/avd.log" 2>&1 || { echo "no avd" >> "$RES"; tail -5 "$OUT/avd.log"; return 1; }
   printf 'hw.ramSize=4096\ndisk.dataPartition.size=4G\nhw.keyboard=no\n' >> "$ANDROID_AVD_HOME/check-$GPU.avd/config.ini"
   "$SDK/emulator/emulator" -version 2>/dev/null | head -1 >> "$RES"; ulimit -c 0
-  "$SDK/emulator/emulator" -avd "check-$GPU" -port 5580 -no-window -no-audio -no-snapshot -no-boot-anim -gpu "$GPU" > "$OUT/emulator-$GPU.log" 2>&1 &
+  "$SDK/emulator/emulator" -avd "check-$GPU" -port 5580 -no-window -no-audio -no-snapshot -no-boot-anim -gpu "${GPU%-cpu}" > "$OUT/emulator-$GPU.log" 2>&1 &
   EPID=$!
   # the round ends with the phone: nothing after that moment says anything about the app
   ( while living; do sleep 3; done; kill -TERM $$ ) & WPID=$!
   timeout 300 "$ADB" wait-for-device || { echo "the emulator did not come up" >> "$RES"; tail -20 "$OUT/emulator-$GPU.log"; return 1; }
   up || return 1
+  case "$GPU" in *-cpu) sh_ "echo '_ --disable-gpu-rasterization --disable-accelerated-2d-canvas' > /data/local/tmp/webview-command-line; chmod 644 /data/local/tmp/webview-command-line"; echo "the web view paints by the processor: $(sh_ cat /data/local/tmp/webview-command-line | tr -d '\r')" >> "$RES" ;; esac
   sh_ settings put global auto_time_zone 0; sh_ setprop persist.sys.timezone Asia/Riyadh
   sh_ settings put global window_animation_scale 0; sh_ settings put global transition_animation_scale 0
   log "Android $(sh_ getprop ro.build.version.release | tr -d '\r') (API $(sh_ getprop ro.build.version.sdk | tr -d '\r')) up"
