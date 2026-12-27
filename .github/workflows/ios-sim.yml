@@ -18,7 +18,7 @@ on:
       check:
         description: 'which check'
         type: choice
-        options: [kb, shots, journey, looks, swift, widgets]
+        options: [kb, shots, journey, looks, swift, widgets, watch]
         default: kb
       ref:
         description: 'the branch or commit under test'
@@ -83,8 +83,8 @@ jobs:
         if: ${{ inputs.runner == 'xcode-27' }}
         run: xcodebuild -version && xcrun simctl list runtimes && xcrun simctl list devicetypes | grep iPhone
       - name: Build
-        # the ready looks' pictures are drawn from the web build alone, in Chrome; the widgets' from the extension's own files
-        if: ${{ inputs.check != 'looks' && inputs.check != 'widgets' }}
+        # the ready looks' pictures are drawn from the web build alone, in Chrome; the widgets' from the extension's own files, and the watch has its own build
+        if: ${{ inputs.check != 'looks' && inputs.check != 'widgets' && inputs.check != 'watch' }}
         run: bash ci/scripts/ios-sim/cloud.sh build
       - name: Check
         # (under the job's own limit, so what there is of its pictures is uploaded)

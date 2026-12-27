@@ -15,6 +15,8 @@
 #   swift   no simulator: all the Swift compiled, the units that build it, the fake clock's 72 hours twice (27 Dec 2026, 12:50)
 #   widgets every widget of the home screen at every size, in Ramadan and on Eid al-Fitr (Talal, 27 Dec 2026 15:30), by the extension's own
 #           views inside the simulator (widgets/SeasonRender.swift), and what stands under the ornament counted; LIST: the languages
+#   watch   the watch's sun and shamsa in Ramadan and on Eid al-Fitr on 41 and 49 mm (the item of 27 Dec 2026 16:25, 4), with the watch's own
+#           language Arabic then English: the system's clock changes its side, and the ornament is to be on the other
 # cloud.sh build | cloud.sh kb | cloud.sh shots | cloud.sh journey | cloud.sh looks. APP: the checkout of the code under test. OUT: what is uploaded.
 # WORK: the simulator tests' own build, not uploaded. A run starts from an empty machine, so nothing is ever deleted here.
 # THE DATA: data/processed is not in git (CLAUDE.md §7), so the app is built without the offline copy, as in ios-duo.yml:
@@ -289,7 +291,57 @@ widgets() {
   return $r
 }
 
-case "${1:-}" in build | kb | shots | journey | looks | swift | widgets) ;; *) echo "cloud.sh build | kb | shots | journey | looks | swift | widgets" >&2; exit 2 ;; esac
+# The app's debug build and its own demo hooks (web/scripts/watch-premium-shots.sh); the season is laid over the demo file, all day.
+watch() {
+  local app=$WORK/watch-build bid=com.alkhammashtalal.imuslim.watchkitapp lang kind sys dev mm type o k scr n=0 bad=0
+  { date; git -C "$APP" log --oneline -1; xcodebuild -version | tr '\n' ' '; uname -m; } > "$RES"
+  { (cd "$APP/worker" && npm ci) && (cd "$APP/web" && npm ci); } > "$OUT/npm.log" 2>&1 || { echo "npm ci failed" >> "$RES"; return 1; }
+  xcodebuild -project "$APP/web/ios/App/App.xcodeproj" -target MuslimWatch -configuration Debug -sdk watchsimulator SYMROOT="$app" OBJROOT="$app/obj" \
+    CODE_SIGN_IDENTITY=- CODE_SIGN_STYLE=Manual DEVELOPMENT_TEAM= build > "$OUT/watch-build.log" 2>&1 || { echo "watch build failed" >> "$RES"; grep -E "error:" "$OUT/watch-build.log" | sort -u | head -20 >> "$RES"; return 1; }
+  mkdir -p "$WORK/demo" "$OUT/watch"
+  for lang in ${LIST:-ar en ml}; do
+    (cd "$APP/worker" && WATCH_DEMO_SERVER=https://i-muslim-v11.alkhammashtalal.workers.dev ./node_modules/.bin/vite-node ../web/scripts/watch-demo-widgets.ts -- "$lang" "$WORK/demo/$lang.json") >> "$OUT/demo.log" 2>&1 || { echo "no demo file for $lang" >> "$RES"; tail -5 "$OUT/demo.log" >> "$RES"; return 1; }
+    node -e '
+      const fs=require("fs"),[f]=process.argv.slice(1),d=JSON.parse(fs.readFileSync(f)),now=Date.now(),day=d.days.find(x=>x.start<=now&&now<x.end)
+      for (const kind of ["none","ramadan","eidFitr"]) fs.writeFileSync(f.replace(".json","-"+kind+".json"),JSON.stringify({...d,season:kind==="none"?undefined:[{kind,from:day.start-864e5,to:day.end+864e5}]}))
+      const t=Object.fromEntries(day.times.map(x=>[x.key,x.at]))
+      fs.writeFileSync(f.replace(".json",".moments"),[["night",t.fajr-3.9*36e5],["duha",t.dhuhr-2.26*36e5],["noon",t.dhuhr+24e5],["soon",t.asr-522e3]].map(([k,v])=>k+" "+Math.round(v)).join("\n")+"\n")' "$WORK/demo/$lang.json" || return 1
+  done
+  for dev in 41:Apple-Watch-Series-9-41mm 49:Apple-Watch-Ultra-3-49mm; do
+    mm=${dev%%:*}; type=${dev#*:}
+    UDID=$(sim create "watch $mm" "com.apple.CoreSimulator.SimDeviceType.$type" "com.apple.CoreSimulator.SimRuntime.${RUNTIME:-watchOS-26-2}") || { echo "no watch $type" >> "$RES"; sim list runtimes >> "$RES"; return 1; }
+    for sys in ar en; do
+      sim boot "$UDID"; sim bootstatus "$UDID" -b > /dev/null
+      sim spawn "$UDID" defaults write "Apple Global Domain" AppleLanguages -array "$sys"
+      sim spawn "$UDID" defaults write "Apple Global Domain" AppleLocale -string "$([ $sys = ar ] && echo ar_SA || echo en_US)"
+      sim shutdown "$UDID"; sim boot "$UDID"; sim bootstatus "$UDID" -b > /dev/null
+      sim status_bar "$UDID" override --time 9:41 > /dev/null 2>&1
+      sim install "$UDID" "$app/Debug-watchsimulator/MuslimWatch.app" || { echo "install failed on $mm" >> "$RES"; return 1; }
+      for lang in ${LIST:-ar en ml}; do
+        for kind in ramadan eidFitr none; do
+          while read -r k at; do
+            for scr in sun shamsa; do
+              # the shamsa's screen, and the plain one, once each
+              [ $scr = shamsa ] && [ $k != noon ] && continue
+              [ $kind = none ] && [ $k != noon ] && continue
+              o=$mm-sys_$sys-app_$lang-$scr-$k-$kind
+              sim terminate "$UDID" $bid > /dev/null 2>&1
+              SIMCTL_CHILD_MUSLIM_WATCH_DEMO=$WORK/demo/$lang-$kind.json SIMCTL_CHILD_MUSLIM_WATCH_NOW=$at SIMCTL_CHILD_MUSLIM_WATCH_SCREEN=$scr sim launch "$UDID" $bid > /dev/null || { echo "no launch: $o" >> "$RES"; bad=1; continue; }
+              sleep 4
+              sim io "$UDID" screenshot "$OUT/watch/$o.png" > /dev/null 2>&1 && n=$((n + 1)) || { echo "no picture: $o" >> "$RES"; bad=1; }
+            done
+          done < "$WORK/demo/$lang.moments"
+        done
+      done
+      sim shutdown "$UDID"
+    done
+    echo "$mm mm done, $n pictures so far" >> "$RES"
+  done
+  UDID=
+  return $bad
+}
+
+case "${1:-}" in build | kb | shots | journey | looks | swift | widgets | watch) ;; *) echo "cloud.sh build | kb | shots | journey | looks | swift | widgets | watch" >&2; exit 2 ;; esac
 "$1"; r=$?
 [ -n "$UDID" ] && sim shutdown "$UDID" > /dev/null 2>&1
 [ "$1" = build ] || date >> "$RES"
