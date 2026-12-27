@@ -571,9 +571,9 @@ describe('webview74-polyfills.js: the gap of a flex box (Chrome 84)', () => {
   })
   // 27 December 2026, the independent review: the fill-ins wrote their rules in a <style> of their own, which the app's policy refuses, and so did
   // the 1439 print's palettes (web/e2e/csp-styles-1227.spec.ts). sky-test.ts is a tool of the tests alone
-  it('no script of the app writes a <style>: its content policy refuses it', () => {
+  it('no script of the app writes a <style>, nor a style attribute into markup: its content policy refuses both', () => {
     expect(read('public/_headers')).toMatch(/style-src 'self';/)
-    const made = (fs.readdirSync(path.join(WEB, 'src'), { recursive: true }) as string[]).filter((f) => /\.(?:tsx?|js)$/.test(f) && /createElement\((['"`])style\1\)|<style[ >]/.test(read(`src/${f}`).replace(/\/\*[\s\S]*?\*\/|^\s*\/\/.*$/gm, '')))
+    const made = (fs.readdirSync(path.join(WEB, 'src'), { recursive: true }) as string[]).filter((f) => /\.(?:tsx?|js)$/.test(f) && /createElement\((['"`])style\1\)|<style[ >]|setAttribute(?:NS)?\([^)]*(['"`])style\2|\sstyle=\\?["']/.test(read(`src/${f}`).replace(/\/\*[\s\S]*?\*\/|^\s*\/\/.*$/gm, '')))
     expect(made).toEqual(['sky-test.ts'])
   })
   it('no ring round what a finger touched, and the ring again once a key moves the focus', () => {

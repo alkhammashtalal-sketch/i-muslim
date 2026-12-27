@@ -8,8 +8,9 @@ const named = new Set<string>()
  *  print then stood in the font's first palette, black letters on the night's paper (27 December 2026). Before iOS 16.4, which adopts none, each
  *  rule goes into the app's own sheet, which the policy leaves to its scripts. */
 let sheet: CSSStyleSheet | null | undefined
-function write(rule: string) {
-  if (typeof document === 'undefined') return
+/** False where there is no sheet to write in yet: the rule is asked for again. */
+function write(rule: string): boolean {
+  if (typeof document === 'undefined') return true
   if (sheet === undefined) {
     try {
       sheet = 'adoptedStyleSheets' in document ? new CSSStyleSheet() : null
@@ -19,15 +20,16 @@ function write(rule: string) {
     }
   }
   const own = sheet ?? [...document.styleSheets].find((s) => s.ownerNode instanceof HTMLLinkElement && new URL(s.href ?? '', location.href).origin === location.origin)
+  if (!own) return false
   try {
-    own?.insertRule(rule, own.cssRules.length)
+    own.insertRule(rule, own.cssRules.length)
   } catch {
     // a browser without @font-palette-values (before iOS 15.4, Chrome 101) draws the font's first palette
   }
+  return true
 }
 function add(name: string, rule: string) {
-  named.add(name)
-  write(rule)
+  if (write(rule)) named.add(name)
 }
 
 /** The name of a page font's palette for a tajweed mode on a paper. */
