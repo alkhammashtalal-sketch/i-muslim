@@ -166,9 +166,11 @@ async function drawn() {
   const from = Date.now()
   for (let good = 0; good < 3; ) {
     const t = Date.now()
-    await js(`new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(() => r(1))))`)
-    good = Date.now() - t < 500 ? good + 1 : 0
-    if (Date.now() - from > 90_000) throw new Error('the app never drew two frames within half a second')
+    // one question to the page ends by itself after 30 seconds, and a first picture painted by the processor can take longer
+    // (Android 14, run 52062539484): that is a slow picture, not an end of the wait, which has its own
+    const told = await js(`new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(() => r(1))))`).catch((e) => (/no answer in/.test(e.message) ? 0 : Promise.reject(e)))
+    good = told && Date.now() - t < 500 ? good + 1 : 0
+    if (Date.now() - from > 180_000) throw new Error('the app never drew two frames within half a second')
     await sleep(300)
   }
   if (Date.now() - from > 5000) say(`   the first pictures took ${Math.round((Date.now() - from) / 1000)} s to draw`)
