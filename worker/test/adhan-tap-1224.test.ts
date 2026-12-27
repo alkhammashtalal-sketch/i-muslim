@@ -42,8 +42,8 @@ describe('the link reaches the page', () => {
     const files = (d: string): string[] => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? files(path.join(d, e.name)) : e.name.endsWith('.java') ? [path.join(d, e.name)] : []))
     const all = files(path.join(ROOT, JAVA)).map((f) => fs.readFileSync(f, 'utf8'))
     // setData on an intent to the page with no action is what was wrong
-    for (const s of all) for (const m of s.matchAll(/new Intent\((?:this|ctx|context|getContext\(\)), MainActivity\.class\)[\s\S]{0,240}/g)) expect(m[0].split(';').slice(0, 3).join(';')).not.toMatch(/setData\(/)
-    expect(all.filter((s) => /new Intent\(Intent\.ACTION_VIEW, Uri\.parse\([^;]*MainActivity\.class\)/.test(s)).length).toBeGreaterThanOrEqual(5)
+    for (const s of all) for (const m of s.matchAll(/new Intent\((?:this|ctx|context|getContext\(\)), AppActivity\.class\)[\s\S]{0,240}/g)) expect(m[0].split(';').slice(0, 3).join(';')).not.toMatch(/setData\(/)
+    expect(all.filter((s) => /new Intent\(Intent\.ACTION_VIEW, Uri\.parse\([^;]*AppActivity\.class\)/.test(s)).length).toBeGreaterThanOrEqual(5)
   })
   it('both notifications carry the prayer, from the plan to the tap', () => {
     const plugin = read(`${JAVA}/adhan/AdhanAlarmPlugin.java`)
@@ -64,6 +64,6 @@ describe('the link reaches the page', () => {
   })
   it('answered once: the app given back after the system ended it, or from the recent apps, does not open the old link again', () => {
     const main = read(`${JAVA}/MainActivity.java`)
-    expect(main).toMatch(/if \(savedInstanceState != null \|\| \(getIntent\(\)\.getFlags\(\) & Intent\.FLAG_ACTIVITY_LAUNCHED_FROM_HISTORY\) != 0\)\n\s+setIntent\(new Intent\(Intent\.ACTION_MAIN\)\.setClass\(this, MainActivity\.class\)\);\n\s+asLink\(getIntent\(\)\);\n\s+super\.onCreate\(savedInstanceState\);/)
+    expect(main).toMatch(/if \(savedInstanceState != null \|\| \(getIntent\(\)\.getFlags\(\) & Intent\.FLAG_ACTIVITY_LAUNCHED_FROM_HISTORY\) != 0\)\n\s+setIntent\(new Intent\(Intent\.ACTION_MAIN\)\.setClass\(this, AppActivity\.class\)\);\n\s+asLink\(getIntent\(\)\);\n\s+super\.onCreate\(savedInstanceState\);/)
   })
 })

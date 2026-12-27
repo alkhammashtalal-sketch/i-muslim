@@ -152,14 +152,16 @@ describe('the Android launcher icon «المورّقة»', () => {
     const manifest = read('web/android/app/src/main/AndroidManifest.xml')
     const alias = [...manifest.matchAll(/<activity-alias([\s\S]*?)<\/activity-alias>/g)].map((m) => m[1])
     expect(alias.map((a) => [/android:name="([^"]+)"/.exec(a)![1], /android:enabled="([^"]+)"/.exec(a)![1], /android:icon="([^"]+)"/.exec(a)![1], /android:targetActivity="([^"]+)"/.exec(a)![1]])).toEqual([
-      ['.IconDefault', 'true', '@mipmap/ic_launcher', '.MainActivity'],
-      ['.IconRamadan', 'false', '@mipmap/ic_launcher_ramadan', '.MainActivity'],
-      ['.IconEid', 'false', '@mipmap/ic_launcher_eid', '.MainActivity'],
+      // by the name every version to 1.3.4 had: an update changes nothing on the home screen (the finding of 27 December, android-icon-1227.md)
+      ['.MainActivity', 'true', '@mipmap/ic_launcher', '.AppActivity'],
+      ['.IconRamadan', 'false', '@mipmap/ic_launcher_ramadan', '.AppActivity'],
+      ['.IconEid', 'false', '@mipmap/ic_launcher_eid', '.AppActivity'],
     ])
     for (const a of alias) expect(a.match(/android\.intent\.category\.LAUNCHER/g)).toHaveLength(1)
     expect(manifest.match(/android\.intent\.category\.LAUNCHER/g)).toHaveLength(3)
     // what opens the app by its package (a notification kept over a restart) is given the activity itself, which never goes off
     const main = /<activity\s[\s\S]*?<\/activity>/.exec(manifest)![0]
+    expect(main).toContain('android:name=".AppActivity"')
     expect(main).toContain('<category android:name="android.intent.category.INFO" />')
     for (const n of ['ramadan', 'eid']) {
       const xml = read(`${RES}/mipmap-anydpi-v26/ic_launcher_${n}.xml`)
@@ -187,27 +189,27 @@ describe('the change of the launcher’s entry (AppIconPlugin.java)', () => {
     'fake.Phone': `import android.content.ComponentName; import android.content.pm.ShortcutInfo; import java.util.*;
       public class Phone { public static final String PKG = "com.alkhammashtalal.imuslim"; public static long now; public static boolean interactive, limited, deaf; public static List<String> log = new ArrayList<>();
       public static Map<String, Integer> state = new HashMap<>(); public static Map<String, String> prefs = new HashMap<>(); public static Map<String, ShortcutInfo> shortcuts = new TreeMap<>(); public static List<Object[]> due = new ArrayList<>();
-      public static void reset() { now = 0; interactive = true; limited = deaf = false; log.clear(); state.clear(); prefs.clear(); shortcuts.clear(); due.clear(); shortcut("quick-ask", "IconDefault", false, false); shortcut("quick-tasbih", "IconDefault", true, false); }
-      public static void shortcut(String id, String entry, boolean pinned, boolean greyed) { ShortcutInfo s = new ShortcutInfo(); s.id = id; s.activity = entry == null ? null : new ComponentName(PKG, PKG + "." + entry); s.pinned = pinned; s.dynamic = !greyed && entry != null; s.reason = greyed ? 2 : 0; shortcuts.put(id, s); }
-      public static String shortcuts() { StringBuilder b = new StringBuilder(); for (ShortcutInfo s : shortcuts.values()) b.append(b.length() > 0 ? ", " : "").append(s.id).append(" of ").append(s.activity == null ? "none" : s.activity.name.substring(PKG.length() + 1)).append(s.reason == 0 ? "" : " greyed"); return b.toString(); }
-      public static boolean on(ComponentName c) { int s = state.getOrDefault(c.name, 0); return s == 0 ? c.name.endsWith(".IconDefault") : s == 1; }
+      public static void reset() { now = 0; interactive = true; limited = deaf = false; log.clear(); state.clear(); prefs.clear(); shortcuts.clear(); due.clear(); shortcut("quick-ask", "MainActivity", false); shortcut("quick-tasbih", "MainActivity", true); }
+      public static void shortcut(String id, String entry, boolean pinned) { ShortcutInfo s = new ShortcutInfo(); s.id = id; s.activity = entry == null ? null : new ComponentName(PKG, PKG + "." + entry); s.pinned = pinned; s.dynamic = entry != null; s.intent = new android.content.Intent("").setClass(null, com.alkhammashtalal.imuslim.AppActivity.class); shortcuts.put(id, s); }
+      public static String shortcuts() { StringBuilder b = new StringBuilder(); for (ShortcutInfo s : shortcuts.values()) b.append(b.length() > 0 ? ", " : "").append(s.id).append(" of ").append(s.activity == null ? "none" : s.activity.name.substring(PKG.length() + 1)).append(s.greyed ? " greyed" : "").append(" opens ").append(s.intent.component.name.substring(PKG.length() + 1)); return b.toString(); }
+      public static boolean on(ComponentName c) { int s = state.getOrDefault(c.name, 0); return s == 0 ? c.name.endsWith(".MainActivity") : s == 1; }
       public static void turn(ComponentName c, int s) { if (deaf && s == 1) return; state.put(c.name, s); log.add((s == 1 ? "+" : "-") + c.name.substring(PKG.length() + 1)); if (s == 1) return;
-        for (Iterator<ShortcutInfo> i = shortcuts.values().iterator(); i.hasNext(); ) { ShortcutInfo x = i.next(); if (!x.dynamic || !c.equals(x.activity)) continue; if (x.pinned) { x.dynamic = false; x.reason = 2; log.add("greyed " + x.id); } else { i.remove(); log.add("lost " + x.id); } } }
+        for (Iterator<ShortcutInfo> i = shortcuts.values().iterator(); i.hasNext(); ) { ShortcutInfo x = i.next(); if (!x.dynamic || !c.equals(x.activity)) continue; if (x.pinned) { x.dynamic = false; x.greyed = true; log.add("greyed " + x.id); } else { i.remove(); log.add("lost " + x.id); } } }
       public static void pass(long ms) { long end = now + ms; for (;;) { Object[] next = null; for (Object[] d : due) if ((long) d[0] <= end && (next == null || (long) d[0] < (long) next[0])) next = d; if (next == null) break; due.remove(next); now = (long) next[0]; ((Runnable) next[1]).run(); } now = end; } }`,
     'android.content.ComponentName': `public class ComponentName { public final String name; public ComponentName(String pkg, String cls) { name = cls; } public String getClassName() { return name; } @Override public boolean equals(Object o) { return o instanceof ComponentName && ((ComponentName) o).name.equals(name); } @Override public int hashCode() { return name.hashCode(); } }`,
     'android.content.Context': `public class Context { public static final int MODE_PRIVATE = 0; public Context getApplicationContext() { return this; } public String getPackageName() { return fake.Phone.PKG; } public android.content.pm.PackageManager getPackageManager() { return new android.content.pm.PackageManager(); } public SharedPreferences getSharedPreferences(String n, int m) { return new SharedPreferences(); }
       @SuppressWarnings("unchecked") public <T> T getSystemService(Class<T> c) { return c == android.os.PowerManager.class ? (T) new android.os.PowerManager() : c == android.content.pm.ShortcutManager.class ? (T) new android.content.pm.ShortcutManager() : null; } }`,
     'android.content.SharedPreferences': `public class SharedPreferences { public String getString(String k, String d) { return fake.Phone.prefs.getOrDefault(k, d); } public SharedPreferences edit() { return this; } public SharedPreferences putString(String k, String v) { fake.Phone.prefs.put(k, v); return this; } public void apply() {} }`,
-    'android.content.Intent': `public class Intent { public static final String ACTION_MAIN = "", CATEGORY_LAUNCHER = ""; public Intent(String a) {} public Intent addCategory(String c) { return this; } public Intent setPackage(String p) { return this; } }`,
+    'android.content.Intent': `public class Intent { public static final String ACTION_MAIN = "", CATEGORY_LAUNCHER = ""; public ComponentName component; public Intent(String a) {} public Intent(Intent i) { component = i.component; } public ComponentName getComponent() { return component; } public Intent setClass(Context c, Class<?> t) { component = new ComponentName("", t.getName()); return this; } public Intent addCategory(String c) { return this; } public Intent setPackage(String p) { return this; } }`,
     'android.content.pm.ActivityInfo': `public class ActivityInfo { public String name; }`,
     'android.content.pm.ResolveInfo': `public class ResolveInfo { public ActivityInfo activityInfo = new ActivityInfo(); }`,
     'android.content.pm.PackageManager': `import android.content.*; import java.util.*; public class PackageManager { public static final int COMPONENT_ENABLED_STATE_DEFAULT = 0, COMPONENT_ENABLED_STATE_ENABLED = 1, COMPONENT_ENABLED_STATE_DISABLED = 2, DONT_KILL_APP = 1;
       public int getComponentEnabledSetting(ComponentName c) { return fake.Phone.state.getOrDefault(c.name, 0); } public void setComponentEnabledSetting(ComponentName c, int s, int f) { if (f != DONT_KILL_APP) throw new IllegalStateException(); fake.Phone.turn(c, s); }
-      public List<ResolveInfo> queryIntentActivities(Intent i, int f) { List<ResolveInfo> l = new ArrayList<>(); for (String n : new String[] { "IconDefault", "IconRamadan", "IconEid" }) if (fake.Phone.on(new ComponentName("", fake.Phone.PKG + "." + n))) { ResolveInfo r = new ResolveInfo(); r.activityInfo.name = fake.Phone.PKG + "." + n; l.add(r); } return l; } }`,
-    'android.content.pm.ShortcutInfo': `import android.content.*; public class ShortcutInfo { public static final int DISABLED_REASON_APP_CHANGED = 2; public String id; public ComponentName activity; public boolean dynamic, pinned; public int reason; public String getId() { return id; } public ComponentName getActivity() { return activity; } public int getDisabledReason() { return reason; }
-      public static class Builder { ShortcutInfo s = new ShortcutInfo(); public Builder(Context c, String id) { s.id = id; } public Builder setActivity(ComponentName a) { s.activity = a; return this; } public ShortcutInfo build() { return s; } } }`,
+      public List<ResolveInfo> queryIntentActivities(Intent i, int f) { List<ResolveInfo> l = new ArrayList<>(); for (String n : new String[] { "MainActivity", "IconRamadan", "IconEid" }) if (fake.Phone.on(new ComponentName("", fake.Phone.PKG + "." + n))) { ResolveInfo r = new ResolveInfo(); r.activityInfo.name = fake.Phone.PKG + "." + n; l.add(r); } return l; } }`,
+    'android.content.pm.ShortcutInfo': `import android.content.*; public class ShortcutInfo { public String id; public ComponentName activity; public Intent intent; public boolean dynamic, pinned, greyed; public String getId() { return id; } public ComponentName getActivity() { return activity; } public Intent getIntent() { return intent; }
+      public static class Builder { ShortcutInfo s = new ShortcutInfo(); public Builder(Context c, String id) { s.id = id; } public Builder setActivity(ComponentName a) { s.activity = a; return this; } public Builder setIntent(Intent i) { s.intent = i; return this; } public ShortcutInfo build() { return s; } } }`,
     'android.content.pm.ShortcutManager': `import java.util.*; import fake.Phone; public class ShortcutManager { public boolean isRateLimitingActive() { return Phone.limited; } public List<ShortcutInfo> getDynamicShortcuts() { List<ShortcutInfo> l = new ArrayList<>(); for (ShortcutInfo s : Phone.shortcuts.values()) if (s.dynamic) l.add(s); return l; } public List<ShortcutInfo> getPinnedShortcuts() { List<ShortcutInfo> l = new ArrayList<>(); for (ShortcutInfo s : Phone.shortcuts.values()) if (s.pinned) l.add(s); return l; }
-      public boolean updateShortcuts(List<ShortcutInfo> l) { for (ShortcutInfo s : l) { if (!Phone.on(s.activity)) throw new IllegalStateException("is not main activity"); Phone.shortcuts.get(s.id).activity = s.activity; } Phone.log.add("moved " + l.size()); return true; } public void enableShortcuts(List<String> ids) { for (String i : ids) Phone.shortcuts.get(i).reason = 0; Phone.log.add("given back " + ids.size()); } }`,
+      public boolean updateShortcuts(List<ShortcutInfo> l) { for (ShortcutInfo s : l) { if (s.activity != null && !Phone.on(s.activity)) throw new IllegalStateException("is not main activity"); ShortcutInfo t = Phone.shortcuts.get(s.id); if (s.activity != null) t.activity = s.activity; if (s.intent != null) t.intent = s.intent; } Phone.log.add("moved " + l.size()); return true; } }`,
     'android.net.Uri': `public class Uri { private final java.net.URI u; private Uri(String s) { u = java.net.URI.create(s); } public static Uri parse(String s) { return new Uri(s); } public String getPath() { return u.getPath(); } public String getFragment() { return u.getFragment(); } }`,
     'android.os.Looper': `public class Looper { public static Looper getMainLooper() { return null; } }`,
     'android.os.Handler': `public class Handler { public Handler(Looper l) {} public void removeCallbacks(Runnable r) { fake.Phone.due.removeIf((d) -> d[1] == r); } public void postDelayed(Runnable r, long ms) { fake.Phone.due.add(new Object[] { fake.Phone.now + ms, r }); } }`,
@@ -223,6 +225,8 @@ describe('the change of the launcher’s entry (AppIconPlugin.java)', () => {
     'com.getcapacitor.PluginCall': `public class PluginCall { public String name; public String getString(String k) { return name; } public void resolve(JSObject o) {} public void reject(String m) { throw new IllegalStateException(m); } }`,
     'com.getcapacitor.PluginMethod': `public @interface PluginMethod {}`,
     'com.getcapacitor.annotation.CapacitorPlugin': `public @interface CapacitorPlugin { String name(); }`,
+    'com.alkhammashtalal.imuslim.MainActivity': `public class MainActivity {}`,
+    'com.alkhammashtalal.imuslim.AppActivity': `public class AppActivity {}`,
     'com.getcapacitor.Plugin': `public class Plugin { public Bridge bridge; public Bridge getBridge() { return bridge; } public android.content.Context getContext() { return new android.content.Context(); } public void load() {} protected void handleOnStart() {} protected void handleOnResume() {} protected void handleOnStop() {} protected void handleOnDestroy() {} }`,
   }
 
@@ -238,26 +242,27 @@ describe('the change of the launcher’s entry (AppIconPlugin.java)', () => {
     const out = execFileSync('java', ['-cp', path.join(dir, 'out'), 'com.alkhammashtalal.imuslim.AppIconMain'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] })
     // the new entry on, the two shortcuts moved to it, and only then the old one off: nothing lost, nothing greyed
     expect(out.trim().split('\n')).toEqual([
-      'in front: IconDefault',
-      'home, not yet three seconds: IconDefault',
-      'home: IconRamadan | +IconRamadan, moved 2, -IconDefault',
-      'after the occasion: IconDefault | +IconDefault, moved 2, -IconRamadan',
-      'opened again within the three seconds: IconDefault',
-      'a new screen within the three seconds: IconDefault',
-      'the old screen stopped under the new: IconDefault',
-      'made anew by the phone: IconDefault',
-      'the screen locked: IconDefault',
-      'a call over it: IconDefault',
-      'a page of the phone\'s opened by the app: IconDefault',
-      'then left by home: IconRamadan | +IconRamadan, moved 2, -IconDefault',
-      'home, and locked at once: IconDefault',
-      'left from /quran/2: IconDefault',
-      'left from /#about: IconDefault',
-      'left from /ask: IconDefault',
-      'past the phone\'s limit of changes: IconDefault',
-      'the phone does not put the new entry on: IconDefault',
-      'updated: IconDefault | moved 1, given back 1',
-      'shortcuts: pin-home of none, quick-tasbih of IconDefault',
+      'in front: MainActivity',
+      'home, not yet three seconds: MainActivity',
+      'home: IconRamadan | +IconRamadan, moved 2, -MainActivity',
+      'after the occasion: MainActivity | +MainActivity, moved 2, -IconRamadan',
+      'opened again within the three seconds: MainActivity',
+      'a new screen within the three seconds: MainActivity',
+      'the old screen stopped under the new: MainActivity',
+      'made anew by the phone: MainActivity',
+      'the screen locked: MainActivity',
+      'a call over it: MainActivity',
+      'a page of the phone\'s opened by the app: MainActivity',
+      'then left by home: IconRamadan | +IconRamadan, moved 2, -MainActivity',
+      'home, and locked at once: MainActivity',
+      'left from /quran/2: MainActivity',
+      'left from /#about: MainActivity',
+      'left from /ask: MainActivity',
+      'past the phone\'s limit of changes: MainActivity',
+      'the phone does not put the new entry on: MainActivity',
+      'updated: MainActivity | moved 3',
+      'and once is enough: MainActivity',
+      'shortcuts: pin-home of MainActivity opens AppActivity, quick-ask of MainActivity opens AppActivity, quick-tasbih of MainActivity opens AppActivity',
     ])
   }, 120_000)
 
@@ -271,10 +276,12 @@ describe('the change of the launcher’s entry (AppIconPlugin.java)', () => {
     expect(read(`${JAVA}/widget/WidgetActions.java`)).toContain('if (Intent.ACTION_MY_PACKAGE_REPLACED.equals(a)) AppIconPlugin.moveShortcuts(ctx);')
     const manifest = read('web/android/app/src/main/AndroidManifest.xml')
     expect(/<receiver android:name="\.widget\.WidgetActions"[\s\S]*?<\/receiver>/.exec(manifest)![0]).toContain('android.intent.action.MY_PACKAGE_REPLACED')
-    // the icon's own shortcuts say whose they are; a dhikr pinned from its page is nobody's, and no entry takes it with it
+    // every shortcut says whose it is: the icon's own, and a dhikr pinned from its page
     const plugin = read(`${JAVA}/ShortcutsPlugin.java`)
-    expect(plugin).toContain('shortcut(items.getJSONObject(i), i, AppIconPlugin.entry(getContext()))')
-    expect(plugin).toContain('if (entry != null) b.setActivity(entry);')
-    expect(plugin).toContain('shortcut(call.getData(), 0, null)')
+    expect(plugin).toContain('.setActivity(AppIconPlugin.entry(ctx))')
+    // MainActivity is an entry, off while an occasion's icon is up: nothing of the app opens it by that name
+    const files = (d: string): string[] => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? files(path.join(d, e.name)) : e.name.endsWith('.java') ? [path.join(d, e.name)] : []))
+    for (const f of files(path.join(ROOT, JAVA))) expect(fs.readFileSync(f, 'utf8'), f).not.toMatch(/MainActivity\.class|"\.?MainActivity"\)/)
+    expect(read(`${JAVA}/AppActivity.java`)).toContain('public class AppActivity extends MainActivity {}')
   })
 })

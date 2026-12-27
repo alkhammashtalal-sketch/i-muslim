@@ -8,7 +8,7 @@ import android.content.Intent;
 import android.net.Uri;
 import androidx.core.app.NotificationCompat;
 import androidx.core.app.NotificationManagerCompat;
-import com.alkhammashtalal.imuslim.MainActivity;
+import com.alkhammashtalal.imuslim.AppActivity;
 import com.alkhammashtalal.imuslim.R;
 import com.alkhammashtalal.imuslim.suhoor.SuhoorRules;
 import com.alkhammashtalal.imuslim.suhoor.SuhoorStore;
@@ -28,7 +28,7 @@ public class GoalReceiver extends BroadcastReceiver {
 
     /** «أهدافي» in the app, as a widget's link opens it (NativeDevice.tsx widgetPath). */
     static PendingIntent openIntent(Context ctx) {
-        Intent open = new Intent(Intent.ACTION_VIEW, Uri.parse("imuslim://today/goals"), ctx, MainActivity.class)
+        Intent open = new Intent(Intent.ACTION_VIEW, Uri.parse("imuslim://today/goals"), ctx, AppActivity.class)
             .setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_SINGLE_TOP);
         return PendingIntent.getActivity(ctx, 0x474F, open, PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
     }

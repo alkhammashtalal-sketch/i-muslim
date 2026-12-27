@@ -14,7 +14,7 @@ import android.os.PowerManager;
 import android.provider.Settings;
 import androidx.core.app.NotificationCompat;
 import androidx.core.content.ContextCompat;
-import com.alkhammashtalal.imuslim.MainActivity;
+import com.alkhammashtalal.imuslim.AppActivity;
 import com.alkhammashtalal.imuslim.R;
 import com.getcapacitor.JSArray;
 import com.getcapacitor.JSObject;
@@ -417,7 +417,7 @@ public class AdhanAlarmPlugin extends Plugin {
      *  Capacitor hands the page the link of no other intent (AppPlugin.handleOnNewIntent). */
     static Intent openIntent(Context ctx, String prayer) {
         String tap = prayer != null && prayer.matches("[a-z]{3,12}") ? "?tap=" + prayer : "";
-        return new Intent(Intent.ACTION_VIEW, Uri.parse("imuslim://today/times" + tap), ctx, MainActivity.class)
+        return new Intent(Intent.ACTION_VIEW, Uri.parse("imuslim://today/times" + tap), ctx, AppActivity.class)
             .setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_SINGLE_TOP);
     }
 

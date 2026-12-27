@@ -6,7 +6,7 @@ import android.content.Context;
 import android.content.Intent;
 import android.net.Uri;
 import androidx.core.content.ContextCompat;
-import com.alkhammashtalal.imuslim.MainActivity;
+import com.alkhammashtalal.imuslim.AppActivity;
 
 /**
  * The suhoor's alarm arriving: SuhoorService starts in the foreground and rings (an alarm-clock alarm may start one
@@ -22,7 +22,7 @@ public class SuhoorReceiver extends BroadcastReceiver {
 
     /** The Ramadan page, as a widget's link opens it. */
     static PendingIntent openIntent(Context ctx) {
-        Intent open = new Intent(Intent.ACTION_VIEW, Uri.parse("imuslim://today/ramadan"), ctx, MainActivity.class)
+        Intent open = new Intent(Intent.ACTION_VIEW, Uri.parse("imuslim://today/ramadan"), ctx, AppActivity.class)
             .setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_SINGLE_TOP);
         return PendingIntent.getActivity(ctx, 0x5348, open, PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
     }

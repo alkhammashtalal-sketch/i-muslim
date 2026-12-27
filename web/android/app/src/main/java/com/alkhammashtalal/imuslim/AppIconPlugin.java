@@ -30,7 +30,7 @@ import java.util.Map;
 /**
  * The launcher's icon in Ramadan and on the two Eids, and back (Talal, 27 December 2026; web/src/native/occasion-icon.ts), with the
  * iPhone's plugin's name and methods (AppIcon: get and set). Android has no call for it: the launcher's entry is one of three
- * aliases of MainActivity in the manifest, each with its icon, and one of them is on
+ * aliases of AppActivity in the manifest, each with its icon, and one of them is on
  * (https://developer.android.com/reference/android/content/pm/PackageManager#setComponentEnabledSetting(android.content.ComponentName,%20int,%20int)).
  *
  * Android closes the screen of an app whose entry goes off under it, and drops it from the recent ones. So `set` only keeps what is
@@ -39,13 +39,14 @@ import java.util.Map;
  * its own sounding, and no alarm clock within three minutes. A lock, a call, a page of the phone's that the app opened and a permission's
  * question are no leaving, and with the app in front it is never made. Otherwise the next time it is left. The new entry goes on
  * before the old goes off, never a moment with none, and the icon's own shortcuts are moved to it in between.
- * The three names stay in every later version: a phone keeps by name which of them is on.
+ * The ordinary icon's name is the one every version to 1.3.4 had, MainActivity, so an update changes nothing on anybody's home screen. The
+ * three names stay in every later version: a phone keeps by name which of them is on.
  */
 @CapacitorPlugin(name = "AppIcon")
 public class AppIconPlugin extends Plugin {
 
     /** The iPhone's name of each ("" the ordinary one), and its alias. */
-    static final String[][] ICONS = { { "", "IconDefault" }, { "AppIconRamadan", "IconRamadan" }, { "AppIconEid", "IconEid" } };
+    static final String[][] ICONS = { { "", "MainActivity" }, { "AppIconRamadan", "IconRamadan" }, { "AppIconEid", "IconEid" } };
     private static final String PREFS = "app_icon";
     private static final String WANTED = "wanted";
     private static final long LEFT_MS = 3000;
@@ -199,11 +200,13 @@ public class AppIconPlugin extends Plugin {
     }
 
     /**
-     * The icon's shortcuts (touch and hold), and those of them the person dragged to the home screen, each belong to an entry, and go with it:
+     * The icon's shortcuts (touch and hold), those of them the person dragged to the home screen, and the dhikrs the app put there
+     * (ShortcutsPlugin.pin: where none is named, Android gives them the entry that is up) each belong to an entry, and go with it:
      * Android takes the first away when it goes off and greys the others (ShortcutPackage.rescanPackageIfNeeded, «is no longer main
-     * activity»; the same on 10, 14 and 16). So they are moved to the entry that stays, and one already greyed is given back. A dhikr the
-     * app pinned itself (ShortcutsPlugin.pin) belongs to no entry, and nothing of this touches it.
-     * Also after an update (widget/WidgetActions.java): every version to 1.3.4 had MainActivity itself for its entry.
+     * activity»; the same on 10, 14 and 16), and its launcher takes those off the home screen (PackageUpdatedTask). So they are moved to
+     * the entry that stays (seen on Android 16, 27 December: an update that took the old entry away took both off the home screen).
+     * What each opens is named too: to 1.3.4 that was MainActivity, which is now an entry and may be off. So also after an update
+     * (widget/WidgetActions.java).
      */
     public static void moveShortcuts(Context ctx) {
         try {
@@ -211,16 +214,17 @@ public class AppIconPlugin extends Plugin {
             if (sm == null) return;
             ComponentName entry = entry(ctx);
             Map<String, ShortcutInfo> move = new LinkedHashMap<>();
-            List<String> greyed = new ArrayList<>();
             List<ShortcutInfo> all = new ArrayList<>(sm.getDynamicShortcuts());
             all.addAll(sm.getPinnedShortcuts());
             for (ShortcutInfo s : all) {
-                if (s.getActivity() == null) continue;
-                if (!s.getActivity().equals(entry)) move.put(s.getId(), new ShortcutInfo.Builder(ctx, s.getId()).setActivity(entry).build());
-                if (s.getDisabledReason() == ShortcutInfo.DISABLED_REASON_APP_CHANGED) greyed.add(s.getId());
+                ShortcutInfo.Builder b = new ShortcutInfo.Builder(ctx, s.getId());
+                boolean of = s.getActivity() != null && !s.getActivity().equals(entry);
+                boolean opens = s.getIntent() != null && s.getIntent().getComponent() != null && !AppActivity.class.getName().equals(s.getIntent().getComponent().getClassName());
+                if (of) b.setActivity(entry);
+                if (opens) b.setIntent(new Intent(s.getIntent()).setClass(ctx, AppActivity.class));
+                if (of || opens) move.put(s.getId(), b.build());
             }
             if (!move.isEmpty()) sm.updateShortcuts(new ArrayList<>(move.values()));
-            if (!greyed.isEmpty()) sm.enableShortcuts(greyed);
         } catch (RuntimeException e) {
             // Refused (the phone still locked after a restart): set again when the app is opened (ShortcutsPlugin.set).
         }

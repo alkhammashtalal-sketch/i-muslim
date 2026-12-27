@@ -13,7 +13,7 @@ import com.alkhammashtalal.imuslim.widget.WidgetBridgePlugin;
 import com.getcapacitor.BridgeActivity;
 
 /**
- * The Android app (reply 0066).
+ * The Android app (reply 0066). Android starts it as AppActivity; the name MainActivity is the ordinary icon's on the home screen (the manifest).
  * - Edge to edge on every Android version, as Android 15+ draws anyway: with a web view of 140 or newer, Capacitor gives
  *   the bars' heights to the page (env(safe-area-inset-*)) and the page goes under them, as on the iPhone. With an older
  *   one Capacitor keeps the page between the bars, which then show the window's background: the welcome page's sky at
@@ -52,7 +52,7 @@ public class MainActivity extends BridgeActivity {
         // The system ended the app in the background, and gives its screen back with the intent that first opened it: a
         // tapped notification, widget or link is answered once, not again at every such return.
         if (savedInstanceState != null || (getIntent().getFlags() & Intent.FLAG_ACTIVITY_LAUNCHED_FROM_HISTORY) != 0)
-            setIntent(new Intent(Intent.ACTION_MAIN).setClass(this, MainActivity.class));
+            setIntent(new Intent(Intent.ACTION_MAIN).setClass(this, AppActivity.class));
         asLink(getIntent());
         super.onCreate(savedInstanceState);
         // Transparent bars with no scrim of the system's, in the light app's style (dark icons; the welcome page turns them

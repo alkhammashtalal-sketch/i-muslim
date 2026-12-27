@@ -13,7 +13,7 @@ import java.util.List;
  */
 public final class AppIconMain {
 
-    private static final String[] NAMES = { "IconDefault", "IconRamadan", "IconEid" };
+    private static final String[] NAMES = { "MainActivity", "IconRamadan", "IconEid" };
 
     /** One screen of the app, as Android makes it: the plugin of its bridge, on a page. */
     static AppIconPlugin screen(String url) {
@@ -155,13 +155,15 @@ public final class AppIconMain {
         Phone.pass(3_000);
         say("the phone does not put the new entry on");
 
-        // updated from a version whose entry was MainActivity: one shortcut dragged to the home screen and greyed, a dhikr the app pinned
+        // updated from a version whose activity was MainActivity itself: the entry is the same, and what each shortcut opens is named anew
         Phone.reset();
-        Phone.shortcuts.clear();
-        Phone.shortcut("quick-tasbih", "MainActivity", true, true);
-        Phone.shortcut("pin-home", null, true, false);
+        Phone.shortcut("pin-home", "MainActivity", true);
+        Phone.shortcuts.get("pin-home").dynamic = false;
+        for (android.content.pm.ShortcutInfo s : Phone.shortcuts.values()) s.intent = new android.content.Intent("").setClass(null, MainActivity.class);
         AppIconPlugin.moveShortcuts(new android.content.Context());
         say("updated");
+        AppIconPlugin.moveShortcuts(new android.content.Context());
+        say("and once is enough");
         System.out.println("shortcuts: " + Phone.shortcuts());
     }
 }
