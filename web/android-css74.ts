@@ -36,10 +36,14 @@ export const UA74 = '@supports not (color:revert){dialog{position:fixed;top:0;bo
 
 /** The lessons take off what the app's own classes give theirs with `all: revert` (Chrome 84): on Chrome 74 the app's gold edge stood round
  *  a lesson's card, and its inner line in every button (27 December 2026). Over the app's class, under the lesson's own rule (its
- *  id); at the head of a lesson's own style sheet. */
+ *  id); at the head of a lesson's own style sheet. Under the ids where the app's rule is stronger («حبر»'s inner line of a button), and
+ *  for .column, the step bar whose two buttons do not fit side by side (stepper-fit.js) and the app's whole page: it filled a screen. */
+const lessons = (cls: string) => ['prayer', 'wudu', 'hajj'].map((l) => `#lsn-${l} ${cls}`).join(',')
 export const LESSON74 =
-  '@supports not (color:revert){.lsn-frame .card{border:0;display:block}.lsn-frame .btn{box-shadow:none;justify-content:flex-start}.lsn-frame .listen,.lsn-frame .tool{flex-direction:row}' +
-  '.lsn-frame .badge{display:inline;padding:0;border:0;font-size:inherit;font-weight:inherit;color:inherit}}'
+  '@supports not (color:revert){.lsn-frame .card{border:0;display:block}.lsn-frame .btn{justify-content:flex-start}.lsn-frame .listen,.lsn-frame .tool{flex-direction:row}' +
+  '.lsn-frame .badge{display:inline;padding:0;border:0;font-size:inherit;font-weight:inherit;color:inherit}' +
+  '.lsn-frame .ref{font:inherit}.lsn-frame .translit{font:inherit;color:inherit;direction:inherit;text-align:inherit}' +
+  `${lessons('.btn')}{box-shadow:none}${lessons('.column')}{width:auto;max-width:none;height:auto;padding:0;background:none}}`
 
 /** Chrome 74's own copy of a rule: a web view of Chrome 84 or newer skips it (`revert` arrived in Chrome 84). */
 export const GATE = '@supports not (color:revert)'
