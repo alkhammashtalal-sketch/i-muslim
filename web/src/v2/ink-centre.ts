@@ -260,10 +260,13 @@ export function pickLetters(metric: Letters, seen: Letters | null): Letters {
 /** In «حبر», where the canvas gives whole pixels (an engine that sets its text on them: Chrome on a computer), the words read at ten times the
  *  size: the foot of a 3, a fifth of a pixel under its line, counted there as one, and «33» stood a point over its frame's middle, «Around you» one
  *  under it (the council's third round, 25 December 2026). Where it gives a pixel's parts, as on the phones, nothing is read twice; and
- *  «مزخرف» is centred as it was. Written on `k`, what lettersOf read of these words. */
+ *  «مزخرف» is centred as it was; and so are the home and the welcome, which keep their look in both styles (theme/ink-runtime.ts atHome): read
+ *  finer in «حبر» alone, the home's hero stood a point higher or lower there on a computer (run 52022653996). Written on `k`, what lettersOf
+ *  read of these words. */
 const TEN = 10
 export function finer(k: Letters, g: CanvasRenderingContext2D, words: string, font: string, size: string, m: TextMetrics): void {
-  if (document.documentElement?.dataset?.style !== 'ink' || !Number.isInteger(m.actualBoundingBoxAscent) || !Number.isInteger(m.actualBoundingBoxDescent)) return
+  const root = document.documentElement
+  if (root?.dataset?.style !== 'ink' || root.hasAttribute('data-ink-home') || !Number.isInteger(m.actualBoundingBoxAscent) || !Number.isInteger(m.actualBoundingBoxDescent)) return
   g.font = font.replace(size, `${parseFloat(size) * TEN}px`)
   const b = g.measureText(words)
   g.font = font
@@ -424,7 +427,8 @@ export function textInk(node: Text, g: CanvasRenderingContext2D): Box | null {
     const fd = m.fontBoundingBoxDescent
     if (!(fa > 0) || !(m.actualBoundingBoxAscent > 0 || m.actualBoundingBoxDescent > 0)) continue
     const k = lettersOf(w, font, dir, m, size)
-    finer(k, g, w, font, cs.fontSize, m)
+    // (the home by its own page too: its foot is measured as it is drawn, and the root's mark may come after)
+    if (!el.closest('.mh-page')) finer(k, g, w, font, cs.fontSize, m)
     // the baseline: the rect is the content area (ascent over descent, as the font's own ratio)
     const base = r.top + (r.height * fa) / (fa + fd)
     // across: the letters' own sides from the left of the words, where the canvas lays the words out as wide as the page

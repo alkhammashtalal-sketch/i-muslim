@@ -10,7 +10,8 @@
 //     «طيب عدل الشريط السفلي»), by day and by night;
 //   2 every main screen in both styles × day and night, with the root's marks, the page's colour, theme-color and
 //     color-scheme as the variant asks, the time's light behind the page, and the bottom bar's every computed style the
-//     same in «حبر» as in «مزخرف» (Talal 10:21);
+//     same in «حبر» as in «مزخرف» (Talal 10:21), but its ground by night off the home, the warm white of the approved
+//     board (the coordinator's decision of 24 December; ink-screens-1224.spec.ts 16);
 //   3 «نمط التصميم» and «المظهر» in the settings: the two cards, the four choices, the style applied at once, and only
 //     muslim.style.v1 written;
 //   4 no change while reading: Maghrib passes with the page open and nothing moves; the next screen is night;
@@ -268,7 +269,7 @@ for (const d of DEVICES) for (const lang of LANGS) test(`2. every main screen in
     day: { bg: 'rgb(244, 239, 229)', theme: '#F4EFE5', scheme: 'light', light: 'duha' },
     night: { bg: 'rgb(13, 24, 40)', theme: '#0D1828', scheme: 'dark', light: 'early' },
   }
-  const ornateBar: Record<string, unknown> = {}
+  const ornateBar: Record<string, Awaited<ReturnType<typeof barLook>>> = {}
   for (const [key, route] of SCREENS)
     for (const style of ['ornate', 'ink'] as const)
       for (const at of ['day', 'night'] as const) {
@@ -277,18 +278,22 @@ for (const d of DEVICES) for (const lang of LANGS) test(`2. every main screen in
         const name = `${d.key}-${lang}-${key}-${style}-${at}`
         const r = await root(page)
         expect(r.style, name).toBe(style)
-        // the bottom bar as it is in «مزخرف», every computed style of it (Talal 10:21)
+        // the bottom bar as it is in «مزخرف», every computed style of it (Talal 10:21), its ground by night the board's; each screen is
+        // told (soft), not the first alone
         const look = await barLook(page)
         if (style === 'ornate') ornateBar[at] = look
-        else expect(look, `${name} the bottom bar`).toEqual(ornateBar[at])
+        else {
+          const was = ornateBar[at]
+          expect.soft(look, `${name} the bottom bar`).toEqual(was && at === 'night' && key !== 'home' ? { ...was, bar: { ...was.bar, 'background-color': 'rgb(242, 241, 237)' } } : was)
+        }
         // the home keeps its look (1b): its mark, its own bars
-        if (style === 'ink' && key === 'home') expect(r, name).toMatchObject({ ink: at, home: true, theme: '#9FC0E8', inkSheets: true })
+        if (style === 'ink' && key === 'home') expect.soft(r, name).toMatchObject({ ink: at, home: true, theme: '#9FC0E8', inkSheets: true })
         else if (style === 'ink') {
-          expect(r, name).toMatchObject({ ink: at, home: false, light: want[at].light, bg: want[at].bg, theme: want[at].theme, scheme: want[at].scheme, inkSheets: true })
-          expect(await page.locator('body > .ink-light').count(), name).toBe(1)
+          expect.soft(r, name).toMatchObject({ ink: at, home: false, light: want[at].light, bg: want[at].bg, theme: want[at].theme, scheme: want[at].scheme, inkSheets: true })
+          expect.soft(await page.locator('body > .ink-light').count(), name).toBe(1)
           // nothing wider than the screen
-          expect(await page.evaluate(() => document.documentElement.scrollWidth), name).toBeLessThanOrEqual(d.w)
-        } else expect(r, name).toMatchObject({ ink: null, light: null, inkSheets: false, theme: '#9FC0E8' })
+          expect.soft(await page.evaluate(() => document.documentElement.scrollWidth), name).toBeLessThanOrEqual(d.w)
+        } else expect.soft(r, name).toMatchObject({ ink: null, light: null, inkSheets: false, theme: '#9FC0E8' })
         await shot(page, name)
       }
 })

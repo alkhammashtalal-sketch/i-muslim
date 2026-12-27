@@ -350,6 +350,14 @@ const ELSEWHERE = '.qd text[font-size="11"], .gp-intro, [data-testid="tp-row-lin
 for (const lang of TONGUES)
   for (const at of ['day', 'night'] as const)
     test(`1. every text and name of «مزخرف» is in «حبر», on every screen: ${lang}, by ${at}`, async ({ page }) => {
+      // a browser with no voices that says so at once: this one said it a second and a half after a lesson's page was drawn (voice/speaker.ts),
+      // and the line «Install a voice…» was read in one style and not yet in the other (run 52022653996). It is still compared.
+      await page.addInitScript(() => {
+        const s = window.speechSynthesis
+        const add = s.addEventListener.bind(s) as (type: string, fn: (e: Event) => void) => void
+        Object.defineProperty(s, 'getVoices', { value: () => [] })
+        Object.defineProperty(s, 'addEventListener', { value: (type: string, fn: (e: Event) => void) => (type === 'voiceschanged' ? queueMicrotask(() => fn(new Event(type))) : add(type, fn)) })
+      })
       const bad: string[] = []
       let said = 0
       for (const x of [...shown, ...read]) {
@@ -973,7 +981,8 @@ test('16. the floating bar by night in «حبر» is the approved board’s warm
   }
   const [day, was] = [await read('ink', 'day', SCREENS[2]), await read('ornate', 'day', SCREENS[2])]
   expect({ box: day.box, s: day.s }).toEqual({ box: was.box, s: was.s })
-  expect(await page.locator('.v2-nav').evaluate((e) => getComputedStyle(e).backgroundColor)).toBe('rgba(255, 255, 255, 0.64)')
+  // (92 % over its blur since item 12, tokens.css --bar)
+  expect(await page.locator('.v2-nav').evaluate((e) => getComputedStyle(e).backgroundColor)).toBe('rgba(255, 255, 255, 0.92)')
   // the home has the ornate look in both styles, its bar too
   const [home, old] = [await read('ink', 'night', at('/', '.v2-nav')), await read('ornate', 'night', at('/', '.v2-nav'))]
   expect(home).toEqual(old)
