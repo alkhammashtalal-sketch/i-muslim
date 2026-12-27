@@ -97,6 +97,8 @@ const INVENTORY = [
   'muslim.occasions.v1',
   // «مظهر المناسبات» and the day the Eid's gold last fell (islamic-art-1224.md; web/src/v2/occasions-art/look.ts)
   'muslim.occasions.look.v1',
+  // «أيقونة المناسبات» (Talal 27 December 2026; web/src/native/occasion-icon.ts)
+  'muslim.occasions.icon.v1',
   'muslim.occasions.glitter.v1',
   'muslim.eid.late.v1',
   'muslim.place.v1',
@@ -250,7 +252,7 @@ describe('1. the inventory: one storage for every file', () => {
     keys.delete('muslim.index.by')
     for (const k of ['muslim.pageResume', 'muslim.pageResume.used', 'muslim.pageResume.at', 'muslim.probe.held']) keys.delete(k)
     expect([...keys].sort()).toEqual([...INVENTORY].sort())
-    expect(INVENTORY).toHaveLength(105) // the last ayah of each sura (reader-1224) + «نمط التصميم» (ink-foundation-140) + the Eid's word said late, once (eid-late.ts) + the occasions' look and gold (islamic-art-1224) + 90 + «مسجدي» (B18) + the new-Muslim reminder (B17) + the ask's three device keys (B19) + my occasions and my fasting (B16) + «التنزيل على الواي فاي فقط» (B22) + the Qibla sun reminder (B20) + the server's Hijri file read (occasions-148)
+    expect(INVENTORY).toHaveLength(106) // «أيقونة المناسبات» (27 December 2026) + the last ayah of each sura (reader-1224) + «نمط التصميم» (ink-foundation-140) + the Eid's word said late, once (eid-late.ts) + the occasions' look and gold (islamic-art-1224) + 90 + «مسجدي» (B18) + the new-Muslim reminder (B17) + the ask's three device keys (B19) + my occasions and my fasting (B16) + «التنزيل على الواي فاي فقط» (B22) + the Qibla sun reminder (B20) + the server's Hijri file read (occasions-148)
     for (const k of INVENTORY) expect(isUserKey(k)).toBe(true)
     for (const k of [MOVED_KEY, JOURNAL_KEY, ERROR_KEY, 'workbox-something', 'muslim', 'muslim:widgets', 'ask.pendingx']) expect(isUserKey(k)).toBe(false)
   })

@@ -192,6 +192,9 @@ describe('off: the settings as they were (ramadan-148)', () => {
       .replace("      window.removeEventListener('muslim:answer-back', answerBack)\n", '')
       // and a path opened from outside the app without the open page's own query (spotlight-1224: a title in the phone's search)
       .replace(/ {6}\/\/ From outside the app \(a title in the phone's search[^\n]*\n[^\n]*\n {6}if \(location\.search\) history\.replaceState\([^\n]*\n/, '')
+      // «أيقونة المناسبات» (Talal 27 Dec 15:30; native/occasion-icon.ts): its lazy part and the one place it is mounted
+      .replace(/\/\/ «أيقونة المناسبات»[^\n]*\nconst OccasionIcon = [^\n]*\n/, '')
+      .replace(/ {6}\{isNative\(\) && \(\n {8}<Suspense fallback=\{null\}>\n {10}<OccasionIcon [^\n]*\n {8}<\/Suspense>\n {6}\)\}\n/, '')
       // (the update prompt now reads the same at-rest value the engine does)
       .replace('atRest={atRest}', "atRest={!welcome && view === 'chat' && route.view === 'chat' && turns.length === 0 && !draft && !homeVoice && sheet === null && !building && aboutSource === null}")
       // the bar's «اسأل» lit on «اسأل» alone (the council of 24 December, item 4: a page of «اليوم» lights none of the three)
@@ -299,7 +302,17 @@ describe('on: every row of SettingsSheet is in the premium page', () => {
     const src = read('web/src/v2/polish/settings/SettingsPremium.tsx')
     expect(src).toMatch(/<Sheet open=\{lookOpen\} onClose=\{\(\) => setLookOpen\(false\)\} title=\{sky\.section\}>\n\s*<LookSettings\n/)
     expect(src).toMatch(/onClick=\{\(\) => openLook\(\)\} data-testid="sp-look-all"/)
-    expect(execFileSync('git', ['diff', '--stat', BASE, '--', 'web/src/native/AppIconSettings.tsx', 'web/src/native/FajrAlarmSettings.tsx', 'web/src/storage', ':!web/src/storage/erase.ts', ':!web/src/storage/backup.ts', 'web/src/trust', ':!web/src/trust/DisputedBadge.tsx', ':!web/src/trust/ReviewedBox.tsx', 'web/src/v2/answer', ':!web/src/v2/answer/answer.css', ':!web/src/v2/answer/HadithBox.tsx', ':!web/src/v2/answer/Clarify.tsx', ':!web/src/v2/answer/ReplyAyah.tsx', ':!web/src/v2/answer/TafsirBox.tsx', 'web/src/anylang', ':!web/src/anylang/ready-ui/ko.json', ':!web/src/anylang/ui-pack.ts', ':!web/src/anylang/WorldSettings.tsx', ':!web/src/anylang/DraftMtNote.tsx', ':!web/src/anylang/anylang.css', ...WORDS.map((f) => `:!${f}`)], { cwd: ROOT, encoding: 'utf8' })).toBe('')
+    expect(execFileSync('git', ['diff', '--stat', BASE, '--', 'web/src/native/FajrAlarmSettings.tsx', 'web/src/storage', ':!web/src/storage/erase.ts', ':!web/src/storage/backup.ts', 'web/src/trust', ':!web/src/trust/DisputedBadge.tsx', ':!web/src/trust/ReviewedBox.tsx', 'web/src/v2/answer', ':!web/src/v2/answer/answer.css', ':!web/src/v2/answer/HadithBox.tsx', ':!web/src/v2/answer/Clarify.tsx', ':!web/src/v2/answer/ReplyAyah.tsx', ':!web/src/v2/answer/TafsirBox.tsx', 'web/src/anylang', ':!web/src/anylang/ready-ui/ko.json', ':!web/src/anylang/ui-pack.ts', ':!web/src/anylang/WorldSettings.tsx', ':!web/src/anylang/DraftMtNote.tsx', ':!web/src/anylang/anylang.css', ...WORDS.map((f) => `:!${f}`)], { cwd: ROOT, encoding: 'utf8' })).toBe('')
+    // AppIconSettings.tsx differs by the occasions' icon alone (Talal, 27 December 2026): an icon chosen while it is up stands, and
+    // the grid of four is the iPhone's, now that Android's plugin answers too
+    const icons = read('web/src/native/AppIconSettings.tsx')
+      .replace(/^\/\/[^\n]*\n/gm, '')
+      .replace("isOccIcon, setAppIcon, type AnyIconId, type AppIconId }", 'setAppIcon, type AppIconId }')
+      .replace("import { ownIconChosen } from './occasion-icon'\nimport { isAndroid } from './platform'\n", '')
+      .replace('useState<AnyIconId | null>', 'useState<AppIconId | null>')
+      .replace('if (current === null || isAndroid()) return null', 'if (current === null) return null')
+      .replace(/ {4}if \(ok\) \{\n {6}\/\/ while an occasion's[^\n]*\n {6}if \(isOccIcon\(current\)\) ownIconChosen\(\)\n {6}setCurrent\(id\)\n {4}\} else setFailed\(true\)\n/, '    if (ok) setCurrent(id)\n    else setFailed(true)\n')
+    expect(icons).toBe(execFileSync('git', ['show', `${BASE}:web/src/native/AppIconSettings.tsx`], { cwd: ROOT, encoding: 'utf8' }).replace(/^\/\/[^\n]*\n/gm, ''))
     for (const f of WORDS) expect(beforeArList(f, read(f)), f).toBe(execFileSync('git', ['show', `${BASE}:${f}`], { cwd: ROOT, encoding: 'utf8' }))
     // ReviewedBox.tsx differs by how a version is written alone, the one way of every version (25 December 2026, version-text.ts)
     const reviewed = read('web/src/trust/ReviewedBox.tsx').replace("import { versionText } from '../v2/update/version-text'\n", '').replace(/versionText\((\w+\.version \?\? ''), lang\)/g, '$1')
@@ -353,7 +366,7 @@ describe('on: every row of SettingsSheet is in the premium page', () => {
     // kept setting (ink-foundation-140: «muslim.style.v1»); and the last ayah read in each sura, an activity erased (the reading
     // screen, reader-1224: in ACTIVITY_KEYS)
     const erase = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/storage/erase.ts'], { cwd: ROOT, encoding: 'utf8' })
-    expect(erase.split('\n').filter((l) => /^[+-](?![+-])/.test(l) && !/^\+\s*\/\//.test(l)).map((l) => l.replace(/, \/\/.*$/, ','))).toEqual(["+  'muslim.reader.places.v1',", "+  'muslim.occasions.look.v1',", "+  'muslim.style.v1',", "+  'muslim.hijri.server.v1',", "+  'muslim.occasions.glitter.v1',", "+  'muslim.eid.late.v1',"])
+    expect(erase.split('\n').filter((l) => /^[+-](?![+-])/.test(l) && !/^\+\s*\/\//.test(l)).map((l) => l.replace(/, \/\/.*$/, ','))).toEqual(["+  'muslim.reader.places.v1',", "+  'muslim.occasions.look.v1',", "+  'muslim.occasions.icon.v1',", "+  'muslim.style.v1',", "+  'muslim.hijri.server.v1',", "+  'muslim.occasions.glitter.v1',", "+  'muslim.eid.late.v1',"])
     // LookSettings.tsx and the Korean names changed after, by Talal's word of 16 December (talal-1216-review.md §3: four
     // looks removed, six renamed, no line under the default), in worker/test/looks-retired-talal1216.test.ts; nothing else
     const look = execFileSync('git', ['diff', '-U0', BASE, '--', 'web/src/v2/home/sky/LookSettings.tsx'], { cwd: ROOT, encoding: 'utf8' })

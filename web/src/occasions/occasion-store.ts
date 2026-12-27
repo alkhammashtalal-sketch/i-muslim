@@ -14,7 +14,7 @@ import { totalOffset } from '../daily/hijri'
 import { deviceZone, PLACE_EVENT, savedPlace } from '../daily/location'
 import { dayTimes, ymdIn, type LatLng, type PrayerOptions, type Ymd } from '../daily/prayer'
 import { addDays } from '../native/add-days'
-import { quietWindows } from '../native/update-rules'
+import { inQuiet, quietWindows } from '../native/update-rules'
 import { GLOBAL_OFFSET_TTL_MS, lastServerHijri, loadHijriOffset, loadPrayerPrefs, loadServerHijri, prayerOptions, whenServerHijri, type ServerHijri } from '../v2/daily/store'
 import { eidsOf } from './eid-rule'
 import { activeKeys, isEid, mayApply, occasionsAt, switchAtOf, type DayTimes, type OccasionKey, type OccasionState, type SwitchAt, type Trigger } from './engine'
@@ -55,6 +55,9 @@ function bells(now: Date): number[] {
     return []
   }
 }
+
+/** Within a prayer's quiet window now: nothing is asked of the person then (native/OccasionIcon.tsx). */
+export const quietNow = (now = new Date()): boolean => inQuiet(now.getTime(), quietWindows(bells(now)))
 
 /** The total Hijri offset (the person's and the server's) a server file gives. */
 const offsetOf = (server: ServerHijri) => totalOffset(loadHijriOffset(), server.offset)
