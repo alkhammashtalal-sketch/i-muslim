@@ -120,8 +120,10 @@
   border-top: 1px solid var(--border);
 }
 .lp-text {
-  flex: 1;
   min-width: 0;
+  /* room for the ink's centring (LANG_INK) inside its own height: with none the rows grew with the move, and the list slid */
+  padding: 6px 0;
+  margin: -6px 0;
 }
 .lp-name {
   display: block;

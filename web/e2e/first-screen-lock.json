@@ -561,5 +561,19 @@
       "state": "not taken: the welcome's references stand as they were, and are renewed once with the others after the last head"
     },
     "files": {}
+  },
+  "language-ink-1227": {
+    "approval": "27 ديسمبر 2026 11:40، المنسّق (البند 37): تُوسَّط كلمات صفحة «اللغة» بالأداة نفسها، وزر اللغة في الرئيسية كما صُحّح",
+    "approvedBy": "w1-coordinator",
+    "date": "2026-12-27T11:40+03:00",
+    "relay": [
+      "relay/w1/QUEUE.md (27 ديس 11:40، 4)"
+    ],
+    "words": "نعم، وسّط كلمات صفحة «اللغة» بالأداة نفسها، وتدخل مع الصور المرجعية. وزر اللغة في الرئيسية كما صححته.",
+    "change": "the languages' names and their badges by their ink, up and down, inside rows of the same height (web/src/v2/ink-frames-rules8.ts LANG_INK); on «يومك» the word of the language button in the middle of its pill. No size, colour or order is changed",
+    "pictures": {
+      "state": "not taken: the references stand as they were, and are renewed once with the others after the last head"
+    },
+    "files": {}
   }
 }

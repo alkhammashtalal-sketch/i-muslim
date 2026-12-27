@@ -2,13 +2,14 @@
 // WebKit draws each marked or right-to-left text on a canvas to read it (ink-centre.ts drawnLetters) and keeps what it read; at 400 kept
 // the store was emptied whole, and this page, some 490 texts, was drawn again at every turn of the scroll (the bar's class changes in the
 // shell). Judged in the Mac's WebKit, the phone's own engine (dev server).
+// And the languages' page, whose rows may not grow with their words' move.
 //   npx playwright test e2e/ink-store-1227.spec.ts --project mobile
 import fs from 'node:fs'
-import { expect, test, webkit } from '@playwright/test'
+import { expect, test, webkit, type Page } from '@playwright/test'
 import { WELCOMED } from '../playwright.config'
 
 test.skip(({ isMobile }) => !isMobile, 'phone width: the mobile project')
-test.skip(process.platform === 'linux', 'Playwright’s WebKit is the phone’s engine on the Mac alone')
+// (on the gate's machine there is none: a Mac runs it, scripts/gate-specs.mjs data)
 test.skip(!fs.existsSync(webkit.executablePath()), 'Playwright WebKit is not installed (npx playwright install webkit)')
 
 test('the 99 names in Urdu: once read, a pass over the page draws no word again', async ({ baseURL }) => {
@@ -39,9 +40,44 @@ test('the 99 names in Urdu: once read, a pass over the page draws no word again'
     })
     const after = await reads()
     console.log(`the 99 names in Urdu, WebKit: ${before} texts drawn once; a pass after them ${pass} ms, ${after - before} drawn again`)
-    expect(before, 'the page is one that is drawn to be read').toBeGreaterThan(200)
+    expect(before, 'the page is one that is drawn to be read').toBeGreaterThan(400)
     expect(after - before, 'drawn again by one pass').toBeLessThan(5)
   } finally {
     await browser.close()
   }
 })
+
+// «اللغة» is a locked first screen: its words are centred in their rows (LANG_INK), and the rows, the list and the page stand where they did.
+for (const lang of ['ar', 'en']) {
+  test(`the languages' rows keep their height when their words are centred (${lang})`, async ({ page: own, baseURL }) => {
+    const browser = await webkit.launch()
+    try {
+      const phone = await (await browser.newContext({ baseURL, storageState: WELCOMED, viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, serviceWorkers: 'block' })).newPage()
+      for (const [engine, page] of [['WebKit', phone], ['Chrome', own]] as [string, Page][]) {
+        await page.goto(`/language?lang=${lang}`)
+        await expect(page.locator('.lp-row').first()).toBeVisible()
+        await page.evaluate(() => document.fonts.ready)
+        const moved = () => page.evaluate(() => [...document.querySelectorAll<HTMLElement>('.lp-text')].filter((e) => e.style.paddingTop).length)
+        await expect.poll(moved, { timeout: 20_000 }).toBeGreaterThan(5)
+        const r = await page.evaluate(async () => {
+          const { nudgeAll } = (await import('/src/v2/ink-nudge.ts' as string)) as typeof import('../src/v2/ink-nudge')
+          const { LANG_INK } = (await import('/src/v2/ink-frames-rules8.ts' as string)) as typeof import('../src/v2/ink-frames-rules8')
+          const rows = [...document.querySelectorAll<HTMLElement>('.lp-row')]
+          const high = () => rows.map((e) => e.getBoundingClientRect().height)
+          const t = performance.now()
+          nudgeAll(document.querySelector<HTMLElement>('.lp-search')!.parentElement!, LANG_INK)
+          const ms = Math.round(performance.now() - t)
+          const after = high()
+          for (const e of document.querySelectorAll<HTMLElement>('.lp-text, .lp-badge')) e.removeAttribute('style')
+          const before = high()
+          return { ms, rows: rows.length, grown: rows.map((e, i) => [e.textContent!.slice(0, 24), Math.round((after[i] - before[i]) * 100) / 100] as const).filter(([, d]) => Math.abs(d) > 0.3) }
+        })
+        console.log(`«اللغة» ${lang}, ${engine}: ${r.rows} rows, a pass ${r.ms} ms, grown: ${JSON.stringify(r.grown)}`)
+        expect(r.rows, engine).toBeGreaterThan(30)
+        expect(r.grown, engine).toEqual([])
+      }
+    } finally {
+      await browser.close()
+    }
+  })
+}

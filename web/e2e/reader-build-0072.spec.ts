@@ -1,6 +1,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, webkit, type Page } from '@playwright/test'
+import { WELCOMED } from '../playwright.config'
 import { fontsHere, installPrints, pageWords, routeCdn, routeSync } from './helpers/packages'
 import { closeSheet, openOptions, openRow } from './helpers/reader-options'
 // The options of the text reader are the rows of «…» since its new screen (approved by Talal 24 December, reader-1224):
@@ -252,12 +253,12 @@ async function drawn(page: Page) {
   return { ink: out.ink, coloured: out.coloured / out.ink, light: out.light / out.ink }
 }
 
-// What the reader sees, not the rule alone: the policy refused the palettes until 27 December 2026, and every rule's test passed on a server that sends none
+// What the reader sees, not the rule alone: the policy refused the palettes until 27 December 2026, and every rule's test passed on a server that sends none (this one's sends none either: the policy's own test is csp-styles-1227.spec.ts)
 for (const engine of ['the phone project’s Chrome', 'WebKit'] as const) {
   test(`the 1439 print as drawn in ${engine}: plain with «التجويد» off, its colours when chosen, light letters on the night’s paper`, async ({ page: own, baseURL }) => {
     test.skip(engine === 'WebKit' && !fs.existsSync(webkit.executablePath()), 'Playwright WebKit is not installed (npx playwright install webkit)')
     const browser = engine === 'WebKit' ? await webkit.launch() : null
-    const page = browser ? await (await browser.newContext({ baseURL, viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, serviceWorkers: 'block' })).newPage() : own
+    const page = browser ? await (await browser.newContext({ baseURL, storageState: WELCOMED, viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, serviceWorkers: 'block' })).newPage() : own
     try {
       if (browser) {
         await routeCdn(page)
@@ -266,6 +267,7 @@ for (const engine of ['the phone project’s Chrome', 'WebKit'] as const) {
         expect((await installPrints(page, ['v4'])).map((v) => v.status)).toEqual(['ready'])
       }
       const seen: Record<string, { ink: number; coloured: number; light: number }> = {}
+      await expect(page.getByTestId('welcome')).toHaveCount(0)
       for (const [name, p] of [
         ['off', { tajweedMode: 'off' }],
         ['marifa', { tajweedMode: 'marifa' }],

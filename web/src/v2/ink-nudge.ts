@@ -40,7 +40,7 @@ export const NUDGE_FRAMES: Record<string, InkAxes> = {
 const FINE = new Set(['.dt-now-tag'])
 /** Moved in a frame alone: a grade or a badge that a page draws as a plain word (no edge, no ground, no shadow) stands on the line of the
  *  words beside it, and is left there («صحيح» beside «رواه البخاري» in «حبر» stood 3.2 px over it). By the shell's own selectors (PAGE_INK). */
-const FRAMED = new Set(['.grade-badge', '.tool-badge', '.badge', '.v2-pill', ":root:not([data-style='ink']) .tool-badge-tr"])
+const FRAMED = new Set(['.grade-badge', '.tool-badge', '.badge', '.v2-pill', '.lp-badge', ":root:not([data-style='ink']) .tool-badge-tr"])
 const clear = (c: string) => c === 'transparent' || /[,/]\s*0\)$/.test(c)
 /** Whether the element draws a frame of its own. */
 export function drawsFrame(el: Element): boolean {

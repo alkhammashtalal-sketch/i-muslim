@@ -74,8 +74,8 @@ describe('ink-webkit-140: every text measure of the shared tools goes through th
     expect(centre).toContain('export function linesOf(node: Text, ends = false): { rect: LineBox; words: string; tight: LineBox; middle?: boolean }[]')
     expect(centre).toContain('const k = lines.findIndex((l) => m >= l.top && m <= l.bottom)')
     expect(centre).toMatch(/while \(a < b && \/\\s\/\.test\(text\[a\]\)\) a\+\+/)
-    // the letters' own sides on every line, from the left of that line's words
-    expect(centre).toContain('left: same ? t.left - k.left : t.left, right: same ? t.left + k.right : t.right')
+    // the letters' own sides on every line, from the left of that line's words, in the size they are drawn at (scaleOf)
+    expect(centre).toContain('left: same ? t.left - k.left * s : t.left, right: same ? t.left + k.right * s : t.right')
   })
 
   it('cheap: a font whose canvas measure holds the marks (Chrome) is probed once and never drawn; a wrapped text draws only its first and last lines; its lines found by halving', () => {

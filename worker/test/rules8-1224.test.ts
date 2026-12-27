@@ -82,7 +82,7 @@ describe('the audits’ frames centred by their ink, each watched where it is dr
     const own = Object.fromEntries(Object.entries(PAGE_INK).filter(([sel]) => sel.startsWith(ornate)).map(([sel, axes]) => [sel.slice(ornate.length), axes]))
     expect(own).toEqual({
       '.rdd-mushaf': 'y', '.ms-row': 'y', '.btn-quiet': 'both', '.rd-primary': 'both', '.rd-secondary': 'both', '.rd-source': 'y', '.rd-chip': 'both', '.rd-tabs > button': 'both',
-      '.v2-chip': 'both', '.dt-chip': 'both', '.tool-chip': 'both', '.tool-badge-tr': 'y', '.dt-linkrow': 'y', '.rmh-seg button': 'both', '.nm-list a': 'y', '.lsn-frame .stepper .btn': 'both',
+      '.v2-chip': 'both', '.dt-chip': 'both', '.tool-chip': 'both', '.tool-badge-tr': 'y', '.dt-linkrow > span:not(.wd-seal)': 'y', '.rmh-seg button': 'both', '.nm-list a': 'y', '.lsn-frame .stepper .btn': 'both',
     })
     // the other lists of the app, as they are written: a selector that ends in one of these classes says the same axes
     const lists = (fs.readdirSync(path.resolve(__dirname, '../../web/src'), { recursive: true }) as string[]).filter((f) => /\.tsx?$/.test(f) && !f.endsWith('ink-frames-rules8.ts')).map((f) => read(`web/src/${f}`)).filter((t) => /InkAxes|useInk|watchInk|watchNudge|INK\b|FRAMES\b/.test(t))
@@ -97,9 +97,9 @@ describe('the audits’ frames centred by their ink, each watched where it is dr
   it('a grade drawn as a plain word stays on the line of the words beside it, and the store holds the longest page', () => {
     const nudge = read('web/src/v2/ink-nudge.ts')
     const framed = nudge.match(/const FRAMED = new Set\(\[([^\]]*'ink'\]\) [^\]]*)\]\)/)![1]
-    for (const sel of ["'.grade-badge'", "'.tool-badge'", "'.badge'", "'.v2-pill'", '":root:not([data-style=\'ink\']) .tool-badge-tr"']) expect(framed).toContain(sel)
-    // each is a selector of the shell's own list: another list's word is moved as it says
-    for (const m of framed.matchAll(/'(\.[\w-]+)'(?=,)|"([^"]+)"/g)) expect(Object.keys(PAGE_INK)).toContain(m[1] ?? m[2])
+    for (const sel of ["'.grade-badge'", "'.tool-badge'", "'.badge'", "'.v2-pill'", "'.lp-badge'", '":root:not([data-style=\'ink\']) .tool-badge-tr"']) expect(framed).toContain(sel)
+    // each is a selector of the shell's own list or of the languages': another list's word is moved as it says
+    for (const m of framed.matchAll(/'(\.[\w-]+)'(?=,)|"([^"]+)"/g)) expect([...Object.keys(PAGE_INK), ...Object.keys(LANG_INK)]).toContain(m[1] ?? m[2])
     expect(nudge).toContain('framed && !drawsFrame(el) ? null : planOf(')
     expect(Number(read('web/src/v2/ink-centre.ts').match(/const DRAWN_MAX = (\d+)/)![1])).toBeGreaterThanOrEqual(2000)
   })

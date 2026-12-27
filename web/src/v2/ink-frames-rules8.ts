@@ -42,7 +42,7 @@ export const PAGE_INK: Record<string, InkAxes> = {
         ['.dt-chip', 'both'],
         ['.tool-chip', 'both'],
         ['.tool-badge-tr', 'y'],
-        ['.dt-linkrow', 'y'],
+        ['.dt-linkrow > span:not(.wd-seal)', 'y'],
         ['.rmh-seg button', 'both'],
         ['.nm-list a', 'y'],
         ['.lsn-frame .stepper .btn', 'both'],
