@@ -37,9 +37,9 @@
   scroll-padding-top: calc(env(safe-area-inset-top) + 126px);
 }
 @media (prefers-reduced-motion: reduce) {
-  /* the header stays big there (176, BIG; PaintedHeader.tsx) */
+  /* the header stays big there (--ph-big, PaintedHeader.tsx; 176, BIG, on a phone) */
   .pe {
-    scroll-padding-top: calc(env(safe-area-inset-top) + 184px);
+    scroll-padding-top: calc(var(--ph-big, calc(env(safe-area-inset-top) + 176px)) + 8px);
   }
 }
 /* while a field in the page is typed in, the page ends on the keyboard (components/keyboard-viewport.ts): the column has no

@@ -255,6 +255,31 @@ for (const d of DEVICES)
       })
     }
 
+// with «تقليل الحركة» the head stays big: its painting melts by night over its last 22%, and on a wide column it is taller than on a phone
+for (const [w, safe] of [[390, 47], [480, 24]] as const)
+  for (const at of ['day', 'night'] as const)
+    test(`1c the switch held under the head that stays big, ${w} ${at}`, async ({ page }) => {
+      await page.emulateMedia({ reducedMotion: 'reduce' })
+      await open(page, { key: String(w), w, h: 844, safe, bottom: 0 }, 'ar', at, 'ok', { saved: 'both' })
+      const wrap = page.locator('.mp-segwrap')
+      await expect(page.getByTestId('mp-row')).toHaveCount(24)
+      const y0 = (await page.getByTestId('mp-row').first().boundingBox())!.y
+      await expect(wrap).not.toHaveAttribute('data-stuck', '')
+      await page.locator('.pe').first().evaluate((e) => e.scrollTo({ top: 900 }))
+      await expect(wrap).toHaveAttribute('data-stuck', '')
+      const hd = (await page.getByTestId('painted-header').boundingBox())!
+      expect(hd.height).toBeGreaterThanOrEqual(safe + 176)
+      if (w > 450) expect(hd.height).toBeGreaterThan(safe + 176)
+      const foot = hd.y + hd.height
+      expect((await wrap.boundingBox())!.y).toBeLessThanOrEqual(at === 'night' ? hd.y + hd.height * 0.78 + 0.5 : foot - 15.5)
+      const sw = (await page.getByTestId('mp-switch').boundingBox())!.y
+      expect(sw).toBeGreaterThanOrEqual(foot - 0.5)
+      expect(sw).toBeLessThan(foot + 12)
+      // held or not, what follows it stands in the same place
+      expect((await page.getByTestId('mp-row').first().boundingBox())!.y).toBeCloseTo(y0 - 900, 0)
+      await shot(page, `calm-${w}-${at}`)
+    })
+
 test.describe('3 the states', () => {
   const d = DEVICES[0]
   for (const lang of ['ar', 'en'] as const) {
