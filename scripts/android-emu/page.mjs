@@ -12,6 +12,7 @@ import { execFileSync } from 'node:child_process'
 import fs from 'node:fs'
 import zlib from 'node:zlib'
 import path from 'node:path'
+import { numbers } from './numbers.mjs'
 
 const ADB = path.join(process.env.ANDROID_HOME, 'platform-tools/adb')
 const ID = 'com.alkhammashtalal.imuslim'
@@ -1049,6 +1050,16 @@ if (what === 'typing') {
 if (what === 'files') {
   await files()
   say(bad ? `${bad} not as wanted` : 'all as wanted')
+  process.exit(bad ? 1 : 0)
+}
+if (what === 'numbers') {
+  // the picture whole and without loss: it is measured
+  const whole = async (name) => {
+    const b = Buffer.from((await cdp('Page.captureScreenshot', { format: 'png' })).data, 'base64')
+    fs.writeFileSync(path.join(OUT, `${name}.png`), b)
+    return b
+  }
+  await numbers({ js, seed, start, go, picture: whole, say, png, fail: (s) => (bad++, say(`FAIL ${s}`)) }).catch((e) => (bad++, say(`FAIL the numbers stopped: ${e.message.split('\n')[0]}`)))
   process.exit(bad ? 1 : 0)
 }
 if (what === 'tile') {

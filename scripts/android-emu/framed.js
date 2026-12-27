@@ -27,6 +27,11 @@
         if (apart < want - 1.5) out.push(name(kids[i - 1]) + ' and ' + name(kids[i]) + ' ' + Math.round(apart * 10) / 10 + ' apart, not ' + want)
       }
     }
+    // a text the frame is laid round is one piece (theme/kit/kit.css .ik-framed, a column): in two, a word stands on a line of its own
+    if (/(^| )ik-framed( |$)/.test(e.getAttribute('class') || '') && /flex$/.test(s.display)) {
+      const own = [...e.childNodes].filter((k) => k.nodeType === 3 ? k.data.trim() : k.nodeType === 1 && ((c) => seen(k, c) && c.position !== 'absolute' && c.position !== 'fixed' && /^inline/.test(k.style.display || (k.tagName === 'SPAN' ? 'inline' : '')))(getComputedStyle(k)))
+      if (own.length > 1) out.push('the framed text ' + name(e) + ' stands in ' + own.length + ' pieces, each on a line of its own')
+    }
     const holds = /visible|clip/.test(s.overflowX), edge = (parseFloat(s.borderLeftWidth) > 0 && parseFloat(s.borderRightWidth) > 0) || (parseFloat(s.borderTopLeftRadius) > 3 && s.backgroundColor !== 'rgba(0, 0, 0, 0)')
     const next = !holds ? null : edge ? { q, n: name(e) } : frame
     for (const c of e.children) look(c, next)

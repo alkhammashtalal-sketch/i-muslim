@@ -1,0 +1,149 @@
+// Every ayah's number as the phone's own web view draws it, in every look, read and compared (the coordinator, 27 December 2026
+// 13:45: «أضف فحصًا دائمًا يقرأ رقم كل آية مرسومًا على محرك 74 لكل الأنماط»). Android 10's web view turned the digits of 249 of the
+// 286 numbers round in the Complex's face (12 stood as «٢١»), and nothing that reads the page's words can see it: the words are right.
+//
+// So the drawing itself is read. On the phone, over the app's own page and by the app's own styles, the 286 numbers stand in one
+// table: in each place that has a marker, in each look, and on a canvas as the cards and the shared picture write them. The same
+// numbers in the same face are drawn on this machine by its own current Chrome, one plain cell each, without a line of the app's.
+// Each of the phone's cells is set beside all the 286 of that table, and the one it is most like must be its own number.
+//
+// And the check is asked whether it sees: on a web view older than Chrome 99 the same table without the app's cure must come out wrong
+// for at least 200 numbers. If it does not, the check is blind and says so.
+import { execFileSync } from 'node:child_process'
+import fs from 'node:fs'
+import os from 'node:os'
+import path from 'node:path'
+
+const LAST = 286, COLS = 12, CELL = 32, AT = 8
+const arabic = (n) => String(n).replace(/\d/g, (d) => String.fromCharCode(0x660 + Number(d)))
+
+/** Run on the phone's page: the table of one place; says the face, the size and the weight its numbers have there. */
+const TABLE = (place, how) => `(async () => {
+  const old = document.getElementById('nums-check'); if (old) old.remove()
+  await document.fonts.load('28px "KFGQPC Hafs"', '\\u0662').catch(() => 0)
+  await document.fonts.ready
+  await new Promise((r) => setTimeout(r, 400))
+  const g = document.createElement('div'), w = document.createElement('div')
+  g.id = 'nums-check'
+  g.style.cssText = 'position:fixed;left:0;top:0;right:0;bottom:0;background:#fff;z-index:2147483647;overflow:hidden'
+  w.className = ${JSON.stringify(place)}
+  w.style.cssText = 'display:block;position:absolute;left:${AT}px;top:${AT}px;width:${COLS * CELL}px;height:800px;margin:0;padding:0;border:0;background:#fff;transform:none;animation:none;opacity:1;visibility:visible;max-width:none;max-height:none;overflow:visible;direction:ltr'
+  g.appendChild(w); document.body.appendChild(g)
+  const cut = ${JSON.stringify(how)}, ar = (n) => String(n).replace(/[0-9]/g, (d) => String.fromCharCode(0x660 + Number(d)))
+  if (cut === 'canvas') {
+    const c = document.createElement('canvas'), k = devicePixelRatio, x = c.getContext('2d'), face = '"KFGQPC Hafs"'
+    c.width = ${COLS * CELL} * k; c.height = 800 * k; c.style.cssText = 'display:block;width:${COLS * CELL}px;height:800px'
+    x.font = '100px ' + face
+    // as quran/whole-number.ts has it for the cards and the shared picture
+    const turn = x.measureText('\\u0662\\u0665\\u0665').width > 1.5 * x.measureText('\\u0667').width
+    x.setTransform(k, 0, 0, k, 0, 0); x.font = '400 28px ' + face; x.textAlign = 'center'; x.direction = 'rtl'; x.fillStyle = '#6b4f16'
+    for (let n = 1; n <= ${LAST}; n++) { const i = n - 1, t = ar(n); x.fillText(turn ? '\\u202E' + t + '\\u202C' : t, (i % ${COLS}) * ${CELL} + 16, Math.floor(i / ${COLS}) * ${CELL} + 22.75) }
+    w.appendChild(c)
+    return JSON.stringify({ family: face, size: 28, weight: '400', turn })
+  }
+  for (let n = 1; n <= ${LAST}; n++) {
+    const i = n - 1, cell = document.createElement('div'), m = document.createElement('span'), t = document.createElement('span')
+    cell.style.cssText = 'position:absolute;width:${CELL}px;height:${CELL}px;direction:rtl;left:' + (i % ${COLS}) * ${CELL} + 'px;top:' + Math.floor(i / ${COLS}) * ${CELL} + 'px'
+    m.className = 'mkp'; m.style.cssText = 'position:absolute;left:2px;top:2px;width:28px;height:28px'
+    t.className = 'mkp-n'; t.textContent = ar(n)
+    if (cut === 'uncured') t.style.cssText = 'direction:ltr;unicode-bidi:normal'
+    m.appendChild(t); cell.appendChild(m); w.appendChild(cell)
+  }
+  const s = getComputedStyle(w.querySelector('.mkp-n'))
+  return JSON.stringify({ family: s.fontFamily, size: parseFloat(s.fontSize), weight: s.fontWeight, turn: /override/.test(s.unicodeBidi) })
+})()`
+
+/** The app's own font file for a face, out of the package. */
+function fontOf(family, weight) {
+  const hafs = /KFGQPC Hafs/.test(family.split(',')[0])
+  const names = execFileSync('unzip', ['-Z1', process.env.APK], { encoding: 'utf8', maxBuffer: 64e6 }).split('\n')
+  const want = hafs ? /UthmanicHafs1[^/]*\.ttf$/ : new RegExp(`ibm-plex-sans-arabic-arabic-${weight}-normal[^/]*\\.woff2$`)
+  const name = names.find((x) => want.test(x))
+  if (!name) throw new Error(`no file of «${family.split(',')[0]}» ${weight} in the package`)
+  return { data: execFileSync('unzip', ['-p', process.env.APK, name], { maxBuffer: 64e6 }), kind: /\.ttf$/.test(name) ? 'truetype' : 'woff2' }
+}
+const made = new Map()
+/** The same table drawn by this machine's own Chrome in the plain face. */
+function drawnHere({ family, size, weight }, dpr) {
+  const key = `${family.split(',')[0]} ${size} ${weight}`
+  if (made.has(key)) return made.get(key)
+  const f = fontOf(family, weight), dir = fs.mkdtempSync(path.join(os.tmpdir(), 'nums-')), out = path.join(process.env.OUT, `numbers-own-${made.size + 1}.png`)
+  const cells = Array.from({ length: LAST }, (_, i) => `<b style="left:${AT + (i % COLS) * CELL}px;top:${AT + Math.floor(i / COLS) * CELL}px">${arabic(i + 1)}</b>`).join('')
+  fs.writeFileSync(path.join(dir, 'own.html'), `<!doctype html><meta charset=utf8><style>@font-face{font-family:own;src:url(data:font/${f.kind === 'woff2' ? 'woff2' : 'ttf'};base64,${f.data.toString('base64')}) format('${f.kind}')}body{margin:0;background:#fff}b{position:absolute;width:${CELL}px;height:${CELL}px;display:flex;align-items:center;justify-content:center;font:400 ${size}px/1 own;color:#6b4f16}</style>${cells}`)
+  execFileSync(process.env.CHROME || 'google-chrome', ['--headless=new', '--no-sandbox', '--hide-scrollbars', '--disable-gpu', '--font-render-hinting=none', '--disable-lcd-text', `--force-device-scale-factor=${dpr}`, '--window-size=420,820', '--virtual-time-budget=8000', `--user-data-dir=${path.join(dir, 'p')}`, `--screenshot=${out}`, `file://${path.join(dir, 'own.html')}`], { stdio: 'ignore', timeout: 120_000 })
+  made.set(key, fs.readFileSync(out))
+  return made.get(key)
+}
+const N = 28
+/** Each cell's ink, brought to one square by its own box (its height and width in one measure): what is written, wherever it stands. */
+function read(img, dpr) {
+  const side = Math.round(CELL * dpr)
+  return Array.from({ length: LAST }, (_, i) => {
+    const x0 = Math.round((AT + (i % COLS) * CELL) * dpr), y0 = Math.round((AT + Math.floor(i / COLS) * CELL) * dpr), v = new Float32Array(side * side)
+    let most = 0
+    for (let y = 0; y < side; y++) for (let x = 0; x < side; x++) { const [r, g, b] = img.at(x0 + x, y0 + y), d = 255 - (0.3 * r + 0.59 * g + 0.11 * b); v[y * side + x] = d; if (d > most) most = d }
+    if (most < 40) return null
+    let l = side, r = 0, t = side, b = 0
+    for (let y = 0; y < side; y++) for (let x = 0; x < side; x++) if (v[y * side + x] > most * 0.4) { if (x < l) l = x; if (x > r) r = x; if (y < t) t = y; if (y > b) b = y }
+    const w = r - l + 1, h = b - t + 1, k = Math.max(w, h) / N, out = new Float32Array(N * N), cx = l + w / 2, cy = t + h / 2
+    for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) {
+      // the mean of the small square of the picture that this one stands for
+      let s = 0, c = 0
+      for (let j = 0; j < 3; j++) for (let q = 0; q < 3; q++) { const px = Math.floor(cx + (x + (q + 0.5) / 3 - N / 2) * k), py = Math.floor(cy + (y + (j + 0.5) / 3 - N / 2) * k); if (px >= 0 && py >= 0 && px < side && py < side) s += v[py * side + px]; c++ }
+      out[y * N + x] = s / c / most
+    }
+    return out
+  })
+}
+const off = (a, b) => { let s = 0; for (let i = 0; i < a.length; i++) { const d = a[i] - b[i]; s += d * d } return s }
+/** What the numbers are read as: the numbers that are not themselves, as «12 → 21». */
+export function misread(phone, own, dpr) {
+  const p = read(phone, dpr), o = read(own, dpr), wrong = []
+  const lost = o.findIndex((x) => !x)
+  if (lost >= 0) throw new Error(`this machine drew no ${lost + 1}`)
+  for (let i = 0; i < LAST; i++) {
+    if (!p[i]) { wrong.push(`${i + 1} → nothing`); continue }
+    let best = 0, least = Infinity
+    for (let j = 0; j < LAST; j++) { const d = off(p[i], o[j]); if (d < least) (least = d, best = j) }
+    if (best !== i) wrong.push(`${i + 1} → ${best + 1}`)
+  }
+  return wrong
+}
+
+/** The round: `hands` are page.mjs's own (the phone's page, its picture, what is said and counted). */
+export async function numbers({ js, seed, start, go, picture, say, fail, png }) {
+  const ink = ['is-reading', 'ayah-sheet', 'rdd-preview', 'mp-fallback', 'aq-reply', 'dhikr-ayat']
+  let turns = null
+  for (const [look, places] of [['ink', ink], ['ornate', ['mushaf-text', 'dhikr-ayat', '']]]) {
+    seed({ lang: 'ar', content: 'ar' }, { more: { 'muslim.style.v1': JSON.stringify({ style: look, appearance: 'day' }) } })
+    await start('imuslim://quran')
+    await go('/quran/2')
+    await new Promise((r) => setTimeout(r, 4000))
+    const { dpr, agent, style, wide } = JSON.parse(await js(`JSON.stringify({ dpr: devicePixelRatio, agent: navigator.userAgent, style: document.documentElement.getAttribute('data-style'), wide: innerWidth })`))
+    const chrome = Number((/Chrome\/(\d+)/.exec(agent) || [])[1])
+    if (turns === null) say(`== the 286 numbers, web view ${chrome}, ${wide} points at ${dpr}`)
+    if ((style === 'ink') !== (look === 'ink')) { fail(`${look}: the page stands in another look (${style})`); continue }
+    const all = places.map((p) => [p, 'as the app has it'])
+    if (look === 'ink') all.push(['', 'canvas'], ['is-reading', 'uncured'])
+    for (const [place, how] of all) {
+      const what = `${look}, ${how === 'canvas' ? 'a card and the shared picture' : place ? `.${place}` : 'a marker by itself'}`
+      try {
+        const face = JSON.parse(await js(TABLE(place, how)))
+        if (look === 'ink' && how !== 'canvas' && !/KFGQPC Hafs/.test(face.family.split(',')[0])) { fail(`${what}: its number is in «${face.family.split(',')[0]}»`); continue }
+        await new Promise((r) => setTimeout(r, 1200))
+        const shot = await picture(`numbers-${look}-${how === 'canvas' ? 'canvas' : place || 'alone'}${how === 'uncured' ? '-uncured' : ''}`)
+        const wrong = misread(png(shot), png(drawnHere(face, dpr)), dpr)
+        if (how === 'uncured') {
+          turns = wrong.length
+          if (chrome < 99 && wrong.length < 200) fail(`the check is blind: without the cure it reads only ${wrong.length} wrong on web view ${chrome}`)
+          else say(`   without the cure: ${wrong.length} wrong (${wrong.slice(0, 4).join(', ')})`)
+          continue
+        }
+        if (wrong.length) fail(`${what}: ${wrong.length} of ${LAST} read as another number: ${wrong.slice(0, 8).join(', ')}`)
+        else say(`PASS ${what}: every number from 1 to ${LAST} reads as itself${face.turn ? ' (cured)' : ''}`)
+      } catch (e) {
+        fail(`${what}: ${e.message.split('\n')[0]}`)
+      }
+    }
+  }
+}
