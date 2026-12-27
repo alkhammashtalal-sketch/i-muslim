@@ -38,6 +38,11 @@ on:
         description: 'for rules-screens: these pages alone, with commas between them (RULES_ONLY)'
         type: string
         default: ''
+      runner:
+        description: 'the machine: the Intel one is there when no other is free'
+        type: choice
+        options: [macos-15, macos-15-intel]
+        default: macos-15
       parts:
         description: 'the parts it is shared between, as a list: [1] or [1,2,3,4,5]'
         type: string
@@ -70,7 +75,7 @@ jobs:
         with: { name: sizes, path: sizes/, retention-days: 14 }
   specs:
     if: ${{ github.event_name == 'workflow_dispatch' && inputs.only != 'sizes' }}
-    runs-on: macos-15
+    runs-on: ${{ inputs.runner || 'macos-15' }}
     timeout-minutes: 120
     strategy:
       fail-fast: false
