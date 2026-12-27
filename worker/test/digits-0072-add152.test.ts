@@ -61,6 +61,22 @@ describe('the locale of each language', () => {
     }
   })
 
+  it('the Arabic year has its «هـ» on the home, and where the engine names no era among the parts too (Android 10)', () => {
+    const at = new Date(Date.UTC(2026, 11, 27, 9))
+    const whole = hijriDisc('ar', at, 'Asia/Riyadh')
+    expect(whole).toMatchObject({ day: '١٨', month: 'رجب', year: '١٤٤٨هـ' })
+    const real = Intl.DateTimeFormat.prototype.formatToParts
+    Intl.DateTimeFormat.prototype.formatToParts = function (d) {
+      return real.call(this, d).filter((p) => p.type !== 'era')
+    }
+    try {
+      expect(hijriDisc('ar', at, 'Asia/Riyadh')!.year).toBe('١٤٤٨هـ')
+      expect(hijriDisc('en', at, 'Asia/Riyadh')!.year).toBe('1448')
+    } finally {
+      Intl.DateTimeFormat.prototype.formatToParts = real
+    }
+  })
+
   it('the bells’ minutes take the same locale', () => {
     for (const lang of LANGS) expect(digitsLocale(lang)).toBe(numberLocale(lang))
   })

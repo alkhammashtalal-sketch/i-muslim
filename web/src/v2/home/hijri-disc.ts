@@ -16,7 +16,7 @@ export function hijriDisc(lang: string, at: Date, timeZone?: string, offsetDays 
   const v = (t: string) => p.find((x) => x.type === t)?.value ?? ''
   // The era «هـ» as on the board, in Arabic; other languages write it as a word (ہجری, AH…) that does not fit the
   // disc, so there the disc shows the year alone and the card's label carries the full date with its era.
-  const era = v('era')
-  const year = era && lang === 'ar' ? `${v('year')}${era.trim()}` : v('year')
+  // Android 10's web view (74) names no era among an Arabic date's parts: its home said «رجب ١٤٤٨» where the iPhone's has «هـ».
+  const year = lang === 'ar' ? `${v('year')}${v('era').trim() || 'هـ'}` : v('year')
   return { day: v('day'), month: v('month'), year, full: p.map((x) => x.value).join('') }
 }
