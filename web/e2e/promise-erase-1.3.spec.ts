@@ -50,7 +50,7 @@ const READING = JSON.stringify({ bookmarks: [{ sura: 2, aya: 255, at: '2026-11-0
 const TASBIH = JSON.stringify({ day: '2026-11-15', total: 50, word: 1, limit: 33, n: 3, vibrate: false, after: true, step: 1 })
 /** The city as the app keeps it: its name with the language it is written in (and the edition of that language's names:
  *  NAMES_EDITION, src/daily/location.ts), so that the app has nothing to look up and nothing to write. */
-const placeIn = (lang: L) => JSON.stringify({ lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh', source: 'city', name: { ar: 'الرياض', en: 'Riyadh', ur: 'ریاض' }[lang], nameLang: lang, nameEd: lang === 'ar' ? 2 : undefined })
+const placeIn = (lang: L) => JSON.stringify({ lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh', source: 'city', name: { ar: 'الرياض', en: 'Riyadh', ur: 'ریاض' }[lang], nameLang: lang, nameEd: { ar: 2, en: undefined, ur: 2 }[lang] })
 /** Activity (erased whole), with values the screens read. */
 const ACTIVITY: Record<string, string> = {
   'muslim.wird.v1': JSON.stringify({ k: 'wird' }),
