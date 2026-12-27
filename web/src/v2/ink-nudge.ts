@@ -67,6 +67,28 @@ function timeText(v: string): string {
   }
 }
 
+/** A line of this face at this line height, as the engine lays it: its height, and how far under its top the letters' own box begins. Half
+ *  of what is over the face's height, but in whole pixels of the engine's, rounded down: a whole point where a browser imitates a phone's
+ *  screen (the checks: «8:30 AM» stood 1.4 px high, 27 December 2026), a third of one on a phone. Read once for each. */
+const leads = new Map<string, { height: number; over: number } | null>()
+function lineOf(font: string, height: string): { height: number; over: number } | null {
+  const key = `${font}|${height}|${window.devicePixelRatio}`
+  let l = leads.get(key)
+  if (l === undefined) {
+    const box = document.createElement('div')
+    box.style.cssText = `position:fixed;top:0;left:0;visibility:hidden;white-space:pre;font:${font};line-height:${height}`
+    box.textContent = '8'
+    document.body.appendChild(box)
+    const range = document.createRange()
+    range.selectNodeContents(box)
+    const b = box.getBoundingClientRect()
+    l = b.height > 0 ? { height: b.height, over: range.getBoundingClientRect().top - b.top } : null
+    box.remove()
+    leads.set(key, l)
+  }
+  return l
+}
+
 /** An input's value: its line in the middle of the content box (the browser centres a one-line field's text), its ink
  *  as drawn (ink-centre.ts lettersOf). */
 function inputInk(el: HTMLInputElement, g: CanvasRenderingContext2D): Box | null {
@@ -85,7 +107,8 @@ function inputInk(el: HTMLInputElement, g: CanvasRenderingContext2D): Box | null
   if (!(fa > 0)) return null
   const top = r.top + parseFloat(cs.borderTopWidth) + parseFloat(cs.paddingTop)
   const bottom = r.bottom - parseFloat(cs.borderBottomWidth) - parseFloat(cs.paddingBottom)
-  const base = (top + bottom) / 2 - (fa + fd) / 2 + fa
+  const line = lineOf(font, cs.lineHeight)
+  const base = (top + bottom) / 2 + (line ? line.over - line.height / 2 : -(fa + fd) / 2) + fa
   // the letters as drawn where the canvas's measure leaves marks out (WebKit; ink-centre.ts lettersOf)
   const k = lettersOf(text, font, 'ltr', m, parseFloat(cs.fontSize))
   return { top: base - k.ascent, bottom: base + k.descent, left: r.left, right: r.right }
