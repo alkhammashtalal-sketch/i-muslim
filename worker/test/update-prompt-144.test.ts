@@ -157,6 +157,12 @@ describe('«ما الجديد»: the reader’s language alone', () => {
     expect(ui).toContain('notes: notesFor(reply, d.version, lang)')
     expect(ui).toContain('{shown.notes.length > 0 && (')
   })
+  it('a normal one does not open over another page that came to the home meanwhile, and is not counted as shown; a mandatory one opens', () => {
+    const ui = read('web/src/v2/update/UpdatePrompt.tsx')
+    const wait = ui.indexOf(`if (d.show === 'normal' && document.querySelector('[aria-modal="true"]')) return`)
+    expect(wait).toBeGreaterThan(ui.indexOf('.then((d) => {'))
+    expect(wait).toBeLessThan(ui.indexOf('markShown(d.version)'))
+  })
 })
 
 describe('the request carries nothing about the person (§(ب)2), and the last reply is kept', () => {
