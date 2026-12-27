@@ -72,6 +72,11 @@ const phone = vi.hoisted(() => {
   return s
 })
 
+// The announcement's read is given up after 4 s of the clock (store.ts GLOBAL_OFFSET_TIMEOUT_MS): on a busy machine the first plan alone took
+// longer (GitHub's Intel Mac and ours under load, 27 December), so the word said after it was said to nobody. Here the read lives on: what
+// is asked is what the page does with a word that comes after the plan, not how fast this machine plans.
+vi.mock('../../web/src/anylang/timeout', () => ({ afterMs: () => new AbortController().signal }))
+
 const { BUNDLED_SOUNDS } = await import('../../web/src/native/alert-sounds')
 const device = await import('../../web/src/native/device')
 const push = await import('../../web/src/v2/daily/push')
