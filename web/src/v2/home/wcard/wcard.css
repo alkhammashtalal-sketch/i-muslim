@@ -785,7 +785,7 @@ a.wc {
 .wc-ayahcard .hear-row {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px 8px;
+  gap: 8px;
   max-width: 100%;
   min-width: 0;
 }

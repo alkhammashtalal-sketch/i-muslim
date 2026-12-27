@@ -13,7 +13,7 @@
 //   3 while it is looked for, its two honest steps; the referral, the apology, a matter with more than one view, no connection
 //     and the errors: their words and their buttons, one of them filled;
 //   4 the question's box, held at the foot.
-import { useEffect, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState } from 'react'
 import { IconChevronBack, IconPen, IconSliders } from '../../components/Icons'
 import { SUGGESTIONS } from '../../config/suggestions'
 import { useI18n } from '../../i18n'
@@ -25,6 +25,7 @@ import * as S from '../../v2/polish/ask/ask-store'
 import { ASK_PREMIUM_TEXT } from '../../v2/polish/ask/strings-ask-premium'
 import { whenOf } from '../../v2/polish/ask/when'
 import { InkDivider, InkFramed, InkIconButton, InkLink, InkList, InkPage, InkPrivacy, InkRow, InkSection, InkSub } from '../kit'
+import { askedOnHome } from '../ink-runtime'
 import { ASK_FRAMES } from './frames'
 import './ask-ink.css'
 
@@ -37,6 +38,11 @@ export default function AskInk({ p }: { p: AskPage }) {
   const stage = useRef<HTMLElement>(null)
   const { turns, online } = p
   const last: AskTurn | undefined = turns[turns.length - 1]
+  // asked from the home it stands at the home's address: a page of the style all the same (ink-runtime.ts)
+  useLayoutEffect(() => {
+    askedOnHome(true)
+    return () => askedOnHome(false)
+  }, [])
   // a new question: its turn at the top, under the head (no glide with «تقليل الحركة»); a conversation of one opens at its top
   useEffect(() => {
     const el = stage.current

@@ -12,4 +12,7 @@ export const LI_FRAMES: Record<string, InkAxes> = {
   '.li .pm-controls .btn': 'both',
   '.li .pm-line button': 'both',
   '.li .map .n': 'both',
+  // a prayer's row: its name over its rakahs, and today's time, each column by its letters (its box alone stood in the middle)
+  '.li .pm-card .li-words': 'y',
+  '.li .pm-card .pm-time': 'y',
 }
