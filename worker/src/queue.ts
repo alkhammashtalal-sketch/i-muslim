@@ -53,9 +53,10 @@ export type JobInput = { body: unknown; isEval: boolean; base: unknown | null; r
  *  checks of rule 6 decide on it, as without the queue (src/llm.ts: bad_json, bad_json_length). */
 export const callFailed = (code: string | undefined) => !!code && !code.startsWith('bad_json')
 
-/** The turns a question is given: the waits between ten come to five minutes, and the app waits ten (web/src/api/client.ts
- *  REVIEW_MAX_MS). */
-export const TRIES_MAX = 10
+/** The turns a question is given: the waits between thirty come to twenty-five minutes, inside the half hour the app waits
+ *  (web/src/api/client.ts REVIEW_MAX_MS), so a model away for that long loses nobody's question («ما يرفض أي سؤال، ما
+ *  يتراجع», Talal, 22 October). After BEHIND_AFTER of them it stands behind the others', and takes no turn of theirs. */
+export const TRIES_MAX = 30
 /** The failed turns after which a question lets the others' go before it. */
 export const BEHIND_AFTER = 3
 /** What a question ends as after them: the app's own words for the code («حدث خطأ من جهتنا. حاول مرة أخرى.»). */
