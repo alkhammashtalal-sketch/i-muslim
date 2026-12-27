@@ -197,7 +197,11 @@ export function applyExtraReminders(next: ExtraReminders, lang: string): Promise
 export function applyMyEvents(next: MyEvents, lang: string): Promise<ApplyResult> {
   return queue.tap(async () => {
     const p = prefsOf(loadPushPrefs(), loadAdhkarReminders())
-    return tapLocal({ ...p, calendar: { events: next, intended: p.calendar?.intended ?? loadSuhoorPrefs().days } }, await ctxOf(savedPlace(), lang), (x) => saveMyEvents(x.calendar?.events ?? next), lang)
+    const r = await tapLocal({ ...p, calendar: { events: next, intended: p.calendar?.intended ?? loadSuhoorPrefs().days } }, await ctxOf(savedPlace(), lang), (x) => saveMyEvents(x.calendar?.events ?? next), lang)
+    // the occasion is the person's own: with the notifications refused or no place chosen its reminder does not come, and
+    // the occasion is kept (or gone) all the same (review, 27 December: it was lost at the next opening)
+    if (r !== 'ok') saveMyEvents(next)
+    return r
   })
 }
 
