@@ -104,7 +104,8 @@ const PLACE = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'ال
 /** The app closed, its kept choices as a user who has been through the welcome would have (Preferences' own file). */
 function seed(settings = {}) {
   sh(`am force-stop ${ID}`)
-  const keys = { 'muslim.welcome.v1': '1', 'muslim.place.v1': JSON.stringify(PLACE), 'imuslim.settings.v1': JSON.stringify(SETTINGS(settings)), 'storage.moved.v1': '{"at":"2026-12-24","n":0}' }
+  // past the welcome, and past what the first opening tells is newly on, which covers the home (v2/journey; 1.4.0)
+  const keys = { 'muslim.welcome.v1': '1', 'muslim.journey.v1': JSON.stringify({ v: 1, asked: {}, dismissed: {}, done: { at: '2026-12-01T00:00:00.000Z', how: 'later', kind: 'upgrade' } }), 'muslim.place.v1': JSON.stringify(PLACE), 'imuslim.settings.v1': JSON.stringify(SETTINGS(settings)), 'storage.moved.v1': '{"at":"2026-12-24","n":0}' }
   const x = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;')
   const f = path.join(OUT, 'CapacitorStorage.xml')
   fs.writeFileSync(f, `<?xml version='1.0' encoding='utf-8' standalone='yes' ?>\n<map>\n${Object.entries(keys).map(([k, v]) => `<string name="${x(k)}">${x(v)}</string>`).join('\n')}\n</map>\n`)
