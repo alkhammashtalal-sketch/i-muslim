@@ -39,9 +39,9 @@ on:
         type: string
         default: ''
       runner:
-        description: 'the machine: the Intel one is there when no other is free'
+        description: 'the machine: the Intel one is there when no other is free; ubuntu-latest for the website’s Chrome tests alone (only=site)'
         type: choice
-        options: [macos-15, macos-15-intel]
+        options: [macos-15, macos-15-intel, ubuntu-latest]
         default: macos-15
       parts:
         description: 'the parts it is shared between, as a list: [1] or [1,2,3,4,5]'
@@ -85,7 +85,7 @@ jobs:
         with: { ref: '${{ inputs.ref }}' }
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
         with: { node-version: '24' }
-      - run: cd web && npm ci && npx playwright install webkit
+      - run: cd web && npm ci && npx playwright install ${{ inputs.runner == 'ubuntu-latest' && '--with-deps' || '' }} webkit
       - run: cd web && SHOTS="$GITHUB_WORKSPACE/shots" BASE_URL=http://localhost:8852 PLAYWRIGHT_JSON_OUTPUT_NAME="$GITHUB_WORKSPACE/pw-mac-1.json" npx playwright test -c playwright.site.config.ts --reporter=list,json ${GREP:+--grep "$GREP"}
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         if: always()
