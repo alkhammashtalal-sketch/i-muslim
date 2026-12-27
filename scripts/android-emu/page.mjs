@@ -102,10 +102,12 @@ async function press(what, thing, ms = 45_000) {
 const SETTINGS = (extra) => ({ lang: 'ar', content: 'ar', fontSize: 'md', simple: false, ...extra })
 const PLACE = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }
 /** The app closed, its kept choices as a user who has been through the welcome would have (Preferences' own file). */
-function seed(settings = {}) {
+function seed(settings = {}, { told = true } = {}) {
   sh(`am force-stop ${ID}`)
   // past the welcome, and past what the first opening tells is newly on, which covers the home (v2/journey; 1.4.0)
   const keys = { 'muslim.welcome.v1': '1', 'muslim.journey.v1': JSON.stringify({ v: 1, asked: {}, dismissed: {}, done: { at: '2026-12-01T00:00:00.000Z', how: 'later', kind: 'upgrade' } }), 'muslim.place.v1': JSON.stringify(PLACE), 'imuslim.settings.v1': JSON.stringify(SETTINGS(settings)), 'storage.moved.v1': '{"at":"2026-12-24","n":0}' }
+  // `told` false: a phone of 1.3.5 on the day it is updated, which has never seen that page
+  if (!told) delete keys['muslim.journey.v1']
   const x = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;')
   const f = path.join(OUT, 'CapacitorStorage.xml')
   fs.writeFileSync(f, `<?xml version='1.0' encoding='utf-8' standalone='yes' ?>\n<map>\n${Object.entries(keys).map(([k, v]) => `<string name="${x(k)}">${x(v)}</string>`).join('\n')}\n</map>\n`)
@@ -179,6 +181,90 @@ async function scene(title, f) {
   }
 }
 
+/** What the phone itself asks, answered as a person who allows it: its own dialog's button by its name, and on a page of its settings
+ *  the switch, then the back button to the app. One answer a call; what it did, or nothing where the app is in front. */
+function allow() {
+  const top = quiet(() => sh('dumpsys activity activities')).match(/(?:topResumedActivity|mResumedActivity)[^\n]*? ([\w.]+)\/([\w.$]+)/)
+  if (!top || top[1] === ID) return ''
+  quiet(() => sh('uiautomator dump /sdcard/u.xml'))
+  const xml = quiet(() => sh('cat /sdcard/u.xml'))
+  const at = (re) => {
+    const m = [...xml.matchAll(/<node [^>]*>/g)].map((x) => x[0]).find((x) => re.test(x))
+    const b = m?.match(/bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"/)
+    return b && `${(+b[1] + +b[3]) >> 1} ${(+b[2] + +b[4]) >> 1}`
+  }
+  const yes = at(/resource-id="[^"]*permission_allow(_foreground_only|_one_time)?_button"/)
+  if (yes) return (sh(`input tap ${yes}`), `allowed in ${top[1]}`)
+  const off = at(/checkable="true" checked="false"/)
+  if (off && /settings/.test(top[1])) return (sh(`input tap ${off}`), execFileSync('sleep', ['2']), sh('input keyevent 4'), `turned on in ${top[2]}`)
+  return (sh('input keyevent 4'), `back from ${top[1]}/${top[2]}`)
+}
+/** «جديد: يعمل من أول فتح» (v2/journey, 1.4.0), the page every updated phone sees once after «ابدأ»: what it holds here, the back
+ *  button over it, «لاحقًا» and «موافق» to their ends, and that it does not come again. */
+async function journey() {
+  const J = `document.querySelector('[data-testid=journey]')`
+  const read = async () => JSON.parse(await js(`JSON.stringify((() => { const e = ${J}; if (!e) return { up: false }; const rows = (id) => [...e.querySelectorAll('[data-testid=' + id + '] li')].map((x) => x.innerText.split('\\n')[0]); return { up: true, kind: e.dataset.kind, light: e.dataset.light, on: rows('journey-on'), perms: rows('journey-perms'), wide: e.scrollWidth - e.clientWidth, long: e.scrollHeight - e.clientHeight } })())`))
+  const kept = async (k) => JSON.parse(await js(`localStorage.getItem(${JSON.stringify(k)})`) ?? 'null')
+  const is = (ok, name, more = '') => (ok || bad++, say(`${ok ? 'PASS' : 'FAIL'} ${name}${more && `: ${more}`}`))
+  const alarms = () => Number(quiet(() => sh(`dumpsys alarm | grep -c '${ID}'`), '0')) || 0
+  const come = async (name, kind) => {
+    await until('the page after «ابدأ»', J, 60_000)
+    await sleep(2500)
+    const p = await read()
+    is(p.kind === kind && p.on.length === 4 && p.wide <= 0, `${name}: the page is up, as ${kind}`, JSON.stringify(p))
+    shot(`${name}-top`)
+    await js(`${J}.scrollTop = 1e6`)
+    await sleep(1200)
+    shot(`${name}-foot`)
+    const foot = JSON.parse(await js(`JSON.stringify([...${J}.querySelectorAll('[data-testid=journey-start], [data-testid=journey-later]')].map((e) => { const r = e.getBoundingClientRect(); const t = document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2); return { h: Math.round(r.height), end: Math.round(innerHeight - r.bottom), under: !!t && e.contains(t) } }))`))
+    is(foot.length === 2 && foot.every((b) => b.h >= 44 && b.end >= 0 && b.under), `${name}: both buttons whole and under the finger at its foot`, JSON.stringify(foot))
+  }
+  await scene('an update, «لاحقًا»', async () => {
+    seed({}, { told: false })
+    await start()
+    await come('update', 'upgrade')
+    await step('the back button over it: to the background, kept alive', { front: false })
+    await start(undefined, { welcome: true })
+    is((await read()).up, 'back in the app, the page is still up')
+    await press('«لاحقًا»', `document.querySelector('[data-testid=journey-later]')`)
+    await until('the page closed', `!${J}`, 60_000)
+    await sleep(3000)
+    shot('update-after')
+    const done = (await kept('muslim.journey.v1'))?.done
+    is(done?.how === 'later' && done?.kind === 'upgrade', 'told once, kept', JSON.stringify(done))
+    say(`   the phone holds ${alarms()} lines of alarms for the app after it`)
+    await step('the home page then: out', { front: false })
+    sh(`am force-stop ${ID}`)
+    await start()
+    await sleep(4000)
+    is(!(await read()).up, 'opened again: it does not come again')
+  })
+  await scene('a new install, «موافق»', async () => {
+    sh(`pm clear ${ID}`)
+    // nothing allowed yet, as on a phone it was just put on (the round installs it with all of it allowed)
+    for (const k of ['POST_NOTIFICATIONS', 'ACCESS_FINE_LOCATION', 'ACCESS_COARSE_LOCATION']) quiet(() => sh(`pm revoke ${ID} android.permission.${k}`))
+    adb('emu', 'geo', 'fix', String(PLACE.lng), String(PLACE.lat))
+    await start(undefined, { welcome: true })
+    shot('fresh-welcome')
+    await enter()
+    await come('fresh', 'fresh')
+    await press('«موافق، ابدأ»', `document.querySelector('[data-testid=journey-start]')`)
+    const did = []
+    for (const end = Date.now() + 240_000; Date.now() < end; await sleep(2500)) {
+      const a = allow()
+      if (a) {
+        did.push(a)
+        quiet(() => shot(`fresh-asked-${did.length}`))
+      } else if (!(await read().catch(() => ({ up: true }))).up) break
+    }
+    say(`   what the phone asked: ${did.join('; ') || 'nothing'}`)
+    is(!(await read()).up && front(), 'every request answered, the page closes by itself on the app')
+    await sleep(4000)
+    shot('fresh-after')
+    is((await kept('muslim.journey.v1'))?.done?.how === 'start', 'told once, kept', JSON.stringify(await kept('muslim.journey.v1')))
+    say(`   the place: ${JSON.stringify(await kept('muslim.place.v1'))}; the bells: ${JSON.stringify((await kept('muslim.push.v1'))?.bells ?? null)}; the phone holds ${alarms()} lines of alarms for the app`)
+  })
+}
 async function backButton() {
   const premium = process.env.RELEASE_FLAGS === 'premium'
   seed()
@@ -700,6 +786,11 @@ if (what === 'typing') {
 }
 if (what === 'bars') {
   await bars()
+  process.exit(bad ? 1 : 0)
+}
+if (what === 'journey') {
+  await journey()
+  say(bad ? `${bad} not as wanted` : 'all as wanted')
   process.exit(bad ? 1 : 0)
 }
 if (what === 'walk') {

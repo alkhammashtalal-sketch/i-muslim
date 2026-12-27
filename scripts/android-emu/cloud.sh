@@ -14,6 +14,8 @@
 #   walk    every page of the app in LANGS (Arabic and English): it opens, has its words, throws nothing and is no wider than
 #           the phone; its pictures; and where each piece of it stands. On 29 (Android 10, the oldest it serves, whose web
 #           view is Chrome 74) and on a later one, then: node walk-cmp.mjs <walk-ar.json of 29> <walk-ar.json of 34>
+#   journey «جديد: يعمل من أول فتح», the page every updated phone sees once: its buttons, the back button over it, both answers to
+#           their ends with the phone's own requests, and that it does not come again (page.mjs)
 #   bars    the page's place between the phone's bars, on a web view older than 140: it never moves, whatever changes them
 #   typing  what is drawn while a person types, in pictures: a plain page, the home, and the home without one kind of style at a time
 #   cure    the band of the home drawn twice over the keyboard (web views 124 to 134): as it is, and with two ways of drawing it anew
@@ -343,6 +345,13 @@ back() {
   timeout 3000 node "$HERE/page.mjs" back || { [ $? = 124 ] && log "FAIL the back round: not done in 50 minutes, stopped after the line above"; BAD=1; }
 }
 
+journey() {
+  ready
+  log "the web view: $(sh_ dumpsys webviewupdate | grep 'Current WebView' | tail -1 | tr -d '\r')"
+  timeout 1800 node "$HERE/page.mjs" journey || { [ $? = 124 ] && log "FAIL the page of the first opening: not done in 30 minutes"; BAD=1; }
+  crashes
+}
+
 bars() {
   ready
   log "the web view: $(sh_ dumpsys webviewupdate | grep -m1 'Current WebView' | tr -d '\r')"
@@ -369,7 +378,7 @@ walk() {
   crashes
 }
 
-case "${1:-}" in build | back | bars | typing | field | cure | exact | audio | listen | restart | tap | walk) ;; *) echo "cloud.sh build | back | bars | typing | field | exact | audio | listen | restart | tap | walk" >&2; exit 2 ;; esac
+case "${1:-}" in build | back | journey | bars | typing | field | cure | exact | audio | listen | restart | tap | walk) ;; *) echo "cloud.sh build | back | journey | bars | typing | field | exact | audio | listen | restart | tap | walk" >&2; exit 2 ;; esac
 if [ "$1" != build ] && [ -z "${GPU:-}" ]; then # the round as a process of its own, once for each drawing mode until its phone lasts
   : "${API:?}" "${APK:?}"; date > "$RES"; r=99
   for g in $GPUS; do
