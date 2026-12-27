@@ -19,7 +19,7 @@ test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', storageState: NOT
 test.beforeEach(() => test.skip(test.info().project.name !== 'mobile', 'the phone alone'))
 const KNOWN = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, 'rules-screens-1225-known.json'), 'utf8')) as Known[]
 
-// Thursday 19 November 2026, 10:00 in Riyadh: Friday tomorrow, the White Days on Monday, 13 Jumada al-Ula 1448
+// Thursday 19 November 2026, 10:00 in Riyadh: Friday tomorrow, the White Days from Monday, the 13th of Jumada al-Akhirah 1448
 const DAY = new Date('2026-11-19T10:00:00+03:00')
 /** The app at that minute, nothing of it asked outside. */
 async function at(page: Page, time = DAY) {
