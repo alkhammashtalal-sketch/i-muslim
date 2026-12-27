@@ -40,6 +40,8 @@ class Page {
   over: { name: string; keys: string[]; back?: string; arrow?: () => void }[] = []
   /** «يتوفر إصدار جديد» over all of it: its «لاحقًا», or none where the update must be taken. */
   update: { later?: () => void } | null = null
+  /** the question of the occasion's icon, of the same class, drawn before the update's page */
+  icon: { later?: () => void } | null = null
   get url() {
     return this.stack[this.i]
   }
@@ -108,6 +110,8 @@ beforeEach(() => {
   })
   vi.stubGlobal('confirm', confirmSpy)
   vi.stubGlobal('alert', confirmSpy)
+  // in the order App.tsx draws them
+  const upPages = () => [page.icon, page.update].filter((x) => x !== null).map((x) => ({ querySelector: (q: string) => (q === '.up-later' && x.later ? { click: x.later } : null) }))
   vi.stubGlobal('document', {
     querySelectorAll: (sel: string) =>
       sel === 'dialog[open]'
@@ -122,10 +126,12 @@ beforeEach(() => {
                 return true
               },
             }))
-          : [],
+          : sel === '.up-page'
+            ? upPages()
+            : [],
     querySelector: (sel: string) => {
       if (sel === '.wl') return page.welcome ? {} : null
-      if (sel === '.up-page') return page.update && { querySelector: (q: string) => (q === '.up-later' && page.update?.later ? { click: page.update.later } : null) }
+      if (sel === '.up-page') return upPages()[0] ?? null
       // the shell's mark, in both designs of «اسأل»: the premium header has no «new-chat» button of App.tsx's
       if (sel === '.shell[data-answer]') return page.answer ? {} : null
       return null
@@ -240,6 +246,18 @@ describe('Android back button (Testers Community report, 10 Dec)', () => {
     page.back()
     page.back()
     expect([cap.minimized, page.url, page.answer, page.over.length, page.over[0].keys.length]).toEqual([2, '/ask', true, 1, 0])
+  })
+
+  it('an update that must be taken over the question of the occasion’s icon: the question under it is not answered', () => {
+    let no = 0
+    page.icon = { later: () => ((no += 1), (page.icon = null)) }
+    page.update = {}
+    page.back()
+    expect([no, cap.minimized]).toEqual([0, 1])
+    // and alone on the home, the question is
+    page.update = null
+    page.back()
+    expect([no, page.icon, cap.minimized]).toEqual([1, null, 1])
   })
 
   it('a sheet opened over the builder closes before it', () => {

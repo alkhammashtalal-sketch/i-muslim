@@ -33,7 +33,8 @@ export function installAndroidBack(): () => void {
       if (!ev.defaultPrevented) sheet.close()
       return
     }
-    const update = document.querySelector<HTMLElement>('.up-page')
+    // the last drawn is the one seen: an update's page may stand over the question of the occasion's icon (App.tsx)
+    const update = [...document.querySelectorAll<HTMLElement>('.up-page')].pop()
     if (update) {
       const later = update.querySelector<HTMLElement>('.up-later')
       return later ? later.click() : void App.minimizeApp()
