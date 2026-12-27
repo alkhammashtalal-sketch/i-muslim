@@ -1,0 +1,65 @@
+/* The hadith's own page alone (HadithPage.tsx): its source line, and a field's translation. They come with the page and not with the first
+ * screen, whose sheet holds hadith.css for the grade that the answers and the home show. */
+
+.hd-source {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  width: 100%;
+  min-height: 44px;
+  margin: 2px 0 0;
+  padding: 0;
+  border: 0;
+  border-top: 1px solid var(--hairline);
+  background: transparent;
+  font: inherit;
+  text-align: start;
+  color: var(--muted);
+  cursor: pointer;
+}
+.hd-source.is-static {
+  cursor: default;
+}
+/* …8 points under the button of the cards (CLAUDE.md §8, 16 December), where they stood 4 apart */
+.hd-part > .cd-make-row + .hd-source {
+  margin-top: 8px;
+}
+.hd-source-icon {
+  flex: none;
+  color: var(--gold-dark);
+  display: grid;
+  place-items: center;
+}
+.hd-source-text {
+  flex: 1;
+  min-width: 0;
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+.hd-source-name {
+  font-weight: 600;
+  color: var(--text);
+}
+.hd-source-chev {
+  flex: none;
+  color: var(--faint);
+  display: grid;
+  place-items: center;
+}
+/* it opens: its arrow the way the reading goes (the drawing is the way back's, which pointed at the words themselves) */
+[dir='rtl'] .hd-source-chev > svg {
+  transform: scaleX(-1);
+}
+[dir='ltr'] .hd-source-chev > svg {
+  transform: none;
+}
+
+/* a field's translation under its Arabic, on its side */
+.hd-row-tr {
+  display: block;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
+[dir='rtl'] > .hd-row-tr {
+  text-align: right;
+}

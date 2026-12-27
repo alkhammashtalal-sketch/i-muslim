@@ -1,6 +1,6 @@
 // The languages' page, a locked first screen: the chosen language's check stands at the end of its row, as in the approved pictures, and
-// not under the name (in English at 390 and 375 the wide badge «Some hadiths in Arabic» left it no place). The chosen row alone is one line
-// (v2/lang/lang.css; the coordinator, 27 December 2026 13:25, first-screen-lock.json «language-tick-1227»), on two conditions held here:
+// not under the name (in English at 390 and 375 the wide badge «Some hadiths in Arabic» left it no place). The name of the chosen row alone asks for
+// less room (v2/lang/lang.css; the coordinator, 27 December 2026 13:25, first-screen-lock.json «language-tick-1227»), on two conditions held here:
 // the Arabic page of the lock stands as it did, and no language's name is cut or broken. (A narrower least width for every name, tried
 // first, moved the badges of the Arabic page at 375 by 34 points.)
 //   npx playwright test e2e/lang-tick-1227.spec.ts --project mobile
@@ -81,7 +81,7 @@ for (const [w, h] of [[440, 956], [375, 667]])
     const now = await rows(page)
     await page.evaluate(() => {
       const s = new CSSStyleSheet()
-      s.replaceSync('.lp-row { flex-wrap: wrap !important; } .lp-row .lp-text { flex: 1 1 9em !important; min-width: min(9em, 100%) !important; }')
+      s.replaceSync('.lp-row .lp-text { flex: 1 1 9em !important; min-width: min(9em, 100%) !important; }')
       document.adoptedStyleSheets = [...document.adoptedStyleSheets, s]
     })
     await page.waitForTimeout(400)
