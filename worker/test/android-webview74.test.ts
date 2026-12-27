@@ -569,11 +569,35 @@ describe('webview74-polyfills.js: the gap of a flex box (Chrome 84)', () => {
     expect(kids.map((k) => k.set)).toEqual([{}, { 'margin-right': '8px', 'margin-left': '8px' }, { 'margin-top': '8px' }])
     expect(c.offsetTop).toBe(48)
   })
+  // the steps of the Hajj lesson on Android 10: a dot of 6 px, back in the line above with the row gap of 4 px over it, stood lower than its
+  // line's own middle and was taken for a dot of the next one; it lay against the dot before it
+  it('and so does one lower than the line it went back to by no more than the row gap it was given', () => {
+    const [a, b, c] = [new Box({}, ''), new Box({}, ''), new Box({}, '')]
+    const kids = [a, b, c]
+    for (const k of kids) k.offsetHeight = 6
+    Object.defineProperty(c, 'offsetTop', { get: () => (c.set['margin-right'] || b.set['margin-left'] ? 6 : 0) + parseFloat(c.set['margin-top'] ?? '0') })
+    run(new Box({ display: 'flex', flexWrap: 'wrap', columnGap: '4px', rowGap: '4px' }, '.row', kids))
+    expect(kids.map((k) => k.set)).toEqual([{}, { 'margin-right': '4px', 'margin-left': '4px' }, { 'margin-top': '4px' }])
+    expect(c.offsetTop).toBe(10)
+  })
+  // the ready designs in the settings on Android 10: each picture as narrow as its own name («Default» half the others)
+  it('a button that draws a picture as wide as itself is not a centred column: before Chrome 83 that makes its children as narrow as its words', () => {
+    const css = (f: string) => read(`src/${f}`).replace(/\/\*[\s\S]*?\*\//g, '')
+    for (const [file, button, pic] of [
+      ['v2/home/sky/look-settings.css', '.v2-look', '.v2-look-pic'],
+      ['v2/home/builder/builder.css', '.bd-opt.is-big', '.bd-opt.is-big .bd-opt-pic'],
+      ['v2/polish/settings/settings-premium.css', '.sp-ornate .sp-look-th', '.sp-ornate .sp-look-pic'],
+    ]) {
+      const of = (sel: string) => css(file).match(new RegExp(`(?:^|\\})\\s*${sel.replace(/\./g, '\\.')} \\{([^}]*)\\}`))?.[1] ?? ''
+      expect(of(pic), pic).toMatch(/width: 100%/)
+      expect(of(button), button).toMatch(/align-items: stretch/)
+    }
+  })
   // 27 December 2026, the independent review: the fill-ins wrote their rules in a <style> of their own, which the app's policy refuses, and so did
   // the 1439 print's palettes (web/e2e/csp-styles-1227.spec.ts). sky-test.ts is a tool of the tests alone
-  it('no script of the app writes a <style>: its content policy refuses it', () => {
+  it('no script of the app writes a <style>, nor a style attribute into markup: its content policy refuses both', () => {
     expect(read('public/_headers')).toMatch(/style-src 'self';/)
-    const made = (fs.readdirSync(path.join(WEB, 'src'), { recursive: true }) as string[]).filter((f) => /\.(?:tsx?|js)$/.test(f) && /createElement\((['"`])style\1\)|<style[ >]/.test(read(`src/${f}`).replace(/\/\*[\s\S]*?\*\/|^\s*\/\/.*$/gm, '')))
+    const made = (fs.readdirSync(path.join(WEB, 'src'), { recursive: true }) as string[]).filter((f) => /\.(?:tsx?|js)$/.test(f) && /createElement\((['"`])style\1\)|<style[ >]|setAttribute(?:NS)?\([^)]*(['"`])style\2|\sstyle=\\?["']/.test(read(`src/${f}`).replace(/\/\*[\s\S]*?\*\/|^\s*\/\/.*$/gm, '')))
     expect(made).toEqual(['sky-test.ts'])
   })
   it('no ring round what a finger touched, and the ring again once a key moves the focus', () => {

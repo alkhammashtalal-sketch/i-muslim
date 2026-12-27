@@ -8,7 +8,7 @@
   flex-wrap: wrap;
   justify-content: flex-start;
   align-items: center;
-  gap: 4px 8px;
+  gap: 8px;
   margin: 4px 0 0;
 }
 :is(#lsn-prayer, #lsn-wudu, #lsn-hajj) .hear-btn {

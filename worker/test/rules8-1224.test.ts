@@ -3,7 +3,7 @@ import { createRequire } from 'node:module'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { latinParts } from '../../web/src/v2/sources/latin-runs'
-import { BAND_INK, BAR_INK, DAILY_INK, HEAD_INK, LIB_INK, OCC_INK, QURAN_INK, SOURCES_INK } from '../../web/src/v2/ink-frames-rules8'
+import { BAND_INK, BAR_INK, DAILY_INK, HEAD_INK, LANG_INK, LIB_INK, OCC_INK, PAGE_INK, QURAN_INK, SOURCES_INK } from '../../web/src/v2/ink-frames-rules8'
 import { css74 } from '../../web/android-css74'
 import data from '../../data/sources.json'
 import library from '../../data/library.json'
@@ -71,11 +71,76 @@ describe('the audits’ frames centred by their ink, each watched where it is dr
     expect(BAND_INK).toEqual({ '.mh-band-h': 'y' })
     expect(BAR_INK).toEqual({ '.v2-lang-pill': 'both' })
     expect(LIB_INK).toEqual({ '.lib-actions .sr-btn': 'both' })
+    expect(LANG_INK).toEqual({ '.lp-text': 'y', '.lp-badge': 'y' })
     expect(SOURCES_INK).toEqual({ '.sr-row': 'y' })
     expect(DAILY_INK).toEqual({ '.dt-btn': 'both', '.dt-now-tag': 'both', '.dt-source': 'y' })
     expect(QURAN_INK).toEqual({ '.rd-shortcut': 'y' })
+    // on every page, one watch on the shell; an element that a page's own list names too has one axis in the two, or it stood in one place or
+    // another by whichever ran last («أضف هدفًا», 1.5 px beside itself)
+    const ornate = ":root:not([data-style='ink']) "
+    expect(Object.fromEntries(Object.entries(PAGE_INK).filter(([sel]) => !sel.startsWith(ornate)))).toEqual({ '.grade-badge': 'y', '.tool-badge': 'y', '.badge': 'y', '.v2-pill': 'y', '.tool-btn': 'both', '.segmented button': 'both' })
+    const own = Object.fromEntries(Object.entries(PAGE_INK).filter(([sel]) => sel.startsWith(ornate)).map(([sel, axes]) => [sel.slice(ornate.length), axes]))
+    expect(own).toEqual({
+      '.rdd-mushaf': 'y', '.ms-row': 'y', '.btn-quiet': 'both', '.rd-primary': 'both', '.rd-secondary': 'both', '.rd-source': 'y', '.rd-chip': 'both', '.rd-tabs > button': 'both',
+      '.v2-chip': 'both', '.dt-chip': 'both', '.tool-chip': 'both', '.tool-badge-tr': 'y', '.dt-linkrow > span:not(.wd-seal)': 'y', '.rmh-seg button': 'both', '.nm-list a': 'y', '.lsn-frame .stepper .btn': 'both',
+    })
+    // the other lists of the app, as they are written: a selector that ends in one of these classes says the same axes
+    const lists = (fs.readdirSync(path.resolve(__dirname, '../../web/src'), { recursive: true }) as string[]).filter((f) => /\.tsx?$/.test(f) && !f.endsWith('ink-frames-rules8.ts')).map((f) => read(`web/src/${f}`)).filter((t) => /InkAxes|useInk|watchInk|watchNudge|INK\b|FRAMES\b/.test(t))
+    expect(lists.length).toBeGreaterThan(20)
+    // (written each on its line, or several on one; in one kind of quotes or the other)
+    const said = lists.flatMap((t) => [...t.matchAll(/(?:'([^'\n]+)'|"([^"\n]+)"): '(both|y)'/g)].map((m) => [m[1] ?? m[2], m[3]] as const))
+    for (const sel of ['.suhoor-min .dt-chip', '.tool-chip']) expect(said.map(([x]) => x)).toContain(sel)
+    const last = (sel: string) => (/\./.test(sel.split(' ').at(-1)!) ? sel.split(' ').at(-1)! : sel)
+    for (const [sel, axes] of Object.entries(PAGE_INK).map(([a, b]) => [a.replace(ornate, ''), b] as const)) for (const [other, theirs] of said) if (last(other) === last(sel)) expect(theirs, `${other} beside ${sel}`).toBe(axes)
   })
 
+  it('a grade drawn as a plain word stays on the line of the words beside it, and the store holds the longest page', () => {
+    const nudge = read('web/src/v2/ink-nudge.ts')
+    const framed = nudge.match(/const FRAMED = new Set\(\[([^\]]*'ink'\]\) [^\]]*)\]\)/)![1]
+    for (const sel of ["'.grade-badge'", "'.tool-badge'", "'.badge'", "'.v2-pill'", "'.lp-badge'", '":root:not([data-style=\'ink\']) .tool-badge-tr"']) expect(framed).toContain(sel)
+    // each is a selector of the shell's own list or of the languages': another list's word is moved as it says
+    for (const m of framed.matchAll(/'(\.[\w-]+)'(?=,)|"([^"]+)"/g)) expect([...Object.keys(PAGE_INK), ...Object.keys(LANG_INK)]).toContain(m[1] ?? m[2])
+    expect(nudge).toContain('framed && !drawsFrame(el) ? null : planOf(')
+    expect(Number(read('web/src/v2/ink-centre.ts').match(/const DRAWN_MAX = (\d+)/)![1])).toBeGreaterThanOrEqual(2000)
+  })
+
+  it('a class written where no frame is asks for no pass: the bar that hides as the page is scrolled, the ayah a recitation comes to', async () => {
+    const { nearFrame } = await import('../../web/src/v2/ink-nudge')
+    const at = (o: { stands?: string[]; holds?: string[] }) => ({ closest: (s: string) => (o.stands?.some((x) => s.split(', ').includes(x)) ? {} : null), querySelector: (s: string) => (o.holds?.some((x) => s.split(', ').includes(x)) ? {} : null) }) as unknown as Element
+    const sels = '.nm-list a, .v2-pill'
+    expect(nearFrame(at({}), sels)).toBe(false)
+    expect(nearFrame(at({ stands: ['.v2-pill'] }), sels)).toBe(true)
+    expect(nearFrame(at({ holds: ['.nm-list a'] }), sels)).toBe(true)
+    // a selector the engine cannot read: a pass, as before
+    expect(nearFrame({ closest: () => { throw new SyntaxError('not a valid selector') } } as unknown as Element, sels)).toBe(true)
+    const nudge = read('web/src/v2/ink-nudge.ts')
+    expect(nudge).toMatch(/new MutationObserver\(\(list\) => \{\n\s+if \(list\.some\(\(m\) => m\.type !== 'attributes' \|\| m\.attributeName !== 'class' \|\| nearFrame\(m\.target as Element, sels\)\)\) soon\(\)/)
+  })
+
+  it('a field’s line is measured once for a face, and once more when a face comes late (a line of the stand-in’s is another height)', async () => {
+    const { lineOf } = await import('../../web/src/v2/ink-nudge')
+    const kept = { document: globalThis.document, window: globalThis.window }
+    let over = 3
+    let boxes = 0
+    const heard: (() => void)[] = []
+    const g = globalThis as Record<string, unknown>
+    g.window = { devicePixelRatio: 2 }
+    g.document = {
+      body: { appendChild: () => void boxes++ },
+      createElement: () => ({ style: {}, getBoundingClientRect: () => ({ top: 10, height: 25 }), remove: () => undefined }),
+      createRange: () => ({ selectNodeContents: () => undefined, getBoundingClientRect: () => ({ top: 10 + over }) }),
+      fonts: { addEventListener: (e: string, f: () => void) => void (e === 'loadingdone' && heard.push(f)) },
+    }
+    try {
+      expect([lineOf('16px Plex', '25px')?.over, lineOf('16px Plex', '25px')?.over, boxes]).toEqual([3, 3, 1])
+      over = 0
+      expect([lineOf('16px Plex', '25px')?.over, heard.length]).toEqual([3, 1])
+      heard[0]()
+      expect([lineOf('16px Plex', '25px')?.over, lineOf('16px Plex', '25px')?.over, boxes, heard.length]).toEqual([0, 0, 2, 1])
+    } finally {
+      Object.assign(g, kept)
+    }
+  })
   it('a section’s title is centred in its cartouche as it is drawn: its box is as far under the band’s as the picture is', () => {
     const band = read('web/src/v2/home/mihrab/TitleBand.tsx')
     const [, up, more] = band.match(/viewBox=\{`0 -(\d+) \$\{W\} \$\{hh \+ (\d+)\}`\}/)!
@@ -99,7 +164,11 @@ describe('the audits’ frames centred by their ink, each watched where it is dr
     const app = read('web/src/App.tsx')
     expect(app).toContain('const barInk = useInk(true, BAR_INK)')
     expect(app).toContain('className="v2-lang-pill" ref={barInk}')
+    expect(app).toContain('const pageInk = useInk(false, PAGE_INK)')
+    expect(app).toContain('<div ref={pageInk} className={`shell')
     expect(read('web/src/library/Library.tsx')).toContain('const ink = useInk(false, LIB_INK)')
+    expect(read('web/src/v2/lang/LangPicker.tsx')).toContain('const ink = useInk(true, LANG_INK)')
+    expect(read('web/src/v2/lang/LangPicker.tsx')).toContain('<div ref={ink} role="search"')
     expect(read('web/src/v2/sources/Sources.tsx')).toContain('const ink = useInk(true, SOURCES_INK)')
     // the day's screens all through their frame (Screen.tsx), so the qibla's file stays as it was (qibla-premium-140)
     const screen = read('web/src/v2/daily/Screen.tsx')

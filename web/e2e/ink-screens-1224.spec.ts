@@ -435,10 +435,11 @@ async function contrasts(page: Page, within?: string) {
     return out
   }, [ground, within] as const)
 }
-test('2. the contrast of every text with what is painted under it, by day and by night: 4.5 and over', async ({ page }) => {
-  const bad: string[] = []
-  let n = 0
-  for (const at of ['day', 'night'] as const)
+// (the day and the night each a test of its own: together they went past the quarter of an hour on GitHub's machine, 27 December 2026)
+for (const at of ['day', 'night'] as const)
+  test(`2. the contrast of every text with what is painted under it, by ${at}: 4.5 and over`, async ({ page }) => {
+    const bad: string[] = []
+    let n = 0
     for (const lang of ['ar', 'en'])
       for (const x of shown) {
         await open(page, x, { style: 'ink', at, lang })
@@ -459,9 +460,9 @@ test('2. the contrast of every text with what is painted under it, by day and by
           await page.waitForTimeout(120)
         }
       }
-  expect(n, 'texts measured').toBeGreaterThan(ONLY.length ? 40 : 1200)
-  expect([...new Set(bad)]).toEqual([])
-})
+    expect(n, 'texts measured').toBeGreaterThan(ONLY.length ? 20 : 600)
+    expect([...new Set(bad)]).toEqual([])
+  })
 
 /** What is wrong with a narrow page: wider than the screen, a word past its edge outside a row that moves sideways, a word
  *  cut by its box, a word over another, a word under the clock. */

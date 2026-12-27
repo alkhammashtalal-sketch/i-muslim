@@ -412,7 +412,7 @@ dialog.sp-dialog.sp-ornate::backdrop {
   min-width: 0;
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: stretch; /* the picture is the button's width before Chrome 83 too: look-settings.css .v2-look */
   gap: 2px;
   padding: 0;
   border: 0;
