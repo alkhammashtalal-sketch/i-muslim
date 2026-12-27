@@ -11,7 +11,7 @@ import type { Goal } from '../../daily/goals'
 import { dayStr, freeSlot, newReminder, RAMADAN_GOAL_PREFIX, ymdOf, type GoalReminder } from '../../daily/goal-reminders'
 import type { Ymd } from '../../daily/prayer'
 import { KHATMA_MIN_DAYS } from '../wird/model'
-import { portions, PAGES, type Pos } from '../reading/meta'
+import { pageOf, portions, type Pos } from '../reading/meta'
 import type { Ward } from '../reading/store'
 
 export const KHATMA_COUNTS = [1, 2, 3] as const
@@ -74,6 +74,26 @@ export const placeOf = (w: Pick<Ward, 'days' | 'done'>): Pos => {
   return p[Math.min(p.length - 1, Math.max(0, w.done))].from
 }
 
+/** «أكمل من حيث وقفت» with one khatma: what is left of it over the days left, not the whole Mushaf over them. It had cut
+ *  the Mushaf by the days left and opened at the portion holding the place: 61 pages a day from page 243 for a reader at
+ *  302 with ten days to go, done in six (review, 27 December). Now about 32 a day, from less than a day's portion behind the place, done on the last day. */
+export function goOnPlan(ward: Ward, left: number): KhatmaPlan {
+  const days = Math.max(1, left)
+  const place = placeOf(ward)
+  const ideal = (days * 604) / Math.max(1, 605 - pageOf(...place))
+  // of the lengths that end on the last day, the one with a portion beginning nearest behind the place
+  let every = Math.max(KHATMA_MIN_DAYS, Math.min(604, Math.floor(ideal)))
+  let back = Infinity
+  for (let n = every; n <= Math.min(604, Math.ceil(ideal * (1 + 1 / days)) + 1); n++) {
+    const ps = portions(n)
+    let i = 0
+    while (i + 1 < ps.length && cmp(ps[i + 1].from, place) <= 0) i++
+    const behind = pageOf(...place) - pageOf(...ps[i].from)
+    if (ps.length - i <= Math.max(days, KHATMA_MIN_DAYS) && behind < back) [every, back] = [n, behind]
+  }
+  return { count: 1, every, pagesPerDay: Math.ceil(604 / every) }
+}
+
 /** The new «وردي» for the plan: «من أول المصحف» starts at its first portion; «أكمل من حيث وقفت» keeps the place, the
  *  first new portion the one holding the next ayah to read. A khatma already finished starts fresh either way. */
 export function startKhatma(ward: Ward, plan: KhatmaPlan, fresh: boolean): Pick<Ward, 'days' | 'done'> {
@@ -90,7 +110,7 @@ export function todayPortion(w: Pick<Ward, 'days' | 'done'>): { from: Pos; to: P
   const p = portions(w.days)
   if (w.done >= p.length) return null
   const from = p[Math.max(0, w.done)].from
-  return { ...p[Math.max(0, w.done)], page: PAGES.findLastIndex((x) => cmp(x, from) <= 0) + 1 }
+  return { ...p[Math.max(0, w.done)], page: pageOf(...from) }
 }
 
 /** The goal's id, one per Ramadan, so a second «ابدأ الخطة» updates it and never adds another. */

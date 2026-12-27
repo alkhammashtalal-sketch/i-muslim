@@ -39,7 +39,7 @@ export function KhatmaSheet({ span, state, goals, today, place, opts, onDone }: 
   const [remind, setRemind] = useState(hadReminder ? hadReminder.on : true)
   const [busy, setBusy] = useState(false)
   const [msg, setMsg] = useState<string | null>(null)
-  const plan = planShown(was, span, { count, fresh })
+  const plan = planShown(was, span, { count, fresh }, ward)
   const running = wardRunning(ward)
   const at = useMemo(() => hadReminder?.times[0] ?? remindAt(place, span, today, opts), [hadReminder?.times[0], place, span, today, opts]) // eslint-disable-line
   const box = useRef<HTMLDivElement>(null)
