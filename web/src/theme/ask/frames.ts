@@ -6,4 +6,5 @@ export const ASK_FRAMES: Record<string, InkAxes> = {
   '.aq .send': 'both',
   '.aq .cd-make': 'both',
   '.aq .btn': 'both',
+  '.aq .v2-chip': 'both',
 }

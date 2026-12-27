@@ -139,6 +139,11 @@
  },
  {
   "kind": "glue: ",
+  "has": "span.ayw «",
+  "why": "The words of one ayah, each pressed for its meaning: the Quran's own text, whose words and lines stand as the text sets them, and are not spaced for the finger. The word's sheet has a button of its own to the next word and to the one before."
+ },
+ {
+  "kind": "glue: ",
   "has": "button.lbp-sp",
   "why": "The books of a shelf stand spine to spine, as books do; each is pressed on its whole spine."
  },

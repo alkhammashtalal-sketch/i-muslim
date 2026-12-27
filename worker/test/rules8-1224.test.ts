@@ -3,7 +3,7 @@ import { createRequire } from 'node:module'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import { latinParts } from '../../web/src/v2/sources/latin-runs'
-import { BAND_INK, BAR_INK, DAILY_INK, HEAD_INK, LIB_INK, OCC_INK, QURAN_INK, SOURCES_INK } from '../../web/src/v2/ink-frames-rules8'
+import { BAND_INK, BAR_INK, DAILY_INK, HEAD_INK, LIB_INK, OCC_INK, PAGE_INK, QURAN_INK, SOURCES_INK } from '../../web/src/v2/ink-frames-rules8'
 import { css74 } from '../../web/android-css74'
 import data from '../../data/sources.json'
 import library from '../../data/library.json'
@@ -74,6 +74,11 @@ describe('the audits’ frames centred by their ink, each watched where it is dr
     expect(SOURCES_INK).toEqual({ '.sr-row': 'y' })
     expect(DAILY_INK).toEqual({ '.dt-btn': 'both', '.dt-now-tag': 'both', '.dt-source': 'y' })
     expect(QURAN_INK).toEqual({ '.rd-shortcut': 'y' })
+    // on every page of «مزخرف», one watch on the shell; «حبر»'s frames are its own, and an element both watch has one axis in the two lists,
+    // or it stood in one place or another by whichever ran last
+    const page = Object.fromEntries(Object.entries(PAGE_INK).map(([sel, axes]) => [sel.replace(":root:not([data-style='ink']) ", ''), axes]))
+    expect(Object.keys(page).every((sel) => !sel.startsWith(':root'))).toBe(true)
+    expect(page).toEqual({ '.grade-badge': 'y', '.tool-badge': 'y', '.badge': 'y', '.tool-btn': 'both', '.segmented button': 'both', '.rdd-mushaf': 'y', '.ms-row': 'y', '.btn-quiet': 'both', '.rd-primary': 'both', '.rd-secondary': 'both', '.v2-chip': 'both', '.nm-list a': 'y' })
   })
 
   it('a section’s title is centred in its cartouche as it is drawn: its box is as far under the band’s as the picture is', () => {
@@ -99,6 +104,8 @@ describe('the audits’ frames centred by their ink, each watched where it is dr
     const app = read('web/src/App.tsx')
     expect(app).toContain('const barInk = useInk(true, BAR_INK)')
     expect(app).toContain('className="v2-lang-pill" ref={barInk}')
+    expect(app).toContain('const pageInk = useInk(false, PAGE_INK)')
+    expect(app).toContain('<div ref={pageInk} className={`shell')
     expect(read('web/src/library/Library.tsx')).toContain('const ink = useInk(false, LIB_INK)')
     expect(read('web/src/v2/sources/Sources.tsx')).toContain('const ink = useInk(true, SOURCES_INK)')
     // the day's screens all through their frame (Screen.tsx), so the qibla's file stays as it was (qibla-premium-140)

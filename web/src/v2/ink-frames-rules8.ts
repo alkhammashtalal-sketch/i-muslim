@@ -15,6 +15,27 @@ export const OCC_INK: Record<string, InkAxes> = { '.mh-occ': 'both' }
 export const BAND_INK: Record<string, InkAxes> = { '.mh-band-h': 'y' }
 /** The bar's language button on every page under the short sky (the globe and «العربية», 2 px low). */
 export const BAR_INK: Record<string, InkAxes> = { '.v2-lang-pill': 'both' }
+/** On every page and sheet of the app, in «مزخرف»: a hadith's grade, «مطابق للمصدر», the translation's name, and the reader's choices (the
+ *  mushafs, «الكلمة» and «الجذر», the fonts), 1 to 4 px off as the Mac's rules check found them (rules-screens-1225, 27 December 2026). «حبر» has
+ *  frames of its own (theme/kit/frames.ts), and its home stands aside. A list told by the page's style: one watch, on the app's shell. */
+export const PAGE_INK: Record<string, InkAxes> = Object.fromEntries(
+  (
+    [
+      ['.grade-badge', 'y'],
+      ['.tool-badge', 'y'],
+      ['.badge', 'y'],
+      ['.tool-btn', 'both'],
+      ['.segmented button', 'both'],
+      ['.rdd-mushaf', 'y'],
+      ['.ms-row', 'y'],
+      ['.btn-quiet', 'both'],
+      ['.rd-primary', 'both'],
+      ['.rd-secondary', 'both'],
+      ['.v2-chip', 'both'],
+      ['.nm-list a', 'y'],
+    ] as const
+  ).map(([sel, axes]) => [`:root:not([data-style='ink']) ${sel}`, axes]),
+)
 /** «المكتبة»: «اقرأ» and «افتح المصدر» with their icons (3.5 px off, low in Arabic and high in Latin letters). */
 export const LIB_INK: Record<string, InkAxes> = { '.lib-actions .sr-btn': 'both' }
 /** «المصادر»: each row's name and line together in the row (3 to 6 px low), up and down (their start kept). */

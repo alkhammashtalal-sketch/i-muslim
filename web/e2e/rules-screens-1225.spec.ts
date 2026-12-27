@@ -79,7 +79,8 @@ async function centre(page: Page) {
       const r = e.getBoundingClientRect()
       const clear = (c: string) => c === 'transparent' || /rgba\([^)]*,\s*0\)$/.test(c)
       const framed = !clear(s.backgroundColor) || parseFloat(s.borderTopWidth) > 0 || (s.boxShadow !== 'none' && !/^rgba\([^)]*,\s*0\)/.test(s.boxShadow))
-      return framed && !e.closest('.v2-nav') && r.height >= 20 && r.height <= 72 && r.top >= 0 && r.bottom <= innerHeight && !!e.textContent?.trim() ? i : -1
+      // (a word of an ayah is the line's own text, pressed for its meaning: the ground under the pointer is no frame, and nothing moves it)
+      return framed && !e.matches('.ayw') && !e.closest('.v2-nav') && r.height >= 20 && r.height <= 72 && r.top >= 0 && r.bottom <= innerHeight && !!e.textContent?.trim() ? i : -1
     }),
   )
   const out: string[] = []
