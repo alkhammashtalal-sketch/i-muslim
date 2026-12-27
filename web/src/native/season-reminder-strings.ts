@@ -74,10 +74,10 @@ const SEASON_REMINDER_TEXT_BASE: Record<BaseLang, SeasonReminderText> = {
     off: 'Tidak ada pengingat aktif',
     label: { fastArafah: 'Pengingat puasa hari Arafah', fastAshura: 'Pengingat puasa Tasu’a dan Asyura', fastShawwal: 'Pengingat puasa enam hari Syawal', fastDhulHijjah: 'Pengingat sepuluh hari Zulhijah' },
     when: {
-      fastArafah: 'Malam 8 Zulhijah, {n} menit setelah Magrib',
-      fastAshura: 'Malam 8 dan 9 Muharam, {n} menit setelah Magrib',
+      fastArafah: 'Malam sebelum hari Arafah, {n} menit setelah Magrib',
+      fastAshura: 'Malam sebelum Tasu’a dan malam sebelum Asyura, {n} menit setelah Magrib',
       fastShawwal: 'Malam sebelum 2 atau 3 Syawal, {n} menit setelah Magrib, satu pengingat',
-      fastDhulHijjah: 'Malam hari terakhir Zulkaidah, {n} menit setelah Magrib',
+      fastDhulHijjah: 'Malam sebelum 1 Zulhijah, {n} menit setelah Magrib',
     },
     title: { fastArafah: 'Puasa hari Arafah', fastAshura: 'Puasa Tasu’a dan Asyura', fastShawwal: 'Puasa enam hari Syawal', fastDhulHijjah: 'Sepuluh hari Zulhijah' },
     intendTitle: 'Puasa yang Anda niatkan',

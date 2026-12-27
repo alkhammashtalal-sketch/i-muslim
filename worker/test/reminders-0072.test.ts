@@ -406,6 +406,15 @@ describe('the seasons\' fasting reminders (B16, relay/w1/topics/calendar-premium
       expect(when, l).toMatch(l === 'ar' ? /\{min\}/ : /\{n\}/)
     }
   })
+  it('Indonesian names each evening by the day it comes before: «malam 8» there is read as the night that opens the eighth', () => {
+    // as its white days' line already did
+    expect(REMINDER_TEXT.id.fastBidWhen).toMatch(/^Malam sebelum /)
+    for (const k of SEASON_IDS) expect(SEASON_REMINDER_TEXT.id.when[k], k).toMatch(/^Malam sebelum /)
+    expect(SEASON_REMINDER_TEXT.id.when.fastArafah).toContain('hari Arafah')
+    expect(SEASON_REMINDER_TEXT.id.when.fastAshura).toMatch(/Tasu’a .*malam sebelum Asyura/)
+    expect(SEASON_REMINDER_TEXT.id.when.fastShawwal).toContain('2 atau 3 Syawal')
+    expect(SEASON_REMINDER_TEXT.id.when.fastDhulHijjah).toContain('1 Zulhijah')
+  })
   it('one fasting reminder an evening: a season before the white days and the Monday and Thursday', () => {
     // every season evening with all on: the season's alone, and some of them fall before a Monday or a Thursday
     const both = on({ fastMonThu: true, fastBid: true, fastArafah: true, fastAshura: true, fastShawwal: true, fastDhulHijjah: true })
