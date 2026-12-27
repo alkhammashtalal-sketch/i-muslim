@@ -68,7 +68,7 @@ beforeEach(() => {
 const card = (days: number) => J.cardNow(new Date(Date.now() + days * DAY + 60_000))
 
 describe('whether it works closed', () => {
-  it('a maker with a switch of its own: unknown, even out of the battery’s saving; Samsung: known once out of it; the others: yes', () => {
+  it('a maker with a switch of its own: unknown, even out of the battery’s saving; Samsung: known once out of it; Google’s own: yes; any other is not known', () => {
     for (const maker of ['honor honor', 'huawei huawei', 'xiaomi redmi', 'xiaomi poco', 'oppo realme', 'vivo iqoo', 'infinix infinix', 'tecno mobile limited tecno']) {
       expect(worksClosed({ restricted: false, exempt: false, maker }), maker).toBeNull()
       expect(worksClosed({ restricted: false, exempt: true, maker }), maker).toBeNull()
@@ -76,7 +76,7 @@ describe('whether it works closed', () => {
     expect(worksClosed({ restricted: false, exempt: false, maker: 'samsung samsung' })).toBeNull()
     expect(worksClosed({ restricted: false, exempt: true, maker: 'samsung samsung' })).toBe(true)
     expect(worksClosed({ restricted: false, exempt: false, maker: 'google google' })).toBe(true)
-    expect(worksClosed({ restricted: false, exempt: false, maker: 'nokia nokia' })).toBe(true)
+    for (const maker of ['nokia nokia', 'motorola motorola', 'sony sony', 'lenovo lenovo', 'wiko wiko', '']) expect(worksClosed({ restricted: false, exempt: false, maker }), maker).toBeNull()
   })
   it('restricted by Android itself: no, whoever made it', () => {
     for (const maker of ['google google', 'honor honor', 'samsung samsung']) expect(worksClosed({ restricted: true, exempt: true, maker })).toBe(false)
@@ -119,6 +119,25 @@ describe('the card of the times page', () => {
     phone.bg = { restricted: false, exempt: false, maker: 'google google' }
     expect(await card(3)).toBeNull()
   })
+  it('answered once on Honor, or closed with «ليس الآن», then restricted by Android itself: told again, a day later, until it is not', async () => {
+    for (const answer of [() => J.openCard('background', 'settings', 'ar'), async () => J.closeCard('background')]) {
+      J.saveLedger({ v: 1, asked: {}, dismissed: {}, done: { at: new Date().toISOString(), how: 'start', kind: 'fresh' } })
+      phone.bg = HONOR
+      expect(await card(1)).toMatchObject({ perm: 'background' })
+      await answer()
+      expect(await card(3)).toBeNull()
+      phone.bg = { ...HONOR, restricted: true }
+      expect(await card(0)).toBeNull()
+      expect(await card(3)).toEqual({ perm: 'background', action: 'settings' })
+      expect(await card(4)).toEqual({ perm: 'background', action: 'settings' })
+    }
+  })
+  it('a maker in neither list: the row alone, no card', async () => {
+    phone.bg = { restricted: false, exempt: false, maker: 'nokia nokia' }
+    expect(await card(1)).toBeNull()
+    phone.bg = { restricted: true, exempt: false, maker: 'nokia nokia' }
+    expect(await card(2)).toMatchObject({ perm: 'background' })
+  })
   it('after what the adhan needs first, one a day; no card on a Pixel, with every bell off, or from an app that cannot say', async () => {
     phone.bg = HONOR
     phone.notif = 'denied'
@@ -158,6 +177,8 @@ describe('the words', () => {
     const src = fs.readFileSync(path.join(ROOT, 'web/src/v2/journey/JourneyCard.tsx'), 'utf8')
     expect(src).toContain("perm === 'background' ? backgroundText(lang).why")
     expect(renderToStaticMarkup(h('p', null, backgroundText('ar').why))).toContain('التشغيل التلقائي')
+    // its words stay under the settings it opened, to be read again on the way back
+    expect(src).toContain("(r === 'granted' && perm !== 'background')")
   })
 })
 
@@ -166,6 +187,7 @@ describe('the native side', () => {
   it('says what Android says, and opens a page only from openBackgroundSettings; a page refused or missing is passed over, the app’s own last', () => {
     const say = java.split('public void background(')[1].split('@PluginMethod')[0]
     expect(say).toContain('am.isBackgroundRestricted()')
+    expect(say).toMatch(/try \{[\s\S]*\} catch \(RuntimeException e\) \{\s*r = new JSObject\(\);/)
     expect(say).toContain('pm.isIgnoringBatteryOptimizations(ctx.getPackageName())')
     expect(say.split('MAKER_PAGES')[0]).not.toContain('startActivity')
     const go = java.split('public void openBackgroundSettings(')[1].split('@PluginMethod')[0]

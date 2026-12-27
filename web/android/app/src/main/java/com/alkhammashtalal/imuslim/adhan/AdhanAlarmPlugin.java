@@ -125,13 +125,18 @@ public class AdhanAlarmPlugin extends Plugin {
      *  its background work, the battery's saving, and the maker, whose own switch no app can read. */
     @PluginMethod
     public void background(PluginCall call) {
-        Context ctx = getContext();
-        ActivityManager am = ctx.getSystemService(ActivityManager.class);
-        PowerManager pm = ctx.getSystemService(PowerManager.class);
         JSObject r = new JSObject();
-        r.put("restricted", am != null && am.isBackgroundRestricted());
-        r.put("exempt", pm != null && pm.isIgnoringBatteryOptimizations(ctx.getPackageName()));
-        r.put("maker", (Build.MANUFACTURER + " " + Build.BRAND).toLowerCase(Locale.ROOT));
+        // A maker's changed system may throw here, and what a plugin's method throws closes the app: no answer is then «not known».
+        try {
+            Context ctx = getContext();
+            ActivityManager am = ctx.getSystemService(ActivityManager.class);
+            PowerManager pm = ctx.getSystemService(PowerManager.class);
+            r.put("restricted", am != null && am.isBackgroundRestricted());
+            r.put("exempt", pm != null && pm.isIgnoringBatteryOptimizations(ctx.getPackageName()));
+            r.put("maker", (Build.MANUFACTURER + " " + Build.BRAND).toLowerCase(Locale.ROOT));
+        } catch (RuntimeException e) {
+            r = new JSObject();
+        }
         call.resolve(r);
     }
 
@@ -157,9 +162,13 @@ public class AdhanAlarmPlugin extends Plugin {
     @PluginMethod
     public void openBackgroundSettings(PluginCall call) {
         Context ctx = getContext();
-        ActivityManager am = ctx.getSystemService(ActivityManager.class);
+        boolean restricted = false;
+        try {
+            ActivityManager am = ctx.getSystemService(ActivityManager.class);
+            restricted = am != null && am.isBackgroundRestricted();
+        } catch (RuntimeException ignored) {}
         // Restricted by Android itself: its switch is on the app's own page, not the maker's.
-        if (am == null || !am.isBackgroundRestricted()) {
+        if (!restricted) {
             for (String[] p : MAKER_PAGES) {
                 try {
                     ctx.startActivity(new Intent().setClassName(p[0], p[1]).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));

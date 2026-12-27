@@ -31,7 +31,8 @@ export default function JourneyCard({ lang, onCity }: { lang: string; onCity: ()
   const icon = perm === 'location' ? <Pin /> : perm === 'dnd' ? <Moon /> : perm === 'notifications' ? <Bell /> : <Alarm />
   const go = async () => {
     const r = await openCard(perm, action, lang).catch(() => null)
-    if (action === 'ask' || r === 'granted') setCard(null)
+    // (the maker's card stays with its words until the page is left: its settings opened, the person comes back to read what to look for)
+    if (action === 'ask' || (r === 'granted' && perm !== 'background')) setCard(null)
   }
   return (
     <section className="dt-card dt-pad jc" data-testid="journey-card" data-perm={perm} data-action={action} aria-live="polite">
