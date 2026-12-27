@@ -50,7 +50,7 @@ import { deviceStorage } from '../storage/device'
 import { isFridayYmd, sunanLine, sunanRowLabel, sunanRowName, type SunanPart } from '../v2/daily/sunan'
 import { cardHijri, occasionWhen } from '../v2/home/occasions'
 import { HOME } from '../v2/home/strings'
-import { buildMore, type WidgetMore } from './widget-more'
+import { buildMore, placeParts, type WidgetMore } from './widget-more'
 import { MAWAQIF_WIDGET } from './adhkar-order'
 
 
@@ -210,7 +210,26 @@ async function hadithDays(n: number, now: Date, content = 'ar'): Promise<Map<str
 /** The ten digits the app writes in a language. */
 export const digitsOf = (lang: Lang) => Array.from({ length: 10 }, (_, i) => num(i, lang)).join('')
 
-export async function buildWidgetData(now = new Date(), opts: { previous?: WidgetData | null } = {}): Promise<WidgetData> {
+/** What a build may wait for. As a rule each text until it comes. With `within` (ms; syncTimes below) no longer than that in
+ *  all: what has not come is left as the file had it, and `onLate` says so. A text the page already has never waits on the
+ *  clock (GRACE_MS). */
+type Patience = { previous?: WidgetData | null; within?: number; onLate?: () => void }
+const GRACE_MS = 50
+function patience({ within, onLate }: Patience) {
+  if (within === undefined) return <T,>(read: Promise<T>, _held: () => T): Promise<T> => read
+  const end = performance.now() + within
+  return async <T,>(read: Promise<T>, held: () => T): Promise<T> => {
+    let timer: ReturnType<typeof setTimeout> | undefined
+    const out = new Promise<null>((r) => (timer = setTimeout(() => r(null), Math.max(GRACE_MS, end - performance.now()))))
+    const got = await Promise.race([read.then((v) => ({ v })), out]).finally(() => clearTimeout(timer))
+    if (got) return got.v
+    onLate?.()
+    return held()
+  }
+}
+
+export async function buildWidgetData(now = new Date(), opts: Patience = {}): Promise<WidgetData> {
+  const wait = patience(opts)
   const { lang, content } = settings()
   const w = WIDGET_STRINGS[lang]
   const t = TODAY[lang]
@@ -218,9 +237,9 @@ export async function buildWidgetData(now = new Date(), opts: { previous?: Widge
   const tz = place?.timeZone ?? Intl.DateTimeFormat().resolvedOptions().timeZone
   // The method, Asr and the country's precaution minutes, as the times screen (add-on 0071-add15 §1).
   const popts = prayerOptions(loadPrayerPrefs(place))
-  const hadiths = await hadithDays(WIDGET_DAYS, now, content)
+  const hadiths = await wait(hadithDays(WIDGET_DAYS, now, content), () => new Map())
   // The card's offset (DayCard.tsx useHijriOffset): the widgets, the card and its line never disagree by a day.
-  const server = await loadServerHijri().catch(() => lastServerHijri())
+  const server = await wait(loadServerHijri(), lastServerHijri).catch(() => lastServerHijri())
   const hijriOffset = totalOffset(loadHijriOffset(), server.offset)
   // The two Eids by the one rule (occasions/eid-rule.ts): sixty days are written ahead and each is read on its own day, so
   // «عيد الفطر · اليوم» and «غدًا» are written for the day the server announced and for no other.
@@ -308,31 +327,33 @@ export async function buildWidgetData(now = new Date(), opts: { previous?: Widge
     })
   }
 
-  await Promise.all(ayahs)
+  await wait(Promise.all(ayahs), () => [])
 
   // The name of the day (its texts from the server, kept from the file when it cannot be reached) and the salaf saying.
-  const nameDays = await nameWidgetDays(now, lang, content, w.of, opts.previous?.nameDays ?? []).catch(() => opts.previous?.nameDays ?? [])
+  const nameDays = await wait(nameWidgetDays(now, lang, content, w.of, opts.previous?.nameDays ?? []), () => opts.previous?.nameDays ?? []).catch(() => opts.previous?.nameDays ?? [])
   const salafDays = salafWidgetDays(now)
 
   // The tasbih as the screen counts it; its words cut from the hadiths (offline in the app).
   const st = loadTasbih()
-  const texts = await Promise.all(TASBIH_HADITHS.map((id) => getToolHadith(id, content).catch(() => null)))
-  const byId = Object.fromEntries(texts.filter(Boolean).map((r) => [r!.id, r!]))
+  const texts = await wait<(Awaited<ReturnType<typeof getToolHadith>> | null)[] | null>(Promise.all(TASBIH_HADITHS.map((id) => getToolHadith(id, content).catch(() => null))), () => null)
+  const byId = Object.fromEntries((texts ?? []).filter(Boolean).map((r) => [r!.id, r!]))
+  // (not come in time: the words the file had, for the same count)
+  const heldSteps = !texts && opts.previous?.tasbih.after === st.after ? opts.previous.tasbih.steps : null
   const haveTexts = TASBIH_HADITHS.every((id) => byId[id])
   const words = haveTexts ? tasbihWords(byId) : []
   const stepsAfter = haveTexts ? tasbihSteps(byId) : []
   const free = st.word < words.length ? words[st.word] : st.custom
   // add-on 0072-add266: outside Arabic, each step's (or the word's) reading in the reader's letters (say-model.ts)
-  const sayFiles = content !== 'ar' ? await loadSayFiles(content).catch(() => null) : null
+  const sayFiles = content !== 'ar' ? await wait<Awaited<ReturnType<typeof loadSayFiles>> | null>(loadSayFiles(content).catch(() => null), () => null) : null
   const sayOf = (k: string | null) => {
     const t = k && sayFiles ? sayLine(k, sayFiles).say?.text : undefined
     return t ? { say: t } : {}
   }
   const freeKey = st.word < words.length ? `tasbih:w${st.word}` : free ? null : 'tasbih:w0'
   const tasbih: WidgetTasbih = {
-    steps: st.after
+    steps: heldSteps ?? (st.after
       ? stepsAfter.map((x, i) => ({ zikr: x.label ?? x.words ?? '', target: x.count, ...sayOf(`tasbih:s${i}`) }))
-      : [{ zikr: free || words[0] || '', target: st.limit, ...sayOf(freeKey) }],
+      : [{ zikr: free || words[0] || '', target: st.limit, ...sayOf(freeKey) }]),
     step: st.after ? st.step : 0,
     n: st.n,
     after: st.after,
@@ -344,7 +365,8 @@ export async function buildWidgetData(now = new Date(), opts: { previous?: Widge
   // Today's adhkar counts in «أذكار الصباح والمساء»: the hadiths there that carry a counter, and those done. With the
   // two lists (0048-add1 §ب, once reviewed) each part reads its own list and counts, and opens it.
   const counters = new Map((countsData as { counts: { id: string; count: number }[] }).counts.map((c) => [c.id, c.count]))
-  const items = await getAdhkar(MORNING_EVENING, content).then((r) => r.items, () => [])
+  const read = await wait<Awaited<ReturnType<typeof getAdhkar>>['items'] | null>(getAdhkar(MORNING_EVENING, content).then((r) => r.items, () => []), () => null)
+  const items = read ?? []
   const counts = loadCounts()
   const part = (title: string, list: ListPart): AdhkarPart => {
     const mine = ADHKAR_SPLIT ? partItems(items, list) : items
@@ -361,17 +383,18 @@ export async function buildWidgetData(now = new Date(), opts: { previous?: Widge
   }
 
   const { midnight: _m, lastThird: _l, morning, evening, of: _o, allAdhkar: _a, sunan: _s, names, ...labels } = w
-  const more = await buildMore(now, lang, content, place, days, hijriOffset, eids).catch(() => undefined)
+  // (its texts not come in time: the file's own, with what follows the place and the days made now)
+  const more = await wait<WidgetMore | undefined>(buildMore(now, lang, content, place, days, hijriOffset, eids).catch(() => undefined), () => (opts.previous?.more ? { ...opts.previous.more, ...placeParts(now, lang, place, days, hijriOffset, eids) } : undefined))
   return {
     v: 1,
     lang,
     rtl: langMeta(lang).dir === 'rtl',
     built: now.getTime(),
-    place: place ? { name: await placeName(place, lang), tz } : null,
+    place: place ? { name: await wait(placeName(place, lang), () => place.name ?? ''), tz } : null,
     labels: { ...labels, names, mawaqif: mawaqifButtons(lang), quoteInArabic: quoteNote(lang) },
     days,
     tasbih,
-    adhkar: { day: tasbihToday(), morning: part(morning, 'morning'), evening: part(evening, 'evening') },
+    adhkar: !read && opts.previous ? opts.previous.adhkar : { day: tasbihToday(), morning: part(morning, 'morning'), evening: part(evening, 'evening') },
     nameDays,
     salafDays,
     ...(more && { more }),
@@ -461,10 +484,38 @@ const WidgetBridge = registerPlugin<Bridge>('WidgetBridge')
 
 let busy: Promise<void> | null = null
 let again = false
+/** The builds, counted, and the last one written (writeOne). */
+let begun = 0
+let written = 0
+/** What the file's times are made from: the place, its prayer settings, the language and the day. */
+const madeFrom = () => JSON.stringify([savedPlace(), loadPrayerPrefs(savedPlace()), settings(), tasbihToday()])
 
 /** The apps with widgets: the iPhone's (reply 0046) and Android's (reply 0067: the same file, read by the app's own
  *  widgets in web/android …/widget/, through its own WidgetBridge plugin, with the same write and read). */
 const withWidgets = () => platform() === 'ios' || isAndroid()
+
+/** One build and its write: what the widget counted read back first, then the file with the latest state. True when some of
+ *  its texts did not come `within` (ms) and are the file's before it. */
+async function writeOne(within?: number): Promise<boolean> {
+  const mine = ++begun
+  const from = madeFrom()
+  const prev = await WidgetBridge.read().then((r) => (r.json ? (JSON.parse(r.json) as WidgetData) : null), () => null)
+  // The widget's «+١»: its count becomes the screen's, for today.
+  if (prev?.tasbih?.changedByWidget && prev.tasbih.day === tasbihToday()) {
+    const st = loadTasbih()
+    deviceStorage.setItem(TASBIH_KEY, JSON.stringify({ ...st, n: prev.tasbih.n, step: prev.tasbih.step, total: prev.tasbih.total, day: prev.tasbih.day }))
+    window.dispatchEvent(new Event('muslim:tasbih'))
+  }
+  // The adhkar widget's order is the one the reader sets in the app (add-on 0072-add264, mawaqif/WidgetOrder.tsx);
+  // the widget no longer writes one back (build 33 did, through the bridge's adhkarOrder).
+  let late = false
+  const data = await buildWidgetData(new Date(), { previous: prev, within, onLate: () => (late = true) })
+  // One begun after this has written already, and the place or the settings are no longer this one's: its times stay.
+  if (mine < written && from !== madeFrom()) return late
+  written = Math.max(written, mine)
+  await WidgetBridge.write({ json: JSON.stringify(data) })
+  return late
+}
 
 /** In the iOS and Android apps: read back what the widget counted, then write the widgets' data again. Several calls in a row
  *  run one after the other, the last one with the latest state. */
@@ -476,17 +527,7 @@ export function syncWidgets(): Promise<void> {
   }
   busy = (async () => {
     try {
-      const prev = await WidgetBridge.read().then((r) => (r.json ? (JSON.parse(r.json) as WidgetData) : null), () => null)
-      // The widget's «+١»: its count becomes the screen's, for today.
-      if (prev?.tasbih?.changedByWidget && prev.tasbih.day === tasbihToday()) {
-        const st = loadTasbih()
-        deviceStorage.setItem(TASBIH_KEY, JSON.stringify({ ...st, n: prev.tasbih.n, step: prev.tasbih.step, total: prev.tasbih.total, day: prev.tasbih.day }))
-        window.dispatchEvent(new Event('muslim:tasbih'))
-      }
-      // The adhkar widget's order is the one the reader sets in the app (add-on 0072-add264, mawaqif/WidgetOrder.tsx);
-      // the widget no longer writes one back (build 33 did, through the bridge's adhkarOrder).
-      const data = await buildWidgetData(new Date(), { previous: prev })
-      await WidgetBridge.write({ json: JSON.stringify(data) })
+      await writeOne()
     } catch {
       // The widgets keep the file they have.
     } finally {
@@ -498,6 +539,14 @@ export function syncWidgets(): Promise<void> {
     }
   })()
   return busy
+}
+
+/** The times of the place and the days in the file now, for the alarms set from it (device.ts alarmsAfter; the review of 27 Dec): the
+ *  texts, up to a hundred reads, held the alerts of a first open until a weak network had given each of them or let it
+ *  go. They are waited for `within` ms; what is late keeps the file's, and the whole follows by itself (the native side sets
+ *  the alarms again at each write). */
+export async function syncTimes(within = 1500): Promise<void> {
+  if (withWidgets() && (await writeOne(within).catch(() => true))) void syncWidgets()
 }
 
 let timer: ReturnType<typeof setTimeout> | null = null
