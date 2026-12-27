@@ -51,6 +51,8 @@ import { degIso } from './strings'
 import { KINDS, nextOf, phaseOf, skyOf, type Times } from './sunpath'
 import type { KaabaState } from './kaaba-state'
 import { orNothing, whenOnline } from '../../../lazy-screens'
+import { useOnline } from '../../../quran/recitation'
+import { useOwnOfflineLine } from '../../../offline-line/own'
 import { useInk } from '../../use-ink'
 import type { InkAxes } from '../../ink-centre'
 import { hijriParts } from '../../../daily/hijri'
@@ -621,6 +623,9 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
   const gDate = new Intl.DateTimeFormat(numberLocale(lang, { ca: 'gregory' }), { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(now)
   const s = HOME[lang]
 
+  // the hero's own header replaces the app's top bar only when this look's hero is drawn
+  const ownHead = home && (S.hero.startsWith('mihrab-') || skinOf('hero', S.hero)?.chunk !== 'main')
+
   // the page around it: the look's name for the CSS (the app's top bar gives way to the hero's own header on the home). A layout effect,
   // before the foot's: with that bar still there the page's first measure stood 86 to 117 points too low, on every way back to the home
   useLayoutEffect(() => {
@@ -629,15 +634,14 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
     root.dataset.homeLook = 'mihrab'
     // add265 §2: the page's ground under the scroll as well (mihrab.css), for the bounce past its ends
     root.dataset.homeBase = S.base === 'paper' ? 'paper' : 'sky'
-    // the hero's own header replaces the app's top bar only when this look's hero is drawn
-    if (home && (S.hero.startsWith('mihrab-') || skinOf('hero', S.hero)?.chunk !== 'main')) root.dataset.homeMihrab = ''
+    if (ownHead) root.dataset.homeMihrab = ''
     else delete root.dataset.homeMihrab
     return () => {
       delete root.dataset.homeLook
       delete root.dataset.homeBase
       delete root.dataset.homeMihrab
     }
-  }, [home, S.hero, S.base, preview])
+  }, [ownHead, S.base, preview])
 
   // the scale: the board's 430 to the column's width; motion only on screen, in front, and not at rest
   const outer = useRef<HTMLDivElement>(null)
@@ -864,6 +868,7 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
           <div className="mh-body">{bodyEl}</div>
           {S.footer === 'footer-colophon' && <Colophon text={t.footer} />}
           {footPart?.kind === 'footer' && <footPart.C text={t.footer} />}
+          {ownHead && !preview && <NoConnection />}
           {/* the stars the next prayer's gilded cell takes (one pattern for the page), apart from each other: touching, they closed a
               cross between them */}
           <svg width="0" height="0" aria-hidden="true" focusable="false" style={{ position: 'absolute' }}>
@@ -886,6 +891,20 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
         />
       )}
     </div>
+  )
+}
+
+/** Without a connection the home stays the approved picture: its hero reaches the phone's top edge and lay over the app's strip, of which
+ *  a band of another colour was all that showed, behind the clock. A screen reader is told, as it was; a question asked from here is
+ *  answered on its own page, which says it (App.tsx, offline-line/own.ts). */
+function NoConnection() {
+  const { t } = useI18n()
+  const online = useOnline()
+  useOwnOfflineLine()
+  return online ? null : (
+    <p className="sr-only" role="status" data-testid="home-offline">
+      {t.offline}
+    </p>
   )
 }
 

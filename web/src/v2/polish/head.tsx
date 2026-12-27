@@ -8,6 +8,8 @@
 import { createContext, useContext, type ReactNode } from 'react'
 import { IconChevronBack, IconSliders } from '../../components/Icons'
 import { useI18n } from '../../i18n'
+import { useOwnOfflineLine } from '../../offline-line/own'
+import { useOnline } from '../../quran/recitation'
 import { navigate } from '../../quran/route'
 import { IcGlobeSmall } from '../lang/icons'
 
@@ -22,6 +24,9 @@ export const ShellHeadProvider = ({ value, children }: { value: ShellHead; child
 export function PolishToolHead({ title, sub }: { title: string; sub?: string }) {
   const head = useContext(ShellHeadContext)
   const { t } = useI18n()
+  // the app's strip «no connection», under this row: it is drawn from the screen's top edge and lay over the strip
+  const online = useOnline()
+  useOwnOfflineLine()
   return (
     <>
       <header className="polish-head" data-testid="polish-head">
@@ -45,6 +50,11 @@ export function PolishToolHead({ title, sub }: { title: string; sub?: string }) 
           </div>
         )}
       </header>
+      {!online && (
+        <div className="banner banner-offline" role="status">
+          {t.offline}
+        </div>
+      )}
       {sub && <p className="tool-head-sub polish-sub">{sub}</p>}
     </>
   )

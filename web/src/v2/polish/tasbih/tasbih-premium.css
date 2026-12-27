@@ -35,6 +35,11 @@
   touch-action: manipulation;
   -webkit-tap-highlight-color: transparent;
 }
+/* under the line «no connection» it keeps the line's own room */
+.pe-offbar + .tb {
+  margin-top: 0;
+  padding-top: 0;
+}
 .pe[data-light='night'] .tb {
   --tb-ink: #f3ead6;
   --tb-lapis: #f4dfa6;
