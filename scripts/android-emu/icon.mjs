@@ -26,11 +26,18 @@ export async function icon({ js, seed, start, go, attach, press, until, sh, adb,
     })
   }
   const [W, H] = sh('wm size').match(/(\d+)x(\d+)/).slice(1).map(Number)
+  /** Home, and its first page: the launcher goes to it at a second press, once it is itself in front (run 52121252067: it was not yet). */
   const home = async () => {
-    sh('input keyevent HOME')
-    await sleep(1500)
-    sh('input keyevent HOME')
-    await sleep(2500)
+    for (const ms of [2000, 2000, 2500]) {
+      sh('input keyevent HOME')
+      await sleep(ms)
+    }
+  }
+  /** A finger that holds, carries and lets go. `draganddrop` starts to move by the clock and not by the phone, which on a machine this slow
+   *  has not yet seen a long press (run 52121252067: the icon not taken from the list, three times): held first, in so many words. */
+  const carry = (a, b, held = 2) => {
+    const step = (k) => `input motionevent MOVE ${Math.round(a.x + ((b.x - a.x) * k) / 10)} ${Math.round(a.y + ((b.y - a.y) * k) / 10)}`
+    sh([`input motionevent DOWN ${a.x} ${a.y}`, `sleep ${held}`, ...[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(step), 'sleep 1', step(10), 'sleep 1', `input motionevent UP ${b.x} ${b.y}`].join('; '))
   }
   /** The icon as the home screen has it (not the row of guesses under it). */
   const onHome = async (name) => {
@@ -104,21 +111,26 @@ export async function icon({ js, seed, start, go, attach, press, until, sh, adb,
   /** One of the icon's own shortcuts, dragged from its menu (the icon held) to the home screen, as a person drags it. */
   const dragOut = async (name) => {
     const cell = await free()
-    const [i] = await onHome(`${name}-to-hold`)
-    if (!i) return is(false, 'the icon is there to be held')
-    sh(`input swipe ${i.x} ${i.y} ${i.x} ${i.y} 1200`)
-    await sleep(3000)
-    const m = nodes(`icon-${name}-held`).find((n) => DRAG.test(n.text.trim()) && n.w > 0)
-    shot(`icon-${name}-held`)
-    if (!m) return is(false, 'the icon’s menu shows its shortcuts when it is held', told())
-    sh(`input draganddrop ${m.x} ${m.y} ${cell.x} ${cell.y} 3000`)
-    await sleep(4000)
-    is(!!(await onScreen(`${name}-dragged`)), `«${m.text}» is dragged from the icon's menu to the home screen`, told())
+    for (let k = 1; k <= 3; k++) {
+      const [i] = await onHome(`${name}-to-hold`)
+      if (!i) return is(false, 'the icon is there to be held')
+      sh(`input swipe ${i.x} ${i.y} ${i.x} ${i.y} ${1000 + k * 300}`)
+      await sleep(3000)
+      const m = nodes(`icon-${name}-held`).find((n) => DRAG.test(n.text.trim()) && n.w > 0)
+      shot(`icon-${name}-held`)
+      if (m) {
+        carry(m, cell)
+        await sleep(4000)
+        if (await onScreen(`${name}-dragged-out`)) return is(true, `«${m.text}» is dragged from the icon's menu to the home screen`, told())
+      }
+      say(`   the shortcut was not taken from the icon's menu at try ${k}${m ? '' : ', where it is not'}`)
+    }
+    is(false, 'one of the icon’s shortcuts is dragged to the home screen', told())
   }
   /** It is still there, and opens its page. `must`: what was found is a fault of the app; without it, it is written down. */
   const dragged = async (what, name, must = true) => {
     const verdict = must ? is : (ok, n, more) => say(`${ok ? 'PASS' : 'SEEN, NOT SO:'} ${n}${more ? `: ${more}` : ''}`)
-    const p = await onScreen(`${name}-dragged`)
+    const p = await onScreen(`${name}-shortcut`)
     verdict(!!p, `${what}: the dragged shortcut is on the home screen`, told())
     if (!p) return false
     sh(`input tap ${p.x} ${p.y}`)
@@ -158,7 +170,7 @@ export async function icon({ js, seed, start, go, attach, press, until, sh, adb,
       const it = await drawer(`icon-${name}-list`)
       shot(`icon-${name}-list`)
       if (it) {
-        sh(`input draganddrop ${it.x} ${it.y} ${Math.round(W * 0.3)} ${Math.round(H * 0.45)} ${2000 + k * 1000}`)
+        carry(it, { x: Math.round(W * 0.3), y: Math.round(H * 0.45) })
         await sleep(3000)
         if ((await onHome(`${name}-put`)).length) return true
       }
@@ -168,25 +180,33 @@ export async function icon({ js, seed, start, go, attach, press, until, sh, adb,
   }
   /** One of the app's widgets, from the icon's own menu on the home screen. Where the launcher has it otherwise, it is said and no more. */
   const putWidget = async (name) => {
-    const [i] = await onHome(`${name}-for-widget`)
-    if (!i) return
-    sh(`input swipe ${i.x} ${i.y} ${i.x} ${i.y} 1200`)
-    await sleep(2500)
-    const w = nodes(`icon-${name}-menu`).find((n) => /^(Widgets|الأدوات|التطبيقات المصغّرة)$/i.test(n.desc || n.text))
-    shot(`icon-${name}-menu`)
-    if (w) {
+    for (let k = 1; k <= 2 && !bound(); k++) {
+      const [i] = await onHome(`${name}-for-widget`)
+      if (!i) return
+      sh(`input swipe ${i.x} ${i.y} ${i.x} ${i.y} 1200`)
+      await sleep(2500)
+      const w = nodes(`icon-${name}-menu`).find((n) => /^(Widgets|الأدوات|التطبيقات المصغّرة)$/i.test(n.desc || n.text))
+      shot(`icon-${name}-menu`)
+      if (!w) break
       sh(`input tap ${w.x} ${w.y}`)
-      await sleep(4000)
+      await sleep(5000)
       const all = nodes(`icon-${name}-widgets`)
       shot(`icon-${name}-widgets`)
       let cell = all.find((n) => /widget_preview|WidgetCell|widget_cell|widget_image|widget, \d wide by/i.test(`${n.id} ${n.cls} ${n.desc}`) && n.w > 60 && n.h > 40)
       // Android 14's list names no picture of the widget: it is the one over the first name
       const named = all.find((n) => /widget_name/.test(n.id) && n.w > 0)
       if (!cell && named) cell = { x: named.x, y: named.y - Math.round(H * 0.14) }
-      if (cell) {
-        sh(`input draganddrop ${cell.x} ${cell.y} ${W >> 1} ${Math.round(H * 0.25)} 3000`)
-        await sleep(5000)
+      if (!cell) break
+      if (k === 1) carry(cell, { x: W >> 1, y: Math.round(H * 0.27) })
+      else {
+        // pressed, the newer lists show «Add»
+        sh(`input tap ${cell.x} ${cell.y}`)
+        await sleep(2500)
+        const add = nodes(`icon-${name}-widget-add`).find((n) => /^(add|إضافة)$/i.test(n.text.trim()) || /^add\b.*widget/i.test(n.desc))
+        shot(`icon-${name}-widget-add`)
+        if (add) sh(`input tap ${add.x} ${add.y}`)
       }
+      await sleep(6000)
     }
     await home()
     shot(`icon-${name}-with-widget`)
@@ -207,10 +227,10 @@ export async function icon({ js, seed, start, go, attach, press, until, sh, adb,
   let dhikr = false
   const dhikrAt = async (label) => {
     await home()
-    for (let k = 0; k < 3; k++) {
+    for (const y of [0.72, 0.6, 0.72, 0.5]) {
       const p = nodes(label).find((n) => n.text.trim() === 'ذكر' && n.w > 0 && n.pkg !== ID)
       if (p) return shot(label), p
-      sh(`input swipe ${Math.round(W * 0.85)} ${Math.round(H * 0.75)} ${Math.round(W * 0.1)} ${Math.round(H * 0.75)} 250`)
+      sh(`input swipe ${Math.round(W * 0.85)} ${Math.round(H * y)} ${Math.round(W * 0.1)} ${Math.round(H * y)} 250`)
       await sleep(2000)
     }
     return shot(label), null
@@ -448,8 +468,8 @@ export async function icon({ js, seed, start, go, attach, press, until, sh, adb,
     await home()
   }
   // Where the update takes the old entry away, Android's own launcher takes a dragged shortcut with it, before the app can say a word
-  // (Launcher3's PackageUpdatedTask, 10 to 16: «removed because the corresponding … component is removed»): written down as seen. Where the
-  // entry keeps its name there is no excuse.
+  // (Launcher3's PackageUpdatedTask, 10 to 16; seen on 10 and 16 in run 52121252067, on 184b079f8): written down as seen. Where the entry
+  // keeps its name there is no excuse.
   const KEEPS = () => ORD === 'MainActivity'
   await scene('an app whose entry was MainActivity, updated', async () => {
     await older('old')
@@ -480,14 +500,16 @@ export async function icon({ js, seed, start, go, attach, press, until, sh, adb,
     const kept = await dragged('updated with the launcher not running', 'stopped-updated', KEEPS())
     await pinned('updated with the launcher not running')
     say(`   the app's widgets on the home screen: ${bound() || 'none'}`)
-    // Ramadan's icon wanted, as after «نعم»: does the icon this launcher kept by its old name follow?
+    // does the icon this launcher kept by its old name follow?
     await start()
     await go('/')
-    await sleep(2000)
-    await js(`window.Capacitor.nativePromise('AppIcon', 'set', { name: 'AppIconRamadan' }).then(() => 1)`)
+    await until('the question', ASK, 90_000)
+    await press('«نعم، بدّلها»', `document.querySelector('[data-testid=occasion-icon-yes]')`)
+    await sleep(3000)
     await home()
     is((await changed('IconRamadan')) === 'IconRamadan', 'Ramadan’s is the one entry', entries().join(', '))
     await tapIcon('after the change, on that home screen', 'stopped-ramadan')
     if (kept) await dragged('after the change, on that home screen', 'stopped-ramadan')
+    await pinned('after the change, on that home screen')
   })
 }

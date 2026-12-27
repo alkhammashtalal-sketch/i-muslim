@@ -77,7 +77,7 @@ build() {
     python3 -I - "$APP/web/android/app/src/main" <<'P'
 import pathlib,re,sys
 for p in pathlib.Path(sys.argv[1],'java').rglob('*.java'):
-    s=p.read_text(encoding='utf-8'); t=s.replace('AppIconPlugin.entry(getContext())','null').replace('AppActivity.class','MainActivity.class')
+    s=p.read_text(encoding='utf-8'); t=re.sub(r'\n *\.setActivity\(AppIconPlugin\.entry\(ctx\)\)','',s).replace('AppActivity.class','MainActivity.class')
     if t!=s: p.write_text(t,encoding='utf-8')
 p=sys.argv[1]+'/AndroidManifest.xml'; s=open(p,encoding='utf-8').read()
 s,n=re.subn(r'\s*<activity-alias\b.*?</activity-alias>','',s,flags=re.S)
