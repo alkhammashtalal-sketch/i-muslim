@@ -15,7 +15,7 @@ describe('Android’s back on «يتوفر إصدار جديد»', () => {
   const page = read('v2/update/UpdatePrompt.tsx')
   it('back.ts asks for that page and its «لاحقًا» by their classes, which the page carries, the second only in the kind that has it', () => {
     const back = read('native/android/back.ts')
-    expect(back).toContain("document.querySelector<HTMLElement>('.up-page')")
+    expect(back).toContain("[...document.querySelectorAll<HTMLElement>('.up-page')].pop()")
     expect(back).toContain("update.querySelector<HTMLElement>('.up-later')")
     // before every other layer's mark: whatever stands open under the page is not touched
     expect(back.indexOf("'.up-page'")).toBeLessThan(back.indexOf("'[data-back]'"))
