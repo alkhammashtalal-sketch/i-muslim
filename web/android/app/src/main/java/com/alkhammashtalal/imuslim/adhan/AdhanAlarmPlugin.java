@@ -20,7 +20,6 @@ import com.getcapacitor.Plugin;
 import com.getcapacitor.PluginCall;
 import com.getcapacitor.PluginMethod;
 import com.getcapacitor.annotation.CapacitorPlugin;
-import java.io.File;
 import java.util.regex.Pattern;
 import org.json.JSONArray;
 import org.json.JSONObject;
@@ -224,7 +223,8 @@ public class AdhanAlarmPlugin extends Plugin {
                 boolean note = o.optBoolean("note", false);
                 String file = o.optString("file", "");
                 if (at <= now + 1000 || !AdhanGuardRules.guarded(note, can, lost, at, now)) continue;
-                if (!note && (!SOUND.matcher(file).matches() || !new File(AdhanService.soundsDir(ctx), file).exists())) continue;
+                // (a recording gone since is no reason to drop the prayer: the service then gives its notification)
+                if (!note && !SOUND.matcher(file).matches()) continue;
                 Intent extras = extrasOf(ctx, saved, o);
                 int code = BASE + (o.optInt("id") & 0xFFFF);
                 if (AdhanGuardRules.setsExact(note, can, lost))

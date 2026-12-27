@@ -138,6 +138,13 @@ describe('the native side (F4)', () => {
     // no words in the code (they come from the page): CLAUDE.md §4, native-langs-0072-add160
     expect(plugin).not.toMatch(/"(Dhuhr|Asr|Prayer|الظهر|العصر)"/)
   })
+  it('a recording that is gone from the phone (a new edition took its place, the app closed before it planned again): the prayer comes as its notification, and a restart does not drop it (the review of 27 Dec, finding 6)', () => {
+    const service = code(`${PKG}/adhan/AdhanService.java`)
+    expect(service).toMatch(/!f\.exists\(\) \|\| !play\(f, [^{]*\{\s*AdhanAlarmPlugin\.notifyPrayer\(this, intent\);\s*stopNow\(\);/)
+    expect(service).toMatch(/catch \(Exception e\) \{\s*return false;/)
+    expect(plugin).toContain('if (!note && !SOUND.matcher(file).matches()) continue;')
+    expect(plugin).not.toContain('.exists()')
+  })
   it('one sound per prayer: a ring by any of the three alarms takes the prayer first; once rung, all three are cancelled', () => {
     expect(receiver.match(/if \(!AdhanAlarmPlugin\.claim\(ctx, id, at\)\) return;/g)).toHaveLength(2)
     expect(plugin).toContain('if (act == AdhanGuardRules.Act.RING && claim(ctx, id, at)) ring(ctx, intent, note);')

@@ -219,7 +219,7 @@ describe('the Android guards', () => {
     expect(code(`${PKG}/MainActivity.java`)).toContain('registerPlugin(com.alkhammashtalal.imuslim.suhoor.SuhoorAlarmPlugin.class);')
     expect(code(`${PKG}/suhoor/SuhoorAlarmPlugin.java`)).toContain('@CapacitorPlugin(name = "SuhoorAlarm")')
   })
-  it('the adhan’s service is as it was (b1a9715b4) but for what its notification opens (adhan-tap-1224); its receiver and plugin changed only for the guards (fix-f4-kb-1221) and that link', () => {
+  it('the adhan’s service is as it was (b1a9715b4) but for what its notification opens (adhan-tap-1224) and the prayer’s notification where its recording is gone (the review of 27 Dec, finding 6); its receiver and plugin changed only for the guards (fix-f4-kb-1221) and that link', () => {
     const was = execFileSync('git', ['show', `b1a9715b4:${PKG}/adhan/AdhanService.java`], { cwd: ROOT, encoding: 'utf8' })
     // the tap alone: the link with the prayer is made in AdhanAlarmPlugin.openIntent; how it rings and stops is untouched
     const tap: [string, string][] = [
@@ -228,6 +228,14 @@ describe('the Android guards', () => {
       ['        Intent open = new Intent(this, MainActivity.class).setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_SINGLE_TOP);\n        open.setData(android.net.Uri.parse("imuslim://today/times"));\n', ''],
       ['PendingIntent.getActivity(this, 0, open, ', 'PendingIntent.getActivity(this, 0, AdhanAlarmPlugin.openIntent(this, prayer), '],
       ['getString(R.string.adhan_stop) : stop);\n', 'getString(R.string.adhan_stop) : stop, intent.getStringExtra("prayer"));\n'],
+      // the recording gone or not playing: the prayer's own notification, where it stopped with nothing
+      [
+        '        if (f == null || !AdhanAlarmPlugin.SOUND.matcher(f.getName()).matches() || !f.exists()) {\n            stopNow();\n            return START_NOT_STICKY;\n        }\n        play(f, Math.max(0f, Math.min(1f, volume)));\n',
+        '        // The recording gone (a new edition took its place and the app closed before it planned again) or not playing: the\n        // prayer\'s own notification on its channel, never silence.\n        if (f == null || !AdhanAlarmPlugin.SOUND.matcher(f.getName()).matches() || !f.exists() || !play(f, Math.max(0f, Math.min(1f, volume)))) {\n            AdhanAlarmPlugin.notifyPrayer(this, intent);\n            stopNow();\n        }\n',
+      ],
+      ['    private void play(File f, float volume) {\n', '    private boolean play(File f, float volume) {\n'],
+      ['        } catch (Exception e) {\n            stopNow();\n            return;\n        }\n', '        } catch (Exception e) {\n            return false;\n        }\n'],
+      ['        session.setActive(true);\n    }\n', '        session.setActive(true);\n        return true;\n    }\n'],
     ]
     for (const [x] of tap) expect(was.split(x), x).toHaveLength(2)
     expect(read(`${PKG}/adhan/AdhanService.java`)).toBe(tap.reduce((t, [x, y]) => t.replace(x, y), was))
