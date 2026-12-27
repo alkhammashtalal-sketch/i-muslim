@@ -379,7 +379,8 @@
       for (var s = 0; s < starters.length; s++) {
         var last = starters[s][0]
         var first = starters[s][1]
-        if (first.offsetTop + (first.offsetHeight || 0) / 2 < last.offsetTop + (last.offsetHeight || 0)) {
+        // (where it would stand without the row gap it was given over it: a dot of 6 px is 4 px lower for it, with its middle under its own line)
+        if (first.offsetTop - starters[s][2].row + (first.offsetHeight || 0) / 2 < last.offsetTop + (last.offsetHeight || 0)) {
           put(last, starters[s][2].end, starters[s][2].gap)
           again = true
         }
