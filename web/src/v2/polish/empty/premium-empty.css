@@ -78,6 +78,27 @@ html[data-kb] .pe:not(.ak) {
   border-style: dashed;
   font-weight: 600;
 }
+/* ── no connection: one calm paper line under the head (item د; offline-line/OfflineLine.tsx) ── */
+.pe-offbar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 40px;
+  margin: 0 0 12px;
+  padding: 0 14px;
+  border-radius: 20px;
+  background: #fbeee2;
+  box-shadow: inset 0 0 0 1px rgba(160, 80, 40, 0.35);
+  color: #7a3b1e;
+  font-size: 0.84375rem;
+  font-weight: 700;
+  text-align: center;
+}
+.pe-offbar svg {
+  flex: none;
+}
+
 /* ── The page ── */
 .pe-main {
   position: relative;

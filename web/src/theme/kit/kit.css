@@ -114,6 +114,20 @@
   padding: 0 var(--ik-side) calc(48px + env(safe-area-inset-bottom));
   text-wrap: pretty;
 }
+/* no connection, said under the head (offline-line/OfflineLine.tsx) */
+.ik-off {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 10px 0 8px;
+  font-size: 0.84375rem;
+  line-height: 1.6;
+  color: var(--muted);
+}
+.ik-off svg {
+  flex: none;
+}
 /* where the app's floating bar shows, the page ends above it (as every page under the bar, v2-shell.css) */
 .has-v2-nav .ik-main {
   padding-bottom: calc(var(--v2-nav-h, 60px) + 44px + env(safe-area-inset-bottom));

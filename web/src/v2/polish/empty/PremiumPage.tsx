@@ -21,6 +21,7 @@ import { TimeLayer } from '../../daily/names/time-layers-lazy'
 import { goBack } from '../../daily/Screen'
 import { TODAY } from '../../daily/strings-today'
 import { lightOf } from '../../home/wcard/wcard-model'
+import { OfflineLine } from '../../../offline-line/OfflineLine'
 import type { InkAxes } from '../../ink-centre'
 import { useWholeWords } from '../../whole-words'
 import { markBack, pressTap, slideFrom, takeWay } from './motion-empty'
@@ -40,11 +41,12 @@ export const PE_FRAMES: Record<string, InkAxes> = {
   '.pe-sn': 'both',
   '.pe-grade': 'both',
   '.pe-word': 'both',
+  '.pe-offbar': 'both',
   '.ph-back': 'both',
 }
 
 /** What the night's stars keep clear of entire (TimeLayers.tsx PageStars `whole`). */
-const WHOLE = '.pe-frame, .pe-cart, .pe-table, .pe-panel, .pe-rahl, .pe-div, .pe-acts, .pe-nav, .pe-chips'
+const WHOLE = '.pe-offbar, .pe-frame, .pe-cart, .pe-table, .pe-panel, .pe-rahl, .pe-div, .pe-acts, .pe-nav, .pe-chips'
 
 export function PremiumPage({
   title,
@@ -122,6 +124,7 @@ export function PremiumPage({
       />
       <main id="main" className="pe-main">
         {light === 'night' && <TimeLayer part="stars" whole={whole ? `${WHOLE}, ${whole}` : WHOLE} />}
+        <OfflineLine className="pe-offbar" testId="pe-offbar" />
         {children}
       </main>
     </div>

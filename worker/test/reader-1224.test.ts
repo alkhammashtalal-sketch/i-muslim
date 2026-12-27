@@ -564,7 +564,7 @@ describe('the look holds to the rules', () => {
     for (const m of plays) expect(contrast(m[1], m[2])).toBeGreaterThanOrEqual(4.5)
   })
   it('«no connection» stands under the reading’s own bar, never over it at the clock', () => {
-    expect(read('web/src/App.tsx')).toContain('{!online && !premiumAsk && !inReading && (')
+    expect(read('web/src/App.tsx')).toContain('{!online && !premiumAsk && !inReading && !ownLine && (')
     const parts = read('web/src/quran/read/ReaderParts.tsx')
     const bar = parts.slice(parts.indexOf('export function ReadingTop('), parts.indexOf('export function ReadingPlayer('))
     expect(bar.split('className="banner banner-offline" role="status"')).toHaveLength(2)

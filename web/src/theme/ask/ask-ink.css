@@ -95,19 +95,6 @@
 }
 
 /* ---------- The question ---------- */
-.aq-off {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  margin: 10px 0 8px;
-  font-size: 0.84375rem;
-  line-height: 1.6;
-  color: var(--muted);
-}
-.aq-off svg {
-  flex: none;
-}
 .aq-turns {
   display: flex;
   flex-direction: column;

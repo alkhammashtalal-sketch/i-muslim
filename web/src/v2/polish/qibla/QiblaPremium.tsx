@@ -40,6 +40,7 @@ import { TimeLayer } from '../../daily/names/time-layers-lazy'
 import { lightOf } from '../../home/wcard/wcard-model'
 import { InkDraw } from '../../in-style'
 import { useWholeWords } from '../../whole-words'
+import { OfflineLine } from '../../../offline-line/OfflineLine'
 import { PE_FRAMES } from '../empty/PremiumPage'
 import { markBack, pressTap, slideFrom, takeWay } from '../empty/motion-empty'
 import { loadQiblaRemind, saveQiblaRemind, useQiblaRemind } from './qibla-remind-prefs'
@@ -262,6 +263,7 @@ export default function QiblaPremium() {
           </button>
         )}
         <main id="main" className="qp-main">
+          <OfflineLine className="pe-offbar" testId="pe-offbar" />
           {place && bearing != null ? (
             <>
               <div className="qp-dial" data-testid="qp-compass-card">
