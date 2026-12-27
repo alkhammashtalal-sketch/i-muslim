@@ -34,12 +34,16 @@ adhkarlist-medium adhkarpage-medium times-large ayah-large hadith-large mawaqif-
 name2-large salaf-large qudsi-large dayw-large links-large sun-sky-small sun-sky-medium sun-sky-large sun-lapis-small sun-lapis-medium
 sun-lapis-large sun-gilded-small sun-gilded-medium sun-gilded-large sun-shamsa-small sun-shamsa-medium sun-shamsa-large""".split()
 # no ornament in any language: words, signs or buttons fill its corner, or the place has none of the app's own frame
-NEVER = {'dayw-small', 'adhkarlist-medium', 'adhkarpage-medium', 'links-large', 'sun-sky-small', 'sun-sky-medium', 'sun-sky-large', 'sun-lapis-small', 'sun-gilded-small'}
+NEVER = {'dayw-small', 'adhkarlist-medium', 'adhkarpage-medium', 'links-large', 'sun-sky-small', 'sun-sky-medium', 'sun-sky-large', 'sun-lapis-small', 'sun-gilded-small',
+         'sun-shamsa-small', 'sun-shamsa-medium', 'sun-shamsa-large'}
 # a title too long for it in these languages, on every phone
-BARE = {'next-small': 'vi', 'wird-small': 'bn ru sw so tl ml vi', 'fastlist-small': 'fr es ru so am tl pt it'}
+BARE = {'next-small': 'vi', 'wird-small': 'ru sw so tl ml vi', 'fastlist-small': 'fr es ru so am tl pt it'}
 
 # and at night alone: «الصيام» small is then the fasting's calendar itself
 BARE_AT_NIGHT = {'fasting-small': BARE['fastlist-small']}
+# by night two stars of the plain sky stand side by side beside the moon, 15.5 across together, and make way for the ornament: their place, in
+# points, where no view writes
+TWO_STARS = {'sun-lapis-medium': (316, 28, 340, 48), 'sun-gilded-medium': (316, 28, 340, 48)}
 
 
 def changed(a: np.ndarray, b: np.ndarray) -> np.ndarray:
@@ -77,14 +81,16 @@ def measure(occ: np.ndarray, bare: np.ndarray, words: Image.Image, k: float) -> 
     return {**box, 'gap': round(gap, 1)}
 
 
-def lost(plain: np.ndarray, bare: np.ndarray, k: float) -> bool:
+def lost(plain: np.ndarray, bare: np.ndarray, k: float, stars: tuple = ()) -> bool:
     """Whether anything larger than a star of the sky differs between the plain day and the occasion's, its ornament apart. What is lighter
-    and what is darker are taken apart: a star that moved a little is two stars, not one long word."""
+    and what is darker are taken apart: a star that moved a little is two stars, not one long word. `stars`: TWO_STARS."""
     more = (plain - bare).sum(2) > 0
     for side in (more, ~more):
         parts, _ = nd.label(nd.binary_dilation(changed(plain, bare) & side, iterations=max(1, int(round(k)))))
-        if any(max(s[0].stop - s[0].start, s[1].stop - s[1].start) / k > 13 for s in nd.find_objects(parts)):
-            return True
+        for s in nd.find_objects(parts):
+            y0, y1, x0, x1 = (v / k for v in (s[0].start, s[0].stop, s[1].start, s[1].stop))
+            if max(y1 - y0, x1 - x0) > 13 and not (stars and x0 >= stars[0] and y0 >= stars[1] and x1 <= stars[2] and y1 <= stars[3]):
+                return True
     return False
 
 
@@ -117,7 +123,7 @@ def main() -> int:
                     bad.append(f'{name}: missing (the pictures are not of one size)'); continue
                 k = pics['plain'].width / SIZE[a.device][w.rsplit('-', 1)[1]]
                 px = {kind: np.asarray(p, int) for kind, p in pics.items()}
-                if lost(px['plain'], px['bare'], k):
+                if lost(px['plain'], px['bare'], k, TWO_STARS.get(w, ()) if moment == 'night' else ()):
                     bad.append(f'{name}: lost')
                 for kind in ('ramadan', 'eidFitr'):
                     r = measure(px[kind], px['bare'], pics['words'], k)
