@@ -34,6 +34,8 @@ export async function applySkyTest() {
   }
   try {
     deviceStorage.setItem('muslim.welcome.v1', '1')
+    // and past what the first opening tells is newly on (v2/journey): over the home it would be the thing measured and pictured
+    deviceStorage.setItem('muslim.journey.v1', JSON.stringify({ v: 1, asked: {}, dismissed: {}, done: { at: '2026-12-01T00:00:00.000Z', how: 'later', kind: 'upgrade' } }))
     if (t.place) deviceStorage.setItem('muslim.place.v1', JSON.stringify(t.place))
     // the reading mode's shots each from a fresh day: no place kept, nothing counted
     if (t.focus) for (const k of ['muslim.adhkar.focus.v1', 'muslim.adhkar.v1']) deviceStorage.removeItem(k)

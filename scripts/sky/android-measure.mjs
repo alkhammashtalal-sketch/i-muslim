@@ -100,7 +100,7 @@ for (let i = 0; i < 240 && !(await c.evaluate("!!document.querySelector('.wl, .d
 await sleep(1500)
 const place = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city', country: 'SA' }
 const settings = { lang: 'ar', content: 'ar', fontSize: 'md', simple: false, ...(look === 'original' ? {} : { look }), ...(qibla === 'B' ? {} : { qibla }) }
-const kv = { 'imuslim.settings.v1': JSON.stringify(settings), 'muslim.place.v1': JSON.stringify(place), 'muslim.welcome.v1': '1' }
+const kv = { 'imuslim.settings.v1': JSON.stringify(settings), 'muslim.place.v1': JSON.stringify(place), 'muslim.welcome.v1': '1', 'muslim.journey.v1': JSON.stringify({ v: 1, asked: {}, dismissed: {}, done: { at: '2026-12-01T00:00:00.000Z', how: 'later', kind: 'upgrade' } }) }
 await c.evaluate(`(async () => { const P = window.Capacitor.Plugins.Preferences; const kv = ${JSON.stringify(kv)};
   for (const [key, value] of Object.entries(kv)) { await P.set({ key, value }); localStorage.setItem(key, value) } return true })()`)
 await sleep(1000)

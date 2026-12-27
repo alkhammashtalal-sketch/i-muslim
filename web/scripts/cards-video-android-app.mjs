@@ -33,6 +33,8 @@ try {
   // the welcome page shows at each opening (CLAUDE.md §8): «ابدأ»
   const start = page.getByTestId('welcome-start')
   if (await start.isVisible().catch(() => false)) await start.click()
+  // and, at the first opening of 1.4.0, what is newly on (v2/journey): «لاحقًا»
+  await page.getByTestId('journey-later').click({ timeout: 5_000 }).catch(() => undefined)
   await page.evaluate((a) => {
     history.pushState({}, '', `/quran/${a}?lang=ar`)
     dispatchEvent(new PopStateEvent('popstate'))
