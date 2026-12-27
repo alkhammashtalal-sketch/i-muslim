@@ -70,6 +70,9 @@ jobs:
       - run: cd worker && npm ci
       # the image has Google Chrome (images/macos/macos-15-arm64-Readme.md)
       - run: cd web && npm ci && "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --version
+      # some look at a page in Playwright's WebKit as well (and skip themselves where it is not)
+      - if: ${{ !startsWith(inputs.only, 'e2e/rules-screens') }}
+        run: cd web && npx playwright install webkit
       - name: The specs
         run: |
           cd web
