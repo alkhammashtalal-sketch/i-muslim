@@ -99,6 +99,34 @@ enum MWInk {
         let ascent = CTFontGetAscent(font), descent = CTFontGetDescent(font)
         return (descent - ascent) / 2 + (ink.maxY + ink.minY) / 2
     }
+
+    /// How wide a line stands, with the system's own letters where the font has none (Malayalam, Tamil, Bengali and others in Plex).
+    static func width(_ text: String, font name: String, _ size: CGFloat) -> CGFloat {
+        let key = NSAttributedString.Key(kCTFontAttributeName as String)
+        let line = CTLineCreateWithAttributedString(NSAttributedString(string: text, attributes: [key: CTFontCreateWithName(name as CFString, size, nil)]))
+        return CGFloat(CTLineGetTypographicBounds(line, nil, nil, nil))
+    }
+
+    /// The least width a name needs on two lines, broken between its words.
+    static func twoLines(_ name: String, _ size: CGFloat) -> CGFloat {
+        let words = name.split(whereSeparator: { $0.isWhitespace }).map(String.init)
+        let w = { (part: ArraySlice<String>) in width(part.joined(separator: " "), font: MWFont.plexName(.regular), size) }
+        guard words.count > 1 else { return w(words[...]) }
+        return (1..<words.count).map { max(w(words[..<$0]), w(words[$0...])) }.min() ?? 0
+    }
+
+    /// A prayer's name and its time in a row `room` wide, 6 between them, both at 15 where they fit: the name stands whole on two
+    /// lines at the most, no word of it broken. Where a long time («വൈകുന്നേരം 3:20») left it less than that it was drawn a letter to
+    /// a line (27 December 2026): both come down together then, neither under 9.5 while both can be.
+    static func row(name: String, time: String, room: CGFloat) -> (name: CGFloat, time: CGFloat) {
+        let word = twoLines(name, 15)
+        let clock = width(time, font: MWFont.plexName(.semibold), 15)
+        // (half a point is the room of a rounding)
+        let k = (room - 6.5) / max(1, word + clock)
+        if k >= 1 { return (15, 15) }
+        if k * 15 >= 9.5 { return (15 * k, 15 * k) }
+        return (max(8, 15 * (room - 6.5 - clock * 9.5 / 15) / max(1, word)), 9.5)
+    }
 }
 
 // MARK: - Images

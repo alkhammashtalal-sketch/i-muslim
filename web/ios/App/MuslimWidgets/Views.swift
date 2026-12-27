@@ -1262,7 +1262,13 @@ struct TimeRow: View {
     /// stop; the lapis deepened, #0e2148, gives 5.1:1 and 7.8:1 (web/src/v2/daily/sunan.ts PILL, measured there).
     static let onGold = Color(hex: 0x0e2148)
 
+    /// What a row of the two columns has for its name and its time, in the board's points (TodayTimesView `table`: 18 at the sides and
+    /// between the columns, 12 at each end of the row).
+    static let room = (Board.large.width - 3 * 18) / 2 - 24
+
     var body: some View {
+        let name = time.sunan?.name ?? time.name
+        let size = MWInk.row(name: name, time: time.text, room: TimeRow.room)
         ZStack(alignment: .top) {
             // A row with no line keeps the line's room (one line of the name and one of the line), so the two columns
             // stay side by side; a name on two lines ("Middle of the night") is as tall already and adds nothing.
@@ -1278,15 +1284,15 @@ struct TimeRow: View {
                 HStack(spacing: 6 * s) {
                     // A long name wraps to a second line rather than being cut; the time keeps its width.
                     // Friday's Dhuhr is «الجمعة» here (add-on 0072-add67 §1), the file's row name.
-                    Text(time.sunan?.name ?? time.name)
-                        .font(MWFont.plex(15 * s))
+                    Text(name)
+                        .font(MWFont.plex(size.name * s))
                         .foregroundColor(isNext ? TimeRow.onGold : MW.rowText)
                         .lineLimit(2)
                         .minimumScaleFactor(0.7)
                         .fixedSize(horizontal: false, vertical: true)
                     Spacer(minLength: 0)
                     Text(time.text)
-                        .font(MWFont.plex(15 * s, .semibold))
+                        .font(MWFont.plex(size.time * s, .semibold))
                         .foregroundColor(isNext ? TimeRow.onGold : MW.ink)
                         .lineLimit(1)
                         .minimumScaleFactor(0.6)
