@@ -176,6 +176,9 @@ for (const look of LOOKS)
         await page.waitForTimeout(400)
         const off = sz.top ? await area() : null
         const edgeOff = await foot()
+        // the app's own strip where it has always stood, on a page of the store's drawing without the app's header: its upper edge is the
+        // area's foot, to the point (never in «حبر», where the line is under each page's head)
+        const strip = await page.evaluate((top) => [...document.querySelectorAll('.banner-offline')].some((e) => Math.abs(e.getBoundingClientRect().top - top) < 1), sz.top)
         let got = await lines(page)
         // the month opens at its own day, further down: the line is at the page's top, where the head is
         if (key === 'month' && got.length === 1 && got[0].y < 0) {
@@ -192,6 +195,7 @@ for (const look of LOOKS)
         const most = online && off ? await apart(page, online, off, key === 'qibla' ? 'patches' : 'points') : 0
         if (before) bad.push(`${key}: said with a connection`)
         if (got.length !== 1) bad.push(`${key}: said ${got.length} times`)
+        if (strip && look === 'ink' && sz.top) bad.push(`${key}: the app's strip in «حبر»`)
         const start = await page.getByTestId('mihrab-home').isVisible()
         if (start !== (key === 'home' || (['ask', 'words'].includes(key) && look === 'store'))) bad.push(`${key}: ${start ? 'the start' : 'not the start'}`)
         if (start && sz.top) {
@@ -199,7 +203,7 @@ for (const look of LOOKS)
           for (const g of got) if (g.seen) bad.push(`${key}: the start's picture changed (${g.by}, at ${g.y})`)
         } else for (const g of got) if (!g.seen) bad.push(`${key}: covered (${g.by}, at ${g.y})`)
         if (close.length && !start) bad.push(`${key}: nearer than 8 to the line: ${close.join(', ')}`)
-        if (edgeOff > Math.max(3, edge + 1)) bad.push(`${key}: an edge at the area's foot (${edgeOff.toFixed(1)} of 255, ${edge.toFixed(1)} with a connection)`)
+        if (!strip && edgeOff > Math.max(3, edge + 1)) bad.push(`${key}: an edge at the area's foot (${edgeOff.toFixed(1)} of 255, ${edge.toFixed(1)} with a connection)`)
         // (the band that was behind the clock stood over 60 by the mean of its patches; the qibla's stars move by 8)
         if (most > (key === 'qibla' ? 12 : 3)) bad.push(`${key}: the status area changed (${most} of 255)`)
         await ctx.setOffline(false)
