@@ -43,6 +43,7 @@ import { useWholeWords } from '../../whole-words'
 import { PE_FRAMES } from '../empty/PremiumPage'
 import { markBack, pressTap, slideFrom, takeWay } from '../empty/motion-empty'
 import { loadQiblaRemind, saveQiblaRemind, useQiblaRemind } from './qibla-remind-prefs'
+import { nearKaaba, nearKaabaText } from '../../../daily/near-kaaba'
 import { declinationTile, kaabaKm, MAKKAH_TZ, sunOverKaaba, sunSeen, toMinute } from './qibla-sun'
 import { QIBLA_PREMIUM_TEXT } from './strings-qibla-premium'
 import { useQiblaSensor, type Sensor } from './use-qibla-sensor'
@@ -131,6 +132,8 @@ export type QiblaPage = {
   place: string | null
   /** Read from the phone's own location. */
   auto: boolean
+  /** Within reach of the Kaaba, where the direction alone is not enough (daily/near-kaaba.ts). */
+  near: boolean
   openPlace: () => void
   setPlace: (p: Parameters<ReturnType<typeof usePlace>[1]>[0]) => void
   /** The dial (faint without a place, as its parent draws it). */
@@ -265,6 +268,11 @@ export default function QiblaPremium() {
                 {OCTOBER ? <Compass bearing={bearing} heading={heading ?? 0} aligned={aligned} /> : <QiblaDial bearing={bearing} heading={heading ?? 0} live={sensor === 'on' && heading != null} aligned={aligned} />}
               </div>
               <div className="qp-words">
+              {nearKaaba(place) && (
+                <p className="qp-near" data-testid="qibla-near">
+                  {nearKaabaText(lang)}
+                </p>
+              )}
               {sensor === 'on' && advice ? (
                 <>
                   <p className={`qp-adv${aligned ? ' is-ok' : ''}`} aria-hidden="true" data-testid="qp-advice">
@@ -363,6 +371,7 @@ export default function QiblaPremium() {
     return draw({
       place: place && (placeName ?? s.placeTitle),
       auto: place?.source === 'gps',
+      near: !!place && nearKaaba(place),
       openPlace: () => setSheet(true),
       setPlace,
       dial: OCTOBER ? <Compass bearing={bearing ?? 0} heading={heading ?? 0} aligned={aligned} /> : <QiblaDial bearing={bearing} heading={heading ?? 0} live={sensor === 'on' && heading != null} aligned={aligned} />,

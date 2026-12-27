@@ -20,9 +20,10 @@
 import type { InstallKind } from './first-run-defaults'
 
 /** What the journey may ask, in this order. `exactAlarm` and `dnd` are Android's pages in the system's settings (no
- *  prompt there): `exactAlarm` is opened from the same tap (the adhan's minute depends on it), `dnd` only from its card. */
-export type Perm = 'location' | 'notifications' | 'alarms' | 'exactAlarm' | 'dnd' | 'critical'
-export const PERM_ORDER: readonly Perm[] = ['location', 'notifications', 'alarms', 'exactAlarm', 'critical', 'dnd']
+ *  prompt there): `exactAlarm` is opened from the same tap (the adhan's minute depends on it), `dnd` only from its card.
+ *  `background` (Android): that the maker lets the app work closed (android/background.ts); never a step, only a card. */
+export type Perm = 'location' | 'notifications' | 'alarms' | 'exactAlarm' | 'background' | 'dnd' | 'critical'
+export const PERM_ORDER: readonly Perm[] = ['location', 'notifications', 'alarms', 'exactAlarm', 'background', 'critical', 'dnd']
 /** As the systems answer: 'prompt' not asked yet; 'unsupported' the phone has no such thing (AlarmKit before iOS 26). */
 export type PermState = 'granted' | 'denied' | 'prompt' | 'unsupported'
 
@@ -170,7 +171,7 @@ export const cardWanted = (st: PermState | undefined): boolean => st === 'denied
 export const cardAction = (st: PermState | undefined): 'ask' | 'settings' => (st === 'prompt' ? 'ask' : 'settings')
 
 /** The card's order: what the adhan needs first. */
-const CARD_ORDER: readonly Perm[] = ['notifications', 'location', 'exactAlarm', 'alarms', 'dnd']
+const CARD_ORDER: readonly Perm[] = ['notifications', 'location', 'exactAlarm', 'background', 'alarms', 'dnd']
 const DAY_MS = 86_400_000
 /** Less than a day from `at`. A date more than a day ahead was written while the phone's clock was wrong: it holds nothing back. */
 const today = (at: string, now: Date) => Math.abs(now.getTime() - Date.parse(at)) < DAY_MS

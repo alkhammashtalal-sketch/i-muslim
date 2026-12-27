@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8" ?>
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" xmlns:tools="http://schemas.android.com/tools">
     <!-- Backup without the re-downloadable folders, and the interface's ten languages in Android's per-app language
          setting (reply 0066; res/xml). -->
     <application
@@ -205,9 +205,12 @@
     <!-- Voice questions (the microphone button; docs/PRIVACY.md): the web view's getUserMedia, asked for on the press. -->
     <uses-permission android:name="android.permission.RECORD_AUDIO" />
     <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
-    <!-- «استعمل موقعي» (prayer times, qibla, nearby mosques): the position stays on the device; asked for on the press. -->
+    <!-- «استعمل موقعي» (prayer times, qibla, nearby mosques): the position stays on the device; asked for on the press. The
+         approximate one alone: the app has never asked the phone for more (web/src/daily/location.ts, enableHighAccuracy: false),
+         two kilometres move a prayer by seconds, and from 27 January 2027 Google Play lets an app hold the precise one only on a
+         declaration it accepts (support.google.com/googleplay/android-developer/answer/17033915). Removed from any library too. -->
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
-    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" tools:node="remove" />
     <!-- The recitation going on with the screen off, with its controls on the lock screen (reply 0067): a media
          playback service in the foreground, only while a recitation plays or is paused. -->
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />

@@ -5,6 +5,7 @@
 // Android's settings pages are in android/journey-android.ts, behind isAndroid() (CLAUDE.md §14).
 import { LocalNotifications } from '@capacitor/local-notifications'
 import { isAndroid, platform } from './platform'
+import { anyPrayerBell } from './adhan-try'
 import { acceptDefaults, declineRows, DEFAULTS_LIVE, firstRun, journeyRows, type JourneyRow } from './first-run-defaults'
 import { deviceStorage } from '../storage/device'
 import { cardAction, cardShown, dismissCard, journeyDue, JOURNEY_KEY, nextCard, readLedger, runJourney, skipJourney, stepsFor, type Device, type Features, type JourneyDeps, type JourneyLedger, type Perm, type PermState } from './permission-journey'
@@ -106,7 +107,7 @@ export async function checkPerm(p: Perm, once: PermState = 'prompt'): Promise<Pe
     case 'location': {
       const { Geolocation } = await import('@capacitor/geolocation')
       const st = await Geolocation.checkPermissions()
-      return st.coarseLocation === 'granted' ? 'granted' : answer(st.location, once)
+      return answer(st.coarseLocation ?? st.location, once)
     }
     case 'notifications':
       return answer((await LocalNotifications.checkPermissions()).display, once)
@@ -121,6 +122,8 @@ export async function checkPerm(p: Perm, once: PermState = 'prompt'): Promise<Pe
       return isAndroid() ? (await import('./android/journey-android')).exactForJourney() : 'unsupported'
     case 'dnd':
       return isAndroid() ? (await import('./android/journey-android')).dndNow() : 'unsupported'
+    case 'background':
+      return isAndroid() ? (await import('./android/background')).backgroundNow() : 'unsupported'
     case 'critical':
       // the entitlement is not in the app (App.entitlements): never asked
       return 'unsupported'
@@ -132,8 +135,9 @@ export async function requestPerm(p: Perm): Promise<PermState> {
   switch (p) {
     case 'location': {
       const { Geolocation } = await import('@capacitor/geolocation')
-      const st = await Geolocation.requestPermissions({ permissions: ['location', 'coarseLocation'] })
-      return st.coarseLocation === 'granted' ? 'granted' : answer(st.location)
+      // the approximate one alone (AndroidManifest.xml; the iPhone has one prompt for both)
+      const st = await Geolocation.requestPermissions({ permissions: ['coarseLocation'] })
+      return answer(st.coarseLocation ?? st.location)
     }
     case 'notifications':
       return answer((await LocalNotifications.requestPermissions()).display)
@@ -146,6 +150,7 @@ export async function requestPerm(p: Perm): Promise<PermState> {
       return isAndroid() ? (await import('./android/journey-android')).openExact() : 'unsupported'
     case 'dnd':
       return isAndroid() ? (await import('./android/journey-android')).openDnd() : 'unsupported'
+    case 'background': // a card's settings page only, never asked
     case 'critical':
       return 'unsupported'
   }
@@ -230,12 +235,14 @@ export async function laterJourney(lang: string, choice: JourneyChoice): Promise
   await (await import('./device')).rescheduleAlerts(lang)
 }
 
-/** The permissions what is on needs now, for the cards (Android: DND access with the adhan always on). */
+/** The permissions what is on needs now, for the cards (Android: DND access with the adhan always on, and the maker's leave to
+ *  work closed). */
 export function neededNow(): Perm[] {
   const d = thisDevice()
   const f = featuresNow()
   const out = stepsFor(d, f).filter((p) => p !== 'critical')
   if (d.os === 'android' && f.alerts && f.adhanAlways) out.push('dnd')
+  if (d.os === 'android' && anyPrayerBell(loadPushPrefs().bells)) out.push('background')
   return out
 }
 
@@ -250,7 +257,13 @@ export async function cardNow(now = new Date()): Promise<{ perm: Perm; action: '
   }
   const { savedPlace } = await import('../daily/location')
   const ledger = loadLedger()
-  const p = nextCard({ ledger, states, needed, hasPlace: !!savedPlace(), now })
+  // «ليس الآن», or the maker's card answered, holds back what an app cannot know; restricted by Android itself since, it is told again,
+  // once a day until it is not
+  // (the answer itself is kept: once Android lets the app work again, the maker's card already answered does not come back)
+  const shut = ledger.dismissed.background
+  let seen = ledger
+  if (shut && Math.abs(now.getTime() - Date.parse(shut)) >= 86_400_000 && needed.includes('background') && (await (await import('./android/background')).closedNow()) === false) seen = { ...ledger, dismissed: { ...ledger.dismissed, background: undefined } }
+  const p = nextCard({ ledger: seen, states, needed, hasPlace: !!savedPlace(), now })
   if (!p) return null
   saveLedger(cardShown(ledger, p, now))
   return { perm: p, action: cardAction(states[p]) }
@@ -261,7 +274,8 @@ export const closeCard = (p: Perm) => saveLedger(dismissCard(loadLedger(), p))
 
 /** The card's button, from the person's tap: the system's prompt when never asked (recorded, never asked again; the
  *  after-work as in the journey), else the system's page for that permission («فعّل من الإعدادات»). Returns the answer
- *  when asked. */
+ *  when asked; and 'granted' for the maker's switch, which no app can read: that card has said its word, and never comes back
+ *  (the row of «فحص الأذان» stays). Where the phone itself says the app is restricted, it comes back until it is not. */
 export async function openCard(p: Perm, action: 'ask' | 'settings', lang: string): Promise<PermState | null> {
   if (action === 'ask') {
     let st: PermState = 'denied'
@@ -276,6 +290,10 @@ export async function openCard(p: Perm, action: 'ask' | 'settings', lang: string
     return st
   }
   await openSettings(p, lang)
+  if (p === 'background' && (await (await import('./android/background')).closedNow().catch(() => undefined)) !== false) {
+    closeCard(p)
+    return 'granted'
+  }
   return null
 }
 
@@ -284,6 +302,7 @@ async function openSettings(p: Perm, lang: string): Promise<void> {
     const { runFix } = await import('./adhan-check-device')
     return runFix(p === 'notifications' ? 'settings' : p === 'exactAlarm' ? 'exact' : 'dnd', lang, () => undefined)
   }
+  if (p === 'background') return (await import('./adhan-check-device')).runFix('background', lang, () => undefined)
   // location and the alarms: the app's own page in the settings
   if (isAndroid()) await import('./android/adhan-alarm').then((a) => a.AdhanService.openAppSettings()).catch(() => undefined)
   else await import('./alert-sounds-device').then((a) => a.AlertSounds.openSettings({ notifications: false })).catch(() => undefined)

@@ -37,6 +37,10 @@ type Plugin = {
   openDndSettings(): Promise<void>
   /** The app's own page in the system settings (its notifications), from the person's tap. */
   openAppSettings(): Promise<void>
+  /** Whether the system lets the app work while closed, and the maker (background.ts). */
+  background(): Promise<{ restricted: boolean; exempt: boolean; maker: string }>
+  /** The maker's own page for apps that start by themselves, or the app's page in the settings, from the person's tap. */
+  openBackgroundSettings(): Promise<void>
 }
 export const AdhanService = registerPlugin<Plugin>('AdhanService')
 

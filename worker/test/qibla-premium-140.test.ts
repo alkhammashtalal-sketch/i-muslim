@@ -133,6 +133,9 @@ describe('off: the screen and the alerts as they were (ramadan-148)', () => {
         .replace("import { InStyle } from '../in-style'\n", '')
         .replace('export function Compass({ bearing, heading, aligned }', 'function Compass({ bearing, heading, aligned }')
         .replace('export const KaabaArt = memo(', 'const KaabaArt = memo(')
+        // near the Kaaba the direction is not enough, and the page says so (daily/near-kaaba.ts, play-location-1227.test.ts: 27 December 2026)
+        .replace("import { nearKaaba, nearKaabaText } from '../../daily/near-kaaba'\n", '')
+        .replace(/            \{place && nearKaaba\(place\) && \(\n[\s\S]*?\n            \)\}\n/, '')
     expect(strip(read('web/src/v2/daily/Qibla.tsx'))).toBe(base)
   })
   it('daily/qibla.ts and native/heading.ts byte for byte as on ramadan-148', () => {

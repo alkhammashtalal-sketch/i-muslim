@@ -5,6 +5,7 @@
 // goes to the background. Facing the qibla (±3°): the ring glows and one light tap. The degrees from north under it.
 // A tap opens the full qibla screen. When the compass cannot be trusted, one short note above the gem says what to do
 // (and, for location, a button to the app's page in Settings). The rules are in qibla-gem.ts.
+import { locationRefused } from '../../../daily/location'
 import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from 'react'
 import type { Lang } from '../../../../../shared/api'
 import { headingFromNative, qiblaBearing, trueFromAndroidAlpha } from '../../../daily/qibla'
@@ -52,7 +53,7 @@ export function pickSource(at: () => LatLng): HeadingSource | 'needs-gesture' {
 async function locationOff(): Promise<boolean> {
   const { Geolocation } = await import('@capacitor/geolocation')
   try {
-    return (await Geolocation.checkPermissions()).location === 'denied'
+    return locationRefused(await Geolocation.checkPermissions())
   } catch {
     return true
   }

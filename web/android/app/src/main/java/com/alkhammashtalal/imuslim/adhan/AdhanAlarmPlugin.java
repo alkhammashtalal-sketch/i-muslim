@@ -1,5 +1,6 @@
 package com.alkhammashtalal.imuslim.adhan;
 
+import android.app.ActivityManager;
 import android.app.AlarmManager;
 import android.app.Notification;
 import android.app.NotificationManager;
@@ -9,6 +10,7 @@ import android.content.Intent;
 import android.content.SharedPreferences;
 import android.net.Uri;
 import android.os.Build;
+import android.os.PowerManager;
 import android.provider.Settings;
 import androidx.core.app.NotificationCompat;
 import androidx.core.content.ContextCompat;
@@ -20,6 +22,7 @@ import com.getcapacitor.Plugin;
 import com.getcapacitor.PluginCall;
 import com.getcapacitor.PluginMethod;
 import com.getcapacitor.annotation.CapacitorPlugin;
+import java.util.Locale;
 import java.util.regex.Pattern;
 import org.json.JSONArray;
 import org.json.JSONObject;
@@ -34,6 +37,7 @@ import org.json.JSONObject;
  *     only from the person's tap after the app's explanation;
  *   - schedule: replaces every adhan alarm with the given ones (AlarmManager.setExactAndAllowWhileIdle, an explicit
  *     broadcast to AdhanReceiver), and keeps them so a restart of the phone sets them again;
+ *   - background and openBackgroundSettings: whether the maker lets the app work closed, and its page (background.ts);
  *   - stop: ends an adhan that plays.
  * Without the grant nothing exact is set and the prayer's notification rings the short adhan on its channel (the plan
  * B). Each prayer also has an inexact guard (AdhanGuardRules, fake-clock F4), so the grant withdrawn with the app closed
@@ -114,6 +118,70 @@ public class AdhanAlarmPlugin extends Plugin {
                 getContext().startActivity(d);
             } catch (RuntimeException ignored) {}
         }
+        call.resolve();
+    }
+
+    /** Whether the system lets the app work while it is closed (web/src/native/android/background.ts): the restriction of
+     *  its background work, the battery's saving, and the maker, whose own switch no app can read. */
+    @PluginMethod
+    public void background(PluginCall call) {
+        JSObject r = new JSObject();
+        // A maker's changed system may throw here, and what a plugin's method throws closes the app: no answer is then «not known».
+        try {
+            Context ctx = getContext();
+            ActivityManager am = ctx.getSystemService(ActivityManager.class);
+            PowerManager pm = ctx.getSystemService(PowerManager.class);
+            r.put("restricted", am != null && am.isBackgroundRestricted());
+            r.put("exempt", pm != null && pm.isIgnoringBatteryOptimizations(ctx.getPackageName()));
+            r.put("maker", (Build.MANUFACTURER + " " + Build.BRAND).toLowerCase(Locale.ROOT));
+        } catch (RuntimeException e) {
+            r = new JSObject();
+        }
+        call.resolve(r);
+    }
+
+    /** The makers' pages for the apps that start by themselves, from AutoStarter (github.com/judemanutd/AutoStarter, MIT, © 2018
+     *  Jude Fernandes), and Honor's own since it left Huawei. A page a device does not have, or keeps for its own apps (Huawei
+     *  and Honor since 2020), is passed over: each is tried in turn, the app's page in the settings last. */
+    private static final String[][] MAKER_PAGES = {
+        { "com.hihonor.systemmanager", "com.hihonor.systemmanager.startupmgr.ui.StartupNormalAppListActivity" },
+        { "com.hihonor.systemmanager", "com.hihonor.systemmanager.appcontrol.activity.StartupAppControlActivity" },
+        { "com.huawei.systemmanager", "com.huawei.systemmanager.startupmgr.ui.StartupNormalAppListActivity" },
+        { "com.huawei.systemmanager", "com.huawei.systemmanager.appcontrol.activity.StartupAppControlActivity" },
+        { "com.miui.securitycenter", "com.miui.permcenter.autostart.AutoStartManagementActivity" },
+        { "com.coloros.safecenter", "com.coloros.safecenter.permission.startup.StartupAppListActivity" },
+        { "com.coloros.safecenter", "com.coloros.safecenter.startupapp.StartupAppListActivity" },
+        { "com.oppo.safe", "com.oppo.safe.permission.startup.StartupAppListActivity" },
+        { "com.vivo.permissionmanager", "com.vivo.permissionmanager.activity.BgStartUpManagerActivity" },
+        { "com.iqoo.secure", "com.iqoo.secure.ui.phoneoptimize.BgStartUpManager" },
+        { "com.asus.mobilemanager", "com.asus.mobilemanager.autostart.AutoStartActivity" },
+        { "com.letv.android.letvsafe", "com.letv.android.letvsafe.AutobootManageActivity" },
+        { "com.transsion.phonemaster", "com.cyin.himgr.autostart.AutoStartActivity" },
+    };
+
+    @PluginMethod
+    public void openBackgroundSettings(PluginCall call) {
+        Context ctx = getContext();
+        boolean restricted = false;
+        try {
+            ActivityManager am = ctx.getSystemService(ActivityManager.class);
+            restricted = am != null && am.isBackgroundRestricted();
+        } catch (RuntimeException ignored) {}
+        // Restricted by Android itself: its switch is on the app's own page, not the maker's.
+        if (!restricted) {
+            for (String[] p : MAKER_PAGES) {
+                try {
+                    ctx.startActivity(new Intent().setClassName(p[0], p[1]).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
+                    call.resolve();
+                    return;
+                } catch (RuntimeException ignored) {}
+            }
+        }
+        Intent d = new Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:" + ctx.getPackageName()));
+        d.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+        try {
+            ctx.startActivity(d);
+        } catch (RuntimeException ignored) {}
         call.resolve();
     }
 

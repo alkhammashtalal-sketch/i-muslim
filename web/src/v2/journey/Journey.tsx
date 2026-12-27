@@ -116,7 +116,7 @@ export function JourneyPage({ lang, onDone, device }: { lang: string; onDone: ()
   }
   const toggleRow = (r: JourneyRow) => setOff((o) => (o.includes(r) ? o.filter((x) => x !== r) : [...o, r]))
 
-  const permText: Record<Exclude<Perm, 'critical'>, { icon: ReactElement; name: string; why: string }> = {
+  const permText: Record<Exclude<Perm, 'critical' | 'background'>, { icon: ReactElement; name: string; why: string }> = {
     location: { icon: <Pin />, name: t.location, why: t.locationWhy },
     notifications: { icon: <Bell />, name: t.notifications, why: t.notificationsWhy },
     alarms: { icon: <Alarm />, name: t.alarms, why: t.alarmsWhy },
@@ -207,7 +207,7 @@ export function JourneyPage({ lang, onDone, device }: { lang: string; onDone: ()
             <h2 className="jr-sect">{t.permTitle}</h2>
             <ul className="jr-card" data-testid="journey-perms">
               {perms.map((p) => {
-                const x = permText[p as Exclude<Perm, 'critical'>]
+                const x = permText[p as Exclude<Perm, 'critical' | 'background'>]
                 return (
                   <li className="jr-row" key={p} data-perm={p}>
                     <span className="jr-pic" aria-hidden="true">
@@ -244,7 +244,7 @@ export function JourneyPage({ lang, onDone, device }: { lang: string; onDone: ()
       upgrade,
       rows: view.rows.map((r) => ({ id: r, text: t[ROW_TEXT[r]], on: !off.includes(r), toggle: () => toggleRow(r) })),
       fajr: view.fajr ? { on: fajr, toggle: () => setFajr((x) => !x) } : null,
-      perms: perms.map((p) => ({ id: p, ...permText[p as Exclude<Perm, 'critical'>] })),
+      perms: perms.map((p) => ({ id: p, ...permText[p as Exclude<Perm, 'critical' | 'background'>] })),
       busy,
       step: step && step.total > 1 ? fmt(t.step, { n: num(step.n), total: num(step.total) }) : null,
       start: () => void start(),

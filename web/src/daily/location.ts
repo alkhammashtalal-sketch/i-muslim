@@ -106,14 +106,19 @@ async function locateNative(timeoutMs: number): Promise<Place> {
       new Promise<never>((_, reject) => (timer = setTimeout(() => reject(new Error('timeout')), timeoutMs + 1000))),
     ])
     return { lat: pos.coords.latitude, lng: pos.coords.longitude, timeZone: Intl.DateTimeFormat().resolvedOptions().timeZone, source: 'gps' }
-  } catch {
-    // Refused now or before («denied»), or no fix / location services off («unavailable»): the same two messages.
+  } catch (e) {
+    // Refused now or before («denied»), or no fix / location services off («unavailable»): the same two messages. By the plugin's own
+    // word first: refused once on Android the permission may still be asked for, and its state does not say «denied».
     const st = await Geolocation.checkPermissions().catch(() => null)
-    throw new Error(st?.location === 'denied' ? 'denied' : 'unavailable')
+    throw new Error((e as { code?: string } | null)?.code === 'OS-PLUG-GLOC-0003' || (st && locationRefused(st)) ? 'denied' : 'unavailable')
   } finally {
     clearTimeout(timer)
   }
 }
+
+/** The person refused the location. The approximate one is enough, and on Android the only one asked for (AndroidManifest.xml):
+ *  `location` there is both together, and says «denied» of a phone that gave the approximate one. */
+export const locationRefused = (st: { location: string; coarseLocation?: string }): boolean => (st.coarseLocation ?? st.location) === 'denied'
 
 /** The located place a refresh replaced, or null. */
 export function previousPlace(storage: Pick<Storage, 'getItem'> | undefined = deviceStorage): Place | null {

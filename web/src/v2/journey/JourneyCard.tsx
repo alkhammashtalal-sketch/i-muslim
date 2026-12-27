@@ -4,6 +4,7 @@
 // «لاحقًا» or done on the phone before (its button shows the system's own prompt). «ليس الآن» hides it for good. Nothing
 // where DEFAULTS_LIVE is off (cardNow returns nothing), and nothing on the web.
 import { useEffect, useState } from 'react'
+import { backgroundText } from '../../native/background-strings'
 import { JOURNEY_TEXT } from '../../native/journey-strings'
 import { cardNow, closeCard, openCard } from '../../native/permission-journey-device'
 import type { Perm } from '../../native/permission-journey'
@@ -26,11 +27,12 @@ export default function JourneyCard({ lang, onCity }: { lang: string; onCity: ()
   }, [])
   if (!card) return null
   const { perm, action } = card
-  const text = perm === 'notifications' ? t.cardNotifications : perm === 'location' ? t.cardLocation : perm === 'alarms' ? t.cardAlarms : perm === 'exactAlarm' ? t.cardExact : t.cardDnd
+  const text = perm === 'notifications' ? t.cardNotifications : perm === 'location' ? t.cardLocation : perm === 'alarms' ? t.cardAlarms : perm === 'exactAlarm' ? t.cardExact : perm === 'background' ? backgroundText(lang).why : t.cardDnd
   const icon = perm === 'location' ? <Pin /> : perm === 'dnd' ? <Moon /> : perm === 'notifications' ? <Bell /> : <Alarm />
   const go = async () => {
     const r = await openCard(perm, action, lang).catch(() => null)
-    if (action === 'ask' || r === 'granted') setCard(null)
+    // (the maker's card stays with its words until the page is left: its settings opened, the person comes back to read what to look for)
+    if (action === 'ask' || (r === 'granted' && perm !== 'background')) setCard(null)
   }
   return (
     <section className="dt-card dt-pad jc" data-testid="journey-card" data-perm={perm} data-action={action} aria-live="polite">

@@ -22,6 +22,7 @@ import type { QiblaPage } from '../../v2/polish/qibla/QiblaPremium'
 import { saveQiblaRemind, useQiblaRemind } from '../../v2/polish/qibla/qibla-remind-prefs'
 import { QIBLA_PREMIUM_TEXT } from '../../v2/polish/qibla/strings-qibla-premium'
 import { InkButton, InkChevron, InkPage, InkPrivacy, InkSwitch } from '../kit'
+import { nearKaabaText } from '../../daily/near-kaaba'
 import DialInk from './DialInk'
 import './qibla-ink.css'
 
@@ -63,6 +64,11 @@ function Drawn({ p }: { p: QiblaPage }) {
       <div className={`qb-dial${p.place ? '' : ' is-faint'}`} aria-hidden={p.place ? undefined : true} inert={!p.place}>
         {p.face ? <DialInk {...p.face} /> : p.dial}
       </div>
+      {p.near && (
+        <p className="qb-near" data-testid="qibla-near">
+          {nearKaabaText(lang)}
+        </p>
+      )}
       {p.place ? <Words p={p} /> : <NoPlace p={p} />}
       <section className="ik-list qb-list">
         {p.place && (
