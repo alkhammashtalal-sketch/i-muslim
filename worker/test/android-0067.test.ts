@@ -301,6 +301,9 @@ describe('5. the recitation on the lock screen', () => {
     const svc = read('web/android/app/src/main/java/com/alkhammashtalal/imuslim/media/RecitationService.java')
     expect(svc).toContain('ServiceInfo.FOREGROUND_SERVICE_TYPE_MEDIA_PLAYBACK')
     expect(svc).toContain('PlaybackStateCompat.ACTION_SKIP_TO_NEXT')
+    // «إيقاف» on Android 13 and later, which draw the controls from the state alone
+    expect(svc).toContain('.addCustomAction(new PlaybackStateCompat.CustomAction.Builder("stop", getString(R.string.media_stop), R.drawable.ic_media_stop).build())')
+    expect(svc).toMatch(/onCustomAction\(String action, Bundle extras\) \{\s+if \("stop"\.equals\(action\)\) send\("stop"\);/)
     expect(svc).toContain('public void onTaskRemoved(Intent rootIntent) {')
   })
 

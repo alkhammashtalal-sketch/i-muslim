@@ -13,6 +13,7 @@ import android.graphics.Canvas;
 import android.graphics.drawable.Drawable;
 import android.os.Binder;
 import android.os.Build;
+import android.os.Bundle;
 import android.os.IBinder;
 import android.support.v4.media.MediaMetadataCompat;
 import android.support.v4.media.session.MediaSessionCompat;
@@ -97,6 +98,11 @@ public class RecitationService extends Service {
                 public void onStop() {
                     send("stop");
                 }
+
+                @Override
+                public void onCustomAction(String action, Bundle extras) {
+                    if ("stop".equals(action)) send("stop");
+                }
             }
         );
         Intent open = new Intent(this, MainActivity.class).addFlags(Intent.FLAG_ACTIVITY_SINGLE_TOP);
@@ -163,6 +169,9 @@ public class RecitationService extends Service {
         session.setPlaybackState(
             new PlaybackStateCompat.Builder()
                 .setActions(actions)
+                // From Android 13 the system draws the controls from this state, not from the notification's own buttons, and it has no
+                // button for ACTION_STOP: «stop» is named here as the app's own.
+                .addCustomAction(new PlaybackStateCompat.CustomAction.Builder("stop", getString(R.string.media_stop), R.drawable.ic_media_stop).build())
                 .setState(playing ? PlaybackStateCompat.STATE_PLAYING : PlaybackStateCompat.STATE_PAUSED,
                     PlaybackStateCompat.PLAYBACK_POSITION_UNKNOWN, playing ? 1f : 0f)
                 .build()
