@@ -179,10 +179,22 @@ test('the riwayat are in the same list: Warsh opens the Complex\'s Warsh text, w
   })
 })
 
+/** The print's palettes as the page has them: in the sheet it adopts (palettes.ts), written as before. */
+const paletteRules = (page: Page) =>
+  page.evaluate(() =>
+    [...document.styleSheets, ...document.adoptedStyleSheets]
+      .flatMap((s) => [...s.cssRules].map((r) => r.cssText))
+      .filter((t) => t.startsWith('@font-palette-values'))
+      .join('\n')
+      .replace(/"/g, "'")
+      .replace(/rgba\(0, 0, 0, 0\)/g, 'transparent')
+      .replace(/rgb\((\d+), (\d+), (\d+)\)/g, (_, r, g, b) => `#${[r, g, b].map((n) => Number(n).toString(16).padStart(2, '0')).join('')}`),
+  )
+
 test('«التجويد»: the font\'s own palettes, plain, Dar al-Maarifa, simplified with its key', async ({ page }) => {
   await prefs(page, { tajweedMode: 'off' })
   await open(page, '/quran/page/50')
-  const rules = () => page.locator('#mushaf-palettes').evaluate((s) => s.textContent ?? '')
+  const rules = () => paletteRules(page)
   const used = () => page.locator('.mw').first().evaluate((el) => getComputedStyle(el).fontPalette)
   expect(await used()).toMatch(/--mp-QCFv4p50-off-cream/)
   expect(await rules()).toMatch(/--mp-QCFv4p50-off-cream \{ font-family: 'QCF v4 p50'; base-palette: 3; override-colors: 14 transparent; \}/)
@@ -202,7 +214,7 @@ test('the paper colours: night darkens the page and takes the font\'s night pale
   await open(page, '/quran/page/50')
   expect(await page.locator('section.mp').evaluate((el) => getComputedStyle(el).backgroundColor)).toBe('rgb(22, 19, 15)')
   expect(await page.locator('.mw').first().evaluate((el) => getComputedStyle(el).fontPalette)).toMatch(/-off-night/)
-  expect(await page.locator('#mushaf-palettes').evaluate((s) => s.textContent ?? '')).toMatch(/-off-night \{ font-family: 'QCF v4 p50'; base-palette: 4; override-colors: 14 transparent; \}/)
+  expect(await paletteRules(page)).toMatch(/-off-night \{ font-family: 'QCF v4 p50'; base-palette: 4; override-colors: 14 transparent; \}/)
 })
 
 test('the 1405 print: listed, chosen, and page 50 drawn in its own QCF V1 font from the server\'s V1 codes', async ({ page }) => {

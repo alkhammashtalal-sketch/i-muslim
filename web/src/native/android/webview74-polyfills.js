@@ -128,12 +128,18 @@
   //    written on the element itself has no rule: found by its style (the tasbih's «إعادة», the share sheet's two choices).
   // Again whenever the page, a size or the style sheets change. A web view that has both features never runs this.
   var inPage = typeof document !== 'undefined' && typeof CSS !== 'undefined'
+  // A sheet of these fill-ins' own rules, which the page adopts (Chrome 73): the app's content policy (style-src 'self') refuses a <style> a
+  // script writes.
+  var rules = function (text) {
+    var sheet = new CSSStyleSheet()
+    sheet.replaceSync(text)
+    document.adoptedStyleSheets = Array.prototype.slice.call(document.adoptedStyleSheets || []).concat(sheet)
+  }
   // :focus-visible (Chrome 86): Chrome 74 draws its ring round whatever has the focus, so a button kept it after a finger's touch. None after a
-  // touch, until a key moves the focus (Tab, an arrow); a field keeps its own.
+  // touch, until a key moves the focus (any key outside a field, Tab and the arrows in one); a field keeps its own, and
+  // «هدف خاص بك» its dashed edge, an outline that is no ring.
   if (inPage && !CSS.supports('selector(:focus-visible)')) {
-    var ring = document.createElement('style')
-    ring.textContent = 'html[data-touch74] :focus:not(input):not(textarea):not(select){outline:0}'
-    document.head.appendChild(ring)
+    rules('html[data-touch74] :focus:not(input):not(textarea):not(select):not(.is-own){outline:0}')
     addEventListener(
       'pointerdown',
       function () {
@@ -144,7 +150,8 @@
     addEventListener(
       'keydown',
       function (e) {
-        if (e.key === 'Tab' || /^Arrow/.test(e.key)) document.documentElement.removeAttribute('data-touch74')
+        var field = e.target && /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName || '')
+        if (e.key === 'Tab' || /^Arrow/.test(e.key) || (!field && e.key && e.key !== 'Unidentified')) document.documentElement.removeAttribute('data-touch74')
       },
       true
     )
@@ -274,23 +281,20 @@
       }
       return out
     }
-    // A margin on a box's own ::before or ::after, which no style of an element reaches: its name in data-gap74, its size in a variable.
+    // A margin on a box's own ::before or ::after, which no style of an element reaches: its name in data-gap74, its four margins in a variable.
+    if (!hasFlexGap) rules('[data-gap74~=b]:before{margin:var(--gap74b)!important}[data-gap74~=a]:after{margin:var(--gap74a)!important}')
     var marked = []
-    var mark = function (el, which, side, px) {
-      if (!document.getElementById('gap74')) {
-        var sheet = document.createElement('style')
-        sheet.id = 'gap74'
-        sheet.textContent = ['top', 'right', 'bottom', 'left']
-          .map(function (s) {
-            return '[data-gap74~=b-' + s + ']:before{margin-' + s + ':var(--gap74b)!important}[data-gap74~=a-' + s + ']:after{margin-' + s + ':var(--gap74a)!important}'
-          })
-          .join('')
-        document.head.appendChild(sheet)
-      }
+    var mark = function (el, which, ps, side, gap) {
       if (marked.indexOf(el) < 0) marked.push(el)
-      var name = which + '-' + side.slice(7)
-      el.setAttribute('data-gap74', ((el.getAttribute('data-gap74') || '') + ' ' + name).trim())
-      el.style.setProperty('--gap74' + which, px + 'px')
+      el.setAttribute('data-gap74', ((el.getAttribute('data-gap74') || '') + ' ' + which).trim())
+      el.style.setProperty(
+        '--gap74' + which,
+        ['margin-top', 'margin-right', 'margin-bottom', 'margin-left']
+          .map(function (m) {
+            return (parseFloat(ps.getPropertyValue(m)) || 0) + (m === side ? gap : 0) + 'px'
+          })
+          .join(' ')
+      )
     }
     var applyGaps = function () {
       spaced.forEach(function (props, el) {
@@ -333,8 +337,8 @@
           var ps = getComputedStyle(boxes[b], which)
           return ps.content && ps.content !== 'none' && ps.content !== 'normal' && ps.display !== 'none' && ps.position !== 'absolute' && ps.position !== 'fixed' ? ps : null
         })
-        if (drawn[0] && (list.length || drawn[1])) mark(boxes[b], 'b', before, (parseFloat(drawn[0].getPropertyValue(before)) || 0) + gap)
-        if (drawn[1] && list.length) mark(boxes[b], 'a', after, (parseFloat(drawn[1].getPropertyValue(after)) || 0) + gap)
+        if (drawn[0] && (list.length || drawn[1])) mark(boxes[b], 'b', drawn[0], before, gap)
+        if (drawn[1] && list.length) mark(boxes[b], 'a', drawn[1], after, gap)
         for (var i = 1; i < list.length; i++) {
           if (list[i].nodeType === 1) put(list[i], after, gap)
           else if (list[i - 1].nodeType === 1) put(list[i - 1], before, gap)
