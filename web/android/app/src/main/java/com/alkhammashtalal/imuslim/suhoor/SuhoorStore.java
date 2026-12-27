@@ -266,10 +266,10 @@ public final class SuhoorStore {
         PendingIntent was = nearIntent(ctx, 0, PendingIntent.FLAG_NO_CREATE);
         if (was != null) am.cancel(was);
         long near = first > 0 && !exact(ctx) && mayWake(ctx) ? SuhoorRules.nearAt(now, first) : -1;
-        // the server's offset read again six hours before the next candidate day (an inexact alarm: no permission)
+        // the server's offset read again before the next candidate day (SuhoorRules.READ_BEFORE_MS; an inexact alarm: no permission)
         PendingIntent old = refreshIntent(ctx, PendingIntent.FLAG_NO_CREATE);
         if (old != null) am.cancel(old);
-        long refresh = SuhoorRules.refreshAt(s.optBoolean("on"), slots(s), now);
+        long refresh = SuhoorRules.refreshAt(s.optBoolean("on"), slots(s), now, exact(ctx));
         try {
             if (near > 0) am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, near, nearIntent(ctx, first, PendingIntent.FLAG_UPDATE_CURRENT));
             if (refresh > 0) am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, refresh, refreshIntent(ctx, PendingIntent.FLAG_UPDATE_CURRENT));

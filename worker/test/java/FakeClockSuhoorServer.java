@@ -13,7 +13,7 @@ import java.util.List;
 // (worker/test/fakeclock-72h-140.test.ts): one long-lived process, one request a line in, one JSON line out. The
 // AlarmManager side (SuhoorStore.arm, rearm, snooze; SuhoorReceiver) is modelled in the test around these answers.
 //   W <on 0|1> <now> <max> <global|N> <slot>…   → the wanted days      (slot: day,at,fajr,g1;g2 or day,at,fajr,-)
-//   R <on 0|1> <now> <slot>…                    → refreshAt
+//   R <on 0|1> <now> <exact 0|1> <slot>…        → refreshAt
 //   S <now> <fajr>                              → snoozeAt (the exact alarms allowed)
 //   U <start> <fajr>                            → ringUntil
 //   C <day> <snooze 0|1>                        → code
@@ -94,7 +94,7 @@ public class FakeClockSuhoorServer {
                     break;
                 }
                 case "R":
-                    out.println(SuhoorRules.refreshAt(p[1].equals("1"), slots(p, 3), Long.parseLong(p[2])));
+                    out.println(SuhoorRules.refreshAt(p[1].equals("1"), slots(p, 4), Long.parseLong(p[2]), p[3].equals("1")));
                     break;
                 case "S":
                     out.println(SuhoorRules.snoozeAt(Long.parseLong(p[1]), Long.parseLong(p[2]), true));

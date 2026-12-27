@@ -192,6 +192,19 @@ public class SuhoorRulesMain {
                  .append(",\"late\":").append(late).append(",\"pastFajr\":").append(pastFajr);
                 break;
             }
+            case "reads": {
+                // the reads of one night, each asked for once the one before it is made: minutes before the alarm
+                List<SuhoorRules.Slot> sl = slots(1, 45);
+                long at = sl.get(0).at;
+                for (boolean exact : new boolean[] {true, false}) {
+                    if (!exact) o.append(',');
+                    o.append('"').append(exact ? "exact" : "inexact").append("\":[");
+                    int n = 0;
+                    for (long t = at - DAY; (t = SuhoorRules.refreshAt(true, sl, t, exact)) > 0; ) o.append(n++ > 0 ? "," : "").append((at - t) / MIN);
+                    o.append(']');
+                }
+                break;
+            }
             case "globals": {
                 // the eve tagged for a server offset of +1 or +2, the month for -1..+1, the 30th for -2..0
                 List<SuhoorRules.Slot> sl = new ArrayList<>();
@@ -204,9 +217,9 @@ public class SuhoorRulesMain {
                 o.append("\"zero\":\"").append(z.get(0).day).append("…").append(z.get(z.size() - 1).day).append("\",\"zeroN\":").append(z.size())
                  .append(",\"one\":\"").append(one.get(0).day).append("…").append(one.get(one.size() - 1).day).append("\",\"oneN\":").append(one.size())
                  .append(",\"none\":").append(SuhoorRules.wanted(true, sl, now, 60).size())
-                 .append(",\"refresh\":").append(SuhoorRules.refreshAt(true, sl, now) == BASE - DAY - 45 * MIN - SuhoorRules.REFRESH_BEFORE_MS)
-                 .append(",\"refreshOff\":").append(SuhoorRules.refreshAt(false, sl, now))
-                 .append(",\"refreshLate\":").append(SuhoorRules.refreshAt(true, sl, BASE + 40 * DAY));
+                 .append(",\"refresh\":").append(SuhoorRules.refreshAt(true, sl, now, true) == BASE - DAY - 45 * MIN - SuhoorRules.REFRESH_BEFORE_MS)
+                 .append(",\"refreshOff\":").append(SuhoorRules.refreshAt(false, sl, now, true))
+                 .append(",\"refreshLate\":").append(SuhoorRules.refreshAt(true, sl, BASE + 40 * DAY, true));
                 break;
             }
             case "parse": {

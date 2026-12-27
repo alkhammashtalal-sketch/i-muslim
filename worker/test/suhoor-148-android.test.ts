@@ -99,6 +99,10 @@ describe('the server’s offset and the alarm stopped (Android)', () => {
   it.skipIf(!javac)('the days of the server offset in force; a read six hours before the next candidate day; none when off or past', () => {
     expect(run('globals')).toEqual({ zero: '2027-02-08…2027-03-09', zeroN: 30, one: '2027-02-07…2027-03-08', oneN: 30, none: 31, refresh: true, refreshOff: -1, refreshLate: -1 })
   })
+  it.skipIf(!javac)('a word set right late in the evening, or a phone with no network at the first read: read again two hours before the alarm, and in the last half hour where the alarm is exact; without the grant never so near that the read takes the alarm’s own place (the server’s review of 27 Dec, 4)', () => {
+    expect(run('reads')).toEqual({ exact: [360, 120, 30], inexact: [360, 120] })
+    expect(code(`${PKG}/suhoor/SuhoorStore.java`)).toContain('SuhoorRules.refreshAt(s.optBoolean("on"), slots(s), now, exact(ctx));')
+  })
   it.skipIf(!javac)('/api/config/hijri read strictly: an integer (1.0 too) within −2…2, clamped; anything else changes nothing', () => {
     expect(run('parse')).toEqual({ values: [1, -1, 0, 2, null, 1, null, null, null, null] })
   })

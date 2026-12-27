@@ -353,7 +353,7 @@ class AndroidModel {
     const ramadanOn = this.suhoorRamadanOn ?? (typeof s.ramadanOn === 'boolean' ? s.ramadanOn : true)
     for (const w of await this.wanted(!!s.on, s.slots ?? [], g, ramadanOn)) this.suhoorSet.set(w.day, { day: w.day, at: w.at, fajr: w.fajr, exact: this.exact })
     const sl = (s.slots ?? []).map((x: O) => `${x.day},${Math.round(x.at)},${Math.round(x.fajr)},-`).join(' ')
-    const r = Number(await this.java.send(`R ${s.on ? 1 : 0} ${this.now()} ${sl}`.trim()))
+    const r = Number(await this.java.send(`R ${s.on ? 1 : 0} ${this.now()} ${this.exact ? 1 : 0} ${sl}`.trim()))
     this.suhoorRefresh = r > 0 ? r : null
     if (!s.on) this.suhoorSnooze = null
     return this.suhoorSet.size
