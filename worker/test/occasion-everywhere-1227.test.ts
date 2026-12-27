@@ -396,7 +396,10 @@ describe('the widgets', () => {
     // the check that reads all this off the pictures, with the coordinator's limits, and the languages and widgets without one named in it
     const gap = read('web/scripts/season-gap.py')
     expect(gap).toContain('LEAST, HIGH, WIDE, FAR = 6.0, 22.0, 8.5, 30.0')
-    expect(gap).toContain("BARE = {'next-small': 'vi', 'wird-small': 'bn ru sw so tl ml vi', 'fastlist-small': 'fr es ru so am tl pt it'}")
+    expect(gap).toContain("BARE = {'next-small': 'vi', 'wird-small': 'ru sw so tl ml vi', 'fastlist-small': 'fr es ru so am tl pt it'}")
+    // the sun path's «الشمسة» has none (SunPathLook.swift), and the one place where two stars of a night sky are taken for a word is named
+    expect(gap).toContain("'sun-shamsa-small', 'sun-shamsa-medium', 'sun-shamsa-large'}")
+    expect(gap).toContain("TWO_STARS = {'sun-lapis-medium': (316, 28, 340, 48), 'sun-gilded-medium': (316, 28, 340, 48)}")
     // by night the small «الصيام» is that calendar; by day its ornament is still asked for in all 32
     expect(gap).toContain("BARE_AT_NIGHT = {'fasting-small': BARE['fastlist-small']}")
     expect(gap).toContain("or (moment == 'night' and lang in BARE_AT_NIGHT.get(w, '').split())")
