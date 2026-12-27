@@ -61,10 +61,10 @@ export function staleSounds(pending: { kind?: unknown; sound?: unknown }[], expe
 
 // ---- «فحص الأذان»: one row per condition ------------------------------------------------------------------------
 
-export type CheckId = 'perm' | 'bells' | 'sounds' | 'alarm' | 'silent' | 'focus' | 'exact' | 'clip' | 'last' | 'count'
+export type CheckId = 'perm' | 'bells' | 'sounds' | 'alarm' | 'silent' | 'focus' | 'exact' | 'background' | 'clip' | 'last' | 'count'
 /** What a row's button does: ask the system, open the app's settings, allow the alarm, open the Do Not Disturb access,
- *  open the alarms & reminders, plan again, open the prayer times. */
-export type Fix = 'ask' | 'settings' | 'alarm' | 'dnd' | 'exact' | 'reschedule' | 'times'
+ *  open the alarms & reminders, open the page of the apps that work closed, plan again, open the prayer times. */
+export type Fix = 'ask' | 'settings' | 'alarm' | 'dnd' | 'exact' | 'background' | 'reschedule' | 'times'
 /** ok: ✓; false: ✗ with its fix; null: the app cannot know (the silent switch, say), said plainly. */
 export type CheckRow = { id: CheckId; ok: boolean | null; fix?: Fix; n?: number }
 
@@ -82,6 +82,9 @@ export type CheckState = {
   /** Android: «عدم الإزعاج» access (the channel may bypass it), and exact alarms. */
   dnd?: boolean | null
   exact?: boolean | null
+  /** Android: it works while the app is closed (android/background.ts); null: the maker may stop it, and no app can know;
+   *  undefined: the phone did not say (no row). */
+  closed?: boolean | null
   /** The sound files the prayers need, each found where the system looks, under 30 s. */
   clipsOk: boolean
   /** Pending prayer notifications whose sound is not the chosen one. */
@@ -111,6 +114,7 @@ export function adhanChecks(s: CheckState): CheckRow[] {
     rows.push({ id: 'silent', ok: s.always })
     rows.push({ id: 'focus', ok: !!s.dnd, ...(s.dnd ? {} : { fix: 'dnd' as Fix }) })
     rows.push({ id: 'exact', ok: !!s.exact, ...(s.exact ? {} : { fix: 'exact' as Fix }) })
+    if (s.closed !== undefined) rows.push({ id: 'background', ok: s.closed, ...(s.closed ? {} : { fix: 'background' as Fix }) })
   }
   rows.push({ id: 'clip', ok: s.clipsOk, ...(s.clipsOk ? {} : { fix: 'reschedule' as Fix }) })
   // The iPhone names each pending prayer's sound in its extra (notify.ts); Android's prayers ring through the adhan service

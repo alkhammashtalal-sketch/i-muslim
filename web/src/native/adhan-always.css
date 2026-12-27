@@ -54,6 +54,17 @@
   flex: 0 0 auto;
   min-height: 44px;
 }
+/* a row with a paragraph under it (the makers that stop closed apps): the words take the line, their button under them */
+.adhan-settings .adhan-check-row.is-long {
+  display: grid;
+  grid-template-columns: 1.5em 1fr;
+  align-items: start;
+  row-gap: 2px;
+}
+.adhan-settings .is-long .adhan-check-fix {
+  grid-column: 2;
+  justify-self: start;
+}
 .adhan-settings .adhan-ask {
   display: flex;
   flex-wrap: wrap;

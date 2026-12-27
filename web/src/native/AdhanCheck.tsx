@@ -8,6 +8,7 @@ import { num } from '../v2/daily/format'
 import type { CheckRow, Fix } from './adhan-always'
 import { PENDING_MAX } from './adhan-always'
 import { checkText } from './adhan-check-strings'
+import { backgroundText } from './background-strings'
 import { platform } from './platform'
 import { navigate } from '../quran/route'
 import './adhan-always.css'
@@ -58,6 +59,7 @@ export function AdhanCheck({ lang, nonce = 0 }: { lang: Lang; nonce?: number }) 
   const label = (r: CheckRow): string => {
     if (r.id === 'count') return c.count.replace('{n}', num(r.n ?? 0, lang)).replace('{max}', num(PENDING_MAX, lang))
     if (r.id === 'focus' && os === 'android') return c.dnd
+    if (r.id === 'background') return backgroundText(lang).row
     return c[r.id]
   }
   // The alert log (Talal 7 Dec, relay/w1/topics/adhan.md (د)): on the iPhone only, copied from the person's tap, never
@@ -82,7 +84,7 @@ export function AdhanCheck({ lang, nonce = 0 }: { lang: Lang; nonce?: number }) 
       {rows && (
         <ul className="adhan-check-rows">
           {rows.map((r) => (
-            <li key={r.id} className="adhan-check-row" data-testid={`adhan-check-${r.id}`} data-ok={r.ok === null ? 'unknown' : String(r.ok)}>
+            <li key={r.id} className={`adhan-check-row${r.id === 'background' && !r.ok ? ' is-long' : ''}`} data-testid={`adhan-check-${r.id}`} data-ok={r.ok === null ? 'unknown' : String(r.ok)}>
               <span className={`adhan-check-mark ${r.ok === false ? 'is-bad' : r.ok ? 'is-ok' : 'is-unknown'}`} aria-hidden="true">
                 {r.ok === false ? '✗' : r.ok ? '✓' : '–'}
               </span>
@@ -91,6 +93,7 @@ export function AdhanCheck({ lang, nonce = 0 }: { lang: Lang; nonce?: number }) 
                 <span className="sr-only">{r.ok === false ? c.bad : r.ok ? c.ok : ''}</span>
                 {r.id === 'silent' && r.ok === null && <span className="adhan-check-sub">{c.silentUnknown}</span>}
                 {r.id === 'focus' && os === 'android' && r.ok === false && <span className="adhan-check-sub">{c.dndWhy}</span>}
+                {r.id === 'background' && !r.ok && <span className="adhan-check-sub">{backgroundText(lang).why}</span>}
               </span>
               {r.fix && (
                 <button type="button" className="text-link adhan-check-fix" disabled={busy} data-testid={`adhan-check-${r.id}-fix`} onClick={() => void fix(r.fix!)}>

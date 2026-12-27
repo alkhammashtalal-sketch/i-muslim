@@ -82,6 +82,7 @@ export async function readCheck(lang: string): Promise<{ rows: CheckRow[]; state
     alarm: await alarmState(),
     dnd: isAndroid() ? await import('./android/adhan-alarm').then((a) => a.dndAllowed()).catch(() => null) : null,
     exact: isAndroid() ? await import('./android/adhan-alarm').then((a) => a.exactAllowed()).catch(() => null) : null,
+    closed: isAndroid() ? await import('./android/background').then((b) => b.closedNow()).catch(() => undefined) : undefined,
     clipsOk,
     stale: staleSounds(items, expected),
     // (Android holds the prayers of the days after the plan too, android/far-prayers.ts: the row counts the plan's own)
@@ -130,6 +131,8 @@ export async function runFix(fix: Fix, lang: string, go: (path: string) => void)
     await import('./android/adhan-alarm').then((a) => a.AdhanService.openDndSettings()).catch(() => undefined)
   } else if (fix === 'exact') {
     await import('./android/adhan-alarm').then((a) => a.AdhanService.openExactSettings()).catch(() => undefined)
+  } else if (fix === 'background') {
+    await import('./android/adhan-alarm').then((a) => a.AdhanService.openBackgroundSettings()).catch(() => undefined)
   } else if (fix === 'reschedule') {
     await d.rescheduleAlerts(lang)
   } else if (fix === 'times') {
