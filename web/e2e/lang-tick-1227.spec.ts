@@ -56,8 +56,9 @@ const rows = (page: Page) =>
     })
   })
 
-for (const lang of ['ar', 'en', 'as', 'ur'])
-  for (const w of [320, 375, 390, 430])
+// (Indonesian, French, Malay, Vietnamese, Somali: the widest badges after English, by the reviewer's reckoning; 360 is the narrow Android)
+for (const lang of ['ar', 'en', 'as', 'ur', 'id', 'fr', 'ms', 'vi', 'so'])
+  for (const w of [320, 360, 375, 390, 402, 430])
     test(`${lang} at ${w}: the check at the end of the chosen row, and every name whole`, async ({ page }, info) => {
       await open(page, lang, w, 844)
       const all = await rows(page)
@@ -70,7 +71,7 @@ for (const lang of ['ar', 'en', 'as', 'ur'])
       await info.attach(`tick-${lang}-${w}`, { path: file, contentType: 'image/png' })
       expect(all.filter((x) => x.cut || x.broken.length).map((x) => `${x.name} ${x.broken.join(' ')}`), 'names cut or broken').toEqual([])
       // on the narrowest phones a badge too wide for any name beside it goes under it, and the check with it
-      if (w >= 375) expect(chosen.filter((x) => !x.beside || Math.abs(x.end) > 1).map((x) => `${x.name}: ${x.end} from the end, ${x.beside ? 'beside' : 'under'} the name`)).toEqual([])
+      if (w >= 360) expect(chosen.filter((x) => !x.beside || Math.abs(x.end) > 1).map((x) => `${x.name}: ${x.end} from the end, ${x.beside ? 'beside' : 'under'} the name`)).toEqual([])
       console.log(`${lang} ${w}: ${chosen.map((x) => `${x.name} ${x.beside ? 'beside' : 'under'} ${x.end}`).join('; ')}`)
     })
 

@@ -600,6 +600,8 @@ describe('webview74-polyfills.js: the gap of a flex box (Chrome 84)', () => {
       ['v2/home/sky/look-settings.css', '.v2-look', '.v2-look-pic'],
       ['v2/home/builder/builder.css', '.bd-opt.is-big', '.bd-opt.is-big .bd-opt-pic'],
       ['v2/polish/settings/settings-premium.css', '.sp-ornate .sp-look-th', '.sp-ornate .sp-look-pic'],
+      // the books' spines: no title and no gold lines on Android 10 (the walk's pictures, 27 December 2026)
+      ['library/premium/library-premium.css', '.lbp-sp', '.lbp-cap'],
     ]) {
       const of = (sel: string) => css(file).match(new RegExp(`(?:^|\\})\\s*${sel.replace(/\./g, '\\.')} \\{([^}]*)\\}`))?.[1] ?? ''
       expect(of(pic), pic).toMatch(/width: 100%/)

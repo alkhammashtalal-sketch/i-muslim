@@ -15,10 +15,13 @@ let faces: Set<string>
 let heard: Array<() => void>
 /** The faces measured in: a canvas asks for a face it is measured in, so none may stand here before it has come. */
 let measured: string[]
+/** The phone's own font size, which an old web view puts on a canvas outside the page and on every computed size. */
+let phone: number
 const attrs = new Map<string, string>()
 const page = () => ({
-  createElement: () => {
-    const c = { font: '', getContext: () => c, measureText: (t: string) => (measured.push(c.font), { width: width(c.font, t) }) }
+  createElement: (tag: string) => {
+    if (tag === 'span') return { style: { cssText: '' }, remove() {} }
+    const c = { font: '', getContext: () => c, measureText: (t: string) => (measured.push(c.font), { width: width(c.font, t) * phone }) }
     return c
   },
   fonts: {
@@ -26,7 +29,7 @@ const page = () => ({
     addEventListener: (_: string, f: () => void) => void heard.push(f),
     removeEventListener: (_: string, f: () => void) => void (heard = heard.filter((x) => x !== f)),
   },
-  documentElement: { setAttribute: (n: string, v: string) => void attrs.set(n, v) },
+  documentElement: { setAttribute: (n: string, v: string) => void attrs.set(n, v), appendChild: () => {} },
 })
 function width(font: string, t: string): number {
   const digits = [...t].filter((c) => c >= '٠' && c <= '٩').length
@@ -37,11 +40,13 @@ function width(font: string, t: string): number {
 let m: typeof import('../../web/src/quran/whole-number')
 beforeEach(async () => {
   old = true
+  phone = 1
   faces = new Set()
   heard = []
   measured = []
   attrs.clear()
   vi.stubGlobal('document', page())
+  vi.stubGlobal('getComputedStyle', (e: { style: { cssText: string } }) => ({ fontSize: `${parseFloat(/font-size:([\d.]+)px/.exec(e.style.cssText)![1]) * phone}px` }))
   vi.resetModules()
   m = await import('../../web/src/quran/whole-number')
 })
@@ -58,6 +63,19 @@ describe('a number of the Complex’s face', () => {
     faces.add(HAFS)
     expect(m.cutsNumbers(HAFS)).toBe(false)
     expect(m.wholeNumber('١٢', HAFS)).toBe('١٢')
+  })
+  it('whatever the font size of the phone, which its old web view writes on the canvas too', () => {
+    faces.add(HAFS).add("'Amiri Arabic'")
+    for (const [i, size] of [0.85, 1.15, 1.3, 2].entries()) {
+      phone = size
+      // (a family of its own each time: what is known of one is kept)
+      expect(m.cutsNumbers(`${HAFS}, a${i}`), `${size}`).toBe(true)
+      expect(m.ringEmpty("'Amiri Arabic'", '۝١٧'), `${size}`).toBe(true)
+      old = false
+      expect(m.cutsNumbers(`${HAFS}, b${i}`), `${size}, a current engine`).toBe(false)
+      expect(m.ringEmpty("'Amiri Arabic'", '۝١٧'), `${size}, a current engine`).toBe(false)
+      old = true
+    }
   })
   it('never before the face has come: in the letters that stand in for it that run would turn the number itself round', () => {
     expect(m.cutsNumbers(HAFS)).toBe(false)

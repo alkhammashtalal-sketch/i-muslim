@@ -111,7 +111,7 @@
 .mr-hifz-acts { display: flex; gap: 8px; justify-content: flex-end; }
 .mr-q { margin: 0; font: 600 16px/1.5 var(--font-ui); }
 .mr-grades { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
-.mr-grade { min-height: 56px; display: flex; flex-direction: column; justify-content: center; gap: 2px; text-align: center; border-radius: 14px; border: 1px solid var(--mp-line); background: var(--card); color: var(--text); padding: 6px; }
+.mr-grade { min-height: 56px; display: flex; flex-direction: column; align-items: stretch; justify-content: center; gap: 2px; text-align: center; border-radius: 14px; border: 1px solid var(--mp-line); background: var(--card); color: var(--text); padding: 6px; }
 .mr.paper-night .mr-grade { background: #221e19; color: var(--mp-ink); }
 .mr-grade .small { color: var(--muted); }
 .mr.paper-night .mr-grade .small { color: var(--mp-muted); }

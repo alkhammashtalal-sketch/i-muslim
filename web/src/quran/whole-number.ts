@@ -9,6 +9,19 @@ const seen = new Map<string, boolean>()
 /** The ring's own width in the Complex's faces, for one digit or three (1595 of 2048 units), at 100 px. */
 const RING = 77.88
 
+/** How many times larger than it is told the phone writes: Android's own font size (0.85 to 1.3 and beyond), which its old web views put on
+ *  a canvas outside the page as well, so that a ring of 77.88 measured 89.6 at 1.15 and was not known for one. 1 everywhere else. */
+function phoneSize(): number {
+  const e = document.createElement('span')
+  e.style.cssText = 'position:absolute;visibility:hidden;font-size:100px'
+  document.documentElement.appendChild(e)
+  const px = parseFloat(getComputedStyle(e).fontSize)
+  e.remove()
+  return px > 0 ? px / 100 : 1
+}
+/** Whether a drawing `w` wide is the one `known` wide at 100 px, at the size asked for or at the phone's. */
+const isRing = (w: number, known: number) => Math.abs(w - known) <= 1 || Math.abs(w / phoneSize() - known) <= 1
+
 /** The widths of `texts` in the first face of `family`; null until that face is there. (Measuring in a face that has not come asks for
  *  it: the Complex's Hafs, 230 KB, would be fetched at every opening, and the welcome waits for the fonts asked for.) */
 function widths(family: string, ...texts: string[]): number[] | null {
@@ -27,7 +40,7 @@ export function cutsNumbers(family: string): boolean {
   const known = seen.get(family)
   if (known !== undefined) return known
   const w = widths(family, '٧', '٢٥٥')
-  if (!w || Math.abs(w[0] - RING) > 1) return false
+  if (!w || !isRing(w[0], RING)) return false
   const cut = w[1] > w[0] * 1.5
   seen.set(family, cut)
   return cut
@@ -54,5 +67,5 @@ export function markNumbers(family: string): void {
 export function ringEmpty(family: string, end: string): boolean {
   const w = widths(family, end[0], end)
   // (its ring is 1.279 em wide; another width is another face's, drawn while Amiri comes)
-  return !!w && Math.abs(w[0] - 127.9) < 1 && w[1] > w[0] * 1.3
+  return !!w && isRing(w[0], 127.9) && w[1] > w[0] * 1.3
 }

@@ -221,6 +221,11 @@
   min-width: 0;
   max-width: 100%;
 }
+/* and a wide badge there wraps its own words (Indonesian, French, Malay …) before the check has to leave the name's side */
+.lp-row[aria-pressed='true'] > .lp-badge,
+.lp-row[aria-pressed='true'] > .lp-badges {
+  max-width: calc(100% - 5rem - 44px);
+}
 .lp-badge {
   white-space: normal;
   max-width: 100%;
@@ -240,6 +245,10 @@
   .lp-row[aria-pressed='true'] > .lp-text {
     flex: 1 1 60%;
     min-width: min(9em, 100%);
+  }
+  .lp-row[aria-pressed='true'] > .lp-badge,
+  .lp-row[aria-pressed='true'] > .lp-badges {
+    max-width: 100%;
   }
   /* Under the name, two badges line up on its side, as one badge does. */
   .lp-badges {
