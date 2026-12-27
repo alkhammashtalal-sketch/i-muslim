@@ -7,9 +7,10 @@ import WidgetKit
 // order of 16:25, 2), by the extension's own views inside the simulator: cloud.sh widgets. Each is drawn three times, with no occasion,
 // in Ramadan and on the Eid; where the pictures differ is the ornament, and how much stands under it in the first, on the frame's
 // inner side, is written: paper and sky alone are near one colour, and a letter, a sign or a button is not.
-//   season-render <widgets dir> <samples dir> <out dir> <langs, by commas>
+//   season-render <widgets dir> <samples dir> <out dir> <langs, by commas> [these widgets alone, by commas]
 
 let args = CommandLine.arguments
+let only = Set(args.count > 5 ? args[5].split(separator: ",").map(String.init) : [])
 let widgets = URL(fileURLWithPath: args[1]), samples = URL(fileURLWithPath: args[2]), out = URL(fileURLWithPath: args[3])
 try? FileManager.default.createDirectory(at: out, withIntermediateDirectories: true)
 for f in (try? FileManager.default.contentsOfDirectory(at: widgets.appendingPathComponent("Fonts"), includingPropertiesForKeys: nil)) ?? [] where ["ttf", "otf"].contains(f.pathExtension) {
@@ -98,6 +99,7 @@ MainActor.assumeIsolated {
                 if moment == "night" && dev.name == "se" { continue }
                 let sky = NameNow.sky(base, t)
                 @MainActor func one(_ name: String, _ fam: String, _ look: MWLook = .sky, _ make: @escaping (WidgetData) -> AnyView) {
+                    if !only.isEmpty && !only.contains(name) && !only.contains("\(name)-\(fam)") { return }
                     let size = fam == "small" ? dev.small : fam == "medium" ? dev.medium : dev.large
                     @MainActor func pic(_ kind: String?) -> CGImage {
                         var d = base

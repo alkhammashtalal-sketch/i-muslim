@@ -12,9 +12,12 @@
 #   looks   no simulator: the pictures of the home's ready looks drawn again from this code (web/scripts/looks-pictures.ts;
 #           the unit suite refuses pictures drawn from other code), for a person to look at and commit
 #   journey what the first opening of 1.4.0 tells, with real presses and the phone's own requests (journey/JourneyUITests.swift)
+#   iconwhy «أيقونة المناسبات» on the iPhone without a UI test: the app itself presses its own buttons and tells every call of the icon's
+#           plugin with the phone's answer (icon/icon-why.ts), over an ordinary day, Ramadan, the Eid announced and the days after
 #   swift   no simulator: all the Swift compiled, the units that build it, the fake clock's 72 hours twice (27 Dec 2026, 12:50)
 #   widgets every widget of the home screen at every size, in Ramadan and on Eid al-Fitr (Talal, 27 Dec 2026 15:30), by the extension's own
-#           views inside the simulator (widgets/SeasonRender.swift), and what stands under the ornament counted; LIST: the languages
+#           views inside the simulator (widgets/SeasonRender.swift), and what stands under the ornament counted; LIST: the languages, and
+#           after a colon the widgets alone, by name («ar en : fasting wird»); then web/scripts/season-gap.py, where the code has it
 #   watch   the watch's sun and shamsa in Ramadan and on Eid al-Fitr on 41 and 49 mm (the item of 27 Dec 2026 16:25, 4), with the watch's own
 #           language Arabic then English: the system's clock changes its side, and the ornament is to be on the other
 # cloud.sh build | cloud.sh kb | cloud.sh shots | cloud.sh journey | cloud.sh looks. APP: the checkout of the code under test. OUT: what is uploaded.
@@ -53,6 +56,13 @@ build() {
     for f in ASK CALENDAR EMPTY G1 GOALS LESSONS LIBRARY MOSQUES NEWMUSLIM QIBLA RECITERS SETTINGS TASBIH TIMES; do export "VITE_POLISH_$f=on"; done
   fi
   { (cd "$APP/worker" && npm ci) && (cd "$APP/web" && npm ci); } > "$OUT/npm.log" 2>&1 || { echo "npm ci failed" >> "$RES"; tail -20 "$OUT/npm.log"; return 1; }
+  # the occasions' icon is looked at whatever the lists say of it (it is off on the iPhone since the night of 27 December 2026)
+  case "${CHECK:-}" in icon | iconwhy) export VITE_OCC_ICON=ios; echo "VITE_OCC_ICON=ios by hand" >> "$RES" ;; esac
+  if [ "${CHECK:-}" = iconwhy ]; then
+    cp "$(cd "$(dirname "$0")" && pwd)/icon/icon-why.ts" "$APP/web/src/icon-why.ts"
+    perl -0pi -e 's/\n  if \(t\.probe\) \{/\n  { const w = (t as { why?: object }).why; if (w) void import("\.\/icon-why").then((m) => m.iconWhy(w)) }\n  if (t.probe) {/' "$APP/web/src/sky-test.ts"
+    grep -q 'm.iconWhy(w)' "$APP/web/src/sky-test.ts" || { echo "the diagnosis is not in the test hook" >> "$RES"; return 1; }
+  fi
   # a branch from before the test hook's «path» (the store's line of 1.3.5): that one line, in the test hook alone, which
   # no other build holds (main.tsx, VITE_SKY_TEST)
   if ! grep -q 't\.path' "$APP/web/src/sky-test.ts"; then
@@ -265,6 +275,35 @@ icon() {
   day 2027-02-10T10:00:00; press testNo icon || bad=1
   return $bad
 }
+# the same days with the app told to press and to tell (icon/icon-why.ts); after each, the Home Screen and what the phone's own log has of icons
+iconwhy() {
+  phone "${DEVICE:-iPhone-17-Pro-Max}" "${RUNTIME:-iOS-26-2}" || return 1
+  local first='"muslim.firstRun.v1":"{\"v\":140,\"kind\":\"upgrade\",\"at\":\"2026-12-01T09:00:00.000Z\"}"' eid
+  eid="\"muslim.hijri.server.v1\":\"$(word fitr:2027-03-09 | sed 's/"/\\"/g')\""
+  one_day() { # <name> <moment> <what the page does, JSON> <seconds> [keys] [path]
+    local log=$OUT/why-$1.log p
+    hook "$(printf '{"at":"%s+03:00","lang":"ar","place":%s,"store":{%s%s}%s,"why":%s}' "$2" "$PLACE" "$first" "${5:+,$5}" "${6:+,\"path\":\"$6\"}" "$3")"
+    echo "== $1: $2" >> "$RES"
+    xcrun simctl launch --console-pty --terminate-running-process "$UDID" "$ID" > "$log" 2>&1 < /dev/null & p=$!
+    local n=0; until grep -q 'ICONWHY end' "$log" || [ $n -gt "$4" ]; do sleep 2; n=$((n + 2)); done
+    sim io "$UDID" screenshot "$OUT/why-$1-app.png" > /dev/null 2>&1
+    sim terminate "$UDID" "$ID" > /dev/null 2>&1; kill $p 2> /dev/null; sleep 6
+    sim io "$UDID" screenshot "$OUT/why-$1-home.png" > /dev/null 2>&1
+    grep -aoE 'ICONWHY (call|answer|refused|entered|yes|error|unhandled|end) .*' "$log" | tr -d '\r' | cut -c1-260 | uniq >> "$RES"
+    grep -aoE 'ICONWHY state .*' "$log" | tr -d '\r' | sed -n '1p;$p' | cut -c1-420 >> "$RES"
+    { echo "== $1"; sim spawn "$UDID" log show --last 5m --style compact --predicate 'eventMessage CONTAINS[c] "alternateIcon" OR eventMessage CONTAINS "AppIconRamadan" OR eventMessage CONTAINS "AppIconEid" OR eventMessage CONTAINS "AppIconIvory" OR eventMessage CONTAINS "IconAlert"' 2> /dev/null | grep -v 'log run noninteractively' | tail -60 | cut -c1-500; } >> "$OUT/why-phone.log"
+  }
+  one_day 1-choose 2027-01-20T10:00:00 '{"set":"AppIconIvory","secs":60}' 240
+  one_day 2-ramadan 2027-02-10T10:00:00 '{"yes":true,"secs":90}' 300
+  one_day 3-stays 2027-02-11T10:00:00 '{"secs":50}' 240
+  away
+  # the Eid's word is read as the app starts: opened once before, on another page
+  one_day 4-word 2027-03-09T10:00:00 '{"secs":30}' 200 "$eid" /today/times
+  one_day 5-eid 2027-03-09T10:00:00 '{"secs":90}' 300 "$eid"
+  one_day 6-after 2027-03-12T10:00:00 '{"secs":90}' 300
+  one_day 7-again 2027-03-12T10:00:00 '{"secs":50}' 240
+  return 0
+}
 looks() {
   { date; git -C "$APP" log --oneline -1; uname -m; "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --version; } > "$RES" 2>&1
   { (cd "$APP/worker" && npm ci) && (cd "$APP/web" && npm ci); } > "$OUT/npm.log" 2>&1 || { echo "npm ci failed" >> "$RES"; tail -20 "$OUT/npm.log"; return 1; }
@@ -302,7 +341,8 @@ swift() {
 
 # The samples are the file the app writes, made here by the app's own code from our own server (v11); nothing of it is uploaded but pictures.
 widgets() {
-  local here w src sdk langs=${LIST:-ar en ml}; here=$(cd "$(dirname "$0")" && pwd)
+  local here w src sdk langs=${LIST:-ar en ml} only= d; here=$(cd "$(dirname "$0")" && pwd)
+  case "$langs" in *:*) only=$(echo ${langs#*:}); langs=$(echo ${langs%%:*}) ;; esac
   { date; git -C "$APP" log --oneline -1; xcodebuild -version | tr '\n' ' '; uname -m; } > "$RES"
   { (cd "$APP/worker" && npm ci) && (cd "$APP/web" && npm ci); } > "$OUT/npm.log" 2>&1 || { echo "npm ci failed" >> "$RES"; tail -20 "$OUT/npm.log"; return 1; }
   cp "$here/widgets/season-samples.test.ts" "$APP/worker/test/zz-season-samples.test.ts"
@@ -316,8 +356,26 @@ widgets() {
   [ -x "$WORK/season-render" ] || { echo "the renderer was not built" >> "$RES"; grep error: "$OUT/swiftc.log" | sort -u | head -20 >> "$RES"; return 1; }
   UDID=$(sim create widgets "com.apple.CoreSimulator.SimDeviceType.${DEVICE:-iPhone-17-Pro-Max}" "com.apple.CoreSimulator.SimRuntime.${RUNTIME:-iOS-26-2}") || return 1
   sim boot "$UDID"; sim bootstatus "$UDID" -b > /dev/null
-  within 3600 xcrun simctl spawn "$UDID" "$WORK/season-render" "$w" "$WORK/samples" "$OUT/widgets" "${langs// /,}" > "$OUT/render.log" 2>&1; local r=$?
+  within 3600 xcrun simctl spawn "$UDID" "$WORK/season-render" "$w" "$WORK/samples" "$OUT/widgets" "${langs// /,}" "${only// /,}" > "$OUT/render.log" 2>&1; local r=$?
   tail -80 "$OUT/render.log" >> "$RES"; ls "$OUT/widgets" | wc -l >> "$RES"
+  # how far the ornament stands from the words, and how large, off the same pictures (the coordinator's check, 27 Dec 2026 21:25), each phone
+  # at its own width; then the pictures made light for the way out
+  if [ -f "$APP/web/scripts/season-gap.py" ]; then
+    { python3 -m venv "$WORK/py" && "$WORK/py/bin/pip" install --quiet --only-binary=:all: 'numpy>=2,<3' 'pillow>=11,<13'; } > "$OUT/pip.log" 2>&1 || { echo "no numpy or pillow" >> "$RES"; tail -5 "$OUT/pip.log" >> "$RES"; return 1; }
+    for d in promax:364 se:321; do
+      mkdir -p "$WORK/gap/${d%:*}"; ln "$OUT/widgets"/*-"${d%:*}"-*.png "$WORK/gap/${d%:*}/"
+      "$WORK/py/bin/python" "$APP/web/scripts/season-gap.py" "$WORK/gap/${d%:*}" --width "${d#*:}" > "$OUT/gap-${d%:*}.txt" 2>&1 || r=1
+      { echo "== the gap, ${d%:*}: $(grep -c . "$OUT/gap-${d%:*}.txt") pairs, $(grep -cE '(near|speck)$' "$OUT/gap-${d%:*}.txt") near or a speck, $(grep -c ' none$' "$OUT/gap-${d%:*}.txt") with none"; grep -E '(near|speck)$|Error|two pictures' "$OUT/gap-${d%:*}.txt" | head -150; } >> "$RES"
+    done
+    "$WORK/py/bin/python" - "$OUT/widgets" <<'P' >> "$RES" 2>&1
+import pathlib, sys
+from PIL import Image
+n = 0
+for f in pathlib.Path(sys.argv[1]).glob('*.png'):
+    Image.open(f).save(f.with_suffix('.webp'), quality=88, method=4); f.unlink(); n += 1
+print(n, 'pictures made light')
+P
+  fi
   return $r
 }
 
@@ -371,7 +429,7 @@ watch() {
   return $bad
 }
 
-case "${1:-}" in build | kb | shots | journey | icon | looks | swift | widgets | watch) ;; *) echo "cloud.sh build | kb | shots | journey | icon | looks | swift | widgets | watch" >&2; exit 2 ;; esac
+case "${1:-}" in build | kb | shots | journey | icon | iconwhy | looks | swift | widgets | watch) ;; *) echo "cloud.sh build | kb | shots | journey | icon | iconwhy | looks | swift | widgets | watch" >&2; exit 2 ;; esac
 "$1"; r=$?
 [ -n "$UDID" ] && sim shutdown "$UDID" > /dev/null 2>&1
 [ "$1" = build ] || date >> "$RES"
