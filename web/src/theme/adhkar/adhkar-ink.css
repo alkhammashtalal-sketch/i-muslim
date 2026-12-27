@@ -71,6 +71,10 @@
   -webkit-hyphenate-limit-after: 4;
   hyphenate-limit-chars: 10 5 4;
 }
+/* a word of the Arabic letter is never parted within its joined letters: a point or two over the gap beside it instead (tile-words.ts) */
+[dir='rtl'] .ai-tile-t {
+  overflow-wrap: normal;
+}
 /* the two of fasting: half a line each, between hairlines (mawaqif/ink/ink-2-scrolled.png) */
 .ai-grid.is-wide {
   grid-template-columns: repeat(2, minmax(0, 1fr));
