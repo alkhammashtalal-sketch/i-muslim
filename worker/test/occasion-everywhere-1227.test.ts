@@ -350,6 +350,8 @@ describe('the widgets', () => {
     // the sun path's «الشمسة» has none (SunPathLook.swift), and the one place where two stars of a night sky are taken for a word is named
     expect(gap).toContain("'sun-shamsa-small', 'sun-shamsa-medium', 'sun-shamsa-large'}")
     expect(gap).toContain("TWO_STARS = {'sun-lapis-medium': (316, 28, 340, 48), 'sun-gilded-medium': (316, 28, 340, 48)}")
+    expect(gap).toContain("TWO_STARS.get(w, ()) if moment == 'night' and lang not in FROM_THE_RIGHT else ()")
+    expect(gap).toContain("FROM_THE_RIGHT = {'ar', 'ur', 'fa', 'ps', 'ku'}")
     // by night the small «الصيام» is that calendar; by day its ornament is still asked for in all 32
     expect(gap).toContain("BARE_AT_NIGHT = {'fasting-small': BARE['fastlist-small']}")
     expect(gap).toContain("or (moment == 'night' and lang in BARE_AT_NIGHT.get(w, '').split())")
