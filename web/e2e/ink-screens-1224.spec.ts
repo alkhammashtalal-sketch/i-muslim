@@ -545,13 +545,13 @@ const small = (page: Page) =>
         h = Math.max(h, parseFloat(a.height))
       }
       if (w >= 43.5 && h >= 43.5) continue
-      const were: [Element, number][] = []
-      for (let u = e.parentElement; u; u = u.parentElement) were.push([u, u.scrollTop])
+      const were: [Element, number, number][] = []
+      for (let u = e.parentElement; u; u = u.parentElement) were.push([u, u.scrollTop, u.scrollLeft])
       e.scrollIntoView({ block: 'center', behavior: 'instant' })
       const b = e.getBoundingClientRect(), [x, y] = [b.left + b.width / 2, b.top + b.height / 2]
       const its = ([dx, dy]: number[]) => e.contains(document.elementFromPoint(x + dx, y + dy))
-      const answers = [[-21.5, 0], [21.5, 0], [0, -21.5], [0, 21.5]].every(its)
-      for (const [u, top] of were) u.scrollTop = top
+      const answers = [[-21.75, 0], [21.75, 0], [0, -21.75], [0, 21.75]].every(its)
+      for (const [u, top, left] of were) (u.scrollTop = top, u.scrollLeft = left)
       if (answers) continue
       out.push(`${(e.getAttribute('aria-label') ?? e.textContent ?? '').trim().slice(0, 24)} ${w.toFixed(0)}×${h.toFixed(0)}`)
     }
