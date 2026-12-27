@@ -187,8 +187,11 @@ describe('the icon: asked once, follows, and returns to the person’s own', () 
     expect(newHere(Date.parse('2027-02-10T12:00:00Z'))).toBe(false)
     read_.mockRestore()
     const c = read('web/src/native/OccasionIcon.tsx')
-    expect(c.indexOf('if (quietNow()) return')).toBeGreaterThan(0)
-    expect(c.indexOf('if (quietNow()) return')).toBeLessThan(c.indexOf('followOccasion(occ).then('))
+    expect(c.indexOf('if (quietNow()) {')).toBeGreaterThan(0)
+    expect(c.indexOf('if (quietNow()) {')).toBeLessThan(c.indexOf('followOccasion(occ).then('))
+    // and after it, or after a refusal, it is looked at again a minute on: the icon after an occasion never hangs on one attempt
+    expect(c).toMatch(/if \(quietNow\(\)\) \{\s*timer = setTimeout\(look, AGAIN_MS\)\s*return/)
+    expect(c).toMatch(/if \(r !== 'refused'\) setAsk\(r\)\s*else if \(\+\+refused < REFUSALS\) timer = setTimeout\(look, AGAIN_MS\)/)
   })
   it('nor on the day an update showed its own first pages', async () => {
     const { deviceStorage } = await import('../../web/src/storage/device')
@@ -392,7 +395,7 @@ describe('the icon, on the phone', () => {
     }))
     const { followOccasion, keptIcon, ownIconChosen } = await import('../../web/src/native/occasion-icon')
     allows = false
-    await followOccasion('ramadan')
+    expect(await followOccasion('ramadan')).toBe('refused')
     expect(did).toEqual(['keep {"wish":"on","own":"ivory"}', 'set ramadan', 'keep {"wish":"on"}'])
     allows = true
     did.length = 0
@@ -400,11 +403,11 @@ describe('the icon, on the phone', () => {
     expect(did).toEqual(['keep {"wish":"on","own":"ivory"}', 'set ramadan'])
     did.length = 0
     allows = false
-    await followOccasion(null)
+    expect(await followOccasion(null)).toBe('refused')
     expect([did, keptIcon()]).toEqual([['set ivory'], { wish: 'on', own: 'ivory' }])
     allows = true
     did.length = 0
-    await followOccasion(null)
+    expect(await followOccasion(null)).toBeNull()
     expect(did).toEqual(['set ivory', 'keep {"wish":"on"}'])
     // chosen by hand in the occasion: the occasions leave the icon alone from then on
     await followOccasion('eid')

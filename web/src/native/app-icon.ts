@@ -56,7 +56,9 @@ export async function setAppIcon(id: AnyIconId): Promise<boolean> {
   try {
     const r = await AppIcon.set({ name: icon.native })
     return iconIdOf(r.name) === id
-  } catch {
+  } catch (e) {
+    // the phone's own words, for its log: the person is told nothing, and the icon is tried again (occasion-icon.ts)
+    console.warn('[icon] refused', id, e instanceof Error ? e.message : e)
     return false
   }
 }

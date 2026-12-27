@@ -66,9 +66,10 @@ export function iconStep(now: AnyIconId, kept: Kept, occ: OccIconId | null): Ste
 }
 
 let busy = false
-/** Does what is due; gives the icon to ask about, or null. Where the phone refuses the change, what is kept stays as it was, and the next
- *  opening tries again. */
-export async function followOccasion(occ: OccIconId | null): Promise<OccIconId | null> {
+/** Does what is due; gives the icon to ask about, or null. Where the phone refuses the change, what is kept stays as it was, and it says so:
+ *  iOS shows one notice of a change at a time, and refuses every other while that one stands («Resource temporarily unavailable», seen in
+ *  the phone's own log on 27 December 2026). OccasionIcon.tsx tries again a minute on, and the next opening after it. */
+export async function followOccasion(occ: OccIconId | null): Promise<OccIconId | 'refused' | null> {
   if (busy) return null
   busy = true
   try {
@@ -85,7 +86,7 @@ export async function followOccasion(occ: OccIconId | null): Promise<OccIconId |
     const done = await setAppIcon(s.icon)
     if (done !== going) keepIcon(done ? s.kept : was)
     else if (done) for (const f of subs) f()
-    return null
+    return done ? null : 'refused'
   } finally {
     busy = false
   }
