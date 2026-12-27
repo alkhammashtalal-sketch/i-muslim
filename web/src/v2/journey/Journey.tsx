@@ -24,6 +24,7 @@ import { fmt, numFmt } from '../../quran/format'
 import type { Lang } from '../../../../shared/api'
 import { InStyle } from '../in-style'
 import { Alarm, Bell, Check, Mihrab, Pin } from './icons'
+import { softTop } from '../daily/soft-top'
 import './journey.css'
 
 const JourneyInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../theme/journey/JourneyInk')) : null
@@ -124,7 +125,10 @@ export function JourneyPage({ lang, onDone, device }: { lang: string; onDone: ()
     <div className="jr" role="dialog" aria-modal="true" aria-labelledby={`${ids}-t`} dir={rtl ? 'rtl' : 'ltr'} lang={lang} data-light={light} data-testid="journey" data-kind={view.kind}>
       {/* the phone's clock over the page's own light, the home under it whatever it is */}
       <ClockOver ground={light === 'night' ? 'night' : 'paper'} rank={OVER.layer} />
-      <TimeLayer part="paper" light={light} rtl={rtl} sticky ground />
+      <TimeLayer part="paper" light={light} rtl={rtl} ground />
+      {/* the page moves between the phone's clock and its foot, and what passes under the clock melts there, as on every daily page
+          (soft-top.ts; CLAUDE.md §8, «حتى لا يتكرر» 4): the light and the lapis beside it, never in it */}
+      <div className="jr-sc" ref={softTop}>
       {light === 'night' && <TimeLayer part="stars" />}
       <div className="jr-in">
       {step && step.total > 1 && (
@@ -223,6 +227,7 @@ export function JourneyPage({ lang, onDone, device }: { lang: string; onDone: ()
           </button>
           <p className="jr-note">{t.changeLater}</p>
         </div>
+      </div>
       </div>
       </div>
     </div>

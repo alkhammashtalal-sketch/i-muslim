@@ -263,3 +263,54 @@ for (const [w, h] of [
       }
       expect([...new Set(bad)]).toEqual([])
     })
+
+// the phone's clock over the page (CLAUDE.md §8, «حتى لا يتكرر» 4): what moves up is gone before it, softly. Seen on the iPhone 17 Pro Max
+// (run 52050805569): the page's own words ran through 9:41. The status area and the home indicator are the phone's own here
+for (const [w, h, top, foot] of [
+  [320, 568, 20, 0],
+  [390, 844, 47, 34],
+  [440, 660, 62, 34],
+] as const)
+  for (const kind of ['by day', 'fresh'] as const)
+    test(`nothing of the page passes under the clock: the status area is the same at rest and moved, and the words melt under it (${kind}, ${w})`, async ({ browser }) => {
+      const ctx = await browser.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', storageState: NOTHING, baseURL: process.env.BASE_URL })
+      const page = await ctx.newPage()
+      await (await ctx.newCDPSession(page)).send('Emulation.setSafeAreaInsetsOverride' as never, { insets: { top, bottom: foot, left: 0, right: 0 } } as never)
+      await asPhone(page, { notifications: 'prompt', place: 'prompt', alarmKit: true })
+      await at(page)
+      if (kind === 'by day') await before(page, 'ar')
+      await page.goto('/?lang=ar')
+      await start(page)
+      await expect(page.getByTestId('journey-perms')).toBeVisible()
+      await page.evaluate(() => document.fonts.ready)
+      await page.waitForTimeout(800)
+      const sc = page.locator('.jr-sc')
+      const area = () => page.screenshot({ clip: { x: 0, y: 0, width: w, height: top } })
+      const move = async (y: number) => {
+        await sc.evaluate((e, y) => void (e.scrollTop = y), y)
+        await page.waitForTimeout(300)
+      }
+      const mask = () => sc.evaluate((e) => getComputedStyle(e).maskImage)
+      const rest = await area()
+      expect(await mask(), 'nothing over the page at rest').toBe('none')
+      const most = await sc.evaluate((e) => e.scrollHeight - e.clientHeight)
+      expect(most, 'the page is longer than this screen').toBeGreaterThan(40)
+      for (const y of [40, Math.round(most / 2), most]) {
+        await move(y)
+        expect((await area()).equals(rest), `the status area at ${y}`).toBe(true)
+        expect(await mask(), `the melt at ${y}`).toBe(`linear-gradient(rgba(0, 0, 0, 0), rgb(0, 0, 0) ${Math.min(24, top)}px)`)
+      }
+      await test.info().attach(`journey-clock-${kind.replace(' ', '-')}-${w}`, { body: await page.screenshot(), contentType: 'image/png' })
+      // the page's end clear of the home indicator
+      const last = (await page.locator('.jr-note').boundingBox())!
+      expect(last.y + last.height, 'the last line over the home indicator').toBeLessThanOrEqual(h - foot)
+      // and the measure sees it: the scroller under the clock, as it was, and the words are in the status area
+      await page.addStyleTag({ content: `.jr { padding-top: 0 !important } .jr-sc { -webkit-mask-image: none !important; mask-image: none !important }` })
+      let same = 0
+      for (const y of [60, 90, 120]) {
+        await move(Math.min(most, y))
+        if ((await area()).equals(rest)) same++
+      }
+      expect(same, 'as it was: the words under the clock').toBe(0)
+      await ctx.close()
+    })

@@ -17,7 +17,7 @@ function scroller(top: number | (() => number)) {
   let reads = 0
   const sc = {
     scrollTop: 0,
-    closest: (s: string) => (s === '.column' ? column : null),
+    closest: (s: string) => (s === '.column, .jr' ? column : null),
     style: { setProperty: (k: string, v: string) => void (v ? style.set(k, v) : style.delete(k)) },
     addEventListener: (_: string, f: () => void) => void on.add(f),
     removeEventListener: (_: string, f: () => void) => void on.delete(f),
@@ -124,6 +124,29 @@ describe('what passes under the clock melts at the page’s top edge', () => {
   it('the grade under a hadith’s frame keeps its own room: the answer’s card sets only its own line', () => {
     expect(read('web/src/v2/answer/hadith-box.css')).toMatch(/^\.hd-grade-line \{\n  margin: 0;/m)
     expect(read('web/src/v2/hadith/hadith.css')).toMatch(/^\.hd-part > \.hd-grade-line \{\n  margin: 10px 0 8px;/m)
+  })
+})
+
+describe('the page of the first opening (v2/journey, 27 December 2026): its words ran through the iPhone’s clock', () => {
+  const page = read('web/src/v2/journey/Journey.tsx')
+  const css = read('web/src/v2/journey/journey.css')
+
+  it('its scroller watched, the light beside it and not in it, and the scroller from the status area’s foot down', () => {
+    const light = page.indexOf('<TimeLayer part="paper"')
+    const scroller = page.indexOf('<div className="jr-sc" ref={softTop}>')
+    expect(light).toBeGreaterThan(0)
+    expect(scroller).toBeGreaterThan(light)
+    expect(css).toMatch(/\n\.jr \{[^}]*\n  padding-top: env\(safe-area-inset-top, 0px\);/)
+    expect(css).toMatch(/\n\.jr-sc \{[^}]*\n  overflow-y: auto;/)
+    expect(css.match(/\n\.jr \{[^}]*\}/)![0]).not.toContain('overflow')
+  })
+
+  it('the melt knows the page’s own status area, where no shell’s column is about it', () => {
+    expect(read('web/src/v2/daily/soft-top.ts')).toContain("sc.closest('.column, .jr') ?? sc")
+  })
+
+  it('«حبر»’s own page of it says when it has moved, as every page of its kit', () => {
+    expect(read('web/src/theme/journey/JourneyInk.tsx')).toContain('className="ik-scroll ji-scroll" data-foot="" onScroll={(e) => e.currentTarget.toggleAttribute(\'data-scrolled\', e.currentTarget.scrollTop > 1)}')
   })
 })
 
