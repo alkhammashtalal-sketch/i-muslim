@@ -11,7 +11,8 @@
 #           (web/src/v2/daily/store.ts); our server is then out of the simulator's reach, so its own file cannot replace it
 #   looks   no simulator: the pictures of the home's ready looks drawn again from this code (web/scripts/looks-pictures.ts;
 #           the unit suite refuses pictures drawn from other code), for a person to look at and commit
-# cloud.sh build | cloud.sh kb | cloud.sh shots | cloud.sh looks. APP: the checkout of the code under test. OUT: what is uploaded.
+#   journey what the first opening of 1.4.0 tells, with real presses and the phone's own requests (journey/JourneyUITests.swift)
+# cloud.sh build | cloud.sh kb | cloud.sh shots | cloud.sh journey | cloud.sh looks. APP: the checkout of the code under test. OUT: what is uploaded.
 # WORK: the simulator tests' own build, not uploaded. A run starts from an empty machine, so nothing is ever deleted here.
 # THE DATA: data/processed is not in git (CLAUDE.md §7), so the app is built without the offline copy, as in ios-duo.yml:
 # a check that needs it (server down, a year without an update) stays on the Mac. No signing, no secret, no archive.
@@ -174,6 +175,61 @@ shots() {
   [ $n -gt 0 ]
 }
 
+# What the first opening of 1.4.0 tells (v2/journey), with real presses: a new install answered «موافق», an update answered
+# «لاحقًا» with a new thing switched off, and each opened again. The app's own project of UI tests with this check's file in it.
+kept() { # the app's own kept values that tell of it, as the phone holds them, and how many notifications the phone holds for it
+  local d; d=$(sim get_app_container "$UDID" "$ID" data) || return 0
+  echo "   kept after $1:" >> "$RES"
+  python3 -I - "$d/Library/Preferences/$ID.plist" "$HOME/Library/Developer/CoreSimulator/Devices/$UDID/data/Library/UserNotifications" "$ID" >> "$RES" 2>&1 <<'P'
+import pathlib, plistlib, sys
+kept, held, app = sys.argv[1:]
+try:
+    d = plistlib.loads(pathlib.Path(kept).read_bytes())
+except Exception as e:
+    d = {}; print('     no kept values read:', type(e).__name__)
+for k in ('firstRun', 'journey', 'push', 'extraReminders', 'alarm'):
+    for x in sorted(d):
+        if x.endswith(f'muslim.{k}.v1'): print(f'     {x}: {str(d[x])[:600]}')
+# every file of the phone's own list of what is still to be told, read as an archive: its texts that are ids of ours
+for f in sorted(pathlib.Path(held).rglob('*.plist')) if pathlib.Path(held).exists() else []:
+    try:
+        o = plistlib.loads(f.read_bytes())
+    except Exception:
+        continue
+    print(f'     the phone: {f.relative_to(held)}, {f.stat().st_size} bytes, {len(o.get("$objects", o)) if isinstance(o, dict) else len(o)} things')
+P
+}
+press() { # <test> <tag>
+  local r
+  TEST_RUNNER_SHOTS_DIR=$OUT TEST_RUNNER_SHOT_TAG=$2 xcodebuild test-without-building -project "$WORK/journey/AskUITests.xcodeproj" -scheme AskUITests -only-testing:"AskUITests/AskUITests/$1" \
+    -destination "id=$UDID" -derivedDataPath "$WORK/dd" -destination-timeout 180 > "$OUT/$2-$1.log" 2>&1; r=$?
+  cat "$OUT/journey.txt" >> "$RES" 2> /dev/null; rm -f "$OUT/journey.txt"
+  [ $r = 0 ] && echo "PASS $2 $1" >> "$RES" || { echo "FAIL $2 $1" >> "$RES"; grep -E 'error:' "$OUT/$2-$1.log" | cut -c1-300 | sort -u | head -6 >> "$RES"; }
+  return $r
+}
+journey() {
+  phone "${DEVICE:-iPhone-17-Pro-Max}" "${RUNTIME:-iOS-26-2}" || return 1
+  local bad=0 here; here=$(cd "$(dirname "$0")" && pwd)
+  sim location "$UDID" set 24.6877,46.7219
+  rm -rf "$WORK/journey"; cp -R "$APP/scripts/ios-uitest/ask-tabbar-140" "$WORK/journey" && cp "$here/journey/JourneyUITests.swift" "$WORK/journey/AskUITests/AskUITests.swift"
+  xcodebuild build-for-testing -project "$WORK/journey/AskUITests.xcodeproj" -scheme AskUITests -destination "id=$UDID" -derivedDataPath "$WORK/dd" > "$OUT/uitest-build.log" 2>&1 || { echo "ui test build failed" >> "$RES"; grep error: "$OUT/uitest-build.log" | head | tee -a "$RES"; return 1; }
+  echo "== a new install, «موافق»" >> "$RES"
+  press testNew new || bad=1
+  kept "a new install"
+  press testAgain new || bad=1
+  # an update: the app put on anew, with what an earlier version keeps (the hook writes it as the app starts)
+  echo "== an update, «لاحقًا»" >> "$RES"
+  sim uninstall "$UDID" "$ID"; sim install "$UDID" "$BIN"
+  hook "$(printf '{"at":"%s","lang":"ar","place":%s,"store":{"muslim.journey.v1":"null","muslim.firstRun.v1":"null"}}' "$(date +%Y-%m-%dT%H:%M:%S+03:00)" "$PLACE")"
+  # opened once with it and closed: from then on the app finds those keys as its own, says by itself that it is an update, and
+  # the hook is taken away
+  sim launch "$UDID" "$ID" > /dev/null; sleep 40; sim terminate "$UDID" "$ID" > /dev/null 2>&1; sleep 3
+  rm -f "$(sim get_app_container "$UDID" "$ID" app)/public/sky-test.json"
+  press testUpdate update || bad=1
+  kept "an update"
+  press testAgain update || bad=1
+  return $bad
+}
 looks() {
   { date; git -C "$APP" log --oneline -1; uname -m; "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --version; } > "$RES" 2>&1
   { (cd "$APP/worker" && npm ci) && (cd "$APP/web" && npm ci); } > "$OUT/npm.log" 2>&1 || { echo "npm ci failed" >> "$RES"; tail -20 "$OUT/npm.log"; return 1; }
@@ -186,7 +242,7 @@ looks() {
   { node "$APP/web/scripts/looks-pictures-hash.mjs" --check; git -C "$APP" status --short -- web; git -C "$APP" diff --stat -- web; } >> "$RES" 2>&1
 }
 
-case "${1:-}" in build | kb | shots | looks) ;; *) echo "cloud.sh build | kb | shots | looks" >&2; exit 2 ;; esac
+case "${1:-}" in build | kb | shots | journey | looks) ;; *) echo "cloud.sh build | kb | shots | journey | looks" >&2; exit 2 ;; esac
 "$1"; r=$?
 [ -n "$UDID" ] && sim shutdown "$UDID" > /dev/null 2>&1
 [ "$1" = build ] || date >> "$RES"
