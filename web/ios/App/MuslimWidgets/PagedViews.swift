@@ -477,6 +477,7 @@ struct AdhkarPagesView: View {
     @Environment(\.mwAdhkarButton) private var adhkarButton
     @Environment(\.mwInteractive) private var interactive
     @Environment(\.mwLiveTimers) private var live
+    @Environment(\.mwSeason) private var season
 
     init(data: WidgetData?, ids: [String], family: String, nav: AdhkarNavState? = nil) {
         self.data = data
@@ -507,7 +508,7 @@ struct AdhkarPagesView: View {
                     } else {
                         list(data, cats, st, scope, s)
                     }
-                    InsetFrame(color: fullColor ? MW.frameOnPaper : Color.white.opacity(0.35), s: s, season: AdhkarPagesView.spot(family, list: st.section == nil))
+                    InsetFrame(color: fullColor ? MW.frameOnPaper : Color.white.opacity(0.35), s: s, season: spot(AdhkarLook(data), cats.first { $0.id == st.section }, back: AdhkarNav.hasList(cats.map(\.id))))
                 }
             }
         } else {
@@ -521,20 +522,22 @@ struct AdhkarPagesView: View {
                 ZStack {
                     if fullColor { PaperBackground(s: s) } else { Color.clear }
                     section(look, c, back: false, interactive ? kept : AdhkarNavState(), scope, s)
-                    InsetFrame(color: fullColor ? MW.frameOnPaper : Color.white.opacity(0.35), s: s, season: AdhkarPagesView.spot(family, list: false))
+                    InsetFrame(color: fullColor ? MW.frameOnPaper : Color.white.opacity(0.35), s: s, season: spot(look, c, back: false))
                 }
             }
         }
     }
 
-    /// The occasion's ornament in the band over the list, whose end is empty; over a section its count stands there, so only what
-    /// fits beside it, and in the small one nothing.
-    static func spot(_ family: String, list: Bool) -> SeasonSpot {
-        switch family {
-        case "large": return list ? .hang(11) : .slim(17)
-        case "medium": return .slim(14)
-        default: return list ? .slim(14) : .none
-        }
+    /// The occasion's ornament from the band: at its end over the large list; between the name and the end over the medium one; over a
+    /// section between its name and its count («١ / ١٢»). In the small one's low band there is no room for it.
+    private func spot(_ data: AdhkarLook, _ c: WidgetData.AdhkarCat?, back: Bool) -> SeasonSpot {
+        if small || (large && c == nil) { return large ? .hang(11) : .none }
+        let pad: CGFloat = large ? 20 : 16
+        let name = MWInk.width(c?.name ?? data.listName, font: MWFont.plexName(.bold), large ? 22 : 17)
+        guard let c = c else { return .between(board.width, start: pad + name, end: 8, 8) }
+        let n = MWDigits.write(c.items.count, data.digits)
+        let count = MWInk.width("\(n) / \(n)", font: MWFont.plexName(.semibold), 12)
+        return .between(board.width, start: pad + (back ? (large ? 38 : 34) : 0) + name, end: pad + count, large ? 11 : 9)
     }
 
     // MARK: the list
@@ -700,13 +703,19 @@ struct AdhkarPagesView: View {
 
     // MARK: the band, the buttons
 
+    /// No star on the name nor on the count; none at all where the occasion's ornament hangs between them.
+    private func noStars(_ counted: Bool) -> [SkyClear] {
+        if season != nil && !small && (counted || !large) { return [.rect(0, 0, 1, 1)] }
+        return counted ? [.rect(0, 0, 0.7, 1), .rect(0.76, 0, 0.24, 1)] : [.rect(0, 0, 0.7, 1)]
+    }
+
     /// The lapis band: the list's button (in a section of a widget with a list), the name, «٢ / ٧» (this dhikr of the
     /// section's) at the end.
     private func band(title: String, count: (Int, Int)?, back scope: String?, _ data: AdhkarLook, _ s: CGFloat, height: CGFloat) -> some View {
         VStack(spacing: 0) {
             ZStack {
                 // no star on the name, nor on «٢ / ٧» at the end
-                if fullColor { SkyBackground(s: s, clear: count == nil ? [.rect(0, 0, 0.7, 1)] : [.rect(0, 0, 0.7, 1), .rect(0.76, 0, 0.24, 1)], seed: 13) }
+                if fullColor { SkyBackground(s: s, clear: noStars(count != nil), seed: 13) }
                 HStack(spacing: (small ? 6 : 8) * s) {
                     if let scope = scope { listButton(scope, data, s) }
                     Text(title)

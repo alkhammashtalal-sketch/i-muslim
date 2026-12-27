@@ -211,7 +211,26 @@ struct InsetFrame: View {
 /// Where it hangs, at the end of the reading (the left in Arabic), from the frame's own line. Never over a text or a sign: `slim` keeps
 /// inside the room every view leaves between the frame and its words (`room`: the view's own padding there, in board points), whatever the
 /// language; `hang` is for the places that hold no text, with the ornament's width; `shamsa`, the corner beside the medallion.
-enum SeasonSpot: Equatable { case none, slim(CGFloat), hang(CGFloat), shamsa, at(x: CGFloat, w: CGFloat) }
+enum SeasonSpot: Equatable {
+    case none, slim(CGFloat), hang(CGFloat), shamsa, at(x: CGFloat, w: CGFloat)
+
+    /// On the lapis of the medallion's square in the medium «آية اليوم» and «اسم الله لليوم», at its corner beside the paper: no word
+    /// comes there in any language (the square is 179 of the board, the gold line 2, the paper 199).
+    static let besideMedallion: SeasonSpot = .at(x: 218, w: 13)
+
+    /// From the open middle of a head whose two ends hold words: `start` and `end` are how far they reach from the widget's two edges
+    /// (MWInk.width with the padding), `board` its width, all in board points. Eight points clear on each side at the least, else `or`.
+    static func between(_ board: CGFloat, start: CGFloat, end: CGFloat, _ w: CGFloat, or other: SeasonSpot = .none) -> SeasonSpot {
+        let gap = board - start - end
+        return gap >= w * 1.4 + 16 ? .at(x: end + gap / 2, w: w) : other
+    }
+
+    /// In the corner of a small card whose title (Plex, `weight` and `size`) stands in the middle: eight points clear of it, else `or`.
+    static func corner(title: String, _ weight: MWFont.Weight, _ size: CGFloat, _ w: CGFloat, or other: SeasonSpot = .none) -> SeasonSpot {
+        let free = (Board.small.width - MWInk.width(title, font: MWFont.plexName(weight), size)) / 2
+        return free >= 11 + w * 1.4 + 8 ? .hang(w) : other
+    }
+}
 
 /// One small lantern in Ramadan, one small star on each Eid (the approved art, scripts/season-marks.py), and nothing on any other day.
 /// In full colour alone: in the tinted and the clear home screens, on the lock screen and in StandBy the widget is as it is all year.
@@ -240,11 +259,12 @@ struct SeasonMark: View {
         case .none: return nil
         case .slim(let room):
             let w = min(10, room - 8.5)
-            guard w >= 5 else { return nil }
+            // under eight points a lantern is a speck, as a fault of the paper: nothing is better (seen on the real board, 27 December 2026)
+            guard w >= 8 else { return nil }
             if lamp { return hung(7.5, w) }
             // a star that small on a chain is a speck: it is set on the frame's corner, as a boss on a page's border
             let d = min(12, room - 6.5)
-            guard d >= 6 else { return nil }
+            guard d >= 10 else { return nil }
             return CGRect(x: 11.9 - d / 2, y: 11.9 - d / 2, width: d, height: d)
         case .hang(let w): return hung(lamp ? 10 : 11, lamp ? w : w * 1.4)
         case .shamsa: return hung(10.5, lamp ? 13 : 18)
@@ -258,6 +278,12 @@ struct SeasonMark: View {
         guard season != nil, box.width > 0, box.height > 0 else { return [] }
         let w = min(1, 44 * s / box.width), h = min(1, 66 * s / box.height)
         return [.rect(1 - w, 0, w, h)]
+    }
+
+    /// The same round an ornament that hangs elsewhere on a sky `width` by `height` of the board's points (SeasonSpot.between).
+    static func sky(_ season: String?, round spot: SeasonSpot, width: CGFloat, height: CGFloat) -> [SkyClear] {
+        guard season != nil, case .at(let x, _) = spot else { return [] }
+        return [.rect(1 - (x + 22) / width, 0, 44 / width, min(1, 66 / height))]
     }
 
     var body: some View {

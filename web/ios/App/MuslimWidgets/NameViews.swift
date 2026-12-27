@@ -856,7 +856,7 @@ struct NameMediumView<Btn: View>: View {
                         .padding(.bottom, 10 * s)
                         .padding(.horizontal, 14 * s)
                     }
-                    InsetFrame(color: fullColor ? MW.frameOnPaper : Color.white.opacity(0.35), s: s, season: .slim(14))
+                    InsetFrame(color: fullColor ? MW.frameOnPaper : Color.white.opacity(0.35), s: s, season: .besideMedallion)
                 }
             }
         } else {
@@ -984,6 +984,14 @@ struct NameInlineView: View {
 /// and place. Arabic in every language. The saying is a short quote (one to three lines): it shrinks to fit, and is
 /// never cut.
 struct SalafView: View {
+    /// The occasion's ornament after «من أقوال السلف»; in the large one between it and the saying's topic.
+    static func spot(_ topic: String, large: Bool) -> SeasonSpot {
+        let pad: CGFloat = large ? 22 : 16
+        let title = MWInk.width("من أقوال السلف", font: "Amiri-Bold", large ? 18 : 14)
+        let end = large ? pad + MWInk.width(topic, font: MWFont.plexName(.semibold), 11) : 8
+        return .between(Board.medium.width, start: pad + title, end: end, large ? 11 : 8.5)
+    }
+
     var data: WidgetData?
     var date: Date
     var family: MWFamily
@@ -1050,7 +1058,7 @@ struct SalafView: View {
                     }
                     .padding(.vertical, (family == .large ? 18 : 10) * s)
                     .padding(.horizontal, (family == .large ? 22 : 16) * s)
-                    InsetFrame(color: fullColor ? MW.frameOnPaper : Color.white.opacity(0.35), s: s, season: .slim(family == .large ? 22 : 16))
+                    InsetFrame(color: fullColor ? MW.frameOnPaper : Color.white.opacity(0.35), s: s, season: Self.spot(c.topic, large: family == .large))
                 }
             }
         } else {

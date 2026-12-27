@@ -652,12 +652,15 @@ struct PaperCard<Content: View>: View {
     var board: CGSize
     var rtl: Bool
     var lang: String
+    /// The occasion's ornament, by the words each card has at that corner; a card whose buttons fill it has none.
+    var season: SeasonSpot
     var content: (CGFloat, CGSize) -> Content
 
-    init(board: CGSize, rtl: Bool, lang: String, @ViewBuilder content: @escaping (CGFloat, CGSize) -> Content) {
+    init(board: CGSize, rtl: Bool, lang: String, season: SeasonSpot, @ViewBuilder content: @escaping (CGFloat, CGSize) -> Content) {
         self.board = board
         self.rtl = rtl
         self.lang = lang
+        self.season = season
         self.content = content
     }
 
@@ -667,7 +670,7 @@ struct PaperCard<Content: View>: View {
                 ZStack {
                     PaperBackground(s: s)
                     content(s, size)
-                    InsetFrame(color: MW.frameOnPaper, s: s, season: .slim(14))
+                    InsetFrame(color: MW.frameOnPaper, s: s, season: season)
                 }
             }
         }
@@ -684,7 +687,8 @@ struct WirdView: View {
     var body: some View {
         let board = medium ? Board.medium : Board.small
         if let data = data, let more = data.more {
-            PaperCard(board: board, rtl: data.rtl, lang: data.lang) { s, _ in
+            PaperCard(board: board, rtl: data.rtl, lang: data.lang,
+                      season: medium ? .hang(13) : .corner(title: more.wird?.title ?? "", .bold, 12.5, 12)) { s, _ in
                 if let w = more.wird {
                     if medium {
                         HStack(spacing: 14 * s) {
@@ -812,7 +816,8 @@ struct KhatmaView: View {
 
     var body: some View {
         if let data = data, let more = data.more, let k = more.khatma {
-            PaperCard(board: Board.small, rtl: data.rtl, lang: data.lang) { s, _ in
+            PaperCard(board: Board.small, rtl: data.rtl, lang: data.lang,
+                      season: .corner(title: k.title, .bold, 12.5, 12)) { s, _ in
                 VStack(spacing: 6 * s) {
                     Text(k.title)
                         .font(MWFont.plex(12.5 * s, .bold))
@@ -845,8 +850,9 @@ struct FastingDaysView: View {
     var body: some View {
         let board = medium ? Board.medium : Board.small
         if let data = data, let block = data.more?.iftar, case .counting(let day) = IftarPlan.state(block, now: date.ms) {
-            // A fasting day, from its Fajr to its Maghrib: the time left until iftar (Ramadan 1.4.0).
-            PaperCard(board: board, rtl: data.rtl, lang: data.lang) { s, _ in
+            // A fasting day, from its Fajr to its Maghrib: the time left until iftar (Ramadan 1.4.0). The small lantern ends above the title.
+            PaperCard(board: board, rtl: data.rtl, lang: data.lang,
+                      season: medium ? .hang(16) : .corner(title: block.title, .bold, 12.5, 12, or: .hang(9))) { s, _ in
                 VStack(spacing: 4 * s) {
                     Text(block.title)
                         .font(MWFont.plex((medium ? 15 : 12.5) * s, .bold))
@@ -869,7 +875,9 @@ struct FastingDaysView: View {
         } else if let data = data, let more = data.more {
             let today = data.day(at: date)?.date ?? ""
             let coming = more.fasting.filter { $0.date >= today }
-            PaperCard(board: board, rtl: data.rtl, lang: data.lang) { s, _ in
+            // after the head's words («تقويم الصيام»: the moon before it and its space are 18), above the days
+            let room: CGFloat = board.width - 34 - MWInk.width(more.labels.fasting, font: MWFont.plexName(.bold), 12.5)
+            PaperCard(board: board, rtl: data.rtl, lang: data.lang, season: room < 32 ? .none : .hang(medium ? 11 : 9)) { s, _ in
                 VStack(alignment: .leading, spacing: 5 * s) {
                     HStack(spacing: 6 * s) {
                         Image(systemName: "moon")
@@ -1076,7 +1084,7 @@ struct ShareAjrView: View {
                         }
                         .padding(14 * s)
                     }
-                    InsetFrame(color: MW.frameOnSky, s: s, season: medium ? .hang(14) : .slim(14))
+                    InsetFrame(color: MW.frameOnSky, s: s, season: .hang(medium ? 14 : 13))
                 }
             }
         } else {
@@ -1144,7 +1152,7 @@ struct LinksView: View {
         let board = large ? Board.large : Board.medium
         if let data = data, let more = data.more, !more.links.isEmpty {
             let links = Array(more.links.prefix(large ? 8 : 4))
-            PaperCard(board: board, rtl: data.rtl, lang: data.lang) { s, _ in
+            PaperCard(board: board, rtl: data.rtl, lang: data.lang, season: large ? .none : .hang(13)) { s, _ in
                 if large {
                     VStack(spacing: 8 * s) {
                         ForEach(0..<(links.count + 1) / 2, id: \.self) { r in
