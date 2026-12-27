@@ -67,7 +67,7 @@ build() {
   (cd "$APP/web" && npx cap sync ios && git checkout -- ios/App/CapApp-SPM/Package.swift) > "$OUT/cap.log" 2>&1 || { echo "cap sync failed" >> "$RES"; tail -40 "$OUT/cap.log"; return 1; }
   bash "$APP/web/scripts/ios-build.sh" sim "ARCHS=$(uname -m)" ONLY_ACTIVE_ARCH=YES > "$OUT/xcode.log" 2>&1 || { echo "ios build failed" >> "$RES"; grep -E 'error:|BUILD' "$OUT/xcode.log" | sort -u | tail -40; return 1; }
   git -C "$APP" status --short >> "$RES"
-  echo "built" >> "$RES"
+  echo "built; the app $(du -sk "$BIN" | cut -f1) KB, its pictures' file $(stat -f %z "$BIN/Assets.car") bytes" >> "$RES"
 }
 
 UDID=
@@ -235,6 +235,28 @@ journey() {
   press testAgain update || bad=1
   return $bad
 }
+# «أيقونة المناسبات» with real presses, the days set by the test build's own clock: «العاجية» chosen, the question in Ramadan, the Fitr by
+# itself, «العاجية» back; then a second install, the other answer.
+icon() {
+  phone "${DEVICE:-iPhone-17-Pro-Max}" "${RUNTIME:-iOS-26-2}" || return 1
+  local bad=0 here first='"muslim.firstRun.v1":"{\"v\":140,\"kind\":\"upgrade\",\"at\":\"2026-12-01T09:00:00.000Z\"}"'; here=$(cd "$(dirname "$0")" && pwd)
+  rm -rf "$WORK/journey"; cp -R "$APP/scripts/ios-uitest/ask-tabbar-140" "$WORK/journey" && cp "$here/icon/IconUITests.swift" "$WORK/journey/AskUITests/AskUITests.swift"
+  xcodebuild build-for-testing -project "$WORK/journey/AskUITests.xcodeproj" -scheme AskUITests -destination "id=$UDID" -derivedDataPath "$WORK/dd" > "$OUT/uitest-build.log" 2>&1 || { echo "ui test build failed" >> "$RES"; grep error: "$OUT/uitest-build.log" | head | tee -a "$RES"; return 1; }
+  day() { hook "$(printf '{"at":"%s+03:00","lang":"ar","place":%s,"store":{%s%s}}' "$1" "$PLACE" "$first" "${2:+,$2}")"; echo "== $1" >> "$RES"; }
+  day 2027-01-20T10:00:00; press testChoose icon || bad=1
+  day 2027-02-10T10:00:00; press testAsked icon || bad=1
+  day 2027-02-11T10:00:00; press testStays icon || bad=1
+  # the Fitr as announced: the server's word as the phone keeps it, and the server itself (which has none) out of reach
+  away
+  day 2027-03-09T10:00:00 "\"muslim.hijri.server.v1\":\"$(word fitr:2027-03-09 | sed 's/"/\\"/g')\""
+  sim launch "$UDID" "$ID" > /dev/null; sleep 20; sim terminate "$UDID" "$ID" > /dev/null 2>&1
+  press testEid icon || bad=1
+  day 2027-03-12T10:00:00; press testBack icon || bad=1
+  echo "== a second person, on a new install" >> "$RES"
+  sim uninstall "$UDID" "$ID"; sim install "$UDID" "$BIN"
+  day 2027-02-10T10:00:00; press testNo icon || bad=1
+  return $bad
+}
 looks() {
   { date; git -C "$APP" log --oneline -1; uname -m; "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --version; } > "$RES" 2>&1
   { (cd "$APP/worker" && npm ci) && (cd "$APP/web" && npm ci); } > "$OUT/npm.log" 2>&1 || { echo "npm ci failed" >> "$RES"; tail -20 "$OUT/npm.log"; return 1; }
@@ -341,7 +363,7 @@ watch() {
   return $bad
 }
 
-case "${1:-}" in build | kb | shots | journey | looks | swift | widgets | watch) ;; *) echo "cloud.sh build | kb | shots | journey | looks | swift | widgets | watch" >&2; exit 2 ;; esac
+case "${1:-}" in build | kb | shots | journey | icon | looks | swift | widgets | watch) ;; *) echo "cloud.sh build | kb | shots | journey | icon | looks | swift | widgets | watch" >&2; exit 2 ;; esac
 "$1"; r=$?
 [ -n "$UDID" ] && sim shutdown "$UDID" > /dev/null 2>&1
 [ "$1" = build ] || date >> "$RES"
