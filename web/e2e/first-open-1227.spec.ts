@@ -13,6 +13,9 @@ import { letsOff, type Known } from './helpers/rules-known'
 import { DECOR, measure, scan } from './helpers/rules-scan'
 import { pastWelcome } from './past-welcome'
 
+// nothing kept beforehand: the shared configuration's own «welcomed» would make every install an update (playwright.config.ts WELCOMED)
+const NOTHING = { cookies: [], origins: [] }
+test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', storageState: NOTHING })
 test.beforeEach(() => test.skip(test.info().project.name !== 'mobile', 'the phone alone'))
 const KNOWN = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, 'rules-screens-1225-known.json'), 'utf8')) as Known[]
 
@@ -100,6 +103,8 @@ test('an update, each new thing turned off: kept as the person’s own word, and
   await page.goto('/')
   await page.getByTestId('mihrab-settings').click()
   await expect(page.getByTestId('adhan-settings')).toBeVisible()
+  // the place is known, so the prayers could be planned: nothing below is empty for want of it
+  expect(await kept(page, 'muslim.place.v1')).toMatchObject({ lat: 24.6877 })
   expect(await kept(page, 'muslim.push.v1')).toMatchObject({ bells: [] })
   expect(await kept(page, 'muslim.adhkarReminders.v1')).toMatchObject({ morning: false, evening: false })
   expect(await kept(page, 'muslim.extraReminders.v1')).toMatchObject({ friday: false, nameDay: false, fastBid: false, fastMonThu: false })
@@ -187,7 +192,7 @@ for (const [w, h] of [
       test.setTimeout(240_000)
       const bad: string[] = []
       for (const lang of ['ar', 'en', 'de', 'ur', 'ta', 'bn']) {
-        const ctx = await browser.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, baseURL: process.env.BASE_URL })
+        const ctx = await browser.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: 2, isMobile: true, hasTouch: true, serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', storageState: NOTHING, baseURL: process.env.BASE_URL })
         const page = await ctx.newPage()
         await asPhone(page, { notifications: 'prompt', place: 'prompt', alarmKit: true })
         await at(page)
