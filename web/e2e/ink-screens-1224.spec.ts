@@ -33,6 +33,7 @@ import tasbih from '../../data/tasbih-after-prayer.json' with { type: 'json' }
 import steps from '../src/starter/new-muslim/texts/base.json' with { type: 'json' }
 import qudsi from '../../data/samples/qudsi-1.3.sample.json' with { type: 'json' }
 import { RING_AYAH } from '../src/v2/welcome/ring-ayah'
+import { partedWords } from './helpers/parted'
 import { farOff, inkCentred } from './helpers/ink'
 import { HAVE_ROWS, hadithOut, workerRoutes } from './helpers/worker-data'
 import { fromData } from './names-stub'
@@ -1938,43 +1939,15 @@ test('42. from the touch of a button to the next one’s 8 and more, where they 
   expect(bad).toEqual([])
 })
 
-test('43. a tile of «الأذكار» parts a word only between two syllables, and only one wider than its column, in every language with spaces and an alphabet (the Android walk of 27 December 2026)', async ({ page, browserName }) => {
+test('43. a tile of «الأذكار» parts a word only between two syllables, and only one wider than its column, in every language with spaces and an alphabet (the Android walk of 27 December 2026)', async ({ page }) => {
   const x = SCREENS.find((s) => s.key === 'adhkar')!
   const bad: string[] = []
   let parted = 0
-  // (WebKit parts the words of the first six by its own rules, with no mark of the place in the text)
-  const own = ['en', 'fr', 'de', 'it', 'pt', 'ru']
-  for (const lang of [...(browserName === 'webkit' ? [] : own), 'ms', 'tl', 'sw', 'so', 'az', 'uz', 'ku', 'ar', 'fa', 'ur', 'ps', 'tr', 'id', 'es'])
-    for (const w of [360, 375, 390, 412, 430]) {
+  // (the iPhone's engine: adhkar-word-1227.spec.ts)
+  for (const lang of ['en', 'fr', 'de', 'it', 'pt', 'ru', 'ms', 'tl', 'sw', 'so', 'az', 'uz', 'ku', 'ar', 'fa', 'ur', 'ps', 'tr', 'id', 'es', 'bs', 'ha', 'yo', 'vi'])
+    for (const w of [320, 360, 375, 390, 412, 430]) {
       await open(page, x, { style: 'ink', lang, w })
-      const r = await page.evaluate(() => {
-        const out: string[] = []
-        const range = document.createRange()
-        let n = 0
-        for (const t of document.querySelectorAll<HTMLElement>('.ai-grid .ai-tile-t')) {
-          const column = t.parentElement!.clientWidth
-          const walk = document.createTreeWalker(t, NodeFilter.SHOW_TEXT)
-          for (let node = walk.nextNode() as Text | null; node; node = walk.nextNode() as Text | null) {
-            const box = (i: number) => (range.setStart(node!, i), range.setEnd(node!, i + 1), range.getBoundingClientRect())
-            for (const m of node.data.matchAll(/[^\s/]{2,}/g)) {
-              const word = m[0].replace(/\u00ad/g, '')
-              let wide = 0
-              let line = box(m.index).top
-              for (let i = m.index; i < m.index + m[0].length; i++) {
-                if (node.data[i] === '\u00ad') continue
-                const b = box(i)
-                wide += b.width
-                if (b.top < line + 4) continue
-                line = b.top
-                if (/[\u00ad-]/.test(node.data[i - 1])) n++
-                else out.push(`«${node.data.slice(m.index, i)} | ${node.data.slice(i, m.index + m[0].length)}»`)
-              }
-              if (line > box(m.index).top + 4 && !word.includes('-') && wide < column - 1) out.push(`«${word}» parted, ${wide.toFixed(1)} in ${column}`)
-            }
-          }
-        }
-        return { out, n }
-      })
+      const r = await partedWords(page)
       parted += r.n
       bad.push(...r.out.map((l) => `${lang} ${w}: ${l}`))
     }

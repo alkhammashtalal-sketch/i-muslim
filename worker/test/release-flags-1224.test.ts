@@ -129,7 +129,7 @@ describe('the gate’s two runs (web/scripts/gate-specs.mjs)', () => {
   })
   it('the specs GitHub skips for want of files outside git are named, every file whose skip at its top speaks of them', () => {
     const data = { store: run('data', 'store'), premium: run('data', 'premium') }
-    expect(data.premium.sort()).toEqual(['adhkar-focus-140', 'lessons-istiraha-140', 'lessons-premium-140', 'tasbih-premium-140'].map((f) => `e2e/${f}.spec.ts`))
+    expect(data.premium.sort()).toEqual(['adhkar-focus-140', 'adhkar-word-1227', 'lessons-istiraha-140', 'lessons-premium-140', 'tasbih-premium-140'].map((f) => `e2e/${f}.spec.ts`))
     expect(data.store).toContain('e2e/ink-webkit-140.spec.ts')
     for (const f of all) {
       const top = read(`web/${f}`).replace(/^test\.skip\(\n([\s\S]*?)\n\)/gm, (x) => x.replace(/\n/g, ' ')).split('\n').filter((l) => /^test\.skip\(.*(?:data\/|web\/public|the native build|the page fonts|no built data)/.test(l) && !l.includes('review shots only'))
@@ -138,10 +138,10 @@ describe('the gate’s two runs (web/scripts/gate-specs.mjs)', () => {
     // a spec with only some of its tests skipped for that reason is named too, apart
     const part = [...run('data-part', 'store'), ...run('data-part', 'premium')]
     expect(part).toEqual(expect.arrayContaining(['e2e/home-top-talal1216.spec.ts', 'e2e/adhkar-merge-1.3.spec.ts', 'e2e/decisions-1.3.spec.ts', 'e2e/v2-0072-nav-prev.spec.ts']))
-    // WebKit, the iPhone's engine, is not on the gate's machine: a spec whole in it and two with some tests in it
+    // WebKit, the iPhone's engine, is not on the gate's machine: a spec whole in it, one in each run, and two with some tests in it
     expect(data.store).toContain('e2e/voicemode-webkit.spec.ts')
     for (const f of ['update-prompt-ink-144', 'welcome-premium-140']) expect(part, f).toContain(`e2e/${f}.spec.ts`)
-    for (const f of all) if (/\bwebkit\.launch\(|^test\.use\(\{ browserName: 'webkit'/m.test(read(`web/${f}`))) expect([...data.store, ...part], f).toContain(f)
+    for (const f of all) if (/\bwebkit\.launch\(|^test\.use\(\{ browserName: 'webkit'/m.test(read(`web/${f}`))) expect([...data.store, ...data.premium, ...part], f).toContain(f)
     // the native build's own (its copy of the texts, its CSP), the Complex's words, and the ink (the Mac's font engine):
     // left to the Mac, so named
     for (const f of ['qf-compliance-140', 'v2-0072-reminders', 'v2-0072-welcome-persist', 'welcome-cloud-csp-140', 'a11y-1.3', 'rules8-1224', 'ramadan-screens-1224', 'ask-286', 'qa134-ink']) expect(part, f).toContain(`e2e/${f}.spec.ts`)
