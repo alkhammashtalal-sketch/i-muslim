@@ -35,7 +35,9 @@ const ASK_TIMEOUT_MS = 45_000
 const PENDING_KEY = 'ask.pending'
 const PENDING_KEEP_MS = 7 * 86_400_000
 const POLL_WAIT_MS = 20_000
-export const REVIEW_MAX_MS = 10 * 60_000
+/** Half an hour: longer than the line a full server has ever made (a question behind 130 others waited 17 minutes on the
+ *  real queue under a still clock), or a live question would be dropped here and asked twice there. */
+export const REVIEW_MAX_MS = 30 * 60_000
 export type PendingAsk = { id: string; q: string; at: number }
 
 /** The questions of this device still in review, oldest first. */

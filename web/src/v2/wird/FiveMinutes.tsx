@@ -40,7 +40,7 @@ export function FiveMinutes() {
   const W = WIRD[lang]
   const plan = planStore.use()
   const today = useToday()
-  const due = useMemo(() => duePages(), [])
+  const due = useMemo(() => duePages(), [today]) // eslint-disable-line react-hooks/exhaustive-deps -- the pages due are the day's
   const held = heldPortion(plan, today)
   const reviewPage = due[0] ?? (held ? pageOf(...held.from) : null)
   const steps = [

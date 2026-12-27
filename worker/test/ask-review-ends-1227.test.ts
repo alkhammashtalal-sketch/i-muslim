@@ -127,14 +127,14 @@ describe('the app: what it does when the answer does not come, with the server o
     }
   }
 
-  it('a server that says «in review» and nothing else: the error and its button after ten minutes, and the question is not asked for at the next opening', async () => {
+  it('a server that says «in review» and nothing else: the error and its button after half an hour, and the question is not asked for at the next opening', async () => {
     answer = pending
-    const at = await after(9 * 60_000)
+    const at = await after(29 * 60_000)
     expect(await at()).toBeNull()
     expect(await at(90_000)).toEqual(ERROR)
     expect(kept.has('ask.pending')).toBe(false)
     const n = polls
-    await vi.advanceTimersByTimeAsync(600_000)
+    await vi.advanceTimersByTimeAsync(1_800_000)
     expect(polls).toBe(n)
   })
   it('opened again the next day with no answer made: said after one poll', async () => {
@@ -148,12 +148,12 @@ describe('the app: what it does when the answer does not come, with the server o
     kept.set('ask.pending', JSON.stringify([{ id: 'j', q: 'سؤال', at: Date.now() - 86_400_000 }]))
     expect(await (await after(10))()).toMatchObject({ type: 'abstain' })
   })
-  it('a server that answers with a page, or that cannot be reached, with a connection: the same after ten minutes', async () => {
+  it('a server that answers with a page, or that cannot be reached, with a connection: the same after half an hour', async () => {
     for (const a of [async () => new Response('<html>', { status: 502 }), () => Promise.reject(new TypeError('unreachable'))]) {
       vi.resetModules()
       kept.set('ask.pending', JSON.stringify([{ id: 'j', q: 'سؤال', at: Date.now() }]))
       answer = a
-      const at = await after(9 * 60_000)
+      const at = await after(29 * 60_000)
       expect(await at()).toBeNull()
       expect(await at(120_000)).toEqual(ERROR)
     }

@@ -73,6 +73,8 @@ describe('a page left open past midnight writes on the new day', () => {
       expect(s, f).toContain('const today = useToday()')
       expect(s, f).not.toMatch(/^ {2}const today = localDay\(\)$/m)
     }
+    expect(read('web/src/v2/wird/WirdCard.tsx')).toContain('duePages() : []), [plan, today])')
+    expect(read('web/src/v2/wird/FiveMinutes.tsx')).toContain('duePages(), [today])')
     const h = read('web/src/v2/daily/use-today.ts')
     for (const w of ["'visibilitychange'", "'resume'", "'pageshow'", 'setInterval(tick, 30_000)']) expect(h).toContain(w)
   })
@@ -116,6 +118,7 @@ describe('«أكمل من حيث وقفت» goes on from the place, and ends wit
     }
     // never a whole day behind, eight pages on the whole
     expect(worst).toBeLessThan(1)
+    expect(K.goOnPlan({ days: 30, done: 29, reminder: false }, 10).every).toBeLessThanOrEqual(60)
     expect(sum / n).toBeLessThan(9)
   })
   it('the running plan is said in the days it has, and an edit of its reminder leaves it as it stands', () => {
@@ -156,5 +159,8 @@ describe('what the person wrote in the calendar is kept whatever the notificatio
     const c = read('web/src/v2/polish/calendar/MyCalendar.tsx')
     expect(c).toContain('qadaStore.use()')
     expect(c).not.toMatch(/fasts\.owed/)
+    // today's mark is «أهدافي»'s own, and a fast marked there has its day here: none is counted or taken back twice
+    expect(c).toContain('const made = isToday ? day.made === key : fasts.made.includes(key)')
+    expect(read('web/src/v2/wird/Qada.tsx').match(/markMade\(today, (true|false)\)/g)).toEqual(['markMade(today, false)', 'markMade(today, true)'])
   })
 })

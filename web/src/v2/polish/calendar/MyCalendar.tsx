@@ -92,9 +92,9 @@ export function DayExtras({
   const qada = qadaStore.use()
   const day = todayStore.use()
   const isToday = key === dayKey(ymdOfDate(today))
-  const made = fasts.made.includes(key) || (isToday && day.made === key)
+  const made = isToday ? day.made === key : fasts.made.includes(key)
   const flipMade = () => {
-    onFasts({ ...fasts, made: made ? fasts.made.filter((x) => x !== key) : toggleDay(fasts.made, key) })
+    onFasts({ ...fasts, made: made ? fasts.made.filter((x) => x !== key) : [...new Set([...fasts.made, key])].sort() })
     qadaStore.set(madeUp(qada, made))
     if (isToday) {
       const { made: _, ...rest } = day

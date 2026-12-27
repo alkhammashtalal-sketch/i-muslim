@@ -82,9 +82,11 @@ export function goOnPlan(ward: Ward, left: number): KhatmaPlan {
   const place = placeOf(ward)
   const ideal = (days * 604) / Math.max(1, 605 - pageOf(...place))
   // of the lengths that end on the last day, the one with a portion beginning nearest behind the place
-  let every = Math.max(KHATMA_MIN_DAYS, Math.min(604, Math.floor(ideal)))
+  // never longer than sixty days, the longest of «وردي»'s own lengths: a few pages left are read in a day or two, and
+  // «ابدأ من جديد» after them does not begin a khatma of 262 days
+  let every = Math.max(KHATMA_MIN_DAYS, Math.min(60, Math.floor(ideal)))
   let back = Infinity
-  for (let n = every; n <= Math.min(604, Math.ceil(ideal * (1 + 1 / days)) + 1); n++) {
+  for (let n = every; n <= Math.min(60, Math.ceil(ideal * (1 + 1 / days)) + 1); n++) {
     const ps = portions(n)
     let i = 0
     while (i + 1 < ps.length && cmp(ps[i + 1].from, place) <= 0) i++

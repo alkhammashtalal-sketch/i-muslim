@@ -3,6 +3,7 @@
 // the day to «قضاء الصيام», and the source as an ayah in the reader (Al-Baqarah 184); the count kept by the user, with
 // one more, one less and «صمت اليوم قضاءً». No fatwa text. The count goes to the user's own iCloud; the reason stays
 // on this device, for that day.
+import { markMade } from '../../native/my-calendar'
 import { useToday } from '../daily/use-today'
 import { useI18n } from '../../i18n'
 import { navigate, quranPath } from '../../quran/route'
@@ -135,9 +136,11 @@ export function QadaCard({ force = false }: { force?: boolean }) {
               qadaStore.set(madeUp(q, true))
               const { made: _, ...rest } = ts
               todayStore.set(rest)
+              if (import.meta.env.VITE_POLISH_CALENDAR === 'on') markMade(today, false)
             } else {
               qadaStore.set(madeUp(q))
               todayStore.set({ ...ts, made: today })
+              if (import.meta.env.VITE_POLISH_CALENDAR === 'on') markMade(today, true)
             }
           }}
           data-testid="qada-made"

@@ -34,7 +34,7 @@ export function WirdCard() {
   const { ward } = useReading()
   const suras = useSuras()
   const today = useToday()
-  const due = useMemo(() => (plan ? duePages() : []), [plan])
+  const due = useMemo(() => (plan ? duePages() : []), [plan, today]) // eslint-disable-line react-hooks/exhaustive-deps -- the pages due are the day's
   if (!plan) return null
   const n = (x: number) => num(x, lang)
   const sura = (s: number) => isolate(suras?.find((x) => x.n === s)?.name ?? n(s))
