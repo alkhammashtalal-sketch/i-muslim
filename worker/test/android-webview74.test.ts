@@ -636,6 +636,22 @@ describe('webview74-polyfills.js: the gap of a flex box (Chrome 84)', () => {
     HEARD.keydown({ key: 'Escape', target: { tagName: 'DIV' } })
     expect(touched()).toBe(false)
   })
+  // 27 December 2026, on the emulator with Android 10: an orange ring of the web view's own inside the question's box. A field whose ring is
+  // another's (its box's) says so for every web view, not for :focus-visible alone, which Chrome 74 does not know
+  it('a text field without a ring of its own says so in its plain rule, not for :focus-visible alone', () => {
+    const src = (fs.readdirSync(path.join(WEB, 'src'), { recursive: true }) as string[]).map((f) => `src/${f}`)
+    const tsx = src.filter((f) => f.endsWith('.tsx')).map(read).join('\n')
+    const fields = new Set([...tsx.matchAll(/<(?:textarea|input)\b[^>]*?className="([^"]+)"/g)].flatMap((m) => m[1].split(/\s+/)).map((c) => `.${c}`))
+    expect(fields.has('.lp-input')).toBe(true)
+    const css = src.filter((f) => f.endsWith('.css')).map((f) => read(f).replace(/\/\*[\s\S]*?\*\//g, '')).join('\n')
+    const rules = [...css.matchAll(/([^{}]+)\{([^{}]*)\}/g)].flatMap((m) => m[1].split(',').map((sel) => ({ sel: sel.trim(), bare: /outline:\s*(?:none|0)\s*;/.test(m[2]) })))
+    const plain = new Set(rules.filter((r) => r.bare).map((r) => r.sel))
+    const isField = (sel: string) => /(?:^|[\s>+~])(?:textarea|input)[^\s>+~]*$/.test(sel) || fields.has(sel.split(/[\s>+~]+/).pop()!)
+    const late = rules.filter((r) => r.bare && /:focus-visible$/.test(r.sel)).map((r) => r.sel.replace(/:focus-visible$/, '')).filter(isField)
+    expect(late).toEqual(expect.arrayContaining(['.lp-input', '.ask-card textarea']))
+    expect(late.filter((sel) => !plain.has(sel))).toEqual([])
+    expect(plain.has('.composer:not(.is-home) textarea')).toBe(true)
+  })
   it('on a second line, over it alone', () => {
     const c = two()
     c[1].offsetTop = 52
