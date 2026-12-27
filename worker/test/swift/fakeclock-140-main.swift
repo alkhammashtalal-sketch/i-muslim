@@ -353,7 +353,7 @@ final class Phone {
         guard let main = SuhoorPlanCore.alarmID(day: day), let later = SuhoorPlanCore.alarmID(day: day, snooze: true) else { return }
         alarms[main] = nil
         alarms[later] = nil
-        guard let at = SuhoorPlanCore.snoozeAt(now: now, fajr: fajr), let s = suhoor, s.on else { note("suhoor snooze refused (past Fajr) day=\(day)"); return }
+        guard let at = SuhoorPlanCore.pressedAt(now: now, fajr: fajr), let s = suhoor, s.on else { note("suhoor snooze refused (past Fajr) day=\(day)"); return }
         if !schedule(later, Alarm(at: at, kind: "suhoorSnooze", prayer: "", day: day, sound: s.sound == "gentle" ? CALM : "default", fajr: fajr)) { note("suhoor snooze failed (limit) day=\(day)") }
         else { note("suhoor snoozed day=\(day) to \(Int(at))") }
     }

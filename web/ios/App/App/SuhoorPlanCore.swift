@@ -115,6 +115,14 @@ enum SuhoorPlanCore {
         return at <= fajr - snoozeMarginMs ? at : nil
     }
 
+    /// What a press on «غفوة» gets. The button is offered as the ring begins and may be pressed minutes later, when ten more no
+    /// longer fit: then the alarm again two minutes before Fajr (clear of its adhan), when that is still a minute away; else nil.
+    static func pressedAt(now: Double, fajr: Double) -> Double? {
+        if let at = snoozeAt(now: now, fajr: fajr) { return at }
+        let last = fajr - apartMs
+        return last >= now + leadMs ? last : nil
+    }
+
     /// Whether an alarm ringing at `at` may show «غفوة».
     static func canSnooze(at: Double, fajr: Double) -> Bool { snoozeAt(now: at, fajr: fajr) != nil }
 

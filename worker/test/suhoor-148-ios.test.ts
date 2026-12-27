@@ -63,6 +63,14 @@ describe('the suhoor’s Swift on a fake clock', () => {
     }
     expect(r.refusedAt).toBe(true)
   })
+  it.skipIf(!swiftc)('«غفوة» pressed late in the ring, ten minutes no longer fitting: it rings once more two minutes before Fajr; within three minutes of it, none', () => {
+    expect(run('pressed')).toEqual({ before: [5, 1, 2, 2, 2, 2, -1, -1, -1, -1], again: 2, rung: 2, beforeFajr: true, furtherSnooze: false })
+  })
+  it('the press goes by that rule, the button by the ten minutes as before', () => {
+    const c = code(`${APP}/SuhoorAlarm.swift`)
+    expect(c.split('static func snooze(')[1].split('struct SuhoorAlarmSnoozeIntent')[0]).toContain('guard let at = SuhoorPlanCore.pressedAt(now: nowMs, fajr: fajr)')
+    expect(c).toContain('let withSnooze = SuhoorPlanCore.canSnooze(at: ringAt, fajr: slot.fajr)')
+  })
   it.skipIf(!swiftc)('turned off: every suhoor alarm and its snooze go, another’s alarm stays', () => {
     expect(run('off')).toEqual({ had: 15, left: 1, otherKept: true })
   })

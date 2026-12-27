@@ -20,8 +20,8 @@ func slots(_ n: Int, minutes: Double = 45) -> [SuhoorPlanCore.Slot] {
         return SuhoorPlanCore.Slot(day: dayKey(k), at: fajr - minutes * MIN, fajr: fajr, sub: "أذان الفجر")
     }
 }
-func saved(_ on: Bool = true, n: Int = 29, sound: String = "default", title: String = "السحور") -> SuhoorPlanCore.Saved {
-    SuhoorPlanCore.Saved(on: on, sound: sound, title: title, stop: "إيقاف", snooze: "غفوة", channel: "منبّه السحور", slots: slots(n))
+func saved(_ on: Bool = true, n: Int = 29, sound: String = "default", title: String = "السحور", minutes: Double = 45) -> SuhoorPlanCore.Saved {
+    SuhoorPlanCore.Saved(on: on, sound: sound, title: title, stop: "إيقاف", snooze: "غفوة", channel: "منبّه السحور", slots: slots(n, minutes: minutes))
 }
 
 /// A fake AlarmKit: id → (time, alerting).
@@ -64,7 +64,7 @@ final class FakeKit {
         let main = SuhoorPlanCore.alarmID(day: day)!, later = SuhoorPlanCore.alarmID(day: day, snooze: true)!
         alarms[main] = nil
         alarms[later] = nil
-        guard let at = SuhoorPlanCore.snoozeAt(now: now, fajr: fajr) else { return nil }
+        guard let at = SuhoorPlanCore.pressedAt(now: now, fajr: fajr) else { return nil }
         alarms[later] = (at, false)
         return at
     }
@@ -121,6 +121,19 @@ case "snooze":
         chains.append(["minutes": minutes, "rings": times.count, "last": fajr - times.last!, "firstCanSnooze": SuhoorPlanCore.canSnooze(at: times[0], fajr: fajr)])
     }
     out(["chains": chains, "refusedAt": SuhoorPlanCore.snoozeAt(now: fajr - 10.5 * MIN, fajr: fajr) == nil, "edge": SuhoorPlanCore.snoozeAt(now: fajr - 11 * MIN, fajr: fajr) ?? -1])
+
+case "pressed":
+    // the review of 27 Dec: fifteen minutes before Fajr, «غفوة» pressed late in the ring: it comes again before Fajr, once
+    let fajr = base
+    func press(_ before: Double) -> Double { SuhoorPlanCore.pressedAt(now: fajr - before * MIN, fajr: fajr).map { (fajr - $0) / MIN } ?? -1 }
+    let k = FakeKit()
+    k.renew(saved(minutes: 15), now: base - DAY)
+    k.tick(fajr - 15 * MIN)
+    let again = k.snooze(day: dayKey(0), fajr: fajr, now: fajr - 10 * MIN) ?? -1
+    k.renew(saved(minutes: 15), now: fajr - 9 * MIN)
+    k.tick(fajr - 2 * MIN)
+    out(["before": [15.0, 11, 10.9, 10, 5, 3, 2.9, 1, 0, -1].map(press), "again": (fajr - again) / MIN, "rung": k.rung.count, "beforeFajr": k.rung.allSatisfy { $0.at < fajr },
+         "furtherSnooze": SuhoorPlanCore.canSnooze(at: again, fajr: fajr)])
 
 case "off":
     let k = FakeKit()
