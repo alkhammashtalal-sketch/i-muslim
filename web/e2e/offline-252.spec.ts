@@ -2,6 +2,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { DIST, nativeApp } from './helpers/native-offline'
+import { pastJourney } from './past-welcome'
 
 // The offline audit of the 1.3.1 regression (add-on 0072-add252 §3.3, «airplane mode on a fresh install»): the native
 // build as the iPhone app on a fresh profile that has never been online, the network off from the first request
@@ -20,6 +21,7 @@ async function noAlert(page: Page) {
   expect(alerts.filter((t) => t.trim())).toEqual([])
 }
 async function open(page: Page, url: string) {
+  await pastJourney(page)
   await page.goto(url)
   const start = page.getByTestId('welcome-start')
   if (await start.waitFor({ timeout: 3000 }).then(() => true, () => false)) {

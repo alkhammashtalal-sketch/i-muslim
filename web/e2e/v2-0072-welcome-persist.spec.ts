@@ -1,7 +1,6 @@
 import { expect, test, type Page } from '@playwright/test'
 import { WELCOME } from '../src/v2/welcome/strings'
 import { openSettings } from './helpers/look'
-import { pastJourney } from './past-welcome'
 
 // The welcome page as Talal wants it (1 November 12:31, add-on 0072-add62 §1, correcting his 10:00 order): «صفحة الترحيب
 // أصلًا مفترض فيها زر الترجمة. لازم في كل مرة الواحد يفتحها يشوف الصفحة، ويقدر يضغط ابدأ أو يختار اللغة حقته… بالتصميم
@@ -124,7 +123,6 @@ test.describe('«اللغة» in Settings', () => {
   test.beforeEach(async ({ page }) => {
     await quiet(page)
     await asApp(page)
-    await pastJourney(page)
   })
   test('the first row of Settings; changing the language there works, and the next launch\'s welcome is in it', async ({ page }) => {
     await page.goto('/?lang=ar')

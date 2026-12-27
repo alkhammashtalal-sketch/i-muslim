@@ -137,7 +137,7 @@ async function asIosApp(page: Page) {
 const calls = (page: Page) => page.evaluate(() => (window as unknown as { __calls: Call[] }).__calls)
 const lastSchedule = async (page: Page) => (await calls(page)).filter((c) => c.plugin === 'AlertPlan' && c.method === 'apply').pop()?.options.notifications ?? []
 
-test('settings: the calendar’s seasons off by default, on from one tap, a season off by its own switch', async ({ page }) => {
+test('settings: the calendar’s seasons turned off on the first opening’s page (past-welcome.ts), on from one tap, a season off by its own switch', async ({ page }) => {
   await asIosApp(page)
   await page.goto('/?lang=ar')
   await openSettings(page)

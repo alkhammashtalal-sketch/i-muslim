@@ -5,9 +5,10 @@ import type { Page } from '@playwright/test'
 //   e2e/ramadan-screens-1224.spec.ts, e2e/new-screens-langs-1225.spec.ts, e2e/first-open-1227.spec.ts
 export type Rec = { plugin: string; method: string; options: Record<string, unknown> }
 /** What the phone answers, read at each call from window.__phone, so a case can change it: the person back from the
- *  phone's settings (back). `alarm`: AlarmKit's word on iOS 26 and «Alarms & reminders» on Android (`inexact` without it);
+ *  phone's settings (back). `place`: the word on the location; `alarmKit`: the adhan's alarms of iOS 26, not asked yet; `says`: yes to
+ *  each prompt, kept for the next opening. `alarm`: AlarmKit's word on iOS 26 and «Alarms & reminders» on Android (`inexact` without it);
  *  `supported` false: an iPhone before iOS 26. */
-export type Phone = { os: 'ios' | 'android'; supported: boolean; alarm: 'authorized' | 'denied' | 'notDetermined' | 'inexact'; notifications: 'granted' | 'denied' | 'prompt' }
+export type Phone = { os: 'ios' | 'android'; supported: boolean; alarm: 'authorized' | 'denied' | 'notDetermined' | 'inexact'; notifications: 'granted' | 'denied' | 'prompt'; place?: 'granted' | 'prompt'; alarmKit?: boolean; says?: 'yes' }
 /** The app's bridge stood in for (as v2-0072-ramadan.spec.ts). */
 export async function asPhone(page: Page, o: Partial<Phone> = {}) {
   await page.addInitScript((phone) => {
@@ -15,6 +16,11 @@ export async function asPhone(page: Page, o: Partial<Phone> = {}) {
     const calls: Rec[] = []
     w.__calls = calls
     w.__phone = phone
+    const yes = (p: string) => sessionStorage.getItem(`phone.${p}`) === 'yes'
+    const ask = (p: string, m: string) => {
+      if (phone.says && /^(request|authorize)/.test(m)) sessionStorage.setItem(`phone.${p}`, 'yes')
+      return yes(p)
+    }
     w.CapacitorCustomPlatform = { name: phone.os }
     const method = { name: '*', rtype: 'promise' }
     w.Capacitor = {
@@ -24,7 +30,13 @@ export async function asPhone(page: Page, o: Partial<Phone> = {}) {
         if (plugin === 'SuhoorAlarm' && m === 'available') return { supported: phone.supported, auth: phone.alarm }
         if (plugin === 'SuhoorAlarm') return { ok: phone.alarm === 'authorized', scheduled: 3 }
         if (plugin === 'AdhanService' && m === 'status') return { exact: phone.alarm === 'authorized', sdk: 36 }
-        if (plugin === 'LocalNotifications' && /Permissions$/.test(m)) return { display: phone.notifications }
+        if (plugin === 'LocalNotifications' && /Permissions$/.test(m)) return { display: ask(plugin, m) ? 'granted' : phone.notifications }
+        if (plugin === 'Geolocation' && phone.place) {
+          if (m === 'getCurrentPosition') return { timestamp: Date.now(), coords: { latitude: 24.6877, longitude: 46.7219, accuracy: 100 } }
+          if (/Permissions$/.test(m)) return ask(plugin, m) ? { location: 'granted', coarseLocation: 'granted' } : { location: phone.place, coarseLocation: phone.place }
+        }
+        if (plugin === 'AdhanAlarm' && phone.alarmKit && /^(available|authorize)$/.test(m)) return { supported: true, auth: ask(plugin, m) ? 'authorized' : 'notDetermined', scheduled: 0 }
+        if (plugin === 'FajrAlarm' && phone.alarmKit) return { ok: yes('AdhanAlarm'), supported: true, auth: yes('AdhanAlarm') ? 'authorized' : 'notDetermined', on: false, scheduled: 0 }
         if (plugin === 'LocalNotifications' && m === 'getPending') return { notifications: [] }
         if (plugin === 'LocalNotifications' && m === 'listChannels') return { channels: [] }
         if (m === 'addListener') return 'cb'

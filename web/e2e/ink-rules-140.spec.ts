@@ -1,8 +1,8 @@
 // CLAUDE.md §8's rules on every screen «حبر» draws (item ink-foundation-140, after the ramadan-148 merge), in Chrome at
 // the iPhone 17 Pro Max's and the SE's sizes, in Arabic and English, by day and by night (ليس محاكي). Each rule is
 // measured in «حبر» and in «مزخرف» on the same screen: a finding in «حبر» alone is the style's and fails the run; one in
-// both styles is the screen's own, older than «حبر», and is listed (INK_RULES_OUT) for the screens' own work; and one known
-// and answered in rules-screens-1225-known.json, with its reason, is let off here as in the walk of every screen.
+// both styles is the screen's own, older than «حبر», and is listed (INK_RULES_OUT) for the screens' own work. The books of a
+// shelf, spine to spine by design, are let off by their own rows of rules-screens-1225-known.json, and nothing else of it is.
 //   centre   a framed control's text centred by its ink (Talal 3 Dec 09:43): within 1.5 px or 4 % (e2e/helpers/ink.ts),
 //            by day (the night moves no box);
 //   card     no card in a card (16 Dec §7.2): a painted box with a radius (a border, a shadow, or its own ground) at
@@ -27,7 +27,7 @@ test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', bypassCSP: true }
 test.setTimeout(1_800_000)
 
 const OUT = process.env.INK_RULES_OUT ?? ''
-const KNOWN = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, 'rules-screens-1225-known.json'), 'utf8')) as Known[]
+const BOOKS = (JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, 'rules-screens-1225-known.json'), 'utf8')) as Known[]).filter((k) => k.has === 'button.lbp-sp')
 /** INK_RULES_ONLY=times,month: these screens alone (while one of them is drawn). */
 const ONLY = (process.env.INK_RULES_ONLY ?? '').split(',').filter(Boolean)
 const DEVICES = [
@@ -115,6 +115,7 @@ const centre = async (page: Page) => {
 for (const d of DEVICES) for (const lang of ['ar', 'en'] as const) test(`§8 on every screen «حبر» draws: a finding in «حبر» alone fails; one in both styles is the screen's own: ${d.key} ${lang}`, async ({ page }) => {
   const own: string[] = []
   const older: string[] = []
+  const books: string[] = []
   const rows: string[] = []
   for (const [key, route] of SCREENS.filter(([k]) => !ONLY.length || ONLY.includes(k)))
     for (const at of ['day', 'night'] as const) {
@@ -131,12 +132,12 @@ for (const d of DEVICES) for (const lang of ['ar', 'en'] as const) test(`§8 on 
       // a finding is the same in both styles when its words are (the colours and grounds may differ)
       const plain = (s: string) => s.replace(/-?\d+(\.\d+)?/g, '#')
       const was = new Set([...found.ornate].map(plain))
-      for (const f of found.ink) (was.has(plain(f)) || KNOWN.some((k) => letsOff(k, key, 'ink', f)) ? older : own).push(`${name}: ${f}`)
+      for (const f of found.ink) (was.has(plain(f)) ? older : BOOKS.some((k) => letsOff(k, key, 'ink', f)) ? books : own).push(`${name}: ${f}`)
       rows.push(`${name}: ${found.ink.size} in «حبر», ${found.ornate.size} in «مزخرف»`)
     }
   if (OUT) {
     fs.mkdirSync(OUT, { recursive: true })
-    fs.writeFileSync(path.join(OUT, `ink-rules-${d.key}-${lang}.txt`), [`«حبر» alone (${own.length}):`, ...own, '', `both styles, the screen's own (${older.length}):`, ...older, '', ...rows, ''].join('\n'))
+    fs.writeFileSync(path.join(OUT, `ink-rules-${d.key}-${lang}.txt`), [`«حبر» alone (${own.length}):`, ...own, '', `both styles, the screen's own (${older.length}):`, ...older, '', `the books of a shelf, by design (${books.length}):`, ...books, '', ...rows, ''].join('\n'))
   }
   expect(own).toEqual([])
 })
