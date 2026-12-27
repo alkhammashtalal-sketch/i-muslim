@@ -46,5 +46,18 @@ else
   echo "FAIL CORS for capacitor://localhost" >&2
   fail=1
 fi
+# «حديث اليوم» in a language, as the phone apps ask for it: the file itself, not the app's page in its place, and open to them.
+# Asked by deploy.sh of a commit that has the files (DAY_FILES=1).
+if [ "${DAY_FILES:-}" = 1 ]; then
+  for l in ar en; do
+    h="$(curl -s -m 30 -D - -o /dev/null -H 'Origin: capacitor://localhost' "$BASE/hadith-day/$l.json" | tr -d '\r' || true)"
+    if grep -qi '^content-type: application/json' <<< "$h" && grep -qi '^access-control-allow-origin: \*' <<< "$h"; then
+      echo "ok   day hadith file (/hadith-day/$l.json)"
+    else
+      echo "FAIL day hadith file (/hadith-day/$l.json): not the file, or closed to the apps" >&2
+      fail=1
+    fi
+  done
+fi
 
 [ $fail = 0 ] && echo "smoke-next: all passed on $BASE" || { echo "smoke-next: FAILED on $BASE" >&2; exit 1; }
