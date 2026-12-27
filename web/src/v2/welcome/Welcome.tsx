@@ -40,8 +40,8 @@ import { RING_AYAH } from './ring-ayah'
 import { islandOf, IslandOrnament, type Rect } from './island'
 import { DESIGNS, WELCOME_DESIGN } from './design'
 import { drawnInkY } from './ink'
-import { CAP, CHAIN, CHAIN_SIDE, CHAIN_X, CREAM_SRC, EDGE_SRC, ROSETTE_SRC, SHADE, SKY_SRC, capPath, centreHole, chainClip, cutoutOf, flowerTop, frameOf, notchOf, notchSkyOf, skyOf, type Cutout, type FlowerTop } from './flower'
-import { IslandFrame, SkyPatch } from './island-frame'
+import { CAP, CHAIN, CHAIN_X, CREAM_SRC, EDGE_SRC, ROSETTE_SRC, SHADE, SKY_SRC, capPath, centreHole, chainClip, clearOf, cutoutOf, flowerTop, frameOf, keepOf, notchOf, skyCutOf, type Cutout, type FlowerTop } from './flower'
+import { ClearSky, IslandFrame } from './island-frame'
 import { AyahCloud, creamDrawn } from './AyahCloud'
 import { useOccasionArt } from '../occasions-art/look'
 import { AYAH_END } from './cloud'
@@ -438,11 +438,11 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
   const island = isNative() && !isAndroid() ? islandOf(screen.w, screen.h, screen.top) : null
   // B8: the cutout the flower arch's chain hangs from (null: none measured, the chain whole to the top edge)
   const cut: Cutout | null = FLOWER && top === 'chain' ? cutoutOf({ ios: isNative() && !isAndroid(), island, notch: isNative() && !isAndroid() ? notchOf(screen.w, screen.h, screen.top) : null, hole: hole.current.rect }) : null
-  // The island's setting (./flower.ts, welcome-island.md): the gold frame round a measured island; the clear sky round
-  // it, round a measured notch and round Android's hole; nothing more anywhere else.
+  // The island's setting (./flower.ts, welcome-island.md): the gold frame round a measured island; and the
+  // painting's elements it or another cutout comes to gone whole, the painting's own lapis in their place.
   const frame = cut?.kind === 'island' && cut.rect ? frameOf(cut.rect) : null
-  const skyCut = FLOWER && top === 'chain' ? (cut?.rect ?? (isNative() && !isAndroid() ? notchSkyOf(screen.w, screen.h, screen.top) : null)) : null
-  const sky = skyCut ? skyOf(skyCut, box.top) : null
+  const skyCut = FLOWER && top === 'chain' ? (isNative() && !isAndroid() ? skyCutOf(screen.w, screen.h, screen.top, island) : cut) : null
+  const sky = skyCut ? clearOf(keepOf(skyCut), box) : []
   return (
     <div
       className={`wl${CLOUDED ? ' wl-premium' : ''}${FLOWER ? ' wl-flower' : ''}${brief ? ' wl-brief' : ''}${drawn ? ' wl-drawn' : ''}${leaving ? ' wl-leaving' : ''}`}
@@ -461,8 +461,8 @@ export function Welcome({ mode = 'first', onStart, onLanguage, onDone }: { mode?
       {FLOWER && box.left >= 0.5 && <div className="wl-edge" aria-hidden="true" data-testid="welcome-flower-edge" style={{ ...S_EDGE, top: box.top, height: box.height }} />}
       <div className="wl-art" ref={scene} dir="ltr" style={{ left: box.left, top: box.top, width: box.width, height: box.height, ['--u' as string]: `${u}px` }}>
         {paintSrc && <img className="wl-paint" ref={paint} src={paintSrc} alt="" aria-hidden="true" decoding="sync" draggable={false} />}
-        {sky && <SkyPatch sky={sky} box={box} />}
-        {FLOWER && top === 'chain' && <FlowerChain clip={chainClip(cut, box.top, box.height)} side={sky ? CHAIN_SIDE : 0} />}
+        {sky.length > 0 && <ClearSky pieces={sky} width={box.width} />}
+        {FLOWER && top === 'chain' && <FlowerChain clip={chainClip(cut, box.top, box.height)} />}
         {import.meta.env.VITE_OCC_LANTERNS === 'on' && WelcomeOccasion && occasion && (
           <Suspense fallback={null}>
             <WelcomeOccasion art={occasion} scene={scene} u={u} height={box.height} />
@@ -541,9 +541,8 @@ function FlowerFoot({ src, box, h }: { src: string; box: { left: number; top: nu
 }
 
 /** B8: the chain painting's own chain (./flower.ts CHAIN), in the painting's box, hidden down to `clip` px from its top
- *  (just under the cutout's foot), so below it the page is the chain painting to the pixel; `side` of its columns hidden on
- *  each side where the clear sky lies under it (./flower.ts CHAIN_SIDE). */
-function FlowerChain({ clip, side }: { clip: number; side: number }) {
+ *  (just under the cutout's foot), so below it the page is the chain painting to the pixel. */
+function FlowerChain({ clip }: { clip: number }) {
   return (
     <img
       className="wl-chain"
@@ -559,7 +558,7 @@ function FlowerChain({ clip, side }: { clip: number; side: number }) {
         top: `${(CHAIN.y / 2857) * 100}%`,
         width: `${(CHAIN.w / 1320) * 100}%`,
         height: `${(CHAIN.h / 2857) * 100}%`,
-        clipPath: `inset(${clip.toFixed(2)}px ${(side / CHAIN.w) * 100}% 0)`,
+        clipPath: `inset(${clip.toFixed(2)}px 0 0)`,
         pointerEvents: 'none',
       }}
     />

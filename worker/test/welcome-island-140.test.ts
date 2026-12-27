@@ -1,8 +1,9 @@
 // The flower arch the default welcome, and the island's setting (relay/w1/topics/welcome-island.md; Talal 15 December
 // 10:45 «هذا الي عجبني لاكن محتاج تشوف حل لتصميم الايلاند الي فوق» and 10:48 «هذا» on option A,
 // welcome-garden/flower-arch/island-options/A-gold-setting.png): the clear sky round the cutout in the painting's own
-// lapis, the gold frame of option A round a measured Dynamic Island centred on it, the chain from the frame's foot; a
-// notch the sky and the chain, Android's hole the sky, anything unmeasured nothing.
+// lapis, the gold frame of option A round a measured Dynamic Island centred on it, the chain from the frame's foot. Since
+// 27 December the sky takes the painting's elements whole or not at all: on the notch iPhones and on Android its first
+// rectangle cut the gold filigree in straight lines.
 import fs from 'node:fs'
 import path from 'node:path'
 import { createHash } from 'node:crypto'
@@ -11,8 +12,8 @@ import { createElement } from '../../web/node_modules/react'
 import { renderToStaticMarkup } from '../../web/node_modules/react-dom/server'
 import { DEFAULT_DESIGN, DESIGNS } from '../../web/src/v2/welcome/design'
 import { ISLANDS } from '../../web/src/v2/welcome/island'
-import { CAP, CHAIN, CHAIN_SIDE, FRAME, NOTCHES, SKY, SKY_SRC, chainClip, cutoutOf, frameOf, notchSkyOf, skyOf } from '../../web/src/v2/welcome/flower'
-import { IslandFrame, SkyPatch } from '../../web/src/v2/welcome/island-frame'
+import { CAP, CHAIN, CLEAR, CLEAR_GAP, FRAME, NOTCHES, SKY_SRC, chainClip, clearOf, cutoutOf, frameOf, keepOf, skyCutOf } from '../../web/src/v2/welcome/flower'
+import { ClearSky, IslandFrame } from '../../web/src/v2/welcome/island-frame'
 import { ART_RATIO, artBox, barUnder } from '../../web/src/v2/welcome/Welcome'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
@@ -98,75 +99,83 @@ describe('item 3: the frame of option A, centred on every measured island', () =
   })
 })
 
-describe('item 2: the clear sky round the cutout', () => {
-  it('37 pt either side of the cutout, 78 from the screen\'s top, its sides and foot fading over 9', () => {
-    expect(SKY).toMatchObject({ side: 37, foot: 78, feather: 9 })
-    const i = ISLANDS.find((r) => r.w === 440)!.island
-    expect(skyOf(i)).toEqual({ x: i.x - 37, y: 0, w: i.w + 74, h: 78 })
-    // never above the painting (Android, a screen taller than the painting): from its top to the same foot
-    expect(skyOf({ x: 193, y: 12, w: 26, h: 26 }, 11.6)).toEqual({ x: 156, y: 11.6, w: 100, h: 78 - 11.6 })
-    expect(read('web/src/v2/welcome/Welcome.tsx')).toContain('const sky = skyCut ? skyOf(skyCut, box.top) : null')
-    // the frame inside it, with room for the fade
-    for (const row of ISLANDS) {
-      const s = skyOf(row.island)
-      const f = frameOf(row.island)
-      expect(f.dashes.every((d) => d.x1 >= s.x + SKY.feather && d.x2 <= s.x + s.w - SKY.feather), row.devices).toBe(true)
-      expect(f.foot).toBeLessThan(s.h - SKY.feather)
-    }
-  })
-  it('the painting\'s own lapis (make-sky.py), lossless, one piece larger than every patch; faded by two masks', () => {
+describe('item 2: the clear sky round the cutout, no element of the painting ever cut', () => {
+  const ios = (w: number, h: number, top: number, island: { x: number; y: number; w: number; h: number } | null = null) => {
+    const box = artBox(w, h, { top: 0, right: 0, bottom: 0, left: 0 }, true)
+    const cut = skyCutOf(w, h, top, island)
+    return { box, cut, pieces: cut ? clearOf(keepOf(cut), box) : [] }
+  }
+  const names = (l: readonly { of: string }[]) => [...new Set(l.map((p) => p.of))]
+  it('the sheet is make-clear.py\'s, lossless with its alpha, the table its own print; every element with its pair', () => {
     const b = fs.readFileSync(path.join(ROOT, 'web/public', SKY_SRC))
     expect(b.subarray(12, 16).toString('latin1')).toBe('VP8L')
     const bits = b.readUInt32LE(21)
-    expect([(bits & 0x3fff) + 1, ((bits >> 14) & 0x3fff) + 1]).toEqual([SKY.w, SKY.h])
-    expect(createHash('sha256').update(b).digest('hex')).toBe('fcd7aca77379ecd059b98b8e0ef4438adbcb4d0fd3efa0c04a648d34ba8832a2')
-    expect(read('design/welcome-flower/make-sky.py')).toContain('SKY_BOX = (220, 610, 1120, 890)')
-    // every patch fits in the one piece at the painting's scale (no seam): the islands, the notches, a Pixel's hole
-    const fits = (cut: { w: number }, screenW: number) => {
-      const s = skyOf({ x: 0, y: 0, w: cut.w, h: 1 })
-      return s.w * (1320 / screenW) <= SKY.w && s.h * (1320 / screenW) <= SKY.h
+    expect([(bits & 0x3fff) + 1, ((bits >> 14) & 0x3fff) + 1]).toEqual([CLEAR.w, CLEAR.h])
+    expect((bits >>> 28) & 1).toBe(1)
+    expect(createHash('sha256').update(b).digest('hex')).toBe('d255c6540bb20f01faae1426460dc8f506a9059384bc00c1612435e4d4bb31d2')
+    for (const of of ['sprigs', 'stars', 'flowers1', 'flowers2']) expect(CLEAR.pieces.filter((p) => p.of === of).length, of).toBe(2)
+    for (const p of CLEAR.pieces) {
+      expect(p.sx + p.w <= CLEAR.w && p.sy + p.h <= CLEAR.h, p.of).toBe(true)
+      for (const q of CLEAR.pieces) if (p !== q) expect(p.sx + p.w <= q.sx || q.sx + q.w <= p.sx || p.sy + p.h <= q.sy || q.sy + q.h <= p.sy, `${p.of} ${q.of}`).toBe(true)
     }
-    for (const r of ISLANDS) expect(fits(r.island, r.w), r.devices).toBe(true)
-    for (const r of NOTCHES) expect(fits(r.notch, r.w), r.devices).toBe(true)
-    expect(fits({ w: 26 }, 412)).toBe(true)
-    const html = renderToStaticMarkup(createElement(SkyPatch, { sky: { x: 120.28, y: 0, w: 199.44, h: 78 }, box: { left: 0, top: 0, width: 440 } }))
-    expect(html.startsWith('<svg class="wl-isle wl-sky"')).toBe(true)
-    expect(html.split(`<image href="${SKY_SRC}"`).length - 1).toBe(4)
-    expect(html).toContain('scale(-1 1)')
-    expect(html).toContain('scale(1 -1)')
-    expect(html).toContain('scale(-1 -1)')
-    expect(html).toContain('mask="url(#wl-sky-mx)"')
-    expect(html).toContain('mask="url(#wl-sky-my)"')
+    expect(read('design/welcome-flower/make-clear.py')).toContain("'sprigs': [")
   })
-  it('over the painting and under the chain, so the chain and the lantern stay; in the welcome\'s file list', () => {
+  it('on every measured island nothing drawn is left under the frame or its dashes, and nothing far from it is taken', () => {
+    for (const row of ISLANDS) {
+      const { box, cut, pieces } = ios(row.w, row.h, row.top, row.island)
+      expect(cut).toEqual({ kind: 'island', rect: row.island })
+      expect(names(pieces), row.devices).toEqual(['sprigs', 'stars', 'flowers1', 'flowers2'])
+      const s = box.width / 1320
+      const f = frameOf(row.island)
+      // the gold flower the sprig grows from stays: its petals end at x 356 of the painting, clear of the dash
+      expect(box.left + 356 * s, row.devices).toBeLessThan(Math.min(...f.dashes.map((d) => d.x1)) + 1)
+    }
+  })
+  it('a notch, measured or not, takes the sprigs whole; a hole at the top takes only what it comes to', () => {
+    for (const n of NOTCHES) {
+      expect(skyCutOf(n.w, n.h, n.top, null)).toEqual({ kind: 'notch', rect: n.notch })
+      expect(names(ios(n.w, n.h, n.top).pieces), n.devices).toContain('sprigs')
+    }
+    // the 14: the stars and the white flowers under the notch, clear of it, stay
+    expect(names(ios(390, 844, 47).pieces)).toEqual(['sprigs'])
+    // iPhones in neither table: the X, the 11, the 14 Plus (a notch), and an island not measured yet
+    for (const [w, h, top] of [[375, 812, 44], [414, 896, 48], [428, 926, 47]] as const) expect(names(ios(w, h, top).pieces), `${w}x${h}`).toContain('sprigs')
+    expect(names(ios(410, 890, 62).pieces)).toContain('sprigs')
+    // a status bar with no cutout: nothing
+    expect(skyCutOf(375, 667, 20, null)).toBeNull()
+    // a Pixel's hole comes to no element: the painting whole; a deep one takes the two flowers beside its cap
+    const box = artBox(412, 915, { top: 0, right: 0, bottom: 0, left: 0 }, true)
+    expect(clearOf(keepOf({ kind: 'hole', rect: { x: 194, y: 9, w: 24, h: 24 } }), box).filter((p) => p.of === 'sprigs' || p.of === 'stars')).toEqual([])
+    expect(names(clearOf(keepOf({ kind: 'hole', rect: { x: 190, y: 12, w: 32, h: 40 } }), box))).toContain('flowers1')
+    expect(keepOf({ kind: 'notch', rect: null })).toEqual([])
+    expect(CLEAR_GAP).toBe(1)
+  })
+  it('each piece lies on its own element, from the one sheet; no mask, no straight side', () => {
+    const { pieces } = ios(390, 844, 47)
+    const html = renderToStaticMarkup(createElement(ClearSky, { pieces, width: 1320 }))
+    expect(html.startsWith('<div class="wl-isle wl-sky"')).toBe(true)
+    expect(html.split(`<image href="${SKY_SRC}"`).length - 1).toBe(2)
+    expect(html).toContain('viewBox="0 0 260 146" style="position:absolute;left:355px;top:46px;overflow:hidden"')
+    expect(html).not.toMatch(/mask|gradient/i)
+  })
+  it('over the painting and under the chain, so the chain and the lantern stay; the sheet decoded before the page is shown', () => {
     const wl = read('web/src/v2/welcome/Welcome.tsx')
-    expect(wl.indexOf('{sky && <SkyPatch sky={sky} box={box} />}')).toBeGreaterThan(wl.indexOf('<img className="wl-paint"'))
-    expect(wl.indexOf('{sky && <SkyPatch sky={sky} box={box} />}')).toBeLessThan(wl.indexOf("{FLOWER && top === 'chain' && <FlowerChain"))
-    // over the sky the chain alone, its links (columns 10–21 of the sprite's 32) whole; without it the sprite whole, as before
-    expect(CHAIN.w).toBe(32)
-    expect(CHAIN_SIDE).toBeLessThanOrEqual(9)
-    expect(CHAIN_SIDE).toBeGreaterThan(6)
-    expect(wl).toContain('side={sky ? CHAIN_SIDE : 0} />')
-    expect(wl).toContain('clipPath: `inset(${clip.toFixed(2)}px ${(side / CHAIN.w) * 100}% 0)`,')
-    // the sky's tile decoded before the page is shown
+    const at = '{sky.length > 0 && <ClearSky pieces={sky} width={box.width} />}'
+    expect(wl.indexOf(at)).toBeGreaterThan(wl.indexOf('<img className="wl-paint"'))
+    expect(wl.indexOf(at)).toBeLessThan(wl.indexOf("{FLOWER && top === 'chain' && <FlowerChain"))
     expect(wl).toContain('decoded(EDGE_SRC), decoded(SKY_SRC)')
     expect(/^welcome-flower(-[a-z]+)?\.webp$/.test(path.basename(SKY_SRC))).toBe(true)
   })
 })
 
 describe('item 4: by the device', () => {
-  it('an island the frame and the sky; a notch (shared key or not) the sky and the chain whole; Android\'s hole the sky; unmeasured nothing', () => {
+  it('an island the frame and the sky; a notch the sky and the chain whole; Android\'s hole the sky; a browser nothing', () => {
     const wl = read('web/src/v2/welcome/Welcome.tsx')
-    expect(wl).toContain("const skyCut = FLOWER && top === 'chain' ? (cut?.rect ?? (isNative() && !isAndroid() ? notchSkyOf(screen.w, screen.h, screen.top) : null)) : null")
+    expect(wl).toContain("const skyCut = FLOWER && top === 'chain' ? (isNative() && !isAndroid() ? skyCutOf(screen.w, screen.h, screen.top, island) : cut) : null")
     // the measured notches have a sky, never a frame (cutoutOf gives them none: their keys are shared)
-    for (const n of NOTCHES) {
-      expect(notchSkyOf(n.w, n.h, n.top)).toEqual(n.notch)
-      expect(cutoutOf({ ios: true, island: null, notch: null, hole: null })).toBeNull()
-    }
+    expect(cutoutOf({ ios: true, island: null, notch: null, hole: null })).toBeNull()
     // a hole: its cutout is a hole, so no frame
     expect(cutoutOf({ ios: false, island: null, notch: null, hole: { x: 193, y: 12, w: 26, h: 26 } })?.kind).toBe('hole')
-    // an unmeasured screen: nothing
-    expect(notchSkyOf(390, 844, 44)).toBeNull()
   })
 })
 
@@ -189,8 +198,6 @@ describe('items 5 and 6: the frame stays; the rest unchanged', () => {
     const hung = artBox(412, 915, none, true)
     expect(hung).toEqual({ left: 0, top: 0, width: 412, height: centred.height })
     expect(artBox(412, 915, { top: 0, right: 0, bottom: 24, left: 0 }, true).top).toBe(0)
-    // the sky from the screen's top there
-    expect(skyOf({ x: 193, y: 12, w: 26, h: 26 }, hung.top)).toEqual({ x: 156, y: 0, w: 100, h: 78 })
     // screens of the painting's shape, and wider ones, as before
     expect(artBox(440, 956, none, true)).toEqual(artBox(440, 956, none))
     expect(artBox(375, 667, none, true)).toEqual(artBox(375, 667, none))

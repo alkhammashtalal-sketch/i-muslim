@@ -1,3 +1,4 @@
+# KEPT, NOT USED: the first clear sky (15 December), a rectangle. make-clear.py took its place on 27 December.
 # The clear sky round the island (relay/w1/topics/welcome-island.md item 2; Talal 15 December 10:45 and 10:48, option A):
 # a piece of the flower-arch painting's own lapis, like the cloud's cream tile (make-art.py step 4).
 #   python3 make-sky.py <web/public/art dir>      (Pillow 11 with WebP)
@@ -17,6 +18,6 @@ paint = Image.open(OUT + 'welcome-flower.webp').convert('RGB')
 piece = paint.crop(SKY_BOX)
 for r, g, b in piece.getdata():
     assert b > r + 25 and r + g + b < 420 and r + g <= 150, (r, g, b)
-piece.save(OUT + 'welcome-flower-sky.webp', lossless=True, quality=100, method=6, exact=True)
-assert list(Image.open(OUT + 'welcome-flower-sky.webp').convert('RGB').getdata()) == list(piece.getdata())
+piece.save(OUT + 'welcome-flower-sky-1215.webp', lossless=True, quality=100, method=6, exact=True)
+assert list(Image.open(OUT + 'welcome-flower-sky-1215.webp').convert('RGB').getdata()) == list(piece.getdata())
 print('welcome-flower-sky.webp:', piece.size, 'the painting\'s own lapis at', SKY_BOX)
