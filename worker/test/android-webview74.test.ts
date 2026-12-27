@@ -43,7 +43,7 @@ describe('the Android build for WebView 74, apart from the iPhone build', () => 
   it('no selector in a script that Chrome 74 cannot read: it throws there, and in an effect it takes the page with it', () => {
     // 27 December 2026, the premium build walked on Android 10 (run 52058576338): «… is not a valid selector» on every page
     // (v2/polish/start.ts), and in «حبر» the same in the effects of the adhkar's pages and the ayah's sheet
-    const files = (fs.readdirSync(path.join(WEB, 'src'), { recursive: true }) as string[]).filter((f) => /\.tsx?$/.test(f))
+    const files = (fs.readdirSync(path.join(WEB, 'src'), { recursive: true }) as string[]).filter((f) => /\.(tsx?|js)$/.test(f))
     const bad: string[] = []
     const guarded: string[] = []
     let asked = 0
@@ -51,14 +51,18 @@ describe('the Android build for WebView 74, apart from the iPhone build', () => 
     const inTry = (n: ts.Node): boolean => !!n.parent && !ts.isFunctionLike(n) && ((ts.isTryStatement(n.parent) && n.parent.tryBlock === n && !!n.parent.catchClause) || inTry(n.parent))
     for (const f of files) {
       const code = read(`src/${f}`)
-      const src = ts.createSourceFile(f, code, ts.ScriptTarget.Latest, true, f.endsWith('x') ? ts.ScriptKind.TSX : ts.ScriptKind.TS)
+      const src = ts.createSourceFile(f, code, ts.ScriptTarget.Latest, true, f.endsWith('x') ? ts.ScriptKind.TSX : f.endsWith('js') ? ts.ScriptKind.JS : ts.ScriptKind.TS)
       const visit = (n: ts.Node) => {
         if (ts.isStringLiteralLike(n) || ts.isTemplateHead(n) || ts.isTemplateMiddle(n) || ts.isTemplateTail(n)) {
           const call = n.parent && ts.isCallExpression(n.parent) && ts.isPropertyAccessExpression(n.parent.expression) ? n.parent.expression.name.text : ''
           const direct = /^(querySelector(All)?|closest|matches)$/.test(call)
           if (direct) asked++
-          // where the text is the selector of a call, every new pseudo-class; elsewhere (a table's key, a property) the ones no other text holds
-          if ((direct || /:(?:is|where|has|not)\(|:focus-visible/.test(n.text)) && !reads74(n.text)) (inTry(n) ? guarded : bad).push(`${f}: ${n.text}`)
+          // where the text is the selector of a call, every new pseudo-class; elsewhere (a constant, a table's key, a property, a piece of a
+          // longer one) the ones no other text holds. A piece may end inside a bracket: read as far as it goes
+          if (direct || /:(?:is|where|has|not|dir)\(|:(?:focus-visible|modal|autofill|popover-open|user-valid|user-invalid)(?![\w-])/.test(n.text)) {
+            const reads = ts.isStringLiteralLike(n) ? reads74(n.text) : !/:(?:is|where|has|dir)\(|:(?:focus-visible|modal|autofill|popover-open|user-valid|user-invalid)(?![\w-])/.test(n.text)
+            if (!reads) (inTry(n) ? guarded : bad).push(`${f}: ${n.text}`)
+          }
         }
         ts.forEachChild(n, visit)
       }
@@ -67,7 +71,7 @@ describe('the Android build for WebView 74, apart from the iPhone build', () => 
     expect(asked).toBeGreaterThan(300)
     expect(bad).toEqual([])
     // an engine that throws draws no ring, and an open <dialog> there is taken for one over the page
-    expect(guarded.sort()).toEqual(['components/Sheet.tsx: :focus-visible', 'components/Sheet.tsx: :focus-visible', 'paging/covered.ts: :modal'])
+    expect(guarded.sort()).toEqual(['components/Sheet.tsx: :focus-visible', 'components/Sheet.tsx: :focus-visible', 'paging/covered.ts: :modal', 'paging/swipe.js: :modal'])
   })
   it('the new build dependency is in the components register', () => {
     expect(fs.readFileSync(path.join(ROOT, 'docs/COMPONENTS.csv'), 'utf8')).toMatch(/^library,@vitejs\/plugin-legacy 8\.2\.3 .*,MIT$/m)
@@ -323,6 +327,30 @@ describe('webview74-polyfills.js', () => {
     expect(typeof signal.timeout).toBe('function')
     expect((signal.timeout as (ms: number) => { aborted: boolean })(10).aborted).toBe(true)
     expect(POLYFILLS).not.toMatch(/\?\.|\?\?|=>/)
+  })
+})
+
+describe('webview74-polyfills.js: a file read whole (Chrome 76)', () => {
+  it('Blob.text and Blob.arrayBuffer where they are missing: a backup and a recording, letter for letter and byte for byte', async () => {
+    // Node's own Blob under a prototype that has neither
+    class Old {
+      constructor(public real: Blob) {}
+    }
+    const sandbox = { Intl, setTimeout, Blob: Old, Response: class { constructor(b: Old) { return new Response(b.real) } } }
+    vm.runInNewContext(POLYFILLS, sandbox)
+    const kept = new Old(new Blob(['{"v":1,"name":"الرياض"}'])) as unknown as Blob
+    expect(await kept.text()).toBe('{"v":1,"name":"الرياض"}')
+    const sound = new Old(new Blob([new Uint8Array([0, 255, 128, 7])])) as unknown as Blob
+    expect([...new Uint8Array(await sound.arrayBuffer())]).toEqual([0, 255, 128, 7])
+  })
+  it('a web view that has them keeps its own', () => {
+    class Now {
+      text() {}
+      arrayBuffer() {}
+    }
+    const [text, bytes] = [Now.prototype.text, Now.prototype.arrayBuffer]
+    vm.runInNewContext(POLYFILLS, { Intl, setTimeout, Blob: Now, Response })
+    expect([Now.prototype.text, Now.prototype.arrayBuffer]).toEqual([text, bytes])
   })
 })
 

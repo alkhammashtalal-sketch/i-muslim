@@ -17,6 +17,20 @@
     }
   }
 
+  // Blob.text and Blob.arrayBuffer (Chrome 76), a file's too: the backup read again in the settings (src/storage/BackupSettings.tsx,
+  // where every good one was refused as a bad file) and the question by voice (src/voice/wav.ts, which could not be read at all).
+  if (typeof Blob !== 'undefined' && typeof Response !== 'undefined')
+    ['text', 'arrayBuffer'].forEach(function (how) {
+      if (typeof Blob.prototype[how] === 'function') return
+      Object.defineProperty(Blob.prototype, how, {
+        value: function () {
+          return new Response(this)[how]()
+        },
+        writable: true,
+        configurable: true,
+      })
+    })
+
   // replaceChildren (Chrome 86): the «علّمني» lessons (src/lessons/*/lesson.js).
   var replaceChildren = function replaceChildren() {
     while (this.lastChild) this.removeChild(this.lastChild)
