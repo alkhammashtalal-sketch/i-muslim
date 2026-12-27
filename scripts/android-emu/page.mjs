@@ -143,7 +143,10 @@ function seed(settings = {}, { told = true, place = PLACE, more = {} } = {}) {
   if (label) quiet(() => sh(`chcon -R ${label[0]} /data/data/${ID}/shared_prefs`))
 }
 async function start(link, { welcome = false } = {}) {
-  const open = () => sh(link ? `am start -W -a android.intent.action.VIEW -d '${link}' -n ${ID}/.MainActivity` : `am start -W -n ${ID}/.MainActivity`)
+  // the app's one activity by its own name, which a build may have made another than its icon's entry (AndroidManifest.xml, .AppActivity):
+  // the entry may be off
+  const own = quiet(() => sh(`dumpsys package ${ID} | grep -c 'imuslim/.AppActivity'`), '0').trim() !== '0' ? 'AppActivity' : 'MainActivity'
+  const open = () => sh(link ? `am start -W -a android.intent.action.VIEW -d '${link}' -n ${ID}/.${own}` : `am start -W -n ${ID}/.${own}`)
   open()
   try {
     await attach()
@@ -160,9 +163,9 @@ async function start(link, { welcome = false } = {}) {
   await until('the app drawn', `document.querySelector('.shell') && document.readyState === 'complete'`, 60_000)
   // the phone's own part of the app is a file of its own, read after the page is drawn; the back button is heard from it on
   // (NativeDevice.tsx). On these slow machines that is seconds after the first picture
-  const own = Date.now()
+  const since = Date.now()
   await until('the phone’s own part of the app', `performance.getEntriesByType('resource').some((e) => /NativeDevice-[\\w-]+\\.js/.test(e.name))`, 180_000)
-  if (Date.now() - own > 5000) say(`   the phone’s own part of the app came ${Math.round((Date.now() - own) / 1000)} s after its first picture`)
+  if (Date.now() - since > 5000) say(`   the phone’s own part of the app came ${Math.round((Date.now() - since) / 1000)} s after its first picture`)
   await sleep(2500)
   if (!welcome) await enter()
   await drawn()
@@ -1442,7 +1445,7 @@ if (what === 'numbers') {
 }
 if (what === 'icon') {
   const is = (ok, name, more = '') => (ok || bad++, say(`${ok ? 'PASS' : 'FAIL'} ${name}${more && `: ${more}`}`))
-  await icon({ js, seed, start, press, until, sh, adb, say, shot, scene, front, quiet, sleep, ID, OUT, is })
+  await icon({ js, seed, start, go, attach, press, until, sh, adb, say, shot, scene, front, quiet, sleep, ID, OUT, is })
   say(bad ? `${bad} not as wanted` : 'all as wanted')
   process.exit(bad ? 1 : 0)
 }
