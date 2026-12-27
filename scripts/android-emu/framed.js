@@ -21,7 +21,10 @@
         // (a link's frame for the finger is taller than its line and reaches back over the one before: it is on the next line if its middle is under all of that)
         if ((b.top + b.bottom) / 2 >= a.bottom - 1 && b.top > a.top + 1) continue
         const apart = Math.max(a.left, b.left) - Math.min(a.right, b.right)
-        if (apart < gap - 1.5) out.push(name(kids[i - 1]) + ' and ' + name(kids[i]) + ' ' + Math.round(apart * 10) / 10 + ' apart, not ' + gap)
+        // an item's own margin under nothing brings it nearer by design (a heading's count, 4 of its 10): the margin the fill-in wrote on it is
+        // the gap with that one in it
+        const m = parseFloat(kids[i].style.marginLeft || kids[i].style.marginRight), want = m < gap ? Math.max(m, 0) : gap
+        if (apart < want - 1.5) out.push(name(kids[i - 1]) + ' and ' + name(kids[i]) + ' ' + Math.round(apart * 10) / 10 + ' apart, not ' + want)
       }
     }
     const holds = /visible|clip/.test(s.overflowX), edge = (parseFloat(s.borderLeftWidth) > 0 && parseFloat(s.borderRightWidth) > 0) || (parseFloat(s.borderTopLeftRadius) > 3 && s.backgroundColor !== 'rgba(0, 0, 0, 0)')
@@ -29,5 +32,24 @@
     for (const c of e.children) look(c, next)
   }
   look(top, null)
+  // a word broken inside («مناسبا / تي» under the calendar's button on Android 10): its first letter and its last on two lines
+  const walk = document.createTreeWalker(top, NodeFilter.SHOW_TEXT), r = document.createRange()
+  for (let n = walk.nextNode(), k = 0; n && k < 900 && out.length < 8; n = walk.nextNode(), k++) {
+    const p = n.parentElement, s = p && getComputedStyle(p)
+    if (!p || !seen(p, s) || /^(SCRIPT|STYLE|TEXTAREA)$/.test(p.tagName) || p.getBoundingClientRect().top > innerHeight * 3) continue
+    const words = /[A-Za-z\u0621-\u064a\u0671-\u06d3]{2,24}(?![A-Za-z\u0610-\u06ed])/g
+    for (let m = words.exec(n.data); m; m = words.exec(n.data)) {
+      const at = (i) => { r.setStart(n, i); r.setEnd(n, i + 1); return r.getBoundingClientRect() }
+      const a = at(m.index), b = at(m.index + m[0].length - 1)
+      if (a.height > 0 && b.height > 0 && b.top > a.top + a.height / 2) { out.push('the word «' + m[0] + '» broken in two (' + name(p) + ')'); break }
+    }
+  }
+  // the ayah's number in the Complex's own ring, where this web view turns its digits round (12 drawn «٢١»): only as a run from right to left
+  const mark = [...top.querySelectorAll('.mkp-n')].find((e) => /^["']?KFGQPC Hafs/.test(getComputedStyle(e).fontFamily))
+  if (mark) {
+    const c = document.createElement('canvas').getContext('2d')
+    c.font = '100px "KFGQPC Hafs"'
+    if (c.measureText('\u0662\u0665\u0665').width > 1.5 * c.measureText('\u0667').width && !/override/.test(getComputedStyle(mark).unicodeBidi)) out.push('the ayah’s number is drawn with its digits turned round')
+  }
   return out
 })()

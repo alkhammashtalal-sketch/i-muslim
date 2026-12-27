@@ -271,10 +271,13 @@ audio() {
   sh_ appops set $ID SCHEDULE_EXACT_ALARM allow; sleep 2
   adhan default; suhoor default; recite default
   restarted
+  # (Android 12 and later: before it there is no such grant to withdraw, and the app sets no guard)
+  if [ "${API%%.*}" -ge 31 ]; then
   log "== the exact-alarm grant withdrawn: the prayer's notification with its sound"
   adb_ logcat -b events -c; plan 42:1:90; sh_ appops set $ID SCHEDULE_EXACT_ALARM deny; sleep 170; adb_ logcat -d -b events > "$OUT/events.txt"
   verdict "$(grep -q 'notification_enqueue.*,42,adhan-guard,' "$OUT/events.txt" && echo 0 || echo 1)" "the prayer's notification comes ($(grep 'notification_alert:.*|42|adhan-guard|' "$OUT/events.txt" | tail -1 | cut -c1-160))"
   sh_ appops set $ID SCHEDULE_EXACT_ALARM allow
+  fi
   if [ "${API%%.*}" -ge 37 ]; then for m in enable throw; do log "#### hardening $m: $(sh_ cmd audio set-enable-hardening $m 2>&1 | tr -d '\r')"; adhan $m; suhoor $m; recite $m; done; fi
   crashes
 }
