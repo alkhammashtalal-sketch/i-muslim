@@ -11,6 +11,8 @@ const phone = vi.hoisted(() => ({
   systemBars: { StatusBar: 'LIGHT', NavigationBar: 'LIGHT' } as Record<string, Style>,
   clock: 'LIGHT' as Style,
   calls: [] as string[],
+  /** a busy phone: its answer to a style, waited for */
+  answers: null as Promise<void> | null,
 }))
 vi.mock('../../web/src/native/platform', () => ({ platform: () => 'android', isNative: () => true, isAndroid: () => true }))
 vi.mock('../../web/node_modules/@capacitor/status-bar/dist/plugin.cjs.js', () => ({
@@ -26,6 +28,7 @@ vi.mock('../../web/node_modules/@capacitor/core/dist/index.cjs.js', () => ({
       phone.calls.push(o.bar)
       phone.systemBars[o.bar] = o.style
       if (o.bar === 'StatusBar') phone.clock = o.style
+      await phone.answers
     },
   },
   registerPlugin: () => ({ setBehind: async () => void phone.calls.push('setBehind') }),
@@ -73,6 +76,17 @@ describe('Android: a change of the phone’s configuration with the app open', (
     await settled()
     expect(phone.calls.at(-1)).toBe('setBehind')
     expect(phone.systemBars.NavigationBar).toBe('LIGHT')
+    page.drop()
+    await settled()
+  })
+  it('the colours sent with the styles, not once a busy phone has answered for them: no clock white on the page before’s paper', async () => {
+    let answer = () => {}
+    phone.answers = new Promise((r) => (answer = r))
+    const page = clockOver('night')
+    await said()
+    expect(phone.calls).toEqual(['StatusBar', 'NavigationBar', 'setBehind'])
+    answer()
+    phone.answers = null
     page.drop()
     await settled()
   })

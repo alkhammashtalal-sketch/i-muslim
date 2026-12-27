@@ -32,8 +32,13 @@ export async function androidBars({ ground, foot = ground, top, bottom }: Ends &
   // turned, its dark theme come at sunset, the screen split) SystemBars puts back the last style IT was told, after
   // StatusBar's own; that was the theme's at the launch, and the clock was black on the lapis until the page's top changed.
   const icons = (g: Ground, bar: SystemBarType) => SystemBars.setStyle({ style: g === 'night' ? SystemBarsStyle.Dark : SystemBarsStyle.Light, bar }).catch(() => undefined)
-  await Promise.all([icons(ground, SystemBarType.StatusBar), icons(foot, SystemBarType.NavigationBar)])
-  await AndroidBars.setBehind({ top: top ?? (ground === 'night' ? WELCOME_SKY : SKY_TOP), bottom: bottom ?? (foot === 'night' ? WELCOME_SKY : PAPER) }).catch(() => undefined)
+  // Sent together, in this order, and the phone does them in it: with the colours sent only once it had answered for the letters, a
+  // busy phone had the clock white on the paper of the page before until then (2.7 s on the emulator of 27 December 2026).
+  await Promise.all([
+    icons(ground, SystemBarType.StatusBar),
+    icons(foot, SystemBarType.NavigationBar),
+    AndroidBars.setBehind({ top: top ?? (ground === 'night' ? WELCOME_SKY : SKY_TOP), bottom: bottom ?? (foot === 'night' ? WELCOME_SKY : PAPER) }).catch(() => undefined),
+  ])
 }
 
 /** The display's cutouts (B8, relay/w1/topics/welcome-flower-arch.md item 3): the system's DisplayCutout bounding rects in
