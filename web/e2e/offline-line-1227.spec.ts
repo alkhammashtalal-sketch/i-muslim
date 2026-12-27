@@ -66,7 +66,9 @@ async function open(browser: Browser, sz: (typeof SIZES)[number], look: (typeof 
     localStorage.setItem('muslim.place.v1', JSON.stringify({ lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }))
     if (look !== 'store') localStorage.setItem('muslim.style.v1', JSON.stringify({ style: look, appearance }))
   }, [look, appearance] as const)
-  return { ctx, page }
+  /** The phone's bar comes or goes: the area over the page with it. */
+  const area = (top: number) => cdp.send('Emulation.setSafeAreaInsetsOverride' as never, { insets: { top, bottom: sz.foot, left: 0, right: 0 } } as never)
+  return { ctx, page, area }
 }
 
 /** Every place the words are drawn: seen whole at its middle and near its two ends, or covered. */
@@ -217,6 +219,31 @@ for (const look of LOOKS)
       await ctx.close()
       expect(bad, bad.join('\n')).toEqual([])
     })
+
+// The welcome hides the phone's bar, and it comes back over the home after it, with no `resize`: on an iPhone with a home button the
+// area is 0 until then. The home follows it, within the second, both ways.
+for (const look of LOOKS)
+  test(`no connection, ${look}: the home's line follows the phone's bar as it comes and goes`, async ({ browser }) => {
+    const { ctx, page, area } = await open(browser, SIZES[1], look)
+    await area(0)
+    await page.goto('/')
+    await expect(page.getByTestId('mihrab-home')).toBeVisible()
+    await ctx.setOffline(true)
+    const strip = page.locator('.banner-offline')
+    const told = page.getByTestId('home-offline')
+    await expect(strip).toBeVisible()
+    await expect(told).toHaveCount(0)
+    await area(20)
+    await expect(strip).toHaveCount(0, { timeout: 1000 })
+    await expect(told).toHaveCount(1)
+    await area(0)
+    await expect(strip).toBeVisible({ timeout: 1000 })
+    await expect(told).toHaveCount(0)
+    await ctx.setOffline(false)
+    await expect(strip).toHaveCount(0)
+    await expect(told).toHaveCount(0)
+    await ctx.close()
+  })
 
 // Where no page is under a clock, «حبر»'s light comes in from the colour of the bar over it (theme/ink-components.css): the page's first
 // line and the bar's colour (theme-color, which Android's own strip takes as well) are one, in each of the night's lights and by day.

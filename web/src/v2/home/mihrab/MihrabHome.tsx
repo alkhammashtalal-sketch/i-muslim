@@ -52,8 +52,7 @@ import { KINDS, nextOf, phaseOf, skyOf, type Times } from './sunpath'
 import type { KaabaState } from './kaaba-state'
 import { orNothing, whenOnline } from '../../../lazy-screens'
 import { useOnline } from '../../../quran/recitation'
-import { useOwnOfflineLine } from '../../../offline-line/own'
-import { safeTop } from '../../../native/safe-top'
+import { useOwnOfflineLine, useSafeTop } from '../../../offline-line/own'
 import { useInk } from '../../use-ink'
 import type { InkAxes } from '../../ink-centre'
 import { hijriParts } from '../../../daily/hijri'
@@ -902,7 +901,7 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
 function NoConnection() {
   const { t } = useI18n()
   const online = useOnline()
-  const under = !online && safeTop() > 0
+  const under = useSafeTop(!online) > 0
   useOwnOfflineLine(under)
   return !under ? null : (
     <p className="sr-only" role="status" data-testid="home-offline">
