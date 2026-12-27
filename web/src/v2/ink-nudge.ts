@@ -231,7 +231,7 @@ export function nudgeAll(root: HTMLElement, frames: Record<string, InkAxes> = NU
       let all = words
       for (const [, b] of icons) all = union(all, b)
       if (!all) continue
-      const left = round((f.left + f.right) / 2 - midX(all))
+      const left = round(((f.left + f.right) / 2 - midX(all)) / scaleOf(p.frame))
       if (!left) continue
       // what is left given to one side and taken from the other, the sum kept (the content box as wide as it is now, so
       // its lines wrap as they do and move by the amount whichever end they start at), no more than the side has

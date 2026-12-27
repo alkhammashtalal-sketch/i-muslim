@@ -85,7 +85,9 @@ async function centre(page: Page) {
   )
   const out: string[] = []
   for (const i of keep.filter((i) => i >= 0).slice(0, 24)) {
-    const { bad } = await inkCentred(page, all.nth(i))
+    // (a card whose picture came after it was listed is no label of one line: the settings' two styles, 265 px high with theirs)
+    const { bad, all: seen } = await inkCentred(page, all.nth(i))
+    if (seen.some((x) => x.h > 72)) continue
     if (!bad.length) continue
     const name = await all.nth(i).evaluate((e) => [e.localName, ...e.classList].join('.'))
     out.push(...bad.map((b) => `centre: ${name} «${b}`))

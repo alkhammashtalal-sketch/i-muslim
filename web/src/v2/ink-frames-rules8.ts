@@ -34,6 +34,7 @@ export const PAGE_INK: Record<string, InkAxes> = {
         ['.btn-quiet', 'both'],
         ['.rd-primary', 'both'],
         ['.rd-secondary', 'both'],
+        ['.rd-source', 'y'],
         ['.rd-chip', 'both'],
         ['.rd-tabs > button', 'both'],
         ['.v2-chip', 'both'],

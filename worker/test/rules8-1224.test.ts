@@ -80,7 +80,7 @@ describe('the audits’ frames centred by their ink, each watched where it is dr
     expect(Object.fromEntries(Object.entries(PAGE_INK).filter(([sel]) => !sel.startsWith(ornate)))).toEqual({ '.grade-badge': 'y', '.tool-badge': 'y', '.badge': 'y', '.v2-pill': 'y', '.tool-btn': 'both', '.segmented button': 'both' })
     const own = Object.fromEntries(Object.entries(PAGE_INK).filter(([sel]) => sel.startsWith(ornate)).map(([sel, axes]) => [sel.slice(ornate.length), axes]))
     expect(own).toEqual({
-      '.rdd-mushaf': 'y', '.ms-row': 'y', '.btn-quiet': 'both', '.rd-primary': 'both', '.rd-secondary': 'both', '.rd-chip': 'both', '.rd-tabs > button': 'both',
+      '.rdd-mushaf': 'y', '.ms-row': 'y', '.btn-quiet': 'both', '.rd-primary': 'both', '.rd-secondary': 'both', '.rd-source': 'y', '.rd-chip': 'both', '.rd-tabs > button': 'both',
       '.v2-chip': 'both', '.dt-chip': 'both', '.nm-list a': 'y', '.lsn-frame .stepper .btn': 'both',
     })
     // the other lists of the app, as they are written: a selector that ends in one of these classes says the same axes
