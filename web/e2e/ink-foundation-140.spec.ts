@@ -190,6 +190,21 @@ async function pixels(page: Page, a: Buffer, b: Buffer) {
   )
 }
 
+test.only('probe: the home measured again and again', async ({ page }) => {
+  for (const d of DEVICES)
+    for (const lang of LANGS)
+      for (const style of ['ink', 'ornate', 'ink', 'ornate', 'ornate', 'ink'] as const) {
+        await open(page, d, lang, 'day', '/', { style })
+        const r = await page.evaluate(() => ({
+          foot: (window as unknown as { __foot: unknown[] }).__foot,
+          cut: getComputedStyle(document.querySelector('.mh-page')!).getPropertyValue('--mh-cut'),
+          band: document.querySelector('.mh-next .mh-band-title')!.getBoundingClientRect().top,
+          fonts: [...document.fonts].filter((f) => f.status === 'loaded').map((f) => f.family + f.weight).join(),
+        }))
+        console.log('SEEN', JSON.stringify({ d: d.key, lang, style, ...r }))
+      }
+})
+
 test('1. «مزخرف» chosen: every main screen as a build without the flag, byte for byte or within the rasteriser\'s noise', async ({ page }) => {
   test.skip(!BASE, 'INK_BASE: the folder of the flag-off shots')
   const differ: string[] = []

@@ -269,6 +269,7 @@ export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasi
       }
       const band = bandOf(page)?.bottom
       const last = next ? next.foot : city()
+      ;((window as unknown as { __foot: unknown[] }).__foot ??= []).push({ at: Math.round(performance.now()), given, y, s, bar, nav: getComputedStyle(page).getPropertyValue('--v2-nav-h'), navReal: document.querySelector('.v2-nav')?.getBoundingClientRect().height, fonts: document.fonts?.status, band: bandOf(page), last: next ? next.foot : city(), line: foot, main: page.style.getPropertyValue('--mh-main'), when: page.style.getPropertyValue('--mh-when'), name: page.style.getPropertyValue('--mh-name'), cut: footFor({ line: foot + y + given, band: band === undefined ? null : band + y + given, next: last === undefined ? null : last + y + given }, bar, s, short), raw: ((last ?? 0) + y + given + 8 - bar) / s })
       set(footFor({ line: foot + y + given, band: band === undefined ? null : band + y + given, next: last === undefined ? null : last + y + given }, bar, s, short))
     }
     const [again, end] = notWhileTyping(page, run)
