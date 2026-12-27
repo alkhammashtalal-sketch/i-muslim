@@ -276,6 +276,7 @@ async function journey() {
     await sleep(3000)
     shot('update-after')
     is((await js(HERO)) >= 300, 'the home behind it is whole, its top too', `${await js(HERO)} high`)
+    is((await js(TURNED)) === '[]', 'every number’s digits in their order', await js(TURNED))
     const done = (await kept('muslim.journey.v1'))?.done
     is(done?.how === 'later' && done?.kind === 'upgrade', 'told once, kept', JSON.stringify(done))
     say(`   the phone holds ${alarms()} lines of alarms for the app after it`)
@@ -444,7 +445,7 @@ async function listen() {
  *  page the app gives instead, where it has that one switched off (the words and the tajweed lesson in the store's build), or
  *  its text is another page's (the situations are a part of the adhkar; a mushaf's page with no print on the phone opens its
  *  first ayah). «=»: this build may show the page before it again (the cloud's has no Riyad, and both its pages say so). */
-const WALK = `home / ; settings / [data-testid=mihrab-settings] ; ask /ask ; about /#about ; language /language ; sources /sources
+const WALK = `home / ; settings / [data-testid=mihrab-settings] ; voice / .voice-toggle ; ask /ask ; about /#about ; language /language ; sources /sources
   translations /today/translations ; quran /quran ; sura /quran/36 ; sura-short /quran/112 ; ayah /quran/2/255 ; mushaf /quran/page/50|/quran/3/1
   saved /quran/saved ; ward /quran/ward ; reciters /quran/reciters ; downloads /quran/downloads ; display /quran/display
   search /quran/search ; hifz /quran/hifz ; books /books ; usul /book/usul ; tawhid /book/tawhid ; hadith /hadith/4196
@@ -486,6 +487,11 @@ const STANDS = `(() => {
 const FLAT = `JSON.stringify([...document.querySelectorAll('main [style*="height"], .shell [style*="height"], [data-testid=mihrab-hero-box]')].filter((e) => { const h = e.style.height; return h && !/^0(px)?$/.test(h) && e.childElementCount && e.getBoundingClientRect().height < 1 && getComputedStyle(e).display !== 'none' && e.parentElement.getClientRects().length }).map((e) => (e.dataset.testid || e.className || e.tagName) + ' (' + e.style.height + ')').slice(0, 4))`
 /** The home as it stands: its top is there, and as high as an arch is. */
 const HERO = `(() => { const e = document.querySelector('[data-testid=mihrab-hero-box]'); return e ? Math.round(e.getBoundingClientRect().height) : -1 })()`
+/** Numbers whose digits stand in the wrong order: the home of Android 10 said «القبلة ٤٤٢°» for ٢٤٤° (27 December), and no check read the
+ *  digits by their places. Each pair of digits side by side in a text, the second to the right of the first, in every script. */
+const TURNED = `JSON.stringify((() => { const out = [], w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let n, seen = 0; const r = document.createRange(); while ((n = w.nextNode()) && seen < 600) { const t = n.data, m = /[0-9\u0660-\u0669\u06f0-\u06f9]{2,}/.exec(t); if (!m || !n.parentElement || !n.parentElement.getClientRects().length) continue; seen++; const at = (i) => (r.setStart(n, i), r.setEnd(n, i + 1), r.getBoundingClientRect()); const a = at(m.index), b = at(m.index + 1); if (a.width && b.width && Math.abs(a.top - b.top) < 3 && b.left < a.left - 0.5) out.push(t.trim().slice(0, 40)) } return out.slice(0, 4) })())`
+/** The reader's bar at its foot, where the page has one: in the screen (it stood under it on Android 10: its place a max() with an env()). */
+const BAR = `(() => { const e = document.querySelector('.rdr-foot'); if (!e || getComputedStyle(e).display === 'none') return ''; const b = e.getBoundingClientRect(); return b.height > 0 && b.bottom <= innerHeight + 7 && b.top < innerHeight - 20 ? '' : 'from ' + Math.round(b.top) + ' to ' + Math.round(b.bottom) + ' of ' + innerHeight })()`
 /** The page's own scroller moved by that much: the tallest there is. */
 const DOWN = (y) => `(() => { const s = [document.scrollingElement, ...document.querySelectorAll('*')].filter((e) => e && e.scrollHeight > e.clientHeight + 40 && (e === document.scrollingElement || /auto|scroll/.test(getComputedStyle(e).overflowY))).sort((a, b) => b.clientHeight * b.clientWidth - a.clientHeight * a.clientWidth || b.scrollHeight - a.scrollHeight)[0]; if (!s) return 0; const was = s.scrollTop; s.scrollTop = was + ${y}; return s.scrollTop - was })()`
 const picture = async (name) => {
@@ -529,7 +535,9 @@ async function walk(lang) {
       s = JSON.parse(await js(STANDS))
       const flat = JSON.parse(await js(FLAT))
       const hero = key === 'home' ? await js(HERO) : null
-      all.pages[key] = { ...s, flat, hero, thrown: [...thrown] }
+      const turned = JSON.parse(await js(TURNED))
+      const bar = await js(BAR)
+      all.pages[key] = { ...s, flat, hero, turned, bar, thrown: [...thrown] }
       await picture(`walk-${lang}-${key}`)
       if ((await js(DOWN(800))) > 60) (await sleep(700), await picture(`walk-${lang}-${key}-down`))
       if (['home', 'quran', 'times', 'ask'].includes(key)) shot(`walk-${lang}-${key}-phone`)
@@ -539,7 +547,7 @@ async function walk(lang) {
       // the same boxes as the page before it: that page still stands there, whatever the address says
       const same = JSON.stringify(s.boxes) === before
       before = JSON.stringify(s.boxes)
-      why = same && last !== '=' ? 'the page before it still stands there' : hero !== null && hero < 300 ? `the home’s top is ${hero} high` : flat.length ? `nothing of the height of ${flat.join(', ')}` : s.letters < 20 ? `nothing to read on it (${s.letters} letters)` : ![to, ...also].includes(s.at) ? `it is at ${s.at}` : thrown.length ? `threw ${thrown.length}: ${thrown[0]}` : past.length ? `past the phone's side: ${past.slice(0, 3).join(', ')}` : ''
+      why = same && last !== '=' ? 'the page before it still stands there' : hero !== null && hero < 300 ? `the home’s top is ${hero} high` : turned.length ? `digits in the wrong order: ${turned.join(' | ')}` : bar ? `the reader’s bar is not in the screen: ${bar}` : flat.length ? `nothing of the height of ${flat.join(', ')}` : s.letters < 20 ? `nothing to read on it (${s.letters} letters)` : ![to, ...also].includes(s.at) ? `it is at ${s.at}` : thrown.length ? `threw ${thrown.length}: ${thrown[0]}` : past.length ? `past the phone's side: ${past.slice(0, 3).join(', ')}` : ''
       if (touch) (await back(), await sleep(1800))
     } catch (e) {
       why = `stopped, ${e.message.split('\n')[0]}`
