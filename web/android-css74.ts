@@ -13,7 +13,11 @@
 //    In a custom property they are worse than dropped: any value of one is read, the last one kept, and what uses it is then no
 //    value at all (the home's hero was 0 high on Android 10, its height a calc() with --mh-extra in it: 27 December 2026).
 //    Such a rule is followed by a copy for the web views without the function or the unit alone, with the size it comes to
-//    on a small phone (value360).
+//    on a small phone (px360).
+//  - overflow: clip (Chrome 90), alone or with the other side's value, was hidden before it in the sources and is lost when the
+//    two are written as one: `hidden` before it. overflow-x: clip by itself stays as it is (hidden would make a scroller of it).
+//  - margin-inline, padding-inline and border-block in one (Chrome 87), where lightningcss leaves them for the var() they
+//    hold: their two sides before them.
 //  - gap in a flex box (Chrome 84) does nothing there, and aspect-ratio (Chrome 88) is unknown: the rule gets a custom
 //    property Chrome 74 keeps, --gap74 or --ar74 (the ratio and the side to set), and
 //    web/src/native/android/webview74-polyfills.js spaces or sizes the elements it matches.
@@ -374,6 +378,12 @@ export function plainDecls(decls: Decl[]): Decl[] {
         const side = has('height') && !has('width') ? 'width' : 'height'
         if (Number.isFinite(ratio) && ratio > 0) out.push({ prop: '--ar74', value: `${+ratio.toFixed(6)} ${side}`, important: false })
       }
+    } else if (d.prop === 'overflow' && /\bclip\b/.test(d.value)) {
+      out.push({ ...d, value: /^clip (auto|scroll|hidden)$/.test(d.value) ? d.value.replace('clip', 'hidden') : 'hidden' })
+    } else if (/^(margin|padding)-inline$|^border-block$/.test(d.prop)) {
+      const words = splitWords(plainValue(d.value))
+      if (d.prop === 'border-block') out.push({ ...d, prop: 'border-top', value: plainValue(d.value) }, { ...d, prop: 'border-bottom', value: plainValue(d.value) })
+      else if (words.length === 1 || words.length === 2) out.push({ ...d, prop: `${d.prop}-start`, value: words[0] }, { ...d, prop: `${d.prop}-end`, value: words[1] ?? words[0] })
     } else if (d.prop === 'overflow-wrap' && d.value === 'anywhere') {
       if (!decls.some((o) => o.prop === 'word-break' || (o !== d && o.prop === 'overflow-wrap'))) out.push({ ...d, value: 'break-word' })
     } else if (UNREADABLE.test(d.value) && !own(d)) {

@@ -86,6 +86,20 @@ describe('android-css74.ts', () => {
     for (const same of ['.w{word-break:break-word;overflow-wrap:anywhere}', '.w{overflow-wrap:break-word;overflow-wrap:anywhere}', '.w{overflow-wrap:normal}']) expect(css74(same)).toBe(same)
     expect(UA74.startsWith(GATE)).toBe(true)
   })
+  it('gives `overflow: clip` its hidden, and the two sides of margin-inline, padding-inline and border-block', () => {
+    expect(css74('.a{overflow:clip}')).toBe('.a{overflow:hidden;overflow:clip}')
+    expect(css74('.a{overflow:clip visible}')).toBe('.a{overflow:hidden;overflow:clip visible}')
+    // a page that scrolls down still does (the first opening's in «حبر»)
+    expect(css74('.a{overflow:clip auto}')).toBe('.a{overflow:hidden auto;overflow:clip auto}')
+    for (const same of ['.a{overflow-x:clip}', '.a{overflow:hidden}']) expect(css74(same)).toBe(same)
+    expect(css74('.a{margin-inline:calc(-1 * var(--s))}')).toBe('.a{margin-inline-start:calc(-1 * var(--s));margin-inline-end:calc(-1 * var(--s));margin-inline:calc(-1 * var(--s))}')
+    expect(css74('.a{padding:1px 0 0;padding-inline:calc(var(--s) + 3px) 36px}')).toBe('.a{padding:1px 0 0;padding-inline-start:calc(var(--s) + 3px);padding-inline-end:36px;padding-inline:calc(var(--s) + 3px) 36px}')
+    expect(css74('.a{border-block:1px solid var(--h)}')).toBe('.a{border-top:1px solid var(--h);border-bottom:1px solid var(--h);border-block:1px solid var(--h)}')
+  })
+  it('nothing in the app is placed by translate, scale or rotate of their own (Chrome 104): a card stood half its size off on an old web view', () => {
+    const files = (fs.readdirSync(path.join(WEB, 'src'), { recursive: true }) as string[]).filter((f) => f.endsWith('.css'))
+    for (const f of files) expect(read(`src/${f}`).replace(/\/\*[\s\S]*?\*\//g, '').match(/(?:^|[;{]\s*)(?:translate|scale|rotate)\s*:/m), f).toBeNull()
+  })
   // 27 December 2026: «--mh-extra: max(…)» left the home's hero 0 high on Android 10 (its height a calc() with it): the page began
   // at the qibla's star, the arch, the date and «مسلم» gone. Nothing before the value can stand for it in a custom property.
   it('a custom property with one of them is followed by a copy for the web views without it, and for them alone', () => {
