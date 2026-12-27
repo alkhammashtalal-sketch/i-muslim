@@ -111,6 +111,18 @@ const centre = async (page: Page) => {
   return out
 }
 
+// The sources' rows, each its name and line between two hairlines: no ground nor edge above, so the measure below passes them by. In
+// «حبر» nothing centred them until 27 December 2026 (3.0 to 4.0 px between above and under, 2.6 allowed; the store's rows were right).
+for (const lang of ['ar', 'en', 'ur', 'fr'] as const) test(`«المصادر» in «حبر»: every row's name and line in the row's middle by their ink, ${lang}`, async ({ page }) => {
+  test.skip(process.platform === 'linux', "the ink is measured with the Mac's font engine (Linux draws it 1.5–2 px off)")
+  await open(page, { key: 'phone', w: 390, h: 844, safe: 47, bottom: 34 }, lang, 'day', '/sources', 'ink')
+  await page.locator('.sri .sr-row').first().waitFor({ timeout: 30_000 })
+  await page.waitForTimeout(900)
+  const r = await inkCentred(page, page.locator('.sri .sr-row'), 'y', { icons: true })
+  expect(r.n).toBeGreaterThanOrEqual(10)
+  expect(r.bad).toEqual([])
+})
+
 // (a test for each phone and language: one of all ran out of its half hour)
 for (const d of DEVICES) for (const lang of ['ar', 'en'] as const) test(`§8 on every screen «حبر» draws: a finding in «حبر» alone fails; one in both styles is the screen's own: ${d.key} ${lang}`, async ({ page }) => {
   const own: string[] = []

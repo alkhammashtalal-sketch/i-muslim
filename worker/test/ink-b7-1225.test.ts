@@ -53,7 +53,7 @@ describe('1. the Quran’s reading', () => {
     expect(n['font-size']).toBe('calc(28px * var(--rd-quran-scale, 1))')
     expect(read('web/src/components/Ornaments.tsx')).toMatch(/<span className="mkp" style=\{\{ width: size, height: size \}\}>/)
     // the font draws the Arabic digits alone in its ring: with «123» chosen the ring is its own sign, empty, under the app's digits
-    const latn = css.filter(({ sel }) => sel.includes('[data-quran-latn]'))
+    const latn = css.filter(({ sel }) => sel.replaceAll(':not([data-quran-latn])', '').includes('[data-quran-latn]'))
     expect(latn).toHaveLength(2)
     expect(Object.fromEntries(latn[0].decl).content).toBe("'\\06DD'")
     expect(read('web/src/quran/reader-display.ts')).toMatch(/if \(import\.meta\.env\.VITE_THEME_INK === 'on'\) \{\n\s+if \(d\.digits === 'latn'\) root\.dataset\.quranLatn = ''\n\s+else delete root\.dataset\.quranLatn\n\s+\}/)

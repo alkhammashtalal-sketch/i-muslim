@@ -19,10 +19,10 @@ export function HafsAyah({ sura, aya, text }: { sura: number; aya: number; text:
   const id = `quran:${sura}:${aya}`
   if (!own)
     return (
-      <p className="ma ma-text" lang="ar" dir="rtl" data-face="text" data-ayah={id} role="text">
+      <p className="ma ma-text" lang="ar" dir="rtl" data-face="text" data-ayah={id}>
         {/* one box: a frame that sets its text in its middle takes it as one (kit.css .ik-framed); in pieces, the word a pause mark
-            follows stood on a line of its own */}
-        <span>{ayahTied(text)}</span>
+            follows stood on a line of its own. And one stop for VoiceOver */}
+        <span role="text">{ayahTied(text)}</span>
       </p>
     )
   return (

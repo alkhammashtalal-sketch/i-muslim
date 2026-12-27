@@ -103,7 +103,7 @@ describe('every place that writes one', () => {
   })
   it('the reader’s marker in «حبر», where the digits in the ring are the font’s and never the app’s own «123»', () => {
     const css = read('web/src/theme/reader/read-ink.css')
-    const rule = /(:root\[data-number-rtl\][^{]*)\{([^}]*)\}/.exec(css)!
+    const rule = /(:root\[data-style='ink'\]:not\(\[data-ink-home\]\)\[data-number-rtl\][^{]*)\{([^}]*)\}/.exec(css)!
     expect(rule[2].replace(/\s+/g, ' ').trim()).toBe('direction: rtl; unicode-bidi: bidi-override;')
     const [reader, others] = rule[1].split(',\n')
     // the places of the rule that names the Complex's face, and no other
