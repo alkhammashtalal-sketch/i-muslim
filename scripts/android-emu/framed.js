@@ -29,7 +29,8 @@
     }
     // a text the frame is laid round is one piece (theme/kit/kit.css .ik-framed, a column): in two, a word stands on a line of its own
     if (/(^| )ik-framed( |$)/.test(e.getAttribute('class') || '') && /flex$/.test(s.display)) {
-      const own = [...e.childNodes].filter((k) => k.nodeType === 3 ? k.data.trim() : k.nodeType === 1 && ((c) => seen(k, c) && c.position !== 'absolute' && c.position !== 'fixed' && /^inline/.test(k.style.display || (k.tagName === 'SPAN' ? 'inline' : '')))(getComputedStyle(k)))
+      // (the frame's own drawing, art.tsx InkFramed, is a box of no height beside the text, and no piece of it)
+      const own = [...e.childNodes].filter((k) => k.nodeType === 3 ? k.data.trim() : k.nodeType === 1 && !k.classList.contains('ik-framed-art') && ((c) => seen(k, c) && c.position !== 'absolute' && c.position !== 'fixed' && /^inline/.test(k.style.display || (k.tagName === 'SPAN' ? 'inline' : '')))(getComputedStyle(k)))
       if (own.length > 1) out.push('the framed text ' + name(e) + ' stands in ' + own.length + ' pieces, each on a line of its own')
     }
     const holds = /visible|clip/.test(s.overflowX), edge = (parseFloat(s.borderLeftWidth) > 0 && parseFloat(s.borderRightWidth) > 0) || (parseFloat(s.borderTopLeftRadius) > 3 && s.backgroundColor !== 'rgba(0, 0, 0, 0)')
@@ -42,6 +43,8 @@
   for (let n = walk.nextNode(), k = 0; n && k < 900 && out.length < 8; n = walk.nextNode(), k++) {
     const p = n.parentElement, s = p && getComputedStyle(p)
     if (!p || !seen(p, s) || /^(SCRIPT|STYLE|TEXTAREA)$/.test(p.tagName) || p.getBoundingClientRect().top > innerHeight * 3) continue
+    // written from top to bottom (a book's back), or in the box of one point that a screen reader alone reads: each letter is under the last there
+    if (/^vertical/.test(s.writingMode) || [p, p.parentElement].some((x) => x && x.clientWidth <= 2 && getComputedStyle(x).position === 'absolute')) continue
     const words = /[A-Za-z\u0621-\u064a\u0671-\u06d3]{2,24}(?![A-Za-z\u0610-\u06ed])/g
     for (let m = words.exec(n.data); m; m = words.exec(n.data)) {
       const at = (i) => { r.setStart(n, i); r.setEnd(n, i + 1); return r.getBoundingClientRect() }
