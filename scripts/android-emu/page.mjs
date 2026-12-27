@@ -952,6 +952,9 @@ async function film() {
   // (the prayers' sound already chosen: its sheet, asked once, would stand over the sura)
   seed({ lang: 'en', content: 'en' }, { more: { 'muslim.push.v1': JSON.stringify({ bells: ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'], ward: false }), 'muslim.alertSound.v1': JSON.stringify({ prayer: 'adhan', asked: true }), 'muslim.adhan.v1': JSON.stringify({ modes: { dhuhr: 'full', asr: 'full', maghrib: 'full', isha: 'full' } }) } })
   sh(`appops set ${ID} SCHEDULE_EXACT_ALARM allow`)
+  // these phones come with their lock screen put off: the film of 27 December (52104789798) woke to the home page, not to a locked screen
+  quiet(() => sh('locksettings set-disabled false'))
+  const locked = () => /(isKeyguardShowing|mShowingLockscreen|mKeyguardShowing|KeyguardShowing)=true/.test(quiet(() => sh('dumpsys window | grep -i keyguard; dumpsys activity activities | grep -i keyguard')))
   await scene('the recitation', async () => {
     await start('imuslim://quran/36')
     await until('the sura', LISTEN, 60_000)
@@ -974,6 +977,7 @@ async function film() {
     await sleep(6000)
     is(/mWakefulness=(Asleep|Dozing)/.test(sh('dumpsys power')) && runs('RecitationService') && sounds(), 'the phone asleep and locked, the recitation goes on in its foreground service')
     await awake()
+    is(await wait(locked, 6000), 'woken to its locked screen')
     await r.keep('on the locked screen', 0.4, 5)
     shot('film-3-locked')
     quiet(() => sh('wm dismiss-keyguard'))
@@ -1007,6 +1011,7 @@ async function film() {
     is(await wait(() => runs('AdhanService'), 150_000), 'at the prayer’s time, the app not opened, the adhan rings', `${Math.round((now() - a.at) / 1000)} s after it`)
     await sleep(2000)
     await awake()
+    is(await wait(locked, 6000), 'woken to its locked screen')
     await r.keep('the adhan on the locked screen', 0.4, 4)
     shot('film-5-adhan-locked')
     is(sounds(), 'it is heard')
