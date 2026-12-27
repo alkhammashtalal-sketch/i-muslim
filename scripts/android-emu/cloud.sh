@@ -108,7 +108,10 @@ note() { sh_ dumpsys notification --noredact | grep -cE 'NotificationRecord\(.*c
 # running), which had the later rounds «ring» minutes before their time
 service() { sh_ dumpsys activity services "$ID" | grep -A40 'SuhoorService' | grep -c 'isForeground=true'; }
 # the players the system has started now: usage and state, whoever holds them (a notification's sound is the system's)
-players() { sh_ dumpsys audio | grep -E 'AudioPlaybackConfiguration.*state:started' | grep -oE 'usage=[A-Z_]+' | sort -u | tr '\n' ' '; }
+# (a player's line begins «AudioPlaybackConfiguration» on Android 11 and later, «ID:47 -- type:…» on Android 10, whose sounding alarms
+# were written as silent on 27 Dec 2026)
+PLAYER='(AudioPlaybackConfiguration|ID:[0-9]+ -- type:)'
+players() { sh_ dumpsys audio | grep -E "$PLAYER.*state:started" | grep -oE 'usage=[A-Z_]+' | sort -u | tr '\n' ' '; }
 # rings <seconds ahead> <seconds to wait after it>: sets LATE (s after its time), or fails; LEFT: Fajr so many minutes after
 rings() {
   local at t
@@ -203,7 +206,7 @@ Y
 # heard <round> <usage>: the app's own players by the system's list; muted ones do not count
 heard() {
   sh_ dumpsys audio > "$OUT/audio-$1.txt"; local u; u=$(sh_ stat -c %u /data/data/$ID | tr -d '\r')
-  local l; l=$(grep -E "AudioPlaybackConfiguration.*u/pid:$u/.*state:started" "$OUT/audio-$1.txt")
+  local l; l=$(grep -E "$PLAYER.*u/pid:$u/.*state:started" "$OUT/audio-$1.txt")
   log "$1: $(echo "$l" | grep -oE 'usage=[A-Z_]+|mutedState:[^ ]+' | sort -u | tr '\n' ' ')| $(sh_ dumpsys activity services $ID | grep -oE '(Adhan|Suhoor|Recitation)Service|isForeground=true' | sort -u | tr '\n' ' ')| $(sh_ dumpsys power | grep -oE 'mWakefulness=[A-Za-z]+' | head -1)"
   verdict "$(echo "$l" | grep -E "usage=$2" | grep -vqE 'mutedState:[^ ]*(appOps|clientVolume|streamVolume|hardening|portVolume)' && echo 0 || echo 1)" "$1 heard ($2)"
 }
@@ -216,13 +219,15 @@ quiet_() { gone; sleep 2; }
 # Only what stands set: the system's list names each pending alarm («RTC_WAKEUP #n: Alarm{…}») and, under it, its tag; the
 # same tags come again further down, in its history of those that rang or were taken away.
 setnow() { awk -v id="$ID" '/^ *[A-Z_]+ #[0-9]+: Alarm/ { a = index($0, id); next } a && /tag=/ { if (match($0, /(adhan|suhoor)\.[A-Z_]+/)) print substr($0, RSTART, RLENGTH); a = 0 }' "$OUT/$1" | sort | uniq -c | tr -s ' \n' ' '; }
+# 10 active, 20 working set, 30 frequent, 40 rare, 45 restricted, 50 never used
+bucket() { sh_ am get-standby-bucket $ID 2> /dev/null | tr -d '\r' | tail -1; }
 sounding() { # sounding <seconds>: waits that long at the most for a player of the app, and says how long it took
   local f u; f=$(now); u=$(sh_ stat -c %u /data/data/$ID | tr -d '\r')
-  while [ $(($(now) - f)) -lt "$1" ]; do sh_ dumpsys audio | grep -qE "AudioPlaybackConfiguration.*u/pid:$u/.*state:started" && { log "sounding after $(($(now) - f)) s"; return; }; sleep 2; done
+  while [ $(($(now) - f)) -lt "$1" ]; do sh_ dumpsys audio | grep -qE "$PLAYER.*u/pid:$u/.*state:started" && { log "sounding after $(($(now) - f)) s"; return; }; sleep 2; done
   log "nothing sounding in $1 s"
 }
 restarted() {
-  local n b a s
+  local n b a s old id end
   log "== after a restart of the phone, the app not opened"
   sh_ setprop persist.logd.size 16M
   # The suhoor first, then the app ended, and the adhan last: the probe closes onto the app's own page, which sets its plan
@@ -235,10 +240,19 @@ restarted() {
   # The grant given by a command is kept in memory and written to the disk some time after: written now, so the restart does
   # not take it back (Android 14 that night: the suhoor's alarm came back inexact, its window 8 min 34 s)
   sh_ cmd appops write-settings > /dev/null 2>&1; sleep 2
-  adb_ reboot; sleep 15; timeout 300 "$ADB" wait-for-device; up; log "back after $(($(now) - n)) s, exact alarms: $(sh_ appops get $ID SCHEDULE_EXACT_ALARM | tr -d '\r' | tail -1)"
+  log "the app's standby bucket: $(bucket)"
+  # A person's restart, which tells the system's services first (svc power reboot). «adb reboot» cuts them off, and Android 10, which had
+  # not yet written that the app had been used, took it back as an app never used: such an app's exact alarms wait a day (quota 0 of
+  # its bucket), and the adhan came 48 s late, only because the emulator had charged for ten minutes (27 Dec 2026).
+  # (it goes down in its own time, and answers until it has: back is another boot than this one)
+  old=$(sh_ cat /proc/sys/kernel/random/boot_id | tr -d '\r'); sh_ svc power reboot; end=$(($(date +%s) + 300))
+  while id=$(timeout 10 "$ADB" shell cat /proc/sys/kernel/random/boot_id 2> /dev/null | tr -d '\r'); [ -z "$id" ] || [ "$id" = "$old" ]; do
+    [ "$(date +%s)" -lt $end ] || { log "FAIL the phone did not restart in 300 s"; BAD=1; return; }; sleep 3
+  done
+  up; log "back after $(($(now) - n)) s, exact alarms: $(sh_ appops get $ID SCHEDULE_EXACT_ALARM | tr -d '\r' | tail -1)"
   while b=$(sh_ logcat -d -b events | grep am_proc_start | grep -m1 "$ID" | tr -d '\r'); [ -z "$b" ] && [ "$(now)" -lt $((a - 40)) ]; do sleep 5; done
   log "the app first woken: ${b:-not before $((a - n - 40)) s}"
-  sleep 8; sh_ dumpsys alarm > "$OUT/alarm-after.txt"; log "set $(($(now) - n)) s after: $(setnow alarm-after.txt)"
+  sleep 8; sh_ dumpsys alarm > "$OUT/alarm-after.txt"; log "set $(($(now) - n)) s after: $(setnow alarm-after.txt)"; log "the app's standby bucket: $(bucket)"
   while [ "$(now)" -lt $((a - 6)) ]; do sleep 2; done; sounding 45; heard restart-adhan 'USAGE_[A-Z_]+'
   sh_ logcat -d -b all > "$OUT/restart-log.txt"
   gone; while [ "$(now)" -lt $((s - 6)) ]; do sleep 2; done; sounding 45; heard restart-suhoor USAGE_ALARM; hard restart; quiet_
