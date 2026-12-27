@@ -12,6 +12,7 @@
 #   looks   no simulator: the pictures of the home's ready looks drawn again from this code (web/scripts/looks-pictures.ts;
 #           the unit suite refuses pictures drawn from other code), for a person to look at and commit
 #   journey what the first opening of 1.4.0 tells, with real presses and the phone's own requests (journey/JourneyUITests.swift)
+#   swift   no simulator: all the Swift compiled, the units that build it, the fake clock's 72 hours twice (27 Dec 2026, 12:50)
 # cloud.sh build | cloud.sh kb | cloud.sh shots | cloud.sh journey | cloud.sh looks. APP: the checkout of the code under test. OUT: what is uploaded.
 # WORK: the simulator tests' own build, not uploaded. A run starts from an empty machine, so nothing is ever deleted here.
 # THE DATA: data/processed is not in git (CLAUDE.md §7), so the app is built without the offline copy, as in ios-duo.yml:
@@ -242,7 +243,30 @@ looks() {
   { node "$APP/web/scripts/looks-pictures-hash.mjs" --check; git -C "$APP" status --short -- web; git -C "$APP" diff --stat -- web; } >> "$RES" 2>&1
 }
 
-case "${1:-}" in build | kb | shots | journey | looks) ;; *) echo "cloud.sh build | kb | shots | journey | looks" >&2; exit 2 ;; esac
+# Swift whole: the app was built above with its widgets, the watch app and its complications (one scheme); what each target
+# compiled is counted here, then the units that build the app's own Swift files with the Mac's compiler, and the fake
+# clock's 72 hours in both its sets. UNITS: the files of worker/test, by name; empty: the ones that hold Swift.
+swift() {
+  local t n r bad=0 files=()
+  for t in App MuslimWidgets MuslimWatch MuslimWatchWidgets; do
+    n=$(grep -cE "^(SwiftCompile|CompileSwift) .*in target '$t' from project 'App'" "$OUT/xcode.log")
+    echo "compiled for $t: $n steps" >> "$RES"; [ "$n" -gt 0 ] || bad=1
+  done
+  ls -d "$BIN/PlugIns/"*.appex "$BIN/Watch/"*.app "$BIN/Watch/"*.app/PlugIns/*.appex 2>&1 | sed "s|$BIN/||" >> "$RES"
+  { echo "the compiler's warnings in the app's own files:"; grep -E "/web/ios/App/(App|Shared|Muslim[A-Za-z]*)/.*warning:" "$OUT/xcode.log" | sed 's|.*/web/ios/App/||' | sort -u | head -40; } >> "$RES"
+  java -version 2>&1 | head -1 >> "$RES"
+  if [ -n "${LIST:-}" ]; then for t in $LIST; do files+=("test/$t.test.ts"); done
+  else while read -r t; do files+=("$t"); done < <(cd "$APP/worker" && grep -lE "swiftc|xcrun" test/*.test.ts | grep -v fakeclock-72h); fi
+  (cd "$APP/worker" && LC_ALL=C.UTF-8 NO_COLOR=1 npx vitest run --maxWorkers=1 --reporter=default --reporter=json --outputFile="$OUT/units.json" "${files[@]}") > "$OUT/units.log" 2>&1 || bad=1
+  { echo "== units (${#files[@]} files)"; grep -E "FAIL|Tests |Test Files|AssertionError|Error:" "$OUT/units.log" | sort -u | head -40; } >> "$RES"
+  (cd "$APP/worker" && FAKECLOCK_72H=1 FAKECLOCK_OUT="$OUT/clock-run1.json" LC_ALL=C.UTF-8 NO_COLOR=1 npx vitest run --maxWorkers=1 test/fakeclock-72h-140.test.ts) > "$OUT/clock-run1.log" 2>&1 & r=$!
+  (cd "$APP/worker" && FAKECLOCK_72H=1 FAKECLOCK_SET=occasions FAKECLOCK_OUT="$OUT/clock-occasions.json" LC_ALL=C.UTF-8 NO_COLOR=1 npx vitest run --maxWorkers=1 test/fakeclock-72h-140.test.ts) > "$OUT/clock-occasions.log" 2>&1 || bad=1
+  wait $r || bad=1
+  for t in run1 occasions; do { echo "== the fake clock, $t"; grep -E "FAIL|Tests |Test Files|AssertionError|Error:" "$OUT/clock-$t.log" | sort -u | head -30; } >> "$RES"; done
+  return $bad
+}
+
+case "${1:-}" in build | kb | shots | journey | looks | swift) ;; *) echo "cloud.sh build | kb | shots | journey | looks | swift" >&2; exit 2 ;; esac
 "$1"; r=$?
 [ -n "$UDID" ] && sim shutdown "$UDID" > /dev/null 2>&1
 [ "$1" = build ] || date >> "$RES"
