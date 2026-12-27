@@ -148,10 +148,11 @@ MainActor.assumeIsolated {
                 one("qudsi", "large") { d in mat(Board.large) { QudsiView(data: d, date: t, large: true) } }
                 one("dayw", "large") { AnyView(DayLargeView(data: $0, date: t)) }
                 one("links", "large") { AnyView(LinksView(data: $0, large: true)) }
-                // «مسار الشمس»: the sky look at its three sizes, and the manuscript's looks; the ornament is the medium's alone today
+                // «مسار الشمس»: the sky look at its three sizes, and the manuscript's looks; the ornament where the widget itself has it
+                // (SunPathLook.swift): A and B from the medium up, none in the sky look, where the place's name stands there
                 func dir(_ d: WidgetData) -> LayoutDirection { d.rtl ? .rightToLeft : .leftToRight }
                 one("sun-sky", "small") { d in AnyView(ZStack { SunSky(data: d, date: t); SunPathSmallView(data: d, date: t) }.environment(\.layoutDirection, dir(d))) }
-                one("sun-sky", "medium") { d in AnyView(ZStack { SunSky(data: d, date: t); SunPathMediumView(data: d, date: t).seasonInSky(d, t) }.environment(\.layoutDirection, dir(d))) }
+                one("sun-sky", "medium") { d in AnyView(ZStack { SunSky(data: d, date: t); SunPathMediumView(data: d, date: t) }.environment(\.layoutDirection, dir(d))) }
                 one("sun-sky", "large") { d in AnyView(ZStack { SunSky(data: d, date: t); SunPathLargeView(data: d, date: t) }.environment(\.layoutDirection, dir(d))) }
                 if let m = MSModel.make(base, t) {
                     for look in [MSLook.lapis, .gilded, .shamsa] {
@@ -159,7 +160,7 @@ MainActor.assumeIsolated {
                             one("sun-\(look.rawValue)", fam) { d in
                                 AnyView(ZStack {
                                     MSGround(look: look, size: size, night: m.night)
-                                    ManuscriptSunView(look: look, size: size, m: m).seasonInSky(size == .medium && look != .shamsa ? d : nil, t)
+                                    ManuscriptSunView(look: look, size: size, m: m).seasonInSky(size != .small && look != .shamsa ? d : nil, t, board: size == .large ? Board.large : Board.medium)
                                 }.environment(\.layoutDirection, dir(d)))
                             }
                         }
