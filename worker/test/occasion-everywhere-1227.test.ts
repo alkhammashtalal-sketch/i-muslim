@@ -186,9 +186,59 @@ describe('the icon: asked once, follows, and returns to the person’s own', () 
     read_.mockImplementation((k: string) => (k === 'muslim.firstRun.v1' ? JSON.stringify({ v: 140, kind: 'upgrade', at: '2027-02-10T10:00:00.000Z' }) : null))
     expect(newHere(Date.parse('2027-02-10T12:00:00Z'))).toBe(false)
     read_.mockRestore()
-    const c = read('web/src/native/OccasionIcon.tsx')
-    expect(c.indexOf('if (quietNow()) return')).toBeGreaterThan(0)
-    expect(c.indexOf('if (quietNow()) return')).toBeLessThan(c.indexOf('followOccasion(occ).then('))
+    expect(read('web/src/native/OccasionIcon.tsx')).toMatch(/return watchIcon\(\{[^}]*quiet: quietNow,\s*follow: \(\) => followOccasion\(occ\),\s*ask: setAsk,/)
+  })
+  it('the home come to rest: asked at once or not until the next time; the change alone is tried again, after a prayer’s time or a refusal, and three times at most', async () => {
+    const { watchIcon } = await import('../../web/src/native/occasion-icon')
+    vi.useFakeTimers()
+    try {
+      const now = { hidden: false, covered: false, quiet: false, says: null as 'ramadan' | 'refused' | null }
+      let tries = 0
+      const asked: string[] = []
+      const rest = () => watchIcon({ hidden: () => now.hidden, covered: () => now.covered, quiet: () => now.quiet, follow: async () => (tries++, now.says), ask: (i) => asked.push(i) })
+      const after = (ms: number) => vi.advanceTimersByTimeAsync(ms)
+      // at rest: three seconds, then the question
+      now.says = 'ramadan'
+      let stop = rest()
+      await after(2_900)
+      expect([tries, asked]).toEqual([0, []])
+      await after(200)
+      expect([tries, asked]).toEqual([1, ['ramadan']])
+      stop()
+      // under another page: once it is closed
+      now.covered = true
+      stop = rest()
+      await after(30_000)
+      expect(asked.length).toBe(1)
+      now.covered = false
+      await after(3_000)
+      expect(asked.length).toBe(2)
+      stop()
+      // round a prayer's time: nothing; after it the change is made, and no question opens under the person's hand
+      now.quiet = true
+      tries = 0
+      stop = rest()
+      await after(50 * 60_000)
+      expect(tries).toBe(0)
+      now.quiet = false
+      await after(60_000)
+      expect([tries, asked.length]).toEqual([1, 2])
+      stop()
+      // refused: a minute on, and the third is the last
+      now.says = 'refused'
+      tries = 0
+      stop = rest()
+      await after(10 * 60_000)
+      expect(tries).toBe(3)
+      stop()
+      // the home left before its time: nothing
+      tries = 0
+      rest()()
+      await after(10 * 60_000)
+      expect(tries).toBe(0)
+    } finally {
+      vi.useRealTimers()
+    }
   })
   it('nor on the day an update showed its own first pages', async () => {
     const { deviceStorage } = await import('../../web/src/storage/device')
@@ -440,7 +490,7 @@ describe('the icon, on the phone', () => {
     }))
     const { followOccasion, keptIcon, ownIconChosen } = await import('../../web/src/native/occasion-icon')
     allows = false
-    await followOccasion('ramadan')
+    expect(await followOccasion('ramadan')).toBe('refused')
     expect(did).toEqual(['keep {"wish":"on","own":"ivory"}', 'set ramadan', 'keep {"wish":"on"}'])
     allows = true
     did.length = 0
@@ -448,11 +498,11 @@ describe('the icon, on the phone', () => {
     expect(did).toEqual(['keep {"wish":"on","own":"ivory"}', 'set ramadan'])
     did.length = 0
     allows = false
-    await followOccasion(null)
+    expect(await followOccasion(null)).toBe('refused')
     expect([did, keptIcon()]).toEqual([['set ivory'], { wish: 'on', own: 'ivory' }])
     allows = true
     did.length = 0
-    await followOccasion(null)
+    expect(await followOccasion(null)).toBeNull()
     expect(did).toEqual(['set ivory', 'keep {"wish":"on"}'])
     // chosen by hand in the occasion: the occasions leave the icon alone from then on
     await followOccasion('eid')

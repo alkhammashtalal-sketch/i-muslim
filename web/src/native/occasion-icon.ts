@@ -66,10 +66,12 @@ export function iconStep(now: AnyIconId, kept: Kept, occ: OccIconId | null): Ste
 }
 
 let busy = false
-/** Does what is due; gives the icon to ask about, or null. Where the phone refuses the change, what is kept stays as it was, and the next
- *  opening tries again. */
-export async function followOccasion(occ: OccIconId | null): Promise<OccIconId | null> {
-  if (busy) return null
+/** Does what is due; gives the icon to ask about, or null. Where the phone refuses the change, what is kept stays as it was, and it says so:
+ *  iOS shows one notice of a change at a time, and refuses every other while that one stands («Resource temporarily unavailable», seen in
+ *  the phone's own log on 27 December 2026). OccasionIcon.tsx tries again a minute on, and the next opening after it. */
+export async function followOccasion(occ: OccIconId | null): Promise<OccIconId | 'refused' | null> {
+  // (the phone still at the last change, whose answer once took 20 s: looked at again)
+  if (busy) return 'refused'
   busy = true
   try {
     const now = await currentAppIcon()
@@ -85,9 +87,49 @@ export async function followOccasion(occ: OccIconId | null): Promise<OccIconId |
     const done = await setAppIcon(s.icon)
     if (done !== going) keepIcon(done ? s.kept : was)
     else if (done) for (const f of subs) f()
-    return null
+    return done ? null : 'refused'
   } finally {
     busy = false
+  }
+}
+
+const SETTLE_MS = 3_000
+/** Where the phone refused the change, or a prayer's time was near: a minute on, the home still at rest. Three refusals, and it waits for the
+ *  next opening. */
+const AGAIN_MS = 60_000
+const REFUSALS = 3
+
+/** The home has come to rest: three seconds on, what is due is done. The question belongs to that moment alone: a look taken later (after a
+ *  prayer's time, or a refusal) changes the icon, and leaves the question for the next time the home comes to rest, so that no page opens
+ *  over what the person has begun to read. Returns the clean-up. */
+export function watchIcon(o: { hidden: () => boolean; covered: () => boolean; quiet: () => boolean; follow: () => ReturnType<typeof followOccasion>; ask: (icon: OccIconId) => void }): () => void {
+  let alive = true
+  let late = false
+  let refused = 0
+  let timer = setTimeout(look, SETTLE_MS)
+  function again() {
+    late = true
+    timer = setTimeout(look, AGAIN_MS)
+  }
+  function look() {
+    if (!alive || o.hidden()) return
+    // another page over the home (a new version's, a permission's): after it
+    if (o.covered()) {
+      timer = setTimeout(look, SETTLE_MS)
+      return
+    }
+    // round a prayer's time neither the question nor the phone's own notice of a change: after it
+    if (o.quiet()) return again()
+    void o.follow().then((r) => {
+      if (!alive || !r) return
+      if (r !== 'refused') {
+        if (!late) o.ask(r)
+      } else if (++refused < REFUSALS) again()
+    })
+  }
+  return () => {
+    alive = false
+    clearTimeout(timer)
   }
 }
 

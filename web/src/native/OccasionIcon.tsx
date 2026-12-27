@@ -11,14 +11,13 @@ import { lightOf } from '../v2/home/wcard/wcard-model'
 import { useOccasionArt } from '../v2/occasions-art/look'
 import { useInk } from '../v2/use-ink'
 import { OCC_ICONS, type OccIconId } from './app-icon'
-import { followOccasion, wishIcon } from './occasion-icon'
+import { followOccasion, watchIcon, wishIcon } from './occasion-icon'
 import { OCC_ICON_TEXT } from './occasion-icon-strings'
 import { isAndroid } from './platform'
 import { OVER, useClockOver } from './status-bar'
 import '../v2/update/update.css'
 import './occasion-icon.css'
 
-const SETTLE_MS = 3_000
 const INK_FRAMES = { '.up-btn': 'both', '.up-later': 'both' } as const
 
 export function OccasionIconPage({ icon, lang, onAnswer }: { icon: OccIconId; lang: string; onAnswer: (yes: boolean) => void }) {
@@ -94,23 +93,13 @@ export default function OccasionIcon({ lang, atRest }: { lang: string; atRest: b
   }, [])
   useEffect(() => {
     if (!atRest || ask) return
-    let alive = true
-    let timer = setTimeout(look, SETTLE_MS)
-    function look() {
-      if (!alive || document.visibilityState !== 'visible') return
-      // another page over the home (a new version's, a permission's): after it
-      if (document.querySelector('[aria-modal="true"]')) {
-        timer = setTimeout(look, SETTLE_MS)
-        return
-      }
-      // round a prayer's time neither the question nor the phone's own notice of a change: the next time the home is at rest
-      if (quietNow()) return
-      void followOccasion(occ).then((icon) => alive && icon && setAsk(icon))
-    }
-    return () => {
-      alive = false
-      clearTimeout(timer)
-    }
+    return watchIcon({
+      hidden: () => document.visibilityState !== 'visible',
+      covered: () => !!document.querySelector('[aria-modal="true"]'),
+      quiet: quietNow,
+      follow: () => followOccasion(occ),
+      ask: setAsk,
+    })
   }, [atRest, occ, ask, back])
   if (!ask || !occ) return null
   return (
