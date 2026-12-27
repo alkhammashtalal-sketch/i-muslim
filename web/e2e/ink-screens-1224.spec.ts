@@ -1944,7 +1944,7 @@ test('43. a tile of «الأذكار» parts a word only between two syllables, 
   const bad: string[] = []
   let parted = 0
   // (the iPhone's engine: adhkar-word-1227.spec.ts)
-  for (const lang of ['en', 'fr', 'de', 'it', 'pt', 'ru', 'ms', 'tl', 'sw', 'so', 'az', 'uz', 'ku', 'ar', 'fa', 'ur', 'ps', 'tr', 'id', 'es', 'bs', 'ha', 'yo', 'vi'])
+  for (const lang of ['en', 'fr', 'de', 'it', 'pt', 'ru', 'ms', 'tl', 'sw', 'so', 'az', 'uz', 'ku', 'ar', 'fa', 'ur', 'ps', 'tr', 'id', 'es', 'bs', 'ha', 'yo', 'vi', 'ml', 'ta'])
     for (const w of [320, 360, 375, 390, 412, 430]) {
       await open(page, x, { style: 'ink', lang, w })
       const r = await partedWords(page)

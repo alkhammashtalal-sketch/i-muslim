@@ -20,14 +20,14 @@ describe('a tile’s long word', () => {
   it('every place written is in a name of its language, and nothing else of the name changes', () => {
     const source = read('web/src/theme/adhkar/tile-words.tsx')
     const rows = [...source.matchAll(/^ {2}\['([a-z]{2})', (['"])(.+)\2\],$/gm)].map((m) => [m[1], m[3].split(' ')] as const)
-    expect(rows.length).toBe(12)
+    expect(rows.length).toBe(14)
     for (const [lang, words] of rows) {
       const drawn = names(lang as Lang).map((n) => tileName(n, lang as Lang, true))
       for (const w of words) {
-        expect(w, w).toMatch(/^[^|]{4,}\|[^|]{3,}$/)
-        expect(drawn.some((n) => n.replace(/\u00ad/g, '|').includes(w)), `${lang}: ${w}`).toBe(true)
+        expect(w, w).toMatch(/^[^|]{3,}\|[^|]{3,}$/)
+        expect(drawn.some((n) => n.replace(/[\u00ad\u200b]/g, '|').includes(w)), `${lang}: ${w}`).toBe(true)
       }
-      expect(drawn.map((n) => n.replace(/\u00ad/g, ''))).toEqual(names(lang as Lang))
+      expect(drawn.map((n) => n.replace(/[\u00ad\u200b]/g, ''))).toEqual(names(lang as Lang))
     }
   })
   it('a long word of the Latin or the Cyrillic letter has its place in all 32 languages', () => {
@@ -35,6 +35,14 @@ describe('a tile’s long word', () => {
     for (const lang of INTERFACE_LANGS as readonly Lang[])
       for (const n of names(lang)) for (const w of tileName(n, lang, true).split(/[\s/-]+/)) if (/^[\p{sc=Latin}\p{sc=Cyrillic}’']+$/u.test(w) && w.length >= (/\p{sc=Cyrillic}/u.test(w) ? 10 : 12)) none.push(`${lang}: ${w}`)
     expect(none).toEqual([])
+  })
+  it('Malayalam and Tamil: between two whole letters, never before a vowel’s sign, and with no hyphen', () => {
+    for (const lang of ['ml', 'ta'] as Lang[])
+      for (const n of names(lang).map((n) => tileName(n, lang, true))) {
+        expect(n).not.toContain('\u00ad')
+        expect(n, n).not.toMatch(/(?:^|\s)\u200b|\u200b(?:\p{M}|\s|$)|[\u0D4D]\u200b/u)
+      }
+    expect(names('ml').filter((n) => tileName(n, 'ml', true) !== n).length).toBeGreaterThan(5)
   })
   it('the same places in every engine, none in the Arabic letter, and the name as it is written where there is no page', () => {
     expect(tileName('Congratulating a marriage', 'en', true)).toBe('Congratu\u00adlating a marriage')

@@ -40,6 +40,11 @@ test('in WebKit a tile’s long word goes whole to its own line, and is parted o
           await page.locator('.ai .ai-grid').first().screenshot({ path: path.join(process.env.SHOTS, `tiles-${lang}-${w}.png`) })
         }
       }
+      // and at one and a half times the text's size, the star beside the word as it was
+      await page.setViewportSize({ width: 360, height: 844 })
+      await page.evaluate(() => void (document.documentElement.style.fontSize = '24px'))
+      bad.push(...(await partedWords(page)).out.map((l) => `${lang} 360 large: ${l}`))
+      if (process.env.SHOTS && ['sw', 'en'].includes(lang)) await page.locator('.ai .ai-grid.is-wide').first().screenshot({ path: path.join(process.env.SHOTS, `wide-${lang}-large.png`) })
       await context.close()
     }
   } finally {
