@@ -174,10 +174,19 @@ describe('the gentle card «فعّل من الإعدادات»', () => {
     expect(J.nextCard({ ledger: later, states: { notifications: 'prompt' }, needed: ['notifications'], hasPlace: true, now })).toBe('notifications')
     expect(J.cardAction('prompt')).toBe('ask')
     expect(J.cardAction('denied')).toBe('settings')
-    const asked = { ...later, asked: { notifications: { at: now.toISOString(), state: 'prompt' as const } } }
-    expect(J.cardWanted(asked, 'notifications', 'prompt')).toBe(false)
-    expect(J.cardWanted(asked, 'notifications', 'denied')).toBe(true)
-    expect(J.cardWanted(later, 'notifications', 'granted')).toBe(false)
+    // refused: the settings, never the prompt again (what Android says after one refusal: journey-late-probe-140.test.ts)
+    expect([J.cardWanted('denied'), J.cardWanted('granted'), J.cardWanted('unsupported'), J.cardWanted(undefined)]).toEqual([true, false, false, false])
+  })
+  // the review of long-1227, 27 December 2026: the ledger comes to a new phone with the backup, the system's leave does not
+  it('answered on the phone before, and this one was never asked: its card asks, until «ليس الآن»', () => {
+    const now = new Date('2026-12-14T09:00:00Z')
+    const was = (state: 'granted' | 'denied') => ({ ...J.skipJourney(J.EMPTY_LEDGER, 'upgrade', new Date('2026-12-11T08:00:00Z')), asked: { notifications: { at: '2026-12-11T08:00:00Z', state } } })
+    const card = (ledger: J.JourneyLedger) => J.nextCard({ ledger, states: { notifications: 'prompt' }, needed: ['notifications'], hasPlace: true, now })
+    expect(card(was('granted'))).toBe('notifications')
+    // (refused there, then allowed from that phone's settings: the ledger was never told)
+    expect(card(was('denied'))).toBe('notifications')
+    expect(J.cardAction('prompt')).toBe('ask')
+    expect(card(J.dismissCard(was('granted'), 'notifications'))).toBeNull()
   })
 
   it('the record read safely (anything stored)', () => {

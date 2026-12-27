@@ -16,14 +16,15 @@
 //   them only after the person has seen what is newly on and said «حسنًا» in the journey (acceptDefaults), so nothing
 //   starts ringing after an update unannounced.
 // - Native only: on the web the bells are Web Push from our server, which a default cannot subscribe (push.ts).
-// - LIVE stays false until Talal approves the journey's boards (relay/w1/0072-review-queue/defaults140/boards/) and its
-//   screen is wired; until then every key reads exactly as in 1.3.4. Not a scheduling change: the same planners read the
-//   same shapes; only what an absent key means changes.
+// - LIVE is true in the build that is to ship (27 December 2026, relay/w1/QUEUE.md 27 Dec 01:30 §ب 4; the journey approved on
+//   24 December): the real phones' 48 hours are read on that same build, and a fault seen there turns it off again before
+//   the release, when every key reads exactly as in 1.3.4. Not a scheduling change: the same planners read the same
+//   shapes; only what an absent key means changes.
 // Pure (no Capacitor): worker/test/defaults-140.test.ts.
 import type { KeyValue } from '../storage/device'
 
-/** Turned on with the journey's screen, after the boards' approval. */
-export const DEFAULTS_LIVE = false
+/** On in 1.4.0's candidate (above). */
+export const DEFAULTS_LIVE = true
 
 /** The keys the person has touched (an array, sorted), kept with the person's data (a user key). */
 export const TOUCHED_KEY = 'muslim.touched.v1'

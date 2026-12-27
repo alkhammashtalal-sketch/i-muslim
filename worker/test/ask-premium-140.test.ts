@@ -120,9 +120,10 @@ describe('off: «اسأل» as it was (ramadan-148)', () => {
     const changed = execFileSync('git', ['diff', '--name-only', BASE, '--', 'worker/src', 'shared'], { cwd: ROOT, encoding: 'utf8' }).trim().split('\n').filter(Boolean)
     // …and what the ask path never reads (24 December 2026): the Hijri file as the server sends it, and the hadiths no new
     // «شارك كبطاقة» offers; and the site's own push, which gives a prayer's day its zone (25 December, times-dateline-1225)
-    // and the night's announcement, laid over the Hijri file (HIJRI_ANNOUNCED; announce-1224.test.ts)
-    const APART = ['shared/hijri-announced.ts', 'shared/hijri-months.ts', 'worker/src/app-files.ts', 'worker/src/hijri-announced.ts', 'worker/src/hijri-file.ts', 'worker/src/push/schedule.ts', 'shared/unshared-hadiths.json', 'shared/unshared-hadiths.ts']
-    for (const f of ['ask', 'retrieve', 'hadith', 'hadith-quiz']) expect(read(`worker/src/${f}.ts`), f).not.toMatch(/hijri-months|hijri-file|hijri-announced|app-files|push\/|unshared-hadiths/)
+    // and the night's announcement, laid over the Hijri file (HIJRI_ANNOUNCED; announce-1224.test.ts); and the version reply,
+    // which carries the app's own link (27 December, share-link-1227.test.ts), and Kurdish in the languages of «معناه»
+    const APART = ['shared/hijri-announced.ts', 'shared/hijri-months.ts', 'shared/app-files.ts', 'worker/src/app-files.ts', 'worker/src/app-version.ts', 'worker/src/config/app-version.json', 'worker/src/hijri-announced.ts', 'worker/src/hijri-file.ts', 'worker/src/push/schedule.ts', 'shared/unshared-hadiths.json', 'shared/unshared-hadiths.ts']
+    for (const f of ['ask', 'retrieve', 'hadith', 'hadith-quiz']) expect(read(`worker/src/${f}.ts`), f).not.toMatch(/hijri-months|hijri-file|hijri-announced|app-files|app-version|push\/|unshared-hadiths/)
     expect(changed.filter((f) => ![...ALLOWED, ...RULE, ...RULE_IN, ...APART, ...SWAP].includes(f))).toEqual([])
     const lines = (f: string) => execFileSync('git', ['diff', '-U0', BASE, '--', f], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[-+](?![-+])/.test(l))
     expect(lines('worker/src/index.ts')).toEqual([

@@ -1,7 +1,7 @@
 // The welcome journey on the phone (permission-journey.ts is its pure rules): the system's answers and prompts through
 // Capacitor, the steps' after-work, and the gentle cards. Used by v2/journey (Journey.tsx after «ابدأ», JourneyCard.tsx on
-// the prayer times page); defaults-boot.ts is the launch's part. All of it waits for DEFAULTS_LIVE (first-run-defaults.ts),
-// false until Talal approves the boards (relay/w1/0072-review-queue/defaults140/boards/).
+// the prayer times page); defaults-boot.ts is the launch's part. All of it stands on DEFAULTS_LIVE (first-run-defaults.ts): a constant
+// of the build, which nothing on the server turns off.
 // Android's settings pages are in android/journey-android.ts, behind isAndroid() (CLAUDE.md §14).
 import { LocalNotifications } from '@capacitor/local-notifications'
 import { isAndroid, platform } from './platform'
@@ -16,7 +16,9 @@ import { loadAdhkarReminders, loadExtraReminders, loadOccasions } from './alert-
 import { anyExtraOn } from './reminders'
 import { anyOccasionOn } from './occasions'
 
-const display = (s: string): PermState => (s === 'granted' ? 'granted' : s === 'denied' ? 'denied' : 'prompt')
+/** The plugins' answer. Android's 'prompt-with-rationale' is «refused once, and may be asked once more»: the journey may (`once` is
+ *  'prompt'), a card may not and opens the settings (`once` is 'denied'). */
+const answer = (s: string, once: PermState = 'prompt'): PermState => (s === 'granted' ? 'granted' : s === 'denied' ? 'denied' : s === 'prompt-with-rationale' ? once : 'prompt')
 
 export const loadLedger = (): JourneyLedger => readLedger(deviceStorage.getItem(JOURNEY_KEY))
 export const saveLedger = (l: JourneyLedger) => {
@@ -98,17 +100,16 @@ export function featuresNow(): Features {
   }
 }
 
-/** The phone's answer, as the journey reads it (never asks). */
-export async function checkPerm(p: Perm): Promise<PermState> {
+/** The phone's answer, as the journey reads it (never asks); `once`: what one refusal on Android is taken for. */
+export async function checkPerm(p: Perm, once: PermState = 'prompt'): Promise<PermState> {
   switch (p) {
     case 'location': {
       const { Geolocation } = await import('@capacitor/geolocation')
       const st = await Geolocation.checkPermissions()
-      if (st.location === 'granted' || st.coarseLocation === 'granted') return 'granted'
-      return st.location === 'denied' ? 'denied' : 'prompt'
+      return st.coarseLocation === 'granted' ? 'granted' : answer(st.location, once)
     }
     case 'notifications':
-      return display((await LocalNotifications.checkPermissions()).display)
+      return answer((await LocalNotifications.checkPermissions()).display, once)
     case 'alarms': {
       if (platform() !== 'ios') return 'unsupported'
       const { AdhanAlarm } = await import('./adhan-alarm-ios')
@@ -132,11 +133,10 @@ export async function requestPerm(p: Perm): Promise<PermState> {
     case 'location': {
       const { Geolocation } = await import('@capacitor/geolocation')
       const st = await Geolocation.requestPermissions({ permissions: ['location', 'coarseLocation'] })
-      if (st.location === 'granted' || st.coarseLocation === 'granted') return 'granted'
-      return st.location === 'denied' ? 'denied' : 'prompt'
+      return st.coarseLocation === 'granted' ? 'granted' : answer(st.location)
     }
     case 'notifications':
-      return display((await LocalNotifications.requestPermissions()).display)
+      return answer((await LocalNotifications.requestPermissions()).display)
     case 'alarms': {
       const { AdhanAlarm } = await import('./adhan-alarm-ios')
       const r = await AdhanAlarm.authorize()
@@ -240,7 +240,7 @@ export async function cardNow(now = new Date()): Promise<{ perm: Perm; action: '
   const needed = neededNow()
   const states: Partial<Record<Perm, PermState>> = {}
   for (const p of needed) {
-    states[p] = p === 'exactAlarm' && isAndroid() ? await (await import('./android/journey-android')).exactNow().catch(() => 'unsupported' as const) : await checkPerm(p).catch(() => 'unsupported' as const)
+    states[p] = p === 'exactAlarm' && isAndroid() ? await (await import('./android/journey-android')).exactNow().catch(() => 'unsupported' as const) : await checkPerm(p, 'denied').catch(() => 'unsupported' as const)
   }
   const { savedPlace } = await import('../daily/location')
   const ledger = loadLedger()

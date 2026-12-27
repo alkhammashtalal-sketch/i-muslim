@@ -268,7 +268,9 @@ test('5 the months: Sha\'ban 1448 (29 or 30), Ramadan, Shawwal and Dhul-Hijjah w
     if (name === 'ذو الحجة') {
       await expect(g.locator('.cp-day[data-h="9"]')).toHaveAttribute('data-fast', 'recommended')
       for (const n of ['10', '11', '12', '13']) await expect(g.locator(`.cp-day[data-h="${n}"]`)).toHaveAttribute('data-fast', 'not')
-      await expect(g.locator('.cp-day.is-white')).toHaveCount(2)
+      // the 13th is Tashreeq's; and the 14th may be, till the Adha is announced (occasions/eid-rule.ts drift): the 15th alone is white
+      await expect(g.locator('.cp-day.is-white')).toHaveCount(1)
+      await expect(g.locator('.cp-day.is-white')).toHaveAttribute('data-h', '15')
       await shot(page, 'calendar-dhulhijjah-w390-ar')
     }
     if (blanks === 6 && n === 30) {

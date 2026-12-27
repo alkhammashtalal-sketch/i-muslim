@@ -547,5 +547,19 @@
       "state": "not taken: the two references of today-mihrab and the two of today stand as they were, and the lock's four tests of «يومك» on the Mac differ from them by these five changes until then"
     },
     "files": {}
+  },
+  "ayah-reference-1227": {
+    "approval": "27 ديسمبر 2026، المنسّق بتفويض طلال (01:10): يُزال تباعد الحروف عن مرجع الآية «سورة الرعد» في الترحيب، وحجمه 27 كما هو",
+    "approvedBy": "w1-coordinator",
+    "date": "2026-12-27T01:30+03:00",
+    "relay": [
+      "relay/w1/QUEUE.md (27 ديس 01:30، ج، السؤال 13)"
+    ],
+    "words": "يُزال تباعد الحروف عن مرجع الآية في الترحيب (2.3)، وحجم «سورة الرعد» 27 (2.7) لأن 29 يفشل على عرض 393.",
+    "change": "7007ae0e3: the label half a point narrower or so, its height and its place as they were; no other pixel of the page",
+    "pictures": {
+      "state": "not taken: the welcome's references stand as they were, and are renewed once with the others after the last head"
+    },
+    "files": {}
   }
 }

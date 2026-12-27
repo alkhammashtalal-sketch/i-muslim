@@ -203,12 +203,12 @@
 .sf-glass.is-on {
   opacity: 1;
 }
-/* thunder: one pulse, 220 ms (sky-full: at most one each 8 s) */
+/* thunder: one pulse, 200 ms (sky-full: at most one each 8 s) */
 .sf-flash {
   opacity: 0;
 }
 .sf-flash.is-on {
-  animation: sf-flash 220ms ease-out 1;
+  animation: sf-flash 200ms ease-out 1;
 }
 @keyframes sf-flash {
   0% {

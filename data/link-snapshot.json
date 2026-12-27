@@ -7,7 +7,8 @@
   "https://policy.qurancomplex.gov.sa/": "8 Nov 2026: TLS refused (ERR_SSL_TLSV1_UNRECOGNIZED_NAME) and qurancomplex.gov.sa answers 503. Source أ٢: not replaced (CLAUDE.md §2), asked of Talal. Re-checked 8 Nov 2026 19:50 UTC (content-158): now redirects to the Complex home page https://qurancomplex.gov.sa/ (200), not to a policy page.",
   "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf": "8 Nov 2026: the connection is refused from here (port 443), likely closed to addresses outside India; the licence of a geodata row on the sources page. Not replaced; for the coordinator to open by hand. Re-checked 8 Nov 2026 19:50 UTC (content-158): still refused (fetch failed).",
   "https://fonts.qurancomplex.gov.sa/hafs-reading": "24 Dec 2026: answers 404 (redirected to https://qurancomplex.gov.sa/hafs-reading), checked at 11:13 and 15:03. Not shown in the app: where data/hafs-fingerprints.json's Word file came from. Source أ٢: not replaced (CLAUDE.md §2), reported to Talal in STATUS.md.",
-  "https://fonts.qurancomplex.gov.sa/fonts/KFGQPC-Hafs-V30.zip": "24 Dec 2026: answers 404 (redirected to https://qurancomplex.gov.sa/fonts/KFGQPC-Hafs-V30.zip), checked at 11:13 and 15:03. Not shown in the app: where data/hafs-fingerprints.json's Word file came from. Source أ٢: not replaced (CLAUDE.md §2), reported to Talal in STATUS.md."
+  "https://fonts.qurancomplex.gov.sa/fonts/KFGQPC-Hafs-V30.zip": "24 Dec 2026: answers 404 (redirected to https://qurancomplex.gov.sa/fonts/KFGQPC-Hafs-V30.zip), checked at 11:13 and 15:03. Not shown in the app: where data/hafs-fingerprints.json's Word file came from. Source أ٢: not replaced (CLAUDE.md §2), reported to Talal in STATUS.md.",
+  "https://play.google.com/store/apps/details?id=com.alkhammashtalal.imuslim": "27 Dec 2026: 404, the app's own page on the Play Store, which opens when its first public release does (not a source; the coordinator's order of 27 Dec 01:30, §ب 3: written now, since 1.4.0 lives months with no update). To be checked live and taken off this list on the day of the release, before the App Store's build is let out."
  },
  "links": {
   "http://scripts.sil.org/OFL": {
@@ -8997,6 +8998,10 @@
   "https://openfontlicense.org/": {
    "status": 200,
    "ok": true
+  },
+  "https://play.google.com/store/apps/details?id=com.alkhammashtalal.imuslim": {
+   "status": 404,
+   "ok": false
   },
   "https://policy.qurancomplex.gov.sa/": {
    "status": 200,

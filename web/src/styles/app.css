@@ -813,7 +813,7 @@ dialog.v2-sheet:focus {
 dialog.sheet[open] {
   display: flex;
   flex-direction: column;
-  animation: rise 0.22s ease-out;
+  animation: rise 0.2s ease-out;
 }
 dialog.sheet::backdrop {
   background: var(--backdrop);

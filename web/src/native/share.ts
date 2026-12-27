@@ -1,10 +1,11 @@
 // Sharing (reply 0033 §ب3): the system share sheet through @capacitor/share inside the iOS/Android app, the Web Share
 // API in a browser. The callers keep their own fallback (copy to the clipboard, or download the image) for 'none'.
 // On the web what is shared is unchanged: the text as written by the caller and the link to the web page. In the app
-// (reply 0037 §3.3) it is the caller's text with its reference, the app's line and the App Store link, and no link to
-// our server (./share-text.ts).
+// (reply 0037 §3.3) it is the caller's text with its reference, the app's line and its store's link, or the link the server
+// gives (./share-text.ts shareLinkOf).
 import { isAndroid, isNative } from './platform'
-import { appInviteText, appShareData, type AppShare, type ShareData } from './share-text'
+import { servedShare } from './share-served'
+import { appInviteText, appShareData, shareLinkOf, type AppShare, type ShareData } from './share-text'
 
 export type { AppShare, ShareData }
 /** 'shared' (also when the person closed the sheet), or 'none' when this device has no share sheet. */
@@ -13,7 +14,7 @@ export type Shared = 'shared' | 'none'
 /** `web`: what a browser shares (the text and the page's link). `app`: what the app shares instead (no URL). */
 export async function shareLink(web: ShareData, app: AppShare): Promise<Shared> {
   if (isNative()) {
-    const d = appShareData(web.title, app)
+    const d = appShareData(web.title, app, shareLinkOf(isAndroid(), servedShare()))
     const { Share } = await import('@capacitor/share')
     try {
       await Share.share({ ...d, dialogTitle: d.title })
@@ -67,9 +68,9 @@ export async function shareImage(blob: Blob, fileName: string, title: string, te
 
 /** «شارك تطبيق مسلم» (add-on 0072-add179 §2): the invitation and the store's link (share-text.ts appInviteText) as one
  *  text, through the system's share sheet in the app and the Web Share API in a browser; 'none' where there is neither
- *  (the caller copies the same text). Never a URL of ours. */
+ *  (the caller copies the same text). */
 export async function shareApp(title: string, invite: string): Promise<{ shared: Shared; text: string }> {
-  const text = appInviteText(invite, isNative() && isAndroid())
+  const text = appInviteText(invite, shareLinkOf(isNative() && isAndroid(), servedShare()))
   if (isNative()) {
     const { Share } = await import('@capacitor/share')
     try {

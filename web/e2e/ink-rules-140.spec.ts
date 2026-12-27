@@ -34,7 +34,7 @@ const DEVICES = [
 const TIMES = { day: '2026-12-14T11:00:00+03:00', night: '2026-12-14T22:00:00+03:00' } as const
 const PLACE = { lat: 24.7136, lng: 46.6753, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }
 const SCREENS: [string, string][] = [
-  ['settings', '/books'],
+  ['settings', '/ask'],
   ['library', '/books'],
   ['quran', '/quran'],
   ['sura', '/quran/36'],
@@ -81,7 +81,8 @@ async function open(page: Page, d: (typeof DEVICES)[number], lang: string, at: k
   await page.waitForTimeout(700)
 }
 const openSettings = async (page: Page) => {
-  await page.locator('[data-testid=mihrab-settings], header .v2-actions button[aria-haspopup="dialog"]').filter({ visible: true }).last().click()
+  // (the build of the new screens has no button for it over the library: its button is on «اسأل», in each style its own)
+  await page.locator('[data-testid=mihrab-settings], [data-testid=aq-settings], [data-testid=ak-settings], header .v2-actions button[aria-haspopup="dialog"]').filter({ visible: true }).last().click({ timeout: 20_000 })
   await page.locator('dialog[open]').first().waitFor()
   await page.waitForTimeout(500)
 }
@@ -107,33 +108,32 @@ const centre = async (page: Page) => {
   return out
 }
 
-test('§8 on every screen «حبر» draws: a finding in «حبر» alone fails; one in both styles is the screen\'s own', async ({ page }) => {
+// (a test for each phone and language: one of all ran out of its half hour)
+for (const d of DEVICES) for (const lang of ['ar', 'en'] as const) test(`§8 on every screen «حبر» draws: a finding in «حبر» alone fails; one in both styles is the screen's own: ${d.key} ${lang}`, async ({ page }) => {
   const own: string[] = []
   const older: string[] = []
   const rows: string[] = []
-  for (const d of DEVICES)
-    for (const lang of ['ar', 'en'] as const)
-      for (const [key, route] of SCREENS.filter(([k]) => !ONLY.length || ONLY.includes(k)))
-        for (const at of ['day', 'night'] as const) {
-          const found: Record<string, Set<string>> = {}
-          for (const style of ['ornate', 'ink'] as const) {
-            await open(page, d, lang, at, route, style)
-            if (key === 'settings') await openSettings(page)
-            expect(await page.evaluate(() => document.documentElement.dataset.style), `${key} ${style}`).toBe(style)
-            const f = await measure(page, lang)
-            if (at === 'day') f.push(...(await centre(page)))
-            found[style] = new Set(f)
-          }
-          const name = `${d.key}-${lang}-${key}-${at}`
-          // a finding is the same in both styles when its words are (the colours and grounds may differ)
-          const plain = (s: string) => s.replace(/-?\d+(\.\d+)?/g, '#')
-          const was = new Set([...found.ornate].map(plain))
-          for (const f of found.ink) (was.has(plain(f)) ? older : own).push(`${name}: ${f}`)
-          rows.push(`${name}: ${found.ink.size} in «حبر», ${found.ornate.size} in «مزخرف»`)
-        }
+  for (const [key, route] of SCREENS.filter(([k]) => !ONLY.length || ONLY.includes(k)))
+    for (const at of ['day', 'night'] as const) {
+      const found: Record<string, Set<string>> = {}
+      for (const style of ['ornate', 'ink'] as const) {
+        await open(page, d, lang, at, route, style)
+        if (key === 'settings') await openSettings(page)
+        expect(await page.evaluate(() => document.documentElement.dataset.style), `${key} ${style}`).toBe(style)
+        const f = await measure(page, lang)
+        if (at === 'day') f.push(...(await centre(page)))
+        found[style] = new Set(f)
+      }
+      const name = `${d.key}-${lang}-${key}-${at}`
+      // a finding is the same in both styles when its words are (the colours and grounds may differ)
+      const plain = (s: string) => s.replace(/-?\d+(\.\d+)?/g, '#')
+      const was = new Set([...found.ornate].map(plain))
+      for (const f of found.ink) (was.has(plain(f)) ? older : own).push(`${name}: ${f}`)
+      rows.push(`${name}: ${found.ink.size} in «حبر», ${found.ornate.size} in «مزخرف»`)
+    }
   if (OUT) {
     fs.mkdirSync(OUT, { recursive: true })
-    fs.writeFileSync(path.join(OUT, 'ink-rules.txt'), [`«حبر» alone (${own.length}):`, ...own, '', `both styles, the screen's own (${older.length}):`, ...older, '', ...rows, ''].join('\n'))
+    fs.writeFileSync(path.join(OUT, `ink-rules-${d.key}-${lang}.txt`), [`«حبر» alone (${own.length}):`, ...own, '', `both styles, the screen's own (${older.length}):`, ...older, '', ...rows, ''].join('\n'))
   }
   expect(own).toEqual([])
 })

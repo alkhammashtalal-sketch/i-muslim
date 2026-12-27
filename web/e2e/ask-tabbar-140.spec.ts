@@ -176,7 +176,9 @@ async function privacy(page: Page, what: string) {
 
 /** No panel under the held box (second review of 13fbae6e4 §1): in the screen's side margins, where no text passes,
  *  the pixels from under the box (and its own shadow) to the screen's foot, past the held part's foot, are the page's own, the same with the held part
- *  drawn and with it hidden (its paper and time light are the page's, set where the page's stand). */
+ *  drawn and with it hidden (its paper and time light are the page's, set where the page's stand). The night's stars stand
+ *  aside for both pictures: they are on the page, and pass under the held part with its text (the edges' stars, the council of
+ *  24 Dec 2026, item 1); this reads the paper and its light. */
 async function seamless(page: Page, what: string) {
   const m = await boxes(page)
   const w = page.viewportSize()!.width
@@ -188,10 +190,12 @@ async function seamless(page: Page, what: string) {
     { x: w - 10, y, width: 8, height: h },
   ]
   const take = async () => Promise.all(clips.map((c) => page.screenshot({ clip: c, animations: 'disabled' }).then((b) => b.toString('base64'))))
+  const night = await page.addStyleTag({ content: '.tl-stars { visibility: hidden !important; }' })
   const drawn = await take()
   await page.getByTestId('ak-composer').evaluate((e) => ((e as HTMLElement).style.visibility = 'hidden'))
   const bare = await take()
   await page.getByTestId('ak-composer').evaluate((e) => ((e as HTMLElement).style.visibility = ''))
+  await night.evaluate((e) => (e as HTMLElement).remove())
   const d = await page.evaluate(
     async ([a, b]) => {
       const load = async (src: string) => {

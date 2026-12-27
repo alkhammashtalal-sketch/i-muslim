@@ -21,7 +21,7 @@ import { arabicSpans, latestVerdicts, publishedRow, publishSharh, readVerdicts, 
 // @ts-expect-error a plain .mjs script
 import { audit, hadithPageClasses } from '../../scripts/audit/lang-barrier.mjs'
 import { appFileOf, SHARH_LANGS } from '../../shared/app-files'
-import { METHOD2_REVIEWED_LANGS } from '../../shared/langs'
+import { ALL_LANGS, METHOD2_REVIEWED_LANGS } from '../../shared/langs'
 import { offlineRoute } from '../../web/src/native/offline-data'
 import { readSharhFile, sentencePieces, sharhParagraphs, sharhShown, type SharhFile } from '../../web/src/v2/hadith/sharh-m2-model'
 
@@ -282,9 +282,11 @@ describe('A2: the files published in this checkout', () => {
   it('the route /api/sharh/:lang/:hadith stands for exactly these files, in the 23 reviewed languages', () => {
     // the 23 whose method-2 work is reviewed (EXPLAIN_LANGS was this list until add-on 0072-add178 §3.8 opened the 32)
     // 1.3.1: and the seven drafts of decision 8 whose rows were published after the Sonnet crossCheck (decision 169)
-    expect([...SHARH_LANGS].sort()).toEqual([...METHOD2_REVIEWED_LANGS, 'am', 'ha', 'ml', 'ps', 'so', 'ta', 'yo'].sort())
+    // 27 Dec 2026: and Kurdish, with none yet, so that what is published later reaches the apps with no update: all 31 but Arabic
+    expect([...SHARH_LANGS].sort()).toEqual([...METHOD2_REVIEWED_LANGS, 'am', 'ha', 'ml', 'ps', 'so', 'ta', 'yo', 'ku'].sort())
+    expect([...SHARH_LANGS].sort()).toEqual(ALL_LANGS.filter((l) => l !== 'ar').sort())
     expect(appFileOf('/api/sharh/en/65361')).toBe('sharh/en/65361.json')
-    for (const p of ['/api/sharh/ar/65361', '/api/sharh/ku/65361', '/api/sharh/en/065361', '/api/sharh/en/65361.json', '/api/sharh/en/..%2Fx', '/api/sharh/en', '/api/sharh/en/12345678'])
+    for (const p of ['/api/sharh/ar/65361', '/api/sharh/ko/65361', '/api/sharh/en/065361', '/api/sharh/en/65361.json', '/api/sharh/en/..%2Fx', '/api/sharh/en', '/api/sharh/en/12345678'])
       expect(appFileOf(p), p).toBeNull()
     expect(offlineRoute(new URL('https://api.test/api/sharh/ur/65361'), [])).toEqual({ kind: 'file', rel: 'sharh/ur/65361.json' })
     for (const l of fs.existsSync(PUBLIC) ? fs.readdirSync(PUBLIC) : [])

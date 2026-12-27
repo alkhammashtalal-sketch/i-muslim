@@ -63,8 +63,9 @@ export function watchAir(page: HTMLElement, onFoot?: (cut: number) => void): () 
     const read = () =>
       shown.map(([name, el]): Line => {
         const r = el.getBoundingClientRect()
-        // the band by its drawn edges (its picture stands 2 px under its box's top: TitleBand.tsx); the others by their letters
-        const i = (name === 'band' ? el.querySelector('.mh-band-svg > rect')?.getBoundingClientRect() : inkBox(el)) ?? r
+        // the band as it is drawn, 2 px under its box's top (TitleBand.tsx), told by the box as foot.ts bandOf; the others by their letters
+        if (name === 'band') return { top: 2, ink: r.height, foot: -2 }
+        const i = inkBox(el) ?? r
         return { top: i.top - r.top, ink: i.bottom - i.top, foot: r.bottom - i.bottom }
       })
     // the room, with the page at its top and the hero whole: from the medallion's foot to the app's bar

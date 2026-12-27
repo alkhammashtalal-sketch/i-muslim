@@ -9,7 +9,7 @@
 import { correction, generate } from 'lean-qr'
 
 /** The dark modules of a link's code, row by row (no quiet zone); correction M at least. 29×29 (version 3) for the
- *  40 characters of the App Store link. */
+ *  40 characters of the App Store link, 33×33 (version 4) for the site's /get and any other of up to 62. */
 export function qrModules(url: string): boolean[][] {
   const code = generate(url, { minCorrectionLevel: correction.M })
   return Array.from({ length: code.size }, (_, y) => Array.from({ length: code.size }, (_, x) => code.get(x, y)))

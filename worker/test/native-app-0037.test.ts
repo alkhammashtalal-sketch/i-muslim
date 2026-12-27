@@ -63,7 +63,7 @@ describe('3. sharing from the app: the text with its reference, the app’s line
     // The native branch of shareLink builds its content from appShareData alone: no `url`, nothing of `web`'s link.
     const src = read('web/src/native/share.ts')
     const native = src.slice(src.indexOf('export async function shareLink'), src.indexOf("if (typeof navigator === 'undefined'"))
-    expect(native).toContain('const d = appShareData(web.title, app)')
+    expect(native).toContain('const d = appShareData(web.title, app, shareLinkOf(isAndroid(), servedShare()))')
     expect(native).toContain('Share.share({ ...d, dialogTitle: d.title })')
     expect(native).not.toMatch(/\burl\b|web\.text|\.\.\.web/)
     // The web branch is as before: the caller's text and link.

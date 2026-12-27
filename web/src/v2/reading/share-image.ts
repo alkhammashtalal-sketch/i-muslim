@@ -520,13 +520,13 @@ export async function drawSalafImage(input: SalafImageInput): Promise<HTMLCanvas
 // The line where «مسلم» stood, centred, in a muted gold, in the interface's language and direction (store-mark.ts); the
 // code in the lower left corner inside the frame, clear of the text and the shamsa. By day the code is gold on the
 // paper; by night gold paper with the night's ink, so it is always dark on light, as every phone's camera reads it.
-// A version-3 code (29 modules) at correction M for the 40 characters of the App Store link; 5 px a module on the
+// A version-4 code (33 modules) at correction M for the site's /get (store-mark.ts qrTarget); 5 px a module on the
 // story, 4 on the square; its quiet zone the paper itself (at least 4 modules on every side).
 
 const QR_GOLD = { day: { line: 'rgba(148,113,44,0.85)', dark: '#94712c', light: null }, night: { line: 'rgba(217,184,102,0.85)', dark: '#0f1f45', light: '#cfb06a' } } as const
 
 /** The QR code's square on the image: its corner, its size and its module. */
-export function storeQrBox(H: number, story: boolean, modules = 29) {
+export function storeQrBox(H: number, story: boolean, modules = 33) {
   const m = story ? 5 : 4
   const size = modules * m
   return { x: 92, y: H - 92 - size, size, m }

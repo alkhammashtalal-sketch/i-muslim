@@ -115,7 +115,8 @@ const BOXES = 'a, button, summary, img, audio, svg:not(.tl-stars), .nc-div, .nc-
 /** The night page's stars (the board's npage night): the widget's stars over the parent, clear of what is on it (and
  *  of `whole`, kept clear entire, e.g. a header with stars of its own); placed again when the parent changes size.
  *  A page's text scrolls, so its stars stand over the first text and in the two edges alone, 10 px from every letter
- *  (sky-stars.ts pageStars; the council of 24 Dec 2026, item 1). A card of «يومك» gives its `scale` and keeps the
+ *  (sky-stars.ts pageStars; the council of 24 Dec 2026, item 1); and none in the column of the title of the page's fixed head
+ *  (`.ph-title`), under which the page passes: a star came up beside its letters. A card of «يومك» gives its `scale` and keeps the
  *  widget's own stars. */
 export function PageStars({ seed = PAGE_STAR_SEED, scale, whole }: { seed?: number; scale?: (w: number) => number; whole?: string }) {
   const svg = useRef<SVGSVGElement>(null)
@@ -153,7 +154,10 @@ export function PageStars({ seed = PAGE_STAR_SEED, scale, whole }: { seed?: numb
           for (const r of line.getClientRects()) if (r.width > 0 && r.height > 0) letters.push({ x: (r.left - r0.left) / w, y: (r.top - r0.top) / h, w: r.width / w, h: r.height / h })
         }
       }
-      const placed = card ? placeStars(w, h, card(w), clear, seed) : pageStars(w, h, 1, clear, letters, h * Math.min(1, ...letters.map((c) => c.y)), seed)
+      const top = h * Math.min(1, ...letters.map((c) => c.y))
+      const title = card ? undefined : box.parentElement?.querySelector('.ph-title')?.getBoundingClientRect()
+      if (title?.width) letters.push({ x: (title.left - r0.left) / w, y: 0, w: title.width / w, h: 1 })
+      const placed = card ? placeStars(w, h, card(w), clear, seed) : pageStars(w, h, 1, clear, letters, top, seed)
       setStars({ w, h, d: placed.map(starPath).join(''), hearts: placed })
     }
     place()
