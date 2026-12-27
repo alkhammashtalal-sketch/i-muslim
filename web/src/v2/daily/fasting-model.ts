@@ -36,7 +36,8 @@ export type FastDay = {
   /** Why, the first naming the day: the recommended reasons by how particular they are, then «friday». */
   reasons: FastReason[]
   /** «بحسب التقويم، والعبرة بإعلان الرؤية»: the first and last day of Ramadan, the Eids, the days before Ramadan, and an Arafah
-   *  nobody has vouched for, or the thirtieth of Sha'ban while it may be Ramadan's first (no mark, its name the one reason). */
+   *  nobody has vouched for, or the thirtieth of Sha'ban while it may be Ramadan's first (no mark, its name the one reason); and a day
+   *  recommended by the person's own «±» alone (eid-rule.ts `byOwn`). */
   sighting: boolean
   ramadan?: 'first' | 'last'
   /** 1 the day before 1 Ramadan, 2 the day before that. */
@@ -51,7 +52,7 @@ const isRamadan1 = (h: HDay | null) => !!h && h.month === 9 && h.day === 1
 
 /** What `fastDay` is given of a day: its word by the rule, or (a table's day, in a test) its Hijri date alone. */
 type Of = DayWord | HDay
-const wordOf = (x: Of | null): DayWord | null => (!x ? null : 'h' in x ? x : { h: x, eid: x.month === 10 && x.day === 1 ? 'eid_fitr' : x.month === 12 && x.day === 10 ? 'eid_adha' : null, hidden: false, announced: false, noFast: false, unsure: false, maybeRamadan: false })
+const wordOf = (x: Of | null): DayWord | null => (!x ? null : 'h' in x ? x : { h: x, eid: x.month === 10 && x.day === 1 ? 'eid_fitr' : x.month === 12 && x.day === 10 ? 'eid_adha' : null, hidden: false, announced: false, noFast: false, unsure: false, maybeRamadan: false, byOwn: false })
 
 /** A day without the Friday rule: `of(k)` the day k days from it (null without Umm al-Qura). */
 function base(of: (k: number) => Of | null, weekday: number): FastDay | null {
@@ -81,7 +82,7 @@ function base(of: (k: number) => Of | null, weekday: number): FastDay | null {
     return { kind: 'not', reasons: not, sighting, ...(before ? { beforeRamadan: before as 1 | 2 } : {}) }
   }
   const rec = REC_ORDER.filter((r) => FASTING.has(r) && keys.has(r))
-  return rec.length ? { kind: 'recommended', reasons: rec, sighting: false } : NONE
+  return rec.length ? { kind: 'recommended', reasons: rec, sighting: w.byOwn } : NONE
 }
 
 /** A recommended day by a season, not by the weekly Monday and Thursday alone. */
