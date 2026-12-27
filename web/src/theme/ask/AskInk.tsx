@@ -36,7 +36,7 @@ const leads = (x: AskTurn) => x.status !== 'done' || (x.res?.type === 'error' &&
 export default function AskInk({ p }: { p: AskPage }) {
   const { t, lang } = useI18n()
   const stage = useRef<HTMLElement>(null)
-  const { turns, online } = p
+  const { turns } = p
   const last: AskTurn | undefined = turns[turns.length - 1]
   // asked from the home it stands at the home's address: a page of the style all the same (ink-runtime.ts)
   useLayoutEffect(() => {
@@ -65,6 +65,7 @@ export default function AskInk({ p }: { p: AskPage }) {
       testId="ask-ink"
       className={`aq${last && leads(last) ? ' is-led' : ''}`}
       frames={ASK_FRAMES}
+      online={p.online}
       stageRef={stage}
       lead={
         <div className="aq-lead">
@@ -93,15 +94,6 @@ export default function AskInk({ p }: { p: AskPage }) {
       }
       foot={p.composer}
     >
-      {!online && (
-        <p className="aq-off" role="status" data-testid="aq-off">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
-            <path d="M7 18h10a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.3 9.2 4.4 4.4 0 0 0 7 18z" />
-            <path d="M4 4l16 16" />
-          </svg>
-          <span>{t.offline}</span>
-        </p>
-      )}
       {!last && <Start p={p} />}
       {last && (
         <div className="turns aq-turns" role="log" aria-live="polite" aria-relevant="additions">
