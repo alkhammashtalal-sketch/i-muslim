@@ -3736,7 +3736,7 @@
   "cardNotifications": "Bu tətbiqin bildirişləri bağlıdır, ona görə azan sizə çatmaz.",
   "cardLocation": "Məkana icazə verilməyib. Şəhərinizi seçin və ya Ayarlardan açın.",
   "cardAlarms": "Zəngli saatlara icazə verilməyib, ona görə azan səssiz rejimə tabedir.",
-  "cardExact": "«Zəngli saatlar və xatırlatmalar»a icazə verilməyib, ona görə azan bir neçə dəqiqə gecikə bilər.",
+  "cardExact": "«Zəngli saatlar və xatırlatmalar»a icazə verilməyib, ona görə azan bir saata qədər gecikə bilər.",
   "cardDnd": "Siz icazə verməyənə qədər Narahat etməyin rejimində azan eşidilmir.",
   "cardAllow": "İndi icazə ver"
  },
