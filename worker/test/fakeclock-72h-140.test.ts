@@ -2470,6 +2470,7 @@ async function perScenario(w: World, r: Result): Promise<Check[]> {
       out.push({ name: 'from the first open after hour 10: nothing pending, AdhanService empty, the choice kept', pass: afterOpen ? afterOpen.ln === 0 && afterOpen.adhan === 0 && afterOpen.bells === 5 : null, detail: `${JSON.stringify(afterOpen)}; first open ${firstOpen ?? '?'}` })
       const restored = w.marks.afterBackOpen
       out.push({ name: 'from the first open after hour 40: the same set as before hour 10 (equal ids, nothing past)', pass: restored ? restored.sameIdsKind : null, detail: JSON.stringify(restored) })
+      out.push({ name: 'and «open the app» moved on with it, before the last of the prayers planned now', pass: restored ? restored.renewMoved : null, detail: JSON.stringify(restored?.renew) })
       break
     }
     case '12': {
@@ -2562,6 +2563,7 @@ async function perScenario(w: World, r: Result): Promise<Check[]> {
 }
 
 // Marks taken around the opens of 11 (the set after the first open past hours 10 and 40)
+const RENEW = 2_000_000_285 // android/far-prayers.ts RENEW_ID (this file reads the app's code from its own build)
 const origOpen = World.prototype.open
 World.prototype.open = async function (this: World, why?: string) {
   await origOpen.call(this, why)
@@ -2573,12 +2575,16 @@ World.prototype.open = async function (this: World, why?: string) {
       const now = this.now()
       const has = (m: Map<number, { at: number }>, id: number, t: number) => m.get(id)?.at === t
       // what was set before hour 10 and is still ahead now: the same id at the same time again (the window moved on)
-      const lnAhead = (b.ln as [number, number][]).filter(([, t]) => t > now)
+      // («افتح التطبيق لتحديث المواقيت» is not of them: each open moves it on to the end of the days it has just planned, far-prayers.ts;
+      //  asked of it is that, and that it is there once)
+      const lnAhead = (b.ln as [number, number][]).filter(([id, t]) => t > now && id !== RENEW)
+      const renew = [(b.ln as [number, number][]).find(([id]) => id === RENEW)?.[1] ?? 0, this.and.ln.get(RENEW)?.at ?? 0]
+      const renewMoved = renew[0] > 0 && renew[1] > renew[0] && [...this.and.adhanArmed.values()].every((n) => n.at < renew[1] + 86_400_000)
       const adAhead = (b.adhan as [number, number][]).filter(([, t]) => t > now)
       const lnMissing = lnAhead.filter(([id, t]) => !has(this.and!.ln, id, t))
       const adMissing = adAhead.filter(([id, t]) => !has(this.and!.adhanArmed, id, t))
       const past = [...this.and.ln.values()].filter((n) => n.at <= now).length + [...this.and.adhanArmed.values()].filter((n) => n.at <= now).length
-      this.marks.afterBackOpen = { at: stamp(now), ln: this.and.ln.size, adhan: this.and.adhanArmed.size, aheadBefore: { ln: lnAhead.length, adhan: adAhead.length }, missing: { ln: lnMissing.length, adhan: adMissing.length }, past, sameIdsKind: lnMissing.length === 0 && adMissing.length === 0 && past === 0 && this.and.adhanArmed.size > 0 }
+      this.marks.afterBackOpen = { at: stamp(now), ln: this.and.ln.size, adhan: this.and.adhanArmed.size, aheadBefore: { ln: lnAhead.length, adhan: adAhead.length }, missing: { ln: lnMissing.length, adhan: adMissing.length }, renew: renew.map(stamp), renewMoved, past, sameIdsKind: lnMissing.length === 0 && adMissing.length === 0 && past === 0 && this.and.adhanArmed.size > 0 }
     }
   }
 }
