@@ -380,7 +380,7 @@ describe('webview74-polyfills.js: the gap of a flex box (Chrome 84)', () => {
 // (Android 10, WebView 74) the text drawn with them matched Android 14's WebView 113 to 5 of 255 in every pixel.
 describe('webview74-polyfills.js: the isolating marks (Chrome 77)', () => {
   /** A page's text nodes, as far as the fill-in sees them. */
-  function page(revert: boolean) {
+  function page(revert: boolean, dir = 'ltr') {
     class Node {
       kept = ''
       get nodeValue() {
@@ -417,7 +417,7 @@ describe('webview74-polyfills.js: the isolating marks (Chrome 77)', () => {
         said.push(`${t}@${x}`)
       }
     }
-    vm.runInNewContext(POLYFILLS, { Intl, Node, CharacterData, Document, CanvasRenderingContext2D: C, CSS: { supports: (p: string) => p !== 'color' || revert } })
+    vm.runInNewContext(POLYFILLS, { Intl, Node, CharacterData, Document, CanvasRenderingContext2D: C, document: { documentElement: { dir, appendChild: () => 0, removeChild: () => 0 }, createElement: () => ({ style: {}, appendChild: () => 0, scrollHeight: 1, offsetHeight: 1 }) }, CSS: { supports: (p: string) => p !== 'color' || revert } })
     const d = new Document()
     const all = (t: string) => {
       const a = d.createTextNode(t)
@@ -434,7 +434,17 @@ describe('webview74-polyfills.js: the isolating marks (Chrome 77)', () => {
   }
   const [L, R, END] = ['\u202a', '\u202b', '\u202c']
   it('the qibla’s number and the rest are given the embedding of the same direction, closed as they were', () => {
-    const text = page(false)
+    // the outermost stands between two marks of the page's own direction: an embedding is not neutral to its neighbours
+    const text = (t: string) => {
+      const [a, b] = [page(false)(t), page(false, 'rtl')(t)]
+      expect(b).toBe(a.replace(/\u200e/g, '\u200f'))
+      const bare = a.replace(new RegExp(`\u200e([${L}${R}])`, 'g'), '$1').replace(new RegExp(`${END}\u200e`, 'g'), END)
+      expect(bare).not.toMatch(/[\u200e\u200f\u2066-\u2069]/)
+      return bare
+    }
+    expect(page(false, 'rtl')('القبلة \u2067٢٤٤°\u2069')).toBe(`القبلة \u200f${R}٢٤٤°${END}\u200f`)
+    expect(page(false)('\u2068آل عمران\u2069 1–200')).toBe(`\u200e${R}آل عمران${END}\u200e 1–200`)
+    expect(page(false)('\u2067a \u2066b\u2069 c\u2069')).toBe(`\u200e${R}a ${L}b${END} c${END}\u200e`)
     expect(text('القبلة \u2067٢٤٤°\u2069')).toBe(`القبلة ${R}٢٤٤°${END}`)
     expect(text('Qibla \u2066244°\u2069')).toBe(`Qibla ${L}244°${END}`)
     // a name takes the direction of its first letter, whatever stands before it
