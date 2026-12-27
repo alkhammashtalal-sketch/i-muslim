@@ -47,6 +47,7 @@ import jumuaReady from './jumua-ready.json'
 import hero from './art/ms_hero.jpg'
 import heroNight from './art/ms_hero_night.jpg'
 import { MP_FRAMES, MP_WHOLE } from './frames'
+import { heldSwitch } from '../mawaqif/held-switch'
 import { countsApart, countSepOf, dotZero } from '../../../i18n/digits'
 import { adab } from '../../hadith/adab'
 import '../mawaqif/mawaqif-premium.css'
@@ -200,7 +201,7 @@ function TripCard({ trip, tz, now }: { trip: Trip; tz: string; now: number }) {
         </span>
         <span className="mp-trip-in">{fill(s.inDuration, { d: duration(trip.adhan - now, lang, s) })}</span>
       </div>
-      <ol className="mp-line" data-testid="mp-line">
+      <ol className="mp-way" data-testid="mp-line">
         <li className="mp-stop is-leave">
           <span className="mp-stop-l">{P.stopLeave}</span>
           <span className="mp-stop-t" data-testid="mp-leave-at">
@@ -722,7 +723,7 @@ export default function MosquesPremium() {
   ) : null
 
   const page = (
-    <PremiumPage title={s.mosquesTitle} testId="mp-page" className="mp" whole={MP_WHOLE} frames={MP_FRAMES}>
+    <PremiumPage title={s.mosquesTitle} testId="mp-page" className="msq" whole={MP_WHOLE} frames={MP_FRAMES}>
       <div className="mp-placerow">
         <button type="button" className="mp-place" onClick={() => setSheet(true)} aria-label={fill(s.changePlace, { place: s.around })} data-testid="mp-place">
           <IcPin />
@@ -748,7 +749,7 @@ export default function MosquesPremium() {
         </section>
       ) : (
         <>
-          <div className="mq-segwrap mp-segwrap">
+          <div ref={heldSwitch} className="mq-segwrap mp-segwrap">
             <div role="group" aria-label={s.mosquesTitle} className={`mq-seg${tab === 'around' ? ' is-second' : ''}`} data-testid="mp-switch">
               <span className="mq-seg-pill" aria-hidden="true" />
               <button type="button" aria-pressed={tab === 'list'} onClick={() => (feel('tap'), setTab('list'))} data-testid="mp-tab-list">

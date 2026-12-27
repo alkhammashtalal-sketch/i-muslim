@@ -52,7 +52,7 @@ const fromBooks = (f: NamesBooksFile | null, n: number): Section[] =>
 function BookHead({ b }: { b: Section['book'] }) {
   const by = [...b.author, ...b.translator.filter((t) => !b.author.includes(t))].join(' · ')
   return (
-    <p className="nm-book">
+    <p className="nms-book">
       <BookLink id={LIB_ID[b.item]}>
         <span className="nm-book-t">{b.title}</span>
       </BookLink>
@@ -93,14 +93,14 @@ function Arabic({ list }: { list: Section[] }) {
     <>
       {[...byBook.values()].map((secs) => (
         <section key={secs[0].book.item} className="nm-sec nm-ar" lang="ar" dir="rtl" data-testid="name-more-ar" data-item={secs[0].book.item}>
-          <p className="nm-book">
+          <p className="nms-book">
             <BookLink id={LIB_ID[secs[0].book.item]}>
               <span className="nm-book-t">{secs[0].book.title}</span>
             </BookLink>
             <span className="nm-book-by">{secs[0].book.author.join(' · ')}</span>
           </p>
           {secs.map((s) => (
-            <blockquote key={s.id} className="nm-q">
+            <blockquote key={s.id} className="nms-q">
               <p>{s.paras[0]?.t}</p>
               <a className="nm-src" href={s.url ?? s.book.url} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer">
                 {s.heading} ↗
@@ -129,11 +129,11 @@ export default function NameMoreSheet({ n, name, open, onClose }: { n: number; n
   const mine = content === 'ar' ? [] : [...fromBooks(files?.books ?? null, n), ...sectionsOf(files?.mine ?? null, n)]
   return (
     <V2Sheet open={open} onClose={onClose} title={s.moreTitle} label={`${s.moreTitle}: ${name}`}>
-      <div className="nm-body" data-testid="name-more-sheet">
-        <p className="nm-name" lang="ar" dir="rtl">
+      <div className="nms-body" data-testid="name-more-sheet">
+        <p className="nms-name" lang="ar" dir="rtl">
           {name}
         </p>
-        {files && content !== 'ar' && (mine.length ? <Group list={mine} lang={content} /> : <p className="nm-note">{s.noBook}</p>)}
+        {files && content !== 'ar' && (mine.length ? <Group list={mine} lang={content} /> : <p className="nms-note">{s.noBook}</p>)}
         {files && ar.length > 0 && (
           <>
             {content !== 'ar' && <p className="nm-k">{s.arabicFrom}</p>}

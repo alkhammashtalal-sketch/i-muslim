@@ -92,15 +92,33 @@
   mask-image: linear-gradient(180deg, #000 calc(100% - 8px), transparent);
 }
 @media (prefers-reduced-motion: reduce) {
-  /* the header stays big there (176, header-geometry.ts BIG), and covered it */
+  /* the header stays big there (--ph-big, PaintedHeader.tsx; 176, BIG, on a phone), and covered it */
   .mq-segwrap {
-    top: calc(env(safe-area-inset-top) + 176px);
+    top: var(--ph-big, calc(env(safe-area-inset-top) + 176px));
   }
 }
 .pe[data-light='night'] .mq-segwrap {
   background: none;
 }
-/* held under the header (AdhkarPremium.tsx data-stuck): the night's band, so what scrolls under it does not show */
+/* held under the header (held-switch.ts data-stuck): its band stands 16 px up under the header's foot, whose last 14 melt
+ * (painted-header.css): a row cut in two was seen through them. The switch does not move, for the margin gives what the band takes */
+.mq-segwrap[data-stuck] {
+  top: calc(env(safe-area-inset-top) + 102px);
+  margin-top: -6px;
+  padding-top: 22px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .mq-segwrap[data-stuck] {
+    top: calc(var(--ph-big, calc(env(safe-area-inset-top) + 176px)) - 16px);
+  }
+  /* the big painting melts by night over its last 22% (painted-header.css .ph-big): the band begins where it does */
+  .pe[data-light='night'] .mq-segwrap[data-stuck] {
+    top: calc(var(--ph-big, calc(env(safe-area-inset-top) + 176px)) * 0.78);
+    margin-top: calc(10px - var(--ph-big, calc(env(safe-area-inset-top) + 176px)) * 0.22);
+    padding-top: calc(6px + var(--ph-big, calc(env(safe-area-inset-top) + 176px)) * 0.22);
+  }
+}
+/* and the night's band, so what scrolls under it does not show */
 .pe[data-light='night'] .mq-segwrap[data-stuck] {
   background: rgba(13, 28, 64, 0.97);
 }

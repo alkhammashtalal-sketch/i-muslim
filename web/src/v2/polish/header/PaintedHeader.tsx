@@ -68,6 +68,9 @@ export function PaintedHeader({ title, titleLang, pill, icon, lead, onBack, back
       hd = Math.max(0, hb - (safe + SMALL))
       el.style.setProperty('--ph-safe', `${safe}px`)
       el.style.setProperty('--ph-hb', `${hb}px`)
+      // the page's too: with «تقليل الحركة» it stays that high, and what is held or brought under it stands by it (taller than BIG on a
+      // tablet)
+      el.closest<HTMLElement>('.pe')?.style.setProperty('--ph-big', `${hb}px`)
       el.style.setProperty('--ph-hd', `${hd}px`)
       el.style.setProperty('--ph-ty', `${titleCentre(w, hb)}px`)
       el.dataset.hb = String(hb)

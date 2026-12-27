@@ -88,13 +88,25 @@ describe('what is brought to a page’s top stands clear of what covers it', () 
   it('a premium page: 8 under the small header, under the big one with «تقليل الحركة», where it does not shrink', () => {
     const at = (h: number) => [`calc(env(safe-area-inset-top) + ${h}px)`]
     expect(values(empty, '.pe', 'scroll-padding-top')).toEqual(at(SMALL + 8))
-    expect(values(empty, '.pe', 'scroll-padding-top', CALM)).toEqual(at(BIG + 8))
+    // (with «تقليل الحركة» by the header's own height, which it writes on the page: BIG on a phone, more on a tablet)
+    const big = `var(--ph-big, calc(env(safe-area-inset-top) + ${BIG}px))`
+    expect(read('v2/polish/header/PaintedHeader.tsx')).toContain("el.closest<HTMLElement>('.pe')?.style.setProperty('--ph-big', `${hb}px`)")
+    expect(values(empty, '.pe', 'scroll-padding-top', CALM)).toEqual([`calc(${big} + 8px)`])
     // the page's alone: a second one on what is brought there would add to it (a new question; «عند الإفطار» by the alert)
     expect(values(sheet('v2/polish/ask/ask-premium.css'), '.ak-turn', 'scroll-margin-top')).toEqual([])
     expect(values(sheet('v2/polish/times/times-premium.css'), '.pe .rp-iftar', 'scroll-margin-top')).toEqual(['0'])
     const mq = sheet('v2/polish/mawaqif/mawaqif-premium.css')
     expect(values(mq, '.mq-segwrap', 'top')).toEqual(at(SMALL))
-    expect(values(mq, '.mq-segwrap', 'top', CALM)).toEqual(at(BIG))
+    expect(values(mq, '.mq-segwrap', 'top', CALM)).toEqual([big])
+    // held, its band goes 16 up under the head's foot, and the switch stays where it is: what the band takes the margin gives
+    expect(values(mq, '.mq-segwrap[data-stuck]', 'top')).toEqual(at(SMALL - 16))
+    expect(values(mq, '.mq-segwrap[data-stuck]', 'top', CALM)).toEqual([`calc(${big} - 16px)`])
+    expect([values(mq, '.mq-segwrap', 'margin'), values(mq, '.mq-segwrap[data-stuck]', 'margin-top')]).toEqual([['10px -20px 0'], [`${10 - 16}px`]])
+    expect([values(mq, '.mq-segwrap', 'padding'), values(mq, '.mq-segwrap[data-stuck]', 'padding-top')]).toEqual([['6px 20px 8px'], [`${6 + 16}px`]])
+    // by night the big painting melts over its last 22%, and the band begins there
+    const NIGHT = ".pe[data-light='night'] .mq-segwrap[data-stuck]"
+    expect(sheet('v2/polish/header/painted-header.css')).toContain('mask-image: linear-gradient(180deg, #000 78%, transparent 100%)')
+    expect(['top', 'margin-top', 'padding-top'].map((p) => values(mq, NIGHT, p, CALM))).toEqual([[`calc(${big} * 0.78)`], [`calc(10px - ${big} * 0.22)`], [`calc(6px + ${big} * 0.22)`]])
     // the big header is that high on the phones (each width with its own status area)
     for (const [w, safe] of [[320, 20], [360, 24], [375, 20], [375, 47], [390, 47], [393, 59], [402, 62], [412, 24], [430, 59], [440, 62]]) expect(bigHeight(w, safe), `${w} ${safe}`).toBe(safe + BIG)
     expect(read('v2/polish/header/PaintedHeader.tsx')).toMatch(/hd <= 0 \|\| reduced\(\) \? 0 :/)
@@ -212,6 +224,18 @@ describe('Chrome 74 (the web view Android 10 came with)', () => {
     ]) {
       const read74 = values(css74(sheet(file)), sel, prop).filter((v) => !NEW.test(v))
       expect(read74.at(-1), `${file} ${sel}`).toBe(want)
+    }
+  })
+
+  // the review of the last leftovers, 25 December 2026: the minifier keeps the last of two values in one rule, so the plain one was lost
+  it('two tiles side by side where min() is not known: «اسأل»’s suggestions, the new Muslim’s pictures', () => {
+    for (const [file, sel] of [
+      ['v2/polish/ask/ask-premium.css', '.ak-sgs'],
+      ['starter/new-muslim/premium/nm-premium.css', '.nmp-tiles'],
+    ]) {
+      const css = sheet(file)
+      expect(values(css, sel, 'grid-template-columns'), file).toEqual(['1fr 1fr'])
+      expect(values(css, sel, 'grid-template-columns', '@supports (width: min(1px, 2px))'), file).toEqual(['repeat(auto-fit, minmax(min(100%, max(8.4rem, calc(50% - 4px))), 1fr))'])
     }
   })
 

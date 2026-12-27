@@ -172,6 +172,8 @@ export const cardAction = (st: PermState | undefined): 'ask' | 'settings' => (st
 /** The card's order: what the adhan needs first. */
 const CARD_ORDER: readonly Perm[] = ['notifications', 'location', 'exactAlarm', 'alarms', 'dnd']
 const DAY_MS = 86_400_000
+/** Less than a day from `at`. A date more than a day ahead was written while the phone's clock was wrong: it holds nothing back. */
+const today = (at: string, now: Date) => Math.abs(now.getTime() - Date.parse(at)) < DAY_MS
 
 export type CardInput = {
   ledger: JourneyLedger
@@ -186,19 +188,21 @@ export type CardInput = {
 
 /**
  * The one gentle card to show now, or null: a needed permission the phone has refused, whose card was not closed
- * with «ليس الآن»; never on the journey's own day, and no new card on the day another was shown.
+ * with «ليس الآن»; never on the journey's own day, no new card on the day another was shown, and none in the day after the
+ * person answered the system's prompt from one (refused there, the same card came back in minutes, now for the settings).
  */
 export function nextCard(i: CardInput): Perm | null {
-  const done = i.ledger.done ? Date.parse(i.ledger.done.at) : NaN
-  if (!Number.isFinite(done) || i.now.getTime() - done < DAY_MS) return null
-  const shown = i.ledger.shown
+  const { done, shown } = i.ledger
+  if (!done || !Number.isFinite(Date.parse(done.at)) || today(done.at, i.now)) return null
   for (const p of CARD_ORDER) {
     if (!i.needed.includes(p) || i.ledger.dismissed[p]) continue
     if (p === 'location' && i.hasPlace) continue
     // refused; or no answer on this phone (its card then asks with the system's prompt)
     if (!cardWanted(i.states[p])) continue
+    const asked = i.ledger.asked[p]
+    if (asked && today(asked.at, i.now)) return null
     // the card already up today stays; another waits for tomorrow
-    if (shown && shown.perm !== p && i.now.getTime() - Date.parse(shown.at) < DAY_MS) return null
+    if (shown && shown.perm !== p && today(shown.at, i.now)) return null
     return p
   }
   return null

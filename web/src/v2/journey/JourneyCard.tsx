@@ -1,8 +1,8 @@
 // The gentle card «فعّل من الإعدادات» (the board card-off; permission-journey.ts nextCard): on the prayer times page, not
 // on the locked first screen of «يومك». From the day after the journey, at most one card a day, for a permission what
-// is on needs: refused (its button opens the system's page), or never asked because the journey was left with
-// «لاحقًا» (its button shows the system's own prompt, once). «ليس الآن» hides it for good. Nothing while DEFAULTS_LIVE
-// is off (cardNow returns nothing), and nothing on the web.
+// is on needs: refused (its button opens the system's page), or with no answer on this phone, the journey left with
+// «لاحقًا» or done on the phone before (its button shows the system's own prompt). «ليس الآن» hides it for good. Nothing
+// where DEFAULTS_LIVE is off (cardNow returns nothing), and nothing on the web.
 import { useEffect, useState } from 'react'
 import { JOURNEY_TEXT } from '../../native/journey-strings'
 import { cardNow, closeCard, openCard } from '../../native/permission-journey-device'

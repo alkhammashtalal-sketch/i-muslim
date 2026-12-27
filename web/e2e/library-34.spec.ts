@@ -128,3 +128,63 @@ test('«اقرأ المزيد» in Persian, Tagalog and Japanese: the IslamHouse
     await page.keyboard.press('Escape')
   }
 })
+
+// A sheet stays read after its page is left (worker/test/class-names-1227.test.ts): the names' list, and the new Muslim's page, look
+// after the other's visit as they did before it. Each page is moved to inside the app, for a new load would forget the sheets.
+const LOOK = ['fontSize', 'fontWeight', 'lineHeight', 'textAlign', 'color', 'backgroundColor', 'marginTop', 'paddingTop', 'paddingInlineStart', 'borderTopWidth', 'borderInlineStartWidth'] as const
+const looks = (page: Page, sels: string[]) =>
+  page.evaluate(
+    ([ss, ks]) =>
+      Object.fromEntries(
+        ss.map((s) => {
+          const e = [...document.querySelectorAll(s)].at(-1)
+          if (!e) throw new Error(`no ${s}`)
+          const c = getComputedStyle(e) as unknown as Record<string, string>
+          return [s, Object.fromEntries(ks.map((k) => [k, c[k]]))]
+        }),
+      ),
+    [sels, [...LOOK]] as const,
+  )
+const go = async (page: Page, to: string, seen: string) => {
+  await page.evaluate((u) => (history.pushState({}, '', u), dispatchEvent(new PopStateEvent('popstate'))), to)
+  await expect(page.locator(seen).first()).toBeAttached({ timeout: 90_000 })
+}
+const LIST = ['.nm-list .nm-name', '.nm-list .nm-ref', '.nm-appendix .nm-name', '.nm-appendix .nm-note']
+const STEP = '[data-testid="nm-step"]'
+
+test('the names’ list looks the same after the new Muslim’s page', async ({ page }) => {
+  await namesRoute(page)
+  await open(page, 'ar', '/today/names')
+  await expect(page.getByTestId('names-appendix')).toBeAttached({ timeout: 90_000 })
+  const list = await looks(page, LIST)
+  await go(page, '/today/newmuslim/shahada', STEP)
+  await go(page, '/today/names', '[data-testid="names-appendix"]')
+  expect(await looks(page, LIST)).toEqual(list)
+})
+
+test('«اقرأ المزيد», the names’ list and the new Muslim’s page leave one another as they were', async ({ page }) => {
+  test.skip(!fs.existsSync(MORE('ar')), 'needs data/processed/names-more (scripts/library/names-more-build.mjs)')
+  await namesRoute(page)
+  const sheet = async () => {
+    await go(page, '/today/name/1', '[data-testid="name-more-read"]')
+    await page.getByTestId('name-more-read').scrollIntoViewIfNeeded()
+    await page.getByTestId('name-more-read').click()
+    await expect(page.locator('[data-testid="name-more-ar"][data-item="10090"]')).toBeVisible()
+    const l = await looks(page, ['.nms-name', '.nms-q'])
+    await page.keyboard.press('Escape')
+    await expect(page.getByTestId('name-more-sheet')).toBeHidden()
+    return l
+  }
+  await open(page, 'ar', '/today/names')
+  await expect(page.getByTestId('names-appendix')).toBeAttached({ timeout: 90_000 })
+  const list = await looks(page, LIST)
+  const more = await sheet()
+  await go(page, '/today/names', '[data-testid="names-appendix"]')
+  expect(await looks(page, LIST)).toEqual(list)
+  await go(page, '/today/newmuslim/shahada', STEP)
+  const step = await looks(page, ['.nm-body'])
+  expect(await sheet()).toEqual(more)
+  await page.goto('/today/newmuslim/shahada?lang=ar&theme=light')
+  await expect(page.locator(STEP)).toBeAttached({ timeout: 90_000 })
+  expect(await looks(page, ['.nm-body'])).toEqual(step)
+})

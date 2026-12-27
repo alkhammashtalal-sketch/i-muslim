@@ -1,14 +1,19 @@
 /* The sheet of «اقرأ المزيد» (NameMoreSheet.tsx), in its chunk. Lines never touch (CLAUDE.md §8): Arabic at 2. */
-.nm-body {
+/* (its own names, .nms-: .nm-name, .nm-note and .nm-book are the list's, name-day.css, .nm-body and .nm-q the new Muslim's page's; once this chunk
+ * was read, the list's appendix was drawn with the sheet's sizes) */
+.nms-body {
   display: flex;
   flex-direction: column;
   gap: 14px;
   padding-bottom: 12px;
 }
-.nm-name {
+.nms-name {
   margin: 0;
   font-family: var(--font-quran, inherit);
   font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.6;
+  color: var(--primary);
   text-align: center;
 }
 .nm-sec {
@@ -24,7 +29,7 @@
 .nm-ar {
   line-height: 2;
 }
-.nm-book {
+.nms-book {
   display: flex;
   flex-wrap: wrap;
   align-items: baseline;
@@ -33,7 +38,7 @@
   color: var(--muted);
 }
 /* here the link is a box of its row, not a word in a line: its taller target (sources.css) takes no room either */
-.nm-book > a.book-link {
+.nms-book > a.book-link {
   margin-top: -8px;
   margin-bottom: -8px;
 }
@@ -48,7 +53,7 @@
   border-top: 1px solid var(--border);
   padding-top: 8px;
 }
-.nm-q {
+.nms-q {
   margin: 0;
   padding: 10px 14px;
   border-inline-start: 3px solid var(--gold-line, var(--border));
@@ -62,8 +67,11 @@
   color: var(--primary);
 }
 .nm-k,
-.nm-note {
+.nms-note {
   margin: 0;
   font-size: 0.875rem;
   color: var(--muted);
+}
+.nms-note {
+  line-height: 1.85;
 }
