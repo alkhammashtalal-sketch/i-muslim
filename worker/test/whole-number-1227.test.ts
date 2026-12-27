@@ -13,13 +13,16 @@ const HAFS = "'KFGQPC Hafs'"
 let old: boolean
 let faces: Set<string>
 let heard: Array<() => void>
+/** The faces measured in: a canvas asks for a face it is measured in, so none may stand here before it has come. */
+let measured: string[]
 const attrs = new Map<string, string>()
 const page = () => ({
   createElement: () => {
-    const c = { font: '', getContext: () => c, measureText: (t: string) => ({ width: width(c.font, t) }) }
+    const c = { font: '', getContext: () => c, measureText: (t: string) => (measured.push(c.font), { width: width(c.font, t) }) }
     return c
   },
   fonts: {
+    check: (font: string) => [...faces].some((f) => font.includes(f)),
     addEventListener: (_: string, f: () => void) => void heard.push(f),
     removeEventListener: (_: string, f: () => void) => void (heard = heard.filter((x) => x !== f)),
   },
@@ -36,6 +39,7 @@ beforeEach(async () => {
   old = true
   faces = new Set()
   heard = []
+  measured = []
   attrs.clear()
   vi.stubGlobal('document', page())
   vi.resetModules()
@@ -61,6 +65,15 @@ describe('a number of the Complex’s face', () => {
     faces.add(HAFS)
     expect(m.cutsNumbers(HAFS)).toBe(true)
   })
+  it('nor is a face asked for by the question: nothing is measured in it before it has come', () => {
+    m.markNumbers(HAFS)
+    m.cutsNumbers(HAFS)
+    m.ringEmpty("'Amiri Arabic'", '۝١٧')
+    expect(measured).toEqual([])
+    // the first face alone is waited for: the others of a list stand in for it
+    faces.add('"Cards Hafs"')
+    expect(m.cutsNumbers('"Cards Hafs", "Amiri Arabic", serif')).toBe(true)
+  })
   it('marks the page once the face comes, and listens no more; a current engine is never marked', () => {
     m.markNumbers(HAFS)
     expect([attrs.has('data-number-rtl'), heard.length]).toEqual([false, 1])
@@ -82,6 +95,12 @@ describe('a number of the Complex’s face', () => {
 })
 
 describe('every place that writes one', () => {
+  it('the welcome’s end of the ayah, where the digits stand beside the ring: laid over it, in its middle on either side', () => {
+    const tsx = read('web/src/v2/welcome/AyahCloud.tsx')
+    expect(tsx).toMatch(/S_END_RING: CSSProperties = \{ \.\.\.S_END, position: 'relative' \}/)
+    expect(tsx).toMatch(/S_END_OVER: CSSProperties = \{ position: 'absolute', top: 0, left: 0, right: 0, textAlign: 'center', lineHeight: 'normal' \}/)
+    expect(tsx).toMatch(/<span className="wl-end" style=\{S_END_RING\}>\s*\{AYAH_END\[0\]\}\s*<span style=\{S_END_OVER\}>\s*<span style=\{S_END_IN\}>\{AYAH_END\.slice\(1\)\}/)
+  })
   it('the reader’s marker in «حبر», where the digits in the ring are the font’s and never the app’s own «123»', () => {
     const css = read('web/src/theme/reader/read-ink.css')
     const rule = /(:root\[data-number-rtl\][^{]*)\{([^}]*)\}/.exec(css)!

@@ -178,9 +178,15 @@
   vertical-align: -2px;
   color: var(--muted);
 }
-/* it opens: its arrow the way the reading goes */
-[dir='rtl'] .hdi .hd-source-chev > svg {
-  transform: scaleX(-1);
+/* never on a line alone: `balance` brings a word down with it; where it is not read (Android 10, iOS before 17.5) the arrow takes no
+ * width of the line, and its room is the button's */
+@supports not (text-wrap: balance) {
+  .hdi .hd-source {
+    padding-inline: 21px;
+  }
+  .hdi .hd-source-chev {
+    margin-inline-end: -21px;
+  }
 }
 .hdi .cd-make-row {
   display: flex;

@@ -190,6 +190,13 @@
   display: grid;
   place-items: center;
 }
+/* it opens: its arrow the way the reading goes (the drawing is the way back's, which pointed at the words themselves) */
+[dir='rtl'] .hd-source-chev > svg {
+  transform: scaleX(-1);
+}
+[dir='ltr'] .hd-source-chev > svg {
+  transform: none;
+}
 
 .hd-ex {
   font-size: 1rem;
@@ -475,6 +482,8 @@
 }
 .hd-row-tr {
   display: block;
+  /* under the Arabic it translates, on its side */
+  text-align: right;
   color: var(--muted);
   font-size: 0.875rem;
 }

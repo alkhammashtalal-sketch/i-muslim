@@ -29,6 +29,9 @@ const CORPUS_SITE = 'https://corpus.quran.com'
 const QUL_SITE = 'https://qul.tarteel.ai/resources/morphology/76'
 /** Arabic set inside another language's sentence, isolated so its letters and the numbers beside it keep their order. */
 const iso = (t: string) => `\u2068${t}\u2069`
+/** The hint in a field written from right to left (its answer is Arabic): in a language written from left to right its last bracket stood
+ *  before its first word, turned round. */
+const hintIn = (t: string) => (/^[^\p{L}]*[\p{Script=Arabic}\p{Script=Hebrew}\p{Script=Thaana}\p{Script=Nko}]/u.test(t) ? t : `\u200E${t}\u200E`)
 /** «الحجر ٧ والصافات ١٣٠»: a list in the interface language's way (a plain comma where Intl.ListFormat is missing). */
 function listText(items: string[], lang: string) {
   try {
@@ -117,7 +120,7 @@ export function SearchPage() {
           lang="ar"
           value={q}
           onChange={(e) => setQ(e.target.value)}
-          placeholder={tab === 'root' && rootsHere ? r.rootHint : m.searchHint}
+          placeholder={hintIn(tab === 'root' && rootsHere ? r.rootHint : m.searchHint)}
           aria-label={tab === 'root' && rootsHere ? r.rootHint : m.searchHint}
           data-testid="quran-search"
         />

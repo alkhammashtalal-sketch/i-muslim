@@ -95,9 +95,12 @@ const S_AYAH: CSSProperties = {
 const S_MARK: CSSProperties = { position: 'relative', top: '0.8em', fontSize: '0.9em', color: '#8a6a2a' }
 /** The end of the ayah: U+06DD with «١٧», Amiri's round frame round the number, in gold, 400. */
 const S_END: CSSProperties = { color: '#9a7428', fontWeight: 400 }
-/** Its digits on an old web view that leaves them beside an empty ring (quran/whole-number.ts ringEmpty): put into it by these
- *  margins, at the size and the place Amiri gives them there (its ring is 1.279 em wide, a digit 0.585; .55 em, .04 up). */
-const S_END_IN: CSSProperties = { fontSize: '0.55em', position: 'relative', bottom: '0.077em', marginRight: '-1.748em', marginLeft: '0.578em' }
+/** Its digits on an old web view that leaves them beside an empty ring (quran/whole-number.ts ringEmpty): laid over the ring, in its
+ *  middle whichever side of it the engine would have put them and however small it lets a letter be, on the ring's own baseline (a line
+ *  of the face's own height from the top of the ring's box), at the size and the height Amiri gives them there (.55 em, .04 up). */
+const S_END_RING: CSSProperties = { ...S_END, position: 'relative' }
+const S_END_OVER: CSSProperties = { position: 'absolute', top: 0, left: 0, right: 0, textAlign: 'center', lineHeight: 'normal' }
+const S_END_IN: CSSProperties = { fontSize: '0.55em', position: 'relative', bottom: '0.077em' }
 /** The lines' baselines, read by blockInk: no size. */
 const S_BASE: CSSProperties = { display: 'inline-block', width: 0, height: 0, verticalAlign: 'baseline' }
 
@@ -364,7 +367,18 @@ export function AyahCloud({ u, fonts, label, labelLang, labelRef, labelFit, a11y
               ) : (
                 <>
                   {'\u00A0'}
-                  <span className="wl-end" style={S_END}>{apart ? <>{AYAH_END[0]}<span style={S_END_IN}>{AYAH_END.slice(1)}</span></> : AYAH_END}</span>
+                  {apart ? (
+                    <span className="wl-end" style={S_END_RING}>
+                      {AYAH_END[0]}
+                      <span style={S_END_OVER}>
+                        <span style={S_END_IN}>{AYAH_END.slice(1)}</span>
+                      </span>
+                    </span>
+                  ) : (
+                    <span className="wl-end" style={S_END}>
+                      {AYAH_END}
+                    </span>
+                  )}
                 </>
               )}
               <span className="wl-be" style={S_BASE} />

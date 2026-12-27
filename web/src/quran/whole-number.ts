@@ -9,8 +9,13 @@ const seen = new Map<string, boolean>()
 /** The ring's own width in the Complex's faces, for one digit or three (1595 of 2048 units), at 100 px. */
 const RING = 77.88
 
+/** The widths of `texts` in the first face of `family`; null until that face is there. (Measuring in a face that has not come asks for
+ *  it: the Complex's Hafs, 230 KB, would be fetched at every opening, and the welcome waits for the fonts asked for.) */
 function widths(family: string, ...texts: string[]): number[] | null {
-  const c = typeof document === 'undefined' ? null : document.createElement('canvas').getContext('2d')
+  if (typeof document === 'undefined') return null
+  const fonts = document.fonts as FontFaceSet | undefined
+  if (fonts && !fonts.check(`400 100px ${family.split(',')[0]}`, texts[0])) return null
+  const c = document.createElement('canvas').getContext('2d')
   if (!c) return null
   c.font = `400 100px ${family}`
   return texts.map((t) => c.measureText(t).width)

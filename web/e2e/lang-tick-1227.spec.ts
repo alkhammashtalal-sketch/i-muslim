@@ -1,7 +1,8 @@
 // The languages' page, a locked first screen: the chosen language's check stands at the end of its row, as in the approved pictures, and
-// not under the name (in English at 390 the wide badge «Some hadiths in Arabic» left it no place). What brought it back is the name's least
-// width, 7.5em and no more 9em (v2/lang/lang.css; the coordinator, 27 December 2026 13:25, first-screen-lock.json «language-tick-1227»), on
-// two conditions held here: the Arabic page of the lock stands as it did, and no language's name is cut or broken.
+// not under the name (in English at 390 and 375 the wide badge «Some hadiths in Arabic» left it no place). The chosen row alone is one line
+// (v2/lang/lang.css; the coordinator, 27 December 2026 13:25, first-screen-lock.json «language-tick-1227»), on two conditions held here:
+// the Arabic page of the lock stands as it did, and no language's name is cut or broken. (A narrower least width for every name, tried
+// first, moved the badges of the Arabic page at 375 by 34 points.)
 //   npx playwright test e2e/lang-tick-1227.spec.ts --project mobile
 import fs from 'node:fs'
 import path from 'node:path'
@@ -75,12 +76,12 @@ for (const lang of ['ar', 'en', 'as', 'ur'])
 
 // the lock's own two pictures: the 16 Pro Max and the SE, in Arabic
 for (const [w, h] of [[440, 956], [375, 667]])
-  test(`the Arabic page at ${w}: every row stands to the hundredth of a point where it stood with 9em`, async ({ page }) => {
+  test(`the Arabic page at ${w}: every row stands to the hundredth of a point where it stood before the chosen row's own rule`, async ({ page }) => {
     await open(page, 'ar', w, h)
     const now = await rows(page)
     await page.evaluate(() => {
       const s = new CSSStyleSheet()
-      s.replaceSync('.lp-row .lp-text { flex-basis: 9em !important; min-width: min(9em, 100%) !important; }')
+      s.replaceSync('.lp-row { flex-wrap: wrap !important; } .lp-row .lp-text { flex: 1 1 9em !important; min-width: min(9em, 100%) !important; }')
       document.adoptedStyleSheets = [...document.adoptedStyleSheets, s]
     })
     await page.waitForTimeout(400)

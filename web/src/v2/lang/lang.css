@@ -196,9 +196,8 @@
 }
 
 /* Reply 0045 ج: with the new badges («Sebagian hadis berbahasa Arab», reply 0044) the name was squeezed to a column of
- * letters at 375 px and 115%. At every width now the name keeps at least 7.5em; a badge that does not fit beside it goes
- * under it, and a long badge wraps its own words. (7.5em, not 9em: in English at 390 the wide badge left the chosen language's
- * check no place, and it stood under the name; 27 Dec 2026, e2e/lang-tick-1227.spec.ts.) */
+ * letters at 375 px and 115%. At every width now the name keeps at least 9em; a badge that does not fit beside it goes
+ * under it, and a long badge wraps its own words. */
 .lp-row {
   flex-wrap: wrap;
   row-gap: 2px;
@@ -207,8 +206,17 @@
   align-content: center;
 }
 .lp-text {
-  flex: 1 1 7.5em;
-  min-width: min(7.5em, 100%);
+  flex: 1 1 9em;
+  min-width: min(9em, 100%);
+}
+/* The chosen language's row is one line, its check at the row's end: in English the wide badge left it no place there, and it stood under
+ * the name (27 Dec 2026, e2e/lang-tick-1227.spec.ts). The name takes what is left, and the badge wraps its words before a name breaks. */
+.lp-row[aria-pressed='true'] {
+  flex-wrap: nowrap;
+}
+.lp-row[aria-pressed='true'] > .lp-text {
+  flex: 1 1 5em;
+  min-width: min-content;
 }
 .lp-row > .lp-badge,
 .lp-badges {
@@ -227,12 +235,15 @@
 /* stylelint-disable-next-line plugin/no-unsupported-browser-features -- where it is not read (WebView 74, Safari 15) the
    badge stays beside the name and the name wraps: narrower, never cut */
 @container lpcard (max-width: 17em) {
-  .lp-row {
+  .lp-row,
+  .lp-row[aria-pressed='true'] {
     flex-wrap: wrap;
     row-gap: 2px;
   }
-  .lp-row .lp-text {
+  .lp-row > .lp-text,
+  .lp-row[aria-pressed='true'] > .lp-text {
     flex: 1 1 60%;
+    min-width: min(9em, 100%);
   }
   /* Under the name, two badges line up on its side, as one badge does. */
   .lp-badges {
