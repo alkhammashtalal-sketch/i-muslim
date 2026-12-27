@@ -80,8 +80,21 @@ describe('the server’s offset and the alarm stopped (Android)', () => {
     const gr = code(`${PKG}/goals/GoalReceiver.java`)
     expect(gr).toContain('boolean alarm = "alarm".equals(in.getStringExtra("style")) && !SuhoorStore.nearSuhoor(ctx, System.currentTimeMillis());')
     expect(code(`${PKG}/suhoor/SuhoorService.java`)).toContain('SuhoorStore.noteRing(this, now);')
+  })
+  it('the page’s read keeps its time on its way to the phone’s side: a time in ms is read as the Long it is, never by getDouble or getInt, which give null for one (the review of 27 Dec, finding 3)', () => {
+    // Capacitor's own rule (PluginCall.java): the kinds of number each takes
+    const call = read('web/node_modules/@capacitor/android/capacitor/src/main/java/com/getcapacitor/PluginCall.java')
+    const kinds = (m: string) => [...call.slice(call.indexOf(`public ${m}, @Nullable`)).split('\n    }\n')[0].matchAll(/instanceof (\w+)/g)].map((x) => x[1])
+    expect(kinds('Double getDouble(String name')).toEqual(['Double', 'Float', 'Integer'])
+    expect(kinds('Integer getInt(String name')).toEqual(['Integer'])
     const pl = code(`${PKG}/suhoor/SuhoorAlarmPlugin.java`)
-    expect(pl).toContain('Double at = call.getDouble("globalAt");')
+    expect(pl).toContain('long at = call.getData().optLong("globalAt", -1);')
+    expect(pl).toContain('if (at >= 0) o.put("globalAt", at);')
+    // and no other time of the page's is lost the same way: what the app's own plugins read so are small numbers
+    const java = (d: string): string[] => fs.readdirSync(path.join(ROOT, d), { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? java(`${d}/${e.name}`) : [`${d}/${e.name}`]))
+    const names = java(PKG).flatMap((f) => [...code(f).matchAll(/call\.get(?:Double|Int|Float)\("(\w+)"/g)].map((x) => x[1]))
+    expect(names).toContain('global')
+    expect(names.filter((n) => /At$|time|date/i.test(n))).toEqual([])
   })
   it.skipIf(!javac)('the days of the server offset in force; a read six hours before the next candidate day; none when off or past', () => {
     expect(run('globals')).toEqual({ zero: '2027-02-08…2027-03-09', zeroN: 30, one: '2027-02-07…2027-03-08', oneN: 30, none: 31, refresh: true, refreshOff: -1, refreshLate: -1 })
