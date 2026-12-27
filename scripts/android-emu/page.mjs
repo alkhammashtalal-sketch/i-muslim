@@ -1105,11 +1105,15 @@ async function place() {
     await scene('for comparison, the app that holds the precise one, both allowed, the satellites alone', async () => {
       adb('uninstall', ID)
       adb('install', '-r', '-g', process.env.OLD_APK)
-      seed({}, { place: null })
-      const r = await mine('before', allow)
-      say(`   ${JSON.stringify(r.held)}: ${r.place ? `read, ${km(r.place)} km from where the phone is` : `not read; the app says «${r.says}»`}`)
-      adb('uninstall', ID)
-      adb('install', '-r', process.env.APK)
+      try {
+        seed({}, { place: null })
+        const r = await mine('before', allow)
+        say(`   ${JSON.stringify(r.held)}: ${r.place ? `read, ${km(r.place)} km from where the phone is` : `not read; the app says «${r.says}»`}`)
+      } finally {
+        // the app of this build comes back though the comparison stopped (run 52105440897 went on with the older one on Android 14)
+        adb('uninstall', ID)
+        adb('install', '-r', process.env.APK)
+      }
     })
   for (const n of [false, true])
     await scene(`a new phone, the place allowed, ${n ? 'the network’s place too' : 'the satellites alone'}`, async () => {
