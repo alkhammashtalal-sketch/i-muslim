@@ -20,7 +20,6 @@ import com.getcapacitor.Plugin;
 import com.getcapacitor.PluginCall;
 import com.getcapacitor.PluginMethod;
 import com.getcapacitor.annotation.CapacitorPlugin;
-import java.io.File;
 import java.util.regex.Pattern;
 import org.json.JSONArray;
 import org.json.JSONObject;
@@ -180,8 +179,9 @@ public class AdhanAlarmPlugin extends Plugin {
     }
 
     /** The guard of an item (AdhanGuardRules), at `when` (AdhanGuardRules.guardAt or recheckAt): inexact, allowed while
-     *  idle, so the grant withdrawn never cancels it. */
+     *  idle, so the grant withdrawn never cancels it. None on Android 10 and 11 (AdhanGuardRules.guards). */
     static void setGuard(Context ctx, AlarmManager am, Intent extras, long when) {
+        if (!AdhanGuardRules.guards(Build.VERSION.SDK_INT)) return;
         int id = extras.getIntExtra("id", 0);
         am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, when, pending(ctx, AdhanReceiver.ACTION_GUARD, AdhanGuardRules.guardCode(id), extras, PendingIntent.FLAG_UPDATE_CURRENT));
     }
@@ -223,7 +223,8 @@ public class AdhanAlarmPlugin extends Plugin {
                 boolean note = o.optBoolean("note", false);
                 String file = o.optString("file", "");
                 if (at <= now + 1000 || !AdhanGuardRules.guarded(note, can, lost, at, now)) continue;
-                if (!note && (!SOUND.matcher(file).matches() || !new File(AdhanService.soundsDir(ctx), file).exists())) continue;
+                // (a recording gone since is no reason to drop the prayer: the service then gives its notification)
+                if (!note && !SOUND.matcher(file).matches()) continue;
                 Intent extras = extrasOf(ctx, saved, o);
                 int code = BASE + (o.optInt("id") & 0xFFFF);
                 if (AdhanGuardRules.setsExact(note, can, lost))
@@ -235,10 +236,14 @@ public class AdhanAlarmPlugin extends Plugin {
                         // item and every one after it is still kept, and its guard rings it.
                         can = false;
                         lost = true;
+                    } catch (IllegalStateException e) {
+                        // the system's limit of alarms met: kept, and set at the next open or restart
                     }
-                try {
-                    setGuard(ctx, am, extras, AdhanGuardRules.guardAt(at, now));
-                } catch (RuntimeException ignored) {}
+                // the nearest ones' (the items come in time order); the next as each prayer leaves (dropDone)
+                if (kept.length() < AdhanGuardRules.AHEAD)
+                    try {
+                        setGuard(ctx, am, extras, AdhanGuardRules.guardAt(at, now));
+                    } catch (RuntimeException ignored) {}
                 rang = AdhanGuardRules.unclaim(rang, o.optInt("id"), at);
                 kept.put(o);
             }
@@ -377,7 +382,8 @@ public class AdhanAlarmPlugin extends Plugin {
         } catch (SecurityException ignored) {}
     }
 
-    /** The prayer `id` has rung: it leaves the kept list, and its other alarms (a late exact one too) are cancelled. */
+    /** The prayer `id` has rung: it leaves the kept list, and its other alarms (a late exact one too) are cancelled; the
+     *  first prayer ahead with no guard yet gets its own. */
     static synchronized void dropDone(Context ctx, int id) {
         SharedPreferences sp = ctx.getSharedPreferences(PREFS, Context.MODE_PRIVATE);
         AlarmManager am = ctx.getSystemService(AlarmManager.class);
@@ -393,6 +399,9 @@ public class AdhanAlarmPlugin extends Plugin {
                 }
             saved.put("items", left);
             sp.edit().putString("saved", saved.toString()).apply();
+            // the guards move on by one (AdhanGuardRules.AHEAD)
+            JSONObject next = left.optJSONObject(AdhanGuardRules.AHEAD - 1);
+            if (am != null && next != null) setGuard(ctx, am, extrasOf(ctx, saved, next), AdhanGuardRules.guardAt(next.optLong("at"), System.currentTimeMillis()));
         } catch (Exception ignored) {}
     }
 }

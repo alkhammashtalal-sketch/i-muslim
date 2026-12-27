@@ -120,7 +120,12 @@ describe('(1) the entry notification', () => {
 
   it('Android: every notification exactly as before (no category, no new title, no new field)', () => {
     const f = notificationFixture(toNotification)
-    const android = Object.fromEntries(Object.entries(f).filter(([k]) => k.startsWith('android')))
+    // Since the review of 27 Dec 2026 (finding 4; reminders-0072.test.ts) a text past one line is given again as the text the
+    // notification opens to: the same words, and taken out here so the rest is compared as before.
+    const android = Object.fromEntries(Object.entries(f).filter(([k]) => k.startsWith('android')).map(([k, v]) => [k, (v as { body: string; largeBody?: string }[]).map(({ largeBody, ...n }) => {
+      if (largeBody !== undefined) expect(largeBody).toBe(n.body)
+      return n
+    })]))
     expect(sha(android).slice(0, 8)).toBe(BASE.android)
     for (const list of Object.values(android)) for (const n of list as Record<string, unknown>[]) expect(n).not.toHaveProperty('actionTypeId')
   })

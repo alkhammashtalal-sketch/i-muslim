@@ -71,7 +71,7 @@ export async function moonSettle(p: Droid) {
 export async function moonKeep(p: Droid, o: O) {
   p.moonSaved = o.items?.length ? JSON.parse(JSON.stringify(o)) : null
   const at = typeof o.globalAt === 'number' ? Math.trunc(o.globalAt) : -1
-  if (p.moonSaved && typeof o.global === 'number' && (await p.java.send(`F ${at} ${p.suhoorGlobalAt}`)) === 'true') {
+  if (p.moonSaved && typeof o.global === 'number' && (await p.java.send(`F ${at} ${p.suhoorGlobalAt} ${p.now()}`)) === 'true') {
     p.suhoorGlobal = o.global
     if (at >= 0) p.suhoorGlobalAt = at
   }

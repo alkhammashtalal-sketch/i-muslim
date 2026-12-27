@@ -1,5 +1,6 @@
 package com.alkhammashtalal.imuslim.suhoor;
 
+import android.content.Intent;
 import com.getcapacitor.JSArray;
 import com.getcapacitor.JSObject;
 import com.getcapacitor.Plugin;
@@ -25,8 +26,10 @@ public class SuhoorAlarmPlugin extends Plugin {
             Integer g = call.getInt("global");
             if (g != null) o.put("global", g);
             // when the page read it from the server (occasions-148): the fresher of it and this side's own read is kept
-            Double at = call.getDouble("globalAt");
-            if (at != null && !at.isNaN() && !at.isInfinite()) o.put("globalAt", at.longValue());
+            // (a time in ms is a Long to Android's JSON, and PluginCall.getDouble gives null for one: read as it is, or the
+            // page's read had no time, and after the first read of this side's own none of the page's was ever taken again)
+            long at = call.getData().optLong("globalAt", -1);
+            if (at >= 0) o.put("globalAt", at);
             // the server's «ramadan» switch the page read with the offset (occasions-148 review); absent: on
             Boolean ramadanOn = call.getBoolean("ramadanOn");
             if (ramadanOn != null) o.put("ramadanOn", ramadanOn.booleanValue());
@@ -82,6 +85,8 @@ public class SuhoorAlarmPlugin extends Plugin {
             call.resolve(r);
             return;
         }
+        // turned off while it rings: it stops too, not only the days ahead
+        if (!s.optBoolean("on")) getContext().stopService(new Intent(getContext(), SuhoorService.class));
         SuhoorStore.channel(getContext());
         JSObject r = new JSObject();
         r.put("scheduled", SuhoorStore.arm(getContext(), s));

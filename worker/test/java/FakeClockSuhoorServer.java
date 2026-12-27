@@ -13,12 +13,12 @@ import java.util.List;
 // (worker/test/fakeclock-72h-140.test.ts): one long-lived process, one request a line in, one JSON line out. The
 // AlarmManager side (SuhoorStore.arm, rearm, snooze; SuhoorReceiver) is modelled in the test around these answers.
 //   W <on 0|1> <now> <max> <global|N> <slot>…   → the wanted days      (slot: day,at,fajr,g1;g2 or day,at,fajr,-)
-//   R <on 0|1> <now> <slot>…                    → refreshAt
+//   R <on 0|1> <now> <exact 0|1> <slot>…        → refreshAt
 //   S <now> <fajr>                              → snoozeAt (the exact alarms allowed)
 //   U <start> <fajr>                            → ringUntil
 //   C <day> <snooze 0|1>                        → code
 //   N <t> <lastRing> <on 0|1> <global|N> <slot>… → nearSuhoor (a goal alarm at t within 2 min of a suhoor alarm)
-//   F <at> <had>                                 → fresher (a server offset read at `at` replaces one read at `had`)
+//   F <at> <had> <now>                           → fresher (a server offset read at `at` replaces one read at `had`)
 //   X <on 0|1> <now> <max> <global|N> <ramadanOn 0|1> <slot>… → wanted, the Ramadan days dropped while «ramadan» is off
 //                                                  (slot: as W's, with ",r" after for a Ramadan day; occasions-148 review)
 //   M <id> <at> <g1;g2> <needs|0> <pending 0|1> <global|N> <readAt> <now> → moonStep (a fasting notification by the offset)
@@ -94,7 +94,7 @@ public class FakeClockSuhoorServer {
                     break;
                 }
                 case "R":
-                    out.println(SuhoorRules.refreshAt(p[1].equals("1"), slots(p, 3), Long.parseLong(p[2])));
+                    out.println(SuhoorRules.refreshAt(p[1].equals("1"), slots(p, 4), Long.parseLong(p[2]), p[3].equals("1")));
                     break;
                 case "S":
                     out.println(SuhoorRules.snoozeAt(Long.parseLong(p[1]), Long.parseLong(p[2]), true));
@@ -125,7 +125,7 @@ public class FakeClockSuhoorServer {
                     break;
                 }
                 case "F":
-                    out.println(SuhoorRules.fresher(Long.parseLong(p[1]), Long.parseLong(p[2])));
+                    out.println(SuhoorRules.fresher(Long.parseLong(p[1]), Long.parseLong(p[2]), Long.parseLong(p[3])));
                     break;
                 default:
                     out.println("null");

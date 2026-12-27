@@ -17,6 +17,8 @@ import type { AsrSchool, Method, PrayerOptions } from '../daily/prayer'
 import { IOS_PENDING_LIMIT, planAlerts, type AdhkarReminders, type AdhkarTexts, type PlanInput, type PlannedAlert } from './bells'
 import { CALM as CALM_TONE, interruptionLevelFor, soundFor, type AlertSoundKind, type Ready, type SoundChoice, type TimeSensitiveSetting } from './alert-sounds'
 import { entryChannel } from './android/alert-channels'
+import { farPrayers } from './android/far-prayers'
+import { wholeText } from './android/notify-android'
 import { anyEventAlert, type MyEvents } from './my-calendar'
 import { anyExtraOn, isReminderKind, REMINDER_KINDS, SEASON_IDS, SEASON_KIND, type EidLate, type ExtraReminders } from './reminders'
 import { isPreKind, type PreAlert } from './pre-prayer'
@@ -235,7 +237,7 @@ export const toNotification = (a: PlannedAlert, exact: boolean, platform?: Alert
     schedule: { at: new Date(a.at), allowWhileIdle: true },
     isExactNotification: exact,
     extra: { url: a.url, kind: a.kind } as Record<string, unknown>,
-    ...(platform === 'android' ? ANDROID_ICON : {}),
+    ...(platform === 'android' ? { ...ANDROID_ICON, ...wholeText(a.body) } : {}),
     ...s,
     // The suhoor takes the prayers' «حساس للوقت» (through a Focus, as the Fajr entry), never «critical».
     ...levelOf(a.kind === 'suhoor' ? 'fajr' : a.kind, platform, ts),
@@ -269,7 +271,7 @@ export const toNmNotification = (a: NmAlert, exact: boolean, platform?: AlertCon
   schedule: { at: new Date(a.at), allowWhileIdle: true },
   isExactNotification: exact,
   extra: { url: a.url, kind: a.kind, ...(platform === 'ios' ? { at: a.at } : {}) } as Record<string, unknown>,
-  ...(platform === 'android' ? ANDROID_ICON : {}),
+  ...(platform === 'android' ? { ...ANDROID_ICON, ...wholeText(a.body) } : {}),
   ...(platform ? soundFor('adhkar', sound?.choice ?? 'system', platform, sound?.ready ?? {}) : {}),
 })
 
@@ -282,7 +284,7 @@ export const toQiblaNotification = (a: QiblaAlert, exact: boolean, platform?: Al
   schedule: { at: new Date(a.at), allowWhileIdle: true },
   isExactNotification: exact,
   extra: { url: a.url, kind: a.kind, ...(platform === 'ios' ? { at: a.at } : {}) } as Record<string, unknown>,
-  ...(platform === 'android' ? ANDROID_ICON : {}),
+  ...(platform === 'android' ? { ...ANDROID_ICON, ...wholeText(a.body) } : {}),
   ...(platform ? soundFor('adhkar', sound?.choice ?? 'system', platform, sound?.ready ?? {}) : {}),
 })
 
@@ -431,9 +433,11 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
     else await api.apply({ notifications })
     return shown.length + rest.length + nmAlerts.length + qiblaAlerts.length
   }
+  // Android alone: the prayers, and nothing else, go on past the plan's 64, for a phone left closed (far-prayers.ts).
+  const far = ctx.platform === 'android' && settingsOn && input ? farPrayers(plan, input) : []
   await cancelAll(api)
   // Android and the web: as before, with nothing at or before now + 5 s (point 4).
-  const shown = ahead(base.filter((a) => !alarmRings(a, ctx)))
+  const shown = ahead([...base, ...far].filter((a) => !alarmRings(a, ctx)))
   const later = ahead(chosen)
   const notifications: Parameters<NotifyApi['schedule']>[0]['notifications'] = shown.map((a) => toNotification(a, exact, ctx.platform, ctx.sound, ctx.timeSensitive, ctx.lang, ctx.place?.timeZone))
   // With no goal alarm to set, everything in one call, as before.
@@ -443,7 +447,7 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
   if (notifications.length) await api.schedule({ notifications })
   await ctx.moon?.tell?.(follow).catch(() => undefined)
   // The full adhan's alarms (Android's service, from the same plan) after the notifications.
-  await onPlan?.(plan)
+  await onPlan?.(far.length ? [...plan, ...far] : plan)
   if (goals?.alarms) {
     // The prayers' alarms are set: now the goals' (add-on 0072-add280 §4, prayers first), then the goals' notifications
     // in the room the budget gave them, quiet beside an alarm AlarmKit holds (never two alerts for one reminder).

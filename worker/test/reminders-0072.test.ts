@@ -640,3 +640,33 @@ describe.skipIf(!process.env.REMINDER_REVIEW)('review texts', () => {
     fs.writeFileSync(process.env.REMINDER_REVIEW!, JSON.stringify(out, null, 1))
   })
 })
+
+describe('Android shows a reminder whole when it is opened, its hadith with its grade and source (the review of 27 Dec, finding 4)', () => {
+  const year = (lang: string) =>
+    [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11].flatMap((m) =>
+      planAlerts({ place: RIYADH, bells: ALL, ward: true, method: 'UmmAlQura', asr: 'shafi', lang, adhkarTexts: TEXTS, adhkar: { ...ADHKAR_DEFAULTS, morning: true, evening: true }, extra: on({ friday: true, fastBid: true, fastMonThu: true, nameDay: true }), now: new Date(Date.UTC(2027, m, 8, 9)) }),
+    )
+  it('every text past its one line is given again as the text it opens to, in every language; a short one, and the iPhone’s, are as they were', async () => {
+    const { ONE_LINE } = await import('../../web/src/native/android/notify-android')
+    let long = 0
+    for (const lang of BUILT) {
+      for (const a of year(lang)) {
+        const n = toNotification(a, false, 'android') as { body: string; largeBody?: string }
+        const cut = a.body.length > ONE_LINE || a.body.includes('\n')
+        expect(n.largeBody, `${lang} ${a.kind}`).toBe(cut ? a.body : undefined)
+        expect(n.body).toBe(a.body)
+        if (cut) long++
+        expect('largeBody' in toNotification(a, false, 'ios'), `${lang} ${a.kind}`).toBe(false)
+      }
+    }
+    // the fasting days' own texts, of several lines, are among them
+    expect(long).toBeGreaterThan(BUILT.length * 100)
+    const ar = year('ar').filter((a) => a.kind === 'fastMonThu' || a.kind === 'fastBid')
+    expect(ar.some((a) => a.body.split('\n').length > 2)).toBe(REMINDER_VIRTUE)
+  })
+  it('the plugin opens a notification to its largeBody (BigTextStyle) and to nothing without it', () => {
+    const kt = (f: string) => fs.readFileSync(path.join(ROOT, `web/node_modules/@capacitor/local-notifications/android/src/main/kotlin/com/capacitorjs/plugins/localnotifications/${f}`), 'utf8')
+    expect(kt('LocalNotification.kt')).toContain('n.largeBody = jsonObject.getString("largeBody")')
+    expect(kt('LocalNotificationManager.kt')).toMatch(/if \(localNotification\.largeBody != null\) \{\s*mBuilder\.setStyle\(\s*NotificationCompat\.BigTextStyle\(\)\s*\.bigText\(localNotification\.largeBody\)/)
+  })
+})

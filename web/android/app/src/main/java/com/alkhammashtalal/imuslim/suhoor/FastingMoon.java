@@ -77,8 +77,8 @@ final class FastingMoon {
         List<SuhoorRules.Moon> rules = new ArrayList<>();
         SharedPreferences sp = SuhoorStore.prefs(ctx);
         int global = SuhoorStore.global(ctx, SuhoorStore.saved(ctx));
-        long readAt = sp.getLong("globalAt", -1);
         long now = System.currentTimeMillis();
+        long readAt = SuhoorRules.dated(sp.getLong("globalAt", -1), now);
         List<JSONObject> items = items(ctx);
         try {
             NotificationStorage storage = new NotificationStorage(ctx);

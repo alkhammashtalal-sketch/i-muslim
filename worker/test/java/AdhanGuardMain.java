@@ -135,6 +135,47 @@ public class AdhanGuardMain {
         return window ? AdhanGuardRules.latest(when, now) : when + delay;
     }
 
+    /** Fajr on an idle phone (Android `sdk`), over `n` evenings the page planned at another minute: 35 prayers, each with
+     *  its exact alarm and, where this Android has guards, its hops. Before Android 12 the system puts off any alarm
+     *  allowed while idle that comes under nine minutes after the app's last one (AlarmManagerService of 10 and 11,
+     *  getWhileIdleMinIntervalLocked); from 12 on the exact ones have an allowance of their own. The latest Fajr, ms. */
+    static long idleFajr(int sdk, boolean guards, int n) {
+        java.util.Random rnd = new java.util.Random(91);
+        long worst = 0;
+        for (int k = 0; k < n; k++) {
+            long planned = T0 - (long) (rnd.nextDouble() * 4 * HOUR);
+            // {when, id, guard 1|0}
+            java.util.PriorityQueue<long[]> q = new java.util.PriorityQueue<>((x, y) -> x[0] != y[0] ? Long.compare(x[0], y[0]) : Long.compare(y[2], x[2]));
+            long[] at = new long[35];
+            for (int i = 0; i < at.length; i++) {
+                at[i] = T0 + 6 * HOUR + i * (DAY / 5);
+                q.add(new long[] {at[i], i, 0});
+                if (guards) q.add(new long[] {AdhanGuardRules.guardAt(at[i], planned), i, 1});
+            }
+            long last = Long.MIN_VALUE / 2;
+            while (true) {
+                long[] a = q.poll();
+                long now = a[0];
+                boolean guard = a[2] == 1;
+                boolean shared = guard || sdk < 31;
+                if (shared && now >= T0 && now - last < 9 * MIN) {
+                    a[0] = last + 9 * MIN;
+                    q.add(a);
+                    continue;
+                }
+                if (shared) last = now;
+                int i = (int) a[1];
+                if (!guard && i == 0) {
+                    worst = Math.max(worst, now - at[0]);
+                    break;
+                }
+                if (guard && AdhanGuardRules.decide(false, true, true, false, false, at[i], now) == Act.RECHECK)
+                    q.add(new long[] {Math.max(now + 1000, AdhanGuardRules.recheckAt(at[i], now)), i, 1});
+            }
+        }
+        return worst;
+    }
+
     static String json(Map<String, Object> m) {
         StringBuilder o = new StringBuilder("{");
         List<String> keys = new ArrayList<>(m.keySet());
@@ -219,6 +260,17 @@ public class AdhanGuardMain {
                 o.put("clash", clash);
                 break;
             }
+            case "idle":
+                for (int sdk : new int[] {29, 30, 31, 34, 36}) o.put("sdk" + sdk, idleFajr(sdk, AdhanGuardRules.guards(sdk), 500) / 1000);
+                // what the guards did there before (the review of 27 Dec, finding 1)
+                o.put("were", idleFajr(30, true, 500) > 8 * MIN);
+                break;
+            case "tooLate":
+                o.put("onTime", AdhanGuardRules.tooLate(at, at));
+                o.put("late", AdhanGuardRules.tooLate(at, at + AdhanGuardRules.LATE_MAX_MS));
+                o.put("clockAhead", AdhanGuardRules.tooLate(at, at + 5 * HOUR));
+                o.put("noTime", AdhanGuardRules.tooLate(0, at));
+                break;
             case "never":
                 o.putAll(run(-1, -1, 0));
                 break;

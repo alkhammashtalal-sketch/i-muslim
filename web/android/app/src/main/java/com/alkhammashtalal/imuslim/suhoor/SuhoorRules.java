@@ -13,7 +13,7 @@ import java.util.Set;
  * a day, ahead of a minute's lead; «غفوة» ten minutes and only while it rings at least a minute before Fajr; a request
  * code per day apart from the adhan's and the goals'. The server's Hijri offset (after the Supreme Court's
  * announcement) may change on a night the app is not opened: each day comes with the server offsets under which it is a
- * fasting day (`globals`), the offset is read again 6 hours before each candidate day (REFRESH_BEFORE_MS), and only the
+ * fasting day (`globals`), the offset is read again before each candidate day's alarm (READ_BEFORE_MS), and only the
  * days of the offset in force are set; a failed read keeps the last value.
  */
 public final class SuhoorRules {
@@ -141,15 +141,22 @@ public final class SuhoorRules {
         return at >= 0 ? at : exact && left >= SNOOZE_MIN_MS ? now + left : -1;
     }
 
-    /** When to read the server's offset again: REFRESH_BEFORE_MS before the next candidate day's alarm (under any offset)
-     *  that is still that far ahead; -1 when none is (or it is off). */
-    public static long refreshAt(boolean on, List<Slot> slots, long now) {
+    /** The reads before each candidate day's alarm: six hours; two, for a phone with no network then and for a word set
+     *  right late in the evening; and with «Alarms & reminders» granted the last half hour. Without that grant the alarm
+     *  itself is an inexact one, which the system lets come a few times an hour, or once: a read so near could take its
+     *  place, and there is none. */
+    static final long[] READ_BEFORE_MS = {REFRESH_BEFORE_MS, 2 * 3_600_000L, 30 * 60_000L};
+
+    /** When to read the server's offset again: the next of READ_BEFORE_MS before a candidate day's alarm (under any
+     *  offset) that is still ahead; -1 when none is (or it is off). */
+    public static long refreshAt(boolean on, List<Slot> slots, long now, boolean exact) {
         if (!on || slots == null) return -1;
         long best = -1;
-        for (Slot s : slots) {
-            long t = s.at - REFRESH_BEFORE_MS;
-            if (t > now && (best < 0 || t < best)) best = t;
-        }
+        for (Slot s : slots)
+            for (int i = 0; i < (exact ? READ_BEFORE_MS.length : READ_BEFORE_MS.length - 1); i++) {
+                long t = s.at - READ_BEFORE_MS[i];
+                if (t > now && (best < 0 || t < best)) best = t;
+            }
         return best;
     }
 
@@ -253,12 +260,20 @@ public final class SuhoorRules {
     /** No goal «منبّه» within this of a suhoor alarm (suhoor.ts SUHOOR_GOAL_APART_MS; GoalActionsCore.swift `apart`). */
     public static final long GOAL_APART_MS = 2 * 60_000L;
 
+    /** A read's time as it may be believed at `now`: -1 (no time) for one dated after now. The phone's clock was set ahead
+     *  when it was made, and set back since: such a date would refuse every read until its own day came (the server's
+     *  review of 27 Dec, 5). Five minutes are left for a clock the network sets right. */
+    public static long dated(long at, long now) {
+        return at > now + 5 * 60_000L ? -1 : at;
+    }
+
     /** Whether a server offset read at `at` (ms; -1: no time, the page never read the server) replaces the one kept,
      *  read at `had` (-1: none kept with a time). An older read never replaces a newer one (occasions-148, fake-clock F2:
      *  a page offline at an open sends its last good value, which may be older than this side's own read). */
-    public static boolean fresher(long at, long had) {
-        if (had < 0) return true;
-        return at >= 0 && at >= had;
+    public static boolean fresher(long at, long had, long now) {
+        long kept = dated(had, now);
+        if (kept < 0) return true;
+        return dated(at, now) >= kept;
     }
 
     /** Whether a goal's alarm at `t` would come within GOAL_APART_MS of a suhoor alarm: the one that rang last (`lastRing`,

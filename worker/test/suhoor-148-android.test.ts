@@ -65,7 +65,14 @@ describe('Android’s suhoor rules on a fake clock', () => {
 
 describe('the server’s offset and the alarm stopped (Android)', () => {
   it.skipIf(!javac)('occasions-148 (fake-clock F2): an older read never replaces a newer one; a value with no time never replaces one with a time', () => {
-    expect(run('fresher')).toEqual({ fresher: [true, true, false, false, true, true] })
+    expect(run('fresher')).toMatchObject({ fresher: [true, true, false, false, true, true] })
+  })
+  it.skipIf(!javac)('the phone’s clock set a month ahead and back: what was read then is dated after now, and refuses no read made since, nor stands for a word read since the month began (the server’s review of 27 Dec, 5)', () => {
+    expect(run('fresher')).toMatchObject({ clock: [true, false, true, true, -1] })
+    const st = code(`${PKG}/suhoor/SuhoorStore.java`)
+    expect(st.match(/SuhoorRules\.fresher\(/g)).toHaveLength(3)
+    expect(st.match(/SuhoorRules\.fresher\(at, sp\.getLong\("(globalAt|ramadanOnAt|eidsAt)", -1\), System\.currentTimeMillis\(\)\)/g)).toHaveLength(3)
+    expect(code(`${PKG}/suhoor/FastingMoon.java`)).toContain('long readAt = SuhoorRules.dated(sp.getLong("globalAt", -1), now);')
   })
   it.skipIf(!javac)('occasions-148 review: the server’s «ramadan» off drops the Ramadan days, never the person’s own fast; read strictly', () => {
     expect(run('ramadanOff')).toEqual({ on: 3, off: 'd2', parsed: [0, 1, 1, -1] })
@@ -80,11 +87,28 @@ describe('the server’s offset and the alarm stopped (Android)', () => {
     const gr = code(`${PKG}/goals/GoalReceiver.java`)
     expect(gr).toContain('boolean alarm = "alarm".equals(in.getStringExtra("style")) && !SuhoorStore.nearSuhoor(ctx, System.currentTimeMillis());')
     expect(code(`${PKG}/suhoor/SuhoorService.java`)).toContain('SuhoorStore.noteRing(this, now);')
+  })
+  it('the page’s read keeps its time on its way to the phone’s side: a time in ms is read as the Long it is, never by getDouble or getInt, which give null for one (the review of 27 Dec, finding 3)', () => {
+    // Capacitor's own rule (PluginCall.java): the kinds of number each takes
+    const call = read('web/node_modules/@capacitor/android/capacitor/src/main/java/com/getcapacitor/PluginCall.java')
+    const kinds = (m: string) => [...call.slice(call.indexOf(`public ${m}, @Nullable`)).split('\n    }\n')[0].matchAll(/instanceof (\w+)/g)].map((x) => x[1])
+    expect(kinds('Double getDouble(String name')).toEqual(['Double', 'Float', 'Integer'])
+    expect(kinds('Integer getInt(String name')).toEqual(['Integer'])
     const pl = code(`${PKG}/suhoor/SuhoorAlarmPlugin.java`)
-    expect(pl).toContain('Double at = call.getDouble("globalAt");')
+    expect(pl).toContain('long at = call.getData().optLong("globalAt", -1);')
+    expect(pl).toContain('if (at >= 0) o.put("globalAt", at);')
+    // and no other time of the page's is lost the same way: what the app's own plugins read so are small numbers
+    const java = (d: string): string[] => fs.readdirSync(path.join(ROOT, d), { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? java(`${d}/${e.name}`) : [`${d}/${e.name}`]))
+    const names = java(PKG).flatMap((f) => [...code(f).matchAll(/call\.get(?:Double|Int|Float)\("(\w+)"/g)].map((x) => x[1]))
+    expect(names).toContain('global')
+    expect(names.filter((n) => /At$|time|date/i.test(n))).toEqual([])
   })
   it.skipIf(!javac)('the days of the server offset in force; a read six hours before the next candidate day; none when off or past', () => {
     expect(run('globals')).toEqual({ zero: '2027-02-08…2027-03-09', zeroN: 30, one: '2027-02-07…2027-03-08', oneN: 30, none: 31, refresh: true, refreshOff: -1, refreshLate: -1 })
+  })
+  it.skipIf(!javac)('a word set right late in the evening, or a phone with no network at the first read: read again two hours before the alarm, and in the last half hour where the alarm is exact; without the grant never so near that the read takes the alarm’s own place (the server’s review of 27 Dec, 4)', () => {
+    expect(run('reads')).toEqual({ exact: [360, 120, 30], inexact: [360, 120] })
+    expect(code(`${PKG}/suhoor/SuhoorStore.java`)).toContain('SuhoorRules.refreshAt(s.optBoolean("on"), slots(s), now, exact(ctx));')
   })
   it.skipIf(!javac)('/api/config/hijri read strictly: an integer (1.0 too) within −2…2, clamped; anything else changes nothing', () => {
     expect(run('parse')).toEqual({ values: [1, -1, 0, 2, null, 1, null, null, null, null] })
@@ -99,11 +123,11 @@ describe('the server’s offset and the alarm stopped (Android)', () => {
     expect(st).toContain('keepGlobal(ctx, SuhoorRules.parseGlobal(b.toString()), now);')
     // occasions-148 review: the server's «ramadan» switch from the same answer and from the page, by the same rule
     expect(st).toContain('keepRamadanOn(ctx, SuhoorRules.parseRamadanOn(b.toString()), now);')
-    expect(st).toContain('if (!SuhoorRules.fresher(at, sp.getLong("ramadanOnAt", -1))) return;')
+    expect(st).toContain('if (!SuhoorRules.fresher(at, sp.getLong("ramadanOnAt", -1), System.currentTimeMillis())) return;')
     expect(st).toContain('keepRamadanOn(ctx, saved.optBoolean("ramadanOn", true) ? 1 : 0, saved.optLong("globalAt", -1));')
     expect(code(`${PKG}/suhoor/SuhoorAlarmPlugin.java`)).toContain('o.put("ramadanOn", ramadanOn.booleanValue());')
     expect(st).toContain('if (g == SuhoorRules.NO_GLOBAL) return;')
-    expect(st).toContain('if (!SuhoorRules.fresher(at, sp.getLong("globalAt", -1))) return;')
+    expect(st).toContain('if (!SuhoorRules.fresher(at, sp.getLong("globalAt", -1), System.currentTimeMillis())) return;')
     expect(st).toContain('SuhoorRules.wanted(s.optBoolean("on"), slots(s), now, SuhoorRules.DAYS, global(ctx, s), ramadanOn(ctx, s), eids(ctx))')
     const sv = code(`${PKG}/suhoor/SuhoorService.java`)
     expect(sv).toContain('if (ACTION_STOP.equals(a)) SuhoorStore.noteStop(this);')
@@ -160,6 +184,34 @@ describe('the Android guards', () => {
     expect(code(`${PKG}/suhoor/SuhoorStore.java`)).toContain('"muslim_calm"')
     for (const f of ['SuhoorService.java', 'SuhoorStore.java', 'SuhoorReceiver.java', 'SuhoorNote.java']) expect(code(`${PKG}/suhoor/${f}`)).not.toMatch(/adhan/i)
   })
+  it('the phone’s alarm sound «None», or a file that is gone: the calm tone the app carries, never a silent suhoor, by both ways of ringing (the review of 27 Dec, finding 5)', () => {
+    const st = code(`${PKG}/suhoor/SuhoorStore.java`)
+    const sound = st.slice(st.indexOf('static Uri sound(Context ctx)'), st.indexOf('static AudioAttributes alarmAudio()'))
+    // RingtoneManager.getDefaultUri never answers null for the alarm (it names the setting): what is set there is asked
+    expect(sound).toMatch(/Uri phone = RingtoneManager\.getActualDefaultRingtoneUri\(ctx, RingtoneManager\.TYPE_ALARM\);\s*boolean none = phone == null \|\| phone\.toString\(\)\.isEmpty\(\);/)
+    expect(sound).toContain('return none || "gentle".equals(saved(ctx).optString("sound")) ? calm(ctx) : null;')
+    expect(sound).toContain('getIdentifier("muslim_calm", "raw", ctx.getPackageName())')
+    // the notification's channel is made with the same answer, a channel of its own for each of the two sounds
+    expect(code(`${PKG}/suhoor/SuhoorNote.java`)).toContain('Uri gentle = SuhoorStore.sound(ctx);')
+    const s = code(`${PKG}/suhoor/SuhoorService.java`)
+    expect(s).toContain('if (!play(uri == null ? RingtoneManager.getDefaultUri(RingtoneManager.TYPE_ALARM) : uri)) play(SuhoorStore.calm(this));')
+    expect(s).toMatch(/player\.start\(\);\s*return true;\s*\} catch \(Exception e\) \{\s*release\(\);\s*return false;/)
+    expect(fs.existsSync(path.join(ROOT, 'web/android/app/src/main/res/raw/muslim_calm.wav'))).toBe(true)
+  })
+  it('the notifications refused, so no «إيقاف» anywhere: the volume keys end the ring, there alone; and turned off in the app while it rings, it stops (the review of 27 Dec, finding 8)', () => {
+    const s = code(`${PKG}/suhoor/SuhoorService.java`)
+    const keys = s.slice(s.indexOf('private void keys()'), s.indexOf('private void release()'))
+    // with the notifications allowed the keys stay the phone's own volume, as before
+    expect(keys).toContain('if (session != null || NotificationManagerCompat.from(this).areNotificationsEnabled()) return;')
+    expect(keys).toMatch(/public void onAdjustVolume\(int direction\) \{\s*SuhoorStore\.noteStop\(SuhoorService\.this\);\s*stopNow\(\);/)
+    expect(keys).toContain('session.setActive(true);')
+    expect(s).toMatch(/play\(\);\s*keys\(\);\s*handler\.postDelayed\(/)
+    // and they are given back whenever the ring ends
+    for (const m of ['private void stopNow()', 'public void onDestroy()']) expect(s.slice(s.indexOf(m)).split('}')[0], m).toContain('endKeys();')
+    const pl = code(`${PKG}/suhoor/SuhoorAlarmPlugin.java`)
+    const off = pl.slice(pl.indexOf('public void configure('), pl.indexOf('public void enable('))
+    expect(off).toContain('if (!s.optBoolean("on")) getContext().stopService(new Intent(getContext(), SuhoorService.class));')
+  })
   it('the manifest and the plugin', () => {
     const m = read('web/android/app/src/main/AndroidManifest.xml')
     expect(m).toContain('android:name=".suhoor.SuhoorService"')
@@ -167,7 +219,7 @@ describe('the Android guards', () => {
     expect(code(`${PKG}/MainActivity.java`)).toContain('registerPlugin(com.alkhammashtalal.imuslim.suhoor.SuhoorAlarmPlugin.class);')
     expect(code(`${PKG}/suhoor/SuhoorAlarmPlugin.java`)).toContain('@CapacitorPlugin(name = "SuhoorAlarm")')
   })
-  it('the adhan’s service is as it was (b1a9715b4) but for what its notification opens (adhan-tap-1224); its receiver and plugin changed only for the guards (fix-f4-kb-1221) and that link', () => {
+  it('the adhan’s service is as it was (b1a9715b4) but for what its notification opens (adhan-tap-1224) and the prayer’s notification where its recording is gone (the review of 27 Dec, finding 6); its receiver and plugin changed only for the guards (fix-f4-kb-1221) and that link', () => {
     const was = execFileSync('git', ['show', `b1a9715b4:${PKG}/adhan/AdhanService.java`], { cwd: ROOT, encoding: 'utf8' })
     // the tap alone: the link with the prayer is made in AdhanAlarmPlugin.openIntent; how it rings and stops is untouched
     const tap: [string, string][] = [
@@ -176,6 +228,14 @@ describe('the Android guards', () => {
       ['        Intent open = new Intent(this, MainActivity.class).setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_SINGLE_TOP);\n        open.setData(android.net.Uri.parse("imuslim://today/times"));\n', ''],
       ['PendingIntent.getActivity(this, 0, open, ', 'PendingIntent.getActivity(this, 0, AdhanAlarmPlugin.openIntent(this, prayer), '],
       ['getString(R.string.adhan_stop) : stop);\n', 'getString(R.string.adhan_stop) : stop, intent.getStringExtra("prayer"));\n'],
+      // the recording gone or not playing: the prayer's own notification, where it stopped with nothing
+      [
+        '        if (f == null || !AdhanAlarmPlugin.SOUND.matcher(f.getName()).matches() || !f.exists()) {\n            stopNow();\n            return START_NOT_STICKY;\n        }\n        play(f, Math.max(0f, Math.min(1f, volume)));\n',
+        '        // The recording gone (a new edition took its place and the app closed before it planned again) or not playing: the\n        // prayer\'s own notification on its channel, never silence.\n        if (f == null || !AdhanAlarmPlugin.SOUND.matcher(f.getName()).matches() || !f.exists() || !play(f, Math.max(0f, Math.min(1f, volume)))) {\n            AdhanAlarmPlugin.notifyPrayer(this, intent);\n            stopNow();\n        }\n',
+      ],
+      ['    private void play(File f, float volume) {\n', '    private boolean play(File f, float volume) {\n'],
+      ['        } catch (Exception e) {\n            stopNow();\n            return;\n        }\n', '        } catch (Exception e) {\n            return false;\n        }\n'],
+      ['        session.setActive(true);\n    }\n', '        session.setActive(true);\n        return true;\n    }\n'],
     ]
     for (const [x] of tap) expect(was.split(x), x).toHaveLength(2)
     expect(read(`${PKG}/adhan/AdhanService.java`)).toBe(tap.reduce((t, [x, y]) => t.replace(x, y), was))
