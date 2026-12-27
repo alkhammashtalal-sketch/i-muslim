@@ -65,11 +65,9 @@
   line-height: 1.35;
   text-align: center;
   overflow-wrap: anywhere;
-  /* only a word longer than its column is parted, and never in its first or last letters */
-  hyphens: auto;
-  -webkit-hyphenate-limit-before: 5;
-  -webkit-hyphenate-limit-after: 4;
-  hyphenate-limit-chars: 10 5 4;
+  /* only a word longer than its column is parted, at the place written for it (tile-words.tsx), never by the engine's own rules */
+  -webkit-hyphens: manual;
+  hyphens: manual;
 }
 /* a word with its place written goes whole to a line of its own first (tile-words.tsx) */
 .ai-tile-w {

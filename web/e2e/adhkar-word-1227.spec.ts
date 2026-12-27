@@ -1,5 +1,5 @@
-// The long words of the adhkar's tiles in WebKit, the iPhone's engine (theme/adhkar/tile-words.tsx): Malay, Tagalog, Swahili, Somali, Azeri and
-// Uzbek have no rules there, and are parted where we wrote the place; the other six are parted by its own rules, and none of them needlessly.
+// The long words of the adhkar's tiles in WebKit, the iPhone's engine (theme/adhkar/tile-words.tsx): parted where we wrote the place, and only
+// where wider than the column.
 // (Chromium, Android's engine: ink-screens-1224.spec.ts, test 43.)
 //   VITE_THEME_INK=on npx vite --port 5188, then:
 //   BASE_URL=http://localhost:5188 npx playwright test e2e/adhkar-word-1227.spec.ts --project mobile
@@ -14,12 +14,12 @@ test.skip(({ isMobile }) => !isMobile, 'phone width: the mobile project')
 test.skip(!fs.existsSync(webkit.executablePath()), 'Playwright WebKit is not installed (npx playwright install webkit)')
 
 test('in WebKit a tile’s long word goes whole to its own line, and is parted only between two syllables and only where it is wider than its column', async ({ baseURL }) => {
-  test.setTimeout(600_000)
+  test.setTimeout(900_000)
   const browser = await webkit.launch({ channel: undefined })
   const bad: string[] = []
   const parted: Record<string, number> = {}
   try {
-    for (const lang of ['ms', 'tl', 'sw', 'so', 'az', 'uz', 'en', 'de', 'fr', 'it', 'pt', 'ru', 'ku', 'ar']) {
+    for (const lang of ['ms', 'tl', 'sw', 'so', 'az', 'uz', 'en', 'de', 'fr', 'it', 'pt', 'ru', 'ku', 'ar', 'tr', 'id', 'es', 'bs', 'ha', 'yo', 'vi', 'ml', 'ta']) {
       const context = await browser.newContext({ baseURL, storageState: WELCOMED, viewport: { width: 375, height: 844 }, deviceScaleFactor: 3, serviceWorkers: 'block' })
       const page = await context.newPage()
       await page.route(/^https?:\/\/[^/]+\/api\//, (r) => r.fulfill({ status: 404, json: { ok: false, error: 'not_found' } }))
@@ -30,15 +30,12 @@ test('in WebKit a tile’s long word goes whole to its own line, and is parted o
       await page.goto('/today/adhkar?part=mawaqif')
       await expect(page.locator('.ai .ai-grid').first()).toBeVisible({ timeout: 60_000 })
       await page.evaluate(() => document.fonts.ready.then(() => undefined))
-      const marks = await page.locator('.ai-grid .ai-tile-t').evaluateAll((l) => l.filter((t) => t.textContent!.includes('\u00ad')).length)
-      expect(marks > 0, `${lang}: a place written in the name`).toBe(['ms', 'tl', 'sw', 'so', 'az', 'uz'].includes(lang))
-      for (const w of [375, 390, 402, 430, 440]) {
+      for (const w of [320, 375, 390, 402, 430, 440]) {
         await page.setViewportSize({ width: w, height: 844 })
         const r = await partedWords(page)
         parted[lang] = (parted[lang] ?? 0) + r.n
-        // a word WebKit parts by its own rules has no mark at its place («a | b»): there only a needless break is judged
-        bad.push(...r.out.filter((l) => marks > 0 || lang === 'ku' || lang === 'ar' || l.includes('parted,')).map((l) => `${lang} ${w}: ${l}`))
-        if (process.env.SHOTS && w !== 402 && w !== 440 && ['sw', 'uz', 'so', 'en'].includes(lang)) {
+        bad.push(...r.out.map((l) => `${lang} ${w}: ${l}`))
+        if (process.env.SHOTS && [375, 390, 430].includes(w) && ['sw', 'uz', 'so', 'en', 'it', 'ml', 'ta'].includes(lang)) {
           fs.mkdirSync(process.env.SHOTS, { recursive: true })
           await page.locator('.ai .ai-grid').first().screenshot({ path: path.join(process.env.SHOTS, `tiles-${lang}-${w}.png`) })
         }
@@ -50,5 +47,5 @@ test('in WebKit a tile’s long word goes whole to its own line, and is parted o
   }
   console.log(`parted at their place in WebKit: ${JSON.stringify(parted)}`)
   expect(bad).toEqual([])
-  expect(parted.sw + parted.uz + parted.so, 'some were parted, at their place').toBeGreaterThan(0)
+  for (const lang of ['sw', 'uz', 'en', 'ru']) expect(parted[lang], `${lang}: parted at their place`).toBeGreaterThan(0)
 })

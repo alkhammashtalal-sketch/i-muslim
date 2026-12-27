@@ -19,10 +19,10 @@ const names = (l: Lang) => situations().map((x) => x.name[l])
 describe('a tile’s long word', () => {
   it('every place written is in a name of its language, and nothing else of the name changes', () => {
     const source = read('web/src/theme/adhkar/tile-words.tsx')
-    const rows = [...source.matchAll(/^ {2}\['([a-z]{2})', (?:true|false), (['"])(.+)\2\],$/gm)].map((m) => [m[1], m[3].split(' ')] as const)
+    const rows = [...source.matchAll(/^ {2}\['([a-z]{2})', (['"])(.+)\2\],$/gm)].map((m) => [m[1], m[3].split(' ')] as const)
     expect(rows.length).toBe(12)
     for (const [lang, words] of rows) {
-      const drawn = names(lang as Lang).map((n) => tileName(n, lang as Lang, 'other'))
+      const drawn = names(lang as Lang).map((n) => tileName(n, lang as Lang, true))
       for (const w of words) {
         expect(w, w).toMatch(/^[^|]{4,}\|[^|]{3,}$/)
         expect(drawn.some((n) => n.replace(/\u00ad/g, '|').includes(w)), `${lang}: ${w}`).toBe(true)
@@ -33,18 +33,14 @@ describe('a tile’s long word', () => {
   it('a long word of the Latin or the Cyrillic letter has its place in all 32 languages', () => {
     const none: string[] = []
     for (const lang of INTERFACE_LANGS as readonly Lang[])
-      for (const n of names(lang)) for (const w of tileName(n, lang, 'other').split(/[\s/-]+/)) if (/^[\p{sc=Latin}\p{sc=Cyrillic}’']+$/u.test(w) && w.length >= (/\p{sc=Cyrillic}/u.test(w) ? 10 : 12)) none.push(`${lang}: ${w}`)
+      for (const n of names(lang)) for (const w of tileName(n, lang, true).split(/[\s/-]+/)) if (/^[\p{sc=Latin}\p{sc=Cyrillic}’']+$/u.test(w) && w.length >= (/\p{sc=Cyrillic}/u.test(w) ? 10 : 12)) none.push(`${lang}: ${w}`)
     expect(none).toEqual([])
   })
-  it('WebKit parts six languages by its own rules, and the other six have their places in every engine', () => {
-    expect(tileName('Congratulating a marriage', 'en', 'webkit')).toBe('Congratulating a marriage')
-    expect(tileName('Congratulating a marriage', 'en', 'other')).toBe('Congratu\u00adlating a marriage')
+  it('the same places in every engine, none in the Arabic letter, and the name as it is written where there is no page', () => {
+    expect(tileName('Congratulating a marriage', 'en', true)).toBe('Congratu\u00adlating a marriage')
     expect(tileName('Congratulating a marriage', 'en')).toBe('Congratulating a marriage')
-    for (const lang of ['ms', 'tl', 'sw', 'so', 'az', 'uz'] as Lang[]) {
-      expect(names(lang).map((n) => tileName(n, lang, 'webkit')), lang).toEqual(names(lang).map((n) => tileName(n, lang, 'other')))
-      expect(names(lang).some((n) => tileName(n, lang, 'webkit') !== n), lang).toBe(true)
-    }
-    for (const lang of ['ar', 'ur', 'fa', 'ps', 'ku'] as Lang[]) expect(names(lang).map((n) => tileName(n, lang, 'other')), lang).toEqual(names(lang))
+    for (const lang of ['ar', 'ur', 'fa', 'ps', 'ku'] as Lang[]) expect(names(lang).map((n) => tileName(n, lang, true)), lang).toEqual(names(lang))
+    expect(read('web/src/theme/adhkar/adhkar-ink.css')).toMatch(/\.ai-tile-t \{[^}]*\n  hyphens: manual;/)
   })
   it('the word goes whole to its own line first; the link is named by the plain name', () => {
     const css = read('web/src/theme/adhkar/adhkar-ink.css')

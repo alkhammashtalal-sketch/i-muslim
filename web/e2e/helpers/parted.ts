@@ -4,14 +4,19 @@ import type { Page } from '@playwright/test'
  *  than its column), `n` how many were parted at their place (theme/adhkar/tile-words.tsx). */
 export function partedWords(page: Page): Promise<{ out: string[]; n: number }> {
   return page.evaluate(() => {
+    // a letter at a line's start after a hyphen has a box at the end of the line above as well: its last box is its own
+    const last = (r: DOMRectList) => r[r.length - 1]
     const out: string[] = []
     const range = document.createRange()
     let n = 0
     for (const t of document.querySelectorAll<HTMLElement>('.ai-grid .ai-tile-t')) {
-      const column = t.parentElement!.clientWidth
+      const tile = t.parentElement!
+      const style = getComputedStyle(tile)
+      const beside = style.flexDirection === 'row' ? [...tile.children].filter((c) => c !== t).reduce((sum, c) => sum + c.getBoundingClientRect().width + parseFloat(style.columnGap || '0'), 0) : 0
+      const column = tile.clientWidth - beside
       const walk = document.createTreeWalker(t, NodeFilter.SHOW_TEXT)
       for (let node = walk.nextNode() as Text | null; node; node = walk.nextNode() as Text | null) {
-        const box = (i: number) => (range.setStart(node!, i), range.setEnd(node!, i + 1), range.getBoundingClientRect())
+        const box = (i: number) => (range.setStart(node!, i), range.setEnd(node!, i + 1), last(range.getClientRects()))
         for (const m of node.data.matchAll(/[^\s/]{2,}/g)) {
           const word = m[0].replace(/\u00ad/g, '')
           let wide = 0
@@ -19,6 +24,7 @@ export function partedWords(page: Page): Promise<{ out: string[]; n: number }> {
           for (let i = m.index; i < m.index + m[0].length; i++) {
             if (node.data[i] === '\u00ad') continue
             const b = box(i)
+            if (!b) continue
             wide += b.width
             if (b.top < line + 4) continue
             line = b.top
