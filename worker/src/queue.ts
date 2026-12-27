@@ -16,10 +16,15 @@
 // The request does at once all that needs no model: the input, the limits, the grade, the gate, the cache, the FAQ and
 // the search. At its first model call it stops (NeedModel), and the question goes to the queue with the search's lists
 // (src/retrieve.ts SearchBase, or the whole retrieval); its answer is the same path (src/ask.ts) run in the queue's
-// turn, one question at a time, oldest first. A call that fails (no reply: a timeout, the network, the limit) makes the
-// whole turn wait and run again, with growing waits and no limit on the tries; each failure is logged, with its code and
-// count only. The client asks by the id (GET /api/ask/job/:id) until the answer comes, and keeps the id across leaving,
-// closing the app or losing the connection (web/src/api/client.ts).
+// turn, one question at a time, oldest first; but what one device sends past six in a minute (src/limits.ts overBurst), and a
+// question that has failed BEHIND_AFTER times, stand behind the others' (the table `behind`: the id alone, nothing of the
+// device), so sixty sent at once keep nobody else waiting. None is refused for it. A call that fails (no reply: a timeout, the network, the limit) makes the
+// whole turn wait and run again, with growing waits, TRIES_MAX times; each failure is logged, with its code and count
+// only. After the last the question ends as an error of ours, which every version shows with «أعد المحاولة»: with no end, a
+// model that was gone left its reader on «أراجع النصوص المطابقة…» for a week, its question was kept for good, and eight
+// questions that always failed took the whole window from everyone else (the independent review of 27 December 2026).
+// The client asks by the id (GET /api/ask/job/:id) until the answer comes, and keeps the id across leaving, closing the
+// app or losing the connection (web/src/api/client.ts).
 //
 // What is kept: the question and the search's lists until the answer is made, then removed; the answer (no question
 // text in it) for KEEP_MS, so a reader who comes back finds it. No address: the limits were counted when it came.
@@ -42,13 +47,21 @@ export const queueOn = (env: Env) => env.ASK_QUEUE === 'on' && !!env.ASK_JOBS
 export class NeedModel extends Error {}
 
 /** What a question takes to its turn: the request's body, who asked, and what its search found. */
-export type JobInput = { body: unknown; isEval: boolean; base: unknown | null; retrieved: unknown | null }
+export type JobInput = { body: unknown; isEval: boolean; base: unknown | null; retrieved: unknown | null; behind?: true }
 
 /** A failed call that is retried: there was no reply. A reply that is not the JSON asked for is not a failed call: the
  *  checks of rule 6 decide on it, as without the queue (src/llm.ts: bad_json, bad_json_length). */
 export const callFailed = (code: string | undefined) => !!code && !code.startsWith('bad_json')
 
-/** The wait before a failed turn runs again: 2 s, 4 s, 8 s … and then every minute, without end. */
+/** The turns a question is given: the waits between ten come to five minutes, and the app waits ten (web/src/api/client.ts
+ *  REVIEW_MAX_MS). */
+export const TRIES_MAX = 10
+/** The failed turns after which a question lets the others' go before it. */
+export const BEHIND_AFTER = 3
+/** What a question ends as after them: the app's own words for the code («حدث خطأ من جهتنا. حاول مرة أخرى.»). */
+export const GAVE_UP = { status: 500, result: JSON.stringify({ type: 'error', code: 'server', message: '' }) } as const
+
+/** The wait before a failed turn runs again: 2 s, 4 s, 8 s … and then every minute. */
 export const backoffMs = (attempts: number) => Math.min(2 ** Math.max(1, attempts), 60) * 1000
 
 /** The part of the Durable Object's SQL storage used here (SqlStorage), so the logic runs in tests over node:sqlite. */
@@ -73,6 +86,8 @@ export function schema(sql: Sql) {
   sql.exec('CREATE TABLE IF NOT EXISTS calls (t INTEGER NOT NULL)')
   sql.exec('CREATE TABLE IF NOT EXISTS failures (t INTEGER NOT NULL, code TEXT NOT NULL, attempts INTEGER NOT NULL)')
   sql.exec('CREATE TABLE IF NOT EXISTS settings (key TEXT PRIMARY KEY, value TEXT NOT NULL)')
+  // a table and not a column, so the object that is there takes it as it is, and a version before it runs on beside it
+  sql.exec('CREATE TABLE IF NOT EXISTS behind (id TEXT PRIMARY KEY)')
 }
 
 /** The window of model calls: a call waits for its place, first come first served, and nothing is refused. */
@@ -135,13 +150,18 @@ export class Jobs {
     const id = crypto.randomUUID()
     const t = this.now()
     this.sql.exec('INSERT INTO jobs (id, input, state, next_at, created_at) VALUES (?, ?, ?, ?, ?)', id, JSON.stringify(input), 'waiting', t, t)
+    if (input.behind) this.behind(id)
     return id
   }
 
+  private behind(id: string) {
+    this.sql.exec('INSERT OR IGNORE INTO behind (id) VALUES (?)', id)
+  }
+
   /** The oldest question whose turn has come: a turn that failed waits its backoff and keeps its place, so it is taken
-   *  before those that came after it once the wait is over. */
+   *  before those that came after it once the wait is over. Those behind (above) after all the others, in their order. */
   next(): Job | null {
-    const r = this.sql.exec("SELECT seq, id, input, attempts FROM jobs WHERE state = 'waiting' AND next_at <= ? ORDER BY seq LIMIT 1", this.now()).toArray()[0]
+    const r = this.sql.exec("SELECT seq, id, input, attempts FROM jobs WHERE state = 'waiting' AND next_at <= ? ORDER BY EXISTS (SELECT 1 FROM behind WHERE behind.id = jobs.id), seq LIMIT 1", this.now()).toArray()[0]
     return r ? { seq: Number(r.seq), id: String(r.id), input: String(r.input), attempts: Number(r.attempts) } : null
   }
 
@@ -159,22 +179,28 @@ export class Jobs {
   /** The answer is made: kept for its reader, and the question and its search removed. */
   finish(id: string, status: number, result: string) {
     this.sql.exec("UPDATE jobs SET state = 'done', done_at = ?, status = ?, result = ?, input = NULL, error = NULL WHERE id = ?", this.now(), status, result, id)
+    this.sql.exec('DELETE FROM behind WHERE id = ?', id)
   }
 
-  /** A failed turn waits and runs again, without end; the failure is logged by its code and count only. */
+  /** A failed turn waits and runs again, or ends after TRIES_MAX (view: done, as GAVE_UP); logged by its code and count only. */
   fail(id: string, code: string): number {
     const r = this.sql.exec('SELECT attempts FROM jobs WHERE id = ?', id).toArray()[0]
     const attempts = Number(r?.attempts ?? 1)
     const t = this.now()
     this.sql.exec("UPDATE jobs SET state = 'waiting', next_at = ?, error = ? WHERE id = ?", t + backoffMs(attempts), code.slice(0, 120), id)
     this.sql.exec('INSERT INTO failures (t, code, attempts) VALUES (?, ?, ?)', t, code.slice(0, 120), attempts)
+    if (attempts >= TRIES_MAX) this.finish(id, GAVE_UP.status, GAVE_UP.result)
+    else if (attempts >= BEHIND_AFTER) this.behind(id)
     return attempts
   }
 
-  /** Turns left running by an object that was reset (a deploy, an eviction): waiting again, after their backoff. */
+  /** Turns left running by an object that was reset (a deploy, an eviction): waiting again, after their backoff, or ended after
+   *  TRIES_MAX as a failed one is (a question that resets the object each time). */
   recover() {
-    for (const r of this.sql.exec("SELECT id, attempts FROM jobs WHERE state = 'running'").toArray())
-      this.sql.exec("UPDATE jobs SET state = 'waiting', next_at = ? WHERE id = ?", this.now() + backoffMs(Number(r.attempts)), String(r.id))
+    for (const r of this.sql.exec("SELECT id, attempts FROM jobs WHERE state = 'running'").toArray()) {
+      if (Number(r.attempts) >= TRIES_MAX) this.finish(String(r.id), GAVE_UP.status, GAVE_UP.result)
+      else this.sql.exec("UPDATE jobs SET state = 'waiting', next_at = ? WHERE id = ?", this.now() + backoffMs(Number(r.attempts)), String(r.id))
+    }
   }
 
   view(id: string): JobView | null {

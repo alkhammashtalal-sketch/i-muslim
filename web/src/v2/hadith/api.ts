@@ -70,8 +70,21 @@ export const getQuiz = (id: string, lang: string) =>
 /** `pos`: the day's hadith's place in its own set, «N من M2» (add-on 0072-add217 §2); absent from a server before it. */
 export type DayPos = { n: number; m: number }
 // The day's hadith from the app's own files first (./day-bundle.ts, add-on 0072-add236 §2); the server route only where they are not there.
+// The language's own file not on the device yet (`pending`): the server's route, which has HadeethEnc's row in the language each day, and
+// the Arabic from the file only where it does not answer. The Arabic alone was the answer, and outside Arabic the card shows no Arabic
+// alone: with a server that has no such file the card was never there (the independent review of 27 December 2026).
 export const getToday = (lang: string) =>
-  once(`t:${lang}`, async () => (await bundledToday(lang)) ?? (await getJson<{ day: string; hadith: HadithPair | null; pos?: DayPos }>(api(`/api/today?lang=${lang}`))))
+  once(`t:${lang}`, async () => {
+    const own = await bundledToday(lang)
+    if (own && !own.pending) return own
+    try {
+      return await getJson<{ day: string; hadith: HadithPair | null; pos?: DayPos }>(api(`/api/today?lang=${lang}`))
+    } catch (e) {
+      if (!own) throw e
+      memo.delete(`t:${lang}`) // asked again when the connection is back
+      return own
+    }
+  })
 /** The day's hadith when this visit already asked for it (the home page's «حديث اليوم»), with no request of its own. */
 export const knownToday = (lang: string) => memo.get(`t:${lang}`) as ReturnType<typeof getToday> | undefined
 /** «سبب النزول» under an ayah (reply 0036 §أ; worker/src/asbab.ts): the hadiths in their order, read by key. */

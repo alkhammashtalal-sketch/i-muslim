@@ -117,6 +117,9 @@ describe('off: «اسأل» as it was (ramadan-148)', () => {
       ...['anylang/content', 'anylang/method2', 'anylang/models', 'anylang/probe', 'anylang/rich', 'anylang/spend', 'anylang/warm', 'explain', 'index', 'limits', 'llm', 'model-swap'].map((f) => `worker/src/${f}.ts`),
       ...['anylang', 'limits', 'llm'].map((f) => `worker/src/config/${f}.json`),
     ]
+    // …and the end of a question whose model never answers, and whose turn comes first (27 December 2026,
+    // ask-review-ends-1227.test.ts, queue-fair-1227.test.ts): when a turn runs and when no more, never what is asked or answered in it (held to its own lines below)
+    const QUEUE = ['worker/src/queue.ts', 'worker/src/queue-do.ts']
     const changed = execFileSync('git', ['diff', '--name-only', BASE, '--', 'worker/src', 'shared'], { cwd: ROOT, encoding: 'utf8' }).trim().split('\n').filter(Boolean)
     // …and what the ask path never reads (24 December 2026): the Hijri file as the server sends it, and the hadiths no new
     // «شارك كبطاقة» offers; and the site's own push, which gives a prayer's day its zone (25 December, times-dateline-1225)
@@ -124,8 +127,10 @@ describe('off: «اسأل» as it was (ramadan-148)', () => {
     // which carries the app's own link (27 December, share-link-1227.test.ts), and Kurdish in the languages of «معناه»
     const APART = ['shared/hijri-announced.ts', 'shared/hijri-months.ts', 'shared/app-files.ts', 'worker/src/app-files.ts', 'worker/src/app-version.ts', 'worker/src/config/app-version.json', 'worker/src/hijri-announced.ts', 'worker/src/hijri-file.ts', 'worker/src/push/schedule.ts', 'shared/unshared-hadiths.json', 'shared/unshared-hadiths.ts']
     for (const f of ['ask', 'retrieve', 'hadith', 'hadith-quiz']) expect(read(`worker/src/${f}.ts`), f).not.toMatch(/hijri-months|hijri-file|hijri-announced|app-files|app-version|push\/|unshared-hadiths/)
-    expect(changed.filter((f) => ![...ALLOWED, ...RULE, ...RULE_IN, ...APART, ...SWAP].includes(f))).toEqual([])
+    expect(changed.filter((f) => ![...ALLOWED, ...RULE, ...RULE_IN, ...APART, ...SWAP, ...QUEUE].includes(f))).toEqual([])
     const lines = (f: string) => execFileSync('git', ['diff', '-U0', BASE, '--', f], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter((l) => /^[-+](?![-+])/.test(l))
+    for (const l of lines('worker/src/queue-do.ts')) expect(l).toMatch(/TRIES_MAX|^-import \{ Gate, Jobs, |answered\(|waiters\.(get|delete)\(id\)|^[-+]\s*(\/\*\* The polls waiting .*|\})?$/)
+    for (const l of lines('worker/src/queue.ts')) expect(l).toMatch(/TRIES_MAX|GAVE_UP|BEHIND_AFTER|\bbehind\b|^-export type JobInput|^-.* ORDER BY seq LIMIT 1|^[-+]\s*(\/\/|\/\*\*|\*)|SELECT id, attempts FROM jobs WHERE state = 'running'|UPDATE jobs SET state = 'waiting', next_at = \? WHERE id|^[-+]\s*\}?$/)
     expect(lines('worker/src/index.ts')).toEqual([
       '+  /** Another runtime model, its price, and another reviewer, without a deploy of the code (src/model-swap.ts). */',
       '+  LLM_MODEL?: string',
@@ -143,7 +148,10 @@ describe('off: «اسأل» as it was (ramadan-148)', () => {
     expect(added).toEqual([
       // ask.ts
       "import { incompleteHadith } from '../../shared/incomplete-hadiths'",
+      // (whose turn it is, 27 December 2026: queue-fair-1227.test.ts)
+      "import { bump, newCallRefusal, overBurst, type NewCallRefusal } from './limits'",
       'if ([...plan.ids, ...block].some(incompleteHadith)) return null // a plan kept from before the rule: made again',
+      'const input: JobInput = { body, isEval, base: held.base ?? null, retrieved: held.retrieved ?? null, ...(!isEval && (await overBurst(env, request)) ? { behind: true } : {}) }',
       "const offered = [...(r.hadiths ?? []).map((h) => h.id), ...prevIds.filter((i) => i.startsWith('hadith:') && !incompleteHadith(i) && !(r.hadiths ?? []).some((h) => h.id === i))]",
       // hadith-quiz.ts
       "import { benefitsHidden } from '../../shared/incomplete-hadiths'",
@@ -169,8 +177,8 @@ describe('off: «اسأل» as it was (ramadan-148)', () => {
       '}',
       'const ul: UnderstoodLists = { ...ul0, hadithTerms: whole(ul0.hadithTerms), hadithPhrase: whole(ul0.hadithPhrase) }',
     ])
-    // the six lines the rules are written into, and no other, are replaced
-    expect(ruled.filter((l) => /^-(?!--)/.test(l))).toHaveLength(6)
+    // the six lines the rules are written into, the queue's two, and no other, are replaced
+    expect(ruled.filter((l) => /^-(?!--)/.test(l))).toHaveLength(8)
   })
   for (const lang of ['ar', 'en', 'ur'] as Lang[]) {
     it(`${lang}: the answer, the referral, the disputed matter, the apology and the ayah's recitation render as on ramadan-148`, () => {
@@ -442,7 +450,7 @@ describe('the privacy policy: one line in each of the ten pages', () => {
     expect(ar).toContain('يمسحان الأسئلة الأخيرة وحدها')
     expect(ar).toContain('تُحذف واحدةً واحدةً من «الإجابات» في «محفوظاتي»، أو كلها مع «احذف نشاطي»')
     expect(read('site/public/en/privacy.html')).toContain('clear the recent questions only; the answers you keep are removed one by one from «Answers» in «Saved», or all together with «Delete my activity»')
-    for (const p of pages) expect(read(`site/public/${p}`), p).toMatch(/<time datetime="2026-12-25">/)
+    for (const p of pages) expect(read(`site/public/${p}`), p).toMatch(/<time datetime="2026-12-27">/)
   })
 })
 

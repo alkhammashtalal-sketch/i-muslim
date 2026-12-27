@@ -10,7 +10,7 @@
 // alarm. A client's poll also wakes a queue whose alarm was lost (a deploy resets the object mid-turn).
 import { askQueued, type AskDeps } from './ask'
 import type { Env } from './index'
-import { Gate, Jobs, RATE_DEFAULT, RATE_MAX, schema, WAIT_MAX_MS, type JobInput, type Sql } from './queue'
+import { Gate, Jobs, RATE_DEFAULT, RATE_MAX, schema, TRIES_MAX, WAIT_MAX_MS, type JobInput, type Sql } from './queue'
 
 const SLICE_MS = 50_000
 
@@ -107,8 +107,7 @@ export class AskQueue {
       const res = await askQueued({ ...this.env, LLM_GATE: this.gate }, JSON.parse(input) as JobInput, failed, this.deps)
       if (failed.length) return this.failed(id, failed[0])
       this.jobs.finish(id, res.status, await res.text())
-      for (const w of this.waiters.get(id) ?? []) w()
-      this.waiters.delete(id)
+      this.answered(id)
     } catch (e) {
       this.failed(id, `exception: ${e instanceof Error ? e.message : String(e)}`)
     }
@@ -117,6 +116,13 @@ export class AskQueue {
   private failed(id: string, code: string) {
     const attempts = this.jobs.fail(id, code)
     console.log(JSON.stringify({ evt: 'queue_turn_failed', code: code.slice(0, 120), attempts }))
+    if (attempts >= TRIES_MAX) this.answered(id)
+  }
+
+  /** The polls waiting for it are told at once. */
+  private answered(id: string) {
+    for (const w of this.waiters.get(id) ?? []) w()
+    this.waiters.delete(id)
   }
 
   /** The alarm, when a question waits and none is set (or one is set later than the next turn). */

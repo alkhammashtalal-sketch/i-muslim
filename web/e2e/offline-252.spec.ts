@@ -55,9 +55,11 @@ for (const lang of ['ar', 'en'] as const)
     // the qudsi and day-hadith routes are never asked (the widgets' refresh asks /api/adhkar/hadith network-first and
     // takes the app's copy when refused: offline.ts networkFirst)
     // and out of Arabic the widgets' sixty days: their hadith is in that language's pack, not in the app (native/widget-data.ts), and
-    // is asked for as soon as the reminders on from the first opening have the widgets written
-    expect(refused.filter((u) => /\/api\/(qudsi|today|hadith\/)/.test(u) && !(lang !== 'ar' && u.endsWith('/api/today/days')))).toEqual([])
-    expect((await asked(page)).filter((u) => /qudsi|today/.test(u))).toEqual([])
+    // is asked for as soon as the reminders on from the first opening have the widgets written; and the day's hadith itself, asked of
+    // the server while that pack's file is not on the device (v2/hadith/api.ts getToday, 27 December 2026)
+    const packs = (u: string) => lang !== 'ar' && /\/api\/today(\/days)?(\?|$)/.test(u)
+    expect(refused.filter((u) => /\/api\/(qudsi|today|hadith\/)/.test(u) && !packs(u))).toEqual([])
+    expect((await asked(page)).filter((u) => /qudsi|today/.test(u) && !packs(u))).toEqual([])
   })
 
 test('al-Fatiha in «علّمني الصلاة» plays the app\'s own file with no connection', async ({ context, page }) => {

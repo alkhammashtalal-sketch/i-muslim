@@ -2,7 +2,9 @@
 // the Worker's own rule (worker/src/hadith.ts hadithOfDay, daySeq, daySeqIn, dayPos), from hadith-day/ar.json (the day
 // hadiths' Arabic rows by seq, with their explanations: in the app) and hadith-day/<lang>.json (that language's seqs and
 // HadeethEnc rows: with the language's content-pack download in the native app, from the server's static file on the web;
-// scripts/ingest/hadith-day-bundle.mjs). Null means the files are not there (then, and only then, the server routes).
+// scripts/ingest/hadith-day-bundle.mjs). Null means the files are not there: the server routes. `pending`: the app has the
+// Arabic file and not the language's own yet, so the server's route is asked first (./api.ts getToday) and this is the answer
+// without a connection.
 import { riyadhDayOf } from '../../native/offline-data'
 import { isNative } from '../../native/platform'
 import type { DayPos, Hadith, HadithBrief, HadithPair } from './api'
@@ -10,7 +12,7 @@ import type { DayPos, Hadith, HadithBrief, HadithPair } from './api'
 type Slim = Omit<Hadith, 'hints' | 'words' | 'reference' | 'categories'>
 type ArFile = { v: 1; n: number; long: number[]; exclude: number[]; items: Record<string, Slim>; langs?: string[] }
 type LangFile = { v: 1; lang: string; seqs: number[]; tr: Record<string, Slim> }
-export type BundledToday = { day: string; hadith: HadithPair | null; pos?: DayPos }
+export type BundledToday = { day: string; hadith: HadithPair | null; pos?: DayPos; pending?: true }
 export type BundledDays = { from: string; days: { day: string; hadith: HadithBrief | null }[] }
 
 const DAY = 86_400_000
@@ -83,7 +85,7 @@ async function load(lang: string): Promise<{ ar: ArFile; own: LangFile | null; p
   const own = await file<LangFile>(lang)
   if (own) return { ar, own, pending: false }
   // a language's file is on the device once its pack was downloaded (ensureDayFile). Until then the app, which has the Arabic
-  // file and no server to count on, answers from the Arabic one; the web build asks the server's route as before.
+  // file, answers from it where the server does not (`pending`); the web build asks the server's route as before.
   return isNative() ? { ar, own: null, pending: true } : null
 }
 
@@ -92,7 +94,7 @@ export async function bundledToday(lang: string, now = Date.now()): Promise<Bund
   const f = await load(lang)
   if (!f) return null
   const { pair, pos } = dayOf(f.ar, f.own, lang, now, f.pending)
-  return { day: riyadhDayOf(now), hadith: pair, ...(pair && pos ? { pos } : {}) }
+  return { day: riyadhDayOf(now), hadith: pair, ...(pair && pos ? { pos } : {}), ...(f.pending ? { pending: true as const } : {}) }
 }
 
 /** GET /api/today/days from the files (the widgets' days, the Worker's answer): outside Arabic only a day with
