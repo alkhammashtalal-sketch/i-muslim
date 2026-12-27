@@ -22,9 +22,9 @@ on:
         options: [store, premium]
         default: store
       server:
-        description: 'dev: vite with the v11 server; preview: the build'
+        description: 'dev: vite with the v11 server; preview: the build; native: the apps’ own build, with its content policy (no offline copy: that is made from data/)'
         type: choice
-        options: [dev, preview]
+        options: [dev, preview, native]
         default: dev
       only:
         description: 'the specs, with spaces between them'
@@ -130,6 +130,10 @@ jobs:
           [ -n "$RULES_ONLY" ] || unset RULES_ONLY
           if [ "$SERVER" = dev ]; then
             (VITE_API_PROXY=https://i-muslim-v11.alkhammashtalal.workers.dev npx vite --port 8802 --strictPort > ../vite.log 2>&1 &)
+          elif [ "$SERVER" = native ]; then
+            npx vite build --mode native > /dev/null
+            grep -q 'http-equiv="Content-Security-Policy"' dist/index.html
+            (npx vite preview --port 8802 --strictPort > ../vite.log 2>&1 &)
           else
             npx vite build > /dev/null
             if [ "$RELEASE_FLAGS" = premium ]; then
