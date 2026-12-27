@@ -135,6 +135,9 @@ function seed(settings = {}, { told = true, place = PLACE, more = {} } = {}) {
   sh(`mkdir -p /data/data/${ID}/shared_prefs`)
   adb('push', f, `/data/data/${ID}/shared_prefs/CapacitorStorage.xml`)
   sh(`chown -R ${uid}:${uid} /data/data/${ID}/shared_prefs && restorecon -R /data/data/${ID}/shared_prefs`)
+  // the folder's own label: after the app was taken off and put on again, restorecon still gave the file the label of the app before it,
+  // and the phone let the new one neither read nor write what it keeps (Android 14, run 52101822838)
+  quiet(() => sh(`chcon -R $(stat -c %C /data/data/${ID}) /data/data/${ID}/shared_prefs`))
 }
 async function start(link, { welcome = false } = {}) {
   const open = () => sh(link ? `am start -W -a android.intent.action.VIEW -d '${link}' -n ${ID}/.MainActivity` : `am start -W -n ${ID}/.MainActivity`)
@@ -255,7 +258,7 @@ function allow() {
  *  button over it, «لاحقًا» and «موافق» to their ends, and that it does not come again. */
 async function journey() {
   const J = `document.querySelector('[data-testid=journey]')`
-  const read = async () => JSON.parse(await js(`JSON.stringify((() => { const e = ${J}; if (!e) return { up: false }; const rows = (id) => [...e.querySelectorAll('[data-testid=' + id + '] li')].map((x) => x.innerText.split('\\n')[0]); return { up: true, kind: e.dataset.kind, light: e.dataset.light, on: rows('journey-on'), perms: rows('journey-perms'), wide: e.scrollWidth - e.clientWidth, long: e.scrollHeight - e.clientHeight } })())`))
+  const read = async () => JSON.parse(await js(`JSON.stringify((() => { const e = ${J}; if (!e) return { up: false }; const rows = (id) => [...(e.querySelector('[data-testid=' + id + ']') || { children: [] }).children].map((x) => x.innerText.split('\\n')[0]); return { up: true, kind: e.dataset.kind, light: e.dataset.light, on: rows('journey-on'), perms: rows('journey-perms'), wide: e.scrollWidth - e.clientWidth, long: e.scrollHeight - e.clientHeight } })())`))
   const kept = async (k) => JSON.parse(await js(`localStorage.getItem(${JSON.stringify(k)})`) ?? 'null')
   const is = (ok, name, more = '') => (ok || bad++, say(`${ok ? 'PASS' : 'FAIL'} ${name}${more && `: ${more}`}`))
   const alarms = () => Number(quiet(() => sh(`dumpsys alarm | grep -c '${ID}'`), '0')) || 0
@@ -1029,7 +1032,19 @@ async function place() {
   }
   const kept = async () => JSON.parse((await js(`localStorage.getItem('muslim.place.v1')`)) ?? 'null')
   const km = (p) => Math.round(111.2 * Math.hypot(p.lat - PLACE.lat, (p.lng - PLACE.lng) * Math.cos((PLACE.lat * Math.PI) / 180)) * 10) / 10
-  const fix = () => quiet(() => adb('emu', 'geo', 'fix', String(PLACE.lng), String(PLACE.lat)))
+  // What the phone knows of its place: its satellites alone (`geo fix`), or the network's as well, which is what an approximate reading
+  // goes by on a phone in a person's hand and an emulator has none of (a provider put there by the phone's own command; from Android 12)
+  let net = false
+  const network = (on) => {
+    if (on === net) return
+    quiet(() => sh('appops set com.android.shell android:mock_location allow'))
+    for (const c of on ? ['add-test-provider network --requiresNetwork', 'set-test-provider-enabled network true'] : ['remove-test-provider network']) say(`   ${c}: ${quiet(() => sh(`cmd location providers ${c} 2>&1`)).split('\n')[0] || 'done'}`)
+    net = on
+  }
+  const fix = () => {
+    quiet(() => adb('emu', 'geo', 'fix', String(PLACE.lng), String(PLACE.lat)))
+    if (net) quiet(() => sh(`cmd location providers set-test-provider-location network --location ${PLACE.lat},${PLACE.lng} --accuracy 900`))
+  }
   // the times page with no place, its sheet, the button; then what the phone asks, and what the app says and keeps
   const mine = async (name, answer) => {
     fix()
@@ -1066,20 +1081,35 @@ async function place() {
     for (const k of RUN) quiet(() => sh(`pm revoke ${ID} android.permission.${k}`))
     seed({}, { place: null })
   }
-  await scene('a new phone, the place allowed', async () => {
-    none()
-    const r = await mine('allowed', allow)
-    is(r.held.precise === 'not held' && r.held.approximate === 'true', 'the approximate one alone is held', JSON.stringify(r.held))
-    is(r.asked.length === 1, 'the phone asks once', r.asked.join('; '))
-    is(r.place?.source === 'gps' && km(r.place) < 12, 'the place is read with it', r.place ? `${km(r.place)} km from where the phone is` : `none; the app says «${r.says}»`)
-  })
+  const old = process.env.OLD_APK && fs.existsSync(process.env.OLD_APK)
+  if (old)
+    await scene('for comparison, the app that holds the precise one, both allowed, the satellites alone', async () => {
+      adb('uninstall', ID)
+      adb('install', '-r', '-g', process.env.OLD_APK)
+      seed({}, { place: null })
+      const r = await mine('before', allow)
+      say(`   ${JSON.stringify(r.held)}: ${r.place ? `read, ${km(r.place)} km from where the phone is` : `not read; the app says «${r.says}»`}`)
+      adb('uninstall', ID)
+      adb('install', '-r', process.env.APK)
+    })
+  for (const n of [false, true])
+    await scene(`a new phone, the place allowed, ${n ? 'the network’s place too' : 'the satellites alone'}`, async () => {
+      if (n && parseFloat(process.env.API) < 31) return say('   no such command on this Android')
+      network(n)
+      none()
+      const r = await mine(n ? 'allowed-network' : 'allowed', allow)
+      is(r.held.precise === 'not held' && r.held.approximate === 'true', 'the approximate one alone is held', JSON.stringify(r.held))
+      is(r.asked.length === 1, 'the phone asks once', r.asked.join('; '))
+      is(r.place?.source === 'gps' && km(r.place) < 12, 'the place is read with it', r.place ? `${km(r.place)} km from where the phone is` : `none; the app says «${r.says}»`)
+      if (!r.place) say(`   ${quiet(() => sh('dumpsys location')).split('\n').filter((l) => /last (coarse )?location=|enabled=|^ {2}\w+ provider/.test(l)).slice(0, 14).map((l) => l.trim().slice(0, 110)).join('\n   ')}`)
+    })
   await scene('refused', async () => {
     none()
     const r = await mine('refused', refuse)
     say(`   ${r.asked.join('; ')}`)
     is(!r.place && r.asked.length >= 1 && r.says.length > 10, 'no place, and the app says what to do', r.says)
   })
-  if (process.env.OLD_APK && fs.existsSync(process.env.OLD_APK))
+  if (old)
     await scene('updated from an app that held the precise one, allowed', async () => {
       adb('uninstall', ID)
       adb('install', '-r', process.env.OLD_APK)
@@ -1091,8 +1121,10 @@ async function place() {
       const after = held()
       is(after.precise === 'not held' && after.approximate === 'true', 'after the update: the approximate one alone, still allowed', JSON.stringify(after))
       await start('imuslim://today/times')
-      for (const end = Date.now() + 60_000; Date.now() < end && !(km(await kept()) < 12); await sleep(3000)) fix()
-      is(km(await kept()) < 12, 'its place is read again by itself at the opening', `${km(await kept())} km from where the phone is`)
+      // (55 km off is another city: the reading waits for the person's word, on the times page)
+      const read = async () => JSON.parse((await js(`localStorage.getItem('muslim.place.pending.v1')`)) ?? 'null') ?? (await kept())
+      for (const end = Date.now() + 60_000; Date.now() < end && !(km(await read()) < 12); await sleep(3000)) fix()
+      is(km(await read()) < 12, 'its place is read again by itself at the opening', `${km(await read())} km from where the phone is`)
       is(!allow(), 'and nothing is asked')
       shot('place-updated')
     })
