@@ -816,6 +816,8 @@ final class MSBuild {
     var texts: [MSTextOp] = []
     var frame: Color = MSC.frame
     var rosettes = false
+    /// The occasion's ornament hangs in the sky's end corner (SunPathWidget.swift seasonInSky): no star behind it or against its foot.
+    var hung: [SunDir.Rect] = []
 
     init(_ m: MSModel, _ size: MSSize, acc: Bool) {
         self.m = m
@@ -992,8 +994,9 @@ enum MSParts {
 // MARK: - The three looks
 
 enum MSLayouts {
-    static func build(_ look: MSLook, _ size: MSSize, _ m: MSModel, acc: Bool) -> MSBuild {
+    static func build(_ look: MSLook, _ size: MSSize, _ m: MSModel, acc: Bool, season: Bool = false) -> MSBuild {
         let b = MSBuild(m, size, acc: acc)
+        if season { b.hung = [SunDir.Rect(x0: Double(b.ltr ? b.W - 112 : 36), y0: 0, x1: Double(b.ltr ? b.W - 36 : 112), y1: 112)] }
         switch look {
         case .lapis: lapis(b, size)
         case .gilded: gilded(b, size)
@@ -1019,7 +1022,7 @@ enum MSLayouts {
                 let list = size == .small ? MSStars.smallA : size == .medium ? MSStars.mediumA : MSStars.largeA
                 let cr: (CGFloat, CGFloat, CGFloat) = size == .small ? (60, 58, 14) : size == .medium ? (150, 66, 19) : (150, 96, 20)
                 MSArt.nightSky(p, geo, rtl: m.rtl, moon: (ltr ? W - cr.0 : cr.0, cr.1, cr.2), floor: LAP, n: size == .small ? 24 : size == .medium ? 55 : 90,
-                               sparks: size == .small ? list.count : size == .medium ? 22 : 34)
+                               sparks: size == .small ? list.count : size == .medium ? 22 : 34, avoid: b.hung)
                 MSArt.moonPic(p, ltr ? W - cr.0 : cr.0, cr.1, cr.2)
             } else {
                 MSArt.warmth(p, W: W, y0: g.hz - 58 * k, y1: LAP)
@@ -1062,7 +1065,7 @@ enum MSLayouts {
                 let list = size == .small ? MSStars.smallB : size == .medium ? MSStars.mediumB : MSStars.largeB
                 let cr: (CGFloat, CGFloat, CGFloat) = size == .small ? (62, 60, 14) : size == .medium ? (152, 70, 19) : (152, 98, 20)
                 MSArt.nightSky(p, geo, rtl: m.rtl, moon: (ltr ? W - cr.0 : cr.0, cr.1, cr.2), floor: g.hz, n: size == .small ? 24 : size == .medium ? 55 : 90,
-                               sparks: size == .small ? list.count : size == .medium ? 22 : 34)
+                               sparks: size == .small ? list.count : size == .medium ? 22 : 34, avoid: b.hung)
                 MSArt.moonPic(p, ltr ? W - cr.0 : cr.0, cr.1, cr.2)
             }
             MSArt.arc(p, m, g, solid: pal.solid, dash: pal.dash)
@@ -1318,11 +1321,12 @@ struct ManuscriptSunView: View {
     @Environment(\.mwFullColor) private var fullColor
     @Environment(\.mwShowsBackground) private var showsBackground
     @Environment(\.mwImages) private var images
+    @Environment(\.mwSeason) private var season
 
     var body: some View {
         // one ink where the system draws the ground: the tinted and clear modes, and StandBy (no container background)
         let plain = !fullColor || !showsBackground
-        let b = MSLayouts.build(look, size, m, acc: plain)
+        let b = MSLayouts.build(look, size, m, acc: plain, season: season != nil && !plain)
         GeometryReader { geo in
             let board = size.board
             let s = Board.scale(geo.size, board: board)

@@ -1,3 +1,4 @@
+import CoreText
 import SwiftUI
 import WatchKit
 
@@ -155,7 +156,10 @@ struct SunFace: View {
     /// Where no star falls (premium.py screen2): the text and the ground, round the sun and the moon, and round every
     /// time's star.
     var clear: [CGRect] {
-        var c = [WatchSun.textClear, WatchSun.groundClear] + WatchSeason.patch(w.model.season(at: w.now), rtl: direction == .rightToLeft)
+        let rtl = direction == .rightToLeft
+        var c = [WatchSun.textClear, WatchSun.groundClear] + WatchSeason.patch(w.model.season(at: w.now), rtl: rtl)
+        // the system's clock, at the end of the reading: at night a star stood behind its first figure (seen on 41 and 49 mm, 27 December 2026)
+        c.append(CGRect(x: rtl ? 0 : 226, y: 8, width: 102, height: 60))
         if let t = w.sunT { let p = WatchSun.point(t); c.append(CGRect(x: p.x - 34, y: p.y - 34, width: 68, height: 68)) }
         if w.sunT == nil, w.sky == "night", let t = w.moonT { let p = WatchSun.point(t); c.append(CGRect(x: p.x - 30, y: p.y - 30, width: 60, height: 60)) }
         for key in ["fajr", "sunrise", "dhuhr", "asr", "maghrib", "isha"] {
@@ -186,10 +190,14 @@ struct SunText: View {
                 InkLine(text: f.time.name, font: WA.amiriBold, size: max(70 * k, 34), box: max(70 * k, 34) * 1.1, color: quiet ? WA.aodName : WA.countdown)
                 InkLine(text: adhan, font: WT.plexName(.medium), size: 24 * k, box: 24 * 1.3 * k, color: quiet ? WA.aodCount : WA.paper)
             } else {
-                let l1 = f.stage >= .near ? words.soon : (f.time.prayer ? words.adhan.replacingOccurrences(of: "{t}", with: f.time.text) : f.time.text)
+                let adhan = words.adhan.replacingOccurrences(of: "{t}", with: f.time.text)
+                // between the system's clock and the other side's same room: where «the adhan» and its time are wider than that (Malayalam, over
+                // the clock's figures), the time alone, whose prayer is named under it
+                let room = 152 * k
+                let l1 = f.stage >= .near ? words.soon : (f.time.prayer && Self.wide(adhan, 17 * k) <= room ? adhan : f.time.text)
                 let l1c = quiet ? WA.aodLine : (f.stage >= .near ? WA.countdown : WA.gold2)
                 let cs = max((f.stage == .near ? 52 : 44) * k, 26)
-                InkLine(text: l1, font: WT.plexName(.medium), size: 17 * k, box: 17 * 1.5 * k, color: l1c)
+                InkLine(text: l1, font: WT.plexName(.medium), size: 17 * k, box: 17 * 1.5 * k, color: l1c).frame(maxWidth: room)
                 InkLine(text: f.time.name, font: WA.amiriBold, size: max(62 * k, 34), box: max(62 * k, 34) * 1.1, color: quiet ? WA.aodName : WA.nameInk)
                 countdown(cs)
             }
@@ -197,6 +205,13 @@ struct SunText: View {
         .shadow(color: shadow, radius: 7 * k, x: 0, y: 2 * k)
         .padding(.top, (f.stage == .now ? 34 : 26) * k)
         .environment(\.layoutDirection, rtl ? .rightToLeft : .leftToRight)
+    }
+
+    /// How wide the first line is, with the system's own letters where Plex has none.
+    private static func wide(_ text: String, _ size: CGFloat) -> CGFloat {
+        let font = CTFontCreateWithName(WT.plexName(.medium) as CFString, size, nil)
+        let line = CTLineCreateWithAttributedString(NSAttributedString(string: text, attributes: [NSAttributedString.Key(kCTFontAttributeName as String): font]))
+        return CGFloat(CTLineGetTypographicBounds(line, nil, nil, nil))
     }
 
     @ViewBuilder private func countdown(_ size: CGFloat) -> some View {
@@ -232,7 +247,7 @@ struct ShamsaScreen: View {
                 BoardFrame { k, size in
                     ZStack {
                         if quiet { Color.black } else {
-                            SkyGround(k: k, state: w.sky, clear: [CGRect(x: 14, y: 30, width: 300, height: 300)], seed: 11, starOpacity: 1, twinkle: twinkle)
+                            SkyGround(k: k, state: w.sky, clear: [CGRect(x: 14, y: 30, width: 300, height: 300), CGRect(x: 40, y: 310, width: 248, height: 74)], seed: 11, starOpacity: 1, twinkle: twinkle)
                         }
                         VStack(spacing: 0) {
                             ShamsaMedal(d: 300 * k, visible: nil, stage: f.stage, done: f.done(now), tint: quiet, rim: false) {

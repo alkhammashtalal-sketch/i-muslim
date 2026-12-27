@@ -224,9 +224,12 @@ struct SeasonMark: View {
         }
     }
 
-    /// No star of the sky behind it: the end's upper corner, kept clear while it hangs there (SkyStarField, in parts of the box).
-    static func sky(_ season: String?, from x: CGFloat = 0.76, down h: CGFloat = 0.5) -> [SkyClear] {
-        season == nil ? [] : [.rect(x, 0, 1 - x, h)]
+    /// No star of the sky behind it or against its foot: the end's upper corner, 44 by 66 of the board's points, kept clear in every sky
+    /// while it hangs (SkyStars, in parts of the box).
+    static func sky(_ season: String?, in box: CGSize, s: CGFloat) -> [SkyClear] {
+        guard season != nil, box.width > 0, box.height > 0 else { return [] }
+        let w = min(1, 44 * s / box.width), h = min(1, 66 * s / box.height)
+        return [.rect(1 - w, 0, w, h)]
     }
 
     var body: some View {
@@ -452,11 +455,12 @@ struct SkyStars: View {
     var clear: [SkyClear] = []
     var seed: UInt32 = 1
     @Environment(\.layoutDirection) private var direction
+    @Environment(\.mwSeason) private var season
 
     var body: some View {
         GeometryReader { geo in
             let rtl = direction == .rightToLeft
-            let places = clear.map { c -> SkyClear in
+            let places = (clear + SeasonMark.sky(season, in: geo.size, s: s)).map { c -> SkyClear in
                 var m = c
                 if rtl { m.x = 1 - c.x - c.w }
                 return m

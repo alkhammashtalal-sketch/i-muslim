@@ -531,8 +531,8 @@ struct AdhkarPagesView: View {
     /// fits beside it, and in the small one nothing.
     static func spot(_ family: String, list: Bool) -> SeasonSpot {
         switch family {
-        case "large": return list ? .hang(11) : .slim(20)
-        case "medium": return .slim(16)
+        case "large": return list ? .hang(11) : .slim(17)
+        case "medium": return .slim(14)
         default: return list ? .slim(14) : .none
         }
     }

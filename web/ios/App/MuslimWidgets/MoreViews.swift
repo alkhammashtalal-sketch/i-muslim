@@ -247,7 +247,8 @@ struct DaySmallView: View {
                     }
                     .padding(.horizontal, 14 * s)
                     .padding(.vertical, 13 * s)
-                    InsetFrame(color: MW.frameOnSky, s: s, season: .slim(14))
+                    // (no ornament: the weather stands in one corner and the day's name in the other)
+                    InsetFrame(color: MW.frameOnSky, s: s, season: .none)
                 }
                 .accessibilityElement(children: .combine)
             }
@@ -552,7 +553,6 @@ struct QudsiView: View {
     var date: Date
     var large: Bool
     @Environment(\.mwFullColor) private var fullColor
-    @Environment(\.mwSeason) private var season
 
     var body: some View {
         let board = large ? Board.large : Board.medium
@@ -560,7 +560,7 @@ struct QudsiView: View {
             MWCanvas(board: board, rtl: data.rtl, lang: data.lang) { s, size in
                 VStack(spacing: 0) {
                     ZStack {
-                        SkyBackground(s: s, clear: [.rect(0.18, 0, 0.64, 1)] + SeasonMark.sky(season, from: 0.82, down: 1), seed: 22)
+                        SkyBackground(s: s, clear: [.rect(0.18, 0, 0.64, 1)], seed: 22)
                         VStack(spacing: 1 * s) {
                             Text(more.labels.qudsi)
                                 .font(MWFont.amiri((large ? 20 : 16) * s, bold: true))

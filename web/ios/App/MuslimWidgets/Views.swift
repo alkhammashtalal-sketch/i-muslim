@@ -812,7 +812,6 @@ struct NextPrayerSmall: View {
     var date: Date
     var data: WidgetData?
     @Environment(\.mwLiveTimers) private var live
-    @Environment(\.mwSeason) private var season
 
     var body: some View {
         switch state {
@@ -824,7 +823,7 @@ struct NextPrayerSmall: View {
                 ZStack {
                     // The stars at the end, above the countdown: the text runs from the start, the countdown and
                     // the place across the foot.
-                    SkyBackground(s: s, clear: [.rect(0, 0, 0.66, 1), .rect(0, 0.56, 1, 0.44)] + SeasonMark.sky(season), seed: 11)
+                    SkyBackground(s: s, clear: [.rect(0, 0, 0.66, 1), .rect(0, 0.56, 1, 0.44)], seed: 11)
                     VStack(alignment: .leading, spacing: 0) {
                         Text(data.labels.nextPrayer)
                             .font(MWFont.plex(12 * s, .semibold))
@@ -1141,7 +1140,6 @@ struct TodayTimesView: View {
 struct MawaqifView: View {
     var data: WidgetData?
     @Environment(\.mwImages) private var images
-    @Environment(\.mwSeason) private var season
 
     static let ids = ["travel", "sleep", "waking", "home", "mosque", "food", "distress", "all"]
 
@@ -1164,7 +1162,7 @@ struct MawaqifView: View {
                 VStack(spacing: 0) {
                     ZStack {
                         // The title at the start; the stars at the end.
-                        SkyBackground(s: s, clear: [.rect(0, 0, 0.72, 1)] + SeasonMark.sky(season), seed: 13)
+                        SkyBackground(s: s, clear: [.rect(0, 0, 0.72, 1)], seed: 13)
                         Text(title)
                             .font(MWFont.plex(30 * s, .bold))
                             .foregroundColor(MW.paper)
@@ -1440,7 +1438,7 @@ struct AyahView: View {
                         .padding(.leading, 18 * s)
                         .padding(.trailing, 16 * s)
                     }
-                    InsetFrame(color: MW.frameOnPaper, s: s, season: .slim(16))
+                    InsetFrame(color: MW.frameOnPaper, s: s, season: .slim(15))
                 }
             }
         } else {

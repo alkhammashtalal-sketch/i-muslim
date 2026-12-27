@@ -286,12 +286,33 @@ describe('the widgets', () => {
     expect(swift).toContain('if lamp { return hung(7.5, w) }')
     expect(swift).toContain('let d = min(12, room - 6.5)')
     expect(swift).toContain('return CGRect(x: 11.9 - d / 2, y: 11.9 - d / 2, width: d, height: d)')
-    for (const room of [14, 16, 18, 20, 22]) {
+    for (const room of [14, 15, 16, 17, 18, 20, 22]) {
       expect(7.5 + Math.min(10, room - 8.5), `lamp ${room}`).toBeLessThanOrEqual(room - 1)
       // the star on the corner: clear of the words' own corner (as far in from the top as from the side, less a little)
       const d = Math.min(12, room - 6.5)
       expect(Math.hypot(room - 11.9, Math.max(0, Math.min(room, 13) - 11.9)), `star ${room}`).toBeGreaterThan(room >= 18 ? d / 2 : 0)
     }
+  })
+  it('as seen on every size (27 December 2026): none where both corners hold words, in the large sun widgets too, and no star of any sky behind it', () => {
+    const dir = 'web/ios/App/MuslimWidgets'
+    const theme = read(`${dir}/Theme.swift`)
+    // every sky, not the ones that remember to ask
+    expect(theme).toContain('let places = (clear + SeasonMark.sky(season, in: geo.size, s: s)).map')
+    expect(theme).toContain('let w = min(1, 44 * s / box.width), h = min(1, 66 * s / box.height)')
+    // the small day and its weather: the temperature in one corner, the day’s name in the other
+    expect(read(`${dir}/MoreViews.swift`)).toMatch(/nextLine\(data, s\)[\s\S]{0,400}season: \.none\)/)
+    // the adhkar’s band: clear of its gold edge and of «1 / 12»
+    expect(read(`${dir}/PagedViews.swift`)).toMatch(/case "large": return list \? \.hang\(11\) : \.slim\(17\)\s*case "medium": return \.slim\(14\)/)
+    // «مسار الشمس»: the sky look has the place’s name there; A and B from the medium up, their night’s stars kept off it
+    expect(read(`${dir}/SunPathWidget.swift`)).toContain('SunPathMediumView(data: entry.data, date: entry.date).sunPathBackground(entry)')
+    expect(read(`${dir}/SunPathLook.swift`)).toContain('.seasonInSky(size != .small && entry.look != .shamsa ? entry.data : nil')
+    expect(read(`${dir}/ManuscriptSun.swift`).match(/avoid: b\.hung\)/g)).toHaveLength(2)
+  })
+  it('the watch: no star behind the system’s clock nor under the date, and a first line that would reach the clock says the time alone', () => {
+    const h = read('web/ios/App/MuslimWatch/HomeScreen.swift')
+    expect(h).toContain('c.append(CGRect(x: rtl ? 0 : 226, y: 8, width: 102, height: 60))')
+    expect(h).toContain('CGRect(x: 40, y: 310, width: 248, height: 74)')
+    expect(h).toContain('Self.wide(adhan, 17 * k) <= room ? adhan : f.time.text')
   })
 
   let javac = true

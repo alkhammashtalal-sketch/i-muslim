@@ -30,14 +30,18 @@ extension View {
         environment(\.layoutDirection, SunDir.rtl(data?.lang ?? MWFallback.lang) ? .rightToLeft : .leftToRight)
     }
 
-    /// The occasion's ornament in the medium's sky, past its corner, where the path never comes (it rises from the horizon under it).
-    func seasonInSky(_ data: WidgetData?, _ date: Date) -> some View {
-        overlay(
-            ModeReader {
-                GeometryReader { geo in SeasonMark(spot: .at(x: 38, w: 12), s: Board.scale(geo.size, board: Board.medium)) }
-            }
-            .environment(\.mwSeason, data?.season(at: date))
-        )
+    /// The occasion's ornament in the sky of the medium's and the large's boards A and B, past its corner, where the path never comes (it
+    /// rises from the horizon under it) and no word stands. The small one's corner has the crescent, C's the path, and in the sky look the
+    /// place's name: none there (seen on every size, 27 December 2026).
+    func seasonInSky(_ data: WidgetData?, _ date: Date, board: CGSize = Board.medium) -> some View {
+        let season = data?.season(at: date)
+        return environment(\.mwSeason, season)
+            .overlay(
+                ModeReader {
+                    GeometryReader { geo in SeasonMark(spot: .at(x: 38, w: 12), s: Board.scale(geo.size, board: board)) }
+                }
+                .environment(\.mwSeason, season)
+            )
     }
 
     @ViewBuilder func sunPathBackground(_ entry: MuslimEntry) -> some View {
@@ -111,7 +115,7 @@ struct SunPathEntryView: View {
         } else if family == .systemSmall {
             SunPathSmallView(data: entry.data, date: entry.date).sunPathBackground(entry)
         } else if family == .systemMedium {
-            SunPathMediumView(data: entry.data, date: entry.date).seasonInSky(entry.data, entry.date).sunPathBackground(entry)
+            SunPathMediumView(data: entry.data, date: entry.date).sunPathBackground(entry)
         } else {
             SunPathLargeView(data: entry.data, date: entry.date).sunPathBackground(entry)
         }
