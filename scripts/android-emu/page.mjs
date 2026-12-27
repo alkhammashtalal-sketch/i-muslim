@@ -10,6 +10,7 @@
 // Node alone (24: fetch and WebSocket are built in); nothing to install.
 import { execFileSync } from 'node:child_process'
 import fs from 'node:fs'
+import zlib from 'node:zlib'
 import path from 'node:path'
 
 const ADB = path.join(process.env.ANDROID_HOME, 'platform-tools/adb')
@@ -866,11 +867,101 @@ async function typing(homes = 0) {
   }
 }
 
+// ---- the home drawn with pieces of itself in the wrong place (27 December: web views 124 and 133, after the first opening's page
+// closes and once the home is moved; its own picture is right, and so are the Quran's and the times' pages). `tile`: the home as it
+// is and without one kind of thing at a time; each time what the phone shows is measured against the page's own picture.
+/** A PNG as { w, h, at(x, y) → [r, g, b] }: 8 bits a channel, as screencap and the page's own pictures are. */
+function png(buf) {
+  let at = 8, w = 0, h = 0, n = 4
+  const parts = []
+  while (at < buf.length) {
+    const len = buf.readUInt32BE(at), type = buf.toString('latin1', at + 4, at + 8), d = buf.subarray(at + 8, at + 8 + len)
+    if (type === 'IHDR') (w = d.readUInt32BE(0), h = d.readUInt32BE(4), n = d[9] === 6 ? 4 : 3)
+    if (type === 'IDAT') parts.push(d)
+    at += len + 12
+  }
+  const raw = zlib.inflateSync(Buffer.concat(parts)), row = w * n, px = Buffer.alloc(row * h)
+  for (let y = 0; y < h; y++) {
+    const f = raw[y * (row + 1)]
+    for (let x = 0; x < row; x++) {
+      const v = raw[y * (row + 1) + 1 + x], a = x >= n ? px[y * row + x - n] : 0, b = y ? px[(y - 1) * row + x] : 0, c = y && x >= n ? px[(y - 1) * row + x - n] : 0
+      const q = a + b - c, [pa, pb, pc] = [Math.abs(q - a), Math.abs(q - b), Math.abs(q - c)]
+      px[y * row + x] = v + (f === 1 ? a : f === 2 ? b : f === 3 ? (a + b) >> 1 : f === 4 ? (pa <= pb && pa <= pc ? a : pb <= pc ? b : c) : 0)
+    }
+  }
+  return { w, h, at: (x, y) => { const i = Math.min(h - 1, y) * row + Math.min(w - 1, x) * n; return [px[i], px[i + 1], px[i + 2]] } }
+}
+/** The share, in hundredths, of the page's 24-point squares that the phone shows otherwise than the page's own picture. */
+function apart(phone, own) {
+  const Q = 24, mean = (p, x, y) => { const t = [0, 0, 0]; let k = 0; for (let j = 2; j < Q; j += 5) for (let i = 2; i < Q; i += 5) { const c = p.at(x + i, y + j); t[0] += c[0]; t[1] += c[1]; t[2] += c[2]; k++ } return t.map((v) => v / k) }
+  let best = 100
+  for (let top = 0; top <= phone.h - own.h + 4; top += 3) {
+    let off = 0, all = 0
+    for (let y = 0; y + Q < own.h; y += Q * 2) for (let x = 0; x + Q < Math.min(own.w, phone.w); x += Q * 2) { const a = mean(own, x, y), b = mean(phone, x, y + top); all++; if (Math.max(...a.map((v, i) => Math.abs(v - b[i]))) > 22) off++ }
+    best = Math.min(best, (100 * off) / all)
+  }
+  return Math.round(best * 10) / 10
+}
+async function tile() {
+  const none = (sel, css) => `${sel}{${css.split(';').map((c) => `${c}!important`).join(';')}}`
+  const ALL = '*,*::before,*::after'
+  const DRESS = [
+    ['as-it-is', ''],
+    ['no-mask', none(ALL, '-webkit-mask-image:none;mask-image:none;-webkit-backdrop-filter:none;backdrop-filter:none;filter:none;mix-blend-mode:normal;isolation:auto')],
+    ['no-pictures', none(ALL, 'background-image:none;border-image:none') + none('img', 'visibility:hidden')],
+    ['no-svg', none('svg', 'display:none')],
+    ['no-shadow', none(ALL, 'text-shadow:none;box-shadow:none')],
+    ['no-canvas', none('canvas', 'display:none')],
+    ['no-motion', none(ALL, 'animation:none;transition:none;will-change:auto')],
+    ['no-hero', none('.mh-hero', 'display:none')],
+    ['no-bar', none('.v2-nav', 'display:none')],
+    ['as-it-is-again', ''],
+  ]
+  for (const [name, css] of DRESS) {
+    try {
+      seed()
+      await start()
+      if (css) await js(`(() => { const s = document.createElement('style'); s.textContent = ${JSON.stringify(css)}; document.head.appendChild(s) })()`)
+      await sleep(3000)
+      const seen = []
+      const look = async (when) => {
+        const file = `tile-${name}-${when}`
+        shot(file)
+        const own = Buffer.from((await cdp('Page.captureScreenshot', { format: 'png' })).data, 'base64')
+        fs.writeFileSync(path.join(OUT, `${file}-own.png`), own)
+        seen.push(`${when} ${apart(png(fs.readFileSync(path.join(OUT, `${file}.png`))), png(own))}`)
+      }
+      const move = async (from, to) => {
+        await cdp('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [{ x: 200, y: from }] })
+        for (let i = 1; i <= 10; i++) (await cdp('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [{ x: 200, y: from + ((to - from) * i) / 10 }] }), await sleep(40))
+        await cdp('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] })
+        await sleep(3500)
+      }
+      await look('rest')
+      await move(620, 220)
+      await look('moved')
+      await move(620, 120)
+      await look('further')
+      await move(200, 640)
+      await move(200, 640)
+      await look('back')
+      say(`   ${name}: of the squares shown otherwise than drawn, in hundredths: ${seen.join(', ')}`)
+    } catch (e) {
+      bad++
+      say(`FAIL ${name}: stopped, ${e.message.split('\n')[0]}`)
+    }
+  }
+}
+
 const what = process.argv[2]
 // the phone's own keyboard comes though the emulator has one of its own (Android 10's image kept it away)
 if (['typing', 'bars'].includes(what)) quiet(() => sh('settings put secure show_ime_with_hard_keyboard 1'))
 if (what === 'typing') {
   await typing(Number(process.argv[3]) || 0)
+  process.exit(bad ? 1 : 0)
+}
+if (what === 'tile') {
+  await tile()
   process.exit(bad ? 1 : 0)
 }
 if (what === 'bars') {
