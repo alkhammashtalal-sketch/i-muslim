@@ -56,6 +56,17 @@
   opacity: 0.34;
 }
 
+/* near the Kaaba (daily/near-kaaba.ts): said before the direction's own words */
+.qb-near {
+  max-width: 21.5rem;
+  margin: 12px auto 4px;
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  text-align: center;
+  text-wrap: balance;
+  color: var(--text);
+}
+
 /* ---------- What to do now ---------- */
 .qb-say {
   text-align: center;

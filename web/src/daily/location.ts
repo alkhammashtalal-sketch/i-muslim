@@ -109,11 +109,15 @@ async function locateNative(timeoutMs: number): Promise<Place> {
   } catch {
     // Refused now or before («denied»), or no fix / location services off («unavailable»): the same two messages.
     const st = await Geolocation.checkPermissions().catch(() => null)
-    throw new Error(st?.location === 'denied' ? 'denied' : 'unavailable')
+    throw new Error(st && locationRefused(st) ? 'denied' : 'unavailable')
   } finally {
     clearTimeout(timer)
   }
 }
+
+/** The person refused the location. The approximate one is enough, and on Android the only one asked for (AndroidManifest.xml):
+ *  `location` there is both together, and says «denied» of a phone that gave the approximate one. */
+export const locationRefused = (st: { location: string; coarseLocation?: string }): boolean => (st.coarseLocation ?? st.location) === 'denied'
 
 /** The located place a refresh replaced, or null. */
 export function previousPlace(storage: Pick<Storage, 'getItem'> | undefined = deviceStorage): Place | null {

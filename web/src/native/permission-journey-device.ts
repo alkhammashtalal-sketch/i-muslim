@@ -107,7 +107,7 @@ export async function checkPerm(p: Perm, once: PermState = 'prompt'): Promise<Pe
     case 'location': {
       const { Geolocation } = await import('@capacitor/geolocation')
       const st = await Geolocation.checkPermissions()
-      return st.coarseLocation === 'granted' ? 'granted' : answer(st.location, once)
+      return answer(st.coarseLocation ?? st.location, once)
     }
     case 'notifications':
       return answer((await LocalNotifications.checkPermissions()).display, once)
@@ -135,8 +135,9 @@ export async function requestPerm(p: Perm): Promise<PermState> {
   switch (p) {
     case 'location': {
       const { Geolocation } = await import('@capacitor/geolocation')
-      const st = await Geolocation.requestPermissions({ permissions: ['location', 'coarseLocation'] })
-      return st.coarseLocation === 'granted' ? 'granted' : answer(st.location)
+      // the approximate one alone (AndroidManifest.xml; the iPhone has one prompt for both)
+      const st = await Geolocation.requestPermissions({ permissions: ['coarseLocation'] })
+      return answer(st.coarseLocation ?? st.location)
     }
     case 'notifications':
       return answer((await LocalNotifications.requestPermissions()).display)

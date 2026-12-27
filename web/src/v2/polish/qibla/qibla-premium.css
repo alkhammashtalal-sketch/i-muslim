@@ -203,6 +203,16 @@
   color: #ece8f4;
   font-variant-numeric: tabular-nums;
 }
+/* near the Kaaba (daily/near-kaaba.ts): said before the direction's own words */
+.qp .qp-near {
+  max-width: 22.5rem;
+  margin: 0 auto 10px;
+  font-size: 0.9375rem;
+  line-height: 1.7;
+  text-align: center;
+  text-wrap: balance;
+  color: #ece8f4;
+}
 .qp .qp-chip {
   display: inline-flex;
   align-items: center;

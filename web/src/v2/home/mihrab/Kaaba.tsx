@@ -16,6 +16,7 @@ import { pickSource } from '../sky/QiblaGem'
 import { G, G2, GD, GL, kaabaPolys, starPts } from './geo'
 import { arrowAngle, kaabaStateOf, type KaabaState } from './kaaba-state'
 import { mihrabText, qiblaDegText } from './strings'
+import { locationRefused } from '../../../daily/location'
 import { langMeta } from '../../../i18n'
 
 const OFF: GemState = { sensor: 'off', heading: null, turn: null, aligned: false, note: null }
@@ -24,7 +25,7 @@ const OFF: GemState = { sensor: 'off', heading: null, turn: null, aligned: false
 async function locationOff(): Promise<boolean> {
   const { Geolocation } = await import('@capacitor/geolocation')
   try {
-    return (await Geolocation.checkPermissions()).location === 'denied'
+    return locationRefused(await Geolocation.checkPermissions())
   } catch {
     return true
   }

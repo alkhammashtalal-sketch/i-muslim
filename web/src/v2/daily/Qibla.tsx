@@ -12,6 +12,7 @@
 // (@capacitor/haptics in the app), not again until the phone has turned more than 8° away and come back.
 import { lazy, memo, Suspense, useEffect, useId, useRef, useState } from 'react'
 import { askCompassPermission, headingFromNative, norm360, qiblaBearing, smoothHeading, trueFromAndroidAlpha, trueFromIosHeading, turnBy, weakCalibration } from '../../daily/qibla'
+import { nearKaaba, nearKaabaText } from '../../daily/near-kaaba'
 import { tapLight } from '../../native/haptics'
 import { isAndroid, isNative } from '../../native/platform'
 import { useI18n } from '../../i18n'
@@ -162,6 +163,11 @@ function QiblaScreen() {
         ) : (
           <>
             <Compass bearing={bearing} heading={heading ?? 0} aligned={aligned} />
+            {place && nearKaaba(place) && (
+              <p className="dt-qibla-hint" data-testid="qibla-near">
+                {nearKaabaText(lang)}
+              </p>
+            )}
             {sensor === 'on' && advice ? (
               <>
                 <p className={`dt-qibla-advice ${aligned ? 'dt-qibla-facing' : 'dt-qibla-turn'}`} aria-hidden="true">

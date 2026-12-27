@@ -455,11 +455,13 @@ describe('the app identity and the iOS and Android projects (reply 0033 §ب1, �
     expect(gradle).toContain('versionName "1.4.0"')
     expect(read('android/app/src/main/res/values/strings.xml')).toContain('<string name="app_name">مسلم</string>')
     const manifest = read('android/app/src/main/AndroidManifest.xml')
-    const perms = [...manifest.matchAll(/uses-permission android:name="android\.permission\.([A-Z_]+)"/g)].map((m) => m[1]).sort()
+    // (27 December 2026: the approximate location alone; the precise one is taken out of the libraries' too, for Google Play's policy of 27 January 2027)
+    const perms = [...manifest.matchAll(/uses-permission android:name="android\.permission\.([A-Z_]+)"(?! tools:node="remove")/g)].map((m) => m[1]).sort()
+    expect(manifest).toContain('<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" tools:node="remove" />')
     // Reply 0067: the recitation with the screen off is a media playback service in the foreground.
     // «الأذان كاملًا» (add-on 0072-add163 §٣.3): the exact alarm the person grants, and setting it again after a restart.
     // ACCESS_NOTIFICATION_POLICY: «الأذان يُسمع دائمًا» may ask the person for Do Not Disturb access (add-on 0072-add284)
-    expect(perms).toEqual(['ACCESS_COARSE_LOCATION', 'ACCESS_FINE_LOCATION', 'ACCESS_NOTIFICATION_POLICY', 'FOREGROUND_SERVICE', 'FOREGROUND_SERVICE_MEDIA_PLAYBACK', 'INTERNET', 'MODIFY_AUDIO_SETTINGS', 'RECEIVE_BOOT_COMPLETED', 'RECORD_AUDIO', 'SCHEDULE_EXACT_ALARM'])
+    expect(perms).toEqual(['ACCESS_COARSE_LOCATION', 'ACCESS_NOTIFICATION_POLICY', 'FOREGROUND_SERVICE', 'FOREGROUND_SERVICE_MEDIA_PLAYBACK', 'INTERNET', 'MODIFY_AUDIO_SETTINGS', 'RECEIVE_BOOT_COMPLETED', 'RECORD_AUDIO', 'SCHEDULE_EXACT_ALARM'])
     expect(manifest).toContain('android:supportsRtl="true"')
     // Android 10 is the oldest the plan supports and tests (reply 0066).
     expect(read('android/variables.gradle')).toMatch(/minSdkVersion = 29\n/)
