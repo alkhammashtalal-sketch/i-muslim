@@ -37,6 +37,7 @@ import {
 import { AYAH_FOR_SCREEN_READER } from './design'
 import { CREAM_SRC, CREAM_TILE } from './flower'
 import { drawnInkY } from './ink'
+import { ringEmpty } from '../../quran/whole-number'
 
 /** The cloud's look: the premium welcome's (its gradient cream, glow and paper, ink #1b3563), or the flower arch's
  *  (the medallion's cream, ink #1b3466 as «مسلم»). */
@@ -94,6 +95,9 @@ const S_AYAH: CSSProperties = {
 const S_MARK: CSSProperties = { position: 'relative', top: '0.8em', fontSize: '0.9em', color: '#8a6a2a' }
 /** The end of the ayah: U+06DD with «١٧», Amiri's round frame round the number, in gold, 400. */
 const S_END: CSSProperties = { color: '#9a7428', fontWeight: 400 }
+/** Its digits on an old web view that leaves them beside an empty ring (quran/whole-number.ts ringEmpty): put into it by these
+ *  margins, at the size and the place Amiri gives them there (its ring is 1.279 em wide, a digit 0.585; .55 em, .04 up). */
+const S_END_IN: CSSProperties = { fontSize: '0.55em', position: 'relative', bottom: '0.077em', marginRight: '-1.748em', marginLeft: '0.578em' }
 /** The lines' baselines, read by blockInk: no size. */
 const S_BASE: CSSProperties = { display: 'inline-block', width: 0, height: 0, verticalAlign: 'baseline' }
 
@@ -104,7 +108,7 @@ const textScale = () => {
 }
 
 /** The ink of the block, in the page's px, from the font's own metrics against the lines' baselines (probes). */
-function blockInk(block: HTMLElement) {
+function blockInk(block: HTMLElement, end: string) {
   const ctx = document.createElement('canvas').getContext('2d')
   if (!ctx) return null
   const cs = getComputedStyle(block)
@@ -136,13 +140,13 @@ function blockInk(block: HTMLElement) {
       bottom = Math.max(bottom, base + k.actualBoundingBoxDescent)
     }
     if (i === LINES.length - 1) {
-      const e = measure(400, F, AYAH_END)
+      const e = measure(400, F, end)
       top = Math.min(top, b1 - e.actualBoundingBoxAscent)
       bottom = Math.max(bottom, b1 + e.actualBoundingBoxDescent)
     }
     const r = line.querySelector('.wl-ayah-text')!.getBoundingClientRect()
     const c = (r.left + r.right) / 2
-    const full = measure(700, F, words + (mark ? `\u00A0${mark}` : `\u00A0${AYAH_END}`))
+    const full = measure(700, F, words + (mark ? `\u00A0${mark}` : `\u00A0${end}`))
     left = Math.min(left, c - full.actualBoundingBoxLeft + full.width / 2)
     right = Math.max(right, c + full.actualBoundingBoxRight + full.width / 2)
   })
@@ -255,6 +259,7 @@ export function AyahCloud({ u, fonts, label, labelLang, labelRef, labelFit, a11y
   // px per cloud unit
   const cu = (u * CLOUD_UNIT) / 3
   const [lay, setLay] = useState<Layout>(START)
+  const [apart, setApart] = useState(false)
   const block = useRef<HTMLDivElement>(null)
   const probe = useRef<HTMLSpanElement>(null)
   // measured again when the phone's text size changes (a 1rem probe), when the app comes back, and when the fonts come
@@ -278,19 +283,22 @@ export function AyahCloud({ u, fonts, label, labelLang, labelRef, labelFit, a11y
     // setAttribute, and the block then stayed where it was measured, its ink 3–6.5 pt under the cream's centre, each
     // time a later measure came out the same and React had nothing new to set (the iPhone's launch jump, 13 December
     // 2026, relay/w1/0072-review-queue/welcome/ink-fix).
+    const beside = ringEmpty(getComputedStyle(el).fontFamily, AYAH_END)
+    setApart(beside)
+    const end = beside ? AYAH_END[0] : AYAH_END
     const transform = el.style.transform
     const fontSize = el.style.fontSize
     el.style.transform = 'translate(-50%, -50%)'
     el.style.fontSize = `${u * AYAH_SIZE}px`
     const widest = Math.max(...Array.from(el.querySelectorAll('.wl-ayah-text')).map((t) => t.getBoundingClientRect().width)) / cu
-    const ink1 = blockInk(el)
+    const ink1 = blockInk(el, end)
     let ink = ink1
     let s = 1
     if (ink1) {
       s = ayahScale(textScale(), widest, (ink1.bottom - ink1.top) / cu, SHAPE)
       if (s !== 1) {
         el.style.fontSize = `${u * AYAH_SIZE * s}px`
-        ink = blockInk(el)
+        ink = blockInk(el, end)
       }
     }
     const r = el.getBoundingClientRect()
@@ -303,7 +311,7 @@ export function AyahCloud({ u, fonts, label, labelLang, labelRef, labelFit, a11y
     const dx = cream.x * cu - ((ink.left + ink.right) / 2 - centre.x)
     const dy = cream.y * cu - ((ink.top + ink.bottom) / 2 - centre.y)
     setLay((o) => (o.s === s && Math.abs(o.dx - dx) < 0.01 && Math.abs(o.dy - dy) < 0.01 ? o : { s, dx, dy }))
-  }, [u, cu, fonts, again])
+  }, [u, cu, fonts, again, apart])
   const labelTop = (SHAPE.bottom + LABEL_GAP) * cu
   // «سورة الرعد» by its ink (see the head of this file): measured unmoved, then its ink top put on labelInkTop.
   const labelEl = useRef<HTMLParagraphElement | null>(null)
@@ -356,7 +364,7 @@ export function AyahCloud({ u, fonts, label, labelLang, labelRef, labelFit, a11y
               ) : (
                 <>
                   {'\u00A0'}
-                  <span className="wl-end" style={S_END}>{AYAH_END}</span>
+                  <span className="wl-end" style={S_END}>{apart ? <>{AYAH_END[0]}<span style={S_END_IN}>{AYAH_END.slice(1)}</span></> : AYAH_END}</span>
                 </>
               )}
               <span className="wl-be" style={S_BASE} />

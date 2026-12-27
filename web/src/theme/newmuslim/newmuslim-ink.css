@@ -5,8 +5,10 @@
   min-height: 176px;
   padding: 48px 50px 0;
 }
+/* as wide as on its board at 390 and no wider: on a wider phone the first line took one word more and ran into the flowers */
 .ni-intro {
-  margin: 0;
+  max-width: 260px;
+  margin: 0 auto;
   font-family: var(--font-display);
   font-size: 1.1875rem;
   line-height: 1.75;

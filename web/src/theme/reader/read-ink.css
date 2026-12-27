@@ -275,6 +275,13 @@
   color: var(--gold-dark);
   transform: translate(0.011em, -0.05em);
 }
+/* a web view that turns the digits round before the font reads them (quran/whole-number.ts): the run said to go from right to left,
+ * where the marker's digits are the font's (never the app's own «123») */
+:root[data-number-rtl][data-style='ink']:not([data-ink-home]):not([data-quran-latn]) :is(.is-reading, .ayah-sheet, .rdd-preview, .dhikr-ayat) .mkp .mkp-n,
+:root[data-number-rtl][data-style='ink']:not([data-ink-home]) :is(.mp-fallback, .aq-reply) .mkp .mkp-n {
+  direction: rtl;
+  unicode-bidi: bidi-override;
+}
 /* (the answer's ayah: the council of 25 December 2026, its marker the reader's own; so are the ayat among the adhkar, whose three
  * digits, bold as the words to say, ran over the other marker's edge) */
 :root[data-style='ink']:not([data-ink-home]) :is(.np-ayah, .aq-reply) .mkp .mkp-n {

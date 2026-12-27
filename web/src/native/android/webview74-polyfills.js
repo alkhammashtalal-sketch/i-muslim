@@ -123,7 +123,7 @@
   //    elements its rules match get the missing side set from the other one (the width where a rule sets the height).
   //  - gap in a flex box (Chrome 84; Chrome 74 has it for grids only): --gap74. In the flex boxes its rules match, each
   //    item after the first gets the box's own computed gap as a margin on its start side (on the item before it where
-  //    it is text), the top in a column, added to its own margin there (none where that margin is auto); in a wrapping
+  //    it is text), the top in a column, added to its own margin there (where that margin is auto, on the item before it); in a wrapping
   //    row the items that start a line get none, and those on the second line and after the row gap above them. A gap
   //    written on the element itself has no rule: found by its style (the tasbih's «إعادة», the share sheet's two choices).
   // Again whenever the page, a size or the style sheets change. A web view that has both features never runs this.
@@ -245,7 +245,9 @@
       })
     }
     // The margins this pass wants: el -> { property: px }, the element's own margin on that side plus the gap; none on a
-    // side whose margin is auto (it takes the free space, as with a real gap). Our own margins are taken off first.
+    // side whose margin is auto (it takes the free space), where put answers no and the item before has the gap on its far
+    // side, as a real one stands beside that free space: a row's value and its arrow lay against its words. Our own margins
+    // are taken off first.
     var want = new Map()
     var own = function (el, prop) {
       if (typeof el.computedStyleMap === 'function') {
@@ -262,10 +264,15 @@
       var w = want.get(el) || {}
       if (!(prop in w)) {
         var base = own(el, prop)
-        if (base === null) return
+        if (base === null) return false
         w[prop] = base + px
       }
       want.set(el, w)
+      return true
+    }
+    // The items stand in the box by their `order`, not by their place in the page (a hadith's grade before who relates it).
+    var place = function (n) {
+      return n.nodeType === 1 ? parseInt(getComputedStyle(n).order, 10) || 0 : 0
     }
     var items = function (box) {
       var out = []
@@ -324,6 +331,7 @@
         var reverse = /reverse$/.test(cs.flexDirection)
         var gap = parseFloat(column ? cs.rowGap : cs.columnGap)
         var list = items(boxes[b])
+        if (list.some(place)) list.sort(function (x, y) { return place(x) - place(y) })
         var wrap = !column && cs.flexWrap !== 'nowrap' && parseFloat(cs.rowGap) > 0
         // the side an item starts on is the box's, not its own: an Arabic word in an English line has its start at its right
         var start = cs.direction === 'rtl' ? 'margin-right' : 'margin-left'
@@ -340,8 +348,8 @@
         if (drawn[0] && (list.length || drawn[1])) mark(boxes[b], 'b', drawn[0], before, gap)
         if (drawn[1] && list.length) mark(boxes[b], 'a', drawn[1], after, gap)
         for (var i = 1; i < list.length; i++) {
-          if (list[i].nodeType === 1) put(list[i], after, gap)
-          else if (list[i - 1].nodeType === 1) put(list[i - 1], before, gap)
+          if (list[i].nodeType === 1 && put(list[i], after, gap)) continue
+          if (list[i - 1].nodeType === 1) put(list[i - 1], before, gap)
         }
       }
       set()

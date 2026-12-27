@@ -25,7 +25,7 @@ export function iosStatusBar(visible: boolean): void {
 
 /** What is at the screen's top: dark (the night's sky, lapis: white letters) or light (the paper, the day's sky: black). */
 export type Ground = 'night' | 'paper'
-/** Who speaks, the later over the earlier: «حبر»'s day or night under every page; a page; a layer over the whole screen;
+/** Who speaks, the later over the earlier: «حبر»'s day or night under every page, with its colours; a page; a layer over the whole screen;
  *  the welcome. */
 export const OVER = { style: 0, page: 1, layer: 2, welcome: 3 } as const
 export type Rank = (typeof OVER)[keyof typeof OVER]
@@ -44,7 +44,13 @@ function tell(): void {
   soon = true
   queueMicrotask(() => {
     soon = false
-    const { ground, foot = ground, top, bottom } = words.reduce<Word>((a, b) => (b.rank >= a.rank ? b : a), { ground: 'paper', rank: OVER.style })
+    const last = words.reduce<Word>((a, b) => (b.rank >= a.rank ? b : a), { ground: 'paper', rank: OVER.style })
+    const { ground, foot = ground } = last
+    // A page that gives no colour of its own stands on the style's, where they are alike: «حبر»'s paper or its night (an Android web
+    // view that ends at the bars had the other look's light blue over every page of it, 27 December 2026).
+    const under = words.find((w) => w.rank === OVER.style)
+    const top = last.top ?? (under?.ground === ground ? under.top : undefined)
+    const bottom = last.bottom ?? (under?.ground === foot ? under.bottom : undefined)
     const now = [ground, foot, top, bottom].join()
     if (now === told) return
     told = now

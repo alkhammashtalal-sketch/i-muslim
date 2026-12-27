@@ -118,6 +118,28 @@ describe('one owner for the clock', () => {
     await settled()
     expect(phone.said).toHaveLength(3)
   })
+  it('Android: a page that names no colour stands on the style’s where they are alike, and on none of it where they are not', async () => {
+    phone.os = 'android'
+    // «حبر» by day under every page (theme/ink-runtime.ts), then a layer of paper, one of the night, and its own night
+    const ink = clockOver('paper', OVER.style, { top: '#F4EFE5', bottom: '#F4EFE5' })
+    await settled()
+    const paper = clockOver('paper', OVER.layer)
+    await settled()
+    paper.drop()
+    const dark = clockOver('night', OVER.layer, { foot: 'paper' })
+    await settled()
+    dark.drop()
+    ink.to('night', { top: '#0D1828', bottom: '#0D1828' })
+    await settled()
+    ink.drop()
+    await settled()
+    expect(phone.bars).toEqual([
+      { ground: 'paper', foot: 'paper', top: '#F4EFE5', bottom: '#F4EFE5' },
+      { ground: 'night', foot: 'paper', top: undefined, bottom: '#F4EFE5' },
+      { ground: 'night', foot: 'night', top: '#0D1828', bottom: '#0D1828' },
+      { ground: 'paper', foot: 'paper', top: undefined, bottom: undefined },
+    ])
+  })
   it('nobody else tells the phone: no other file sets the style or Android’s bars', () => {
     const setters = files('web/src', /\.tsx?$/).filter((f) => /StatusBar\.setStyle|androidBars\(/.test(read(f)))
     expect(setters.sort()).toEqual(['web/src/native/android/bars.ts', 'web/src/native/status-bar.ts'])

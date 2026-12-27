@@ -308,6 +308,12 @@
   box-shadow: inset 0 0 0 1.5px var(--gold);
   color: var(--gold-dark);
 }
+/* (each as wide as its third: a box drawn to its one word can come a hair narrower than it, and the word broke, «مناسبا / تي»,
+ * on Android 10) */
+.cl-act-t,
+.cl-act-v {
+  align-self: stretch;
+}
 .cl-act-t {
   font-size: 0.90625rem;
   font-weight: 500;

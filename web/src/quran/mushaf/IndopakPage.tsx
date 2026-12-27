@@ -3,6 +3,7 @@ import { useI18n } from '../../i18n'
 import { fmt, numFmt } from '../format'
 import { WORD } from '../word-strings'
 import { ayahPopup } from '../ayah-popup'
+import { cutsNumbers, wholeNumber } from '../whole-number'
 import { MUSHAF } from './strings'
 import { IP_FAMILY, SPLIT_AYAT, type IpIndex, type IpLine } from './indopak'
 import type { HideLevel } from './hifz-store'
@@ -42,14 +43,15 @@ const HEAD = 24
 const FOOT = 24
 const SIDE = 12
 
+const IP_FACE = `'${IP_FAMILY}'`
 type Ink = { w: number; a: number; d: number }
 /** Each line's natural width and ink at 100 px in the Complex's font (canvas; the font is loaded before a page draws). */
 function measure(lines: IpLine[]): Ink[] {
   const cv = typeof document === 'undefined' ? null : document.createElement('canvas').getContext('2d')
   return lines.map((L) => {
-    const text = L.k === 'a' ? L.w.map((x) => x[0]).join(' ') : L.k === 'h' || L.k === 'b' ? L.t : L.k === 'hb' ? L.t : ''
+    const text = L.k === 'a' ? L.w.map((x) => (x[3] ? wholeNumber(x[0], IP_FACE) : x[0])).join(' ') : L.k === 'h' || L.k === 'b' ? L.t : L.k === 'hb' ? L.t : ''
     if (!cv || !text) return { w: 0, a: 0, d: 0 }
-    cv.font = `100px '${IP_FAMILY}'`
+    cv.font = `100px ${IP_FACE}`
     const m = cv.measureText(text)
     // Where the canvas gives no ink box (Android 10's WebView 74), the font's own ascent and descent (hhea 2400 and
     // 1200 of 2048 units), its tallest marks included: smaller lines, never touching ones.
@@ -85,7 +87,9 @@ export function IndopakPage(props: Props) {
   useLayoutEffect(() => setFit(fitIpPage(ink, width, height, head, lines.length)), [ink, width, height, head, lines.length])
   const ayahLabel = (sura: number, aya: number) => fmt(WORD[lang].ayahLabel, { n: num(aya), name: props.suraName(sura).replace(/^سورة /, '') })
   const style = { width, height } as CSSProperties
-  const font: CSSProperties = { fontFamily: `'${IP_FAMILY}'` }
+  const font: CSSProperties = { fontFamily: IP_FACE }
+  // (the number and its pause mark, on an old web view that would turn the digits round: whole-number.ts)
+  const endFont: CSSProperties = cutsNumbers(IP_FACE) ? { ...font, direction: 'rtl', unicodeBidi: 'bidi-override' } : font
   const press = usePress(props)
   // The two opening pages (al-Fatiha, al-Baqara's start) hold fewer lines: centred on the page, as the Madinah prints'
   // opening pages (MushafPage). Their empty lines at the end, by QUL's layout, are split above and below.
@@ -145,7 +149,7 @@ export function IndopakPage(props: Props) {
                   const cls = `${sel ? ' is-selected' : ''}${rec ? ' is-reciting' : ''}${hid ? ' is-hidden' : ''}${props.revealed?.has(k) ? ' is-revealed' : ''}`
                   if (end)
                     return (
-                      <span key={j} role="button" tabIndex={0} className={`mw-end${cls}`} style={font} data-s={ss} data-a={aa} aria-label={ayahLabel(ss, aa)} aria-haspopup={ayahPopup()} onClick={() => props.onAyah(ss, aa)} onKeyDown={(ev) => {
+                      <span key={j} role="button" tabIndex={0} className={`mw-end${cls}`} style={endFont} data-s={ss} data-a={aa} aria-label={ayahLabel(ss, aa)} aria-haspopup={ayahPopup()} onClick={() => props.onAyah(ss, aa)} onKeyDown={(ev) => {
                         if (ev.key === 'Enter' || ev.key === ' ') {
                           ev.preventDefault()
                           props.onAyah(ss, aa)
