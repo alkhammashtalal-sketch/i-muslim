@@ -7,7 +7,7 @@ import path from 'node:path'
 import vm from 'node:vm'
 import ts from 'typescript'
 import { describe, expect, it } from 'vitest'
-import { css74, customPlain, GATE, gateFor, insetLonghands, parse, parseDecls, plainValue, print, px360, reads74, rewriteSelector, splitWords, takenUnread, UA74 } from '../../web/android-css74'
+import { css74, customPlain, GATE, gateFor, insetLonghands, lengthOn, parse, parseDecls, PHONES, plainValue, print, px360, reads74, rewriteSelector, splitWords, takenUnread, UA74 } from '../../web/android-css74'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const WEB = path.join(ROOT, 'web')
@@ -99,15 +99,62 @@ describe('android-css74.ts', () => {
     expect(plainValue('min(62vw,260px)')).toBe('62vw')
     expect(plainValue('min(100vw - 104px,340px)')).toBe('calc(100vw - 104px)')
     expect(plainValue('min(.8125rem,15cqi)')).toBe('.8125rem')
-    expect(plainValue('max(30px,min(10vw,46px))')).toBe('30px')
-    expect(plainValue('clamp(1rem,4vw,2rem)')).toBe('4vw')
+    expect(plainValue('max(30px,min(10vw,46px))')).toBe('10vw')
+    expect(plainValue('clamp(1rem,4vw,2rem)')).toBe('1rem')
+    expect(plainValue('clamp(18px,9.3vw,40px)')).toBe('9.3vw')
     expect(plainValue('calc(100dvh - 120px)')).toBe('calc(100vh - 120px)')
     expect(plainValue('minmax(0,1fr)')).toBe('minmax(0,1fr)')
     expect(plainValue('color-mix(in srgb, var(--gold-dark) 80%, var(--text))')).toBe('var(--gold-dark)')
     expect(plainValue('1px solid color-mix(in srgb, var(--gold) 45%, transparent)')).toBe('1px solid color-mix(in srgb, var(--gold) 45%, transparent)')
   })
+  it('works a size out on two phones and takes the nearest: a clamp() is not at its floor, nor a title at its share of the screen', () => {
+    // as lightningcss writes a clamp() for Chrome 74
+    expect(plainValue('50px max(18px,min(9.3vw,40px)) 0')).toBe('50px 9.3vw 0')
+    expect(plainValue('min(1.45rem,7vw)')).toBe('1.45rem')
+    expect(plainValue('max(-6px,calc(14px - env(safe-area-inset-bottom,0px)))')).toBe('calc(14px - 0px)')
+    expect(plainValue('minmax(min(100%,max(8.4rem,50% - 4px)),1fr)')).toBe('minmax(calc(50% - 4px),1fr)')
+    // the variables of the rule itself are read, another's are not
+    expect(css74('.a{--w:calc((20.5px - 1rem)*999);width:clamp(0px,var(--w),118px)}')).toContain('{.a{width:118px;min-width:0px;max-width:var(--w)}}')
+    expect(plainValue('min(3rem,var(--w))')).toBe('3rem')
+    // on a wide screen, the size that is the nearest there
+    expect(css74('.a{margin:0 max(18px,min(9.3vw,40px))}')).toBe(`.a{margin:0 9.3vw;margin:0 max(18px,min(9.3vw,40px))}@supports not (top:max(1px,2px)){@media (min-width:600px){.a{margin:0 40px}}}`)
+  })
+  it('a width of two sizes is one of them, held to the other: the sura’s name over its ayah in its frame', () => {
+    const M = '@supports not (top:max(1px,2px))'
+    expect(css74('.a{width:min(100%,22.2rem)}')).toBe(`.a{width:100%;width:min(100%,22.2rem)}${M}{.a{max-width:22.2rem}}`)
+    expect(css74('.a{width:min(240px,72%)}')).toBe(`.a{width:240px;width:min(240px,72%)}${M}{.a{max-width:72%}}`)
+    expect(css74('.a{height:max(100%,44px)}')).toBe(`.a{height:44px;height:max(100%,44px)}${M}{.a{min-height:100%}}`)
+    expect(css74('.a{width:max(200px,min(50vw,300px))}')).toBe(`.a{width:200px;width:max(200px,min(50vw,300px))}${M}{.a{width:50vw;min-width:200px;max-width:300px}}`)
+    // where the rule has a limit of its own, or a plain size of its own, that one stands
+    expect(css74('.a{max-width:90%;width:min(100%,560px)}')).toBe('.a{max-width:90%;width:100%;width:min(100%,560px)}')
+    expect(css74('.a{width:200px;width:min(100%,560px)}')).toBe('.a{width:200px;width:min(100%,560px)}')
+  })
+  it('every size of the app’s own sheets that can be worked out is right on both phones, but the two that are named', () => {
+    const files = (fs.readdirSync(path.join(WEB, 'src'), { recursive: true }) as string[]).filter((f) => f.endsWith('.css'))
+    const off: string[] = []
+    let held = 0
+    const look = (f: string, nodes: ReturnType<typeof parse>): void => {
+      for (const n of nodes) {
+        if (n.kind === 'group') look(f, n.children)
+        if (n.kind !== 'rule') continue
+        for (const { prop, value } of parseDecls(n.body))
+          for (const word of /(?:^|[^\w-])(?:min|max|clamp)\(/.test(value) ? splitWords(value) : []) {
+            if (!/(?:^|[^\w-])(?:min|max|clamp)\(/.test(word) || /%/.test(word)) continue
+            const plain = plainValue(word, { prop })
+            const by = PHONES.map((p) => Math.abs((lengthOn(word, p) ?? NaN) - (lengthOn(plain, p) ?? NaN)))
+            if (by.some(Number.isNaN)) continue
+            held++
+            if (Math.max(...by) > 2 && !prop.startsWith('--')) off.push(`${path.basename(f)} ${prop}: ${word}`)
+          }
+      }
+    }
+    for (const f of files) look(f, parse(read(`src/${f}`).replace(/\/\*[\s\S]*?\*\//g, '')))
+    expect(held).toBeGreaterThanOrEqual(35)
+    // the books' sheet, 22 px too high of 742 on the larger phone; the opening ornament, 12 px too wide on the narrow one
+    expect(off.sort()).toEqual(['kit.css max-width: calc(min(250px, 66vw) + (1rem - 16px) * 5.5)', 'library-premium.css max-height: min(88dvh, 720px)'])
+  })
   it('adds fallbacks before the declaration, a Chrome 74 copy behind GATE, and the polyfill marks', () => {
-    expect(css74('.a{width:min(62vw,260px)}')).toBe('.a{width:62vw;width:min(62vw,260px)}')
+    expect(css74('.a{width:min(62vw,260px)}')).toBe(`.a{width:62vw;width:min(62vw,260px)}@supports not (top:max(1px,2px)){.a{max-width:260px}}`)
     expect(css74('.a{inset:0}')).toBe('.a{top:0;right:0;bottom:0;left:0;inset:0}')
     expect(css74('.a,.b:focus-visible{color:red}')).toBe(`.a,.b:focus-visible{color:red}${GATE}{.a{color:red}}`)
     expect(css74('.d{aspect-ratio:1200/865;background:red}')).toBe('.d{--ar74:1.387283 height;aspect-ratio:1200/865;background:red}')
@@ -133,7 +180,7 @@ describe('android-css74.ts', () => {
     expect(css74('.a{background:#f3ebd9;background:color-mix(in srgb,var(--gold) 14%,var(--bg))}')).toContain(`${C}{.a{background:var(--bg)}}`)
     expect(css74('.a:focus-visible,.b{bottom:max(1px,var(--x))!important}')).toContain(`${M}{.b{bottom:1px!important}}`)
     // nothing of it where the plain line before it does hold: no var(), or a property the web view does not know
-    for (const css of ['.a{width:min(62vw,260px)}', '.a{inset:max(0px,env(safe-area-inset-top)) 0 0}', '.a{bottom:env(safe-area-inset-bottom)}', '.a{color:var(--x)}']) expect(css74(css)).not.toContain('@supports')
+    for (const css of ['.a{margin:min(62vh,260px)}', '.a{inset:max(0px,env(safe-area-inset-top)) 0 0}', '.a{bottom:env(safe-area-inset-bottom)}', '.a{color:var(--x)}']) expect(css74(css)).not.toContain('@supports')
     // and the line that holds in the end is the one asked about
     expect(css74('.a{bottom:max(1px,var(--x));bottom:4px}')).not.toContain('@supports')
   })
@@ -410,10 +457,18 @@ describe('webview74-polyfills.js: the gap of a flex box (Chrome 84)', () => {
       new Box({ display: 'flex', flexWrap: 'wrap', columnGap: '8px', rowGap: '8px' }, 'display: flex; flex-wrap: wrap; gap: 8px;', c),
     )
     expect([a, b, c].map((x) => x.map((k) => k.set))).toEqual([
-      [{}, { 'margin-inline-start': '6px' }],
+      [{}, { 'margin-right': '6px' }],
       [{}, { 'margin-top': '10px' }],
-      [{}, { 'margin-inline-start': '8px' }],
+      [{}, { 'margin-right': '8px' }],
     ])
+  })
+  // the plan's hadith on Android 10: «صحيح» lay against «متفق عليه» in the English line, its gap on the far side of it
+  it('on the side the box starts from, whatever the direction of the item', () => {
+    const item = (direction: string) => new Box({ direction }, '')
+    const row = (direction: string, more: Record<string, string>, ...kids: Box[]) => (run(new Box({ display: 'flex', direction, columnGap: '8px', rowGap: '0px', ...more }, '.row', kids)), kids.map((k) => k.set))
+    expect(row('ltr', {}, item('ltr'), item('rtl'), item('ltr'))).toEqual([{}, { 'margin-left': '8px' }, { 'margin-left': '8px' }])
+    expect(row('rtl', {}, item('rtl'), item('ltr'))).toEqual([{}, { 'margin-right': '8px' }])
+    expect(row('ltr', { flexDirection: 'row-reverse' }, item('ltr'), item('rtl'))).toEqual([{}, { 'margin-right': '8px' }])
   })
   it('on a second line, over it alone', () => {
     const c = two()
@@ -425,11 +480,11 @@ describe('webview74-polyfills.js: the gap of a flex box (Chrome 84)', () => {
     const at = (top: number, height: number) => Object.assign(new Box({}, ''), { offsetTop: top, offsetHeight: height })
     const row = (...kids: Box[]) => (run(new Box({ display: 'flex', flexWrap: 'wrap', alignItems: 'center', columnGap: '16px', rowGap: '4px' }, '.row', kids)), kids.map((k) => k.set))
     // the reading options' «repeat»: a name with a line under it, 43 points high, and its value, 20, in the middle of it
-    expect(row(at(0, 43), at(11.5, 20))).toEqual([{}, { 'margin-inline-start': '16px' }])
+    expect(row(at(0, 43), at(11.5, 20))).toEqual([{}, { 'margin-right': '16px' }])
     // the taller one second, and a third as low as the first
-    expect(row(at(11, 20), at(0, 43), at(11, 20))).toEqual([{}, { 'margin-inline-start': '16px' }, { 'margin-inline-start': '16px' }])
+    expect(row(at(11, 20), at(0, 43), at(11, 20))).toEqual([{}, { 'margin-right': '16px' }, { 'margin-right': '16px' }])
     // and a true second line under them, two items on it, the second of them centred
-    expect(row(at(0, 43), at(11, 20), at(43, 40), at(53, 20))).toEqual([{}, { 'margin-inline-start': '16px' }, { 'margin-top': '4px' }, { 'margin-inline-start': '16px', 'margin-top': '4px' }])
+    expect(row(at(0, 43), at(11, 20), at(43, 40), at(53, 20))).toEqual([{}, { 'margin-right': '16px' }, { 'margin-top': '4px' }, { 'margin-right': '16px', 'margin-top': '4px' }])
   })
 })
 

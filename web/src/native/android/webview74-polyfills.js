@@ -219,22 +219,16 @@
     // The margins this pass wants: el -> { property: px }, the element's own margin on that side plus the gap; none on a
     // side whose margin is auto (it takes the free space, as with a real gap). Our own margins are taken off first.
     var want = new Map()
-    var physical = function (el, prop) {
-      if (prop.indexOf('inline') < 0) return prop
-      var rtl = getComputedStyle(el).direction === 'rtl'
-      return (prop === 'margin-inline-start') !== rtl ? 'margin-left' : 'margin-right'
-    }
     var own = function (el, prop) {
-      var side = physical(el, prop)
       if (typeof el.computedStyleMap === 'function') {
         try {
-          var v = el.computedStyleMap().get(side)
+          var v = el.computedStyleMap().get(prop)
           if (v && String(v) === 'auto') return null
         } catch {
           // a property the Typed OM of this web view does not know: the computed value alone
         }
       }
-      return parseFloat(getComputedStyle(el).getPropertyValue(side)) || 0
+      return parseFloat(getComputedStyle(el).getPropertyValue(prop)) || 0
     }
     var put = function (el, prop, px) {
       var w = want.get(el) || {}
@@ -280,10 +274,13 @@
         var gap = parseFloat(column ? cs.rowGap : cs.columnGap)
         var list = items(boxes[b])
         var wrap = !column && cs.flexWrap !== 'nowrap' && parseFloat(cs.rowGap) > 0
-        if (wrap) wraps.push({ list: list, row: parseFloat(cs.rowGap) })
+        // the side an item starts on is the box's, not its own: an Arabic word in an English line has its start at its right
+        var start = cs.direction === 'rtl' ? 'margin-right' : 'margin-left'
+        var end = cs.direction === 'rtl' ? 'margin-left' : 'margin-right'
+        if (wrap) wraps.push({ list: list, row: parseFloat(cs.rowGap), after: reverse ? end : start })
         if (!(gap > 0)) continue
-        var after = column ? (reverse ? 'margin-bottom' : 'margin-top') : reverse ? 'margin-inline-end' : 'margin-inline-start'
-        var before = column ? (reverse ? 'margin-top' : 'margin-bottom') : reverse ? 'margin-inline-start' : 'margin-inline-end'
+        var after = column ? (reverse ? 'margin-bottom' : 'margin-top') : reverse ? end : start
+        var before = column ? (reverse ? 'margin-top' : 'margin-bottom') : reverse ? start : end
         for (var i = 1; i < list.length; i++) {
           if (list[i].nodeType === 1) put(list[i], after, gap)
           else if (list[i - 1].nodeType === 1) put(list[i - 1], before, gap)
@@ -311,7 +308,7 @@
           if (line > 1) put(l[k], 'margin-top', wraps[w].row)
           if (starts && l[k - 1].nodeType === 1) {
             var m = want.get(l[k])
-            if (m) delete m['margin-inline-start']
+            if (m) delete m[wraps[w].after]
           }
         }
       }
