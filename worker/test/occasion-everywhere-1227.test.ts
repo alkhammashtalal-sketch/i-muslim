@@ -341,9 +341,10 @@ describe('Android’s icon', () => {
     const j = read('web/android/app/src/main/java/com/alkhammashtalal/imuslim/AppIconPlugin.java')
     const set = /public void set\(PluginCall call\) \{[\s\S]*?\n {4}\}/.exec(j)![0]
     expect(set).not.toMatch(/[^.]\bapply\(/)
-    expect(j).toMatch(/handleOnStop\(\) \{[\s\S]*?postDelayed\(change, LEFT_MS\)/)
-    expect(j).toMatch(/handleOnStart\(\) \{\s*main\.removeCallbacks\(change\);/)
-    expect(j).toContain('if (quiet(app)) apply(app);')
+    // when, and by whose leaving: android-icon-0072.test.ts runs the plugin itself
+    expect(j).toMatch(/handleOnStop\(\) \{[\s\S]*?if \(started == 0 && left && atHome\(\) && !settled\(app\)\) MAIN\.postDelayed\(CHANGE, LEFT_MS\)/)
+    expect(j).toMatch(/handleOnStart\(\) \{\s*started\+\+;\s*MAIN\.removeCallbacks\(CHANGE\);/)
+    expect(j).toContain('if (started == 0 && !settled(app) && quiet(app)) apply(app);')
     for (const w of ['numActivities > 1', 'FLAG_FOREGROUND_SERVICE', 'getNextAlarmClock()']) expect(j).toContain(w)
     expect(j.indexOf('COMPONENT_ENABLED_STATE_ENABLED, PackageManager.DONT_KILL_APP')).toBeLessThan(j.indexOf('COMPONENT_ENABLED_STATE_DISABLED, PackageManager.DONT_KILL_APP'))
     const manifest = read('web/android/app/src/main/AndroidManifest.xml')

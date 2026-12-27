@@ -16,7 +16,7 @@ import android.os.SystemClock;
 import android.util.TypedValue;
 import android.view.View;
 import android.widget.RemoteViews;
-import com.alkhammashtalal.imuslim.MainActivity;
+import com.alkhammashtalal.imuslim.AppActivity;
 import com.alkhammashtalal.imuslim.R;
 import org.json.JSONArray;
 import org.json.JSONObject;
@@ -171,7 +171,7 @@ public final class Widgets {
 
     /** The app at a page: its link imuslim://…, as the iPhone's widgets open it (web/src/native/NativeDevice.tsx). */
     static PendingIntent open(Context ctx, String url) {
-        Intent i = new Intent(Intent.ACTION_VIEW, Uri.parse(url), ctx, MainActivity.class).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+        Intent i = new Intent(Intent.ACTION_VIEW, Uri.parse(url), ctx, AppActivity.class).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
         return PendingIntent.getActivity(ctx, url.hashCode(), i, PendingIntent.FLAG_IMMUTABLE | PendingIntent.FLAG_UPDATE_CURRENT);
     }
 

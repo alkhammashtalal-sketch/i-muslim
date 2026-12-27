@@ -14,7 +14,7 @@
         android:theme="@style/AppTheme">
         <activity
             android:configChanges="orientation|keyboardHidden|keyboard|screenSize|locale|smallestScreenSize|screenLayout|uiMode|navigation|density"
-            android:name=".MainActivity"
+            android:name=".AppActivity"
             android:label="@string/title_activity_main"
             android:theme="@style/AppTheme.NoActionBarLaunch"
             android:launchMode="singleTask"
@@ -43,11 +43,13 @@
         </activity>
 
         <!-- The launcher's entry and its icon (Talal, 27 December 2026: Ramadan's and the Eids', then the ordinary one again): one is
-             on at a time, turned by AppIconPlugin. Their names stay in every later version: a phone keeps by name which is on,
-             and an entry gone from the manifest would take the app off its home screen. -->
+             on at a time, turned by AppIconPlugin. The ordinary one is called .MainActivity, as the entry of every version to 1.3.4:
+             a home screen keeps an icon by that name, and an update that changed it took the shortcuts dragged from the icon away.
+             Their names stay in every later version: a phone keeps by name which is on, and an entry gone from the manifest would take
+             the app off its home screen. And .MainActivity never becomes the activity itself again: it is off on a phone in Ramadan. -->
         <activity-alias
-            android:name=".IconDefault"
-            android:targetActivity=".MainActivity"
+            android:name=".MainActivity"
+            android:targetActivity=".AppActivity"
             android:enabled="true"
             android:exported="true"
             android:icon="@mipmap/ic_launcher"
@@ -60,7 +62,7 @@
         </activity-alias>
         <activity-alias
             android:name=".IconRamadan"
-            android:targetActivity=".MainActivity"
+            android:targetActivity=".AppActivity"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/ic_launcher_ramadan"
@@ -73,7 +75,7 @@
         </activity-alias>
         <activity-alias
             android:name=".IconEid"
-            android:targetActivity=".MainActivity"
+            android:targetActivity=".AppActivity"
             android:enabled="false"
             android:exported="true"
             android:icon="@mipmap/ic_launcher_eid"
