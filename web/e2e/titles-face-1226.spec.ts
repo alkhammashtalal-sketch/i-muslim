@@ -2,7 +2,9 @@
 // face, where a Russian title and a Turkish «ğ» were drawn in a Times. Arabic and English are to the pixel as they were: each page is
 // taken twice as it is, then with the old face put back over it, and the pictures are the same. The letters alone are in them, every one
 // in its place: Chrome draws a sky, or a frame's curve, a shade otherwise each time a style changes (run 51997773915: 1 to 30 of 255 in one
-// tile of the sky, in no letter).
+// tile of the sky, in no letter). Such a change alone moved one point by 8 of 255 in a line of the interface's own face, on the Ramadan page
+// (run 52070302519), which no title's face reaches: so both pictures are of a page with a style put over it, the one with the faces the
+// page has, the other with the old ones, and nothing but the face is between them. To the pixel still.
 import { expect, test, type Page } from '@playwright/test'
 import { workerRoutes } from './helpers/worker-data'
 
@@ -75,14 +77,21 @@ for (const lang of ['ar', 'en'])
       if ((await page.screenshot()).equals(b)) out.push(`${path}: blind to ${was}`)
       await page.locator('body').evaluate((e) => (e as HTMLElement).style.removeProperty('letter-spacing'))
       if (!a.equals(b)) out.push(`${path}: not at rest`)
+      const face = () => page.evaluate(() => [document.documentElement, document.querySelector('.mh-page')].map((e, i) => (e ? getComputedStyle(e).getPropertyValue(i ? '--mh-amiri' : '--font-text').trim() : '')))
+      const [text, home] = await face()
+      const same = await page.addStyleTag({ content: `:root { --font-text: ${text} !important }${home ? `\n.mh-page { --mh-amiri: ${home} !important }` : ''}` })
       await page.waitForTimeout(400)
-      const back = await page.screenshot()
+      const now = await page.screenshot()
+      expect(await face(), `${path}: the page's own faces`).toEqual([text, home])
+      await same.evaluate((e) => (e as Element).remove())
       const st = await page.addStyleTag({ content: WAS })
       await page.waitForTimeout(400)
       const old = await page.screenshot()
-      if (!old.equals(b)) {
-        out.push(`${path}: not the same: ${await apart(page, b, old)}; and back from the other letters, before the old face: ${await apart(page, b, back)}`)
-        if (process.env.SHOTS) for (const [n, x] of [['now', b], ['was', old]] as const) (await import('node:fs')).writeFileSync(`${process.env.SHOTS}/face-${lang}${path.replace(/\W/g, '-')}-${n}.png`, x)
+      // (the old face is really over it: not the page's own again)
+      expect((await face())[0], `${path}: the old face`).not.toBe(text)
+      if (!old.equals(now)) {
+        out.push(`${path}: not the same: ${await apart(page, now, old)}; with nothing over it and with its own faces over it: ${await apart(page, b, now)}`)
+        if (process.env.SHOTS) for (const [n, x] of [['now', now], ['was', old]] as const) (await import('node:fs')).writeFileSync(`${process.env.SHOTS}/face-${lang}${path.replace(/\W/g, '-')}-${n}.png`, x)
       }
       await st.evaluate((e) => (e as Element).remove())
     }
