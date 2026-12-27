@@ -97,11 +97,11 @@ MainActor.assumeIsolated {
                 // by night the skies alone change: the large phone is enough
                 if moment == "night" && dev.name == "se" { continue }
                 let sky = NameNow.sky(base, t)
-                func one(_ name: String, _ fam: String, _ look: MWLook = .sky, _ make: @escaping (WidgetData) -> AnyView) {
+                @MainActor func one(_ name: String, _ fam: String, _ look: MWLook = .sky, _ make: @escaping (WidgetData) -> AnyView) {
                     let size = fam == "small" ? dev.small : fam == "medium" ? dev.medium : dev.large
-                    func pic(_ kind: String?) -> CGImage {
+                    @MainActor func pic(_ kind: String?) -> CGImage {
                         var d = base
-                        d.season = kind.map { [SeasonWindow(kind: $0, from: t.timeIntervalSince1970 * 1000 - 3_600_000, to: t.timeIntervalSince1970 * 1000 + 3_600_000)] }
+                        d.season = kind.map { [WidgetData.SeasonWindow(kind: $0, from: t.timeIntervalSince1970 * 1000 - 3_600_000, to: t.timeIntervalSince1970 * 1000 + 3_600_000)] }
                         return draw(make(d), size, dev.corner, kind, sky: sky, rtl: d.rtl, look: look)
                     }
                     let plain = Pixels(pic(nil))
