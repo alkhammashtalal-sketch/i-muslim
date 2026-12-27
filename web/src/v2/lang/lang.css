@@ -196,8 +196,9 @@
 }
 
 /* Reply 0045 ج: with the new badges («Sebagian hadis berbahasa Arab», reply 0044) the name was squeezed to a column of
- * letters at 375 px and 115%. At every width now the name keeps at least 9em; a badge that does not fit beside it goes
- * under it, and a long badge wraps its own words. */
+ * letters at 375 px and 115%. At every width now the name keeps at least 7.5em; a badge that does not fit beside it goes
+ * under it, and a long badge wraps its own words. (7.5em, not 9em: in English at 390 the wide badge left the chosen language's
+ * check no place, and it stood under the name; 27 Dec 2026, e2e/lang-tick-1227.spec.ts.) */
 .lp-row {
   flex-wrap: wrap;
   row-gap: 2px;
@@ -206,8 +207,8 @@
   align-content: center;
 }
 .lp-text {
-  flex: 1 1 9em;
-  min-width: min(9em, 100%);
+  flex: 1 1 7.5em;
+  min-width: min(7.5em, 100%);
 }
 .lp-row > .lp-badge,
 .lp-badges {

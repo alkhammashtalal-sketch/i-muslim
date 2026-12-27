@@ -576,5 +576,24 @@
       "state": "not taken: the references stand as they were, and are renewed once with the others after the last head"
     },
     "files": {}
+  },
+  "language-tick-1227": {
+    "approval": "27 ديسمبر 2026 13:25، المنسّق (البند 39): يضيق أقل عرض لاسم اللغة إلى 7.5em، فتعود علامة الاختيار إلى آخر الصف",
+    "approvedBy": "w1-coordinator",
+    "date": "2026-12-27T13:25+03:00",
+    "relay": [
+      "relay/w1/QUEUE.md (27 ديس 13:25، 5)",
+      "relay/w1/0072-review-queue/language-tick-1227/"
+    ],
+    "words": "نعم، ضيّق أقل عرض للاسم إلى 7.5em، لأن الصورة المعتمدة فيها العلامة آخر الصف، فهذا إرجاع إليها لا تغيير.",
+    "condition": {
+      "words": "الشرط: صورتا القفل بالعربية تبقيان مطابقتين تمامًا، وتُفحص العربية والإنجليزية والأسامية والأردية على 320 و375 و390 و430، ولا اسم لغة يُقص.",
+      "met": "web/e2e/lang-tick-1227.spec.ts"
+    },
+    "change": "the least width of a language's name 7.5em, it was 9em (web/src/v2/lang/lang.css): with 9em the wide badge «Some hadiths in Arabic» left the chosen language's check no place beside it in English at 390, and it stood under the name",
+    "pictures": {
+      "state": "not taken: the Arabic references stand as they were, and are renewed once with the others after the last head"
+    },
+    "files": {}
   }
 }
