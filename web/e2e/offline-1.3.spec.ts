@@ -6,6 +6,7 @@ import { OFFLINE_LINE } from '../src/offline-line/strings'
 import { DOWNLOADS } from '../src/quran/download-strings'
 import { openSettings } from './helpers/look'
 import { closeSheet, openOptions } from './helpers/reader-options'
+import { pastJourney } from './past-welcome'
 // The options of the text reader are the rows of «…» since its new screen (approved by Talal 24 December, reader-1224):
 // what was pressed before the first ayah is opened from there; what each sheet holds is checked as before.
 
@@ -32,6 +33,7 @@ async function noAlert(page: Page) {
 }
 /** A page of the app; the welcome page (shown at every launch on the home) passed with «ابدأ», as the reader does. */
 async function open(page: Page, url: string) {
+  await pastJourney(page)
   await page.goto(url)
   const start = page.getByTestId('welcome-start')
   if (await start.waitFor({ timeout: 3000 }).then(() => true, () => false)) {

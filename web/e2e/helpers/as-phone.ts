@@ -2,12 +2,12 @@ import type { Page } from '@playwright/test'
 
 // The app's native bridge stood in for (Ramadan 1.4.0): what the phone answers to the parts that ask it (AlarmKit, the exact alarms, the
 // notifications), each call kept in window.__calls.
-//   e2e/ramadan-screens-1224.spec.ts, e2e/new-screens-langs-1225.spec.ts
+//   e2e/ramadan-screens-1224.spec.ts, e2e/new-screens-langs-1225.spec.ts, e2e/first-open-1227.spec.ts
 export type Rec = { plugin: string; method: string; options: Record<string, unknown> }
 /** What the phone answers, read at each call from window.__phone, so a case can change it: the person back from the
  *  phone's settings (back). `alarm`: AlarmKit's word on iOS 26 and «Alarms & reminders» on Android (`inexact` without it);
  *  `supported` false: an iPhone before iOS 26. */
-export type Phone = { os: 'ios' | 'android'; supported: boolean; alarm: 'authorized' | 'denied' | 'notDetermined' | 'inexact'; notifications: 'granted' | 'denied' }
+export type Phone = { os: 'ios' | 'android'; supported: boolean; alarm: 'authorized' | 'denied' | 'notDetermined' | 'inexact'; notifications: 'granted' | 'denied' | 'prompt' }
 /** The app's bridge stood in for (as v2-0072-ramadan.spec.ts). */
 export async function asPhone(page: Page, o: Partial<Phone> = {}) {
   await page.addInitScript((phone) => {
