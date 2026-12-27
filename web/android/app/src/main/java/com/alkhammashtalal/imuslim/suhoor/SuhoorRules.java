@@ -112,6 +112,16 @@ public final class SuhoorRules {
         return out;
     }
 
+    /** The days still wanted whose alarm comes within the lead: too near to be set anew (`wanted`), so when the days are set
+     *  again one of these is left as it was set. A read of the offset is an inexact alarm and may come in the suhoor's
+     *  last minute (the review of 27 Dec): it took the suhoor away with nothing in its place. Turned off, its day taken
+     *  off, or no fasting day by the word just read: not here, and cancelled as the others. */
+    public static List<Slot> due(boolean on, List<Slot> slots, long now, int global, boolean ramadanOn, Eids eids) {
+        List<Slot> out = wanted(on, slots, now - LEAD_MS, Integer.MAX_VALUE, global, ramadanOn, eids);
+        out.removeIf((s) -> s.at > now + LEAD_MS);
+        return out;
+    }
+
     /** Where the alarms are not exact: when to wake and set the alarm of `at` again, so near it that it is held back a few
      *  minutes at the most; however long this wake is itself held back, it still comes before the alarm. -1 once the alarm
      *  is near enough. Four wakes in its last hour at the most (seven are allowed while the phone sleeps). */
@@ -142,10 +152,11 @@ public final class SuhoorRules {
     }
 
     /** The reads before each candidate day's alarm: six hours; two, for a phone with no network then and for a word set
-     *  right late in the evening; and with «Alarms & reminders» granted the last half hour. Without that grant the alarm
-     *  itself is an inexact one, which the system lets come a few times an hour, or once: a read so near could take its
-     *  place, and there is none. */
-    static final long[] READ_BEFORE_MS = {REFRESH_BEFORE_MS, 2 * 3_600_000L, 30 * 60_000L};
+     *  right late in the evening; and with «Alarms & reminders» granted 55 minutes, the last. Set by the read before it,
+     *  65 minutes ahead at the most, the system may hold it back three quarters of that (HELD_MAX_MS): it still comes six
+     *  minutes before the alarm. Without that grant the alarm itself is an inexact one, which the system lets come a few
+     *  times an hour, or once: a read so near could take its place, and there is none. */
+    static final long[] READ_BEFORE_MS = {REFRESH_BEFORE_MS, 2 * 3_600_000L, 55 * 60_000L};
 
     /** When to read the server's offset again: the next of READ_BEFORE_MS before a candidate day's alarm (under any
      *  offset) that is still ahead; -1 when none is (or it is off). */

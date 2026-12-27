@@ -10,7 +10,7 @@ import type { AsrSchool, LatLng, Method, PrayerOptions, Ymd } from '../daily/pra
 import { occasionOn, type OccasionConfig } from '../occasions/engine'
 import type { Eids } from '../occasions/eid-rule'
 import type { MoonNative } from './fasting-moon'
-import { GLOBAL_OFFSETS, loadSuhoorPrefs, suhoorActive, suhoorAlerts, suhoorNative, suhoorPath, suhoorSlots, suhoorSlotsByGlobal, type SuhoorAlert, type SuhoorNative, type SuhoorPath, type SuhoorPrefs } from './suhoor'
+import { GLOBAL_OFFSETS, loadSuhoorPrefs, SUHOOR_LEAD_MS, suhoorActive, suhoorAlerts, suhoorNative, suhoorPath, suhoorSlots, suhoorSlotsByGlobal, type SuhoorAlert, type SuhoorNative, type SuhoorPath, type SuhoorPrefs } from './suhoor'
 
 export type SuhoorAuth = 'notDetermined' | 'denied' | 'authorized' | 'inexact'
 type Plugin = {
@@ -71,7 +71,10 @@ export async function suhoorSide(i: SuhoorSideInput, deps: SuhoorDeps = appDeps)
   const prefs = deps.load()
   const slots = suhoorActive(prefs) && i.place ? suhoorSlots({ place: i.place, method: i.method, asr: i.asr, adjust: i.adjust, offset: i.offset, prefs, now: deps.now(), occasions: i.server?.occasions, eids: i.eids }) : []
   // the alarms: every server offset's days, tagged, so the phone follows an announcement made while the app is closed
-  const tagged = suhoorActive(prefs) && i.place && i.server ? suhoorSlotsByGlobal({ place: i.place, method: i.method, asr: i.asr, adjust: i.adjust, user: i.server.user, prefs, now: deps.now(), occasions: i.server.occasions, eids: i.eids }) : slots
+  // (Android: with the one that rings within the minute, which its side then leaves as it was set, SuhoorRules.java `due`;
+  // out of the list, it would be a day taken off)
+  const from = i.platform === 'android' ? new Date(deps.now().getTime() - SUHOOR_LEAD_MS) : deps.now()
+  const tagged = suhoorActive(prefs) && i.place && i.server ? suhoorSlotsByGlobal({ place: i.place, method: i.method, asr: i.asr, adjust: i.adjust, user: i.server.user, prefs, now: from, occasions: i.server.occasions, eids: i.eids }) : slots
   const native = suhoorNative(tagged, prefs, i.lang, i.place?.timeZone ?? 'UTC', i.stop, i.server ? { global: i.server.global, hijriUrl: i.server.hijriUrl, globalAt: i.server.globalAt, ramadanOn: occasionOn('ramadan', i.server.occasions), eids: i.eids } : undefined)
   if (!suhoorActive(prefs) && !deps.used()) return { path: suhoorPath(i.platform, null), alerts: [], later: [], native: null }
   if (suhoorActive(prefs)) deps.markUsed()

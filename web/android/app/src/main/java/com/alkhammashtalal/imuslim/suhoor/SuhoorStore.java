@@ -13,7 +13,9 @@ import android.media.RingtoneManager;
 import android.net.Uri;
 import android.os.Build;
 import java.util.ArrayList;
+import java.util.HashSet;
 import java.util.List;
+import java.util.Set;
 import org.json.JSONArray;
 import org.json.JSONObject;
 
@@ -230,26 +232,35 @@ public final class SuhoorStore {
         else am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, at, p);
     }
 
-    /** Keep `saved` (null: what is kept), cancel what was set, set the next days. Returns how many are set. */
+    /** Keep `saved` (null: what is kept), cancel what was set but one due within the minute, set the next days. Returns how
+     *  many are set. */
     static synchronized int arm(Context ctx, JSONObject saved) {
         AlarmManager am = ctx.getSystemService(AlarmManager.class);
         if (am == null) return 0;
         SharedPreferences sp = prefs(ctx);
         JSONObject s = saved != null ? saved : saved(ctx);
-        try {
-            JSONArray old = new JSONArray(sp.getString("set", "[]"));
-            for (int i = 0; i < old.length(); i++) {
-                PendingIntent p = alarmIntent(ctx, old.optInt(i), null, false, PendingIntent.FLAG_NO_CREATE);
-                if (p != null) am.cancel(p);
-            }
-        } catch (Exception ignored) {}
-        JSONArray set = new JSONArray();
-        int n = 0;
         if (saved != null) keepGlobal(ctx, saved.has("global") ? saved.optInt("global") : SuhoorRules.NO_GLOBAL, saved.optLong("globalAt", -1));
         if (saved != null && saved.has("ramadanOn")) keepRamadanOn(ctx, saved.optBoolean("ramadanOn", true) ? 1 : 0, saved.optLong("globalAt", -1));
         JSONObject said = saved == null ? null : saved.optJSONObject("eids");
         if (said != null) keepEids(ctx, new SuhoorRules.Eids(said.isNull("fitr") ? null : said.optString("fitr"), said.isNull("adha") ? null : said.optString("adha")), saved.optLong("globalAt", -1));
         long now = System.currentTimeMillis();
+        // one due within the minute, and still wanted by what was just read, stays as it was set (SuhoorRules.due)
+        Set<Integer> due = new HashSet<>();
+        for (SuhoorRules.Slot slot : SuhoorRules.due(s.optBoolean("on"), slots(s), now, global(ctx, s), ramadanOn(ctx, s), eids(ctx))) due.add(SuhoorRules.code(slot.day, false));
+        JSONArray set = new JSONArray();
+        try {
+            JSONArray old = new JSONArray(sp.getString("set", "[]"));
+            for (int i = 0; i < old.length(); i++) {
+                int code = old.optInt(i);
+                if (due.contains(code)) {
+                    set.put(code);
+                    continue;
+                }
+                PendingIntent p = alarmIntent(ctx, code, null, false, PendingIntent.FLAG_NO_CREATE);
+                if (p != null) am.cancel(p);
+            }
+        } catch (Exception ignored) {}
+        int n = 0;
         long first = -1;
         for (SuhoorRules.Slot slot : SuhoorRules.wanted(s.optBoolean("on"), slots(s), now, SuhoorRules.DAYS, global(ctx, s), ramadanOn(ctx, s), eids(ctx))) {
             int code = SuhoorRules.code(slot.day, false);

@@ -308,6 +308,22 @@ describe('which way it rings, and the native side told (suhoorSide)', () => {
     expect(r.alerts).toEqual([])
     expect((x.told[0] as { slots: unknown[] }).slots).toHaveLength(29)
   })
+  it('the app opened in the suhoor’s last minute: Android’s side is given that day still, or its alarm would go as a day taken off (SuhoorRules.java due; the review of 27 Dec); once it has rung no more, and the iPhone’s list is as it was', async () => {
+    const server = { user: 0, global: 0 }
+    const first = async (platform: 'ios' | 'android', before: number) => {
+      const x = deps(ON, { supported: true, auth: 'authorized' })
+      const at = suhoorAt()
+      await suhoorSide({ ...base, server, platform }, { ...x.d, now: () => new Date(at - before) })
+      return (x.told[0] as { slots: { day: string; at: number; globals?: number[] }[] }).slots.filter((s) => s.at <= at)
+    }
+    /** The first suhoor of Ramadan 1448. */
+    const suhoorAt = () => S.suhoorSlots({ place: RIYADH, method: 'UmmAlQura', asr: 'shafi', offset: 0, prefs: ON, now: new Date('2027-02-07T12:00:00Z') })[0].at
+    for (const before of [59_000, 30_000, 1_000]) {
+      expect((await first('android', before)).map((s) => s.at), `${before}`).toEqual([suhoorAt()])
+      expect(await first('ios', before), `${before}`).toEqual([])
+    }
+    expect(await first('android', 0)).toEqual([])
+  })
   it('turned off after use: the native side is told an empty list, so its alarms go', async () => {
     const x = deps(S.SUHOOR_DEFAULTS, { supported: true, auth: 'authorized' }, true)
     await suhoorSide({ ...base, platform: 'ios' }, x.d)
