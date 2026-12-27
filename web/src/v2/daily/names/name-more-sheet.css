@@ -1,5 +1,5 @@
 /* The sheet of «اقرأ المزيد» (NameMoreSheet.tsx), in its chunk. Lines never touch (CLAUDE.md §8): Arabic at 2. */
-/* (its own names, .nms-: .nm-name, .nm-note and .nm-book are the list's, name-day.css, and .nm-body the new Muslim's page's; once this chunk
+/* (its own names, .nms-: .nm-name, .nm-note and .nm-book are the list's, name-day.css, .nm-body and .nm-q the new Muslim's page's; once this chunk
  * was read, the list's appendix was drawn with the sheet's sizes) */
 .nms-body {
   display: flex;
@@ -53,7 +53,7 @@
   border-top: 1px solid var(--border);
   padding-top: 8px;
 }
-.nm-q {
+.nms-q {
   margin: 0;
   padding: 10px 14px;
   border-inline-start: 3px solid var(--gold-line, var(--border));

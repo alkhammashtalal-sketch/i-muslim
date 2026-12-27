@@ -23,10 +23,13 @@ function parts(list: string): string[] {
   }
   return out.map((s) => s.trim())
 }
-/** The classes a sheet has rules for with nothing before or after them. */
+/** The classes a sheet has rules for with nothing before or after them, or with themselves alone (`.nm-q + .nm-q`). */
 export function alone(css: string): Set<string> {
   const out = new Set<string>()
-  for (const m of css.replace(/\/\*[\s\S]*?\*\//g, '').matchAll(/([^{};]+)\{/g)) for (const s of parts(m[1])) if (/^\.[A-Za-z][\w-]*$/.test(s)) out.add(s.slice(1))
+  for (const m of css.replace(/\/\*[\s\S]*?\*\//g, '').matchAll(/([^{};]+)\{/g)) for (const s of parts(m[1])) {
+    const c = /^\.([A-Za-z][\w-]*)(?: [+~] \.\1)?$/.exec(s)
+    if (c) out.add(c[1])
+  }
   return out
 }
 
@@ -75,7 +78,24 @@ describe('a class name is one sheet’s', () => {
     expect(two).toEqual(SHARED)
   })
 
+  it('a page’s own class (PremiumPage, InkPage) is no other feature’s: what is written under it is seldom the class alone', () => {
+    const tsx = (d: string): string[] => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? tsx(path.join(d, e.name)) : e.name.endsWith('.tsx') ? [path.join(d, e.name)] : []))
+    const sheets = walk(SRC).map((f) => [path.relative(SRC, f), alone(fs.readFileSync(f, 'utf8'))] as const)
+    const seen: string[] = []
+    const taken: string[] = []
+    for (const f of tsx(SRC))
+      for (const m of fs.readFileSync(f, 'utf8').matchAll(/<(?:PremiumPage|InkPage)\b[^>]*?\bclassName=(?:"([^"]+)"|\{`([^`$]+))/g))
+        for (const c of (m[1] ?? m[2]).trim().split(/\s+/)) {
+          seen.push(c)
+          // (its own sheet stands beside it)
+          for (const [s, names] of sheets) if (names.has(c) && path.dirname(s) !== path.dirname(path.relative(SRC, f))) taken.push(`${path.relative(SRC, f)}: .${c} in ${s}`)
+        }
+    expect(seen).toContain('msq')
+    expect(seen.length).toBeGreaterThan(10)
+    expect(taken).toEqual([])
+  })
+
   it('reads a list by its own commas', () => {
-    expect([...alone('.a, .b .c, :is(.d, .e) > .f, .g:hover { color: red } @media (x) { .h { top: 0 } } /* .i { */ .j.k {}')]).toEqual(['a', 'h'])
+    expect([...alone('.a, .b .c, :is(.d, .e) > .f, .g:hover { color: red } @media (x) { .h { top: 0 } } /* .i { */ .j.k {} .l + .l, .m + .n {}')]).toEqual(['a', 'h', 'l'])
   })
 })

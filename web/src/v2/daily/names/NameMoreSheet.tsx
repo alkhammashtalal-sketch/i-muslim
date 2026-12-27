@@ -100,7 +100,7 @@ function Arabic({ list }: { list: Section[] }) {
             <span className="nm-book-by">{secs[0].book.author.join(' · ')}</span>
           </p>
           {secs.map((s) => (
-            <blockquote key={s.id} className="nm-q">
+            <blockquote key={s.id} className="nms-q">
               <p>{s.paras[0]?.t}</p>
               <a className="nm-src" href={s.url ?? s.book.url} target="_blank" rel="noopener noreferrer" referrerPolicy="no-referrer">
                 {s.heading} ↗
