@@ -37,7 +37,9 @@ test('in WebKit a tile’s long word goes whole to its own line, and is parted o
         bad.push(...r.out.map((l) => `${lang} ${w}: ${l}`))
         if (process.env.SHOTS && [375, 390, 430].includes(w) && ['sw', 'uz', 'so', 'en', 'it', 'ml', 'ta'].includes(lang)) {
           fs.mkdirSync(process.env.SHOTS, { recursive: true })
-          await page.locator('.ai .ai-grid').first().screenshot({ path: path.join(process.env.SHOTS, `tiles-${lang}-${w}.png`) })
+          // the groups that hold a word with its place written
+          const grids = page.locator('.ai .ai-grid:has(.ai-tile-w)')
+          for (let k = 0; k < Math.min(3, await grids.count()); k++) await grids.nth(k).screenshot({ path: path.join(process.env.SHOTS, `tiles-${lang}-${w}-${k + 1}.png`) })
         }
       }
       // and at one and a half times the text's size, the star beside the word as it was
