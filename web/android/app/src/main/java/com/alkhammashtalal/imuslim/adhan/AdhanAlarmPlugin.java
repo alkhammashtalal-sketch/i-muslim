@@ -180,8 +180,9 @@ public class AdhanAlarmPlugin extends Plugin {
     }
 
     /** The guard of an item (AdhanGuardRules), at `when` (AdhanGuardRules.guardAt or recheckAt): inexact, allowed while
-     *  idle, so the grant withdrawn never cancels it. */
+     *  idle, so the grant withdrawn never cancels it. None on Android 10 and 11 (AdhanGuardRules.guards). */
     static void setGuard(Context ctx, AlarmManager am, Intent extras, long when) {
+        if (!AdhanGuardRules.guards(Build.VERSION.SDK_INT)) return;
         int id = extras.getIntExtra("id", 0);
         am.setAndAllowWhileIdle(AlarmManager.RTC_WAKEUP, when, pending(ctx, AdhanReceiver.ACTION_GUARD, AdhanGuardRules.guardCode(id), extras, PendingIntent.FLAG_UPDATE_CURRENT));
     }

@@ -37,6 +37,12 @@ public final class AdhanGuardRules {
     public static final long GRACE_MS = 2 * 60_000L;
     /** A guard that arrives later than this after its prayer's time rings nothing (never an adhan long after its time). */
     public static final long LATE_MAX_MS = 30 * 60_000L;
+    /** The first Android whose adhan has a guard: 12 (API 31), the first with «Alarms & reminders». On 10 and 11 nothing
+     *  can take an exact alarm away, and there an app has one alarm allowed while idle in nine minutes, exact and inexact
+     *  counted together («Neither setAndAllowWhileIdle() nor setExactAndAllowWhileIdle() can fire alarms more than once per
+     *  nine minutes, per app», developer.android.com/training/monitoring-device-state/doze-standby): a guard's hop in a
+     *  prayer's last minutes held its own adhan back, up to nine minutes, every night the phone lay idle. */
+    public static final int FROM_SDK = 31;
 
     /** What the guard does now. */
     public enum Act {
@@ -58,6 +64,11 @@ public final class AdhanGuardRules {
     }
 
     private AdhanGuardRules() {}
+
+    /** Whether the prayers have a guard on this Android (FROM_SDK). */
+    public static boolean guards(int sdk) {
+        return sdk >= FROM_SDK;
+    }
 
     /** Whether the plugin's own alarms of the kept notes are gone (withdrawn), so this side rings them. Notes are kept
      *  only from a plan made with the grant, so finding no grant later means it was withdrawn. */

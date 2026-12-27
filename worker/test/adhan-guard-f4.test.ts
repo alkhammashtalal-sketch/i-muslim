@@ -80,6 +80,13 @@ describe('Android’s adhan guards on a fake clock (F4)', () => {
   it.skipIf(!javac)('request codes: no clash over two years, apart from the adhan’s and the suhoor’s', () => {
     expect(run('codes')).toEqual({ clash: 0 })
   })
+  it.skipIf(!javac)('an idle phone: Fajr rings at its second on every Android; on 10 and 11 the guards, which share the exact alarm’s one in nine minutes there, are not set (the review of 27 Dec, finding 1)', () => {
+    expect(run('idle')).toEqual({ sdk29: 0, sdk30: 0, sdk31: 0, sdk34: 0, sdk36: 0, were: true })
+    // every guard goes through this one way, the first and each hop
+    const p = code(`${PKG}/adhan/AdhanAlarmPlugin.java`)
+    expect(p.match(/setAndAllowWhileIdle\(/g)).toHaveLength(1)
+    expect(p).toMatch(/static void setGuard\([^)]*\) \{\s*if \(!AdhanGuardRules\.guards\(Build\.VERSION\.SDK_INT\)\) return;/)
+  })
   it.skipIf(!javac)('72 hours with the grant: every prayer once, exact, the guards silent', () => {
     expect(run('never')).toMatchObject({ missed: 0, twice: 0, late: 0, inexact: 0, tooLate: 0 })
     expect(run('guardFirst')).toMatchObject({ missed: 0, twice: 0, late: 0, inexact: 0, tooLate: 0 })
