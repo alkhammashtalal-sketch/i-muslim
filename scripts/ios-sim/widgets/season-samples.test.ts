@@ -18,6 +18,10 @@ vi.stubGlobal('localStorage', new MemStorage())
 const realFetch = globalThis.fetch
 const ROOT = path.resolve(__dirname, '../..')
 const { buildWidgetData } = await import('../../web/src/native/widget-data')
+const { PACK_LANGS } = await import('../../shared/langs')
+const { registerPack } = await import('../../web/src/i18n/pack-core')
+// the words of the languages that come in their own file, as the app has them before it writes (without them they read English)
+for (const c of PACK_LANGS) registerPack(c, JSON.parse(fs.readFileSync(path.join(ROOT, `web/src/i18n/packs/${c}.json`), 'utf8')))
 
 it('writes the samples', async () => {
   const out = process.env.SEASON_SAMPLES!
