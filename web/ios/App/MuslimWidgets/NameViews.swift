@@ -786,7 +786,7 @@ struct NameLargeView<Btn: View>: View {
                         .padding(.horizontal, 18 * s)
                     }
                 }
-                .overlay(InsetFrame(color: fullColor ? MW.frameOnPaper : Color.white.opacity(0.35), s: s))
+                .overlay(InsetFrame(color: fullColor ? MW.frameOnPaper : Color.white.opacity(0.35), s: s, season: .hang(14)))
             }
         } else {
             QuietCard(text: data?.labels.openApp ?? MWFallback.openApp, ground: .sky, board: Board.large,
@@ -856,7 +856,7 @@ struct NameMediumView<Btn: View>: View {
                         .padding(.bottom, 10 * s)
                         .padding(.horizontal, 14 * s)
                     }
-                    InsetFrame(color: fullColor ? MW.frameOnPaper : Color.white.opacity(0.35), s: s)
+                    InsetFrame(color: fullColor ? MW.frameOnPaper : Color.white.opacity(0.35), s: s, season: .slim(14))
                 }
             }
         } else {
@@ -1050,7 +1050,7 @@ struct SalafView: View {
                     }
                     .padding(.vertical, (family == .large ? 18 : 10) * s)
                     .padding(.horizontal, (family == .large ? 22 : 16) * s)
-                    InsetFrame(color: fullColor ? MW.frameOnPaper : Color.white.opacity(0.35), s: s)
+                    InsetFrame(color: fullColor ? MW.frameOnPaper : Color.white.opacity(0.35), s: s, season: .slim(family == .large ? 22 : 16))
                 }
             }
         } else {

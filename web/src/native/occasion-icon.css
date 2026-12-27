@@ -1,0 +1,11 @@
+/* «أيقونة المناسبات»'s one question (OccasionIcon.tsx), over «يتوفر إصدار جديد»'s page (v2/update/update.css): the icon as large as the
+ * medallion's paper disc holds it whole, and on a short phone a smaller medallion, so the answers show sooner. */
+@media (max-height: 680px) {
+  .oi-page {
+    --m: min(100vw, 40vh, 600px);
+  }
+}
+.oi-page .up-icon {
+  width: calc(var(--m) * 0.32);
+  height: calc(var(--m) * 0.32);
+}

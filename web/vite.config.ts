@@ -382,7 +382,7 @@ export default defineConfig(({ mode }) => {
               // chosen language, so no other reader downloads them (add-on 0072-add159).
               // The languages' own files (lang-*, 421 files, 22 MB) and the pages' heavy pictures (20, 8 MB): the first visit had
               // grown from 13.4 MB (1.3) to 42.3 with them; each is kept once read or seen («langs» and «pictures» below).
-              globIgnores: ['**/qcf/**', '**/mushaf/**', '**/app-icons/*.png', '**/icons/icon-1024.png', '**/icons/icon-512.png', '**/icons/icon-maskable-512.png', '**/assets/lesson-*', '**/assets/intl-*', '**/assets/lang-*', '**/art/medallion.png', '**/assets/SkyTop-*', '**/assets/SkyViewer-*', '**/assets/riyad-book-*', ...OLD_GROUNDS],
+              globIgnores: ['**/qcf/**', '**/mushaf/**', '**/app-icons/*.png', '**/app-icons/*.webp', '**/icons/icon-1024.png', '**/icons/icon-512.png', '**/icons/icon-maskable-512.png', '**/assets/lesson-*', '**/assets/intl-*', '**/assets/lang-*', '**/art/medallion.png', '**/assets/SkyTop-*', '**/assets/SkyViewer-*', '**/assets/riyad-book-*', ...OLD_GROUNDS],
               manifestTransforms: [(entries) => ({ manifest: entries.filter((e) => !(/^\/?assets\/.+\.(?:png|jpe?g|webp)$/.test(e.url) && e.size > PRECACHE_PICTURE_MAX) || (env.VITE_ART_KIT === 'on' && ART_KIT_FILE.test(e.url))) })],
               navigateFallbackDenylist: [/^\/api\//],
               // Prayer bells and the portion reminder (reply 0032 part E): the push and notification-click handlers.

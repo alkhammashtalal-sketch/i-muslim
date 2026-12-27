@@ -71,6 +71,12 @@ enum WatchSlice {
             let fasts = (i["days"] as? [[String: Any]] ?? []).filter { kept.contains($0["date"] as? String ?? "") }
             out["iftar"] = ["title": title, "next": next, "days": fasts]
         }
+        // The occasion's ornament (Talal, 27 December 2026; web/src/occasions/season-windows.ts), as the app wrote it.
+        let season = (root["season"] as? [[String: Any]] ?? []).compactMap { w -> [String: Any]? in
+            guard let kind = w["kind"] as? String, let a = number(w["from"]), let b = number(w["to"]), b > now - dayMs else { return nil }
+            return ["kind": kind, "from": a, "to": b]
+        }
+        if !season.isEmpty { out["season"] = season }
         let nameList = nameDays(root["nameDays"] as? [[String: Any]] ?? [], now: now)
         if !nameList.isEmpty { out["names"] = nameList }
         // In the longest scripts (Malayalam) the names and a whole Ramadan's days pass it, and the face is not woken: the
@@ -222,6 +228,10 @@ enum WatchSlice {
         var tasbih: Tasbih?
         var names: [Name]?
         var iftar: IftarPlan.Block?     // absent in a slice cut before 1.4.0
+        struct Season: Decodable, Equatable { var kind: String; var from: Double; var to: Double }
+        var season: [Season]?           // the occasion's ornament; absent when there is none ahead, and before 1.4.0
+        /// The occasion at `now` (ms): ramadan, eidFitr, eidAdha, or nil.
+        func season(at now: Double) -> String? { season?.first { $0.from <= now && now < $0.to }?.kind }
     }
 
     static func read(_ data: Data?) -> Model? {

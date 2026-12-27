@@ -2,8 +2,8 @@
 // approved files as they are in web/android/icon/; the whole painting in the middle 68 dp of the 108 dp foreground at every density,
 // opaque there and transparent around it, so the launcher's mask is the only cut and the crescent and the sun stay in
 // the 66 dp safe zone; the painting's own lapis behind it; icon-tinted.png as the themed icon's mask; the launch screen
-// and the status-bar icon untouched (frozen, add-on 0072-add28); no alternate icons on Android (activity-alias, relay/
-// w1/0072-icon-choice/README.md).
+// and the status-bar icon untouched (frozen, add-on 0072-add28); the launcher's entry by three aliases since 27
+// December 2026 (the occasions' icons, worker/test/occasion-everywhere-1227.test.ts).
 import { createHash } from 'node:crypto'
 import fs from 'node:fs'
 import path from 'node:path'
@@ -146,9 +146,25 @@ describe('the Android launcher icon «المورّقة»', () => {
     expect(read('web/scripts/android-launcher-icon.mjs')).not.toMatch(/splash_icon|ic_stat_muslim/)
   })
 
-  it('no alternate icons on Android: one launcher activity, no activity-alias', () => {
+  it('the launcher’s entry: three aliases of the one activity, the ordinary icon’s alone on (Talal, 27 December 2026: Ramadan’s and the Eids’ icon, then back)', () => {
     const manifest = read('web/android/app/src/main/AndroidManifest.xml')
-    expect(manifest).not.toContain('<activity-alias')
-    expect(manifest.match(/android\.intent\.category\.LAUNCHER/g)).toHaveLength(1)
+    const alias = [...manifest.matchAll(/<activity-alias([\s\S]*?)<\/activity-alias>/g)].map((m) => m[1])
+    expect(alias.map((a) => [/android:name="([^"]+)"/.exec(a)![1], /android:enabled="([^"]+)"/.exec(a)![1], /android:icon="([^"]+)"/.exec(a)![1], /android:targetActivity="([^"]+)"/.exec(a)![1]])).toEqual([
+      ['.IconDefault', 'true', '@mipmap/ic_launcher', '.MainActivity'],
+      ['.IconRamadan', 'false', '@mipmap/ic_launcher_ramadan', '.MainActivity'],
+      ['.IconEid', 'false', '@mipmap/ic_launcher_eid', '.MainActivity'],
+    ])
+    for (const a of alias) expect(a.match(/android\.intent\.category\.LAUNCHER/g)).toHaveLength(1)
+    expect(manifest.match(/android\.intent\.category\.LAUNCHER/g)).toHaveLength(3)
+    // what opens the app by its package (a notification kept over a restart) is given the activity itself, which never goes off
+    const main = /<activity\s[\s\S]*?<\/activity>/.exec(manifest)![0]
+    expect(main).toContain('<category android:name="android.intent.category.INFO" />')
+    for (const n of ['ramadan', 'eid']) {
+      const xml = read(`${RES}/mipmap-anydpi-v26/ic_launcher_${n}.xml`)
+      expect(xml).toContain('<background android:drawable="@color/ic_launcher_lapis" />')
+      expect(xml).toContain(`<foreground android:drawable="@mipmap/ic_launcher_${n}_foreground" />`)
+      expect(xml).toContain('<monochrome android:drawable="@mipmap/ic_launcher_monochrome" />')
+      for (const d of Object.keys(DENSITIES)) expect(fs.existsSync(path.join(ROOT, `${RES}/mipmap-${d}/ic_launcher_${n}_foreground.webp`)), `${n} ${d}`).toBe(true)
+    }
   })
 })

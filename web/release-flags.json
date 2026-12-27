@@ -23,6 +23,8 @@
     "VITE_FAST_TOMORROW_CARD": "off",
     "VITE_NEW_MUSLIM_QUESTIONS": "off",
     "VITE_OCC_LANTERNS": "on",
+    "VITE_OCC_WIDGETS": "on",
+    "VITE_OCC_ICON": "on",
     "VITE_THEME_INK": "off"
   },
   "premium": {
@@ -48,6 +50,8 @@
     "VITE_FAST_TOMORROW_CARD": "off",
     "VITE_NEW_MUSLIM_QUESTIONS": "off",
     "VITE_OCC_LANTERNS": "on",
+    "VITE_OCC_WIDGETS": "on",
+    "VITE_OCC_ICON": "on",
     "VITE_THEME_INK": "on"
   },
   "test_only": ["VITE_CAL_TEST", "VITE_DORAR_STATES", "VITE_SKY_TEST", "VITE_THUMBS_LIVE", "VITE_UPDATE_SHOT"],

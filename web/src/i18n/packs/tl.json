@@ -3949,6 +3949,17 @@
   "greetMeaning": "Tanggapin nawa ni Allāh mula sa amin at mula sa iyo",
   "eidGuidance": "Ang kanyang patnubay ﷺ sa ʿĪd"
  },
+ "web/src/native/occasion-icon-strings.ts#OCC_ICON_TEXT": {
+  "row": "Icon sa mga natatanging araw",
+  "hint": "Sa Ramaḍān at sa dalawang ʿĪd, nagbabago ang icon ng app sa unang pagbukas mo nito, pagkatapos ay bumabalik ang sarili mong icon. Nagpapakita ng abiso ang iPhone mo sa bawat pagbabago.",
+  "hintAndroid": "Sa Ramaḍān at sa dalawang ʿĪd, nagbabago ang icon ng app matapos mo itong buksan at lisanin, pagkatapos ay bumabalik sa dati. Sa ilang device, maaaring malipat ang icon mula sa puwesto nito sa home screen.",
+  "ramadan": "Icon ng Ramaḍān",
+  "eid": "Icon ng ʿĪd",
+  "text": "Palitan ba natin ang icon ng app sa Ramaḍān at sa dalawang ʿĪd? Kusa itong nagbabago, pagkatapos ay bumabalik ang sarili mong icon.",
+  "noteAndroid": "Sa ilang device, maaaring malipat ang icon mula sa puwesto nito sa home screen.",
+  "yes": "Oo, palitan",
+  "no": "Panatilihin ang icon ko"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Ang mga huling tanong mo",
   "clearRecent": "Burahin ang mga ito",

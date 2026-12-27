@@ -3943,6 +3943,17 @@
   "greetMeaning": "Cầu xin Allah chấp nhận từ chúng tôi và từ bạn",
   "eidGuidance": "Chỉ dẫn của Người ﷺ trong ngày Eid"
  },
+ "web/src/native/occasion-icon-strings.ts#OCC_ICON_TEXT": {
+  "row": "Biểu tượng dịp đặc biệt",
+  "hint": "Trong tháng Ramadan và hai ngày Eid, biểu tượng ứng dụng đổi khi bạn mở ứng dụng lần đầu, rồi biểu tượng của bạn trở lại. iPhone của bạn hiện thông báo mỗi khi đổi.",
+  "hintAndroid": "Trong tháng Ramadan và hai ngày Eid, biểu tượng ứng dụng đổi sau khi bạn mở rồi thoát ứng dụng, sau đó trở lại như cũ. Trên một số thiết bị, biểu tượng có thể bị dời khỏi vị trí trên màn hình chính.",
+  "ramadan": "Biểu tượng Ramadan",
+  "eid": "Biểu tượng Eid",
+  "text": "Đổi biểu tượng ứng dụng trong tháng Ramadan và hai ngày Eid nhé? Biểu tượng tự đổi, rồi biểu tượng của bạn trở lại.",
+  "noteAndroid": "Trên một số thiết bị, biểu tượng có thể bị dời khỏi vị trí trên màn hình chính.",
+  "yes": "Có, đổi đi",
+  "no": "Giữ biểu tượng của tôi"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Câu hỏi gần đây của bạn",
   "clearRecent": "Xóa hết",

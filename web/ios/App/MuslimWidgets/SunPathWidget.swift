@@ -30,6 +30,16 @@ extension View {
         environment(\.layoutDirection, SunDir.rtl(data?.lang ?? MWFallback.lang) ? .rightToLeft : .leftToRight)
     }
 
+    /// The occasion's ornament in the medium's sky, past its corner, where the path never comes (it rises from the horizon under it).
+    func seasonInSky(_ data: WidgetData?, _ date: Date) -> some View {
+        overlay(
+            ModeReader {
+                GeometryReader { geo in SeasonMark(spot: .at(x: 38, w: 12), s: Board.scale(geo.size, board: Board.medium)) }
+            }
+            .environment(\.mwSeason, data?.season(at: date))
+        )
+    }
+
     @ViewBuilder func sunPathBackground(_ entry: MuslimEntry) -> some View {
         if #available(iOS 17.0, *) {
             self.containerBackground(for: .widget) { SunSky(data: entry.data, date: entry.date) }
@@ -101,7 +111,7 @@ struct SunPathEntryView: View {
         } else if family == .systemSmall {
             SunPathSmallView(data: entry.data, date: entry.date).sunPathBackground(entry)
         } else if family == .systemMedium {
-            SunPathMediumView(data: entry.data, date: entry.date).sunPathBackground(entry)
+            SunPathMediumView(data: entry.data, date: entry.date).seasonInSky(entry.data, entry.date).sunPathBackground(entry)
         } else {
             SunPathLargeView(data: entry.data, date: entry.date).sunPathBackground(entry)
         }

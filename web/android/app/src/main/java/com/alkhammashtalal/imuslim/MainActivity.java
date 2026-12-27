@@ -38,6 +38,8 @@ public class MainActivity extends BridgeActivity {
         registerPlugin(VoicesPlugin.class);
         registerPlugin(AndroidCalendarPlugin.class);
         registerPlugin(AlertSoundsPlugin.class);
+        // «أيقونة المناسبات» (Talal, 27 December 2026): the launcher's icon in Ramadan and on the two Eids.
+        registerPlugin(AppIconPlugin.class);
         // «الأذان كاملًا» (add-on 0072-add163 §٣.3): exact alarms and the adhan service (adhan/).
         registerPlugin(com.alkhammashtalal.imuslim.adhan.AdhanAlarmPlugin.class);
         // The goals' reminders with «تم» and «ذكّرني» (add-on 0072-add280; goals/).

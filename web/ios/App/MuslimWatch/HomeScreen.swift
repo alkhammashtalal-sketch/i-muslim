@@ -66,6 +66,33 @@ struct WatchTicker<Content: View>: View {
     }
 }
 
+/// The occasion's small lantern or star (Talal, 27 December 2026; the approved art, scripts/season-marks.py), hung from the screen's top
+/// edge on the side the system's clock is not on: the clock is at the end of the system's reading, so the start is free, beside
+/// the lines in the middle. Nothing on the low wrist.
+struct WatchSeason: View {
+    var kind: String?
+    var k: CGFloat
+    /// The stars' clear patch behind it, in the board's units, for a system read from `rtl`.
+    static func patch(_ kind: String?, rtl: Bool) -> [CGRect] { kind == nil ? [] : [CGRect(x: rtl ? 266 : 0, y: 0, width: 62, height: 84)] }
+
+    var body: some View {
+        if let kind {
+            let lamp = kind == "ramadan"
+            let w: CGFloat = lamp ? 24 : 34
+            Color.clear
+                .overlay(alignment: .topLeading) {
+                    Image(lamp ? "season-ramadan" : kind == "eidFitr" ? "season-fitr" : "season-adha")
+                        .resizable()
+                        .interpolation(.high)
+                        .frame(width: w * k, height: w * (lamp ? 3.107 : 1.444) * k)
+                        .padding(.leading, (lamp ? 22 : 21) * k)
+                }
+                .allowsHitTesting(false)
+                .accessibilityHidden(true)
+        }
+    }
+}
+
 // MARK: - «مسار الشمس» (§ ١، § ٢، § ٣)
 
 struct SunScreen: View {
@@ -100,6 +127,8 @@ struct SunFace: View {
     var w: WatchNow
     var quiet: Bool
     var twinkle: Double?
+    /// The system's own (SunText alone sets the app's): where its clock stands.
+    @Environment(\.layoutDirection) private var direction
 
     var body: some View {
         BoardFrame { k, size in
@@ -113,6 +142,7 @@ struct SunFace: View {
                     SkyGround(k: k, state: w.sky, clear: clear, seed: WatchSun.seed(w.sky), starOpacity: WatchSun.starOpacity(w.sky), twinkle: twinkle)
                 }
                 SunPathArt(scene: scene, k: k)
+                if !quiet { WatchSeason(kind: w.model.season(at: w.now), k: k) }
                 if let f { SunText(w: w, f: f, k: k, quiet: quiet).frame(width: size.width, height: size.height, alignment: .top) }
                 ApproachEdge(stage: stage, quiet: quiet, k: k, corner: WatchSun.corner * k)
             }
@@ -125,7 +155,7 @@ struct SunFace: View {
     /// Where no star falls (premium.py screen2): the text and the ground, round the sun and the moon, and round every
     /// time's star.
     var clear: [CGRect] {
-        var c = [WatchSun.textClear, WatchSun.groundClear]
+        var c = [WatchSun.textClear, WatchSun.groundClear] + WatchSeason.patch(w.model.season(at: w.now), rtl: direction == .rightToLeft)
         if let t = w.sunT { let p = WatchSun.point(t); c.append(CGRect(x: p.x - 34, y: p.y - 34, width: 68, height: 68)) }
         if w.sunT == nil, w.sky == "night", let t = w.moonT { let p = WatchSun.point(t); c.append(CGRect(x: p.x - 30, y: p.y - 30, width: 60, height: 60)) }
         for key in ["fajr", "sunrise", "dhuhr", "asr", "maghrib", "isha"] {
@@ -220,6 +250,7 @@ struct ShamsaScreen: View {
                             .padding(.bottom, 26 * k)
                         }
                         .frame(width: size.width, height: size.height)
+                        if !quiet { WatchSeason(kind: w.model.season(at: w.now), k: k) }
                         ApproachEdge(stage: f.stage, quiet: quiet, k: k, corner: WatchSun.corner * k)
                     }
                     .accessibilityElement(children: .ignore)

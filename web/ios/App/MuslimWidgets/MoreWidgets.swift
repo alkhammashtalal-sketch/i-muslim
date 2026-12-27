@@ -70,7 +70,33 @@ extension View {
         return self
             .environment(\.mwLook, look)
             .environment(\.mwSkyNow, NameNow.sky(entry.data, entry.date))
+            .modifier(SeasonLook(kind: entry.data?.season(at: entry.date)))
             .mwPaging()                         // the text widgets' pages (add-on 0072-add247 §1.2; PageIntents.swift)
+    }
+}
+
+/// The occasion for the ornament on the frame (Theme.swift SeasonMark), in full colour and on the widget's own ground alone: a tinted or a
+/// clear home screen would make a white shape of the picture, and StandBy takes the ground away.
+struct SeasonLook: ViewModifier {
+    var kind: String?
+
+    func body(content: Content) -> some View {
+        if #available(iOS 16.0, *) {
+            content.modifier(SeasonLook16(kind: kind))
+        } else {
+            content.environment(\.mwSeason, kind)
+        }
+    }
+}
+
+@available(iOS 16.0, *)
+private struct SeasonLook16: ViewModifier {
+    var kind: String?
+    @Environment(\.widgetRenderingMode) private var mode
+    @Environment(\.showsWidgetContainerBackground) private var showsBackground
+
+    func body(content: Content) -> some View {
+        content.environment(\.mwSeason, mode == .fullColor && showsBackground ? kind : nil)
     }
 }
 
@@ -105,7 +131,7 @@ struct MoreProvider: TimelineProvider {
         let data = WidgetStore.load()
         let now = Date()
         guard schedule == .day else {
-            let dates = MoreProvider.dates(schedule, data: data, now: now)
+            let dates = WidgetData.withSeason(MoreProvider.dates(schedule, data: data, now: now), data, now: now)
             let last = dates.last ?? now
             completion(Timeline(entries: dates.map { MuslimEntry(date: $0, data: data) },
                                 policy: .after(Date(ms: WidgetReload.capped(last > now ? last.ms : now.ms + WidgetReload.cap, now: now.ms)))))
@@ -114,7 +140,7 @@ struct MoreProvider: TimelineProvider {
         // «اليوم»: the weather asked when due (at most every 30 minutes), then the entries; built again in 30 minutes.
         Task {
             await WidgetWeather.refreshIfDue(data, now: now)
-            let dates = MoreProvider.dates(.day, data: data, now: now)
+            let dates = WidgetData.withSeason(MoreProvider.dates(.day, data: data, now: now), data, now: now)
             completion(Timeline(entries: dates.map { MuslimEntry(date: $0, data: data) },
                                 policy: .after(now.addingTimeInterval(WidgetWeather.interval / 1000))))
         }

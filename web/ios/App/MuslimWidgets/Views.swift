@@ -812,6 +812,7 @@ struct NextPrayerSmall: View {
     var date: Date
     var data: WidgetData?
     @Environment(\.mwLiveTimers) private var live
+    @Environment(\.mwSeason) private var season
 
     var body: some View {
         switch state {
@@ -823,7 +824,7 @@ struct NextPrayerSmall: View {
                 ZStack {
                     // The stars at the end, above the countdown: the text runs from the start, the countdown and
                     // the place across the foot.
-                    SkyBackground(s: s, clear: [.rect(0, 0, 0.66, 1), .rect(0, 0.56, 1, 0.44)], seed: 11)
+                    SkyBackground(s: s, clear: [.rect(0, 0, 0.66, 1), .rect(0, 0.56, 1, 0.44)] + SeasonMark.sky(season), seed: 11)
                     VStack(alignment: .leading, spacing: 0) {
                         Text(data.labels.nextPrayer)
                             .font(MWFont.plex(12 * s, .semibold))
@@ -869,7 +870,7 @@ struct NextPrayerSmall: View {
                     }
                     .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
                     .padding(18 * s)
-                    InsetFrame(color: MW.frameOnSky, s: s)
+                    InsetFrame(color: MW.frameOnSky, s: s, season: data.lang == "ar" ? .hang(16) : .slim(18))
                 }
             }
         }
@@ -1021,7 +1022,7 @@ struct TodayTimesView: View {
                         table(day, next, s)
                             .frame(maxWidth: .infinity, maxHeight: .infinity)
                     }
-                    InsetFrame(color: MW.frameOnPaper, s: s)
+                    InsetFrame(color: MW.frameOnPaper, s: s, season: .slim(20))
                 }
             }
         }
@@ -1140,6 +1141,7 @@ struct TodayTimesView: View {
 struct MawaqifView: View {
     var data: WidgetData?
     @Environment(\.mwImages) private var images
+    @Environment(\.mwSeason) private var season
 
     static let ids = ["travel", "sleep", "waking", "home", "mosque", "food", "distress", "all"]
 
@@ -1162,7 +1164,7 @@ struct MawaqifView: View {
                 VStack(spacing: 0) {
                     ZStack {
                         // The title at the start; the stars at the end.
-                        SkyBackground(s: s, clear: [.rect(0, 0, 0.72, 1)], seed: 13)
+                        SkyBackground(s: s, clear: [.rect(0, 0, 0.72, 1)] + SeasonMark.sky(season), seed: 13)
                         Text(title)
                             .font(MWFont.plex(30 * s, .bold))
                             .foregroundColor(MW.paper)
@@ -1189,7 +1191,7 @@ struct MawaqifView: View {
                     .padding(.bottom, 16 * s)
                     .frame(maxWidth: .infinity, maxHeight: .infinity)
                 }
-                InsetFrame(color: MW.frameOnPaper, s: s)
+                InsetFrame(color: MW.frameOnPaper, s: s, season: .hang(16))
             }
         }
     }
@@ -1438,7 +1440,7 @@ struct AyahView: View {
                         .padding(.leading, 18 * s)
                         .padding(.trailing, 16 * s)
                     }
-                    InsetFrame(color: MW.frameOnPaper, s: s)
+                    InsetFrame(color: MW.frameOnPaper, s: s, season: .slim(16))
                 }
             }
         } else {
@@ -1617,7 +1619,7 @@ struct HadithView: View {
                         .minimumScaleFactor(0.6)
                         .padding(.horizontal, 20 * s)
                     }
-                    InsetFrame(color: MW.frameOnPaper, s: s)
+                    InsetFrame(color: MW.frameOnPaper, s: s, season: .slim(20))
                 }
             }
         } else {
@@ -1754,7 +1756,7 @@ struct AyahLargeView: View {
                     }
                     .padding(.vertical, 18 * s)
                     .padding(.horizontal, 22 * s)
-                    InsetFrame(color: MW.frameOnPaper, s: s)
+                    InsetFrame(color: MW.frameOnPaper, s: s, season: .slim(22))
                 }
             }
         } else {
@@ -1922,7 +1924,7 @@ struct HadithLargeView: View {
                         .minimumScaleFactor(0.6)
                         .padding(.horizontal, 22 * s)
                     }
-                    InsetFrame(color: MW.frameOnPaper, s: s)
+                    InsetFrame(color: MW.frameOnPaper, s: s, season: .slim(22))
                 }
             }
         } else {
@@ -2057,7 +2059,7 @@ struct TasbihView<Plus: View>: View {
                             .layoutPriority(2)
                     }
                     .padding(16 * s)
-                    InsetFrame(color: MW.frameOnSky, s: s)
+                    InsetFrame(color: MW.frameOnSky, s: s, season: .slim(16))
                 }
             }
         } else {
@@ -2132,7 +2134,7 @@ struct AdhkarView: View {
                     }
                     .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
                     .padding(18 * s)
-                    InsetFrame(color: MW.frameOnPaper, s: s)
+                    InsetFrame(color: MW.frameOnPaper, s: s, season: data.lang == "ar" ? .hang(16) : .slim(18))
                 }
             }
         } else {

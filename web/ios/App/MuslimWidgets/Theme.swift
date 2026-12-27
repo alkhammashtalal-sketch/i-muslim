@@ -156,20 +156,111 @@ struct InsetFrame: View {
     /// the two sides') stands on it. Whole, the line and the finial made a cross over a dome (the art critic, 24 December
     /// 2026); the shamsa itself is untouched. nil: the line whole.
     var shamsa: CGPoint? = nil
+    /// Where the occasion's ornament hangs from the line, while there is one (SeasonMark).
+    var season: SeasonSpot = .slim(18)
 
-    @ViewBuilder var body: some View {
-        if let c = shamsa {
-            line.mask(OpenAtFinials(shamsa: c, inset: inset * s, half: 9 * s).fill(style: FillStyle(eoFill: true)))
-                .allowsHitTesting(false)
-        } else {
-            line.allowsHitTesting(false)
+    var body: some View {
+        ZStack {
+            if let c = shamsa {
+                line.mask(OpenAtFinials(shamsa: c, inset: inset * s, half: 9 * s).fill(style: FillStyle(eoFill: true)))
+            } else {
+                line
+            }
+            SeasonMark(spot: shamsa == nil ? season : .shamsa, s: s)
         }
+        .allowsHitTesting(false)
     }
 
     private var line: some View {
         ContainerRelativeShape()
             .inset(by: inset * s)
             .strokeBorder(color, lineWidth: max(0.75, width * s))
+    }
+}
+
+// MARK: - The occasion's ornament (Talal, 27 December 2026 15:30: «وطبعا هذا الشيء يكون ماشي على كل حاجة احنا مسوينها، الوجت وغيره»)
+
+/// Where it hangs, at the end of the reading (the left in Arabic), from the frame's own line. Never over a text or a sign: `slim` keeps
+/// inside the room every view leaves between the frame and its words (`room`: the view's own padding there, in board points), whatever the
+/// language; `hang` is for the places that hold no text, with the ornament's width; `shamsa`, the corner beside the medallion.
+enum SeasonSpot: Equatable { case none, slim(CGFloat), hang(CGFloat), shamsa, at(x: CGFloat, w: CGFloat) }
+
+/// One small lantern in Ramadan, one small star on each Eid (the approved art, scripts/season-marks.py), and nothing on any other day.
+/// In full colour alone: in the tinted and the clear home screens, on the lock screen and in StandBy the widget is as it is all year.
+struct SeasonMark: View {
+    var spot: SeasonSpot
+    var s: CGFloat
+    @Environment(\.mwSeason) private var season
+    @Environment(\.mwFullColor) private var fullColor
+    @Environment(\.mwShowsBackground) private var showsBackground
+    @Environment(\.mwImages) private var images
+
+    /// Height over width of the pictures (scripts/season-marks.py prints them).
+    static func ratio(_ kind: String) -> CGFloat { kind == "ramadan" ? 3.107 : 1.444 }
+    static func picture(_ kind: String) -> String { kind == "ramadan" ? "season-ramadan" : kind == "eidFitr" ? "season-fitr" : "season-adha" }
+
+    /// The box in board points: `x` from the end's edge to the ornament, `y` from the top. The line's corner is a quarter of a circle of
+    /// about twenty points, so what hangs near the corner hangs lower.
+    static func box(_ kind: String, _ spot: SeasonSpot) -> CGRect? {
+        let lamp = kind == "ramadan"
+        func hung(_ x: CGFloat, _ w: CGFloat) -> CGRect {
+            let d = x + w / 2 - 6, r: CGFloat = 20
+            let drop = d < r ? r - (r * r - (r - d) * (r - d)).squareRoot() : 0
+            return CGRect(x: x, y: 5.4 + drop, width: w, height: w * ratio(kind))
+        }
+        switch spot {
+        case .none: return nil
+        case .slim(let room):
+            let w = min(10, room - 8.5)
+            guard w >= 5 else { return nil }
+            if lamp { return hung(7.5, w) }
+            // a star that small on a chain is a speck: it is set on the frame's corner, as a boss on a page's border
+            let d = min(12, room - 6.5)
+            guard d >= 6 else { return nil }
+            return CGRect(x: 11.9 - d / 2, y: 11.9 - d / 2, width: d, height: d)
+        case .hang(let w): return hung(lamp ? 10 : 11, lamp ? w : w * 1.4)
+        case .shamsa: return hung(10.5, lamp ? 13 : 18)
+        case .at(let x, let w): return hung(x - (lamp ? w : w * 1.4) / 2, lamp ? w : w * 1.4)
+        }
+    }
+
+    /// No star of the sky behind it: the end's upper corner, kept clear while it hangs there (SkyStarField, in parts of the box).
+    static func sky(_ season: String?, from x: CGFloat = 0.76, down h: CGFloat = 0.5) -> [SkyClear] {
+        season == nil ? [] : [.rect(x, 0, 1 - x, h)]
+    }
+
+    var body: some View {
+        if let kind = season, fullColor, showsBackground, let b = Self.box(kind, spot) {
+            Color.clear
+                .overlay(alignment: .topTrailing) {
+                    images.image(Self.picture(kind))
+                        .resizable()
+                        .interpolation(.high)
+                        .frame(width: b.width * s, height: b.width * Self.ratio(kind) * s)
+                        .frame(width: b.width * s, height: b.height * s, alignment: .bottom)
+                        .clipped()
+                        .padding(.trailing, b.minX * s)
+                        .padding(.top, b.minY * s)
+                }
+                .allowsHitTesting(false)
+                .accessibilityHidden(true)
+        }
+    }
+}
+
+private struct MWSeasonKey: EnvironmentKey {
+    #if MW_SEASON_RENDER
+    // the renderers' alone (scripts/widget-render*.sh with FLAGS=-D MW_SEASON_RENDER): every widget as on MW_SEASON's days
+    static let defaultValue: String? = ProcessInfo.processInfo.environment["MW_SEASON"]
+    #else
+    static let defaultValue: String? = nil
+    #endif
+}
+extension EnvironmentValues {
+    /// The occasion at the entry's moment (WidgetData.season): ramadan, eidFitr, eidAdha, or nil.
+    var mwSeason: String? {
+        get { self[MWSeasonKey.self] }
+        set { self[MWSeasonKey.self] = newValue }
     }
 }
 

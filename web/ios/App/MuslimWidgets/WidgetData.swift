@@ -5,6 +5,58 @@ import Foundation
 // show. Every text is ready to show, in the app's language and its digits; only the countdown is a live timer.
 // Nothing here reaches the network.
 
+/// The Eids announced, as the app's background refresh read them while the app stayed closed (App/SuhoorAlarm.swift
+/// SuhoorGlobalOffset): newer than the file, they stand in the place of the file's.
+struct SeasonWord: Codable, Equatable {
+    var fitr: String?
+    var adha: String?
+    var at: Double
+
+    static let key = "muslim.season.eids"
+    static func kept(_ d: UserDefaults? = UserDefaults(suiteName: WidgetStore.group)) -> SeasonWord? {
+        d?.data(forKey: key).flatMap { try? JSONDecoder().decode(SeasonWord.self, from: $0) }
+    }
+}
+
+extension WidgetData {
+    /// The windows that stand: the file's, and with a word newer than it the word's own Eids in the place of the file's, each from
+    /// its day's Fajr to its Maghrib, and no Ramadan past the Maghrib before Eid al-Fitr.
+    func seasons(_ word: SeasonWord?) -> [SeasonWindow] {
+        guard let mine = season else { return [] }
+        guard let w = word, w.at > built else { return mine }
+        func at(_ day: Day, _ key: String) -> Double? { day.times.first { $0.key == key }?.at }
+        var out: [SeasonWindow] = []
+        for (kind, date) in [("eidFitr", w.fitr), ("eidAdha", w.adha)] {
+            guard let date = date, let day = days.first(where: { $0.date == date }), let from = at(day, "fajr"), let to = at(day, "maghrib"), from < to else { continue }
+            out.append(SeasonWindow(kind: kind, from: from, to: to))
+        }
+        let eve = w.fitr.flatMap { f in days.last { $0.date < f } }.flatMap { at($0, "maghrib") }
+        for r in mine where r.kind == "ramadan" {
+            let to = eve.map { min($0, r.to) } ?? r.to
+            if r.from < to { out.append(SeasonWindow(kind: r.kind, from: r.from, to: to)) }
+        }
+        return out.sorted { $0.from < $1.from }
+    }
+
+    /// The occasion at a moment, or nil.
+    func season(at date: Date, word: SeasonWord? = SeasonWord.kept()) -> String? {
+        let t = date.timeIntervalSince1970 * 1000
+        return seasons(word).first { $0.from <= t && t < $0.to }?.kind
+    }
+
+    /// The moments the ornament comes or goes in the next three days, for the timelines: an entry stands at each.
+    func seasonEdges(after now: Date, word: SeasonWord? = SeasonWord.kept()) -> [Date] {
+        let t = now.timeIntervalSince1970 * 1000
+        return seasons(word).flatMap { [$0.from, $0.to] }.filter { $0 > t && $0 < t + 72 * 3_600_000 }.map { Date(timeIntervalSince1970: $0 / 1000) }
+    }
+
+    /// A timeline's moments with the ornament's own among them.
+    static func withSeason(_ dates: [Date], _ data: WidgetData?, now: Date) -> [Date] {
+        guard let data = data else { return dates }
+        return Array(Set(dates + data.seasonEdges(after: now))).sorted()
+    }
+}
+
 enum WidgetStore {
     static let group = "group.com.alkhammashtalal.imuslim"
     static let file = "widgets.json"
@@ -96,6 +148,12 @@ struct WidgetData: Codable {
     var salafDays: [SalafDay]?
     /// The widgets added in 1.3.1 (add-on 0072-add246; web/src/native/widget-more.ts): absent in an older app's file.
     var more: More?
+    /// When the occasion's small lantern or star hangs (Talal, 27 December 2026; web/src/occasions/season-windows.ts): the app's own
+    /// reckoning, ahead. Absent with «مظهر المناسبات» off, with no place, and in a file written before 1.4.0: nothing hangs.
+    var season: [SeasonWindow]?
+
+    /// `kind`: ramadan, eidFitr or eidAdha; from `from` until `to` (ms).
+    struct SeasonWindow: Codable { var kind: String; var from: Double; var to: Double }
 
     struct Place: Codable { var name: String; var tz: String }
 

@@ -3918,6 +3918,17 @@
   "greetMeaning": "Ki Allahu gba a lọwọ wa ati lọwọ yin",
   "eidGuidance": "Itọsọna rẹ ﷺ ni ọjọ Ọdun"
  },
+ "web/src/native/occasion-icon-strings.ts#OCC_ICON_TEXT": {
+  "row": "Aami awọn ọjọ pataki",
+  "hint": "Ni Ramadan ati ni ọdun Eid mejeeji, aami ohun elo a maa yipada nigba akọkọ ti ẹ ba ṣi i, lẹhinna aami tiyin a pada. iPhone yin a maa fi akiyesi han ni gbogbo igba ti o ba yipada.",
+  "hintAndroid": "Ni Ramadan ati ni ọdun Eid mejeeji, aami ohun elo a maa yipada lẹhin ti ẹ ba ṣi i ti ẹ si jade, lẹhinna a pada si bi o ti ri. Lori awọn ẹrọ kan, aami naa le kuro ni aaye rẹ lori oju iboju ile.",
+  "ramadan": "Aami Ramadan",
+  "eid": "Aami Eid",
+  "text": "Ṣe ki a yi aami ohun elo pada ni Ramadan ati ni ọdun Eid mejeeji? O maa n yipada funra rẹ, lẹhinna aami tiyin a pada.",
+  "noteAndroid": "Lori awọn ẹrọ kan, aami naa le kuro ni aaye rẹ lori oju iboju ile.",
+  "yes": "Bẹẹni, ẹ yi i pada",
+  "no": "Ẹ fi aami mi silẹ"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Àwọn ìbéèrè rẹ àìpẹ́",
   "clearRecent": "Pa wọ́n rẹ́",

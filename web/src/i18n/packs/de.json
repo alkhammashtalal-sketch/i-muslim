@@ -3973,6 +3973,17 @@
   "greetMeaning": "Möge Allah es von uns und von Ihnen annehmen",
   "eidGuidance": "Seine Rechtleitung ﷺ am Fest"
  },
+ "web/src/native/occasion-icon-strings.ts#OCC_ICON_TEXT": {
+  "row": "Festliches App-Symbol",
+  "hint": "Im Ramadan und an den beiden Festen ändert sich das App-Symbol beim ersten Öffnen; danach kehrt Ihr eigenes zurück. Ihr iPhone zeigt bei jeder Änderung einen Hinweis.",
+  "hintAndroid": "Im Ramadan und an den beiden Festen ändert sich das App-Symbol, nachdem Sie die App geöffnet und verlassen haben; danach ist es wieder wie zuvor. Auf manchen Geräten kann das Symbol seinen Platz auf dem Startbildschirm wechseln.",
+  "ramadan": "Ramadan-Symbol",
+  "eid": "Fest-Symbol",
+  "text": "Sollen wir das App-Symbol im Ramadan und an den beiden Festen ändern? Es ändert sich von selbst; danach kehrt Ihr eigenes zurück.",
+  "noteAndroid": "Auf manchen Geräten kann das Symbol seinen Platz auf dem Startbildschirm wechseln.",
+  "yes": "Ja, ändern",
+  "no": "Mein Symbol behalten"
+ },
  "web/src/v2/polish/ask/strings-ask-premium.ts#ASK_PREMIUM_TEXT": {
   "recentTitle": "Ihre letzten Fragen",
   "clearRecent": "Alle löschen",

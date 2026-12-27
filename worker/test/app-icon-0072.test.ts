@@ -71,12 +71,13 @@ describe('the iPhone app icon: the approved files as they are', () => {
     // the iPhone app's two configurations, and the Apple Watch app's own catalog (web/ios/App/MuslimWatch, add-on
     // 0072-add278 §2: the same picture, byte for byte, worker/test/watch-278.test.ts), which has no alternates
     expect(pbx.match(/ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;/g)).toHaveLength(4)
-    expect(pbx.match(/ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES = "AppIconClassic AppIconFramed AppIconIvory";/g)).toHaveLength(2)
+    // (and the occasions' two, Talal 27 December 2026 15:30: worker/test/occasion-everywhere-1227.test.ts)
+    expect(pbx.match(/ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES = "AppIconClassic AppIconFramed AppIconIvory AppIconRamadan AppIconEid";/g)).toHaveLength(2)
     expect(pbx.match(/ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;/g)).toHaveLength(2)
     // actool writes CFBundleAlternateIcons itself; the Info.plist has no hand-written icon dictionary to disagree.
     expect(read('web/ios/App/App/Info.plist')).not.toContain('CFBundleIcons')
-    // Only these four icon sets in the catalog.
-    expect(fs.readdirSync(path.join(ROOT, CAT)).filter((f) => f.endsWith('.appiconset')).sort()).toEqual(['AppIcon.appiconset', 'AppIconClassic.appiconset', 'AppIconFramed.appiconset', 'AppIconIvory.appiconset'])
+    // Only these icon sets in the catalog.
+    expect(fs.readdirSync(path.join(ROOT, CAT)).filter((f) => f.endsWith('.appiconset')).sort()).toEqual(['AppIcon.appiconset', 'AppIconClassic.appiconset', 'AppIconEid.appiconset', 'AppIconFramed.appiconset', 'AppIconIvory.appiconset', 'AppIconRamadan.appiconset'])
   })
 
   it('the plugin: compiled into the app, registered, and allowing only the three alternates', () => {
@@ -86,7 +87,7 @@ describe('the iPhone app icon: the approved files as they are', () => {
     expect(read('web/ios/App/App/AppViewController.swift')).toContain('bridge?.registerPluginInstance(AppIconPlugin())')
     const swift = read('web/ios/App/App/AppIconPlugin.swift')
     expect(swift).toContain('public let jsName = "AppIcon"')
-    expect(swift).toContain('private static let alternates: Set<String> = ["AppIconClassic", "AppIconFramed", "AppIconIvory"]')
+    expect(swift).toContain('private static let alternates: Set<String> = ["AppIconClassic", "AppIconFramed", "AppIconIvory", "AppIconRamadan", "AppIconEid"]')
     expect(swift).toContain('app.setAlternateIconName(name)')
     // An error with the icon already changed (the notice failing, as on the iOS 26.3 simulator) is not a failure.
     expect(swift).toContain('if let error, UIApplication.shared.alternateIconName != name {')
@@ -178,14 +179,19 @@ describe('the wrapper web/src/native/app-icon.ts', () => {
     expect(await m.setAppIcon('framed')).toBe(false)
   })
 
-  it('on Android and in the browser: nothing is asked of any plugin, and nothing is shown', async () => {
+  it('in the browser nothing is asked of any plugin; Android has the ordinary icon and the occasions’ two, never one of the other three', async () => {
     const m = await import('../../web/src/native/app-icon')
-    for (const p of ['android', 'web'] as const) {
-      const calls = asApp(p, { get: () => ({ supported: true, name: null }), set: () => ({ name: null }) })
-      expect(await m.currentAppIcon(), p).toBeNull()
-      expect(await m.setAppIcon('framed'), p).toBe(false)
-      expect(calls, p).toEqual([])
-    }
+    const calls = asApp('web', { get: () => ({ supported: true, name: null }), set: () => ({ name: null }) })
+    expect(await m.currentAppIcon()).toBeNull()
+    for (const i of ['framed', 'ramadan', 'ornate'] as const) expect(await m.setAppIcon(i)).toBe(false)
+    expect(calls).toEqual([])
+    const on = asApp('android', { get: () => ({ supported: true, name: null }), set: (o) => ({ name: (o as { name: string | null }).name }) })
+    expect(await m.currentAppIcon()).toBe('ornate')
+    for (const i of ['classic', 'framed', 'ivory'] as const) expect(await m.setAppIcon(i)).toBe(false)
+    expect(on.filter((c) => c.method === 'set')).toEqual([])
+    for (const i of ['ramadan', 'eid', 'ornate'] as const) expect(await m.setAppIcon(i)).toBe(true)
+    // (and the settings' grid of four stays the iPhone's: AppIconSettings.tsx)
+    expect(read('web/src/native/AppIconSettings.tsx')).toContain('if (current === null || isAndroid()) return null')
   })
 })
 
@@ -210,7 +216,6 @@ describe('the settings: «أيقونة التطبيق»', () => {
     expect(sheets).toContain('{isNative() && <AppIconSettings lang={lang} />}')
     expect(sheets.indexOf('<AlertSettings lang={lang} />')).toBeLessThan(sheets.indexOf('<AppIconSettings lang={lang} />'))
     const comp = read('web/src/native/AppIconSettings.tsx')
-    expect(comp).toContain('if (current === null) return null')
     expect(comp).toContain('role="radiogroup"')
     expect(read('web/vite.config.ts')).toContain("'**/app-icons/*.png'")
   })

@@ -206,8 +206,57 @@ final class WidgetPainter {
             default:
                 mawaqif(data);
         }
+        season(kind, data, now);
         out.description = said.toString().trim();
         return out;
+    }
+
+    /** The occasion now, as the app wrote it ahead (web/src/occasions/season-windows.ts), or null. */
+    static String seasonAt(JSONObject data, long now) {
+        JSONArray a = data == null ? null : data.optJSONArray("season");
+        for (int i = 0; a != null && i < a.length(); i++) {
+            JSONObject w = a.optJSONObject(i);
+            if (w != null && w.optLong("from") <= now && now < w.optLong("to")) return w.optString("kind");
+        }
+        return null;
+    }
+
+    /** The occasion's small lantern or star, hung from the frame's line after all is drawn, where there is room (SeasonSpot). */
+    private void season(String kind, JSONObject data, long now) {
+        String s = seasonAt(data, now);
+        if (s == null) return;
+        boolean lamp = "ramadan".equals(s);
+        int w = Math.min((int) W, Math.round(SeasonSpot.WIDE * u)), h = Math.min((int) H, Math.round(SeasonSpot.HIGH * u));
+        int[] px = new int[w * h];
+        out.bitmap.getPixels(px, 0, w, rtl ? 0 : (int) W - w, 0, w, h);
+        // from the end's edge inwards: the left in Arabic, the right otherwise
+        for (int y = 0; !rtl && y < h; y++) {
+            for (int a = y * w, b = a + w - 1; a < b; a++, b--) {
+                int t = px[a];
+                px[a] = px[b];
+                px[b] = t;
+            }
+        }
+        // the live countdown is laid over the picture, not in it: a text like the others
+        if (out.countdown != null) {
+            float l = rtl ? out.countdown.left : W - out.countdown.right, r = rtl ? out.countdown.right : W - out.countdown.left;
+            for (int y = Math.max(0, (int) out.countdown.top); y < Math.min(h, out.countdown.bottom); y++) {
+                for (int x = Math.max(0, (int) l); x < Math.min(w, r); x++) px[y * w + x] = (x + y) % 2 == 0 ? 0xFFFFFFFF : 0xFF000000;
+            }
+        }
+        float[] at = new SeasonSpot(px, w, h, u, radius).find(lamp, "date".equals(kind) || "nameSmall".equals(kind));
+        if (at == null) return;
+        BitmapFactory.Options o = new BitmapFactory.Options();
+        o.inScaled = false;
+        Bitmap b = BitmapFactory.decodeResource(res, lamp ? R.drawable.season_ramadan : "eidFitr".equals(s) ? R.drawable.season_fitr : R.drawable.season_adha, o);
+        if (b == null) return;
+        float x = rtl ? at[0] : W - at[0] - at[2];
+        RectF box = new RectF(x, at[1], x + at[2], at[1] + at[3]);
+        c.save();
+        // set on the corner: the star alone, not its chain
+        if (at[4] == 1) c.clipRect(box.left, box.bottom - box.width(), box.right, box.bottom);
+        c.drawBitmap(b, null, box, new Paint(Paint.ANTI_ALIAS_FLAG | Paint.FILTER_BITMAP_FLAG));
+        c.restore();
     }
 
     // MARK: - Reading the data

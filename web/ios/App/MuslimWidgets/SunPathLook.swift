@@ -94,6 +94,8 @@ struct SunPathLookEntryView: View {
     var body: some View {
         if let look = entry.look.manuscript, let size = msSize, let m = MSModel.make(entry.data, entry.date) {
             ModeReader { ManuscriptSunView(look: look, size: size, m: m) }
+                // (A and B, whose sky is empty there; in C the path itself stands in that corner)
+                .seasonInSky(size == .medium && entry.look != .shamsa ? entry.data : nil, entry.date)
                 .containerBackground(for: .widget) { MSGround(look: look, size: size, night: m.night) }
                 .muslimURL("imuslim://today")
                 .sunPathDirection(entry.data)

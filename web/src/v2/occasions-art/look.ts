@@ -26,6 +26,8 @@ export function setOccasionLook(on: boolean) {
     // no storage: the look stays on
   }
   for (const f of subs) f()
+  // the widgets' lantern or star goes and comes with it (native/widget-data.ts `season`; NativeDevice.tsx listens, in the apps)
+  if (typeof window !== 'undefined') window.dispatchEvent(new Event('muslim:widgets'))
 }
 const subscribe = (f: () => void) => {
   subs.add(f)

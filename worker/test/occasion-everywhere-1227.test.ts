@@ -1,0 +1,265 @@
+// The occasions on everything (Talal, 27 December 2026 15:30: «حتى أيقونة التطبيق لو تسوي لها شيء لرمضان وتتعدل تلقائيا مع دخلة
+// رمضان أو العيد وزي كذا أنا موافق، وبعد العيد وبعد رمضان وكذا خلاص ترجع زي ما كانت. وطبعا هذا الشيء يكون ماشي على كل حاجة احنا
+// مسوينها، الوجت وغيره»): when the widgets and the watch hang the occasion's symbol (occasions/season-windows.ts), and the app icon
+// that follows it and returns (native/occasion-icon.ts). The pictures: web/scripts/occasion-icons.py.
+import { execFileSync } from 'node:child_process'
+import { createHash } from 'node:crypto'
+import fs from 'node:fs'
+import os from 'node:os'
+import path from 'node:path'
+import { describe, expect, it, vi } from 'vitest'
+
+vi.hoisted(() => {
+  ;(import.meta.env as Record<string, unknown>).VITE_OCC_LANTERNS = 'on'
+})
+import { activeKeys, occasionsAt, parseOccasionConfig, type DayTimes, type OccasionConfig, type OccasionContext } from '../../web/src/occasions/engine'
+import { seasonWindows } from '../../web/src/occasions/season-windows'
+import { iconStep, type Kept } from '../../web/src/native/occasion-icon'
+import { dayTimes, type Ymd } from '../../web/src/daily/prayer'
+import { addDays } from '../../web/src/native/add-days'
+import { monthNumber } from '../../shared/hijri-months'
+import { ALL_LANGS } from '../../shared/langs'
+import { registerPack } from '../../web/src/i18n/pack-core'
+import FLAGS from '../../web/release-flags.json'
+
+const ROOT = path.resolve(import.meta.dirname, '../..')
+const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
+const TZ = 'Asia/Riyadh'
+const RIYADH = { lat: 24.7136, lng: 46.6753, timeZone: TZ }
+const OPTS = { method: 'UmmAlQura' as const, asr: 'shafi' as const }
+const times: DayTimes = (d) => {
+  const t = dayTimes(RIYADH, d, OPTS)
+  return { fajr: t.fajr.getTime(), maghrib: t.maghrib.getTime() }
+}
+const ymd = (s: string): Ymd => {
+  const [y, m, d] = s.split('-').map(Number)
+  return { y, m, d }
+}
+const at = (day: string, hh: number, mm = 0) => new Date(Date.UTC(ymd(day).y, ymd(day).m - 1, ymd(day).d, hh - 3, mm))
+const fajr = (day: string) => times(ymd(day))!.fajr
+const maghrib = (day: string) => times(ymd(day))!.maghrib
+const FITR = { eidFitr: { on: true, date: '2027-03-09' } } as OccasionConfig
+const ADHA = { eidAdha: { on: true, date: '2027-05-16' } } as OccasionConfig
+const ctx = (now: Date, more: Partial<OccasionContext> = {}): OccasionContext => ({ now, timeZone: TZ, offset: 0, config: {}, times, ...more })
+
+// Ramadan 1448 by Umm al-Qura: 1 Ramadan = 2027-02-08, 29 Ramadan = 2027-03-08, 1 Shawwal = 2027-03-09.
+describe('the widgets’ windows are the engine’s own', () => {
+  it('written sixty days ahead, Ramadan is there before it comes: from the Maghrib after Sha’ban’s thirtieth, to the Fajr after its own twenty-ninth while nobody has said the next month', () => {
+    const w = seasonWindows(ctx(at('2027-01-20', 12)), 60)
+    expect(w).toEqual([{ kind: 'ramadan', from: maghrib('2027-02-07'), to: fajr('2027-03-09') }])
+    // the month announced a day earlier than the calendar, on the evening of 6 February (the server’s +1): from that Maghrib
+    expect(seasonWindows(ctx(at('2027-02-06', 19), { offset: 1, named: [monthNumber(1448, 9)] }), 30)[0].from).toBe(maghrib('2027-02-06'))
+  })
+  it('once the server has said the month it begins at the Maghrib before, as the pages do; and the Eid announced follows it, its Fajr to its Maghrib alone', () => {
+    const named = [monthNumber(1448, 9), monthNumber(1448, 10)]
+    expect(seasonWindows(ctx(at('2027-02-07', 19), { named }), 60)).toEqual([{ kind: 'ramadan', from: maghrib('2027-02-07'), to: maghrib('2027-03-08') }])
+    expect(seasonWindows(ctx(at('2027-03-08', 21), { config: FITR, named }), 60)).toEqual([{ kind: 'eidFitr', from: fajr('2027-03-09'), to: maghrib('2027-03-09') }])
+  })
+  it('no Eid without the server’s word, none in a country it was not announced to, none turned off, and no place: nothing', () => {
+    expect(seasonWindows(ctx(at('2027-03-08', 21)), 90).map((w) => w.kind)).not.toContain('eidFitr')
+    expect(seasonWindows(ctx(at('2027-03-08', 21), { config: FITR, phoneZone: 'Asia/Karachi' }), 5).map((w) => w.kind)).not.toContain('eidFitr')
+    expect(seasonWindows(ctx(at('2027-01-20', 12), { config: { ramadan: { on: false } } }), 60)).toEqual([])
+    expect(seasonWindows(ctx(at('2027-02-10', 12), { times: null }), 60)).toEqual([])
+    expect(seasonWindows(ctx(at('2027-05-15', 21), { config: ADHA }), 10)).toEqual([{ kind: 'eidAdha', from: fajr('2027-05-16'), to: maghrib('2027-05-16') }])
+  })
+  it('hour by hour over a year, what the file says is what the page says, and no other day of the year has a symbol', () => {
+    const seen = new Set<string>()
+    for (let i = 0; i < 365; i += 7) {
+      const now = new Date(at('2027-01-01', 12).getTime() + i * 86_400_000)
+      const c = ctx(now, { config: { ...FITR, ...ADHA } })
+      const w = seasonWindows(c, 7)
+      for (let h = 0; h < 7 * 24; h++) {
+        const t = new Date(now.getTime() + h * 3_600_000)
+        const keys = activeKeys(occasionsAt({ ...c, now: t }))
+        const page = keys.includes('eidFitr') ? 'eidFitr' : keys.includes('eidAdha') ? 'eidAdha' : keys.includes('ramadan') ? 'ramadan' : null
+        const widget = w.find((x) => t.getTime() >= x.from && t.getTime() < x.to)?.kind ?? null
+        if (widget !== page) throw new Error(`${t.toISOString()}: the page ${page}, the widget ${widget}`)
+        if (widget) seen.add(widget)
+      }
+    }
+    expect([...seen].sort()).toEqual(['eidAdha', 'eidFitr', 'ramadan'])
+  }, 60_000)
+})
+
+describe('the reviewer’s two questions about an Eid’s look are the server’s to answer, with no new version (occasions.md §5)', () => {
+  const kinds = (from: string, hours: number, config: OccasionConfig) =>
+    Array.from({ length: hours }, (_, h) => {
+      const now = new Date(at(from, 12).getTime() + h * 3_600_000)
+      return activeKeys(occasionsAt(ctx(now, { config }))).includes('eidAdha') ? 1 : 0
+    }).join('')
+  it('unsaid, or said badly: its day’s Fajr to its Maghrib, as before', () => {
+    const day = kinds('2027-05-15', 96, ADHA)
+    expect(day.indexOf('1')).toBe(16) // 04:00, the first hour after the Fajr of the 16th
+    expect(day.split('1').length - 1).toBe(15) // to 18:00, its Maghrib ten minutes to seven
+    for (const bad of [{ days: 0 }, { days: 9 }, { days: 1.5 }, { days: '3' }, { switchAt: 'dawn' }]) {
+      const cfg = parseOccasionConfig({ eidAdha: { on: true, date: '2027-05-16', ...bad } })
+      expect(kinds('2027-05-15', 96, cfg), JSON.stringify(bad)).toBe(day)
+    }
+  })
+  it('«maghrib»: from the Maghrib before its day; «days»: 4, to the Maghrib of the thirteenth; never a moment outside, nor where the person is on another day', () => {
+    const cfg = parseOccasionConfig({ eidAdha: { on: true, date: '2027-05-16', switchAt: 'maghrib', days: 4 } })
+    expect(cfg.eidAdha).toEqual({ on: true, date: '2027-05-16', switchAt: 'maghrib', days: 4 })
+    expect(seasonWindows(ctx(at('2027-05-15', 12), { config: cfg }), 10)).toEqual([{ kind: 'eidAdha', from: maghrib('2027-05-15'), to: maghrib('2027-05-19') }])
+    expect(kinds('2027-05-10', 120, cfg)).not.toMatch(/1.*0/)
+    expect(activeKeys(occasionsAt(ctx(at('2027-05-16', 12), { config: cfg, phoneZone: 'Asia/Tokyo' })))).not.toContain('eidAdha')
+  })
+})
+
+describe('the icon: asked once, follows, and returns to the person’s own', () => {
+  const run = (now: Parameters<typeof iconStep>[0], kept: Kept, occ: Parameters<typeof iconStep>[2]) => iconStep(now, kept, occ)
+  it('out of an occasion nothing is asked and nothing changes; in the first one the question, and after either answer never again', () => {
+    expect(run('ornate', {}, null)).toEqual({ do: 'nothing' })
+    expect(run('ivory', {}, 'ramadan')).toEqual({ do: 'ask', icon: 'ramadan' })
+    expect(run('ivory', { wish: 'off' }, 'eid')).toEqual({ do: 'nothing' })
+  })
+  it('a whole season: the icon the person had, Ramadan’s, the Eid’s, and the person’s again, whatever it was', () => {
+    for (const own of ['ornate', 'classic', 'framed', 'ivory'] as const) {
+      let icon: Parameters<typeof iconStep>[0] = own
+      let kept: Kept = { wish: 'on' }
+      const saw: string[] = []
+      for (const occ of ['ramadan', 'ramadan', null, 'eid', 'eid', null, null] as const) {
+        const s = run(icon, kept, occ)
+        if (s.do === 'set') [icon, kept] = [s.icon, s.kept]
+        saw.push(icon)
+      }
+      expect(saw).toEqual(['ramadan', 'ramadan', own, 'eid', 'eid', own, own])
+      expect(kept).toEqual({ wish: 'on' })
+      // straight from Ramadan into an Eid announced: still the person's own is what is kept
+      const a = run(own, { wish: 'on' }, 'ramadan')
+      const b = a.do === 'set' ? run(a.icon, a.kept, 'eid') : a
+      expect(b).toEqual({ do: 'set', icon: 'eid', kept: { wish: 'on', own } })
+    }
+  })
+  it('called off, turned off, or a build without it: an occasion’s icon left up goes back, and to the ordinary one when nothing is kept', () => {
+    expect(run('eid', { wish: 'on', own: 'classic' }, null)).toEqual({ do: 'set', icon: 'classic', kept: { wish: 'on' } })
+    expect(run('ramadan', { wish: 'off', own: 'ivory' }, 'ramadan')).toEqual({ do: 'set', icon: 'ivory', kept: { wish: 'off' } })
+    expect(run('ramadan', {}, null)).toEqual({ do: 'set', icon: 'ornate', kept: {} })
+  })
+})
+
+describe('its words, its switch, and where it stands', () => {
+  it('the row and the question in the app’s 32 languages, whole; no exclamation mark (CLAUDE.md §11), no Latin letter in Arabic', async () => {
+    const { OCC_ICON_TEXT } = await import('../../web/src/native/occasion-icon-strings')
+    const dir = path.join(ROOT, 'web/src/i18n/packs')
+    for (const f of fs.readdirSync(dir).filter((x) => x.endsWith('.json'))) registerPack(f.slice(0, -5), JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')))
+    const langs = ALL_LANGS
+    expect(langs.length).toBe(32)
+    const said = new Set<string>()
+    for (const l of langs) {
+      const t = OCC_ICON_TEXT[l as 'ar']
+      for (const [k, v] of Object.entries(t)) {
+        expect(v.trim(), `${l} ${k}`).not.toBe('')
+        expect(v, `${l} ${k}`).not.toMatch(/[!！]/)
+      }
+      expect(t.hintAndroid, l).toContain(t.noteAndroid.slice(0, 12))
+      said.add(t.text)
+    }
+    expect(said.size).toBe(32)
+    for (const v of Object.values(OCC_ICON_TEXT.ar)) expect(v).not.toMatch(/[A-Za-z]/)
+  })
+  it('two switches of their own in the build’s list, on; the settings’ row stands under «مظهر المناسبات»; the question at rest on the home page alone, in the apps', () => {
+    for (const set of [FLAGS.store, FLAGS.premium] as Record<string, string>[]) expect([set.VITE_OCC_WIDGETS, ['on', 'ios'].includes(set.VITE_OCC_ICON)]).toEqual(['on', true])
+    expect(read('web/src/v2/occasions-art/LookRow.tsx')).toMatch(/\{s\.lookHint\}\s*<\/p>\s*<OccasionIconRow lang=\{lang\} \/>/)
+    expect(read('web/src/App.tsx')).toMatch(/\{isNative\(\) && \(\s*<Suspense fallback=\{null\}>\s*<OccasionIcon lang=\{lang\} atRest=\{atRest\} \/>/)
+    // «مظهر المناسبات» off or on: the widgets are written again
+    expect(read('web/src/v2/occasions-art/look.ts')).toContain("window.dispatchEvent(new Event('muslim:widgets'))")
+  })
+})
+
+describe('the pictures', () => {
+  const CAT = 'web/ios/App/App/Assets.xcassets'
+  it('the iPhone’s two sets: 1024 × 1024, RGB without alpha, a light and a dark one each, and none the same as another', () => {
+    const sums = new Set<string>()
+    for (const n of ['Ramadan', 'Eid']) {
+      const set = (JSON.parse(read(`${CAT}/AppIcon${n}.appiconset/Contents.json`)) as { images: { filename: string; size: string; appearances?: { value: string }[] }[] }).images
+      expect(set.map((i) => [i.filename, i.size, i.appearances?.[0].value ?? 'any'])).toEqual([
+        [`AppIcon${n}.png`, '1024x1024', 'any'],
+        [`AppIcon${n}-dark.png`, '1024x1024', 'dark'],
+      ])
+      for (const i of set) {
+        const b = fs.readFileSync(path.join(ROOT, CAT, `AppIcon${n}.appiconset`, i.filename))
+        expect([b.readUInt32BE(16), b.readUInt32BE(20), b[24], b[25]], i.filename).toEqual([1024, 1024, 8, 2])
+        sums.add(createHash('md5').update(b).digest('hex'))
+      }
+    }
+    expect(sums.size).toBe(4)
+  })
+  it('the widgets’, the watch’s and Android’s lantern and stars, of the proportions the code draws them in', () => {
+    const swift = read('web/ios/App/MuslimWidgets/Theme.swift')
+    const java = read('web/android/app/src/main/java/com/alkhammashtalal/imuslim/widget/SeasonSpot.java')
+    for (const [n, w, h] of [['ramadan', 84, 261], ['fitr', 90, 130], ['adha', 90, 130]] as const) {
+      for (const t of ['MuslimWidgets', 'MuslimWatch']) {
+        const b = fs.readFileSync(path.join(ROOT, `web/ios/App/${t}/Assets.xcassets/season-${n}.imageset/season-${n}.png`))
+        expect([b.readUInt32BE(16), b.readUInt32BE(20)], `${t} ${n}`).toEqual([w, h])
+      }
+      expect(fs.existsSync(path.join(ROOT, `web/android/app/src/main/res/drawable-nodpi/season_${n}.webp`))).toBe(true)
+    }
+    expect([(261 / 84).toFixed(3), (130 / 90).toFixed(3)]).toEqual(['3.107', '1.444'])
+    expect(swift).toContain('kind == "ramadan" ? 3.107 : 1.444')
+    expect(java).toContain('LAMP = 3.107f, STAR = 1.444f')
+  })
+})
+
+describe('the widgets', () => {
+  it('the iPhone’s: every frame says how much room its own view leaves at that corner, by the padding in it; all of them under muslimLook; the tinted, the clear and StandBy without it', () => {
+    const dir = 'web/ios/App/MuslimWidgets'
+    const all = ['Views', 'MoreViews', 'NameViews', 'PagedViews'].map((f) => read(`${dir}/${f}.swift`)).join('\n')
+    const frames = [...all.matchAll(/InsetFrame\(color:[^\n]*(?:\n[^\n]*shamsa:[^\n]*)?/g)].map((m) => m[0])
+    expect(frames).toHaveLength(23)
+    // the medallions' and the quiet card's own; every other names its room
+    expect(frames.filter((f) => !f.includes('season:'))).toHaveLength(3)
+    for (const f of frames.filter((x) => !x.includes('season:'))) expect(f).toContain('shamsa:')
+    const more = read(`${dir}/MoreWidgets.swift`)
+    expect(more).toContain('.modifier(SeasonLook(kind: entry.data?.season(at: entry.date)))')
+    expect(more).toContain('content.environment(\\.mwSeason, mode == .fullColor && showsBackground ? kind : nil)')
+  })
+  it('the slim ornament stays inside the room it is given, whatever the room (Theme.swift SeasonMark.box, the same sums here)', () => {
+    const swift = read('web/ios/App/MuslimWidgets/Theme.swift')
+    expect(swift).toContain('let w = min(10, room - 8.5)')
+    expect(swift).toContain('if lamp { return hung(7.5, w) }')
+    expect(swift).toContain('let d = min(12, room - 6.5)')
+    expect(swift).toContain('return CGRect(x: 11.9 - d / 2, y: 11.9 - d / 2, width: d, height: d)')
+    for (const room of [14, 16, 18, 20, 22]) {
+      expect(7.5 + Math.min(10, room - 8.5), `lamp ${room}`).toBeLessThanOrEqual(room - 1)
+      // the star on the corner: clear of the words' own corner (as far in from the top as from the side, less a little)
+      const d = Math.min(12, room - 6.5)
+      expect(Math.hypot(room - 11.9, Math.max(0, Math.min(room, 13) - 11.9)), `star ${room}`).toBeGreaterThan(room >= 18 ? d / 2 : 0)
+    }
+  })
+
+  let javac = true
+  try {
+    execFileSync('javac', ['-version'], { stdio: 'ignore' })
+  } catch {
+    javac = false
+  }
+  it.skipIf(!javac)('Android’s: over four thousand corners, sky and paper, with words at every padding and height, the ornament never touches one; whole where nothing stands', () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'season-spot-'))
+    const pkg = 'web/android/app/src/main/java/com/alkhammashtalal/imuslim/widget'
+    execFileSync('javac', ['-d', dir, path.join(ROOT, pkg, 'SeasonSpot.java'), path.join(import.meta.dirname, 'java/SeasonSpotMain.java')], { stdio: 'pipe' })
+    const r = JSON.parse(execFileSync('java', ['-cp', dir, 'com.alkhammashtalal.imuslim.widget.SeasonSpotMain'], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }))
+    expect(r).toMatchObject({ runs: 4000, touched: 0, whole: 2, shamsa: 14, covered: true })
+    expect(r.none).toBeLessThan(600)
+  }, 120_000)
+  it('Android’s painter hangs it last, after everything is drawn, by the app’s own windows', () => {
+    const p = read('web/android/app/src/main/java/com/alkhammashtalal/imuslim/widget/WidgetPainter.java')
+    expect(p).toMatch(/mawaqif\(data\);\s*\}\s*season\(kind, data, now\);\s*out\.description/)
+    expect(p).toContain('data.optJSONArray("season")')
+  })
+})
+
+describe('Android’s icon', () => {
+  it('changed only after the app is left, never under a recitation, an adhan or another screen of its own; the new entry on before the old goes off', () => {
+    const j = read('web/android/app/src/main/java/com/alkhammashtalal/imuslim/AppIconPlugin.java')
+    const set = /public void set\(PluginCall call\) \{[\s\S]*?\n {4}\}/.exec(j)![0]
+    expect(set).not.toMatch(/[^.]\bapply\(/)
+    expect(j).toMatch(/handleOnStop\(\) \{[\s\S]*?postDelayed\(change, LEFT_MS\)/)
+    expect(j).toMatch(/handleOnStart\(\) \{\s*main\.removeCallbacks\(change\);/)
+    expect(j).toContain('if (quiet(app)) apply(app);')
+    for (const w of ['numActivities > 1', 'FLAG_FOREGROUND_SERVICE', 'getNextAlarmClock()']) expect(j).toContain(w)
+    expect(j.indexOf('COMPONENT_ENABLED_STATE_ENABLED, PackageManager.DONT_KILL_APP')).toBeLessThan(j.indexOf('COMPONENT_ENABLED_STATE_DISABLED, PackageManager.DONT_KILL_APP'))
+    const manifest = read('web/android/app/src/main/AndroidManifest.xml')
+    for (const [, alias] of [...j.matchAll(/\{ "[A-Za-z]*", "(Icon[A-Za-z]+)" \}/g)]) expect(manifest).toContain(`android:name=".${alias}"`)
+    expect(read('web/android/app/src/main/java/com/alkhammashtalal/imuslim/MainActivity.java')).toContain('registerPlugin(AppIconPlugin.class);')
+  })
+})

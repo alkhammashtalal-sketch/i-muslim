@@ -173,7 +173,7 @@ struct MuslimProvider: TimelineProvider {
         let now = Date()
         var fine = false
         if #available(iOS 16.0, *) { fine = context.family == .accessoryCircular }
-        let dates = MuslimProvider.dates(schedule, data: data, now: now, fineRing: fine)
+        let dates = WidgetData.withSeason(MuslimProvider.dates(schedule, data: data, now: now, fineRing: fine), data, now: now)
         let entries = dates.map { MuslimEntry(date: $0, data: data) }
         let policy: TimelineReloadPolicy
         switch schedule {
