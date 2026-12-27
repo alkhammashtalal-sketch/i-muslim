@@ -137,7 +137,9 @@ function seed(settings = {}, { told = true, place = PLACE, more = {} } = {}) {
   sh(`chown -R ${uid}:${uid} /data/data/${ID}/shared_prefs && restorecon -R /data/data/${ID}/shared_prefs`)
   // the folder's own label: after the app was taken off and put on again, restorecon still gave the file the label of the app before it,
   // and the phone let the new one neither read nor write what it keeps (Android 14, run 52101822838)
-  quiet(() => sh(`chcon -R $(stat -c %C /data/data/${ID}) /data/data/${ID}/shared_prefs`))
+  // (a label seen to be one alone: Android 10's stat has none to give, and the empty word shut the app out of its own files, run 52103748218)
+  const label = quiet(() => sh(`ls -dZ /data/data/${ID}`)).match(/\bu:object_r:\w*app_data_file:s0[\w:,]*/)
+  if (label) quiet(() => sh(`chcon -R ${label[0]} /data/data/${ID}/shared_prefs`))
 }
 async function start(link, { welcome = false } = {}) {
   const open = () => sh(link ? `am start -W -a android.intent.action.VIEW -d '${link}' -n ${ID}/.MainActivity` : `am start -W -n ${ID}/.MainActivity`)
@@ -1035,7 +1037,7 @@ async function place() {
   const km = (p) => Math.round(111.2 * Math.hypot(p.lat - PLACE.lat, (p.lng - PLACE.lng) * Math.cos((PLACE.lat * Math.PI) / 180)) * 10) / 10
   // What the phone knows of its place: its satellites alone (`geo fix`), or the network's as well, which is what an approximate reading
   // goes by on a phone in a person's hand and an emulator has none of (a provider put there by the phone's own command; from Android 12)
-  let net = false
+  let net = false, told = ''
   const network = (on) => {
     if (on === net) return
     quiet(() => sh('appops set com.android.shell android:mock_location allow'))
@@ -1044,7 +1046,9 @@ async function place() {
   }
   const fix = () => {
     quiet(() => adb('emu', 'geo', 'fix', String(PLACE.lng), String(PLACE.lat)))
-    if (net) quiet(() => sh(`cmd location providers set-test-provider-location network --location ${PLACE.lat},${PLACE.lng} --accuracy 900`))
+    if (!net) return
+    const said = quiet(() => sh(`cmd location providers set-test-provider-location network --location ${PLACE.lat},${PLACE.lng} --accuracy 900 2>&1`)).trim()
+    if (said && said !== told) say(`   the network’s place was not taken: ${(told = said).split('\n')[0].slice(0, 200)}`)
   }
   // «Google Location Accuracy» of the phone's settings: off, the library leaves Google's client for the phone's own, which on Android 10
   // asks for the satellites, and the approximate permission alone is refused them (review-play-1227 §1). What the phone answered is written.
@@ -1110,7 +1114,7 @@ async function place() {
       is(r.held.precise === 'not held' && r.held.approximate === 'true', 'the approximate one alone is held', JSON.stringify(r.held))
       is(r.asked.length === 1, 'the phone asks once', r.asked.join('; '))
       is(r.place?.source === 'gps' && km(r.place) < 12, 'the place is read with it', r.place ? `${km(r.place)} km from where the phone is` : `none; the app says «${r.says}»`)
-      if (!r.place) say(`   ${quiet(() => sh('dumpsys location')).split('\n').filter((l) => /last (coarse )?location=|enabled=|^ {2}\w+ provider/.test(l)).slice(0, 14).map((l) => l.trim().slice(0, 110)).join('\n   ')}`)
+      if (!r.place) say(`   ${quiet(() => sh('dumpsys location')).split('\n').filter((l) => /last (coarse )?location=|enabled=|^ +\w+ provider( \[|:)/.test(l)).slice(0, 18).map((l) => l.trim().slice(0, 110)).join('\n   ')}`)
     })
   if (parseFloat(process.env.API) < 31)
     for (const on of [true, false])
