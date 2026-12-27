@@ -10,7 +10,7 @@ import { describe, expect, it } from 'vitest'
 // @ts-expect-error a plain script, no types
 import { args, changed, itsWords, run, SERVERS } from '../../scripts/announce.mjs'
 // @ts-expect-error a plain script, no types
-import { announcement, check, EARLY_WORD, knownZone, leftOut, namesOf, WHICH, zoneText } from '../../scripts/announce/rule.mjs'
+import { announcement, check, CHECKED_WORD, EARLY_WORD, knownZone, leftOut, namesOf, WHICH, zoneText } from '../../scripts/announce/rule.mjs'
 import { announcedOf, announcedZones } from '../../shared/hijri-announced'
 import { handleAppFiles } from '../src/app-files'
 import { withAnnounced } from '../src/hijri-announced'
@@ -89,7 +89,7 @@ describe('the dates of the three announcements of 1448', () => {
 
 type Held = Record<string, string | { date: string; zones?: string[]; early?: true }>
 /** One run with everything outside it given: the live file, the answer to the question, what the writing does. */
-async function tool(list: string[], o: { now?: string; announced?: Held | null; typed?: string | null; word?: string | null; writes?: boolean; lands?: boolean; says?: () => string } = {}) {
+async function tool(list: string[], o: { now?: string; announced?: Held | null; typed?: string | null; word?: string | null; checked?: string | null; writes?: boolean; lands?: boolean; says?: () => string } = {}) {
   const lines: string[] = []
   const wrote: { env: string; value: Held }[] = []
   const reads: string[] = []
@@ -101,8 +101,9 @@ async function tool(list: string[], o: { now?: string; announced?: Held | null; 
     wait: async () => {},
     live: async (url: string) => (reads.push(url), { offset: 0, ...(live ? { announced: live } : {}) }),
     say: async ({ announced, date, zone }: { announced: Held; date: string; zone?: string }) => o.says?.() ?? `SAYS ${date} ${JSON.stringify(announced)}${zone ? ` IN ${zone}` : ''}`,
-    // the date first, then the word of a day before the calendar's
-    ask: async (q: string) => (asked.push(q), asked.length > 1 ? (o.word === undefined ? null : o.word) : o.typed === undefined ? '2027-03-09' : o.typed),
+    // the date first, then the word of a day before the calendar's; the word of a day that does not agree with what was announced
+    // before it is asked for by its own name
+    ask: async (q: string) => (asked.push(q), q.includes(CHECKED_WORD) ? (o.checked ?? null) : asked.length > 1 ? (o.word === undefined ? null : o.word) : o.typed === undefined ? '2027-03-09' : o.typed),
     write: async (env: string, value: Held) => {
       if (o.writes === false) return { ok: false, text: 'REFUSE: next is frozen (FREEZE_NEXT)' }
       wrote.push({ env, value })
@@ -186,11 +187,12 @@ describe('the tool', () => {
   })
 
   it('a Fitr that leaves Ramadan twenty-eight days is said to do so; after a Ramadan begun a day early it is twenty-nine', async () => {
-    const fitr = (announced: Held, now: string) => tool(['fitr', '2027-03-08'], { announced, now, typed: '2027-03-08', word: EARLY_WORD })
+    const fitr = (announced: Held, now: string, checked?: string) => tool(['fitr', '2027-03-08'], { announced, now, typed: '2027-03-08', word: EARLY_WORD, checked })
     const short = await fitr({ [RAMADAN]: '2027-02-08' }, '2027-03-07T19:00')
     expect(short.out).toMatch(/وبه يكون رمضان 28 يومًا \(في التقويم 29\)\. ولا يكون الشهر أقل من 29، فراجع نص الإعلان/)
-    // (the announcement is the judge: with its word it is written)
-    expect(short.wrote).toHaveLength(1)
+    // (the announcement is the judge: with its two words it is written, the day before the calendar's and the twenty-eight days)
+    expect([short.code, short.wrote.length]).toEqual([1, 0])
+    expect((await fitr({ [RAMADAN]: '2027-02-08' }, '2027-03-07T19:00', CHECKED_WORD)).wrote).toHaveLength(1)
     const whole = await fitr({ [RAMADAN]: { date: '2027-02-07', early: true } }, '2027-03-07T19:00')
     expect(whole.out).toMatch(/وبه يكون رمضان 29 يومًا \(في التقويم 29\)\.\n/)
     expect(whole.wrote).toEqual([{ env: 'next', value: { [RAMADAN]: { date: '2027-02-07', early: true }, [FITR]: { date: '2027-03-08', early: true } } }])
@@ -202,6 +204,50 @@ describe('the tool', () => {
     expect(more).toMatchObject({ code: 0, wrote: [{ value: { [FITR]: { date: '2027-03-08', zones: ['Asia/Kuwait'], early: true } } }], asked: [expect.any(String)] })
     expect((await tool(['undo', 'fitr', '--zones', 'Asia/Kuwait'], { announced: more.wrote[0].value, now: '2027-03-07T20:00', typed: '2027-03-08' })).wrote[0].value).toEqual(held)
     expect((await tool(['undo', 'fitr'], { announced: held, now: '2027-03-07T20:00', typed: '2027-03-08' })).wrote[0].value).toEqual({})
+  })
+
+  it('a day that leaves a month of 28 or 31 days with one announced before it, on either side of the calendar’s: said, and written with its word alone', async () => {
+    const early = (date: string) => ({ date, early: true as const })
+    const cases: { list: string[]; now: string; announced: Held; word?: string; says: RegExp }[] = [
+      { list: ['fitr', '2027-03-09'], now: '2027-03-08T19:00', announced: { [RAMADAN]: '2027-02-09' }, says: /تنبيه: المكتوب على الخادم أن أول رمضان الثلاثاء، 9 فبراير 2027، فيكون رمضان 28 يومًا، والشهر 29 أو 30\./ },
+      { list: ['fitr', '2027-03-10'], now: '2027-03-08T19:00', announced: { [RAMADAN]: early('2027-02-07') }, says: /فيكون رمضان 31 يومًا/ },
+      { list: ['fitr', '2027-03-08'], now: '2027-03-07T19:00', announced: { [RAMADAN]: '2027-02-08' }, word: EARLY_WORD, says: /فيكون رمضان 28 يومًا/ },
+      { list: ['adha', '2028-05-05'], now: '2028-04-24T19:00', announced: { '1449-10-01': early('2028-02-25') }, says: /أن عيد الفطر الجمعة، 25 فبراير 2028، فيكون شوال وذو القعدة معًا 61 يومًا، والشهران من 58 إلى 60\./ },
+      // the first put right after the second was written
+      { list: ['ramadan', '2027-02-09'], now: '2027-03-08T21:00', announced: { [FITR]: '2027-03-09' }, says: /أن عيد الفطر الثلاثاء، 9 مارس 2027، فيكون رمضان 28 يومًا/ },
+    ]
+    for (const { list, now, announced, word, says } of cases) {
+      const go = (checked: string | null) => tool(list, { now, announced, typed: list[1], word, checked })
+      const yes = await go(` ${CHECKED_WORD} `)
+      expect(yes.out, list.join(' ')).toMatch(says)
+      expect([yes.code, yes.wrote.length, yes.asked.length], list.join(' ')).toEqual([0, 1, word ? 3 : 2])
+      for (const no of [null, '', 'نعم', EARLY_WORD]) expect(await go(no), `${list.join(' ')} ${no}`).toMatchObject({ code: 1, wrote: [], out: expect.stringContaining(CHECKED_WORD) })
+      // the button's, given beforehand, is held to the same; shown alone it asks for nothing and says the word
+      const button = (...more: string[]) => tool([...list, '--confirm', list[1], ...(word ? ['--early', word] : []), ...more], { now, announced, typed: null })
+      expect((await button('--checked', CHECKED_WORD)).wrote, list.join(' ')).toHaveLength(1)
+      for (const more of [[], ['--checked'], ['--checked', 'yes']]) expect((await button(...more)).wrote, more.join(' ')).toEqual([])
+      expect(await tool([...list, '--show'], { now, announced })).toMatchObject({ code: 0, wrote: [], asked: [], out: expect.stringContaining(`كلمة المراجعة: ${CHECKED_WORD}`) })
+    }
+    // once written, other countries are added and it is taken back with no word more
+    const held: Held = { [RAMADAN]: '2027-02-09', [FITR]: '2027-03-09' }
+    for (const list of [['fitr', '2027-03-09', '--zones', 'Asia/Kuwait'], ['undo', 'fitr']]) expect(await tool(list, { announced: held }), list.join(' ')).toMatchObject({ code: 0, wrote: [expect.anything()], asked: [expect.any(String)] })
+    // days that agree have none of it: every one of 1448 and 1449 that leaves months of 29 or 30 days; and another year's is not asked
+    const day = (d: string, k: number) => new Date(Date.parse(`${d}T12:00:00Z`) + k * 86_400_000).toISOString().slice(0, 10)
+    for (const [year, r, f, a] of [['1448', '2027-02-08', '2027-03-09', '2027-05-16'], ['1449', '2028-01-28', '2028-02-26', '2028-05-05']])
+      for (const i of [-1, 0, 1])
+        for (const j of [-1, 0, 1])
+          for (const k of [-1, 0, 1]) {
+            const [R, F, A] = [day(r, i), day(f, j), day(a, k)]
+            const span = (x: string, y: string, n: number) => (Date.parse(y) - Date.parse(x)) / 86_400_000 - n
+            const agree = [[span(R, F, 0), 1], [span(F, A, 9), 2], [span(R, A, 9), 3]].map(([d, m]) => d >= 29 * m && d <= 30 * m)
+            const said = async (list: string[], announced: Held) => (await tool([...list, '--show'], { now: '2026-12-25T00:10', announced })).out.includes('تنبيه: المكتوب')
+            if (year === '1448') expect(await said(['fitr', F], { [RAMADAN]: R }), `${R} ${F}`).toBe(!agree[0])
+            const now = year === '1448' ? '2027-04-20T00:10' : '2028-04-20T00:10'
+            const adha = async (announced: Held) => (await tool(['adha', A, '--show'], { now, announced })).out.includes('تنبيه: المكتوب')
+            expect(await adha({ [`${year}-10-01`]: F }), `${F} ${A}`).toBe(!agree[1])
+            expect(await adha({ [`${year}-09-01`]: R }), `${R} ${A}`).toBe(!agree[2])
+          }
+    expect((await tool(['adha', '2028-05-05', '--show'], { now: '2028-04-20T00:10', announced: { [RAMADAN]: '2027-02-09', [FITR]: '2027-03-09' } })).out).not.toContain('تنبيه')
   })
 
   it('takes an announcement back, and it alone', async () => {
@@ -503,6 +549,8 @@ describe('the way from a phone (.github/workflows/announce.yml)', () => {
     expect(step({ WHICH: 'fitr', DATE: '2027-03-09', AGAIN: '', ZONES: 'Asia/Kuwait, Asia/Qatar' }).out).toBe('[fitr][2027-03-09][--zones][Asia/Kuwait, Asia/Qatar][--show]')
     // a day before the calendar's: its word goes with it, one word of two
     expect(step({ WHICH: 'ramadan', DATE: '2027-02-07', AGAIN: '2027-02-07', EARLY: EARLY_WORD, CLOUDFLARE_API_TOKEN: 'x' }).out).toBe(`[ramadan][2027-02-07][--confirm][2027-02-07][--early][${EARLY_WORD}]`)
+    // and the word of a day that does not agree with one before it
+    expect(step({ WHICH: 'fitr', DATE: '2027-03-09', AGAIN: '2027-03-09', CHECKED: CHECKED_WORD, CLOUDFLARE_API_TOKEN: 'x' }).out).toBe(`[fitr][2027-03-09][--confirm][2027-03-09][--checked][${CHECKED_WORD}]`)
     // a date that is a command stays a word
     expect(step({ WHICH: 'fitr', DATE: '$(touch /tmp/x); 1', AGAIN: '' }).out).toBe('[fitr][$(touch /tmp/x); 1][--show]')
   })
