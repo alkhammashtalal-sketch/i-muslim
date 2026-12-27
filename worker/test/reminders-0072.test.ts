@@ -389,6 +389,23 @@ describe('the seasons\' fasting reminders (B16, relay/w1/topics/calendar-premium
       expect(x.body.split('\n')[0], l).not.toContain('{')
     }
   })
+  it('its switch says both evenings it may come on, the Eid’s or the one after, in the 32 languages', () => {
+    // «or», in each: outside the Kingdom, and before the Eid is announced, it comes the evening after (the test above)
+    const OR: Record<string, string> = {
+      ar: ' أو ', en: ' or ', ur: ' یا ', id: ' atau ', ms: ' atau ', tr: ' veya ', fr: ' ou ', es: ' o ', bn: ' বা ', hi: ' या ', am: ' ወይም ', az: ' və ya ', bs: ' ili ', de: ' oder ', fa: ' یا ', ha: ' ko ',
+      it: ' o ', ja: 'か', ku: ' یان ', ml: 'യോ ', ps: ' یا ', pt: ' ou ', ru: ' или ', so: ' ama ', sw: ' au ', ta: ' அல்லது ', th: 'หรือ', tl: ' o ', uz: ' ёки ', vi: ' hoặc ', yo: ' tabi ', zh: '或',
+    }
+    for (const l of BUILT) {
+      const f = path.resolve(import.meta.dirname, `../../web/src/i18n/packs/${l}.json`)
+      const when: string = fs.existsSync(f)
+        ? JSON.parse(fs.readFileSync(f, 'utf8'))['web/src/native/season-reminder-strings.ts#SEASON_REMINDER_TEXT']['when.fastShawwal']
+        : (SEASON_REMINDER_TEXT as Record<string, { when: { fastShawwal: string } }>)[l].when.fastShawwal
+      // before its minutes: the day it is of
+      const day = when.split(/\{(?:n|min)\}/)[0]
+      expect(day, l).toContain(OR[l])
+      expect(when, l).toMatch(l === 'ar' ? /\{min\}/ : /\{n\}/)
+    }
+  })
   it('one fasting reminder an evening: a season before the white days and the Monday and Thursday', () => {
     // every season evening with all on: the season's alone, and some of them fall before a Monday or a Thursday
     const both = on({ fastMonThu: true, fastBid: true, fastArafah: true, fastAshura: true, fastShawwal: true, fastDhulHijjah: true })
