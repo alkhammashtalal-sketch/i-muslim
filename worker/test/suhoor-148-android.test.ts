@@ -106,9 +106,24 @@ describe('the server’s offset and the alarm stopped (Android)', () => {
   it.skipIf(!javac)('the days of the server offset in force; a read six hours before the next candidate day; none when off or past', () => {
     expect(run('globals')).toEqual({ zero: '2027-02-08…2027-03-09', zeroN: 30, one: '2027-02-07…2027-03-08', oneN: 30, none: 31, refresh: true, refreshOff: -1, refreshLate: -1 })
   })
-  it.skipIf(!javac)('a word set right late in the evening, or a phone with no network at the first read: read again two hours before the alarm, and in the last half hour where the alarm is exact; without the grant never so near that the read takes the alarm’s own place (the server’s review of 27 Dec, 4)', () => {
-    expect(run('reads')).toEqual({ exact: [360, 120, 30], inexact: [360, 120] })
+  it.skipIf(!javac)('a word set right late in the evening, or a phone with no network at the first read: read again two hours before the alarm, and 55 minutes before where the alarm is exact; without the grant never so near that the read takes the alarm’s own place (the server’s review of 27 Dec, 4)', () => {
+    // held back as long as the system may, the last read still comes six minutes before the alarm
+    expect(run('reads')).toEqual({ exact: [360, 120, 55], inexact: [360, 120], leastSec: 375 })
     expect(code(`${PKG}/suhoor/SuhoorStore.java`)).toContain('SuhoorRules.refreshAt(s.optBoolean("on"), slots(s), now, exact(ctx));')
+  })
+  it.skipIf(!javac)('the days set again in the suhoor’s last minute (a read of the offset that comes late, the app opened): the alarm due then stays as it was set and rings; turned off, its day taken off, no fasting day by the word just read, an Eid announced or «ramadan» off still take it away (the review of 27 Dec)', () => {
+    // sixty seconds of the last hundred and twenty were silent
+    expect(run('due')).toEqual({ silent: 0, skipped: 60, early: 0, after: 0, off: 0, removed: 0, word: 0, eid: 0, kill: 0 })
+    const st = code(`${PKG}/suhoor/SuhoorStore.java`)
+    const arm = st.slice(st.indexOf('static synchronized int arm('), st.indexOf('static void rearm('))
+    expect(arm).toContain('SuhoorRules.due(s.optBoolean("on"), slots(s), now, global(ctx, s), ramadanOn(ctx, s), eids(ctx))) due.add(SuhoorRules.code(slot.day, false));')
+    expect(arm).toMatch(/if \(due\.contains\(code\)\) \{\s*set\.put\(code\);\s*continue;\s*\}\s*PendingIntent p = alarmIntent\(ctx, code, null, false, PendingIntent\.FLAG_NO_CREATE\);\s*if \(p != null\) am\.cancel\(p\);/)
+    // by the word just read, not the one before it: what the page brings is kept first
+    for (const k of ['keepGlobal(ctx, ', 'keepRamadanOn(ctx, ', 'keepEids(ctx, ']) expect(arm.indexOf(k), k).toBeLessThan(arm.indexOf('SuhoorRules.due('))
+    expect(arm.indexOf('SuhoorRules.due(')).toBeLessThan(arm.indexOf('am.cancel(p)'))
+    // the snooze has a code of its own, never in that list: off alone cancels it
+    expect(st.match(/set\.put\(/g)).toHaveLength(2)
+    expect(arm).toContain('if (!s.optBoolean("on")) cancelSnooze(ctx, null);')
   })
   it.skipIf(!javac)('/api/config/hijri read strictly: an integer (1.0 too) within −2…2, clamped; anything else changes nothing', () => {
     expect(run('parse')).toEqual({ values: [1, -1, 0, 2, null, 1, null, null, null, null] })
@@ -202,7 +217,17 @@ describe('the Android guards', () => {
     const s = code(`${PKG}/suhoor/SuhoorService.java`)
     const keys = s.slice(s.indexOf('private void keys()'), s.indexOf('private void release()'))
     // with the notifications allowed the keys stay the phone's own volume, as before
-    expect(keys).toContain('if (session != null || NotificationManagerCompat.from(this).areNotificationsEnabled()) return;')
+    expect(keys).toContain('if (session != null || shown()) return;')
+    // «إيقاف» is hidden as well where the suhoor's own channel alone is turned off
+    expect(s).toContain('return NotificationManagerCompat.from(this).areNotificationsEnabled() && (c == null || c.getImportance() != NotificationManager.IMPORTANCE_NONE);')
+    expect(s).toContain('nm.getNotificationChannel(SuhoorStore.CHANNEL)')
+    // a session with no callback is handed no key (AOSP MediaSession.postToCallbackDelayed): set before it plays and is active,
+    // here and in the adhan's service
+    for (const x of [keys, code(`${PKG}/adhan/AdhanService.java`)]) {
+      expect(x).toMatch(/session\.setCallback\(new MediaSession\.Callback\(\) \{\s*@Override\s*public void onStop\(\) \{[^}]*stopNow\(\);/)
+      expect(x.indexOf('session.setCallback(')).toBeLessThan(x.indexOf('session.setActive(true)'))
+    }
+    expect(keys.indexOf('session.setCallback(')).toBeLessThan(keys.indexOf('session.setPlaybackState('))
     expect(keys).toMatch(/public void onAdjustVolume\(int direction\) \{\s*SuhoorStore\.noteStop\(SuhoorService\.this\);\s*stopNow\(\);/)
     expect(keys).toContain('session.setActive(true);')
     expect(s).toMatch(/play\(\);\s*keys\(\);\s*handler\.postDelayed\(/)

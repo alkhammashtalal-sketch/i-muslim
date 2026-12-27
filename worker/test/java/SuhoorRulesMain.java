@@ -203,6 +203,43 @@ public class SuhoorRulesMain {
                     for (long t = at - DAY; (t = SuhoorRules.refreshAt(true, sl, t, exact)) > 0; ) o.append(n++ > 0 ? "," : "").append((at - t) / MIN);
                     o.append(']');
                 }
+                // each read asked for by the one before it, wherever in its window that one came (an inexact alarm is held back
+                // three quarters of its lead, an hour at the most): the least the last one leaves before the alarm, in seconds
+                long least = Long.MAX_VALUE;
+                for (long from = at - 7 * 60 * MIN; from < at; from += 1000L) {
+                    long t = SuhoorRules.refreshAt(true, sl, from, true);
+                    if (t > 0) least = Math.min(least, at - (t + (long) Math.min(0.75 * (t - from), 60 * MIN)));
+                }
+                o.append(",\"leastSec\":").append(least / 1000);
+                break;
+            }
+            case "due": {
+                // the days set again (SuhoorStore.arm) at every second of the two minutes before an alarm that is set: rung or
+                // not. `skipped`: the seconds at which `wanted` alone leaves the day out, all of them silent before
+                SuhoorRules.Slot x = new SuhoorRules.Slot("2027-02-08", BASE - 45 * MIN, BASE, "", new int[] {0, 1}, true);
+                List<SuhoorRules.Slot> sl = new ArrayList<>();
+                sl.add(x);
+                sl.add(new SuhoorRules.Slot("2027-02-09", BASE + DAY - 45 * MIN, BASE + DAY, "", null, true));
+                int silent = 0, skipped = 0, off = 0, removed = 0, word = 0, eid = 0, kill = 0, early = 0;
+                for (int k = 1; k <= 120; k++) {
+                    long now = x.at - k * 1000L;
+                    boolean set = false, kept = false;
+                    for (SuhoorRules.Slot w : SuhoorRules.wanted(true, sl, now, 14, 0, true, SuhoorRules.Eids.NONE)) set |= w.day.equals(x.day);
+                    for (SuhoorRules.Slot w : SuhoorRules.due(true, sl, now, 0, true, SuhoorRules.Eids.NONE)) kept |= w.day.equals(x.day);
+                    if (!set) skipped++;
+                    if (!set && !kept) silent++;
+                    if (kept && k > 60) early++;
+                    // and what takes it away still does, to the last second
+                    off += SuhoorRules.due(false, sl, now, 0, true, SuhoorRules.Eids.NONE).size();
+                    removed += SuhoorRules.due(true, sl.subList(1, 2), now, 0, true, SuhoorRules.Eids.NONE).size();
+                    word += SuhoorRules.due(true, sl, now, -1, true, SuhoorRules.Eids.NONE).size();
+                    eid += SuhoorRules.due(true, sl, now, 0, true, new SuhoorRules.Eids("2027-02-08", null)).size();
+                    kill += SuhoorRules.due(true, sl, now, 0, false, SuhoorRules.Eids.NONE).size();
+                }
+                // once its time has come it is no more among them: it rang
+                int after = SuhoorRules.due(true, sl, x.at, 0, true, SuhoorRules.Eids.NONE).size();
+                o.append("\"silent\":").append(silent).append(",\"skipped\":").append(skipped).append(",\"early\":").append(early).append(",\"after\":").append(after)
+                 .append(",\"off\":").append(off).append(",\"removed\":").append(removed).append(",\"word\":").append(word).append(",\"eid\":").append(eid).append(",\"kill\":").append(kill);
                 break;
             }
             case "globals": {

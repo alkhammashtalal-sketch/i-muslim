@@ -13,7 +13,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { beforeEach, describe, expect, it, vi } from 'vitest'
 
-type Pending = { id: number; at: number; kind?: string }
+type Pending = { id: number; at: number; kind?: string; n?: Record<string, unknown> }
 const phone = vi.hoisted(() => {
   const store = new Map<string, string>()
   Object.defineProperty(globalThis, 'localStorage', {
@@ -79,7 +79,7 @@ const phone = vi.hoisted(() => {
         if (state.display !== 'granted') throw new Error('schedule() without the permission')
         for (const n of o.notifications ?? []) {
           if (state.pending.some((p) => p.id === n.id)) throw new Error(`duplicate id ${n.id}`)
-          state.pending.push({ id: n.id, at: new Date(n.schedule!.at).getTime(), kind: n.extra?.kind })
+          state.pending.push({ id: n.id, at: new Date(n.schedule!.at).getTime(), kind: n.extra?.kind, n })
         }
         return { notifications: (o.notifications ?? []).map((n) => ({ id: n.id })) }
       },
@@ -515,7 +515,8 @@ describe('a phone left closed (the review of 27 Dec, finding 2): Android has not
   }
   const prayers = () => s.pending.filter((p) => FIVE.includes(p.kind!))
   const days = (xs: { at: number }[]) => (Math.max(...xs.map((x) => x.at)) - Date.now()) / DAY
-  const others = () => s.pending.filter((p) => !FIVE.includes(p.kind!))
+  const others = () => s.pending.filter((p) => !FIVE.includes(p.kind!) && p.kind !== 'renew')
+  const notice = () => s.pending.filter((p) => p.kind === 'renew')
 
   it('through the adhan service and as notifications alike: each of the five every day for thirty, each once; nothing else goes past the plan’s 64', async () => {
     await everything()
@@ -590,6 +591,89 @@ describe('a phone left closed (the review of 27 Dec, finding 2): Android has not
       await device.rescheduleAlerts('ar')
       expect([s.given, s.pending]).toEqual([[], []])
     }
+  })
+
+  it('and before the last of them one quiet notification says to open the app, in the widgets’ own words: once, moved by every plan, gone with the bells, the city or the permission', async () => {
+    const { RENEW_ID } = await import('../../web/src/native/android/far-prayers')
+    const { WIDGET_STRINGS } = await import('../../web/src/native/widget-strings')
+    const last = () => Math.max(0, ...[...s.given, ...prayers()].map((x) => x.at))
+    for (const files of [true, false]) {
+      s.files = files
+      s.display = 'granted'
+      s.pending = []
+      s.store.set('muslim.place.v1', JSON.stringify(RIYADH))
+      await everything()
+      for (const lang of ['ar', 'en', 'ur']) {
+        for (let i = 0; i < 3; i++) await device.rescheduleAlerts(lang)
+        expect(notice()).toHaveLength(1)
+        const [x] = notice()
+        expect(x).toMatchObject({ id: RENEW_ID, n: { body: WIDGET_STRINGS[lang as 'ar'].openApp, extra: { url: '/today/times', kind: 'renew' }, smallIcon: 'ic_stat_muslim' } })
+        // the reminders' channel, never an adhan's; no sound named of its own
+        expect(String(x.n!.channelId ?? '')).not.toMatch(/adhan|entry|p-/)
+        expect(x.n).not.toHaveProperty('sound')
+        // before the prayers end, by a day at the most, in the daylight of the place
+        expect(x.at).toBeLessThan(last())
+        expect(last() - x.at).toBeLessThan(24 * 3600_000)
+        const hour = new Date(x.at + 3 * 3600_000).getUTCHours()
+        expect(hour).toBeGreaterThanOrEqual(12)
+        expect(hour).toBeLessThan(15)
+      }
+      // another city: the same one, at that city's hour
+      const riyadh = notice()[0].at
+      s.store.set('muslim.place.v1', JSON.stringify(JEDDAH))
+      await device.rescheduleAlerts('ar')
+      expect(notice().map((x) => x.id)).toEqual([RENEW_ID])
+      expect(notice()[0].at).not.toBe(riyadh)
+      // the five bells off, the adhkar and the others still on: no adhan to end, no notice
+      expect(await device.applyNativeAlerts({ bells: [], ward: false }, JEDDAH as never, 'ar')).toBe('ok')
+      expect(others().length).toBeGreaterThan(0)
+      expect(notice()).toEqual([])
+      expect(await device.applyNativeAlerts({ bells: ['sunrise'] as never, ward: false }, JEDDAH as never, 'ar')).toBe('ok')
+      expect(notice()).toEqual([])
+      expect(await device.applyNativeAlerts({ bells: ['isha'], ward: false }, JEDDAH as never, 'ar')).toBe('ok')
+      expect(notice()).toHaveLength(1)
+      s.display = 'denied'
+      await device.rescheduleAlerts('ar')
+      expect(s.pending).toEqual([])
+    }
+    phone.os('ios')
+    s.display = 'granted'
+    await everything()
+    await device.rescheduleAlerts('ar')
+    expect(s.applied.at(-1)!.some((n) => n.id === RENEW_ID || (n.extra as { kind?: string }).kind === 'renew')).toBe(false)
+  })
+
+  it('the notice in every city and month: always before the last prayer, and never within nine minutes of any (Android 10 and 11 hold back what follows sooner); its words in all 32 languages', async () => {
+    const { farPrayers, renewNotice } = await import('../../web/src/native/android/far-prayers')
+    const { planAlerts } = await import('../../web/src/native/bells')
+    const { LANG_REGISTRY } = await import('../../shared/langs')
+    const cities = [RIYADH, { lat: 51.5, lng: -0.12, timeZone: 'Europe/London' }, { lat: 59.9, lng: 10.75, timeZone: 'Europe/Oslo' }, { lat: 40.7, lng: -74, timeZone: 'America/New_York' }, { lat: -6.2, lng: 106.8, timeZone: 'Asia/Jakarta' }, { lat: -33.87, lng: 151.2, timeZone: 'Australia/Sydney' }]
+    for (const place of cities)
+      for (let m = 0; m < 12; m++)
+        for (const h of [1, 7, 13, 19])
+          for (const bells of [FIVE, ['fajr'], ['maghrib', 'isha']]) {
+            const now = new Date(Date.UTC(2027, m, 9, h))
+            const input = { place, bells, ward: false, method: 'MuslimWorldLeague', asr: 'shafi', lang: 'ar', now } as unknown as Parameters<typeof planAlerts>[0]
+            const plan = planAlerts(input)
+            const all = [...plan, ...farPrayers(plan, input)]
+            const x = renewNotice(all, input)!
+            const tag = `${place.timeZone} ${now.toISOString()} ${bells}`
+            expect(x.at, tag).toBeLessThan(all.at(-1)!.at)
+            expect(all.at(-1)!.at - x.at, tag).toBeLessThan(26 * 3600_000)
+            expect(x.at - now.getTime(), tag).toBeGreaterThan(20 * DAY)
+            expect(Math.min(...all.map((a) => Math.abs(a.at - x.at))), tag).toBeGreaterThan(9 * 60_000)
+          }
+    const built = LANG_REGISTRY.filter((l) => l.status === 'built').map((l) => l.code as string)
+    // the later languages' strings, as the app loads the chosen one's (pack-load.ts)
+    const { registerPack } = await import('../../web/src/i18n/pack-core')
+    for (const f of fs.readdirSync(path.join(ROOT, 'web/src/i18n/packs'))) registerPack(f.replace('.json', ''), JSON.parse(read(`web/src/i18n/packs/${f}`)))
+    const now = new Date('2027-02-10T09:00:00Z')
+    const words = built.map((lang) => {
+      const input = { place: RIYADH, bells: FIVE, ward: false, method: 'UmmAlQura', asr: 'shafi', lang, now } as unknown as Parameters<typeof planAlerts>[0]
+      return renewNotice(planAlerts(input), input)!.body
+    })
+    expect(new Set(words).size).toBe(32)
+    expect(words[built.indexOf('ar')]).toBe('افتح التطبيق لتحديث المواقيت')
   })
 
   it('no sunrise and no other reminder past the plan, one bell alone as before (its sixty days), no bell no prayer', async () => {

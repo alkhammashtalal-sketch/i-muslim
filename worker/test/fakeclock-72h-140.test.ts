@@ -318,9 +318,9 @@ class AndroidModel {
     public java: Lines,
     public now: () => number,
   ) {}
-  async wanted(on: boolean, slots: O[], g: number | null, ramadanOn = true): Promise<O[]> {
+  async wanted(on: boolean, slots: O[], g: number | null, ramadanOn = true, now = this.now()): Promise<O[]> {
     const sl = slots.map((s) => `${s.day},${Math.round(s.at)},${Math.round(s.fajr)},${s.globals?.length ? s.globals.join(';') : '-'}${s.ramadan ? ',r' : ''}`).join(' ')
-    return JSON.parse(await this.java.send(`X ${on ? 1 : 0} ${this.now()} 14 ${g === null ? 'N' : g} ${ramadanOn ? 1 : 0} ${sl}`.trim()))
+    return JSON.parse(await this.java.send(`X ${on ? 1 : 0} ${now} 14 ${g === null ? 'N' : g} ${ramadanOn ? 1 : 0} ${sl}`.trim()))
   }
   /** SuhoorStore.readGlobal's answer (the app's SuhoorRules.parseGlobal and parseRamadanOn on the server's body). */
   async readServer() {
@@ -335,6 +335,7 @@ class AndroidModel {
     }
   }
   async suhoorArm(saved: O | null) {
+    const was = new Map(this.suhoorSet)
     this.suhoorSet.clear()
     const s = saved ?? this.suhoorSaved ?? {}
     if (saved) {
@@ -353,6 +354,8 @@ class AndroidModel {
     }
     const g = this.suhoorGlobal ?? (typeof s.global === 'number' ? Math.max(-2, Math.min(2, s.global)) : null)
     const ramadanOn = this.suhoorRamadanOn ?? (typeof s.ramadanOn === 'boolean' ? s.ramadanOn : true)
+    // SuhoorRules.due: one that rings within the minute and is wanted still stays as it was set
+    for (const w of await this.wanted(!!s.on, s.slots ?? [], g, ramadanOn, this.now() - MIN)) if (w.at <= this.now() + MIN && was.has(w.day)) this.suhoorSet.set(w.day, was.get(w.day)!)
     for (const w of await this.wanted(!!s.on, s.slots ?? [], g, ramadanOn)) this.suhoorSet.set(w.day, { day: w.day, at: w.at, fajr: w.fajr, exact: this.exact })
     const sl = (s.slots ?? []).map((x: O) => `${x.day},${Math.round(x.at)},${Math.round(x.fajr)},-`).join(' ')
     const r = Number(await this.java.send(`R ${s.on ? 1 : 0} ${this.now()} ${this.exact ? 1 : 0} ${sl}`.trim()))
