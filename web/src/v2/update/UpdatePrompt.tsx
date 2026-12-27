@@ -149,8 +149,12 @@ export default function UpdatePrompt({ lang, atRest, online }: { lang: string; a
         () => net.current,
       ).then((d) => {
         if (!alive || !d.show || !rest.current) return
-        // another page came over the home meanwhile (the occasion's icon, a permission): a normal one waits for the next opening
-        if (d.show === 'normal' && document.querySelector('[aria-modal="true"]')) return
+        // another page came over the home meanwhile (the occasion's icon, a permission): a normal one waits until the home page is at
+        // rest again
+        if (d.show === 'normal' && document.querySelector('[aria-modal="true"]')) {
+          asked.current = 0
+          return
+        }
         const reply = d.reply as AppVersionReply
         if (d.show === 'normal') markShown(d.version)
         setShown({ kind: d.show, version: d.version, store: d.store, notes: notesFor(reply, d.version, lang) })

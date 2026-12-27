@@ -109,7 +109,7 @@ const OfflineCard = lazy(whenOnline(() => import('./offline-search/OfflineCard')
 const NativeDevice = lazy(() => import('./native/NativeDevice').then((m) => ({ default: m.NativeDevice })))
 // «يتوفر إصدار جديد» (relay/w1/topics/update-prompt.md §(ب)): the apps only; it asks the server once the home page is at rest.
 const UpdatePrompt = lazy(() => import('./v2/update/UpdatePrompt'))
-// «أيقونة المناسبات» (native/occasion-icon.ts): the apps only, at rest on the home page.
+// «أيقونة المناسبات» (native/occasion-icon.ts): the apps only, at rest on the home page. (drawn before UpdatePrompt, so that an update that must be taken stands over its question)
 const OccasionIcon = lazy(() => import('./native/OccasionIcon'))
 // Its approval shots, in TEST builds only (VITE_UPDATE_SHOT=1; update-shot.tsx): the store's and the web's builds drop it.
 const UpdateShot = import.meta.env.VITE_UPDATE_SHOT ? lazy(() => import('./v2/update/update-shot')) : null
@@ -1101,17 +1101,17 @@ export default function App() {
       )}
       {isNative() && (
         <Suspense fallback={null}>
+          <OccasionIcon lang={lang} atRest={atRest} />
+        </Suspense>
+      )}
+      {isNative() && (
+        <Suspense fallback={null}>
           {/* at rest: the home page past the welcome, no question asked, no sheet, no reading open (§(ب)5) */}
           <UpdatePrompt
             lang={lang}
             online={online}
             atRest={atRest}
           />
-        </Suspense>
-      )}
-      {isNative() && (
-        <Suspense fallback={null}>
-          <OccasionIcon lang={lang} atRest={atRest} />
         </Suspense>
       )}
       {UpdateShot && (

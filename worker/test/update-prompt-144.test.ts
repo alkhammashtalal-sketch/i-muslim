@@ -159,7 +159,7 @@ describe('«ما الجديد»: the reader’s language alone', () => {
   })
   it('a normal one does not open over another page that came to the home meanwhile, and is not counted as shown; a mandatory one opens', () => {
     const ui = read('web/src/v2/update/UpdatePrompt.tsx')
-    const wait = ui.indexOf(`if (d.show === 'normal' && document.querySelector('[aria-modal="true"]')) return`)
+    const wait = ui.search(/if \(d\.show === 'normal' && document\.querySelector\('\[aria-modal="true"\]'\)\) \{\s*asked\.current = 0\s*return\s*\}/)
     expect(wait).toBeGreaterThan(ui.indexOf('.then((d) => {'))
     expect(wait).toBeLessThan(ui.indexOf('markShown(d.version)'))
   })
@@ -275,6 +275,8 @@ describe('the screen’s words in the 32 languages (CLAUDE.md §4), and its plac
     )
     expect(app).toContain('atRest={atRest}')
     expect(app).toMatch(/\{isNative\(\) && \(\s*<Suspense fallback=\{null\}>\s*\{\/\*[^*]*\*\/\}\s*<UpdatePrompt/)
+    // drawn after the question of the occasion's icon, on the same layer: one that must be taken stands over it
+    expect(app.indexOf('<UpdatePrompt')).toBeGreaterThan(app.indexOf('<OccasionIcon'))
   })
   it('the store opened with the app’s own launcher; no new plugin, no native code', () => {
     const dev = read('web/src/native/update-check.ts')
