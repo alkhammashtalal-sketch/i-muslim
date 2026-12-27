@@ -122,7 +122,11 @@ describe('off: «القرّاء» and «التنزيلات» as they were (ramad
     const row = '.rd-reciter {\n  display: flex;\n  align-items: center;\n  gap: 10px;\n  min-height: 68px;\n'
     const apart = '  /* a name on two lines makes its row taller, so the words of two rows keep 8 px between them (CLAUDE.md §8); a row of one\n     line stays 68 with these and its line */\n  padding: 4px 0 3px;\n'
     for (const x of [amiri, six, source, row]) expect(was.split(x)).toHaveLength(2)
-    expect(css(read('web/src/v2/reading/reading.css'))).toBe(css(was).replace(amiri, naskh).replace(six, eight).replace(source, explain + source).replace(row, row + apart))
+    // …and the search's box, whose line shows where the writing is, as the languages' search has it (27 December 2026: it showed nothing)
+    const field = '.rd-search input {'
+    const focus = '/* where the writing is: the box\'s own line, as the languages\' search has it (lang.css); the field draws no ring */\n.rd-search:focus-within {\n  border-color: var(--primary);\n}\n'
+    expect(css(was).split(field)).toHaveLength(2)
+    expect(css(read('web/src/v2/reading/reading.css'))).toBe(css(was).replace(amiri, naskh).replace(six, eight).replace(source, explain + source).replace(row, row + apart).replace(field, focus + field))
     expect(import.meta.env.VITE_POLISH_RECITERS).toBeUndefined()
   })
   for (const lang of ['ar', 'en', 'ur'] as Lang[]) {
