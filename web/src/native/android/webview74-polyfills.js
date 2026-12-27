@@ -28,6 +28,81 @@
     if (p && typeof p.replaceChildren !== 'function') Object.defineProperty(p, 'replaceChildren', { value: replaceChildren, writable: true, configurable: true })
   }
 
+  // The isolating marks in a text (U+2066 to U+2069): the line layout before Chrome 77 does not know them, and turns the digits
+  // after one round: the home said «القبلة ٤٤٢°» for ٢٤٤° (Android 10, 27 December 2026). A text on its way to the page or to a
+  // canvas has the embedding of the same direction instead (U+202A or U+202B, closed by U+202C), which every engine knows
+  // and which orders what is inside it alike; U+2068 takes the direction of its first letter, left to right without one.
+  // An embedding is not neutral to what stands beside it, as an isolate is: the numbers after a sura's Arabic name joined it in
+  // an English line («200–1 آل عمران»), so the outermost one stands between two marks of the page's own direction (U+200E,
+  // U+200F). The app's own strings keep theirs. Chrome 84 tells the two apart (`revert`); on 77 to 83 both read the same
+  // (web/e2e/isolates-74-1227.spec.ts lays both side by side).
+  if (typeof CSS !== 'undefined' && typeof document !== 'undefined' && CSS.supports && !CSS.supports('color', 'revert')) {
+    var ISO = /[\u2066-\u2069]/
+    var LETTER = /[A-Za-z\u00c0-\u02b8\u0370-\u05ff\u0620-\u064a\u066e-\u06d3\u06fa-\u06ff\u0750-\u077f\u08a0-\u08c7\u0900-\u1fff\u2c00-\uffdc]/
+    var RIGHT = /[\u0590-\u08ff\ufb1d-\ufdff\ufe70-\ufefc]/
+    var embed = function (t) {
+      if (typeof t !== 'string' || !ISO.test(t)) return t
+      var out = ''
+      var open = 0
+      var side = document.documentElement.dir === 'rtl' ? '\u200f' : '\u200e'
+      for (var i = 0; i < t.length; i++) {
+        var c = t[i]
+        if (!ISO.test(c)) {
+          out += c
+          continue
+        }
+        if (c === '\u2069') {
+          if (open) (open--, (out += open ? '\u202c' : '\u202c' + side))
+          continue
+        }
+        var rtl = c === '\u2067'
+        if (c === '\u2068') {
+          for (var j = i + 1, deep = 1; j < t.length && deep; j++) {
+            if (t[j] === '\u2069') deep--
+            else if (ISO.test(t[j])) deep++
+            else if (deep === 1 && LETTER.test(t[j])) {
+              rtl = RIGHT.test(t[j])
+              break
+            }
+          }
+        }
+        out += (open ? '' : side) + (rtl ? '\u202b' : '\u202a')
+        open++
+      }
+      while (open > 0) out += --open ? '\u202c' : '\u202c' + side
+      return out
+    }
+    // what React writes a text by: createTextNode, nodeValue, textContent
+    var setter = function (proto, name) {
+      var d = proto && Object.getOwnPropertyDescriptor(proto, name)
+      if (d && d.set)
+        Object.defineProperty(proto, name, {
+          configurable: true,
+          enumerable: d.enumerable,
+          get: d.get,
+          set: function (v) {
+            d.set.call(this, embed(v))
+          },
+        })
+    }
+    var firstArg = function (proto, name) {
+      var f = proto && proto[name]
+      if (typeof f === 'function')
+        proto[name] = function (t) {
+          var args = Array.prototype.slice.call(arguments)
+          args[0] = embed(t)
+          return f.apply(this, args)
+        }
+    }
+    if (typeof Document !== 'undefined') firstArg(Document.prototype, 'createTextNode')
+    if (typeof Node !== 'undefined') (setter(Node.prototype, 'nodeValue'), setter(Node.prototype, 'textContent'))
+    if (typeof CharacterData !== 'undefined') setter(CharacterData.prototype, 'data')
+    if (typeof CanvasRenderingContext2D !== 'undefined')
+      ['fillText', 'strokeText', 'measureText'].forEach(function (name) {
+        firstArg(CanvasRenderingContext2D.prototype, name)
+      })
+  }
+
   // Two layout features, from the custom properties the Android build's CSS adds (web/android-css74.ts), which Chrome 74
   // keeps in the style sheets though it drops the features themselves:
   //  - aspect-ratio (Chrome 88; the date card, the shamsas, the tasbih ring): --ar74 "<width/height> height|width". The

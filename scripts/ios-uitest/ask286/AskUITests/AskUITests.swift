@@ -50,6 +50,9 @@ final class AskUITests: XCTestCase {
         // the welcome at every launch: «ابدأ»
         let start = app.buttons.matching(NSPredicate(format: "label CONTAINS %@", "ابدأ")).firstMatch
         if start.waitForExistence(timeout: 12) { start.tap() }
+        // and, at the first opening of 1.4.0, what is newly on (v2/journey): «لاحقًا»
+        let later = app.buttons.matching(NSPredicate(format: "label CONTAINS %@", "لاحقًا")).firstMatch
+        if later.waitForExistence(timeout: 5) { later.tap() }
         sleep(3)
         shot("island-home-before-tap")
         askAndCheck("home")

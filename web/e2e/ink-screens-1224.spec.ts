@@ -34,7 +34,7 @@ import steps from '../src/starter/new-muslim/texts/base.json' with { type: 'json
 import qudsi from '../../data/samples/qudsi-1.3.sample.json' with { type: 'json' }
 import { RING_AYAH } from '../src/v2/welcome/ring-ayah'
 import { farOff, inkCentred } from './helpers/ink'
-import { HAVE_ROWS, workerRoutes } from './helpers/worker-data'
+import { HAVE_ROWS, hadithOut, workerRoutes } from './helpers/worker-data'
 import { fromData } from './names-stub'
 
 test.skip(!process.env.BASE_URL || /workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never the live link')
@@ -200,6 +200,12 @@ const read = READER.filter((x) => !ONLY.length || ONLY.includes(x.key))
 /** INK_LANGS=ar,en: the first test in these alone, while one of them is drawn. */
 const TONGUES = (process.env.INK_LANGS ?? 'ar,en,de,ur').split(',')
 type Style = 'ink' | 'ornate'
+const WEAK = fs
+  .readFileSync(path.join(import.meta.dirname, '../../data/samples/hadith.sample.jsonl'), 'utf8')
+  .split('\n')
+  .filter(Boolean)
+  .map((l) => JSON.parse(l) as Record<string, unknown>)
+  .find((r) => r.id === '65065' && r.lang === 'ar')!
 
 /** The three lists where the tree has no rows: the repository's own reviewed segments and counts, for the look alone. */
 const list = {
@@ -243,6 +249,8 @@ async function open(page: Page, x: Screen, o: { style: Style; lang?: string; at?
     await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
     await page.route(/^https?:\/\/[^/]+\/api\//, (r) => r.fulfill({ status: 404, json: { ok: false, error: 'not_found' } }))
     await workerRoutes(page, undefined, { samples: true })
+    // the weak hadith is in the repository's samples alone: the app's own rows (data/processed) hold none
+    await page.route(/\/api\/hadith\/65065(\?|$)/, (r) => r.fulfill({ json: { ar: hadithOut(WEAK) } }))
     await page.route(/\/api\/mosques(\?|$)/, (r) => r.fulfill({ json: { mosques: MOSQUES } }))
     await page.route(/\/api\/names\//, (r) => {
       const x = fromData(new URL(r.request().url()))
@@ -350,6 +358,14 @@ const ELSEWHERE = '.qd text[font-size="11"], .gp-intro, [data-testid="tp-row-lin
 for (const lang of TONGUES)
   for (const at of ['day', 'night'] as const)
     test(`1. every text and name of «مزخرف» is in «حبر», on every screen: ${lang}, by ${at}`, async ({ page }) => {
+      // a browser with no voices that says so at once: this one said it a second and a half after a lesson's page was drawn (voice/speaker.ts),
+      // and the line «Install a voice…» was read in one style and not yet in the other (run 52022653996). It is still compared.
+      await page.addInitScript(() => {
+        const s = window.speechSynthesis
+        const add = s.addEventListener.bind(s) as (type: string, fn: (e: Event) => void) => void
+        Object.defineProperty(s, 'getVoices', { value: () => [] })
+        Object.defineProperty(s, 'addEventListener', { value: (type: string, fn: (e: Event) => void) => (type === 'voiceschanged' ? queueMicrotask(() => fn(new Event(type))) : add(type, fn)) })
+      })
       const bad: string[] = []
       let said = 0
       for (const x of [...shown, ...read]) {
@@ -973,7 +989,8 @@ test('16. the floating bar by night in «حبر» is the approved board’s warm
   }
   const [day, was] = [await read('ink', 'day', SCREENS[2]), await read('ornate', 'day', SCREENS[2])]
   expect({ box: day.box, s: day.s }).toEqual({ box: was.box, s: was.s })
-  expect(await page.locator('.v2-nav').evaluate((e) => getComputedStyle(e).backgroundColor)).toBe('rgba(255, 255, 255, 0.64)')
+  // (92 % over its blur since item 12, tokens.css --bar)
+  expect(await page.locator('.v2-nav').evaluate((e) => getComputedStyle(e).backgroundColor)).toBe('rgba(255, 255, 255, 0.92)')
   // the home has the ornate look in both styles, its bar too
   const [home, old] = [await read('ink', 'night', at('/', '.v2-nav')), await read('ornate', 'night', at('/', '.v2-nav'))]
   expect(home).toEqual(old)

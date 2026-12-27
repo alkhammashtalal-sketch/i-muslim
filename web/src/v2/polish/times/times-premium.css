@@ -986,7 +986,7 @@
 /* on one line with the iftar's (RamadanPremium.tsx) */
 .tp-h {
   display: inline-block;
-  translate: 0 var(--tp-row, 0px);
+  transform: translateY(var(--tp-row, 0px));
 }
 .tp-rnote {
   position: relative;

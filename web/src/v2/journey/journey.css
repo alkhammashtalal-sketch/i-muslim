@@ -6,16 +6,25 @@
   inset: 0;
   z-index: 60;
   isolation: isolate;
-  overflow-y: auto;
-  overflow-x: clip;
+  display: flex;
+  flex-direction: column;
+  padding-top: env(safe-area-inset-top, 0px);
   background: var(--bg);
   color: var(--text);
+}
+/* the page's own scroller, from the status area's foot to the screen's (soft-top.ts melts its top edge once it has moved); the
+ * time's light beside it, over the whole screen */
+.jr-sc {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
   -webkit-overflow-scrolling: touch;
 }
-/* the padding inside, so the time's light (its first child, sticky) spans the whole screen */
 .jr-in {
   position: relative;
-  padding: calc(env(safe-area-inset-top, 0px) + 10px) 18px calc(env(safe-area-inset-bottom, 0px) + 24px);
+  padding: 10px 18px calc(env(safe-area-inset-bottom, 0px) + 24px);
 }
 .jr[data-light='night'] {
   background: #0f1f45 url('/art/lapis3x.webp') center / 384px;

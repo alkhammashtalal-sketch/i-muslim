@@ -22,10 +22,10 @@ export function softTop(sc: HTMLElement | null) {
   let deep = 0
   const move = () => {
     const y = Math.max(0, Math.round(sc.scrollTop))
-    // the status area's height, as the shell's column keeps it (v2-shell.css), read as a move begins: the web view may
+    // the status area's height, as the shell's column keeps it (v2-shell.css; the first opening's page its own, journey.css), read as a move begins: the web view may
     // give it after the page has drawn. In the Android app it is there with every web view: one older than 140 is told of
     // none and stands under the bar (native/android/bars.ts), whose colour is the sky's first, and cut the page there
-    if (y && !moved) room = isAndroid() ? SOFT : Math.min(SOFT, parseFloat(getComputedStyle(sc.closest('.column') ?? sc).paddingTop) || 0)
+    if (y && !moved) room = isAndroid() ? SOFT : Math.min(SOFT, parseFloat(getComputedStyle(sc.closest('.column, .jr') ?? sc).paddingTop) || 0)
     moved = y > 0
     const d = Math.min(y, room)
     if (d === deep) return

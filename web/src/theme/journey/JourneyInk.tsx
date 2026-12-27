@@ -46,7 +46,8 @@ export default function JourneyInk({ v }: { v: JourneyDraw }) {
   )
   return (
     <div ref={page} className="ik-page ji" role="dialog" aria-modal="true" aria-labelledby={`${ids}-t`} dir={v.rtl ? 'rtl' : 'ltr'} lang={v.lang} data-light={variant} data-testid="journey" data-kind={v.upgrade ? 'upgrade' : 'fresh'}>
-      <div className="ik-scroll ji-scroll" data-foot="">
+      {/* its words melt under the phone's clock once it has moved, as on every page of the kit (kit.css, theme/kit/Page.tsx) */}
+      <div className="ik-scroll ji-scroll" data-foot="" onScroll={(e) => e.currentTarget.toggleAttribute('data-scrolled', e.currentTarget.scrollTop > 1)}>
         <div className="ik-main">
           <InkHeadpiece>
             <div className="ji-head">

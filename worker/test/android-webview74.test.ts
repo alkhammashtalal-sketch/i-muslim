@@ -6,7 +6,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import vm from 'node:vm'
 import { describe, expect, it } from 'vitest'
-import { css74, GATE, insetLonghands, parse, plainValue, print, reads74, rewriteSelector, splitWords, UA74 } from '../../web/android-css74'
+import { css74, customPlain, GATE, gateFor, insetLonghands, parse, parseDecls, plainValue, print, px360, reads74, rewriteSelector, splitWords, takenUnread, UA74 } from '../../web/android-css74'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const WEB = path.join(ROOT, 'web')
@@ -86,6 +86,92 @@ describe('android-css74.ts', () => {
     for (const same of ['.w{word-break:break-word;overflow-wrap:anywhere}', '.w{overflow-wrap:break-word;overflow-wrap:anywhere}', '.w{overflow-wrap:normal}']) expect(css74(same)).toBe(same)
     expect(UA74.startsWith(GATE)).toBe(true)
   })
+  // 27 December 2026, the independent review: with a var() or an env() beside it the old web view takes the line unread and keeps
+  // it over the plain one before it. The reciter's bar stood under the screen's foot on Android 10 (read.css .rdr-foot)
+  it('any other line that holds one of them beside a var() or an env() has a copy too, with the rule’s own plain value where it wrote one', () => {
+    const M = '@supports not (top:max(1px,2px))'
+    expect(css74('.f{bottom:14px;bottom:max(-6px,calc(14px - env(safe-area-inset-bottom,0px)))}')).toBe(`.f{bottom:14px;bottom:max(-6px,calc(14px - env(safe-area-inset-bottom,0px)))}${M}{.f{bottom:14px}}`)
+    expect(css74('.v{padding:max(16px,env(safe-area-inset-top)) 16px}')).toBe(`.v{padding:16px 16px;padding:max(16px,env(safe-area-inset-top)) 16px}${M}{.v{padding:16px 16px}}`)
+    expect(css74('.w{width:min(var(--a),100%)}')).toContain(`${M}{.w{width:var(--a);max-width:100%}}`)
+    // a colour: a tint is the rule's own; two mixed are the page's, by night too, and not the day's written before them
+    const C = '@supports not (color:color-mix(in srgb,red,blue))'
+    expect(css74('.a{background:#c9a24a29;background:color-mix(in srgb,var(--gold) 16%,transparent)}')).toContain(`${C}{.a{background:#c9a24a29}}`)
+    expect(css74('.a{background:#f3ebd9;background:color-mix(in srgb,var(--gold) 14%,var(--bg))}')).toContain(`${C}{.a{background:var(--bg)}}`)
+    expect(css74('.a:focus-visible,.b{bottom:max(1px,var(--x))!important}')).toContain(`${M}{.b{bottom:1px!important}}`)
+    // nothing of it where the plain line before it does hold: no var(), or a property the web view does not know
+    for (const css of ['.a{width:min(62vw,260px)}', '.a{inset:max(0px,env(safe-area-inset-top)) 0 0}', '.a{bottom:env(safe-area-inset-bottom)}', '.a{color:var(--x)}']) expect(css74(css)).not.toContain('@supports')
+    // and the line that holds in the end is the one asked about
+    expect(css74('.a{bottom:max(1px,var(--x));bottom:4px}')).not.toContain('@supports')
+  })
+  it('no line of the app’s own sheets is left that the old web view would take unread', () => {
+    const files = (fs.readdirSync(path.join(WEB, 'src'), { recursive: true }) as string[]).filter((f) => f.endsWith('.css'))
+    let held = 0
+    const rules = (nodes: ReturnType<typeof parse>, see: (prelude: string, body: string) => void): void => nodes.forEach((n) => (n.kind === 'rule' ? see(n.prelude, n.body) : n.kind === 'group' ? rules(n.children, see) : undefined))
+    for (const f of files) {
+      const src = read(`src/${f}`).replace(/\/\*[\s\S]*?\*\//g, '')
+      rules(parse(src), (prelude, body) => {
+        const decls = parseDecls(body)
+        for (const d of decls) {
+          if (d.prop.startsWith('--') || !/(?:^|[^\w-])(?:var|env)\(/.test(d.value) || !gateFor(d.value)) continue
+          const t = takenUnread(d, decls)
+          expect(t, `${f} ${prelude.trim()} ${d.prop}: nothing plain stands for ${d.value}`).not.toBe('none')
+          if (t) held++
+        }
+      })
+    }
+    expect(held).toBeGreaterThanOrEqual(40)
+  })
+  it('gives `overflow: clip` its hidden, and the two sides of margin-inline, padding-inline and border-block', () => {
+    expect(css74('.a{overflow:clip}')).toBe('.a{overflow:hidden;overflow:clip}')
+    expect(css74('.a{overflow:clip visible}')).toBe('.a{overflow:hidden;overflow:clip visible}')
+    // a page that scrolls down still does (the first opening's in «حبر»)
+    expect(css74('.a{overflow:clip auto}')).toBe('.a{overflow:hidden auto;overflow:clip auto}')
+    for (const same of ['.a{overflow-x:clip}', '.a{overflow:hidden}']) expect(css74(same)).toBe(same)
+    expect(css74('.a{margin-inline:calc(-1 * var(--s))}')).toBe('.a{margin-inline-start:calc(-1 * var(--s));margin-inline-end:calc(-1 * var(--s));margin-inline:calc(-1 * var(--s))}')
+    expect(css74('.a{padding:1px 0 0;padding-inline:calc(var(--s) + 3px) 36px}')).toBe('.a{padding:1px 0 0;padding-inline-start:calc(var(--s) + 3px);padding-inline-end:36px;padding-inline:calc(var(--s) + 3px) 36px}')
+    expect(css74('.a{border-block:1px solid var(--h)}')).toBe('.a{border-top:1px solid var(--h);border-bottom:1px solid var(--h);border-block:1px solid var(--h)}')
+  })
+  it('nothing in the app is placed by translate, scale or rotate of their own (Chrome 104): a card stood half its size off on an old web view', () => {
+    const files = (fs.readdirSync(path.join(WEB, 'src'), { recursive: true }) as string[]).filter((f) => f.endsWith('.css'))
+    for (const f of files) expect(read(`src/${f}`).replace(/\/\*[\s\S]*?\*\//g, '').match(/(?:^|[;{]\s*)(?:translate|scale|rotate)\s*:/m), f).toBeNull()
+  })
+  // 27 December 2026: «--mh-extra: max(…)» left the home's hero 0 high on Android 10 (its height a calc() with it): the page began
+  // at the qibla's star, the arch, the date and «مسلم» gone. Nothing before the value can stand for it in a custom property.
+  it('a custom property with one of them is followed by a copy for the web views without it, and for them alone', () => {
+    const M = '@supports not (top:max(1px,2px))'
+    expect(css74('.v{--mh-extra:max(0px,env(safe-area-inset-top,0px) + 8px - 50px * var(--s,1));color:red}')).toBe(
+      `.v{--mh-extra:max(0px,env(safe-area-inset-top,0px) + 8px - 50px * var(--s,1));color:red}${M}{.v{--mh-extra:0px}}`,
+    )
+    // what it comes to on a phone of 360 × 640, never one part of it that goes on growing with the screen
+    expect(customPlain('max(-6px,calc(14px - env(safe-area-inset-bottom,0px)))')).toEqual({ gate: M, value: '14px' })
+    expect(customPlain('min(100vw,46vh,600px)')).toEqual({ gate: M, value: '294.4px' })
+    expect(customPlain('max(240px,min(342px,88vw,calc(100dvh - 330px - env(safe-area-inset-top) - env(safe-area-inset-bottom))))')).toEqual({
+      gate: '@supports not ((top:max(1px,2px)) and (top:1dvh))',
+      value: '310px',
+    })
+    expect(customPlain('color-mix(in srgb,var(--muted) 85%,var(--text))')).toEqual({ gate: '@supports not (color:color-mix(in srgb,red,blue))', value: 'var(--muted)' })
+    // in a media query it stays there, and a selector Chrome 74 drops brings its own copy
+    expect(css74('@media (width>=1px){.a{--w:min(1px,2px)}}')).toBe(`@media (width>=1px){.a{--w:min(1px,2px)}${M}{.a{--w:1px}}}`)
+    expect(css74('.a,.b:focus-visible{--w:min(1px,2px)}')).toBe(`.a,.b:focus-visible{--w:min(1px,2px)}${GATE}{.a{--w:min(1px,2px)}}${M}{.a{--w:1px}}`)
+    for (const same of ['.a{--w:calc(1px + env(safe-area-inset-top))}', '.a{--w:var(--x)}', '.a{--ease:cubic-bezier(.3,.1,.2,1)}', '.a{--c:color-mix(in srgb,var(--gold) 45%,transparent)}']) expect(css74(same)).toBe(same)
+    // lengths as they are written, minified or not; nothing for what cannot be told
+    for (const [v, n] of [['12px', 12], ['.5rem', 8], ['10px + 2 * 3px - 1px', 15], ['calc((100vw - 60px) / 2)', 150], ['clamp(1px,50vw,90px)', 90], ['100svh', 640]] as const) expect(px360(v), v).toBeCloseTo(n, 6)
+    for (const v of ['50%', 'var(--x)', '1px 2px', 'auto', '#fff', 'min(1px,var(--x))']) expect(px360(v), v).toBeUndefined()
+  })
+  it('no variable of the app’s own sheets is left that the old web view would read and could not use', () => {
+    const files = (fs.readdirSync(path.join(WEB, 'src'), { recursive: true }) as string[]).filter((f) => f.endsWith('.css'))
+    let held = 0
+    for (const f of files) {
+      const src = read(`src/${f}`).replace(/\/\*[\s\S]*?\*\//g, '')
+      for (const [, name, value] of src.matchAll(/(?<![\w-])(--[\w-]+)\s*:\s*([^;{}]+)/g)) {
+        if (!/(?:^|[^\w-])(?:min|max|clamp)\(|\d[dsl]v[hw]\b/.test(value)) continue
+        held++
+        expect(customPlain(value.trim()), `${f} ${name}`).toBeDefined()
+        expect(css74(src), `${f} ${name}`).toContain(`{${name}:${customPlain(value.trim())!.value}}`)
+      }
+    }
+    expect(held).toBeGreaterThanOrEqual(7)
+  })
   // add-on 0072-add141 §1: an inset of calc(… env(…)) was cut at the spaces inside its brackets, which left one open in
   // the Android build: Chrome 74 then dropped every rule after it.
   it('splits a value into words at its top-level spaces only, whatever the depth of its brackets', () => {
@@ -134,7 +220,7 @@ describe('android-css74.ts', () => {
     walk(path.join(WEB, 'src'))
     expect(files.length).toBeGreaterThan(10)
     const rules = (nodes: ReturnType<typeof parse>): string[] =>
-      nodes.flatMap((n) => (n.kind === 'rule' ? [n.prelude.trim()] : n.kind === 'group' && n.prelude !== GATE ? rules(n.children) : []))
+      nodes.flatMap((n) => (n.kind === 'rule' ? [n.prelude.trim()] : n.kind === 'group' && n.prelude !== GATE && !/^@supports not \(\(?(?:top:max|top:1dvh|color:color-mix)/.test(n.prelude) ? rules(n.children) : []))
     for (const f of files) {
       const src = fs.readFileSync(f, 'utf8').replace(/\/\*[\s\S]*?\*\//g, '')
       const out = css74(src)
@@ -292,6 +378,88 @@ describe('webview74-polyfills.js: the gap of a flex box (Chrome 84)', () => {
 // The cards (src/v2/cards) on Chrome 74: roundRect (Chrome 99), the context's direction and TextMetrics'
 // actualBoundingBox* (Chrome 77), checked against a stand-in canvas that records what it is asked. On the emulator
 // (Android 10, WebView 74) the text drawn with them matched Android 14's WebView 113 to 5 of 255 in every pixel.
+describe('webview74-polyfills.js: the isolating marks (Chrome 77)', () => {
+  /** A page's text nodes, as far as the fill-in sees them. */
+  function page(revert: boolean, dir = 'ltr') {
+    class Node {
+      kept = ''
+      get nodeValue() {
+        return this.kept
+      }
+      set nodeValue(v: string) {
+        this.kept = v
+      }
+      get textContent() {
+        return this.kept
+      }
+      set textContent(v: string) {
+        this.kept = v
+      }
+    }
+    class CharacterData extends Node {
+      get data() {
+        return this.kept
+      }
+      set data(v: string) {
+        this.kept = v
+      }
+    }
+    class Document {
+      createTextNode(t: string) {
+        const n = new CharacterData()
+        n.kept = t
+        return n
+      }
+    }
+    const said: string[] = []
+    class C {
+      fillText(t: string, x: number) {
+        said.push(`${t}@${x}`)
+      }
+    }
+    vm.runInNewContext(POLYFILLS, { Intl, Node, CharacterData, Document, CanvasRenderingContext2D: C, document: { documentElement: { dir, appendChild: () => 0, removeChild: () => 0 }, createElement: () => ({ style: {}, appendChild: () => 0, scrollHeight: 1, offsetHeight: 1 }) }, CSS: { supports: (p: string) => p !== 'color' || revert } })
+    const d = new Document()
+    const all = (t: string) => {
+      const a = d.createTextNode(t)
+      const [b, c, e] = [new CharacterData(), new CharacterData(), new Node()]
+      b.nodeValue = t
+      c.data = t
+      e.textContent = t
+      new C().fillText(t, 7)
+      expect(said.pop()).toBe(`${a.kept}@7`)
+      expect([b.kept, c.kept, e.kept]).toEqual([a.kept, a.kept, a.kept])
+      return a.kept
+    }
+    return all
+  }
+  const [L, R, END] = ['\u202a', '\u202b', '\u202c']
+  it('the qibla’s number and the rest are given the embedding of the same direction, closed as they were', () => {
+    // the outermost stands between two marks of the page's own direction: an embedding is not neutral to its neighbours
+    const text = (t: string) => {
+      const [a, b] = [page(false)(t), page(false, 'rtl')(t)]
+      expect(b).toBe(a.replace(/\u200e/g, '\u200f'))
+      const bare = a.replace(new RegExp(`\u200e([${L}${R}])`, 'g'), '$1').replace(new RegExp(`${END}\u200e`, 'g'), END)
+      expect(bare).not.toMatch(/[\u200e\u200f\u2066-\u2069]/)
+      return bare
+    }
+    expect(page(false, 'rtl')('القبلة \u2067٢٤٤°\u2069')).toBe(`القبلة \u200f${R}٢٤٤°${END}\u200f`)
+    expect(page(false)('\u2068آل عمران\u2069 1–200')).toBe(`\u200e${R}آل عمران${END}\u200e 1–200`)
+    expect(page(false)('\u2067a \u2066b\u2069 c\u2069')).toBe(`\u200e${R}a ${L}b${END} c${END}\u200e`)
+    expect(text('القبلة \u2067٢٤٤°\u2069')).toBe(`القبلة ${R}٢٤٤°${END}`)
+    expect(text('Qibla \u2066244°\u2069')).toBe(`Qibla ${L}244°${END}`)
+    // a name takes the direction of its first letter, whatever stands before it
+    expect(text('Surah \u2068الفاتحة\u2069 1')).toBe(`Surah ${R}الفاتحة${END} 1`)
+    expect(text('سورة \u2068«12 Al-Fatiha»\u2069')).toBe(`سورة ${L}«12 Al-Fatiha»${END}`)
+    expect(text('\u2068٢٤٤\u2069')).toBe(`${L}٢٤٤${END}`)
+    expect(text('\u2067a \u2066b\u2069 c\u2069')).toBe(`${R}a ${L}b${END} c${END}`)
+    // one left open is closed, one closed before it was opened is dropped
+    expect(text('\u2069a\u2067b')).toBe(`a${R}b${END}`)
+    expect(text('قل هو الله أحد')).toBe('قل هو الله أحد')
+  })
+  it('a web view that knows them is left as it is', () => {
+    expect(page(true)('القبلة \u2067٢٤٤°\u2069')).toBe('القبلة \u2067٢٤٤°\u2069')
+  })
+})
 describe('webview74-polyfills.js: the canvas of the cards', () => {
   type Call = [string, ...unknown[]]
   class El {

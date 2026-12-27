@@ -99,7 +99,7 @@ const SWITCHES = {
 }
 
 test.describe('0072-add30 §5: the optional reminders in the settings', () => {
-  test('off by default, under the adhkar reminders, and no permission asked by opening the page', async ({ page }) => {
+  test('off where turned off on the first opening’s page (past-welcome.ts), under the adhkar reminders, and no permission asked by opening the page', async ({ page }) => {
     await asIosApp(page)
     const sec = await openSettings(page, 'ar')
     const labels = await sec.locator('.row-label').allTextContents()

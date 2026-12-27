@@ -332,7 +332,14 @@ describe('ح. the type, the middles, the room', () => {
     root.dataset.style = 'ornate'
     expect(read(m(10, 1))).toEqual(once)
     root.dataset.style = 'ink'
-    expect(asked).toHaveLength(1)
+    // the home and the welcome are measured alike in both styles
+    const other = root.hasAttribute
+    root.hasAttribute = ((name: string) => name === 'data-ink-home') as typeof other
+    expect(read(m(10, 1))).toEqual(once)
+    root.hasAttribute = other
+    expect(read(m(10, 1))).not.toEqual(once)
+    expect(asked).toHaveLength(2)
+    expect(fs.readFileSync(path.join(ROOT, 'web/src/v2/ink-centre.ts'), 'utf8')).toContain("if (!el.closest('.mh-page')) finer(")
   })
   it('a name and what is under it stand apart; the disc’s lines open where a mosque’s name is; the stars’ line is an edge by day', () => {
     for (const [f, sel] of [

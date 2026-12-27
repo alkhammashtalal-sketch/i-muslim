@@ -515,7 +515,7 @@ function Viewer(props: Props & { at: number }) {
             const on = o === 0
             const k = props.kept(i)
             return (
-              <div key={i} className="cv-slide" data-card={i} data-o={o} aria-hidden={on ? undefined : true} style={{ width: fit.w, height: fit.h, transform: `translate3d(${slideX(o, room.w, side)}px, 0, 0)` }}>
+              <div key={i} className="cv-slide" data-card={i} data-o={o} aria-hidden={on ? undefined : true} style={{ width: fit.w, height: fit.h, transform: `translate(-50%, -50%) translate3d(${slideX(o, room.w, side)}px, 0, 0)` }}>
                 <div ref={on ? lift : undefined} className="cv-lift">
                   <div ref={on ? zoomEl : undefined} className="cv-zoom">
                     {src ? (

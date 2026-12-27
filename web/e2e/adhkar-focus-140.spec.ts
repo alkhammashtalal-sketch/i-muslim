@@ -124,12 +124,16 @@ test.describe('the reading mode (VITE_ADHKAR_FOCUS=1)', () => {
         await expect(cards.first()).toBeVisible()
         const ids = await cards.evaluateAll((els) => els.map((e) => (e as HTMLElement).dataset.hadith!))
         const list = new Map<string, string[]>()
+        // «شارك كبطاقة» is a button and not the dhikr's text: it stands at the card's foot in the list and under the source in the
+        // reading mode (24 December), so it is counted by itself, the same in both, and left out of the words compared
+        const shares = new Map<string, number>()
         for (const id of ids) {
           const c = page.locator(`main .tool-card[data-hadith="${id}"]`)
           await c.getByTestId(`more-${id}`).click()
           await expect(c.getByTestId(`fold-${id}`)).toBeVisible()
           await ayatIn(c)
-          list.set(id, await settled(() => texts(c, '.tool-count, button.dhikr-more')))
+          list.set(id, await settled(() => texts(c, `.tool-count, button.dhikr-more, [data-testid="dhikr-cards-${id}"]`)))
+          shares.set(id, await c.getByTestId(`dhikr-cards-${id}`).count())
         }
         // the reading mode, from its first dhikr to its last
         await page.evaluate(() => localStorage.removeItem('muslim.adhkar.focus.v1'))
@@ -140,7 +144,8 @@ test.describe('the reading mode (VITE_ADHKAR_FOCUS=1)', () => {
           const id = (await idOf(page))!
           seen.push(id)
           await ayatIn(card(page))
-          const head = await settled(() => texts(card(page), '.fx-more'))
+          const head = await settled(() => texts(card(page), '.fx-more, [data-testid="focus-cards"]'))
+          expect(await card(page).getByTestId('focus-cards').count(), `${lang} ${part} ${id}: «شارك كبطاقة» as in the list`).toBe(shares.get(id))
           await page.getByTestId('focus-more').click()
           const sheet = page.getByTestId('focus-sheet')
           await expect(sheet).toBeVisible()
@@ -155,6 +160,7 @@ test.describe('the reading mode (VITE_ADHKAR_FOCUS=1)', () => {
             await expect(card(page)).not.toHaveAttribute('data-hadith', id)
           }
         }
+        expect([...shares.values()].filter(Boolean).length, `${lang} ${part}: dhikrs that can be shared`).toBeGreaterThan(0)
         // the list's dhikrs in the list's order, none added or dropped
         expect(seen, `${lang} ${part}`).toEqual(ids)
         expect(await noSideScroll(page)).toBe(true)

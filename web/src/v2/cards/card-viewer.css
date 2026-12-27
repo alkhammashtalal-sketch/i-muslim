@@ -92,12 +92,12 @@
   inset: 0;
   will-change: transform;
 }
+/* set by its middle in the transform it is given (CardViewer.tsx): `translate` alone is Chrome 104's */
 .cv-slide {
   position: absolute;
   top: 50%;
   left: 50%;
   margin: 0;
-  translate: -50% -50%;
 }
 .cv-lift {
   position: relative;

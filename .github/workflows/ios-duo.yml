@@ -109,6 +109,8 @@ jobs:
             var btn = function (re) { return Array.prototype.find.call(document.querySelectorAll('button'), function (b) { return re.test((b.getAttribute('aria-label') || '') + ' ' + b.textContent.trim()) }) }
             var go = function (path) { history.pushState(null, '', path); window.dispatchEvent(new PopStateEvent('popstate')) }
             setTimeout(function () { var b = btn(/^\s*(Start|ابدأ)\s*$/); if (b) { b.click(); console.log('DUO-STEP start') } }, 6000)
+            // and, at the first opening of 1.4.0, what is newly on (v2/journey): «Later»
+            setTimeout(function () { var b = document.querySelector('[data-testid="journey-later"]'); if (b) b.click() }, 9000)
             var wide = innerWidth > innerHeight, loop = null
             var STEPS = [
               ['home', function () { go('/') }],

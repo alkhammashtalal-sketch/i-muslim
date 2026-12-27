@@ -211,6 +211,7 @@
 .tb-n {
   font-family: var(--font-text);
   font-weight: 700;
+  font-size: calc(var(--tb-med) * 0.193);
   font-size: min(3.625rem, calc(var(--tb-med) * 0.193));
   line-height: 1.15;
   color: var(--tb-lapis);
@@ -218,11 +219,13 @@
 }
 /* item 4: the lone Arabic zero is a speck in the font; drawn at nearly three times the size it reads as «٠» */
 .tb-n.is-zero {
+  font-size: calc(var(--tb-med) * 0.5);
   font-size: min(9.5rem, calc(var(--tb-med) * 0.5));
   line-height: 0.6;
 }
 .tb-of {
   margin-top: 4px;
+  font-size: calc(var(--tb-med) * 0.05);
   font-size: min(0.875rem, calc(var(--tb-med) * 0.05));
   font-weight: 600;
   line-height: 1.4;

@@ -123,7 +123,7 @@ jobs:
           PART=$(node scripts/gate-specs.mjs shard $RELEASE_FLAGS ${{ matrix.shard }} ${{ strategy.job-total }})
           npm run build
           (npx vite preview --port 8804 --strictPort &) ; sleep 4
-          # the premium specs compare with the store's screens (OLD_URL) and tell their half of polish-g1 and adhkar-focus
+          # the premium specs compare with the store's screens (OLD_URL) and tell their half of adhkar-focus
           if [ "$RELEASE_FLAGS" = premium ]; then
             RELEASE_FLAGS=store npx vite build --outDir dist-store > /dev/null
             (npx vite preview --outDir dist-store --port 8805 --strictPort &) ; sleep 4

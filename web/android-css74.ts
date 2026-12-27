@@ -10,6 +10,16 @@
 //    selectors, and :not(:is(a,b)) as :not(a):not(b) (lightningcss writes the inline-start/end sides that way).
 //  - min(), max() and clamp() (Chrome 79), the dvh/svh/lvh units (108) and inset (87) make it drop a declaration: each
 //    such declaration gets a plain one before it (a modern web view keeps the last one it reads, the original).
+//    A plain one before it is not enough where the value holds a var() or an env() besides, or is a custom property's: such
+//    a value is taken unread, the last one kept, and it is no value at all when it is used (css-variables-1: «invalid at
+//    computed-value time»). On Android 10 the home's top was 0 high and the reciter's bar under the screen's foot
+//    (27 December 2026). Such a rule is followed by a copy for the web views without the function or the unit alone: the
+//    rule's own plain value where it wrote one, else the one made here; a custom property's is the size it comes to on a
+//    small phone (px360).
+//  - overflow: clip (Chrome 90), alone or with the other side's value, was hidden before it in the sources and is lost when the
+//    two are written as one: `hidden` before it. overflow-x: clip by itself stays as it is (hidden would make a scroller of it).
+//  - margin-inline, padding-inline and border-block in one (Chrome 87), where lightningcss leaves them for the var() they
+//    hold: their two sides before them.
 //  - gap in a flex box (Chrome 84) does nothing there, and aspect-ratio (Chrome 88) is unknown: the rule gets a custom
 //    property Chrome 74 keeps, --gap74 or --ar74 (the ratio and the side to set), and
 //    web/src/native/android/webview74-polyfills.js spaces or sizes the elements it matches.
@@ -185,7 +195,7 @@ export function rewriteSelector(sel: string): string[] {
 
 type Decl = { prop: string; value: string; important: boolean }
 
-function parseDecls(body: string): Decl[] {
+export function parseDecls(body: string): Decl[] {
   const out: Decl[] = []
   for (const raw of splitTop(body, ';')) {
     const colon = raw.indexOf(':')
@@ -256,6 +266,89 @@ export function plainValue(value: string): string {
   return v.replace(/(\d)[dsl]v(h|w)\b/g, '$1v$2')
 }
 
+/** A phone of 360 × 640: what a length comes to there is written out for a custom property, where no fallback can stand
+ *  before the value itself. A viewport unit chosen instead would grow with the screen past what the min() held it to. */
+const UNIT: Record<string, number> = { '': 1, px: 1, rem: 16, vw: 3.6, vh: 6.4, vmin: 3.6, vmax: 6.4 }
+
+/** One length (a number with its unit, calc(), min(), max(), clamp()) in px on that phone; the bars' env() is 0 there (the page
+ *  is kept between them). Nothing for what cannot be told: a var(), a percentage, a keyword, two lengths. */
+export function px360(value: string): number | undefined {
+  const v = value.trim()
+  const fn = /^(calc|min|max|clamp|env)?\(/.exec(v)
+  if (fn && closing(v, fn[0].length - 1) === v.length - 1) {
+    if (fn[1] === 'env') return 0
+    const args = splitTop(v.slice(fn[0].length, -1), ',').map(px360)
+    if (!args.length || args.some((a) => a === undefined)) return undefined
+    const n = args as number[]
+    if (fn[1] === 'min') return Math.min(...n)
+    if (fn[1] === 'max') return Math.max(...n)
+    if (fn[1] === 'clamp') return n.length === 3 ? Math.max(n[0], Math.min(n[1], n[2])) : undefined
+    return n.length === 1 ? n[0] : undefined
+  }
+  const words = splitWords(v)
+  if (words.length > 1) {
+    if (words.length % 2 === 0) return undefined
+    // * and / first, then + and -, from the left
+    const n = words.filter((_, i) => i % 2 === 0).map(px360)
+    const op = words.filter((_, i) => i % 2 === 1)
+    if (n.some((x) => x === undefined) || op.some((o) => !/^[-+*/]$/.test(o))) return undefined
+    const sum = [n[0]!]
+    op.forEach((o, i) => {
+      const x = n[i + 1]!
+      if (o === '*') sum.push(sum.pop()! * x)
+      else if (o === '/') sum.push(sum.pop()! / x)
+      else sum.push(o === '-' ? -x : x)
+    })
+    return sum.reduce((a, b) => a + b, 0)
+  }
+  const one = /^([-+]?(?:\d+\.?\d*|\.\d+))([a-z]*)$/.exec(v.replace(/^(.*\d)[dsl]v([hw])$/, '$1v$2'))
+  return one && one[2] in UNIT ? Number(one[1]) * UNIT[one[2]] : undefined
+}
+
+/** The gate that is true only in a web view without one of the functions or units the value holds; none where it holds none. */
+export function gateFor(value: string): string | undefined {
+  const needs = [
+    /(?:^|[^\w-])(?:min|max|clamp)\(/.test(value) && '(top:max(1px,2px))',
+    /\d[dsl]v(?:h|w|i|b|min|max)\b/.test(value) && '(top:1dvh)',
+    /\dcq(?:i|w|h|b|min|max)\b/.test(value) && '(top:1cqi)',
+    /(?:^|[^\w-])color-mix\(/.test(value) && '(color:color-mix(in srgb,red,blue))',
+  ].filter((x): x is string => !!x)
+  return needs.length ? `@supports not (${needs.length > 1 ? needs.join(' and ') : needs[0].slice(1, -1)})` : undefined
+}
+/** Read by a web view 74 whatever it is given: env() it knows. */
+const reads = (v: string) => !UNREADABLE.test(v.replace(/env\(/g, '('))
+
+/** What such a web view is given for a custom property that holds one. */
+export function customPlain(value: string): { gate: string; value: string } | undefined {
+  const gate = gateFor(value)
+  if (!gate) return undefined
+  // a bare number is worked out only where a length holds it
+  const px = /\d(?:px|rem|vmin|vmax|[dsl]?v[hw])/.test(value) ? px360(value) : undefined
+  const plain = px === undefined ? plainValue(value) : `${+px.toFixed(2)}px`
+  return plain !== value && reads(plain) ? { gate, value: plain } : undefined
+}
+
+/** The properties a web view 74 does not know at all: whatever they hold is dropped, and what stands before them holds. */
+const UNKNOWN = /^(?:inset(?:-(?:inline|block)(?:-start|-end)?)?|(?:margin|padding|border)-(?:inline|block)|aspect-ratio|translate|scale|rotate)$/
+
+/** The same for any other declaration that holds one beside a var() or an env() (see the head of this file): the rule's own
+ *  plain value where it stands before it, else the one made here. `none` where nothing plain can stand for it. */
+export function takenUnread(d: Decl, decls: Decl[]): { gate: string; decls: Decl[] } | 'none' | undefined {
+  if (d.prop.startsWith('--') || UNKNOWN.test(d.prop) || !/(?:^|[^\w-])(?:var|env)\(/.test(d.value)) return undefined
+  const gate = gateFor(d.value)
+  // one after it that is read, or that has its own copy, is the one that holds
+  if (!gate || decls.slice(decls.indexOf(d) + 1).some((o) => o.prop === d.prop && o.important === d.important)) return undefined
+  const own = decls.slice(0, decls.indexOf(d)).filter((o) => o.prop === d.prop && o.important === d.important && reads(o.value))
+  // a colour of two mixed is the page's own, by night too; the rule's own is the day's alone (plainDecls says the same)
+  const made = plainValue(d.value)
+  const plain = own.length && !(/color-mix\(/.test(d.value) && reads(made)) ? own[own.length - 1].value : made
+  if (!reads(plain)) return 'none'
+  const out = [{ ...d, value: plain }]
+  // as wide as its box at the most, where that was one of the two (plainDecls does the same)
+  if (d.prop === 'width' && !own.length && /^min\(.*\b100%/.test(d.value) && !/%/.test(plain) && !decls.some((o) => o.prop === 'max-width')) out.push({ prop: 'max-width', value: '100%', important: d.important })
+  return { gate, decls: out }
+}
+
 /** `s` split at its whitespace outside quotes and brackets, empty parts dropped: the words of a value, with a
  *  calc(12px + env(…)) kept whole however deep its brackets go. */
 export function splitWords(s: string): string[] {
@@ -316,6 +409,12 @@ export function plainDecls(decls: Decl[]): Decl[] {
         const side = has('height') && !has('width') ? 'width' : 'height'
         if (Number.isFinite(ratio) && ratio > 0) out.push({ prop: '--ar74', value: `${+ratio.toFixed(6)} ${side}`, important: false })
       }
+    } else if (d.prop === 'overflow' && /\bclip\b/.test(d.value)) {
+      out.push({ ...d, value: /^clip (auto|scroll|hidden)$/.test(d.value) ? d.value.replace('clip', 'hidden') : 'hidden' })
+    } else if (/^(margin|padding)-inline$|^border-block$/.test(d.prop)) {
+      const words = splitWords(plainValue(d.value))
+      if (d.prop === 'border-block') out.push({ ...d, prop: 'border-top', value: plainValue(d.value) }, { ...d, prop: 'border-bottom', value: plainValue(d.value) })
+      else if (words.length === 1 || words.length === 2) out.push({ ...d, prop: `${d.prop}-start`, value: words[0] }, { ...d, prop: `${d.prop}-end`, value: words[1] ?? words[0] })
     } else if (d.prop === 'overflow-wrap' && d.value === 'anywhere') {
       if (!decls.some((o) => o.prop === 'word-break' || (o !== d && o.prop === 'overflow-wrap'))) out.push({ ...d, value: 'break-word' })
     } else if (UNREADABLE.test(d.value) && !own(d)) {
@@ -350,13 +449,20 @@ function rewrite(nodes: Node[]): Node[] {
     const body = plain.map(printDecl).join(';')
     const changed = plain.length !== decls.length || plain.some((d, i) => d !== decls[i])
     const selectors = splitTop(n.prelude, ',').map((s) => s.trim())
-    if (selectors.every(reads74)) {
-      out.push(changed ? { kind: 'rule', prelude: n.prelude, body } : n)
-      continue
+    const all = selectors.every(reads74)
+    const for74 = all ? selectors : selectors.flatMap(rewriteSelector).filter(reads74)
+    if (all) out.push(changed ? { kind: 'rule', prelude: n.prelude, body } : n)
+    else {
+      out.push(n)
+      if (for74.length) out.push({ kind: 'group', prelude: GATE, children: [{ kind: 'rule', prelude: for74.join(','), body }] })
     }
-    out.push(n)
-    const for74 = selectors.flatMap(rewriteSelector).filter(reads74)
-    if (for74.length) out.push({ kind: 'group', prelude: GATE, children: [{ kind: 'rule', prelude: for74.join(','), body }] })
+    for (const d of decls) {
+      if (!for74.length) break
+      const c = d.prop.startsWith('--') ? customPlain(d.value) : undefined
+      const u = takenUnread(d, decls)
+      const copy = c ? { gate: c.gate, decls: [{ ...d, value: c.value }] } : u !== 'none' ? u : undefined
+      if (copy) out.push({ kind: 'group', prelude: copy.gate, children: [{ kind: 'rule', prelude: for74.join(','), body: copy.decls.map(printDecl).join(';') }] })
+    }
   }
   return out
 }

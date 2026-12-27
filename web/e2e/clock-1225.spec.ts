@@ -3,6 +3,7 @@ import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { HOME_LOOKS } from '../src/v2/home/sky/look'
 import { openSettings } from './helpers/look'
+import { keepWhatWas } from './past-welcome'
 
 // The phone's clock, signal and battery over every page of the iPhone app, at every light of the day, at rest and with the page
 // moved: they are drawn in the ink that reads better on what is under them (25 December 2026: on the home's default look,
@@ -68,7 +69,7 @@ async function asIosApp(page: Page, look: string, style: Style) {
   )
 }
 
-async function open(page: Page, route: string, time: keyof typeof TIMES, look: string, style: Style = STYLES[0]) {
+async function open(page: Page, route: string, time: keyof typeof TIMES, look: string, style: Style = STYLES[0], told = false) {
   const cdp = await page.context().newCDPSession(page)
   await cdp.send('Emulation.setSafeAreaInsetsOverride' as never, { insets: { top: TOP, bottom: 34, left: 0, right: 0 } } as never)
   await page.clock.install({ time: new Date(TIMES[time]) })
@@ -85,6 +86,15 @@ async function open(page: Page, route: string, time: keyof typeof TIMES, look: s
     await start.click()
     await page.clock.runFor(3000)
     await expect(page.locator('[data-testid=welcome]')).toHaveCount(0)
+    // and what the first opening tells is newly on, once in this browser's storage: passed as well, or stayed on (`told`)
+    if (!(await page.evaluate(() => localStorage.getItem('muslim.journey.v1')))) {
+      await page.getByTestId('journey-later').waitFor()
+      if (!told) {
+        await keepWhatWas(page)
+        await page.clock.runFor(3000)
+        await expect(page.getByTestId('journey')).toHaveCount(0)
+      }
+    }
   }
   await page.evaluate(() => document.fonts.ready)
   await page.waitForTimeout(700)
@@ -162,6 +172,21 @@ for (const look of HOME_LOOKS)
       await moved(page, 0)
       await page.waitForTimeout(400)
       await state(page, `home ${look} ${time} back at the top`, bad)
+      await page.close()
+    }
+    expect(bad).toEqual([])
+  })
+
+for (const style of STYLES)
+  test(`the clock over what the first opening tells is newly on${PREMIUM ? `, ${style}` : ''}`, async ({ page: first }) => {
+    test.setTimeout(300_000)
+    const bad: string[] = []
+    for (const time of Object.keys(TIMES) as (keyof typeof TIMES)[]) {
+      const page = await first.context().newPage()
+      await page.setViewportSize({ width: 440, height: 956 })
+      await open(page, '/', time, 'mihrab', style, true)
+      await expect(page.getByTestId('journey')).toBeVisible()
+      await state(page, `journey ${style} ${time}`, bad)
       await page.close()
     }
     expect(bad).toEqual([])
