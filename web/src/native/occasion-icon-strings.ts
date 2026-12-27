@@ -18,7 +18,7 @@ export type OccIconText = {
   no: string
 }
 
-const BASE: Record<BaseLang, OccIconText> = {
+const OCC_ICON_TEXT_BASE: Record<BaseLang, OccIconText> = {
   ar: {
     row: 'أيقونة المناسبات',
     hint: 'في رمضان والعيدين تتبدّل أيقونة التطبيق عند أول فتح له، ثم ترجع أيقونتك كما كانت. ويُظهر جهازك تنبيهًا عند كل تبديل.',
@@ -131,4 +131,4 @@ const BASE: Record<BaseLang, OccIconText> = {
   },
 }
 
-export const OCC_ICON_TEXT: Record<Lang, OccIconText> = withPacks<OccIconText>('web/src/native/occasion-icon-strings.ts#OCC_ICON_TEXT', BASE)
+export const OCC_ICON_TEXT: Record<Lang, OccIconText> = withPacks<OccIconText>('web/src/native/occasion-icon-strings.ts#OCC_ICON_TEXT', OCC_ICON_TEXT_BASE)
