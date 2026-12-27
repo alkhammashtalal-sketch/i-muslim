@@ -120,12 +120,14 @@ async function press(what, thing, ms = 45_000) {
 const SETTINGS = (extra) => ({ lang: 'ar', content: 'ar', fontSize: 'md', simple: false, ...extra })
 const PLACE = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }
 /** The app closed, its kept choices as a user who has been through the welcome would have (Preferences' own file). */
-function seed(settings = {}, { told = true, more = {} } = {}) {
+function seed(settings = {}, { told = true, place = PLACE, more = {} } = {}) {
   sh(`am force-stop ${ID}`)
   // past the welcome, and past what the first opening tells is newly on, which covers the home (v2/journey; 1.4.0)
   const keys = { 'muslim.welcome.v1': '1', 'muslim.journey.v1': JSON.stringify({ v: 1, asked: {}, dismissed: {}, done: { at: '2026-12-01T00:00:00.000Z', how: 'later', kind: 'upgrade' } }), 'muslim.place.v1': JSON.stringify(PLACE), 'imuslim.settings.v1': JSON.stringify(SETTINGS(settings)), 'storage.moved.v1': '{"at":"2026-12-24","n":0}', ...more }
   // `told` false: a phone of 1.3.5 on the day it is updated, which has never seen that page
   if (!told) delete keys['muslim.journey.v1']
+  if (place) keys['muslim.place.v1'] = JSON.stringify(place)
+  else delete keys['muslim.place.v1']
   const x = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;')
   const f = path.join(OUT, 'CapacitorStorage.xml')
   fs.writeFileSync(f, `<?xml version='1.0' encoding='utf-8' standalone='yes' ?>\n<map>\n${Object.entries(keys).map(([k, v]) => `<string name="${x(k)}">${x(v)}</string>`).join('\n')}\n</map>\n`)
@@ -910,6 +912,102 @@ function apart(phone, own) {
   }
   return Math.round(best * 10) / 10
 }
+/** «استعمل موقعي» with the approximate location alone (the coordinator's order of 27 December 2026 14:40): allowed, refused, and on a phone
+ *  updated from an app that held the precise one, allowed (OLD_APK: this same app with the permission in its manifest). Then the qibla's
+ *  line near the Kaaba in both looks. */
+async function place() {
+  const is = (ok, name, more = '') => (ok || bad++, say(`${ok ? 'PASS' : 'FAIL'} ${name}${more && `: ${more}`}`))
+  const RUN = ['ACCESS_FINE_LOCATION', 'ACCESS_COARSE_LOCATION', 'POST_NOTIFICATIONS']
+  const held = () => {
+    const all = sh(`dumpsys package ${ID}`), says = (p) => ((new RegExp(`permission\\.${p}: granted=(true|false)`).exec(all) || [])[1] ?? 'not held')
+    return { precise: says('ACCESS_FINE_LOCATION'), approximate: says('ACCESS_COARSE_LOCATION') }
+  }
+  const kept = async () => JSON.parse((await js(`localStorage.getItem('muslim.place.v1')`)) ?? 'null')
+  const km = (p) => Math.round(111.2 * Math.hypot(p.lat - PLACE.lat, (p.lng - PLACE.lng) * Math.cos((PLACE.lat * Math.PI) / 180)) * 10) / 10
+  const fix = () => quiet(() => adb('emu', 'geo', 'fix', String(PLACE.lng), String(PLACE.lat)))
+  // the times page with no place, its sheet, the button; then what the phone asks, and what the app says and keeps
+  const mine = async (name, answer) => {
+    fix()
+    await start('imuslim://today/times')
+    await until('the times', `document.querySelector('.shell') && document.body.innerText.length > 80`)
+    await sleep(3000)
+    if (!(await js(`!!document.querySelector('.dt-place')`))) await press('the place', `document.querySelector('.ti-place') || [...document.querySelectorAll('button')].find((e) => e.offsetWidth && /مكانك/.test(e.innerText))`)
+    await until('its sheet', `document.querySelector('.dt-place .dt-btn-primary')`)
+    await sleep(1500)
+    await press('«استعمل موقعي»', `document.querySelector('.dt-place .dt-btn-primary')`)
+    const asked = []
+    for (const end = Date.now() + 90_000; Date.now() < end; await sleep(2000)) {
+      fix()
+      const a = answer()
+      if (a) (asked.push(a), quiet(() => shot(`place-${name}-asked-${asked.length}`)))
+      else if ((await kept().catch(() => null)) || (await js(`(document.querySelector('.dt-place .dt-btn-primary:not([disabled])') && document.querySelector('.dt-place [role=status]')?.innerText) || ''`).catch(() => ''))) break
+    }
+    await sleep(2500)
+    shot(`place-${name}`)
+    return { asked, place: await kept(), says: (await js(`document.querySelector('.dt-place [role=status]')?.innerText ?? ''`)), held: held() }
+  }
+  const refuse = () => {
+    const top = quiet(() => sh('dumpsys activity activities')).match(/(?:topResumedActivity|mResumedActivity)[^\n]*? ([\w.]+)\/([\w.$]+)/)
+    if (!top || top[1] === ID) return ''
+    quiet(() => sh('uiautomator dump /sdcard/u.xml'))
+    const xml = quiet(() => sh('cat /sdcard/u.xml')), words = [...xml.matchAll(/ text="([^"]+)"/g)].map((m) => m[1]).join(' | ')
+    quiet(() => shot('place-the-phone-asks'))
+    const b = [...xml.matchAll(/<node [^>]*>/g)].map((x) => x[0]).find((x) => /permission_deny(_and_dont_ask_again)?_button"/.test(x))?.match(/bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"/)
+    sh(b ? `input tap ${(+b[1] + +b[3]) >> 1} ${(+b[2] + +b[4]) >> 1}` : 'input keyevent 4')
+    return `refused: ${words}`
+  }
+  const none = () => {
+    sh(`pm clear ${ID}`)
+    for (const k of RUN) quiet(() => sh(`pm revoke ${ID} android.permission.${k}`))
+    seed({}, { place: null })
+  }
+  await scene('a new phone, the place allowed', async () => {
+    none()
+    const r = await mine('allowed', allow)
+    is(r.held.precise === 'not held' && r.held.approximate === 'true', 'the approximate one alone is held', JSON.stringify(r.held))
+    is(r.asked.length === 1, 'the phone asks once', r.asked.join('; '))
+    is(r.place?.source === 'gps' && km(r.place) < 12, 'the place is read with it', r.place ? `${km(r.place)} km from where the phone is` : `none; the app says «${r.says}»`)
+  })
+  await scene('refused', async () => {
+    none()
+    const r = await mine('refused', refuse)
+    say(`   ${r.asked.join('; ')}`)
+    is(!r.place && r.asked.length >= 1 && r.says.length > 10, 'no place, and the app says what to do', r.says)
+  })
+  if (process.env.OLD_APK && fs.existsSync(process.env.OLD_APK))
+    await scene('updated from an app that held the precise one, allowed', async () => {
+      adb('uninstall', ID)
+      adb('install', '-r', process.env.OLD_APK)
+      for (const k of RUN) quiet(() => sh(`pm grant ${ID} android.permission.${k}`))
+      seed({}, { place: { ...PLACE, lat: PLACE.lat + 0.5, source: 'gps' } })
+      const before = held()
+      is(before.precise === 'true', 'before: the precise one held', JSON.stringify(before))
+      adb('install', '-r', process.env.APK)
+      const after = held()
+      is(after.precise === 'not held' && after.approximate === 'true', 'after the update: the approximate one alone, still allowed', JSON.stringify(after))
+      await start('imuslim://today/times')
+      for (const end = Date.now() + 60_000; Date.now() < end && !(km(await kept()) < 12); await sleep(3000)) fix()
+      is(km(await kept()) < 12, 'its place is read again by itself at the opening', `${km(await kept())} km from where the phone is`)
+      is(!allow(), 'and nothing is asked')
+      shot('place-updated')
+    })
+  else (bad++, say('FAIL no older app to update from'))
+  const MINA = { lat: 21.4133, lng: 39.8933, timeZone: 'Asia/Riyadh', name: 'منى', source: 'city' }
+  for (const [look, at, lang] of [['ink', 'day', 'ar'], ['ink', 'night', 'en'], ['ornate', 'day', 'ar'], ['ornate', 'day', 'en']])
+    await scene(`the qibla near the Kaaba, ${look} ${at} ${lang}`, async () => {
+      const page = async (p, name) => {
+        seed({ lang, content: lang }, { place: p, more: { 'muslim.style.v1': JSON.stringify({ style: look, appearance: at }) } })
+        await start('imuslim://today/qibla')
+        await until('the qibla', `document.querySelector('.shell') && document.body.innerText.length > 80`)
+        await sleep(5000)
+        if (name) shot(name)
+        return JSON.parse(await js(`JSON.stringify((() => { const e = document.querySelector('[data-testid=qibla-near]'); if (!e) return null; const q = e.getBoundingClientRect(), k = [...e.parentElement.children], i = k.indexOf(e), g = (x) => x && x.getBoundingClientRect().height ? Math.round(x.getBoundingClientRect().top - q.bottom) : null; return { words: e.innerText, out: q.left < 0 || q.right > innerWidth, over: i ? Math.round(q.top - k[i - 1].getBoundingClientRect().bottom) : null, under: g(k[i + 1]) } })())`))
+      }
+      const near = await page(MINA, `qibla-near-${look}-${at}-${lang}`)
+      is(near && !near.out, 'in Mina the line is there', JSON.stringify(near))
+      if (look === 'ink' && lang === 'ar') is(!(await page(PLACE)), 'in Riyadh it is not')
+    })
+}
 /** «يعمل والتطبيق مغلق»: the row of «فحص الأذان» and the card of the times page (android/background.ts, the coordinator's order of 27
  *  December 2026 14:10). The phone's own word first (an emulator is Google's: it works closed, and there is no card); then a device of
  *  Honor, whose name alone is told to the page (the rest is the phone's); then the app truly restricted by Android's own switch. */
@@ -920,7 +1018,16 @@ async function closed() {
   const maker = (name) => js(`(() => { const c = window.Capacitor, was = c.__was || (c.__was = c.nativePromise.bind(c)); c.nativePromise = (p, m, o) => was(p, m, o).then((r) => (p === 'AdhanService' && m === 'background' ? { ...r, maker: ${JSON.stringify(name)} } : r)); return 1 })()`)
   const settled = () => sh('dumpsys activity activities | grep -E "topResumedActivity|mResumedActivity" | head -1').trim()
   const restrict = (on) => sh(`cmd appops set ${ID} RUN_ANY_IN_BACKGROUND ${on ? 'ignore' : 'allow'}`)
+  // a prayer's alert on, without which nothing is asked of the phone; and its exact minute allowed, whose card comes before this one
+  const BELLS = { 'muslim.push.v1': JSON.stringify({ bells: ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'], ward: false }) }
+  quiet(() => sh(`appops set ${ID} SCHEDULE_EXACT_ALARM allow`))
+  // the settings are a page over the page: closed as a person closes them, by the phone's own back
+  const shut = async () => {
+    for (let k = 0; k < 4 && (await js(`!!document.querySelector('dialog[open]')`)); k++) (sh('input keyevent 4'), await sleep(2000))
+    if (await js(`!!document.querySelector('dialog[open]')`)) throw new Error('the settings stay open over the page')
+  }
   const row = async (name) => {
+    await shut()
     await go('/')
     await sleep(1500)
     await press('the settings', `document.querySelector('[data-testid=mihrab-settings]')`)
@@ -945,6 +1052,7 @@ async function closed() {
     await sleep(2500)
   }
   const times = async (name) => {
+    await shut()
     await go('/quran')
     await sleep(800)
     await go('/today/times')
@@ -952,12 +1060,14 @@ async function closed() {
     await sleep(6000)
     if (await js(`!!${CARD}`)) (await js(`${CARD}.scrollIntoView({ block: 'center' })`), await sleep(1200))
     shot(`closed-${name}-times`)
-    return js(`${CARD} ? ${CARD}.dataset.perm : ''`)
+    const card = await js(`${CARD} ? ${CARD}.dataset.perm : ''`)
+    say(`   the times page shows ${card ? `the card «${card}»` : 'no card'}`)
+    return card
   }
   for (const [lang, word] of [['ar', 'أونر'], ['en', 'Honor']]) {
     await scene(`the phone's own word, then a device of ${word}, in ${lang}`, async () => {
       restrict(false)
-      seed({ lang, content: lang })
+      seed({ lang, content: lang }, { more: BELLS })
       await start('imuslim://quran')
       say(`   the phone says: ${await js(`window.Capacitor.nativePromise('AdhanService', 'background', {}).then((r) => JSON.stringify(r))`)}`)
       const own = await row(`${lang}-own`)
@@ -974,7 +1084,7 @@ async function closed() {
   }
   await scene('restricted by Android itself', async () => {
     restrict(true)
-    seed({ lang: 'ar', content: 'ar' })
+    seed({ lang: 'ar', content: 'ar' }, { more: BELLS })
     await start('imuslim://quran')
     say(`   the phone says: ${await js(`window.Capacitor.nativePromise('AdhanService', 'background', {}).then((r) => JSON.stringify(r))`)}`)
     const r = await row('restricted')
@@ -1127,6 +1237,11 @@ if (what === 'typing') {
 }
 if (what === 'files') {
   await files()
+  say(bad ? `${bad} not as wanted` : 'all as wanted')
+  process.exit(bad ? 1 : 0)
+}
+if (what === 'place') {
+  await place()
   say(bad ? `${bad} not as wanted` : 'all as wanted')
   process.exit(bad ? 1 : 0)
 }

@@ -17,7 +17,7 @@ on:
       check:
         description: 'which check'
         type: choice
-        options: [back, journey, bars, typing, field, cure, files, closed, numbers, tile, exact, audio, listen, restart, tap, walk]
+        options: [back, journey, bars, typing, field, cure, files, place, closed, numbers, tile, exact, audio, listen, restart, tap, walk]
         default: back
       ref:
         description: 'the branch or commit under test'
@@ -46,6 +46,7 @@ jobs:
       APP: ${{ github.workspace }}/app
       OUT: ${{ github.workspace }}/out
       RELEASE_FLAGS: ${{ inputs.flags || 'premium' }}
+      CHECK: ${{ inputs.check || 'back' }}
     steps:
       - name: The code under test
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
@@ -63,7 +64,7 @@ jobs:
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         with:
           name: apk
-          path: out/apk/app.apk
+          path: out/apk/*.apk
           retention-days: 1
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         if: failure()
@@ -83,6 +84,7 @@ jobs:
       API: ${{ matrix.api }}
       OUT: ${{ github.workspace }}/out
       APK: ${{ github.workspace }}/apk/app.apk
+      OLD_APK: ${{ github.workspace }}/apk/app-old.apk
       RELEASE_FLAGS: ${{ inputs.flags || 'premium' }}
       CHECK: ${{ inputs.check || 'back' }}
       GPUS: ${{ inputs.gpus }}

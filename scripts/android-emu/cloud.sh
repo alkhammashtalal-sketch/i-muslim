@@ -20,6 +20,8 @@
 #   typing  what is drawn while a person types, in pictures: a plain page, the home, and the home without one kind of style at a time
 #   cure    the band of the home drawn twice over the keyboard (web views 124 to 134): as it is, and with two ways of drawing it anew
 #   files   a backup saved and read again, and a question by voice, on the web view the phone has
+#   place   «استعمل موقعي» with the approximate location alone: allowed, refused, updated from an app that held the precise one; and the
+#           qibla's line near the Kaaba
 #   closed  «يعمل والتطبيق مغلق», the row of the adhan's check and the card of the times page: the phone's own word, a device of Honor,
 #           and the app restricted by Android
 #   numbers every ayah's number from 1 to 286 as this web view draws it, in every look, read against this machine's own drawing
@@ -61,6 +63,12 @@ build() {
   { (cd "$APP/worker" && npm ci) && (cd "$APP/web" && npm ci); } > "$OUT/npm.log" 2>&1 || { echo "npm ci failed" >> "$RES"; tail -20 "$OUT/npm.log"; return 1; }
   # npm run build:native:android without the steps that read data/ (they skip here) and without the offline copy
   (cd "$APP/web" && npx tsc -b && npx vite build --mode native && npx cap sync android) > "$OUT/web.log" 2>&1 || { echo "web build failed" >> "$RES"; tail -40 "$OUT/web.log"; return 1; }
+  mkdir -p "$OUT/apk"
+  if [ "${CHECK:-}" = place ]; then # the app a phone is updated from: this one, with the precise location in its manifest as 1.3.4 had it
+    sed -i 's/\(ACCESS_FINE_LOCATION"\) tools:node="remove"/\1/' "$APP/web/android/app/src/main/AndroidManifest.xml"
+    bash "$APP/web/scripts/android-build.sh" debug > "$OUT/gradle-old.log" 2>&1 && cp "$APP/web/android/app/build/outputs/apk/debug/app-debug.apk" "$OUT/apk/app-old.apk"
+    git -C "$APP" checkout -- web/android/app/src/main/AndroidManifest.xml
+  fi
   bash "$APP/web/scripts/android-build.sh" debug > "$OUT/gradle.log" 2>&1 || { echo "android build failed" >> "$RES"; grep -E 'error:|FAILURE|What went wrong' -A4 "$OUT/gradle.log" | head -60; return 1; }
   mkdir -p "$OUT/apk" && cp "$APP/web/android/app/build/outputs/apk/debug/app-debug.apk" "$OUT/apk/app.apk"
   git -C "$APP" status --short >> "$RES"; echo "built" >> "$RES"
@@ -398,6 +406,16 @@ files() {
   timeout 1800 node "$HERE/page.mjs" files || { [ $? = 124 ] && log "FAIL files: not done in 30 minutes"; BAD=1; }
   crashes
 }
+place() {
+  ready
+  # what the package itself asks for, the libraries' permissions among it
+  local a=$(ls "$SDK"/build-tools/*/aapt2 | sort -V | tail -1)
+  "$a" dump permissions "$APK" | grep -o "android.permission[A-Z_.]*" | sort -u | tr '\n' ' ' >> "$RES"; echo >> "$RES"
+  verdict "$("$a" dump permissions "$APK" | grep -c ACCESS_FINE_LOCATION)" "the package does not hold the precise location"
+  verdict "$("$a" dump permissions "$APK" | grep -q ACCESS_COARSE_LOCATION; echo $?)" "it holds the approximate one"
+  timeout 3000 node "$HERE/page.mjs" place || { [ $? = 124 ] && log "FAIL place: not done in 50 minutes"; BAD=1; }
+  crashes
+}
 closed() {
   ready
   timeout 2400 node "$HERE/page.mjs" closed || { [ $? = 124 ] && log "FAIL closed: not done in 40 minutes"; BAD=1; }
@@ -425,7 +443,7 @@ walk() {
   crashes
 }
 
-case "${1:-}" in build | back | journey | bars | typing | field | cure | files | closed | numbers | tile | exact | audio | listen | restart | tap | walk) ;; *) echo "cloud.sh build | back | journey | bars | typing | field | exact | audio | listen | restart | tap | walk" >&2; exit 2 ;; esac
+case "${1:-}" in build | back | journey | bars | typing | field | cure | files | place | closed | numbers | tile | exact | audio | listen | restart | tap | walk) ;; *) echo "cloud.sh build | back | journey | bars | typing | field | exact | audio | listen | restart | tap | walk" >&2; exit 2 ;; esac
 if [ "$1" != build ] && [ -z "${GPU:-}" ]; then # the round as a process of its own, once for each drawing mode until its phone lasts
   : "${API:?}" "${APK:?}"; date > "$RES"; r=99
   for g in $GPUS; do
