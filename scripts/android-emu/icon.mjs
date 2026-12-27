@@ -476,24 +476,33 @@ export async function icon({ js, seed, start, go, attach, press, until, sh, adb,
     if (!(await onScreen('updated-before-drag'))) await dragOut('updated')
     await ramadan('updated')
   })
-  /** The Eid of the calendar. Whether the app shows it with nobody having announced it is its own rule (occasions/): what it did is said, and
-   *  whichever icon is up is the one entry, on its place, with all that goes with it. */
-  await scene('the updated app on the first of Shawwal', async () => {
+  /** The Eid, announced: the app shows it by the server's word alone (occasions/engine.ts isEid), so the file it keeps of the server's says
+   *  it here as it will on that morning, and the phone has no network to read today's own over it. From Ramadan's icon straight to the Eid's. */
+  await scene('the updated app on an announced Eid', async () => {
     setDate('2027-03-09T10:00:00+03:00')
-    await sleep(2000)
-    await start()
-    await go('/')
-    await sleep(9000)
-    shot('icon-updated-eid-open')
-    await home()
-    const e = await changed('IconEid')
-    say(`   on the first of Shawwal the icon is ${e}`)
-    is(entries().length === 1, 'one entry', e)
-    menu('on the first of Shawwal', e)
-    await tapIcon('on the first of Shawwal', 'updated-eid')
-    await pinned('on the first of Shawwal')
-    await dragged('on the first of Shawwal', 'updated-eid')
-    is(alarms().length > 0, 'the prayers are still set', `${alarms().length}`)
+    quiet(() => sh('svc wifi disable; svc data disable'))
+    try {
+      await start()
+      const said = await js(`(() => { const z = [...new Set(['Asia/Riyadh', Intl.DateTimeFormat().resolvedOptions().timeZone])]; const value = JSON.stringify({ at: Date.now(), occasions: { eidFitr: { on: true, date: '2027-03-09', zones: z } } }); return window.Capacitor.nativePromise('Preferences', 'set', { key: 'muslim.hijri.server.v1', value }).then(() => value) })()`)
+      say(`   announced: ${said}`)
+      await sleep(2000)
+      sh(`kill -9 $(pidof ${ID})`)
+      await sleep(2000)
+      await start()
+      await go('/')
+      await sleep(9000)
+      shot('icon-updated-eid-open')
+      await home()
+      const e = await changed('IconEid')
+      is(e === 'IconEid', 'on the Eid its icon is the one entry', e)
+      menu('on the Eid', 'IconEid')
+      is(alarms().length > 0, 'the prayers are still set', `${alarms().length}`)
+      await tapIcon('on the Eid', 'updated-eid')
+      await pinned('on the Eid')
+      await dragged('on the Eid', 'updated-eid')
+    } finally {
+      quiet(() => sh('svc wifi enable; svc data enable'))
+    }
   })
   await scene('the updated app after Ramadan', () => after('updated', 'home'))
   await scene('the update with the launcher not running', async () => {
