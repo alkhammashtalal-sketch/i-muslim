@@ -5,6 +5,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import vm from 'node:vm'
+import ts from 'typescript'
 import { describe, expect, it } from 'vitest'
 import { css74, customPlain, GATE, gateFor, insetLonghands, parse, parseDecls, plainValue, print, px360, reads74, rewriteSelector, splitWords, takenUnread, UA74 } from '../../web/android-css74'
 
@@ -38,6 +39,35 @@ describe('the Android build for WebView 74, apart from the iPhone build', () => 
     expect(files.length).toBeGreaterThan(200)
     // the reading's ground was one (App.tsx #reading-ground): no box, so by night cream letters on the paper (1.09 to 1)
     expect(files.filter((f) => /[{,]\s*inset\s*:/.test(read(`src/${f}`)))).toEqual([])
+  })
+  it('no selector in a script that Chrome 74 cannot read: it throws there, and in an effect it takes the page with it', () => {
+    // 27 December 2026, the premium build walked on Android 10 (run 52058576338): «… is not a valid selector» on every page
+    // (v2/polish/start.ts), and in «حبر» the same in the effects of the adhkar's pages and the ayah's sheet
+    const files = (fs.readdirSync(path.join(WEB, 'src'), { recursive: true }) as string[]).filter((f) => /\.tsx?$/.test(f))
+    const bad: string[] = []
+    const guarded: string[] = []
+    let asked = 0
+    // asked inside a `try` whose `catch` has the answer for an engine that throws
+    const inTry = (n: ts.Node): boolean => !!n.parent && !ts.isFunctionLike(n) && ((ts.isTryStatement(n.parent) && n.parent.tryBlock === n && !!n.parent.catchClause) || inTry(n.parent))
+    for (const f of files) {
+      const code = read(`src/${f}`)
+      const src = ts.createSourceFile(f, code, ts.ScriptTarget.Latest, true, f.endsWith('x') ? ts.ScriptKind.TSX : ts.ScriptKind.TS)
+      const visit = (n: ts.Node) => {
+        if (ts.isStringLiteralLike(n) || ts.isTemplateHead(n) || ts.isTemplateMiddle(n) || ts.isTemplateTail(n)) {
+          const call = n.parent && ts.isCallExpression(n.parent) && ts.isPropertyAccessExpression(n.parent.expression) ? n.parent.expression.name.text : ''
+          const direct = /^(querySelector(All)?|closest|matches)$/.test(call)
+          if (direct) asked++
+          // where the text is the selector of a call, every new pseudo-class; elsewhere (a table's key, a property) the ones no other text holds
+          if ((direct || /:(?:is|where|has|not)\(|:focus-visible/.test(n.text)) && !reads74(n.text)) (inTry(n) ? guarded : bad).push(`${f}: ${n.text}`)
+        }
+        ts.forEachChild(n, visit)
+      }
+      visit(src)
+    }
+    expect(asked).toBeGreaterThan(300)
+    expect(bad).toEqual([])
+    // an engine that throws draws no ring, and an open <dialog> there is taken for one over the page
+    expect(guarded.sort()).toEqual(['components/Sheet.tsx: :focus-visible', 'components/Sheet.tsx: :focus-visible', 'paging/covered.ts: :modal'])
   })
   it('the new build dependency is in the components register', () => {
     expect(fs.readFileSync(path.join(ROOT, 'docs/COMPONENTS.csv'), 'utf8')).toMatch(/^library,@vitejs\/plugin-legacy 8\.2\.3 .*,MIT$/m)

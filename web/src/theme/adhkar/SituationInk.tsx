@@ -102,7 +102,7 @@ export default function SituationInk({ sit, moves, children }: { sit: Situation;
       </div>
       {children}
       {more && <MoreInTopic cat={more} />}
-      <BoxFrames of=".mq-card :is(.mq-box, .dhikr-quran, .dhikr-suras)" />
+      <BoxFrames of=".mq-card .mq-box, .mq-card .dhikr-quran, .mq-card .dhikr-suras" />
     </InkPage>
   )
 }

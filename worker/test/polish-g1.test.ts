@@ -141,7 +141,7 @@ describe('1 · the bar covers no text', () => {
     const start = read('web/src/v2/polish/start.ts')
     // 44 everywhere, but on the home's own days with its lines set over the bar and nothing scrolled (24 December 2026: the next
     // prayer's line, 8 px from the bar, was washed out)
-    expect(start).toContain("home?.querySelector('.mh-page:is([data-line], [data-occ])') ? Math.min(OVER, REST + Math.max(0, home.scrollTop)) : OVER")
+    expect(start).toContain("home?.querySelector('.mh-page[data-line], .mh-page[data-occ]') ? Math.min(OVER, REST + Math.max(0, home.scrollTop)) : OVER")
     expect(start).toMatch(/const OVER = 44\nconst REST = 4\n/)
     expect(start).toMatch(/fade\.classList\.toggle\('is-hidden', !n \|\| n\.classList\.contains\('is-hidden'\)\)/)
     expect(start).toMatch(/fade\.style\.setProperty\('--pg1-bar', `\$\{n\.offsetHeight\}px`\)/)
