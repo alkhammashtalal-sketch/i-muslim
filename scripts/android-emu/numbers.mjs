@@ -55,6 +55,8 @@ const TABLE = (place, how) => `(async () => {
     m.appendChild(t); cell.appendChild(m); w.appendChild(cell)
   }
   const s = getComputedStyle(w.querySelector('.mkp-n'))
+  // at a larger text the rings of one row reach the next one's: written small enough to stand apart, in the same face and the same way
+  if (parseFloat(s.fontSize) > 32) for (const t of w.querySelectorAll('.mkp-n')) t.style.setProperty('font-size', '30px', 'important')
   return JSON.stringify({ family: s.fontFamily, size: parseFloat(s.fontSize), weight: s.fontWeight, turn: /override/.test(s.unicodeBidi) })
 })()`
 
@@ -237,7 +239,7 @@ export async function numbers({ js, seed, start, go, press, until, sh, picture, 
   // the cure stood off and the numbers were turned again (the reviewer's reading of Chromium 74, 27 December 2026). At each size the
   // numbers are read again, and what a person sees is kept to be looked at: a real sura, a card by the app's own hand, and the welcome.
   try {
-    for (const size of ['1.0', '1.15', '1.3']) {
+    for (const size of ['1.0', '1.15', '1.3', '2.0']) {
       sh(`settings put system font_scale ${size}`)
       seed({ lang: 'ar', content: 'ar' }, { more: { 'muslim.style.v1': JSON.stringify({ style: 'ink', appearance: 'day' }) } })
       try {
@@ -246,6 +248,11 @@ export async function numbers({ js, seed, start, go, press, until, sh, picture, 
         await new Promise((r) => setTimeout(r, 5000))
         const { dpr, chrome, marked } = JSON.parse(await js(`JSON.stringify({ dpr: devicePixelRatio, chrome: Number((/Chrome\\/(\\d+)/.exec(navigator.userAgent) || [])[1]), marked: document.documentElement.hasAttribute('data-number-rtl') })`))
         say(`== the phone's font size ${size}`)
+        // the web view leaves the sizes as they are written, and the page's root has the phone's (PhoneTextPlugin.java, 1.4.0)
+        const read = JSON.parse(await js(`(() => { const e = document.createElement('span'); e.style.cssText = 'position:absolute;visibility:hidden;font-size:100px'; document.body.appendChild(e); const px = parseFloat(getComputedStyle(e).fontSize); e.remove(); return JSON.stringify({ px, root: parseFloat(getComputedStyle(document.documentElement).fontSize) }) })()`))
+        const as = Math.abs(read.px - 100) < 0.5 && Math.abs(read.root - 16 * Math.min(2, Number(size))) < 0.2
+        if (as) say(`PASS font size ${size}: what is written 100 px is 100, and the root is ${read.root}`)
+        else fail(`font size ${size}: what is written 100 px is ${read.px}, and the root is ${read.root}`)
         if (marked !== chrome < 99) fail(`font size ${size}: the page is ${marked ? '' : 'not '}marked for the cure on web view ${chrome}`)
         else say(`PASS font size ${size}: the page is ${marked ? '' : 'not '}marked for the cure`)
         await js(`(() => { const e = [...document.querySelectorAll('.mkp-n')].find((x) => /\u0661\u0662/.test(x.textContent)); if (e) e.scrollIntoView({ block: 'center' }); return !!e })()`)
@@ -260,17 +267,19 @@ export async function numbers({ js, seed, start, go, press, until, sh, picture, 
             if (wrong.length) fail(`font size ${size}, .${place}: ${wrong.length} of ${LAST} read as another number: ${wrong.slice(0, 8).join(', ')}`)
             else say(`PASS font size ${size}, .${place}: every number from 1 to ${LAST} reads as itself${face.turn ? ' (cured)' : ''}`)
           }
-        // a card of 2:12, drawn by the app's own code; the first of its files is kept
+        // a card of 2:12, drawn by the app's own code; the first three of its files are kept (the cover, and the ayah with its number)
         await go('/quran/2/12')
         await until('the ayah’s sheet', `document.querySelector('[data-testid=make-cards]')`, 60000)
         await press('«صمّم بطاقة»', `document.querySelector('[data-testid=make-cards]')`)
         await until('the card drawn', `document.querySelector('[data-testid=cards-preview][data-ready=true] img.cd-thumb')`, 90000)
         await new Promise((r) => setTimeout(r, 3000))
         await screen(`numbers-card-screen-${size}`)
-        const long = Number(await js(`(() => { const i = document.querySelector('[data-testid=cards-preview] img.cd-thumb'), c = document.createElement('canvas'); c.width = i.naturalWidth; c.height = i.naturalHeight; c.getContext('2d').drawImage(i, 0, 0); window.__card = c.toDataURL('image/png').split(',')[1]; return window.__card.length })()`))
-        let b = ''
-        for (let i = 0; i < long; i += 200_000) b += await js(`window.__card.slice(${i}, ${i + 200_000})`)
-        fs.writeFileSync(path.join(process.env.OUT, `numbers-card-${size}.png`), Buffer.from(b, 'base64'))
+        for (const k of [0, 1, 2]) {
+          const long = Number(await js(`(() => { const i = document.querySelectorAll('[data-testid=cards-preview] img.cd-thumb')[${k}]; if (!i) return 0; const c = document.createElement('canvas'); c.width = i.naturalWidth; c.height = i.naturalHeight; c.getContext('2d').drawImage(i, 0, 0); window.__card = c.toDataURL('image/png').split(',')[1]; return window.__card.length })()`))
+          let b = ''
+          for (let i = 0; i < long; i += 200_000) b += await js(`window.__card.slice(${i}, ${i + 200_000})`)
+          if (b) fs.writeFileSync(path.join(process.env.OUT, `numbers-card${k + 1}-${size}.png`), Buffer.from(b, 'base64'))
+        }
         say(`   a card of 2:12 and the sura are kept to be looked at`)
       } catch (e) {
         fail(`font size ${size}: ${e.message.split('\n')[0]}`)
@@ -282,6 +291,22 @@ export async function numbers({ js, seed, start, go, press, until, sh, picture, 
         await screen(`numbers-welcome-${size}`)
       } catch (e) {
         fail(`font size ${size}, the welcome: ${e.message.split('\n')[0]}`)
+      }
+    }
+    // and what people open every day, at the two larger sizes, to be looked at
+    for (const size of ['1.3', '2.0']) {
+      sh(`settings put system font_scale ${size}`)
+      try {
+        seed({ lang: 'ar', content: 'ar' }, { more: { 'muslim.style.v1': JSON.stringify({ style: 'ink', appearance: 'day' }) } })
+        await start('imuslim://quran')
+        for (const [name, route] of [['home', '/'], ['times', '/today/times'], ['ask', '/ask'], ['quran', '/quran'], ['ayah', '/quran/2/255'], ['adhkar', '/today/adhkar'], ['names', '/today/names'], ['tasbih', '/today/tasbih'], ['calendar', '/today/calendar'], ['qibla', '/today/qibla'], ['month', '/today/month'], ['language', '/language']]) {
+          await go(route)
+          await new Promise((r) => setTimeout(r, 2500))
+          await screen(`font-${size}-${name}`)
+        }
+        say(`   the pages at ${size} are kept to be looked at`)
+      } catch (e) {
+        fail(`the pages at ${size}: ${e.message.split('\n')[0]}`)
       }
     }
   } finally {
