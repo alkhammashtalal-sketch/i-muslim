@@ -201,6 +201,9 @@
 .lp-row {
   flex-wrap: wrap;
   row-gap: 2px;
+  /* where the check's own place (empty but on the chosen language) comes under a wide badge, the height left over stands round the lines
+     and is not shared among them: «Filipino» stood 4.3 px over the middle of its row in English */
+  align-content: center;
 }
 .lp-text {
   flex: 1 1 9em;
