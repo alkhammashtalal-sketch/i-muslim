@@ -433,9 +433,19 @@ async function backButton() {
     await go('/quran')
     await sleep(1000)
     const [, w, h] = sh('wm size').match(/(\d+)x(\d+)/)
-    const swipe = async () => void sh(`input swipe 2 ${Math.round(h / 2)} ${Math.round(w / 2)} ${Math.round(h / 2)} 220`)
-    await step('from the edge: the page before', { at: '/' }, swipe, 4)
-    await step('from the edge on the home page: out', { front: false }, swipe, 4)
+    // `input` sends the next move only when the app is done with the one before; where a picture takes 0.7 s to draw (Android 10 on
+    // 27 December) the first move came after the 250 ms the system gives a finger to leave the edge, and it was no gesture. So every
+    // second time the finger is the emulator's own screen's, which waits for nobody.
+    let nth = 0
+    const swipe = async () => {
+      const y = Math.round(h / 2)
+      if (nth++ % 2 === 0) return void sh(`input swipe 2 ${y} ${Math.round(w / 2)} ${y} 220`)
+      for (const x of [2, 60, 160, 280, 400, 520]) adb('emu', 'event', 'mouse', String(x), String(y), '0', '1')
+      adb('emu', 'event', 'mouse', '520', String(y), '0', '0')
+    }
+    await step('from the edge: the page before', { at: '/' }, swipe, 6)
+    nth = 0
+    await step('from the edge on the home page: out', { front: false }, swipe, 6)
   })
   const crash = quiet(() => sh('logcat -d -b crash')).split('\n').filter((l) => /FATAL|imuslim/.test(l))
   if (crash.length) (bad++, say(`FAIL the app crashed: ${crash.slice(0, 6).join(' | ')}`))
