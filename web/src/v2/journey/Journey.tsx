@@ -27,6 +27,9 @@ import { Alarm, Bell, Check, Mihrab, Pin } from './icons'
 import { softTop } from '../daily/soft-top'
 import './journey.css'
 
+/** --bg (tokens.css), as native/android/bars.ts keeps it for the screen's foot. */
+const PAPER = '#F6F4EF'
+
 const JourneyInk = import.meta.env.VITE_THEME_INK === 'on' ? lazy(() => import('../../theme/journey/JourneyInk')) : null
 
 const ROW_TEXT: Record<JourneyRow, 'onAdhan' | 'onAdhkar' | 'onReminders' | 'onName'> = { adhan: 'onAdhan', adhkar: 'onAdhkar', reminders: 'onReminders', name: 'onName' }
@@ -124,7 +127,9 @@ export function JourneyPage({ lang, onDone, device }: { lang: string; onDone: ()
   const page = (
     <div className="jr" role="dialog" aria-modal="true" aria-labelledby={`${ids}-t`} dir={rtl ? 'rtl' : 'ltr'} lang={lang} data-light={light} data-testid="journey" data-kind={view.kind}>
       {/* the phone's clock over the page's own light, the home under it whatever it is */}
-      <ClockOver ground={light === 'night' ? 'night' : 'paper'} rank={OVER.layer} />
+      {/* its top is the paper itself, with none of the shell's sky over it: said to Android's bar, which an older web view leaves outside
+          the page (it was the sky's blue over the paper: Android 10, 27 December 2026) */}
+      <ClockOver ground={light === 'night' ? 'night' : 'paper'} rank={OVER.layer} top={light === 'night' ? undefined : PAPER} />
       <TimeLayer part="paper" light={light} rtl={rtl} ground />
       {/* the page moves between the phone's clock and its foot, and what passes under the clock melts there, as on every daily page
           (soft-top.ts; CLAUDE.md §8, «حتى لا يتكرر» 4): the light and the lapis beside it, never in it */}

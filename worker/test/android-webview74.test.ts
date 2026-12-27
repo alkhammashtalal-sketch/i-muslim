@@ -6,7 +6,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import vm from 'node:vm'
 import { describe, expect, it } from 'vitest'
-import { css74, GATE, insetLonghands, parse, plainValue, print, reads74, rewriteSelector, splitWords, UA74 } from '../../web/android-css74'
+import { css74, customPlain, GATE, insetLonghands, parse, plainValue, print, px360, reads74, rewriteSelector, splitWords, UA74 } from '../../web/android-css74'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const WEB = path.join(ROOT, 'web')
@@ -86,6 +86,43 @@ describe('android-css74.ts', () => {
     for (const same of ['.w{word-break:break-word;overflow-wrap:anywhere}', '.w{overflow-wrap:break-word;overflow-wrap:anywhere}', '.w{overflow-wrap:normal}']) expect(css74(same)).toBe(same)
     expect(UA74.startsWith(GATE)).toBe(true)
   })
+  // 27 December 2026: «--mh-extra: max(…)» left the home's hero 0 high on Android 10 (its height a calc() with it): the page began
+  // at the qibla's star, the arch, the date and «مسلم» gone. Nothing before the value can stand for it in a custom property.
+  it('a custom property with one of them is followed by a copy for the web views without it, and for them alone', () => {
+    const M = '@supports not (top:max(1px,2px))'
+    expect(css74('.v{--mh-extra:max(0px,env(safe-area-inset-top,0px) + 8px - 50px * var(--s,1));color:red}')).toBe(
+      `.v{--mh-extra:max(0px,env(safe-area-inset-top,0px) + 8px - 50px * var(--s,1));color:red}${M}{.v{--mh-extra:0px}}`,
+    )
+    // what it comes to on a phone of 360 × 640, never one part of it that goes on growing with the screen
+    expect(customPlain('max(-6px,calc(14px - env(safe-area-inset-bottom,0px)))')).toEqual({ gate: M, value: '14px' })
+    expect(customPlain('min(100vw,46vh,600px)')).toEqual({ gate: M, value: '294.4px' })
+    expect(customPlain('max(240px,min(342px,88vw,calc(100dvh - 330px - env(safe-area-inset-top) - env(safe-area-inset-bottom))))')).toEqual({
+      gate: '@supports not ((top:max(1px,2px)) and (top:1dvh))',
+      value: '310px',
+    })
+    expect(customPlain('color-mix(in srgb,var(--muted) 85%,var(--text))')).toEqual({ gate: '@supports not (color:color-mix(in srgb,red,blue))', value: 'var(--muted)' })
+    // in a media query it stays there, and a selector Chrome 74 drops brings its own copy
+    expect(css74('@media (width>=1px){.a{--w:min(1px,2px)}}')).toBe(`@media (width>=1px){.a{--w:min(1px,2px)}${M}{.a{--w:1px}}}`)
+    expect(css74('.a,.b:focus-visible{--w:min(1px,2px)}')).toBe(`.a,.b:focus-visible{--w:min(1px,2px)}${GATE}{.a{--w:min(1px,2px)}}${M}{.a{--w:1px}}`)
+    for (const same of ['.a{--w:calc(1px + env(safe-area-inset-top))}', '.a{--w:var(--x)}', '.a{--ease:cubic-bezier(.3,.1,.2,1)}', '.a{--c:color-mix(in srgb,var(--gold) 45%,transparent)}']) expect(css74(same)).toBe(same)
+    // lengths as they are written, minified or not; nothing for what cannot be told
+    for (const [v, n] of [['12px', 12], ['.5rem', 8], ['10px + 2 * 3px - 1px', 15], ['calc((100vw - 60px) / 2)', 150], ['clamp(1px,50vw,90px)', 90], ['100svh', 640]] as const) expect(px360(v), v).toBeCloseTo(n, 6)
+    for (const v of ['50%', 'var(--x)', '1px 2px', 'auto', '#fff', 'min(1px,var(--x))']) expect(px360(v), v).toBeUndefined()
+  })
+  it('no variable of the app’s own sheets is left that the old web view would read and could not use', () => {
+    const files = (fs.readdirSync(path.join(WEB, 'src'), { recursive: true }) as string[]).filter((f) => f.endsWith('.css'))
+    let held = 0
+    for (const f of files) {
+      const src = read(`src/${f}`).replace(/\/\*[\s\S]*?\*\//g, '')
+      for (const [, name, value] of src.matchAll(/(?<![\w-])(--[\w-]+)\s*:\s*([^;{}]+)/g)) {
+        if (!/(?:^|[^\w-])(?:min|max|clamp)\(|\d[dsl]v[hw]\b/.test(value)) continue
+        held++
+        expect(customPlain(value.trim()), `${f} ${name}`).toBeDefined()
+        expect(css74(src), `${f} ${name}`).toContain(`{${name}:${customPlain(value.trim())!.value}}`)
+      }
+    }
+    expect(held).toBeGreaterThanOrEqual(7)
+  })
   // add-on 0072-add141 §1: an inset of calc(… env(…)) was cut at the spaces inside its brackets, which left one open in
   // the Android build: Chrome 74 then dropped every rule after it.
   it('splits a value into words at its top-level spaces only, whatever the depth of its brackets', () => {
@@ -134,7 +171,7 @@ describe('android-css74.ts', () => {
     walk(path.join(WEB, 'src'))
     expect(files.length).toBeGreaterThan(10)
     const rules = (nodes: ReturnType<typeof parse>): string[] =>
-      nodes.flatMap((n) => (n.kind === 'rule' ? [n.prelude.trim()] : n.kind === 'group' && n.prelude !== GATE ? rules(n.children) : []))
+      nodes.flatMap((n) => (n.kind === 'rule' ? [n.prelude.trim()] : n.kind === 'group' && n.prelude !== GATE && !/^@supports not \(\(?(?:top:max|top:1dvh|color:color-mix)/.test(n.prelude) ? rules(n.children) : []))
     for (const f of files) {
       const src = fs.readFileSync(f, 'utf8').replace(/\/\*[\s\S]*?\*\//g, '')
       const out = css74(src)

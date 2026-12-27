@@ -78,12 +78,12 @@ export function clockOver(ground: Ground, rank: Rank = OVER.page, ends: Ends = {
 
 /** The same for a component, while it is drawn; null says nothing. What it says may change under a layer that came after it
  *  (the hour's light turning under a card opened from the adhkar): the word changes in its own place, never over theirs. */
-export function useClockOver(ground: Ground | null, rank: Rank = OVER.page, foot?: Ground): void {
+export function useClockOver(ground: Ground | null, rank: Rank = OVER.page, foot?: Ground, top?: string): void {
   const word = useRef<ReturnType<typeof clockOver> | null>(null)
   const says = ground !== null
   useEffect(() => {
     if (!says) return
-    const w = (word.current = clockOver(ground!, rank, { foot }))
+    const w = (word.current = clockOver(ground!, rank, { foot, top }))
     return () => {
       word.current = null
       w.drop()
@@ -91,13 +91,13 @@ export function useClockOver(ground: Ground | null, rank: Rank = OVER.page, foot
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [says, rank])
   useEffect(() => {
-    if (ground) word.current?.to(ground, { foot })
-  }, [ground, foot])
+    if (ground) word.current?.to(ground, { foot, top })
+  }, [ground, foot, top])
 }
 
 /** The same as an element that draws nothing, where a hook would speak for both of a page's two drawings (v2/in-style.tsx). */
-export function ClockOver({ ground, rank, foot }: { ground: Ground; rank?: Rank; foot?: Ground }): null {
-  useClockOver(ground, rank, foot)
+export function ClockOver({ ground, rank, foot, top }: { ground: Ground; rank?: Rank; foot?: Ground; top?: string }): null {
+  useClockOver(ground, rank, foot, top)
   return null
 }
 

@@ -10,6 +10,10 @@
 //    selectors, and :not(:is(a,b)) as :not(a):not(b) (lightningcss writes the inline-start/end sides that way).
 //  - min(), max() and clamp() (Chrome 79), the dvh/svh/lvh units (108) and inset (87) make it drop a declaration: each
 //    such declaration gets a plain one before it (a modern web view keeps the last one it reads, the original).
+//    In a custom property they are worse than dropped: any value of one is read, the last one kept, and what uses it is then no
+//    value at all (the home's hero was 0 high on Android 10, its height a calc() with --mh-extra in it: 27 December 2026).
+//    Such a rule is followed by a copy for the web views without the function or the unit alone, with the size it comes to
+//    on a small phone (value360).
 //  - gap in a flex box (Chrome 84) does nothing there, and aspect-ratio (Chrome 88) is unknown: the rule gets a custom
 //    property Chrome 74 keeps, --gap74 or --ar74 (the ratio and the side to set), and
 //    web/src/native/android/webview74-polyfills.js spaces or sizes the elements it matches.
@@ -256,6 +260,60 @@ export function plainValue(value: string): string {
   return v.replace(/(\d)[dsl]v(h|w)\b/g, '$1v$2')
 }
 
+/** A phone of 360 × 640: what a length comes to there is written out for a custom property, where no fallback can stand
+ *  before the value itself. A viewport unit chosen instead would grow with the screen past what the min() held it to. */
+const UNIT: Record<string, number> = { '': 1, px: 1, rem: 16, vw: 3.6, vh: 6.4, vmin: 3.6, vmax: 6.4 }
+
+/** One length (a number with its unit, calc(), min(), max(), clamp()) in px on that phone; the bars' env() is 0 there (the page
+ *  is kept between them). Nothing for what cannot be told: a var(), a percentage, a keyword, two lengths. */
+export function px360(value: string): number | undefined {
+  const v = value.trim()
+  const fn = /^(calc|min|max|clamp|env)?\(/.exec(v)
+  if (fn && closing(v, fn[0].length - 1) === v.length - 1) {
+    if (fn[1] === 'env') return 0
+    const args = splitTop(v.slice(fn[0].length, -1), ',').map(px360)
+    if (!args.length || args.some((a) => a === undefined)) return undefined
+    const n = args as number[]
+    if (fn[1] === 'min') return Math.min(...n)
+    if (fn[1] === 'max') return Math.max(...n)
+    if (fn[1] === 'clamp') return n.length === 3 ? Math.max(n[0], Math.min(n[1], n[2])) : undefined
+    return n.length === 1 ? n[0] : undefined
+  }
+  const words = splitWords(v)
+  if (words.length > 1) {
+    if (words.length % 2 === 0) return undefined
+    // * and / first, then + and -, from the left
+    const n = words.filter((_, i) => i % 2 === 0).map(px360)
+    const op = words.filter((_, i) => i % 2 === 1)
+    if (n.some((x) => x === undefined) || op.some((o) => !/^[-+*/]$/.test(o))) return undefined
+    const sum = [n[0]!]
+    op.forEach((o, i) => {
+      const x = n[i + 1]!
+      if (o === '*') sum.push(sum.pop()! * x)
+      else if (o === '/') sum.push(sum.pop()! / x)
+      else sum.push(o === '-' ? -x : x)
+    })
+    return sum.reduce((a, b) => a + b, 0)
+  }
+  const one = /^([-+]?(?:\d+\.?\d*|\.\d+))([a-z]*)$/.exec(v.replace(/^(.*\d)[dsl]v([hw])$/, '$1v$2'))
+  return one && one[2] in UNIT ? Number(one[1]) * UNIT[one[2]] : undefined
+}
+
+/** What a web view without min(), max(), clamp(), the new viewport units or color-mix() is given for a custom property that
+ *  holds one: the gate that keeps the copy from every web view that reads it, and the value. */
+export function customPlain(value: string): { gate: string; value: string } | undefined {
+  const needs = [
+    /(?:^|[^\w-])(?:min|max|clamp)\(/.test(value) && '(top:max(1px,2px))',
+    /\d[dsl]v[hw]\b/.test(value) && '(top:1dvh)',
+    /(?:^|[^\w-])color-mix\(/.test(value) && '(color:color-mix(in srgb,red,blue))',
+  ].filter((x): x is string => !!x)
+  if (!needs.length) return undefined
+  const px = px360(value)
+  const plain = px === undefined ? plainValue(value) : `${+px.toFixed(2)}px`
+  if (plain === value || UNREADABLE.test(plain.replace(/env\(/g, '('))) return undefined
+  return { gate: `@supports not (${needs.length > 1 ? needs.join(' and ') : needs[0].slice(1, -1)})`, value: plain }
+}
+
 /** `s` split at its whitespace outside quotes and brackets, empty parts dropped: the words of a value, with a
  *  calc(12px + env(…)) kept whole however deep its brackets go. */
 export function splitWords(s: string): string[] {
@@ -350,13 +408,17 @@ function rewrite(nodes: Node[]): Node[] {
     const body = plain.map(printDecl).join(';')
     const changed = plain.length !== decls.length || plain.some((d, i) => d !== decls[i])
     const selectors = splitTop(n.prelude, ',').map((s) => s.trim())
-    if (selectors.every(reads74)) {
-      out.push(changed ? { kind: 'rule', prelude: n.prelude, body } : n)
-      continue
+    const all = selectors.every(reads74)
+    const for74 = all ? selectors : selectors.flatMap(rewriteSelector).filter(reads74)
+    if (all) out.push(changed ? { kind: 'rule', prelude: n.prelude, body } : n)
+    else {
+      out.push(n)
+      if (for74.length) out.push({ kind: 'group', prelude: GATE, children: [{ kind: 'rule', prelude: for74.join(','), body }] })
     }
-    out.push(n)
-    const for74 = selectors.flatMap(rewriteSelector).filter(reads74)
-    if (for74.length) out.push({ kind: 'group', prelude: GATE, children: [{ kind: 'rule', prelude: for74.join(','), body }] })
+    for (const d of decls) {
+      const c = d.prop.startsWith('--') && for74.length ? customPlain(d.value) : undefined
+      if (c) out.push({ kind: 'group', prelude: c.gate, children: [{ kind: 'rule', prelude: for74.join(','), body: printDecl({ ...d, value: c.value }) }] })
+    }
   }
   return out
 }
