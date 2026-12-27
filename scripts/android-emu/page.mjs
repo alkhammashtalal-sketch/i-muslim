@@ -1158,6 +1158,8 @@ async function closed() {
   // a prayer's alert on, without which nothing is asked of the phone; and its exact minute allowed, whose card comes before this one
   const BELLS = { 'muslim.push.v1': JSON.stringify({ bells: ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'], ward: false }) }
   quiet(() => sh(`appops set ${ID} SCHEDULE_EXACT_ALARM allow`))
+  // and «عدم الإزعاج»: on the emulator's own word its card is shown, and there is no other new card on the same day (run 52101826419)
+  quiet(() => sh(`cmd notification allow_dnd ${ID}`))
   // the settings are a page over the page: closed as a person closes them, by the phone's own back
   const shut = async () => {
     for (let k = 0; k < 4 && (await js(`!!document.querySelector('dialog[open]')`)); k++) (sh('input keyevent 4'), await sleep(2000))
@@ -1216,6 +1218,7 @@ async function closed() {
       await opens('the row’s button', `document.querySelector('[data-testid=adhan-check-background-fix]')`, `${lang}-honor-row`)
       is((await times(`${lang}-honor`)) === 'background', 'the card on the times page')
       await opens('the card’s button', `document.querySelector('[data-testid=journey-card-open]')`, `${lang}-honor-card`)
+      is(await js(`!!${CARD}`), 'its words are still there on the way back')
       is((await times(`${lang}-honor-again`)) !== 'background', 'the card does not come again')
     })
   }
