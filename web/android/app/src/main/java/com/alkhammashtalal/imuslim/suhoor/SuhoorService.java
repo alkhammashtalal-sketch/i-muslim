@@ -1,6 +1,7 @@
 package com.alkhammashtalal.imuslim.suhoor;
 
 import android.app.Notification;
+import android.app.NotificationChannel;
 import android.app.NotificationManager;
 import android.app.PendingIntent;
 import android.app.Service;
@@ -126,15 +127,30 @@ public class SuhoorService extends Service {
         }
     }
 
-    /** The app's notifications refused: «إيقاف» shows nowhere, and the ring could not be ended for five minutes. There, and
-     *  there alone, the volume keys end it, as they end the adhan (AdhanService: a session that plays, its volume held
-     *  here, is given the keys). */
+    /** Whether «إيقاف» can be pressed: the app's notifications allowed, and the suhoor's own channel not turned off. */
+    private boolean shown() {
+        NotificationManager nm = getSystemService(NotificationManager.class);
+        NotificationChannel c = nm == null ? null : nm.getNotificationChannel(SuhoorStore.CHANNEL);
+        return NotificationManagerCompat.from(this).areNotificationsEnabled() && (c == null || c.getImportance() != NotificationManager.IMPORTANCE_NONE);
+    }
+
+    /** Its notification refused, «إيقاف» shows nowhere and the ring could not be ended for five minutes. There, and there
+     *  alone, the volume keys end it, as they end the adhan (AdhanService: a session that plays, its volume held here, is
+     *  given the keys; and it needs its callback, without which the system's side hands it none: MediaSession.java
+     *  postToCallbackDelayed). */
     private void keys() {
-        if (session != null || NotificationManagerCompat.from(this).areNotificationsEnabled()) return;
+        if (session != null || shown()) return;
         session = new MediaSession(this, "suhoor");
         session.setPlaybackToRemote(new VolumeProvider(VolumeProvider.VOLUME_CONTROL_RELATIVE, 1, 1) {
             @Override
             public void onAdjustVolume(int direction) {
+                SuhoorStore.noteStop(SuhoorService.this);
+                stopNow();
+            }
+        });
+        session.setCallback(new MediaSession.Callback() {
+            @Override
+            public void onStop() {
                 SuhoorStore.noteStop(SuhoorService.this);
                 stopNow();
             }

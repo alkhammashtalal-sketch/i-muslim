@@ -217,7 +217,17 @@ describe('the Android guards', () => {
     const s = code(`${PKG}/suhoor/SuhoorService.java`)
     const keys = s.slice(s.indexOf('private void keys()'), s.indexOf('private void release()'))
     // with the notifications allowed the keys stay the phone's own volume, as before
-    expect(keys).toContain('if (session != null || NotificationManagerCompat.from(this).areNotificationsEnabled()) return;')
+    expect(keys).toContain('if (session != null || shown()) return;')
+    // «إيقاف» is hidden as well where the suhoor's own channel alone is turned off
+    expect(s).toContain('return NotificationManagerCompat.from(this).areNotificationsEnabled() && (c == null || c.getImportance() != NotificationManager.IMPORTANCE_NONE);')
+    expect(s).toContain('nm.getNotificationChannel(SuhoorStore.CHANNEL)')
+    // a session with no callback is handed no key (AOSP MediaSession.postToCallbackDelayed): set before it plays and is active,
+    // here and in the adhan's service
+    for (const x of [keys, code(`${PKG}/adhan/AdhanService.java`)]) {
+      expect(x).toMatch(/session\.setCallback\(new MediaSession\.Callback\(\) \{\s*@Override\s*public void onStop\(\) \{[^}]*stopNow\(\);/)
+      expect(x.indexOf('session.setCallback(')).toBeLessThan(x.indexOf('session.setActive(true)'))
+    }
+    expect(keys.indexOf('session.setCallback(')).toBeLessThan(keys.indexOf('session.setPlaybackState('))
     expect(keys).toMatch(/public void onAdjustVolume\(int direction\) \{\s*SuhoorStore\.noteStop\(SuhoorService\.this\);\s*stopNow\(\);/)
     expect(keys).toContain('session.setActive(true);')
     expect(s).toMatch(/play\(\);\s*keys\(\);\s*handler\.postDelayed\(/)
