@@ -347,6 +347,9 @@ describe('the widgets', () => {
     const gap = read('web/scripts/season-gap.py')
     expect(gap).toContain('LEAST, HIGH, WIDE, FAR = 6.0, 22.0, 8.5, 30.0')
     expect(gap).toContain("BARE = {'next-small': 'vi', 'wird-small': 'bn ru sw so tl ml vi', 'fastlist-small': 'fr es ru so am tl pt it'}")
+    // by night the small «الصيام» is that calendar; by day its ornament is still asked for in all 32
+    expect(gap).toContain("BARE_AT_NIGHT = {'fasting-small': BARE['fastlist-small']}")
+    expect(gap).toContain("or (moment == 'night' and lang in BARE_AT_NIGHT.get(w, '').split())")
     // every sky, not the ones that remember to ask
     expect(theme).toContain('let places = (clear + SeasonMark.sky(season, in: geo.size, s: s)).map')
     expect(theme).toContain('let w = min(1, 44 * s / box.width), h = min(1, 66 * s / box.height)')

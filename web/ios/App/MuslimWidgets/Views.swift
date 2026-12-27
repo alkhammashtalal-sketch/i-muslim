@@ -819,6 +819,14 @@ struct NextPrayerSmall: View {
     var date: Date
     var data: WidgetData?
     @Environment(\.mwLiveTimers) private var live
+    @Environment(\.mwSeason) private var season
+
+    /// The whole of the title's line, in an occasion alone: the ornament's corner sends its stars elsewhere, and one came to rest on the end
+    /// of a long title (Russian, Vietnamese).
+    private func titled(_ title: String) -> [SkyClear] {
+        guard season != nil else { return [] }
+        return [.rect(0, 0, min(1, (18 + MWInk.width(title, font: MWFont.plexName(.semibold), 12) + 6) / Board.small.width), 40 / Board.small.height)]
+    }
 
     var body: some View {
         switch state {
@@ -830,7 +838,7 @@ struct NextPrayerSmall: View {
                 ZStack {
                     // The stars at the end, above the countdown: the text runs from the start, the countdown and
                     // the place across the foot.
-                    SkyBackground(s: s, clear: [.rect(0, 0, 0.66, 1), .rect(0, 0.56, 1, 0.44)], seed: 11)
+                    SkyBackground(s: s, clear: [.rect(0, 0, 0.66, 1), .rect(0, 0.56, 1, 0.44)] + titled(data.labels.nextPrayer), seed: 11)
                     VStack(alignment: .leading, spacing: 0) {
                         Text(data.labels.nextPrayer)
                             .font(MWFont.plex(12 * s, .semibold))

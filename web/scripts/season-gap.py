@@ -38,6 +38,9 @@ NEVER = {'dayw-small', 'adhkarlist-medium', 'adhkarpage-medium', 'links-large', 
 # a title too long for it in these languages, on every phone
 BARE = {'next-small': 'vi', 'wird-small': 'bn ru sw so tl ml vi', 'fastlist-small': 'fr es ru so am tl pt it'}
 
+# and at night alone: «الصيام» small is then the fasting's calendar itself
+BARE_AT_NIGHT = {'fasting-small': BARE['fastlist-small']}
+
 
 def changed(a: np.ndarray, b: np.ndarray) -> np.ndarray:
     return np.abs(a - b).max(2) > 30
@@ -118,7 +121,7 @@ def main() -> int:
                     bad.append(f'{name}: lost')
                 for kind in ('ramadan', 'eidFitr'):
                     r = measure(px[kind], px['bare'], pics['words'], k)
-                    none = w in NEVER or lang in BARE.get(w, '').split()
+                    none = w in NEVER or lang in BARE.get(w, '').split() or (moment == 'night' and lang in BARE_AT_NIGHT.get(w, '').split())
                     word = ('' if none else 'bare') if not r else 'extra' if none else ' '.join(
                         x for x, y in (('near', r['gap'] < LEAST), ('speck', r['h'] < HIGH if kind == 'ramadan' else r['w'] < WIDE)) if y)
                     rows.append({'widget': w, 'lang': lang, 'moment': moment, 'device': a.device, 'kind': kind, 'none': not r, **r, 'word': word})
