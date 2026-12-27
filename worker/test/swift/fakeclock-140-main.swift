@@ -175,22 +175,23 @@ final class Phone {
         return ["added": ch.add.count, "removed": ch.remove.count, "kept": ch.kept, "dropped": ch.dropped.count, "migrated": ch.migrated, "silenced": ch.silenced, "refused": refused]
     }
 
-    /// AlertPlanner.moonNow: the page's list by the offset in force.
-    func moonNow() {
-        guard var moon = SuhoorPlanCore.loadMoon(defaults) else { return }
+    /// AlertPlanner.moonNow: the page's list by the offset in force; `later`: the days after its plan.
+    func moonNow(later: Bool = false) {
+        guard var moon = SuhoorPlanCore.loadMoon(defaults, key: later ? SuhoorPlanCore.laterKey : SuhoorPlanCore.moonKey) else { return }
         let eids = SuhoorPlanCore.currentEids(defaults)
         moon.items = moon.items.map { SuhoorPlanCore.moonItem($0, eids, zone: suhoor?.zone) }
-        let g = SuhoorPlanCore.currentGlobal(suhoor, defaults)
+        let g = SuhoorPlanCore.currentGlobal(suhoor, defaults) ?? (later ? 0 : nil)
         let ch = SuhoorPlanCore.moonPlan(moon, pending: pending.values.map { SuhoorPlanCore.MoonPending(id: $0.item.id, at: $0.item.at, kind: $0.item.kind) }, global: g,
                                          readAt: SuhoorPlanCore.currentGlobalAt(defaults, now: now), ramadanOn: SuhoorPlanCore.currentRamadanOn(suhoor, defaults), now: now,
-                                         keep: Core.prayers.union(["sunrise", "suhoor"]))
+                                         keep: Core.prayers.union(["sunrise", "suhoor"]), cap: later ? SuhoorPlanCore.laterCap : 64)
+        let times = later ? alarmTimes() : []
         for id in ch.remove { pending[id] = nil }
         for i in ch.add {
             guard let d = i.json.data(using: .utf8), let o = try? JSONSerialization.jsonObject(with: d) as? [String: Any], let w = wanted(o), let at = w.item.at else { continue }
-            add(Core.Add(id: w.item.id, at: at, audible: w.item.audible, wanted: false), item: w.item, sound: w.sound, day: w.day, level: w.level, title: w.title, ramadan: w.ramadan, body: w.body)
+            add(Core.Add(id: w.item.id, at: at, audible: Core.audible(w.item, at: at, alarms: times, keep: keepSound), wanted: false), item: w.item, sound: w.sound, day: w.day, level: w.level, title: w.title, ramadan: w.ramadan, body: w.body)
         }
         if pending.count > 64 { violations.append("more than 64 pending after moonNow: \(pending.count)") }
-        if !ch.remove.isEmpty || !ch.add.isEmpty { note("moon offset=\(g ?? -99) removed=\(ch.remove.count) added=\(ch.add.count)") }
+        if !ch.remove.isEmpty || !ch.add.isEmpty { note("\(later ? "later" : "moon") offset=\(g ?? -99) removed=\(ch.remove.count) added=\(ch.add.count)") }
     }
 
     func syncNow(_ reason: String) {
@@ -401,6 +402,7 @@ final class Phone {
             syncNow(reason)
         }
         topUp()
+        if reason == "background" { moonNow(later: true) }
     }
 
     // MARK: the clock
@@ -511,14 +513,15 @@ while let line = readLine(strippingNewline: true) {
         if m["refresh"] as? Bool ?? false { phone.refresh("data changed", serverGlobal: nil) }
     case "apply":
         // AlertPlanPlugin.apply: the list kept, the page's offset by the fresher read, the plan, then moonNow
-        let mo = m["moon"] as? [String: Any]
-        let items = ((mo?["items"] as? [[String: Any]]) ?? []).compactMap { i -> SuhoorPlanCore.MoonItem? in
+        let mo = m["moon"] as? [String: Any], la = m["later"] as? [String: Any]
+        let itemsOf = { (o: [String: Any]?) -> [SuhoorPlanCore.MoonItem] in ((o?["items"] as? [[String: Any]]) ?? []).compactMap { i -> SuhoorPlanCore.MoonItem? in
             guard let id = num(i["id"]), let at = num(i["at"]), let kind = str(i["kind"]), let globals = i["globals"] as? [Any], let n = i["notification"],
                   let d = try? JSONSerialization.data(withJSONObject: n, options: [.sortedKeys]) else { return nil }
             return SuhoorPlanCore.MoonItem(id: String(Int(id)), at: at, kind: kind, globals: globals.compactMap { num($0).map { Int($0) } }, needs: num(i["needs"]),
                                            ramadan: (i["ramadan"] as? Bool) == true ? true : nil, json: String(data: d, encoding: .utf8) ?? "")
-        }
-        SuhoorPlanCore.saveMoon(mo == nil ? nil : SuhoorPlanCore.Moon(hijriUrl: str(mo?["hijriUrl"]), items: items), defaults)
+        } }
+        SuhoorPlanCore.saveMoon(mo == nil ? nil : SuhoorPlanCore.Moon(hijriUrl: str(mo?["hijriUrl"]), items: itemsOf(mo)), defaults)
+        SuhoorPlanCore.saveMoon(la == nil ? nil : SuhoorPlanCore.Moon(items: itemsOf(la)), defaults, key: SuhoorPlanCore.laterKey)
         if let mo = mo { SuhoorPlanCore.keepGlobal(num(mo["global"]).map { Int($0) }, at: num(mo["globalAt"]), defaults, now: phone.now) }
         let applied = phone.applyNow((m["notifications"] as? [[String: Any]]) ?? [])
         phone.moonNow()

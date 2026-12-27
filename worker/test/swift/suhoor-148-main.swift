@@ -348,6 +348,48 @@ case "eidMidnight":
     let ids = CommandLine.arguments[2].split(separator: ",").map(String.init)
     out(["left": zip(14...19, ids).map { evening($0, $1) }, "sameDay": evening(19, ids[4]), "noNumber": evening(19, "a")])
 
+case "closed":
+    // the review of 27 Dec: the app not opened for sixty days, before iOS 26. The page's plan held a week of the five prayers and a
+    // daily reminder beside them; the days after it are its list (web/src/native/later-ios.ts), put in by the background refresh, every
+    // twelve hours here (AlertPlanner.moonNow later). The thirtieth suhoor is one number's alone, and the number moves away from it.
+    typealias C = SuhoorPlanCore
+    let every = [-2, -1, 0, 1, 2]
+    let kinds = ["fajr", "dhuhr", "asr", "maghrib", "isha"], hours = [0.0, 7, 10, 13, 15]
+    let start = base - 3_600_000
+    var all: [C.MoonItem] = []
+    for k in 0..<60 {
+        for (n, kind) in kinds.enumerated() { all.append(C.MoonItem(id: "\(k * 32 + n + 1)", at: base + Double(k) * DAY + hours[n] * 3_600_000, kind: kind, globals: every)) }
+        if k < 30 { all.append(C.MoonItem(id: "\(k * 32 + 20)", at: base + Double(k) * DAY - 45 * MIN, kind: "suhoor", globals: k == 29 ? [0] : every, ramadan: true)) }
+    }
+    all.sort { $0.at < $1.at }
+    let inPlan = 8
+    let cut = base + Double(inPlan) * DAY - 3_600_000
+    let later = C.Moon(items: all.filter { $0.at >= cut })
+    var held: [C.MoonPending] = []
+    for i in all where i.at < cut { held.append(C.MoonPending(id: i.id, at: i.at, kind: i.kind)) }
+    for k in 0..<inPlan { held.append(C.MoonPending(id: "\(k * 32 + 30)", at: base + Double(k) * DAY + 3_600_000, kind: "adhkarMorning")) }
+    let planned = held.count
+    let d = UserDefaults(suiteName: "suhoor-148-later")!
+    d.removePersistentDomain(forName: "suhoor-148-later")
+    C.saveMoon(later, d, key: C.laterKey)
+    let kept = C.loadMoon(d, key: C.laterKey) == later && C.loadMoon(d) == nil
+    var rung: [String: Int] = [:], most = held.count, addedAfterFull = 0
+    var t = start
+    while t < base + 60 * DAY {
+        let ch = C.moonPlan(C.loadMoon(d, key: C.laterKey), pending: held, global: t > base + 20 * DAY ? -1 : 0, readAt: t, ramadanOn: true, now: t, keep: ["fajr", "dhuhr", "asr", "maghrib", "isha", "sunrise", "suhoor"], cap: C.laterCap)
+        if held.count >= C.laterCap { addedAfterFull += ch.add.count }
+        held.removeAll { ch.remove.contains($0.id) }
+        held += ch.add.map { C.MoonPending(id: $0.id, at: $0.at, kind: $0.kind) }
+        most = max(most, held.count)
+        t += 12 * 3_600_000
+        for p in held where p.at! <= t { rung[p.id, default: 0] += 1 }
+        held.removeAll { $0.at! <= t }
+    }
+    C.saveMoon(nil, d, key: C.laterKey)
+    let gone = d.data(forKey: C.laterKey) == nil
+    d.removePersistentDomain(forName: "suhoor-148-later")
+    out(["kept": kept, "gone": gone, "planned": planned, "missed": all.filter { rung[$0.id] == nil }.map(\.id), "twice": rung.values.filter { $0 > 1 }.count, "most": most, "over": addedAfterFull])
+
 case "justRang":
     // occasions-148 (fake-clock run 2, inv 7): a suhoor that rang under two minutes ago still keeps a goal away
     let s = SuhoorPlanCore.Saved(on: true, sound: "default", title: "", stop: "", snooze: "", channel: "", slots: slots(1))

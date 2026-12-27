@@ -140,6 +140,10 @@ describe('the server’s offset and the alarm stopped', () => {
     expect(now.indexOf('moonItem(')).toBeLessThan(now.indexOf('moonPlan(moon'))
   })
 
+  it.skipIf(!swiftc)('the app not opened for sixty days (closed-phone-1227.test.ts): the days after the plan come in by themselves, each prayer and suhoor once, never past 64', () => {
+    // (948: the thirtieth suhoor, right under a number no longer in force)
+    expect(run('closed')).toEqual({ kept: true, gone: true, planned: 56, missed: ['948'], twice: 0, most: 56, over: 0 })
+  })
   it.skipIf(!swiftc)('occasions-148 (fake-clock run 2, inv 7): a suhoor that rang under two minutes ago keeps a goal alarm away', () => {
     expect(run('justRang')).toEqual({ before: 0, at: 1, after30: 1, after120: 0, off: 0 })
   })

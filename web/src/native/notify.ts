@@ -34,6 +34,7 @@ import type { GoalAlert } from '../daily/goal-reminders'
 import { budgetPlan } from './goal-budget'
 import type { SuhoorAlert } from './suhoor'
 import { eidsUnder, MOVE_DAYS, moonNative, moonPlan, type MoonItem, type MoonNative, type MoonServer } from './fasting-moon'
+import { laterAlerts } from './later-ios'
 import type { MosquePrefs } from '../daily/saved-mosques'
 import { nmBudget, type NmAlert } from '../starter/new-muslim/premium/nm-reminder'
 import type { QiblaAlert } from '../v2/polish/qibla/qibla-reminder'
@@ -42,7 +43,7 @@ export type NotifyApi = Pick<LocalNotificationsPlugin, 'checkPermissions' | 'req
   /** The iPhone (alert-plan-ios.ts, native AlertPlan.swift; Talal 7 Dec, relay/w1/topics/adhan.md (د)): the whole plan in
    *  one call, added with absolute dates and compared with what is pending (only what differs changes), on the native
    *  side's one serial line. Absent (Android, the web): the plugin's cancel and schedule, as before. */
-  apply?: (o: { notifications: Record<string, unknown>[]; moon?: MoonNative }) => Promise<unknown>
+  apply?: (o: { notifications: Record<string, unknown>[]; moon?: MoonNative; later?: MoonNative }) => Promise<unknown>
 }
 /** Nothing is ever handed to the system for a time at or before now + this (the coordinator's review of 7 Dec, point 4:
  *  the plugin delivers a past `at` at once, so a late plan would ring an old alert). */
@@ -429,7 +430,10 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
     const notifications = [...shown.map((a) => toNotification(a, exact, ctx.platform, ctx.sound, ctx.timeSensitive, ctx.lang, ctx.place?.timeZone)), ...rest.map((a) => toGoalNotification(a, exact, ctx.platform, held.has(a.id)))]
     if (nmFit) notifications.push(...nmAlerts.map((a) => toNmNotification(a, exact, ctx.platform, ctx.sound)))
     if (qiblaFit) notifications.push(...qiblaAlerts.map((a) => toQiblaNotification(a, exact, ctx.platform, ctx.sound)))
-    if (follow) await api.apply({ notifications, moon: follow })
+    // The prayers and the suhoor of the days after this plan, for the native side to add with the app closed (later-ios.ts).
+    const next = input ? laterAlerts(input, [...suhoor, ...(ctx.suhoorLater ?? [])], new Set(shown.map((a) => a.id))) : []
+    const later = moonNative(next, ctx.moon ?? { user: 0, global: 0 }, (a) => toNotification(a, exact, ctx.platform, ctx.sound, ctx.timeSensitive, ctx.lang, ctx.place?.timeZone))
+    if (follow || later) await api.apply({ notifications, ...(follow ? { moon: follow } : {}), ...(later ? { later } : {}) })
     else await api.apply({ notifications })
     return shown.length + rest.length + nmAlerts.length + qiblaAlerts.length
   }

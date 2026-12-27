@@ -310,13 +310,18 @@ enum SuhoorPlanCore {
     static let moonKey = "muslim.moon.v1"
     /// The address the page gave, when it is one of the web.
     static func webAddress(_ s: String?) -> String? { s.flatMap { $0.hasPrefix("https://") || $0.hasPrefix("http://") ? $0 : nil } }
-    static func loadMoon(_ d: UserDefaults = .standard) -> Moon? {
-        d.data(forKey: moonKey).flatMap { try? JSONDecoder().decode(Moon.self, from: $0) }
+    static func loadMoon(_ d: UserDefaults = .standard, key: String = moonKey) -> Moon? {
+        d.data(forKey: key).flatMap { try? JSONDecoder().decode(Moon.self, from: $0) }
     }
     /// The page's list with each plan; nil (nothing depends on the offset): nothing kept.
-    static func saveMoon(_ m: Moon?, _ d: UserDefaults = .standard) {
-        if let m = m, !m.items.isEmpty, let data = try? JSONEncoder().encode(m) { d.set(data, forKey: moonKey) } else { d.removeObject(forKey: moonKey) }
+    static func saveMoon(_ m: Moon?, _ d: UserDefaults = .standard, key: String = moonKey) {
+        if let m = m, !m.items.isEmpty, let data = try? JSONEncoder().encode(m) { d.set(data, forKey: key) } else { d.removeObject(forKey: key) }
     }
+    /// The prayers and the suhoor of the days after the page's plan (web/src/native/later-ios.ts), in the same form and by the same
+    /// rule: the nearest first into the room the alerts gone by have left, with no page to plan them. A prayer is right under
+    /// every offset. Eight of the 64 are left for the calls to fast and the suhoor that an announcement brings.
+    static let laterKey = "muslim.later.v1"
+    static let laterCap = 56
     /// The next one ahead, for the time of the background refresh; nil when none is.
     static func moonNext(_ m: Moon?, now: Double) -> Double? { m?.items.map(\.at).filter { $0 > now }.min() }
     /// The refresh asked for this long before the next one, never sooner than half an hour from now.
