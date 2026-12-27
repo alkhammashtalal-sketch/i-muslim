@@ -155,7 +155,11 @@ describe('§1 Friday in the sunnahs’ line', () => {
     // iOS: the file's row name, optional (a file written before it still reads); the spoken label is the file's.
     expect(read('web/ios/App/MuslimWidgets/WidgetData.swift')).toMatch(/var name: String\?/)
     const swift = read('web/ios/App/MuslimWidgets/Views.swift')
-    expect(swift).toContain('Text(time.sunan?.name ?? time.name)')
+    // (since 27 December 2026 the row's name is read once, above, for its size beside a long time is reckoned from it: MWInk.row)
+    const row = swift.slice(swift.indexOf('struct TimeRow: View {'))
+    expect(row).toMatch(/var body: some View \{\s*let name = time\.sunan\?\.name \?\? time\.name\n\s*let size = MWInk\.row\(name: name, time: time\.text, room: TimeRow\.room\)/)
+    expect(row).toMatch(/\n\s*Text\(name\)\n\s*\.font\(MWFont\.plex\(size\.name \* s\)\)/)
+    expect(row.match(/let name = /g)).toHaveLength(1)
     // The large widget's header, when Dhuhr is next, says the same (Opus review); the page's next-prayer card too.
     expect(swift).toContain('Text(next.time.sunan?.name ?? next.time.name)')
     expect(page).toMatch(/const nameOf = \(n: Five\) => sunanRowName\(n, s\.prayers\[n\], lang, friday\)/)
