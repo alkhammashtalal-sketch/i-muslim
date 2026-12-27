@@ -38,7 +38,8 @@
   line-height: 2.2;
   text-align: center;
 }
-.nm-ref {
+/* (not .nm-ref: that is the names' list's, v2/daily/names/name-day.css, whose references stood in the middle after this page) */
+.nm-verse {
   font-size: 0.8125rem;
   color: var(--muted);
   text-align: center;

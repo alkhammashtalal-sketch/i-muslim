@@ -2,7 +2,8 @@
  * 18:40), read only in a build with VITE_POLISH_MOSQUES=on. The frame, the buttons, the tags and the switch are the
  * premium pages' own (premium-empty.css, mawaqif-premium.css); these are the screen's own parts. Every text 13 px or
  * more, every target 44 px or more (CLAUDE.md §8). */
-.mp .pe-main {
+/* (the page is .msq: .mp is a page of the mushaf, quran/mushaf/mushaf.css, whose sheet the app reads first; and its line .mp-line) */
+.msq .pe-main {
   gap: 0;
 }
 .mp-name {
@@ -187,7 +188,7 @@
   font-size: 0.875rem;
   color: var(--pe-muted);
 }
-.mp-line {
+.mp-way {
   display: grid;
   grid-template-columns: 1fr auto 1fr auto 1fr;
   align-items: center;
@@ -728,7 +729,7 @@
   align-items: center;
   min-height: 44px;
 }
-.mp .dt-privacy {
+.msq .dt-privacy {
   margin-top: 8px;
   color: var(--pe-muted);
 }

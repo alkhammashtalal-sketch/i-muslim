@@ -201,7 +201,7 @@ function TripCard({ trip, tz, now }: { trip: Trip; tz: string; now: number }) {
         </span>
         <span className="mp-trip-in">{fill(s.inDuration, { d: duration(trip.adhan - now, lang, s) })}</span>
       </div>
-      <ol className="mp-line" data-testid="mp-line">
+      <ol className="mp-way" data-testid="mp-line">
         <li className="mp-stop is-leave">
           <span className="mp-stop-l">{P.stopLeave}</span>
           <span className="mp-stop-t" data-testid="mp-leave-at">
@@ -723,7 +723,7 @@ export default function MosquesPremium() {
   ) : null
 
   const page = (
-    <PremiumPage title={s.mosquesTitle} testId="mp-page" className="mp" whole={MP_WHOLE} frames={MP_FRAMES}>
+    <PremiumPage title={s.mosquesTitle} testId="mp-page" className="msq" whole={MP_WHOLE} frames={MP_FRAMES}>
       <div className="mp-placerow">
         <button type="button" className="mp-place" onClick={() => setSheet(true)} aria-label={fill(s.changePlace, { place: s.around })} data-testid="mp-place">
           <IcPin />

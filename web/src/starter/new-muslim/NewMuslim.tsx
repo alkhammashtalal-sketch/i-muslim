@@ -80,7 +80,7 @@ export function TextCard({ id, lang, tr }: { id: string; lang: Lang; tr: LangTex
         <blockquote className="nm-ayah" lang="ar" dir="rtl" role="text">
           {ayahTied(a.text)}
         </blockquote>
-        <figcaption className="nm-ref">{fill(S.ayahRef, { ref })}</figcaption>
+        <figcaption className="nm-verse">{fill(S.ayahRef, { ref })}</figcaption>
         {lang === 'ar' ? (
           <details className="nm-tafsir">
             <summary>{MUYASSAR_AR}</summary>
