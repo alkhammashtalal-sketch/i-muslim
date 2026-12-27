@@ -30,7 +30,7 @@ for (const at of ['light', 'dark'] as const) {
   test(`an answer asked on the home wears the whole of «حبر» (${at})`, async ({ page }) => {
     await page.emulateMedia({ colorScheme: at, reducedMotion: 'reduce' })
     await setup(page, 'ar', 'md', [])
-    await page.addInitScript((dark) => localStorage.setItem('muslim.style.v1', JSON.stringify({ style: 'ink', appearance: dark ? 'dark' : 'light' })), at === 'dark')
+    await page.addInitScript((dark) => localStorage.setItem('muslim.style.v1', JSON.stringify({ style: 'ink', appearance: dark ? 'night' : 'day' })), at === 'dark')
     const answer = SCREENS.find((s) => s.name === 'answer')!
     await load(page, { ...answer, open: undefined }, 'ar')
     expect(await homeMark(page), 'the home has its mark').toBe(true)
