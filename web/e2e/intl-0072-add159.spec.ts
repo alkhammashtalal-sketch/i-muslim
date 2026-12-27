@@ -16,7 +16,9 @@ test.beforeEach(({ page }) => pinLook(page))
 // never the root locale's «M11».
 //   INTL_TAG=after BASE_URL=http://127.0.0.1:<port> npx playwright test e2e/intl-0072-add159.spec.ts --project=mobile
 test.skip(/workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never a deployed link')
-test.use({ serviceWorkers: 'block' })
+// the card follows the phone's own day, and `greg` below reads Riyadh's: on a machine in UTC the two are a day apart from midnight to three
+// in Riyadh (GitHub, 28 December 2026)
+test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh' })
 
 const LANGS = (process.env.INTL_LANGS ?? 'ps,ha,so,bs').split(',')
 const TAG = process.env.INTL_TAG ?? 'after'
