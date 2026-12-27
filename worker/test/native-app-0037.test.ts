@@ -5,7 +5,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { DatabaseSync } from 'node:sqlite'
-import { describe, expect, it } from 'vitest'
+import { describe, expect, it, vi } from 'vitest'
 import type { Lang, PassageResponse } from '../../shared/api'
 import { appFileOf, REVIEWED_LANGS } from '../../shared/app-files'
 import { pushMessage } from '../../web/src/daily/notify-text'
@@ -266,7 +266,26 @@ describe('4. /config/hijri.json and the reviewed translations through /api/, the
     expect(ayat).toBeGreaterThan(500_000)
     expect(saved).toBeGreaterThan(8_000_000)
   })
-  it('… a silence between two ayat, a file that is not in that form, the reciter’s list; and the only place that reads a timing counts it out', () => {
+  it('… the player itself, given the app’s copies, has the published times: every reciter, every sura (the reviewer’s test)', async () => {
+    const whole = (href: string) => fs.readFileSync(path.join(PUBLIC, href), 'utf8')
+    vi.stubGlobal('fetch', async (href: string) => new Response(appCopyOf(href.slice(1), whole(href))))
+    try {
+      const { prime, RECITERS, setReciter } = await import('../../web/src/quran/recitation')
+      const wrong: string[] = []
+      let n = 0
+      for (const r of RECITERS)
+        for (const s of (setReciter(r.read), r.suras)) {
+          const href = `/recitation/${r.read}/${s}.json`
+          if (JSON.stringify(await prime(s)) !== whole(href)) wrong.push(href)
+          n++
+        }
+      expect(wrong).toEqual([])
+      expect(n).toBeGreaterThan(10_000)
+    } finally {
+      vi.unstubAllGlobals()
+    }
+  })
+  it('… a silence between two ayat, a file that is not in that form, the reciter’s list; and no other file of the app asks for a timing', () => {
     const rel = 'recitation/20/112.json'
     const t = '{"sura":112,"read":20,"audio":"x","ayat":[[1,4900,7540],[2,7540,10720],[3,11000,13080],[4,13000,16120]],"basmala":[0,4900]}'
     expect(appCopyOf(rel, t)).toBe('{"sura":112,"read":20,"audio":"x","ayat":[[4900,2640],3180,[280,2080],[-80,3120]],"basmala":[0,4900]}')
@@ -276,8 +295,7 @@ describe('4. /config/hijri.json and the reviewed translations through /api/, the
     expect(ayatOf([])).toEqual([])
     for (const x of ['{"ayat":[[2,0,5]]}', '{"ayat":[[1,0,5.5]]}', '{"ayat":[[1,0]]}', '{"ayat":[1,2]}', '{"ayat": [[1,0,5]]}', '{"suras":[1]}', '{}']) expect(appCopyOf(rel, x), x).toBe(x)
     for (const other of ['recitation/20/index.json', 'api/qf/recitation/20/112.json', 'recitation/x/1.json']) expect(appCopyOf(other, t), other).toBe(t)
-    expect(read('web/src/quran/recitation.ts')).toContain('.then((t) => ({ ...t, ayat: ayatOf(t.ayat) }))')
-    const src = (fs.readdirSync(path.join(WEB, 'src'), { recursive: true }) as string[]).filter((f) => /\.tsx?$/.test(f) && /`\/recitation\//.test(read(`web/src/${f}`)))
+    const src = (fs.readdirSync(path.join(WEB, 'src'), { recursive: true }) as string[]).filter((f) => /\.tsx?$/.test(f) && /['"`}]\/recitation\//.test(read(`web/src/${f}`)))
     expect(src.sort()).toEqual(['quran/downloads.ts', 'quran/recitation.ts'])
   })
 })

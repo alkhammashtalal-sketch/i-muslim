@@ -3,6 +3,7 @@ import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { DIST, nativeApp } from './helpers/native-offline'
 import { OFFLINE_LINE } from '../src/offline-line/strings'
+import { ayatOf } from '../src/native/app-copy'
 import { DOWNLOADS } from '../src/quran/download-strings'
 import { openSettings } from './helpers/look'
 import { closeSheet, openOptions } from './helpers/reader-options'
@@ -195,6 +196,26 @@ test('«اسأل»: one calm line and the button to ask again, no alert', async 
   await expect(line).toContainText(OFFLINE_LINE.fr.connect)
   await expect(line.locator('.btn')).toBeVisible()
   await noAlert(page)
+})
+
+test('recitation: the app carries a timing with each end written once, and the ayat are lit at the published times', async ({ context, page }) => {
+  // src/native/app-copy.ts: the app's file is shorter; what the player follows is the published file's
+  const rel = 'recitation/54/112.json'
+  const inApp = JSON.parse(fs.readFileSync(path.join(DIST, rel), 'utf8')) as { ayat: Parameters<typeof ayatOf>[0] }
+  const whole = JSON.parse(fs.readFileSync(path.resolve(import.meta.dirname, '../public', rel), 'utf8')) as { ayat: [number, number, number][] }
+  expect(inApp.ayat.some((a) => typeof a === 'number')).toBe(true)
+  expect({ ...inApp, ayat: ayatOf(inApp.ayat) }).toEqual(whole)
+  const [, second, third] = whole.ayat
+  expect(third[1], 'the silent file is eight seconds long').toBeLessThan(8000)
+  await nativeApp(context, page, { lang: 'ar', online: true, net: (u) => (/mp3quran\.net$/.test(u.hostname) ? { body: SILENCE, type: 'audio/mpeg' } : null) })
+  await open(page, '/quran/112?lang=ar')
+  await page.locator('.listen-bar .listen-main').click()
+  await expect(page.locator('#a-1.is-reciting')).toBeVisible({ timeout: 10_000 })
+  await expect(page.locator('#a-2.is-reciting')).toBeVisible({ timeout: 10_000 })
+  const from = Date.now()
+  await expect(page.locator('#a-3.is-reciting')).toBeVisible({ timeout: 10_000 })
+  // the second ayah as long as it is recited (the polling's own steps apart)
+  expect(Math.abs(Date.now() - from - (second[2] - second[1]))).toBeLessThan(900)
 })
 
 for (const os of ['ios', 'android'] as const)
