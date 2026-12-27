@@ -15,6 +15,8 @@ import os from 'node:os'
 import path from 'node:path'
 
 const LAST = 286, COLS = 12, CELL = 32, AT = 8
+/** On the phone's own screen the table stands this much lower, clear of the clock's line, with a corner of a colour the app has nowhere. */
+const LOWER = 48, CORNER = 6
 const arabic = (n) => String(n).replace(/\d/g, (d) => String.fromCharCode(0x660 + Number(d)))
 
 /** Run on the phone's page: the table of one place; says the face, the size and the weight its numbers have there. */
@@ -27,8 +29,10 @@ const TABLE = (place, how) => `(async () => {
   g.id = 'nums-check'
   g.style.cssText = 'position:fixed;left:0;top:0;right:0;bottom:0;background:#fff;z-index:2147483647;overflow:hidden'
   w.className = ${JSON.stringify(place)}
-  w.style.cssText = 'display:block;position:absolute;left:${AT}px;top:${AT}px;width:${COLS * CELL}px;height:800px;margin:0;padding:0;border:0;background:#fff;transform:none;animation:none;opacity:1;visibility:visible;max-width:none;max-height:none;overflow:visible;direction:ltr'
-  g.appendChild(w); document.body.appendChild(g)
+  w.style.cssText = 'display:block;position:absolute;left:${AT}px;top:${LOWER + AT}px;width:${COLS * CELL}px;height:800px;margin:0;padding:0;border:0;background:#fff;transform:none;animation:none;opacity:1;visibility:visible;max-width:none;max-height:none;overflow:visible;direction:ltr'
+  const z = document.createElement('div')
+  z.style.cssText = 'position:absolute;left:0;top:${LOWER}px;width:${CORNER}px;height:${CORNER}px;background:#ff00ff'
+  g.appendChild(z); g.appendChild(w); document.body.appendChild(g)
   const cut = ${JSON.stringify(how)}, ar = (n) => String(n).replace(/[0-9]/g, (d) => String.fromCharCode(0x660 + Number(d)))
   if (cut === 'canvas') {
     const c = document.createElement('canvas'), k = devicePixelRatio, x = c.getContext('2d'), face = '"KFGQPC Hafs"'
@@ -74,6 +78,14 @@ function drawnHere({ family, size, weight }, dpr) {
   execFileSync(process.env.CHROME || 'google-chrome', ['--headless=new', '--no-sandbox', '--hide-scrollbars', '--disable-gpu', '--font-render-hinting=none', '--disable-lcd-text', `--force-device-scale-factor=${dpr}`, '--window-size=420,820', '--virtual-time-budget=8000', `--user-data-dir=${path.join(dir, 'p')}`, `--screenshot=${out}`, `file://${path.join(dir, 'own.html')}`], { stdio: 'ignore', timeout: 120_000 })
   made.set(key, fs.readFileSync(out))
   return made.get(key)
+}
+/** The picture from the table's corner on, wherever the page stands on the screen. */
+function fromCorner(img) {
+  for (let y = 0; y < img.h / 3; y++) {
+    const [r, g, b] = img.at(2, y)
+    if (r > 230 && g < 40 && b > 230) return { w: img.w, h: img.h - y, at: (x, q) => img.at(x, q + y) }
+  }
+  throw new Error('the table is not on the screen')
 }
 const N = 28
 /** Each cell's ink, brought to one square by its own box (its height and width in one measure): what is written, wherever it stands. */
@@ -127,7 +139,7 @@ export function misread(phone, own, dpr) {
 }
 
 /** The round: `hands` are page.mjs's own (the phone's page, its picture, what is said and counted). */
-export async function numbers({ js, seed, start, go, picture, say, fail, png }) {
+export async function numbers({ js, seed, start, go, picture, screen, say, fail, png }) {
   const ink = ['is-reading', 'ayah-sheet', 'rdd-preview', 'mp-fallback', 'aq-reply', 'dhikr-ayat']
   let turns = null
   for (const [look, places] of [['ink', ink], ['ornate', ['mushaf-text', 'dhikr-ayat', '']]]) {
@@ -154,8 +166,10 @@ export async function numbers({ js, seed, start, go, picture, say, fail, png }) 
           for (let i = 0; i < face.file; i += 200_000) b += await js(`window.__nums.slice(${i}, ${i + 200_000})`)
           shot = Buffer.from(b, 'base64')
           fs.writeFileSync(path.join(process.env.OUT, `${name}.png`), shot)
-        } else shot = await picture(name)
-        const wrong = misread(png(shot), png(drawnHere(face, dpr)), dpr)
+          shot = png(shot)
+          // Android 10's web view (74) gives no picture of its page: the phone's own screen then, which is what a person sees
+        } else shot = fromCorner(png(chrome < 80 ? await screen(name) : await picture(name)))
+        const wrong = misread(shot, png(drawnHere(face, dpr)), dpr)
         if (how === 'uncured') {
           turns = wrong.length
           if (chrome < 99 && wrong.length < 200) fail(`the check is blind: without the cure it reads only ${wrong.length} wrong on web view ${chrome}`)

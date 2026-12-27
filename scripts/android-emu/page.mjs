@@ -1142,7 +1142,7 @@ if (what === 'numbers') {
     fs.writeFileSync(path.join(OUT, `${name}.png`), b)
     return b
   }
-  await numbers({ js, seed, start, go, picture: whole, say, png, fail: (s) => (bad++, say(`FAIL ${s}`)) }).catch((e) => (bad++, say(`FAIL the numbers stopped: ${e.message.split('\n')[0]}`)))
+  await numbers({ js, seed, start, go, picture: whole, screen: async (name) => (await sleep(4000), shot(name), fs.readFileSync(path.join(OUT, `${name}.png`))), say, png, fail: (s) => (bad++, say(`FAIL ${s}`)) }).catch((e) => (bad++, say(`FAIL the numbers stopped: ${e.message.split('\n')[0]}`)))
   process.exit(bad ? 1 : 0)
 }
 if (what === 'tile') {
