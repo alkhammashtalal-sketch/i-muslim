@@ -432,30 +432,20 @@ export async function icon({ js, seed, start, go, attach, press, until, sh, adb,
     say(`   the app's widgets on the home screen: ${bound() || 'none'}`)
   }
 
-  await scene('a new install, in Ramadan', async () => {
-    setDate('2027-02-10T11:40:00+03:00')
-    await home()
-    ORD = entries().join()
-    is(/^(IconDefault|MainActivity)$/.test(ORD), 'one entry, the ordinary icon’s', ORD)
-    is(await putOnHome('new'), 'the icon is carried to the home screen')
-    await putWidget('new')
-    seedIt()
-    await start()
-    await sleep(2000)
-    await pin()
-    await dragOut('new')
-    await ramadan('new', { whole: true })
-  })
-  await scene('after Ramadan', () => after('new', 'back'))
+  ORD = entries().join()
+  is(/^(IconDefault|MainActivity)$/.test(ORD), 'the app under test has one entry, the ordinary icon’s', ORD)
+  const fresh = async (apk) => {
+    adb('uninstall', ID)
+    await sleep(3000)
+    adb('install', '-r', '-g', apk)
+    quiet(() => sh(`appops set ${ID} SCHEDULE_EXACT_ALARM allow`))
+    quiet(() => sh(`cmd notification allow_dnd ${ID}`))
+  }
   /** The app as every version to 1.3.4 had it, on the home screen with a widget, a pinned dhikr and a dragged shortcut. */
   const older = async (name) => {
     const old = process.env.OLD_APK
     if (!old || !fs.existsSync(old)) throw new Error('no older app')
-    adb('uninstall', ID)
-    await sleep(3000)
-    adb('install', '-r', '-g', old)
-    quiet(() => sh(`appops set ${ID} SCHEDULE_EXACT_ALARM allow`))
-    quiet(() => sh(`cmd notification allow_dnd ${ID}`))
+    await fresh(old)
     setDate('2027-02-10T11:30:00+03:00')
     is(entries().join() === 'MainActivity', 'the older app’s entry is MainActivity', entries().join(', '))
     is(await putOnHome(name), 'the icon is carried to the home screen')
@@ -512,4 +502,19 @@ export async function icon({ js, seed, start, go, attach, press, until, sh, adb,
     if (kept) await dragged('after the change, on that home screen', 'stopped-ramadan')
     await pinned('after the change, on that home screen')
   })
+  // last, for its lock: Android 10's own machine froze at the waking of the screen (run 52127413184), and nothing after it was seen
+  await scene('a new install, in Ramadan', async () => {
+    await fresh(process.env.APK)
+    setDate('2027-02-10T11:40:00+03:00')
+    is(entries().join() === ORD, 'one entry, the ordinary icon’s', entries().join(', '))
+    is(await putOnHome('new'), 'the icon is carried to the home screen')
+    await putWidget('new')
+    seedIt()
+    await start()
+    await sleep(2000)
+    await pin()
+    await dragOut('new')
+    await ramadan('new', { whole: true })
+  })
+  await scene('after Ramadan', () => after('new', 'back'))
 }
