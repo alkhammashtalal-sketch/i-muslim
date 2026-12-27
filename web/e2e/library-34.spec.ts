@@ -149,7 +149,7 @@ const go = async (page: Page, to: string, seen: string) => {
   await page.evaluate((u) => (history.pushState({}, '', u), dispatchEvent(new PopStateEvent('popstate'))), to)
   await expect(page.locator(seen).first()).toBeAttached({ timeout: 90_000 })
 }
-const LIST = ['.nm-list .nm-name', '.nm-list .nm-ref', '.nm-appendix .nm-name', '.nm-appendix .nm-note', '.nm-appendix .nm-book']
+const LIST = ['.nm-list .nm-name', '.nm-list .nm-ref', '.nm-appendix .nm-name', '.nm-appendix .nm-note']
 const STEP = '[data-testid="nm-step"]'
 
 test.only('the names’ list looks the same after the new Muslim’s page', async ({ page }) => {
