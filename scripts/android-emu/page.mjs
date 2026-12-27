@@ -257,7 +257,8 @@ async function journey() {
     const p = await read()
     is(p.kind === kind && p.on.length === 4 && p.wide <= 0, `${name}: the page is up, as ${kind}`, JSON.stringify(p))
     shot(`${name}-top`)
-    await js(`${J}.scrollTop = 1e6`)
+    // what moves is the part inside it (.jr-sc) since 27 December, the page itself before
+    await js(`(${J}.querySelector('.jr-sc') || ${J}).scrollTop = 1e6`)
     await sleep(1200)
     shot(`${name}-foot`)
     const foot = JSON.parse(await js(`JSON.stringify([...${J}.querySelectorAll('[data-testid=journey-start], [data-testid=journey-later]')].map((e) => { const r = e.getBoundingClientRect(); const t = document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2); return { h: Math.round(r.height), end: Math.round(innerHeight - r.bottom), under: !!t && e.contains(t) } }))`))
@@ -274,6 +275,7 @@ async function journey() {
     await until('the page closed', `!${J}`, 60_000)
     await sleep(3000)
     shot('update-after')
+    is((await js(HERO)) >= 300, 'the home behind it is whole, its top too', `${await js(HERO)} high`)
     const done = (await kept('muslim.journey.v1'))?.done
     is(done?.how === 'later' && done?.kind === 'upgrade', 'told once, kept', JSON.stringify(done))
     say(`   the phone holds ${alarms()} lines of alarms for the app after it`)
@@ -305,6 +307,7 @@ async function journey() {
     is(!(await read()).up && front(), 'every request answered, the page closes by itself on the app')
     await sleep(4000)
     shot('fresh-after')
+    is((await js(HERO)) >= 300, 'the home behind it is whole, its top too', `${await js(HERO)} high`)
     is((await kept('muslim.journey.v1'))?.done?.how === 'start', 'told once, kept', JSON.stringify(await kept('muslim.journey.v1')))
     say(`   the place: ${JSON.stringify(await kept('muslim.place.v1'))}; the bells: ${JSON.stringify((await kept('muslim.push.v1'))?.bells ?? null)}; the phone holds ${alarms()} lines of alarms for the app`)
   })
@@ -477,6 +480,12 @@ const STANDS = `(() => {
   const long = [document.scrollingElement, ...document.querySelectorAll('.dt-screen, .thread, .shell, main')].filter((e) => e && e.scrollWidth > e.clientWidth + 1 && !/auto|scroll/.test(getComputedStyle(e).overflowX)).map((e) => name(e) + ' ' + e.scrollWidth + ' of ' + e.clientWidth)
   return JSON.stringify({ at: location.pathname + location.hash, W, H, letters, wide: wide.slice(0, 6), long, boxes })
 })()`
+/** Boxes given a height that came to nothing with something in them: a height the web view could not work out. On Android 10 the
+ *  home's whole top (the arch, the date, «مسلم», the two buttons) was gone this way, its height a calc() with a variable of max(),
+ *  and the round of 25 December passed the page: it read letters, and there were enough of them below. */
+const FLAT = `JSON.stringify([...document.querySelectorAll('main [style*="height"], .shell [style*="height"], [data-testid=mihrab-hero-box]')].filter((e) => { const h = e.style.height; return h && !/^0(px)?$/.test(h) && e.childElementCount && e.getBoundingClientRect().height < 1 && getComputedStyle(e).display !== 'none' && e.parentElement.getClientRects().length }).map((e) => (e.dataset.testid || e.className || e.tagName) + ' (' + e.style.height + ')').slice(0, 4))`
+/** The home as it stands: its top is there, and as high as an arch is. */
+const HERO = `(() => { const e = document.querySelector('[data-testid=mihrab-hero-box]'); return e ? Math.round(e.getBoundingClientRect().height) : -1 })()`
 /** The page's own scroller moved by that much: the tallest there is. */
 const DOWN = (y) => `(() => { const s = [document.scrollingElement, ...document.querySelectorAll('*')].filter((e) => e && e.scrollHeight > e.clientHeight + 40 && (e === document.scrollingElement || /auto|scroll/.test(getComputedStyle(e).overflowY))).sort((a, b) => b.clientHeight * b.clientWidth - a.clientHeight * a.clientWidth || b.scrollHeight - a.scrollHeight)[0]; if (!s) return 0; const was = s.scrollTop; s.scrollTop = was + ${y}; return s.scrollTop - was })()`
 const picture = async (name) => {
@@ -518,7 +527,9 @@ async function walk(lang) {
       await js('document.fonts.ready.then(() => 1)')
       await sleep(400)
       s = JSON.parse(await js(STANDS))
-      all.pages[key] = { ...s, thrown: [...thrown] }
+      const flat = JSON.parse(await js(FLAT))
+      const hero = key === 'home' ? await js(HERO) : null
+      all.pages[key] = { ...s, flat, hero, thrown: [...thrown] }
       await picture(`walk-${lang}-${key}`)
       if ((await js(DOWN(800))) > 60) (await sleep(700), await picture(`walk-${lang}-${key}-down`))
       if (['home', 'quran', 'times', 'ask'].includes(key)) shot(`walk-${lang}-${key}-phone`)
@@ -528,7 +539,7 @@ async function walk(lang) {
       // the same boxes as the page before it: that page still stands there, whatever the address says
       const same = JSON.stringify(s.boxes) === before
       before = JSON.stringify(s.boxes)
-      why = same && last !== '=' ? 'the page before it still stands there' : s.letters < 20 ? `nothing to read on it (${s.letters} letters)` : ![to, ...also].includes(s.at) ? `it is at ${s.at}` : thrown.length ? `threw ${thrown.length}: ${thrown[0]}` : past.length ? `past the phone's side: ${past.slice(0, 3).join(', ')}` : ''
+      why = same && last !== '=' ? 'the page before it still stands there' : hero !== null && hero < 300 ? `the home’s top is ${hero} high` : flat.length ? `nothing of the height of ${flat.join(', ')}` : s.letters < 20 ? `nothing to read on it (${s.letters} letters)` : ![to, ...also].includes(s.at) ? `it is at ${s.at}` : thrown.length ? `threw ${thrown.length}: ${thrown[0]}` : past.length ? `past the phone's side: ${past.slice(0, 3).join(', ')}` : ''
       if (touch) (await back(), await sleep(1800))
     } catch (e) {
       why = `stopped, ${e.message.split('\n')[0]}`
