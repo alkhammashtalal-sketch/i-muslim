@@ -976,7 +976,7 @@ describe('the four arbiters in one plan (merge with ramadan-148, then the chain 
     const { goalAlertId } = await import('../../web/src/daily/goal-reminders')
     const { nmAlertId } = await import('../../web/src/starter/new-muslim/premium/nm-reminder')
     const { reschedule } = await import('../../web/src/native/notify')
-    const { farPrayers } = await import('../../web/src/native/android/far-prayers')
+    const { farPrayers, RENEW_ID } = await import('../../web/src/native/android/far-prayers')
     let events = C.readEvents(null)
     for (let d = 1; d <= 30; d++) events = C.addEvent(events, { name: `م${d}`, basis: d % 3 ? 'hijri' : 'gregorian', y: d % 3 ? 1448 : 2026, m: 1, d, repeat: 'monthly', remind: (['day', 'dayBefore', 'weekBefore'] as const)[d % 3], time: `${String(7 + (d % 12)).padStart(2, '0')}:15` })
     const ex = { ...EXTRA_DEFAULTS, friday: true, fastBid: true, fastMonThu: true, nameDay: true }
@@ -1017,7 +1017,8 @@ describe('the four arbiters in one plan (merge with ramadan-148, then the chain 
               // the switches off: the settings' plan, the suhoor and the goals as every build budgets them
               for (const f of FLAGS) vi.stubEnv(f, 'off')
               const input = { ...settings, place, method: ctx.method, asr: ctx.asr, lang: ctx.lang, hijriOffset: 0, adhkarTexts: ctx.adhkarTexts, now } as never
-              const far = new Set(ios ? [] : farPrayers(B.planAlerts(input), input).map((a) => a.id))
+              // and the one notice before the last of them
+              const far = new Set(ios ? [] : [...farPrayers(B.planAlerts(input), input).map((a) => a.id), RENEW_ID])
               const off = fakeSystem(ios, far)
               await reschedule(off.api, settings as never, { ...ctx, suhoor: sOf([]) } as never, now, undefined, goals() as never)
               // the three on, each with something to plan

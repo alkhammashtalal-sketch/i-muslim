@@ -17,7 +17,7 @@ import type { AsrSchool, Method, PrayerOptions } from '../daily/prayer'
 import { IOS_PENDING_LIMIT, planAlerts, type AdhkarReminders, type AdhkarTexts, type PlanInput, type PlannedAlert } from './bells'
 import { CALM as CALM_TONE, interruptionLevelFor, soundFor, type AlertSoundKind, type Ready, type SoundChoice, type TimeSensitiveSetting } from './alert-sounds'
 import { entryChannel } from './android/alert-channels'
-import { farPrayers } from './android/far-prayers'
+import { farPrayers, renewNotice, type RenewNotice } from './android/far-prayers'
 import { wholeText } from './android/notify-android'
 import { anyEventAlert, type MyEvents } from './my-calendar'
 import { anyExtraOn, isReminderKind, REMINDER_KINDS, SEASON_IDS, SEASON_KIND, type EidLate, type ExtraReminders } from './reminders'
@@ -288,6 +288,20 @@ export const toQiblaNotification = (a: QiblaAlert, exact: boolean, platform?: Al
   ...(platform ? soundFor('adhkar', sound?.choice ?? 'system', platform, sound?.ready ?? {}) : {}),
 })
 
+/** Android's «افتح التطبيق لتحديث المواقيت» before its last planned prayer (far-prayers.ts), with the reminders' quiet
+ *  sound (the adhkar's: soundFor), never the adhan's; a tap opens the prayer times. */
+export const toRenewNotification = (a: RenewNotice, exact: boolean, sound?: AlertContext['sound']) => ({
+  id: a.id,
+  title: a.title,
+  body: a.body,
+  schedule: { at: new Date(a.at), allowWhileIdle: true },
+  isExactNotification: exact,
+  extra: { url: a.url, kind: a.kind } as Record<string, unknown>,
+  ...ANDROID_ICON,
+  ...wholeText(a.body),
+  ...soundFor('adhkar', sound?.choice ?? 'system', 'android', sound?.ready ?? {}),
+})
+
 /** A goal's reminder as the plugin's notification (the iPhone; Android rings them through its own receiver,
  *  GoalReceiver.java): the alert's name, «أهدافي» under it, the chosen sound (the calm tone, the phone's, vibration only
  *  through the silent file, or silent: no sound at all), «تم» and «ذكّرني» under it, and for «منبّه» where AlarmKit is
@@ -435,6 +449,7 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
   }
   // Android alone: the prayers, and nothing else, go on past the plan's 64, for a phone left closed (far-prayers.ts).
   const far = ctx.platform === 'android' && settingsOn && input ? farPrayers(plan, input) : []
+  const renew = ctx.platform === 'android' && settingsOn && input ? renewNotice([...plan, ...far], input) : null
   await cancelAll(api)
   // Android and the web: as before, with nothing at or before now + 5 s (point 4).
   const shown = ahead([...base, ...far].filter((a) => !alarmRings(a, ctx)))
@@ -444,6 +459,7 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
   if (!goals?.alarms) notifications.push(...later.map((a) => toGoalNotification(a, exact, ctx.platform)))
   if (nmFit) notifications.push(...nmAlerts.map((a) => toNmNotification(a, exact, ctx.platform, ctx.sound)))
   if (qiblaFit) notifications.push(...qiblaAlerts.map((a) => toQiblaNotification(a, exact, ctx.platform, ctx.sound)))
+  if (renew) notifications.push(toRenewNotification(renew, exact, ctx.sound))
   if (notifications.length) await api.schedule({ notifications })
   await ctx.moon?.tell?.(follow).catch(() => undefined)
   // The full adhan's alarms (Android's service, from the same plan) after the notifications.
@@ -455,7 +471,7 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
     const rest = ahead(later).map((a) => toGoalNotification(a, exact, ctx.platform, held.has(a.id)))
     if (rest.length) await api.schedule({ notifications: rest })
   }
-  return shown.length + later.length + nmAlerts.length + qiblaAlerts.length
+  return shown.length + later.length + nmAlerts.length + qiblaAlerts.length + (renew ? 1 : 0)
 }
 
 /** A tap's own side: `was`, the saved choice before it (C2: a change that only turns things off is saved at once); and
