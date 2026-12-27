@@ -287,11 +287,13 @@ describe('the sun path widget from the right (widget-rtl-140), SunPath.swift com
     const ms = read(`${W}/ManuscriptSun.swift`)
     expect(ms).toContain('if let k = keep, k.holds(Double(x), Double(s.1), pad: Double(s.2) + 2) { continue }')
     // A and B: the four-pointed stars placed as the reference places them, by the same generator and the same avoided boxes
-    expect(ms.match(/sparks: size == \.small \? list\.count : size == \.medium \? 22 : 34, avoid: b\.hung\)/g)?.length).toBe(2)
+    expect(ms.match(/sparks: size == \.small \? list\.count : size == \.medium \? 22 : 34, headingEnd: MSParts\.headingEnd\(b, geo, cd: size == \.large \? 28 : 26\), avoid: b\.hung\)/g)?.length).toBe(2)
     expect(ms).toContain('radii: [3, 3.5, 4, 5, 6.5], ops: [0.55, 0.7, 0.9])')
     expect(ms).toContain('n: sparks, box: starBox, avoid: keep + [moonBox, horizon] + avoid')
     // the heading's column reaches the frame at its start: no star before the first word, where it read as a full stop
     expect(ms).toContain('if rtl { column.x1 = Double(W) } else { column.x0 = 0 }')
+    // and past the words where they are longer than the column (Russian, Uzbek): both looks give the measured end
+    expect(ms).toContain('if rtl { column.x0 = min(column.x0, Double(W) - end) } else { column.x1 = max(column.x1, end) }')
   })
 
   // ---- prayer times untouched ----
