@@ -19,6 +19,7 @@
 #   bars    the page's place between the phone's bars, on a web view older than 140: it never moves, whatever changes them
 #   typing  what is drawn while a person types, in pictures: a plain page, the home, and the home without one kind of style at a time
 #   cure    the band of the home drawn twice over the keyboard (web views 124 to 134): as it is, and with two ways of drawing it anew
+#   files   a backup saved and read again, and a question by voice, on the web view the phone has
 #   tile    the home, whose pieces web views 124 to 134 show in the wrong place: as it is, and without one kind of thing at a time
 #   field   the question's field on the home, pressed eight times: over the keyboard or under it, and all that moves, frame by frame
 #   cloud.sh build | cloud.sh <check>. APP: the checkout under test. OUT: what is uploaded. API: 29, 34, 35, 36, 37.0.
@@ -372,6 +373,11 @@ typing() {
 }
 field() { typing 8; }
 cure() { typing -4; }
+files() {
+  ready
+  timeout 1800 node "$HERE/page.mjs" files || { [ $? = 124 ] && log "FAIL files: not done in 30 minutes"; BAD=1; }
+  crashes
+}
 tile() {
   ready
   log "the web view: $(sh_ dumpsys webviewupdate | grep 'Current WebView' | tail -1 | tr -d '\r')"
@@ -389,7 +395,7 @@ walk() {
   crashes
 }
 
-case "${1:-}" in build | back | journey | bars | typing | field | cure | tile | exact | audio | listen | restart | tap | walk) ;; *) echo "cloud.sh build | back | journey | bars | typing | field | exact | audio | listen | restart | tap | walk" >&2; exit 2 ;; esac
+case "${1:-}" in build | back | journey | bars | typing | field | cure | files | tile | exact | audio | listen | restart | tap | walk) ;; *) echo "cloud.sh build | back | journey | bars | typing | field | exact | audio | listen | restart | tap | walk" >&2; exit 2 ;; esac
 if [ "$1" != build ] && [ -z "${GPU:-}" ]; then # the round as a process of its own, once for each drawing mode until its phone lasts
   : "${API:?}" "${APK:?}"; date > "$RES"; r=99
   for g in $GPUS; do

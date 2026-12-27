@@ -119,10 +119,10 @@ async function press(what, thing, ms = 45_000) {
 const SETTINGS = (extra) => ({ lang: 'ar', content: 'ar', fontSize: 'md', simple: false, ...extra })
 const PLACE = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }
 /** The app closed, its kept choices as a user who has been through the welcome would have (Preferences' own file). */
-function seed(settings = {}, { told = true } = {}) {
+function seed(settings = {}, { told = true, more = {} } = {}) {
   sh(`am force-stop ${ID}`)
   // past the welcome, and past what the first opening tells is newly on, which covers the home (v2/journey; 1.4.0)
-  const keys = { 'muslim.welcome.v1': '1', 'muslim.journey.v1': JSON.stringify({ v: 1, asked: {}, dismissed: {}, done: { at: '2026-12-01T00:00:00.000Z', how: 'later', kind: 'upgrade' } }), 'muslim.place.v1': JSON.stringify(PLACE), 'imuslim.settings.v1': JSON.stringify(SETTINGS(settings)), 'storage.moved.v1': '{"at":"2026-12-24","n":0}' }
+  const keys = { 'muslim.welcome.v1': '1', 'muslim.journey.v1': JSON.stringify({ v: 1, asked: {}, dismissed: {}, done: { at: '2026-12-01T00:00:00.000Z', how: 'later', kind: 'upgrade' } }), 'muslim.place.v1': JSON.stringify(PLACE), 'imuslim.settings.v1': JSON.stringify(SETTINGS(settings)), 'storage.moved.v1': '{"at":"2026-12-24","n":0}', ...more }
   // `told` false: a phone of 1.3.5 on the day it is updated, which has never seen that page
   if (!told) delete keys['muslim.journey.v1']
   const x = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/"/g, '&quot;')
@@ -904,6 +904,85 @@ function apart(phone, own) {
   }
   return Math.round(best * 10) / 10
 }
+/** What the app reads out of a file: a backup saved by the app itself and read again by it on a phone without that goal, one that is no
+ *  backup refused, and a question by voice, from what the phone's recorder made of a sound to what is sent and to the field (both were
+ *  dead on Android 10's own web view, which has no Blob.text and no Blob.arrayBuffer: the reviewer, 27 December 2026). */
+async function files() {
+  const TITLE = 'هدف من النسخة'
+  const goals = JSON.stringify([{ id: 'file-1', title: TITLE, createdAt: '2026-12-01', doneDays: ['2026-12-02'], target: 30 }])
+  const kept = () => quiet(() => sh(`cat /data/data/${ID}/shared_prefs/CapacitorStorage.xml`))
+  const verdict = (ok, name, got = '') => {
+    if (!ok) (bad++, quiet(() => shot(`fail-${name.replace(/[^\w]+/g, '-')}`)))
+    say(`${ok ? 'PASS' : 'FAIL'} ${name}${got ? `: ${got}` : ''}`)
+  }
+  const data = async () => {
+    await tap('[data-testid=mihrab-settings]')
+    await until('the backup in the settings', `(() => { const b = document.querySelector('[data-testid=backup-restore]'); return b && !b.disabled })()`)
+    await js(`document.querySelector('[data-testid=backup-settings]').scrollIntoView({ block: 'center' })`)
+    await sleep(1500)
+  }
+  const choose = (text) =>
+    js(`(() => { const t = new DataTransfer(); t.items.add(new File([${JSON.stringify(text)}], 'muslim-backup.json', { type: 'application/json' })); const i = document.querySelector('[data-testid=backup-file]'); i.files = t.files; i.dispatchEvent(new Event('change', { bubbles: true })) })()`)
+  let backup = ''
+  await scene('a backup, saved and read again', async () => {
+    seed({}, { more: { 'muslim.goals.v1': goals } })
+    sh(`rm -rf /data/data/${ID}/cache/share`)
+    await start()
+    say(`   the web view: ${await js(`navigator.userAgent.match(/Chrome\\/[\\d.]+/)[0]`)}`)
+    await data()
+    await tap('[data-testid=backup-save]')
+    for (const end = Date.now() + 60_000; Date.now() < end && !backup; await sleep(1000)) backup = quiet(() => sh(`cat /data/data/${ID}/cache/share/muslim-backup-*.json`))
+    verdict(backup.includes(TITLE), 'the app writes its backup, the goal in it', `${backup.length} letters`)
+    await sleep(3000)
+    shot('backup-shared')
+    sh('input keyevent 4')
+    // another phone: the same app without that goal
+    seed()
+    await start()
+    verdict(!kept().includes(TITLE), 'a phone without that goal')
+    await data()
+    await choose('{"not":"a backup"')
+    await sleep(3000)
+    verdict(await js(`!document.querySelector('[data-testid=backup-confirm]')`), 'a file that is no backup is refused')
+    shot('backup-refused')
+    await choose(backup)
+    await until('the backup is taken for one', `document.querySelector('[data-testid=backup-confirm]')`).then(() => verdict(true, 'the backup is taken for one'), () => verdict(false, 'the backup is taken for one'))
+    shot('backup-asked')
+    await tap('[data-testid=backup-confirm]')
+    for (const end = Date.now() + 60_000; Date.now() < end && !kept().includes(TITLE); ) await sleep(1000)
+    verdict(kept().includes(TITLE), 'the goal is back, kept by the phone')
+  })
+  await scene('a question by voice', async () => {
+    seed()
+    sh(`pm grant ${ID} android.permission.RECORD_AUDIO`)
+    await start()
+    await go('/ask')
+    // a machine has nobody to speak: the phone's recorder is given a tone, and the server's answer is given here
+    await js(`(() => {
+      navigator.mediaDevices.getUserMedia = async () => { const c = new AudioContext(); await c.resume(); const o = c.createOscillator(), d = c.createMediaStreamDestination(); o.frequency.value = 440; o.connect(d); o.start(); return d.stream }
+      const real = window.fetch
+      window.fetch = async (u, i) => {
+        if (!/\\/api\\/transcribe/.test(String((u && u.url) || u))) return real(u, i)
+        const v = new DataView(await new Response(i.body).arrayBuffer())
+        let top = 0
+        for (let k = 44; k + 1 < v.byteLength; k += 2) top = Math.max(top, Math.abs(v.getInt16(k, true)))
+        window.__sent = { head: String.fromCharCode(v.getUint8(0), v.getUint8(1), v.getUint8(2), v.getUint8(3)), rate: v.getUint32(24, true), seconds: (v.byteLength - 44) / 2 / v.getUint32(24, true), top }
+        return new Response(JSON.stringify({ text: 'ما أركان الإسلام' }), { headers: { 'content-type': 'application/json' } })
+      }
+    })()`)
+    const MIC = `[...document.querySelectorAll('.mic-btn')].find((e) => e.getClientRects().length)`
+    await press('the microphone', MIC)
+    await until('it records', `document.querySelector('.mic-btn.is-recording')`)
+    await sleep(4000)
+    shot('voice-recording')
+    await press('the microphone again', MIC)
+    await until('the recording is sent', 'window.__sent', 60_000).catch(() => undefined)
+    const sent = JSON.parse(await js(`JSON.stringify(window.__sent || null)`))
+    verdict(!!sent && sent.head === 'RIFF' && sent.rate === 16000 && sent.seconds > 1 && sent.top > 500, 'what was recorded is read, and sent as sound', JSON.stringify(sent))
+    await until('the words in the field', `[...document.querySelectorAll('textarea, input')].some((e) => e.value.includes('ما أركان الإسلام'))`).then(() => verdict(true, 'its words are in the question’s field'), () => verdict(false, 'its words are in the question’s field'))
+    shot('voice-heard')
+  })
+}
 async function tile() {
   const none = (sel, css) => `${sel}{${css.split(';').map((c) => `${c}!important`).join(';')}}`
   const ALL = '*,*::before,*::after'
@@ -960,6 +1039,11 @@ const what = process.argv[2]
 if (['typing', 'bars'].includes(what)) quiet(() => sh('settings put secure show_ime_with_hard_keyboard 1'))
 if (what === 'typing') {
   await typing(Number(process.argv[3]) || 0)
+  process.exit(bad ? 1 : 0)
+}
+if (what === 'files') {
+  await files()
+  say(bad ? `${bad} not as wanted` : 'all as wanted')
   process.exit(bad ? 1 : 0)
 }
 if (what === 'tile') {
