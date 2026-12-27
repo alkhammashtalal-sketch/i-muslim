@@ -247,3 +247,29 @@ describe('a weak network on iPhone', () => {
     expect(phone.calls.filter((c) => c === 'WidgetBridge.write')).toHaveLength(1)
   }, 60_000)
 })
+
+describe('the notifications refused, the alarms allowed (iOS 26)', () => {
+  const plan = async () => {
+    phone.net = async () => {
+      throw new Error('no network')
+    }
+    phone.allowed = 'denied'
+    await device.rescheduleAlerts('ar')
+  }
+  it('the prayers whose bell is on ring by their alarms, with no notification; the one whose bell is off does not', async () => {
+    push.savePushPrefs({ bells: ['fajr', 'dhuhr', 'maghrib', 'isha'], ward: false })
+    await plan()
+    expect(phone.pending).toEqual([])
+    expect([...new Set(held().map((a) => a.prayer))].sort()).toEqual(['dhuhr', 'fajr', 'isha', 'maghrib'])
+    for (const p of ['fajr', 'dhuhr', 'maghrib', 'isha']) expect(of(p).length, p).toBeGreaterThan(3)
+  })
+  it('every bell off, or no place: no alarm', async () => {
+    push.savePushPrefs({ bells: [], ward: false })
+    await plan()
+    expect(held()).toEqual([])
+    bellsOn()
+    for (const k of [...phone.store.keys()]) if (/place/i.test(k)) phone.store.delete(k)
+    await plan()
+    expect(held()).toEqual([])
+  })
+})

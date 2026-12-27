@@ -363,18 +363,20 @@ export async function reschedule(api: NotifyApi, prefs: AlertPrefs, ctx: AlertCo
   const nmOn = import.meta.env.VITE_POLISH_NEWMUSLIM === 'on' && !!ctx.nm?.length
   // «الشمس فوق الكعبة»'s alerts (B20): only in a build with VITE_POLISH_QIBLA=on; off, this is false.
   const qiblaOn = import.meta.env.VITE_POLISH_QIBLA === 'on' && !!ctx.qibla?.length
+  const input = ctx.place ? { place: ctx.place, bells: prefs.bells, ward: prefs.ward, adhkar: prefs.adhkar, adhkarTexts: ctx.adhkarTexts, extra: prefs.extra, pre: prefs.pre, iqama: prefs.iqama, occasions: prefs.occasions, wird: prefs.wird, stories: prefs.stories, storyContent: ctx.storyContent, hijriOffset: ctx.hijriOffset, eids: ctx.moon && ctx.eids ? onceTold(ctx.eids) : ctx.eids, eidLate: ctx.eidLate, method: ctx.method, asr: ctx.asr, adjust: ctx.adjust, lang: ctx.lang, now } : null
   if ((!settingsOn && !goalAlerts.length && !suhoor.length && !ctx.suhoorLater?.length && !nmOn && !qiblaOn) || (await api.checkPermissions()).display !== 'granted') {
     if (api.apply) await api.apply({ notifications: [] })
     else {
       await cancelAll(api)
       await ctx.moon?.tell?.(null).catch(() => undefined)
     }
-    await onPlan?.([])
+    // The iPhone's adhan alarms go by their own permission (AlarmKit), as the goals' below: with the notifications refused and
+    // the alarms allowed, the prayers whose bell is on still ring. Android's service follows its notifications.
+    await onPlan?.(api.apply && settingsOn && input ? planAlerts(input) : [])
     // A goal's alarm needs no notification permission (AlarmKit asks its own): set after the prayers', or taken away.
     await goals?.alarms?.(goalAlerts.filter((a) => a.style === 'alarm')).catch(() => undefined)
     return 0
   }
-  const input = ctx.place ? { place: ctx.place, bells: prefs.bells, ward: prefs.ward, adhkar: prefs.adhkar, adhkarTexts: ctx.adhkarTexts, extra: prefs.extra, pre: prefs.pre, iqama: prefs.iqama, occasions: prefs.occasions, wird: prefs.wird, stories: prefs.stories, storyContent: ctx.storyContent, hijriOffset: ctx.hijriOffset, eids: ctx.moon && ctx.eids ? onceTold(ctx.eids) : ctx.eids, eidLate: ctx.eidLate, method: ctx.method, asr: ctx.asr, adjust: ctx.adjust, lang: ctx.lang, now } : null
   // One budget (add-on 0072-add280 §4): with no goal reminder, exactly the settings' plan. The suhoor's notifications
   // (where it is not an alarm) in the same budget, after the floor days' prayers; the adhan's alarms below are set from
   // `plan` alone. This is the plan of every build, the premium switches off.
