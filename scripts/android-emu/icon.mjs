@@ -341,6 +341,7 @@ export async function icon({ js, seed, start, go, attach, press, until, sh, adb,
     setDate('2027-02-10T11:30:00+03:00')
     await sleep(2000)
     await start()
+    await go('/') // asked on the home page alone; a dhikr's own page may be where the app was left
     await until('the question', ASK, 90_000)
     await sleep(2500)
     shot(`icon-${name}-question`)
@@ -474,6 +475,25 @@ export async function icon({ js, seed, start, go, attach, press, until, sh, adb,
     say(`   the app's widgets on the home screen: ${bound() || 'none'}`)
     if (!(await onScreen('updated-before-drag'))) await dragOut('updated')
     await ramadan('updated')
+  })
+  /** The Eid of the calendar. Whether the app shows it with nobody having announced it is its own rule (occasions/): what it did is said, and
+   *  whichever icon is up is the one entry, on its place, with all that goes with it. */
+  await scene('the updated app on the first of Shawwal', async () => {
+    setDate('2027-03-09T10:00:00+03:00')
+    await sleep(2000)
+    await start()
+    await go('/')
+    await sleep(9000)
+    shot('icon-updated-eid-open')
+    await home()
+    const e = await changed('IconEid')
+    say(`   on the first of Shawwal the icon is ${e}`)
+    is(entries().length === 1, 'one entry', e)
+    menu('on the first of Shawwal', e)
+    await tapIcon('on the first of Shawwal', 'updated-eid')
+    await pinned('on the first of Shawwal')
+    await dragged('on the first of Shawwal', 'updated-eid')
+    is(alarms().length > 0, 'the prayers are still set', `${alarms().length}`)
   })
   await scene('the updated app after Ramadan', () => after('updated', 'home'))
   await scene('the update with the launcher not running', async () => {
