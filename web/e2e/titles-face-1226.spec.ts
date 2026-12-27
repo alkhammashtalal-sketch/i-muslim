@@ -2,9 +2,11 @@
 // face, where a Russian title and a Turkish «ğ» were drawn in a Times. Arabic and English are to the pixel as they were: each page is
 // taken twice as it is, then with the old face put back over it, and the pictures are the same. The letters alone are in them, every one
 // in its place: Chrome draws a sky, or a frame's curve, a shade otherwise each time a style changes (run 51997773915: 1 to 30 of 255 in one
-// tile of the sky, in no letter). Such a change alone moved one point by 8 of 255 in a line of the interface's own face, on the Ramadan page
-// (run 52070302519), which no title's face reaches: so both pictures are of a page with a style put over it, the one with the faces the
-// page has, the other with the old ones, and nothing but the face is between them. To the pixel still.
+// tile of the sky, in no letter). And of a page already drawn it draws again only the patches a style reaches: at such a patch's edge one
+// point of a line in the interface's own face, which no title's face reaches, came out 8 of 255 otherwise (the Ramadan page, runs
+// 52070302519 and 52071303702; the same page with nothing done to it before is the same to the point under both faces, 52072126632). So
+// each picture is of the page drawn whole again, with a style over it: the faces the page has, then the old ones. To the pixel still, and
+// a third face shows that a change of the face is seen.
 import { expect, test, type Page } from '@playwright/test'
 import { workerRoutes } from './helpers/worker-data'
 
@@ -60,6 +62,20 @@ async function apart(page: Page, a: Buffer, b: Buffer): Promise<string> {
   )
 }
 
+/** The page drawn whole again under this style, and its picture. */
+async function drawn(page: Page, style: string): Promise<Buffer> {
+  const st = await page.addStyleTag({ content: style })
+  await page.evaluate(() => {
+    document.body.style.display = 'none'
+    void document.body.offsetHeight
+    document.body.style.removeProperty('display')
+  })
+  await page.waitForTimeout(400)
+  const shot = await page.screenshot()
+  await st.evaluate((e) => (e as Element).remove())
+  return shot
+}
+
 const PAGES = ['/ask', '/', '/today/times', '/today/calendar', '/today/names', '/today/adhkar', '/today/goals', '/today/ramadan', '/today/newmuslim', '/quran', '/quran/36', '/quran/ward', '/books', '/hadith/4709', '/sources']
 
 for (const lang of ['ar', 'en'])
@@ -67,6 +83,7 @@ for (const lang of ['ar', 'en'])
     test.setTimeout(600_000)
     await page.setViewportSize({ width: 390, height: 2400 })
     const out: string[] = []
+    const seen: string[] = []
     for (const path of PAGES) {
       await open(page, path, lang)
       await page.addStyleTag({ content: LETTERS })
@@ -79,23 +96,17 @@ for (const lang of ['ar', 'en'])
       if (!a.equals(b)) out.push(`${path}: not at rest`)
       const face = () => page.evaluate(() => [document.documentElement, document.querySelector('.mh-page')].map((e, i) => (e ? getComputedStyle(e).getPropertyValue(i ? '--mh-amiri' : '--font-text').trim() : '')))
       const [text, home] = await face()
-      const same = await page.addStyleTag({ content: `:root { --font-text: ${text} !important }${home ? `\n.mh-page { --mh-amiri: ${home} !important }` : ''}` })
-      await page.waitForTimeout(400)
-      const now = await page.screenshot()
-      expect(await face(), `${path}: the page's own faces`).toEqual([text, home])
-      await same.evaluate((e) => (e as Element).remove())
-      const st = await page.addStyleTag({ content: WAS })
-      await page.waitForTimeout(400)
-      const old = await page.screenshot()
-      // (the old face is really over it: not the page's own again)
-      expect((await face())[0], `${path}: the old face`).not.toBe(text)
+      const now = await drawn(page, `:root { --font-text: ${text} !important }${home ? `\n.mh-page { --mh-amiri: ${home} !important }` : ''}`)
+      const old = await drawn(page, WAS)
+      if (!(await drawn(page, `:root { --font-text: monospace !important }\n.mh-page { --mh-amiri: monospace !important }`)).equals(now)) seen.push(path)
       if (!old.equals(now)) {
-        out.push(`${path}: not the same: ${await apart(page, now, old)}; with nothing over it and with its own faces over it: ${await apart(page, b, now)}`)
+        out.push(`${path}: not the same: ${await apart(page, now, old)}; with nothing over it and with its own faces over it, drawn again: ${await apart(page, b, now)}`)
         if (process.env.SHOTS) for (const [n, x] of [['now', now], ['was', old]] as const) (await import('node:fs')).writeFileSync(`${process.env.SHOTS}/face-${lang}${path.replace(/\W/g, '-')}-${n}.png`, x)
       }
-      await st.evaluate((e) => (e as Element).remove())
     }
     expect(out).toEqual([])
+    // pages with a title in that face: another face is seen in them
+    expect(seen.length, `another face is seen in ${seen.join(' ')}`).toBeGreaterThanOrEqual(10)
   })
 
 test('a Russian, an Uzbek and a Turkish title in no Times', async ({ page }) => {
