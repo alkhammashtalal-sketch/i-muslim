@@ -195,6 +195,18 @@ describe('an iPhone before iOS 26 whose app is not opened', () => {
   })
 })
 
+describe('an Eid announced while the app is closed', () => {
+  it('of the list, only the suhoor of a day in doubt waits for the read: the thirtieth of Ramadan, never a prayer', async () => {
+    await opened('2027-02-20T12:00:00+03:00', true)
+    const doubtful = later().filter((i) => new Set(i.globals).size < 5)
+    expect(doubtful.length).toBeGreaterThan(0)
+    expect(doubtful.every((i) => i.kind === 'suhoor')).toBe(true)
+    // the morning of 9 March: the thirtieth, or the Eid if announced on the evening of the eighth
+    expect(doubtful.map((i) => dayIn(i.at))).toContain('2027-03-09')
+    expect(later().filter(five).every((i) => new Set(i.globals).size === 5)).toBe(true)
+  })
+})
+
 describe('the iPhone’s side', () => {
   const APP = '../../web/ios/App/App'
   /** The code without its comments. */
@@ -208,14 +220,22 @@ describe('the iPhone’s side', () => {
     // (none given: the one kept is forgotten)
     expect(code('SuhoorPlanCore.swift')).toContain('else { d.removeObject(forKey: key) }')
   })
-  it('it is put in by the background refresh, after the alarms and the goals, and after «صليت»; never by an open, whose page plans', () => {
+  it('it is put in by the background refresh, after the alarms and before the goals, and after «صليت»; never by an open, whose page plans', () => {
     const bg = code('MuslimBackground.swift')
     const at = bg.indexOf('if reason == "background" { await AlertSerial.run { await AlertPlanner.moonNow(later: true) } }')
-    expect(at).toBeGreaterThan(bg.indexOf('await AlertSerial.run { await GoalActions.topUp() }'))
+    // (the goals after it: they took the room, and with many of them a day only a part of the prayers rang)
+    expect(at).toBeGreaterThan(0)
+    expect(bg.indexOf('await AlertSerial.run { await GoalActions.topUp() }')).toBeGreaterThan(at)
     expect(at).toBeGreaterThan(bg.indexOf('await AdhanAlarmScheduler.renew()'))
     expect(bg.split('later: true')).toHaveLength(2)
     // the refresh is asked for while there is a list
     expect(bg).toContain('if UserDefaults.standard.data(forKey: SuhoorPlanCore.laterKey) != nil { needed = true }')
+    // …and before a suhoor of it whose day may be announced an Eid, for the read that says so; the prayers are right under all
+    // five offsets, and ask for no more than the twelve hours
+    expect(bg).toContain('SuhoorPlanCore.loadMoon(key: SuhoorPlanCore.laterKey).map { SuhoorPlanCore.Moon(items: $0.items.filter { Set($0.globals).count < 5 }) }')
+    expect(bg).toContain('SuhoorPlanCore.moonRefreshAt(doubtful, now: nowMs)')
+    // …and while the adhan's alarms are set, also where the notifications are refused
+    expect(bg).toContain('if !AdhanAlarmConfig.load().sounds.isEmpty { needed = true }')
     const pa = code('PrayerActions.swift')
     const prayed = pa.slice(pa.indexOf('if action == PrayerActionsCore.prayedAction {'), pa.indexOf('let id = mark.map(PrayerActionsCore.snoozeID)'))
     expect(prayed.indexOf('await AlertSerial.run { await AlertPlanner.moonNow(later: true) }')).toBeGreaterThan(prayed.indexOf('PrayerActionsCore.add(m, to: .standard)'))

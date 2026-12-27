@@ -57,8 +57,9 @@ const ctxOf = async (place: Place | null, lang: string, choice = loadSoundPrefs(
   // (add-on 0072-add278 §1; prayer-actions.ts). Never on Android (CLAUDE.md §14).
   if (platform() === 'ios') await import('./prayer-actions').then((m) => m.configurePrayerActions(lang)).catch(() => undefined)
   // iPhone: what comes over the network is waited for a moment only, then the plan goes by what the phone holds, and the
-  // late news plans again (moment.ts; the review of 27 Dec: a first open with a weak network had no alert for a minute).
-  const moment = platform() === 'ios' ? inAMoment(() => void rescheduleAlerts(lang)) : null
+  // late news plans again (moment.ts; the review of 27 Dec: a first open with a weak network had no alert for a minute),
+  // in the language asked for last: the person may have changed it on the welcome while the news was on its way.
+  const moment = platform() === 'ios' ? inAMoment(() => void rescheduleAlerts(asked)) : null
   const sounds = prepareSounds(choice, lang).catch(() => ({}) as Ready)
   const announced = loadServerHijri().catch(() => lastServerHijri())
   const held = () => deviceReady().then((r) => r.ready, () => ({}) as Ready)
@@ -253,9 +254,13 @@ export async function applyTimeSensitive(on: boolean, lang: string) {
   await rescheduleAlerts(lang)
 }
 
+/** The language the last plan was asked in. */
+let asked = 'ar'
+
 /** Plan the alerts again from the saved choice, place and settings (launch, return to the foreground, a change),
  *  read when its turn in the queue comes. Calls that arrive while one is waiting are folded into it. */
 export function rescheduleAlerts(lang: string): Promise<number> {
+  asked = lang
   return queue.reschedule(async () => {
     const ctx = await ctxOf(savedPlace(), lang)
     // The goals' reminders (add-on 0072-add280): their alarms first, then their notifications in the one budget.

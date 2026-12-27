@@ -248,6 +248,28 @@ describe('a weak network on iPhone', () => {
   }, 60_000)
 })
 
+describe('the language changed on the welcome while the news is on its way', () => {
+  it('the last plan is in the language asked for last, whichever plan the news replaces', async () => {
+    bellsOn()
+    const title = () => phone.plans.at(-1)?.notifications.find((n: O) => n.extra.kind === 'dhuhr')?.title as string | undefined
+    for (const [changed, read] of [[800, 2_600], [2_200, 3_200]] as const) {
+      phone.plans = []
+      store.forgetGlobalOffset()
+      phone.net = async (url) => {
+        if (!url.includes('config/hijri')) throw new Error('404')
+        await wait(read)
+        return hijri(0)
+      }
+      void device.rescheduleAlerts('ar')
+      await wait(changed)
+      void device.rescheduleAlerts('en')
+      await wait(read + 3_500)
+      expect(title(), `${changed}/${read}`).toBeTruthy()
+      expect(title()!, `${changed}/${read}`).not.toMatch(/[\u0600-\u06ff]/)
+    }
+  }, 60_000)
+})
+
 describe('the notifications refused, the alarms allowed (iOS 26)', () => {
   const plan = async () => {
     phone.net = async () => {

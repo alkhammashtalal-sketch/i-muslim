@@ -44,10 +44,10 @@ export function farPrayers(plan: readonly PlannedAlert[], input: PlanInput): Pla
 export const RENEW_ID = 2_000_000_285
 export type RenewNotice = { id: number; at: number; kind: 'renew'; title: string; body: string; url: string }
 
-/** «افتح التطبيق لتحديث المواقيت» (the widgets' own words), once, on the last afternoon before the last prayer of `prayers`
- *  (the plan with farPrayers after it); null where none of the five is planned. Half way from Dhuhr to Asr: daylight, and as
- *  far from both as it can be (an hour apart in Oslo's December), since Android 10 and 11 hold back an adhan that comes
- *  within nine minutes of another alarm of the app (AdhanGuardRules.FROM_SDK). */
+/** «افتح التطبيق لتحديث المواقيت» (the widgets' own words), once, on the last late morning before the last prayer of
+ *  `prayers` (the plan with farPrayers after it); null where none of the five is planned. An hour and a quarter before Dhuhr:
+ *  daylight, and more than an hour from every adhan, for a month closed puts the app where Android 10 and 11 allow it one
+ *  alarm an hour. Half way from Dhuhr to Asr, as it was first, held Asr back up to an hour in the northern winter. */
 export function renewNotice(prayers: readonly PlannedAlert[], input: PlanInput): RenewNotice | null {
   const last = lastPrayer(prayers)
   if (!last) return null
@@ -55,7 +55,7 @@ export function renewNotice(prayers: readonly PlannedAlert[], input: PlanInput):
   const today = ymdIn(new Date(last), place.timeZone)
   const at = [0, -1]
     .map((k) => dayTimes(place, addDays(today, k), { method, asr, adjust }))
-    .map((t) => (t.dhuhr.getTime() + t.asr.getTime()) / 2)
+    .map((t) => t.dhuhr.getTime() - 75 * 60_000)
     .find((t) => t < last)
   if (at === undefined || at <= input.now.getTime()) return null
   return { id: RENEW_ID, at: Math.round(at), kind: 'renew', title: pushMessage(lang, 'fajr').title, body: (WIDGET_STRINGS[lang as Lang] ?? WIDGET_STRINGS.ar).openApp, url: '/today/times' }
