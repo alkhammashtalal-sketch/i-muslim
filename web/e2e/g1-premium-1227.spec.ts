@@ -107,12 +107,15 @@ const greens = (page: Page, within = '#main') =>
       })
       .map((el) => `${el.tagName.toLowerCase()}.${[...el.classList].join('.')}: ${(el.textContent ?? '').trim().slice(0, 24)}`)
   }, within)
-/** A button of the page with a line under its words (a source's reference, a link inside a text, keeps its line). */
+/** A button of the page with a line under its words (a source's reference, a link inside a text, keeps its line). «حبر»'s own text link
+ *  has a hairline under it by its approved design (topics/design-system-ink.md, «الرابط النصي: خط رفيع تحته»): there a line of the words'
+ *  own colour is the fault, as a browser draws it. */
 const lined = (page: Page, within = '#main') =>
   page.evaluate(
     (root) =>
       [...document.querySelectorAll<HTMLElement>(`${root} button, ${root} .text-link, ${root} .dhikr-virtue .src a, ${root} .adhkar-times .src a, ${root} .dhikr-hisn .src a, ${root} .dhikr-wording a`)]
         .filter((el) => el.getClientRects().length && !!el.textContent?.trim() && getComputedStyle(el).textDecorationLine.includes('underline'))
+        .filter((el) => document.documentElement.dataset.style !== 'ink' || getComputedStyle(el).textDecorationColor === getComputedStyle(el).color)
         .map((el) => `${el.tagName.toLowerCase()}.${[...el.classList].join('.')}: ${(el.textContent ?? '').trim().slice(0, 24)}`),
     within,
   )
