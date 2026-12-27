@@ -192,8 +192,9 @@ struct SunText: View {
             } else {
                 let adhan = words.adhan.replacingOccurrences(of: "{t}", with: f.time.text)
                 // between the system's clock and the other side's same room: where «the adhan» and its time are wider than that (Malayalam, over
-                // the clock's figures), the time alone, whose prayer is named under it
-                let room = 152 * k
+                // the clock's figures), the time alone, whose prayer is named under it. The clock at its longest («12:28») ends at 95 of the
+                // board's 328 on 41 mm and 93 on 49
+                let room = 128 * k
                 let l1 = f.stage >= .near ? words.soon : (f.time.prayer && Self.wide(adhan, 17 * k) <= room ? adhan : f.time.text)
                 let l1c = quiet ? WA.aodLine : (f.stage >= .near ? WA.countdown : WA.gold2)
                 let cs = max((f.stage == .near ? 52 : 44) * k, 26)
