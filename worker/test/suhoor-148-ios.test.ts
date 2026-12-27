@@ -163,6 +163,17 @@ describe('the server’s offset and the alarm stopped', () => {
     expect(c).toContain('SuhoorPlanCore.keepRamadanOn(SuhoorPlanCore.parseRamadanOn(data), at: now)')
     expect(c).toContain('SuhoorPlanCore.keepRamadanOn(s.ramadanOn, at: call.getDouble("globalAt"))')
   })
+  it.skipIf(!swiftc)('an Eid announced in the evening: the read comes three hours before the suhoor a number moves, not twelve hours after the last; the other nights ask nothing of their own', () => {
+    expect(run('refreshAt')).toEqual({ eve: 7, near: 0.5, month: true, eveOfEid: 7, after: -1, plain: -1, off: -1, none: -1 })
+  })
+  it('the background refresh is asked for at that time (iOS 26’s alarms), beside the fasting alerts’', () => {
+    const c = code(`${APP}/MuslimBackground.swift`)
+    expect(c).toContain('SuhoorPlanCore.suhoorRefreshAt(SuhoorPlanCore.load(), now: nowMs)].compactMap({ $0 }).min()')
+    // of the slots of every number, not of the one in force: an offset on the way would hide the very night it moves
+    const f = code(`${APP}/SuhoorPlanCore.swift`).split('static func suhoorRefreshAt(')[1].split('static func ')[0]
+    expect(f).toContain('$0.globals.map { Set($0).count < 5 } ?? false')
+    expect(f).not.toContain('wanted(')
+  })
   it('the background refresh reads the offset before the alarms are set again, and only in the background', () => {
     const bg = code(`${APP}/MuslimBackground.swift`)
     const read = bg.indexOf('if reason == "background" { await SuhoorGlobalOffset.refresh() }')

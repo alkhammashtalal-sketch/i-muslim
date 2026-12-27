@@ -314,6 +314,14 @@ enum SuhoorPlanCore {
     /// The refresh asked for this long before the next one, never sooner than half an hour from now.
     static let moonBeforeMs: Double = 3 * 3_600_000
     static func moonRefreshAt(_ m: Moon?, now: Double) -> Double? { moonNext(m, now: now).map { Swift.max($0 - moonBeforeMs, now + 1_800_000) } }
+    /// The same for the suhoor's alarms (iOS 26), before the next night whose day is a fast under some of the server's offsets and
+    /// not under others (the first of Ramadan, the thirtieth, the white days), whichever is in force now: without it the read
+    /// came twelve hours after the last, and an Eid announced in the evening let the suhoor ring on its morning (the review of
+    /// 27 Dec). The other nights keep the twelve hours, so the system's budget for refreshes is there on these.
+    static func suhoorRefreshAt(_ s: Saved?, now: Double) -> Double? {
+        guard let s = s, s.on, let next = s.slots.filter({ $0.at > now && ($0.globals.map { Set($0).count < 5 } ?? false) }).map(\.at).min() else { return nil }
+        return Swift.max(next - moonBeforeMs, now + 1_800_000)
+    }
     /// Before iOS 26: a suhoor's notification on a day announced as an Eid (offByEid) is right under no number. The day is the
     /// place's at that moment, but for one that rings before midnight (a Fajr soon after it, 90 minutes before): that one is
     /// of the next day's fast, which its id names (web/src/native/bells.ts alertId: the day's number, DAY_SLOTS of them each).

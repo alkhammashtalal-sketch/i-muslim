@@ -118,8 +118,10 @@ enum MuslimBackground {
         if FajrAlarmConfig.load().on { needed = true }
         // «منبّه السحور» (Ramadan 1.4.0): its days ahead kept by the same refresh.
         if SuhoorPlanCore.load()?.on == true { needed = true }
-        // A fasting alert that follows the server's Hijri offset (fasting-moon.ts): the offset read again before it comes.
-        if let next = SuhoorPlanCore.moonRefreshAt(SuhoorPlanCore.loadMoon(), now: Date().timeIntervalSince1970 * 1000) {
+        // A fasting alert or a suhoor alarm that follows the server's Hijri offset (fasting-moon.ts): the offset read again
+        // before it comes.
+        let nowMs = Date().timeIntervalSince1970 * 1000
+        if let next = [SuhoorPlanCore.moonRefreshAt(SuhoorPlanCore.loadMoon(), now: nowMs), SuhoorPlanCore.suhoorRefreshAt(SuhoorPlanCore.load(), now: nowMs)].compactMap({ $0 }).min() {
             let d = Date(timeIntervalSince1970: next / 1000)
             earliest = min(earliest ?? Date().addingTimeInterval(12 * 3600), d)
             needed = true

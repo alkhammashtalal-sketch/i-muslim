@@ -262,6 +262,19 @@ case "clock":
                 C.fresher(9000 + 4 * MIN, than: 9000, now: 9000), C.fresher(nil, than: 5000, now: 9000), C.fresher(3000, than: 5000, now: 9000)]
     out(["readAt": readAt, "taken": taken, "stands": stands, "rule": rule])
 
+case "refreshAt":
+    // the review of 27 Dec: the server read again three hours before the night whose day a number moves (the first of Ramadan
+    // and the thirtieth here), not twelve hours after the last read; the other nights ask for nothing of their own
+    var s = saved(n: 30)
+    for k in 0..<30 { s.slots[k].globals = k == 0 ? [0, 1, 2] : k == 29 ? [-2, -1, 0] : [-2, -1, 0, 1, 2] }
+    func hours(_ now: Double, _ x: SuhoorPlanCore.Saved?) -> Double { SuhoorPlanCore.suhoorRefreshAt(x, now: now).map { ($0 - now) / 3_600_000 } ?? -1 }
+    let first = s.slots[0].at, last = s.slots[29].at
+    var plain = s, off = s
+    for k in 0..<30 { plain.slots[k].globals = k % 2 == 0 ? nil : [-2, -1, 0, 1, 2] }
+    off.on = false
+    out(["eve": hours(first - 10 * 3_600_000, s), "near": hours(first - 2 * 3_600_000, s), "month": abs(hours(first + 1000, s) - (last - first - 1000) / 3_600_000 + 3) < 0.001,
+         "eveOfEid": hours(last - 10 * 3_600_000, s), "after": hours(last + 1000, s), "plain": hours(first - 10 * 3_600_000, plain), "off": hours(first - 10 * 3_600_000, off), "none": hours(first, nil)])
+
 case "ramadanOff":
     // occasions-148 review: the server's «ramadan» off reaches the alarms with the app closed
     let d = UserDefaults(suiteName: "suhoor-148-ramadan")!
