@@ -13,6 +13,8 @@ const RING = 77.88
  *  a canvas outside the page as well, so that a ring of 77.88 measured 89.6 at 1.15 and was not known for one. 1 everywhere else. */
 function phoneSize(): number {
   const e = document.createElement('span')
+  // (a page that cannot say, as the cards' drawing without a browser: as large as it is told)
+  if (!e.style) return 1
   e.style.cssText = 'position:absolute;visibility:hidden;font-size:100px'
   document.documentElement.appendChild(e)
   const px = parseFloat(getComputedStyle(e).fontSize)
@@ -41,7 +43,8 @@ export function cutsNumbers(family: string): boolean {
   if (known !== undefined) return known
   const w = widths(family, '٧', '٢٥٥')
   if (!w || !isRing(w[0], RING)) return false
-  const cut = w[1] > w[0] * 1.5
+  // a number that is cut is two rings; three separate digits (another face in this one's place) are wider still
+  const cut = w[1] > w[0] * 1.5 && w[1] < w[0] * 2.5
   seen.set(family, cut)
   return cut
 }

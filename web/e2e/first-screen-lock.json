@@ -605,7 +605,7 @@
       "words": "الشرط: صورتا القفل بالعربية تبقيان مطابقتين تمامًا، وتُفحص العربية والإنجليزية والأسامية والأردية على 320 و375 و390 و430، ولا اسم لغة يُقص.",
       "met": "web/e2e/lang-tick-1227.spec.ts"
     },
-    "change": "the chosen language's name alone asks for less room beside its badge, 5em and its longest word (web/src/v2/lang/lang.css): the wide badge «Some hadiths in Arabic» left its check no place beside it in English at 390 and 375, and it stood under the name. Every other row stands as it was. The 7.5em of the words above did not meet their condition: at 375 it moved the Arabic page's badges by 34 points, and in English the check still stood under the name (run 52095590376); told to the coordinator, item 43 of for-coordinator-1225.md",
+    "change": "the chosen language's name alone asks for less room beside its badge, 5em and its longest word (web/src/v2/lang/lang.css): the wide badge «Some hadiths in Arabic» left its check no place beside it in English at 390 and 375, and it stood under the name; and that row's badge leaves the check its room, wrapping its own words where they are long (Indonesian, French, Malay, Vietnamese, Somali; from 360 up). Every other row stands as it was. The 7.5em of the words above did not meet their condition: at 375 it moved the Arabic page's badges by 34 points, and in English the check still stood under the name (run 52095590376); told to the coordinator, item 43 of for-coordinator-1225.md",
     "pictures": {
       "state": "not taken: the Arabic references stand as they were, and are renewed once with the others after the last head"
     },

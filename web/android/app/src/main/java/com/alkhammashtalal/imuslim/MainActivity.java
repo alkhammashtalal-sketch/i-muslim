@@ -32,6 +32,7 @@ public class MainActivity extends BridgeActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         registerPlugin(AndroidBarsPlugin.class);
+        registerPlugin(PhoneTextPlugin.class);
         registerPlugin(WidgetBridgePlugin.class);
         registerPlugin(ShortcutsPlugin.class);
         registerPlugin(RecitationMediaPlugin.class);

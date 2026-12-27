@@ -224,7 +224,7 @@
 /* and a wide badge there wraps its own words (Indonesian, French, Malay …) before the check has to leave the name's side */
 .lp-row[aria-pressed='true'] > .lp-badge,
 .lp-row[aria-pressed='true'] > .lp-badges {
-  max-width: calc(100% - 5rem - 44px);
+  max-width: calc(100% - 5rem - 50px);
 }
 .lp-badge {
   white-space: normal;
