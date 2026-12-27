@@ -52,7 +52,7 @@ export default function JourneyInk({ v }: { v: JourneyDraw }) {
           <InkHeadpiece>
             <div className="ji-head">
               <h1 id={`${ids}-t`} ref={title} tabIndex={-1}>
-                {adab(v.upgrade ? t.upgradeTitle : t.title)}
+                <span>{adab(v.upgrade ? t.upgradeTitle : t.title)}</span>
               </h1>
               {v.rows.length > 0 && <p>{v.upgrade ? t.upgradeLead : t.lead}</p>}
             </div>

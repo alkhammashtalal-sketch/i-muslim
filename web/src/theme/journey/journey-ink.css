@@ -36,6 +36,12 @@
   line-height: 1.25;
   text-wrap: balance;
 }
+/* a long title takes two lines rather than run into the corners' sprigs, which come in to 72 at its height (in English it was 280 wide,
+ * its first letter and its last on them: the first opening on Android, 27 December 2026) */
+.ji-head h1 > span {
+  display: inline-block;
+  max-width: 236px;
+}
 [dir='ltr'] .ji-head h1,
 [dir='ltr'].ji .ji-head h1 {
   font-family: var(--font-ui);
