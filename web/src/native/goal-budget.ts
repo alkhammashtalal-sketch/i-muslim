@@ -17,6 +17,7 @@
 // With no goal reminder the plan is exactly the settings' plan (bells.ts planAlerts). The window keeps moving: the app plans
 // again at every open and every return, and the iPhone's background refresh adds the goals' days ahead into the room
 // left (GoalReminders.swift topUp), never taking a prayer's place. Android has no such limit but follows the same plan.
+// Its prayers alone go on past it, as nothing there plans again in the background (android/far-prayers.ts).
 // Pure: worker/test/goals-280.test.ts (it fails if more than 64 are planned or a prayer leaves for a goal).
 import type { GoalAlert } from '../daily/goal-reminders'
 import { IOS_PENDING_LIMIT, isBell, isDated, isLinked, PRAYER_FLOOR_DAYS, type PlannedAlert } from './bells'

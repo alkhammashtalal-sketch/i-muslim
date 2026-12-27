@@ -269,6 +269,8 @@ type Check = { name: string; pass: boolean | null; detail: string }
 
 // ---------------------------------------------------------------------------------------------------------------------
 // Android's AlarmManager side (modelled; see the head)
+/** AdhanGuardRules.AHEAD, the app's own number. */
+const GUARDS_AHEAD = Number(/int AHEAD = (\d+);/.exec(fs.readFileSync(path.resolve(import.meta.dirname, '../../web/android/app/src/main/java/com/alkhammashtalal/imuslim/adhan/AdhanGuardRules.java'), 'utf8'))![1])
 class AndroidModel {
   exact = true
   /** The page's SuhoorAlarm.configure and enable calls, as on the iPhone (scenario 4e). */
@@ -375,11 +377,22 @@ class AndroidModel {
       if (setsExact === 'true' && !note) this.adhanArmed.set(o.id, { id: o.id, at: o.at, prayer: o.prayer, file: o.file })
       if (setsExact === 'true' && note) this.adhanNotes.set(o.id, o)
       // the guard at its first hop (AdhanGuardRules.guardAt), delivered as late as the system's window allows (latest)
-      this.adhanGuards.set(o.id, { item: o, at: Number((await this.java.send(`T ${Math.round(o.at)} ${this.now()}`)).split(' ')[1]) })
+      // the nearest ones' only (AdhanGuardRules.AHEAD), the next as each prayer leaves (guardNext)
+      if (kept.length < GUARDS_AHEAD) await this.guard(o)
       kept.push(o)
     }
     this.adhanSaved = kept
     return this.adhanArmed.size
+  }
+  async guard(o: O) {
+    this.adhanGuards.set(o.id, { item: o, at: Number((await this.java.send(`T ${Math.round(o.at)} ${this.now()}`)).split(' ')[1]) })
+  }
+  /** AdhanAlarmPlugin.dropDone: the prayer leaves the kept list, and the first one ahead with no guard gets its own. */
+  async dropDone(id: number) {
+    this.adhanSaved = this.adhanSaved.filter((o) => o.id !== id)
+    this.adhanGuards.delete(id)
+    const next = this.adhanSaved[GUARDS_AHEAD - 1]
+    if (next) await this.guard(next)
   }
   goalItems: O[] = []
   /** SuhoorStore.nearSuhoor (the app's SuhoorRules.nearSuhoor through javac, occasions-148): a goal alarm at `t` within
@@ -595,19 +608,17 @@ class AndroidModel {
     const shown = this.notif === 'granted'
     this.deliveries.push({ type: 'notification', kind: n.kind, due: n.at, at: n.at, sound: n.sound, shown, sounded: shown && !!n.sound, exact: n.exact, id: n.id, addedAt: n.addedAt, text: n.text, source: 'LocalNotifications' })
   }
-  fireAdhan(a: { id: number; at: number; prayer: string; file: string }) {
+  async fireAdhan(a: { id: number; at: number; prayer: string; file: string }) {
     this.adhanArmed.delete(a.id)
-    this.adhanSaved = this.adhanSaved.filter((o) => o.id !== a.id)
-    this.adhanGuards.delete(a.id) // dropDone cancels the guard
+    await this.dropDone(a.id)
     // AdhanService: a foreground service on the alarm stream; its notification is hidden without the permission (the
     // sound plays: an assumption to confirm on a device)
     this.deliveries.push({ type: 'alarm', kind: 'adhan', prayer: a.prayer, due: a.at, at: a.at, sound: a.file, shown: this.notif === 'granted', sounded: true, exact: true, id: a.id, source: 'AdhanService' })
   }
   /** AdhanReceiver.ACTION_NOTE: the prayer's own notification, set exact by the plugin after a re-grant. */
-  fireNote(n: O) {
+  async fireNote(n: O) {
     this.adhanNotes.delete(n.id)
-    this.adhanSaved = this.adhanSaved.filter((o) => o.id !== n.id)
-    this.adhanGuards.delete(n.id)
+    await this.dropDone(n.id)
     const shown = this.notif === 'granted'
     this.deliveries.push({ type: 'notification', kind: n.prayer, prayer: n.prayer, due: n.at, at: n.at, sound: String(n.chan || 'default'), shown, sounded: shown, exact: true, id: n.id, source: 'AdhanReceiver(note)' })
   }
@@ -630,7 +641,7 @@ class AndroidModel {
       const shown = this.notif === 'granted'
       this.deliveries.push({ type: 'notification', kind: o.note ? o.prayer : 'adhan', prayer: o.prayer, due: o.at, at: this.now(), sound: String(o.chan || 'default'), shown, sounded: shown, exact: false, id, source: 'AdhanGuard' })
     }
-    if (kept) this.adhanSaved = this.adhanSaved.filter((x) => x.id !== id)
+    if (kept) await this.dropDone(id)
   }
   guardActs: string[] = []
   async fireSuhoor(s: { day: string; at: number; fajr: number; exact: boolean }, kind: string) {

@@ -65,6 +65,11 @@ public final class AdhanGuardRules {
 
     private AdhanGuardRules() {}
 
+    /** How many of the prayers ahead have their guard at once: eight days of the five. The page plans thirty
+     *  (web/src/native/android/far-prayers.ts, with the count of the alarms an app may have); as a prayer leaves the kept
+     *  list the next one gets its guard (AdhanAlarmPlugin.dropDone), so the guards move on with the app closed. */
+    public static final int AHEAD = 40;
+
     /** Whether the prayers have a guard on this Android (FROM_SDK). */
     public static boolean guards(int sdk) {
         return sdk >= FROM_SDK;

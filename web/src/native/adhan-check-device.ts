@@ -6,7 +6,7 @@ import { LocalNotifications } from '@capacitor/local-notifications'
 import { AlertSounds, prepareSounds, timeSensitiveSetting } from './alert-sounds-device'
 import { loadSoundPrefs } from './alert-sounds'
 import { loadAdhanPrefs, modeFor, muezzinFor, PRAYERS, type Prayer } from './adhan-prefs'
-import { adhanChecks, alarmClip, ALWAYS_MODES, expectedSounds, staleSounds, type CheckRow, type CheckState, type Fix } from './adhan-always'
+import { adhanChecks, alarmClip, ALWAYS_MODES, expectedSounds, PENDING_MAX, staleSounds, type CheckRow, type CheckState, type Fix } from './adhan-always'
 import { adhanCaps } from './adhan-device'
 import { entrySound } from './adhan-sound'
 import { anyPrayerBell, TEST_SECONDS } from './adhan-try'
@@ -84,7 +84,8 @@ export async function readCheck(lang: string): Promise<{ rows: CheckRow[]; state
     exact: isAndroid() ? await import('./android/adhan-alarm').then((a) => a.exactAllowed()).catch(() => null) : null,
     clipsOk,
     stale: staleSounds(items, expected),
-    count: pending.length,
+    // (Android holds the prayers of the days after the plan too, android/far-prayers.ts: the row counts the plan's own)
+    count: isAndroid() ? Math.min(pending.length, PENDING_MAX) : pending.length,
     prayers,
   }
   return { rows: adhanChecks(state), state }
