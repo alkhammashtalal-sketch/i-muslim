@@ -947,7 +947,8 @@ async function film() {
   }
   const awake = async () => (sh('input keyevent KEYCODE_WAKEUP'), sleep(400))
   const LISTEN = `[...document.querySelectorAll('button')].find((b) => b.getClientRects().length && /^Listen/.test((b.innerText || b.getAttribute('aria-label') || '').trim()))`
-  seed({ lang: 'en', content: 'en' }, { more: { 'muslim.push.v1': JSON.stringify({ bells: ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'], ward: false }), 'muslim.adhan.v1': JSON.stringify({ modes: { dhuhr: 'full', asr: 'full', maghrib: 'full', isha: 'full' } }) } })
+  // (the prayers' sound already chosen: its sheet, asked once, would stand over the sura)
+  seed({ lang: 'en', content: 'en' }, { more: { 'muslim.push.v1': JSON.stringify({ bells: ['fajr', 'dhuhr', 'asr', 'maghrib', 'isha'], ward: false }), 'muslim.alertSound.v1': JSON.stringify({ prayer: 'adhan', asked: true }), 'muslim.adhan.v1': JSON.stringify({ modes: { dhuhr: 'full', asr: 'full', maghrib: 'full', isha: 'full' } }) } })
   sh(`appops set ${ID} SCHEDULE_EXACT_ALARM allow`)
   await scene('the recitation', async () => {
     await start('imuslim://quran/36')
@@ -1045,6 +1046,14 @@ async function place() {
     quiet(() => adb('emu', 'geo', 'fix', String(PLACE.lng), String(PLACE.lat)))
     if (net) quiet(() => sh(`cmd location providers set-test-provider-location network --location ${PLACE.lat},${PLACE.lng} --accuracy 900`))
   }
+  // «Google Location Accuracy» of the phone's settings: off, the library leaves Google's client for the phone's own, which on Android 10
+  // asks for the satellites, and the approximate permission alone is refused them (review-play-1227 §1). What the phone answered is written.
+  const google = (on) => {
+    quiet(() => sh(`content insert --uri content://com.google.settings/partner --bind name:s:network_location_opt_in --bind value:s:${on ? 1 : 0}`))
+    quiet(() => sh(`settings put secure location_providers_allowed ${on ? '+' : '-'}network`))
+    say(`   Google’s location accuracy ${on ? 'on' : 'off'}: ${quiet(() => sh(`content query --uri content://com.google.settings/partner --where "name='network_location_opt_in'"`)).split('\n')[0].slice(0, 120)}; providers ${quiet(() => sh('settings get secure location_providers_allowed'))}`)
+  }
+  const refusals = () => quiet(() => sh('logcat -d -v brief')).split('\n').filter((l) => /requires ACCESS_FINE_LOCATION|IONGeolocationController/.test(l))
   // the times page with no place, its sheet, the button; then what the phone asks, and what the app says and keeps
   const mine = async (name, answer) => {
     fix()
@@ -1060,11 +1069,11 @@ async function place() {
       fix()
       const a = answer()
       if (a) (asked.push(a), quiet(() => shot(`place-${name}-asked-${asked.length}`)))
-      else if ((await kept().catch(() => null)) || (await js(`(document.querySelector('.dt-place .dt-btn-primary:not([disabled])') && document.querySelector('.dt-place [role=status]')?.innerText) || ''`).catch(() => ''))) break
+      else if ((await kept().catch(() => null)) || (await js(`(document.querySelector('.dt-place .dt-btn-primary:not([disabled])') && (document.querySelector('.dt-place [role=status]') || {}).innerText) || ''`).catch(() => ''))) break
     }
     await sleep(2500)
     shot(`place-${name}`)
-    return { asked, place: await kept(), says: (await js(`document.querySelector('.dt-place [role=status]')?.innerText ?? ''`)), held: held() }
+    return { asked, place: await kept(), says: (await js(`(document.querySelector('.dt-place [role=status]') || {}).innerText || ''`)), held: held() }
   }
   const refuse = () => {
     const top = quiet(() => sh('dumpsys activity activities')).match(/(?:topResumedActivity|mResumedActivity)[^\n]*? ([\w.]+)\/([\w.$]+)/)
@@ -1103,6 +1112,17 @@ async function place() {
       is(r.place?.source === 'gps' && km(r.place) < 12, 'the place is read with it', r.place ? `${km(r.place)} km from where the phone is` : `none; the app says «${r.says}»`)
       if (!r.place) say(`   ${quiet(() => sh('dumpsys location')).split('\n').filter((l) => /last (coarse )?location=|enabled=|^ {2}\w+ provider/.test(l)).slice(0, 14).map((l) => l.trim().slice(0, 110)).join('\n   ')}`)
     })
+  if (parseFloat(process.env.API) < 31)
+    for (const on of [true, false])
+      await scene(`the place allowed, Google’s location accuracy ${on ? 'on' : 'off'}`, async () => {
+        google(on)
+        none()
+        const n = refusals().length
+        const r = await mine(`accuracy-${on ? 'on' : 'off'}`, allow)
+        const log = refusals().slice(n)
+        say(`   the log: ${log.slice(0, 4).map((l) => l.slice(0, 200)).join(' || ') || 'nothing of it'}`)
+        is(r.place?.source === 'gps' && km(r.place) < 12, 'the place is read with it', r.place ? `${km(r.place)} km from where the phone is` : `none; the app says «${r.says}»`)
+      })
   await scene('refused', async () => {
     none()
     const r = await mine('refused', refuse)
