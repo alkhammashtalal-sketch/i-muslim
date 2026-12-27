@@ -11,12 +11,13 @@ const change = (by: number) => {
   for (const f of told) f()
 }
 
-/** This page says «no connection» in its own place, as long as it is on the screen. */
-export function useOwnOfflineLine() {
+/** This page says «no connection» in its own place, as long as it is on the screen (and while `on`). */
+export function useOwnOfflineLine(on = true) {
   useLayoutEffect(() => {
+    if (!on) return
     change(1)
     return () => change(-1)
-  }, [])
+  }, [on])
 }
 
 /** A page on the screen says it itself. */

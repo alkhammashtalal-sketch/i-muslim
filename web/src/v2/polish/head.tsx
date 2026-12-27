@@ -55,7 +55,12 @@ export function PolishToolHead({ title, sub }: { title: string; sub?: string }) 
           {t.offline}
         </div>
       )}
-      {sub && <p className="tool-head-sub polish-sub">{sub}</p>}
+      {/* 8 from the strip */}
+      {sub && (
+        <p className="tool-head-sub polish-sub" style={online ? undefined : { marginTop: 8 }}>
+          {sub}
+        </p>
+      )}
     </>
   )
 }

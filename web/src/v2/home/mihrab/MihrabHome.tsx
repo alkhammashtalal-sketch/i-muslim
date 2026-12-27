@@ -53,6 +53,7 @@ import type { KaabaState } from './kaaba-state'
 import { orNothing, whenOnline } from '../../../lazy-screens'
 import { useOnline } from '../../../quran/recitation'
 import { useOwnOfflineLine } from '../../../offline-line/own'
+import { safeTop } from '../../../native/safe-top'
 import { useInk } from '../../use-ink'
 import type { InkAxes } from '../../ink-centre'
 import { hijriParts } from '../../../daily/hijri'
@@ -894,14 +895,16 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
   )
 }
 
-/** Without a connection the home stays the approved picture: its hero reaches the phone's top edge and lay over the app's strip, of which
- *  a band of another colour was all that showed, behind the clock. A screen reader is told, as it was; a question asked from here is
- *  answered on its own page, which says it (App.tsx, offline-line/own.ts). */
+/** Without a connection the home stays the approved picture where its hero reaches the phone's top edge under the clock: it lay over the
+ *  app's strip, of which a band of another colour was all that showed, behind the clock. A screen reader is told, as it was; a question
+ *  asked from here is answered on its own page, which says it (App.tsx, offline-line/own.ts). Where nothing is under a clock (a browser,
+ *  an older Android) the strip stands whole over the hero, as it always did. */
 function NoConnection() {
   const { t } = useI18n()
   const online = useOnline()
-  useOwnOfflineLine()
-  return online ? null : (
+  const under = !online && safeTop() > 0
+  useOwnOfflineLine(under)
+  return !under ? null : (
     <p className="sr-only" role="status" data-testid="home-offline">
       {t.offline}
     </p>

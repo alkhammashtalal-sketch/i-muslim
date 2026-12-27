@@ -29,13 +29,13 @@ body > .ink-light {
   /* where the page begins under a bar of its own colour (a browser's, an Android web view that ends at the status bar) the light comes in
    * from that colour, no edge between them; under a status area of its own there is nothing to melt */
   background:
-    linear-gradient(to bottom, var(--strip, var(--bg)), transparent calc(28px - 2 * env(safe-area-inset-top))) top / 100% 28px no-repeat,
+    linear-gradient(to bottom, var(--bg), transparent calc(28px - 2 * env(safe-area-inset-top))) top / 100% 28px no-repeat,
     var(--sky) top / 100% 300px no-repeat,
     var(--sky-low, none) bottom / 100% 300px no-repeat;
 }
 :root[data-style='ink']:not([data-ink-home])[data-ink='night'] body > .ink-light {
   background:
-    linear-gradient(to bottom, var(--strip, var(--bg)), transparent calc(28px - 2 * env(safe-area-inset-top))) top / 100% 28px no-repeat,
+    linear-gradient(to bottom, var(--bg), transparent calc(28px - 2 * env(safe-area-inset-top))) top / 100% 28px no-repeat,
     var(--sky-low, none) bottom / 100% 300px no-repeat,
     var(--sky) 0 0 / 100% 100% no-repeat;
 }

@@ -78,8 +78,6 @@
 :root[data-style='ink']:not([data-ink-home])[data-ink='night'][data-ink-light='late'],
 :root[data-style='ink']:not([data-ink-home])[data-ink='night'][data-ink-light='sahar'] {
   --bg: #0a1322;
-  /* the bar's own colour all night (ink-engine.ts BAR_OF) */
-  --strip: #0d1828;
   --fade: rgba(10, 19, 34, 0);
   --sky: radial-gradient(120% 70% at 50% 30%, #14213b 0%, #0e182a 45%, #0a1322 100%);
 }
