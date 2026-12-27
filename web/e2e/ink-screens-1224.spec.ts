@@ -545,10 +545,14 @@ const small = (page: Page) =>
         h = Math.max(h, parseFloat(a.height))
       }
       if (w >= 43.5 && h >= 43.5) continue
+      const were: [Element, number][] = []
+      for (let u = e.parentElement; u; u = u.parentElement) were.push([u, u.scrollTop])
       e.scrollIntoView({ block: 'center', behavior: 'instant' })
       const b = e.getBoundingClientRect(), [x, y] = [b.left + b.width / 2, b.top + b.height / 2]
       const its = ([dx, dy]: number[]) => e.contains(document.elementFromPoint(x + dx, y + dy))
-      if ([[-21.5, 0], [21.5, 0], [0, -21.5], [0, 21.5]].every(its)) continue
+      const answers = [[-21.5, 0], [21.5, 0], [0, -21.5], [0, 21.5]].every(its)
+      for (const [u, top] of were) u.scrollTop = top
+      if (answers) continue
       out.push(`${(e.getAttribute('aria-label') ?? e.textContent ?? '').trim().slice(0, 24)} ${w.toFixed(0)}×${h.toFixed(0)}`)
     }
     return [...new Set(out)]
@@ -567,7 +571,6 @@ test('4. 44 to the finger; the title in the middle; the end above the bar; the f
       await toTop(page)
       const at = `${x.key} ${lang}`
       for (const s of await small(page)) bad.push(`${at}: ${s}`)
-      await toTop(page)
       const t = await page.locator('.ik-title').first().evaluate((e) => {
         const g = document.createRange()
         g.selectNodeContents(e)
