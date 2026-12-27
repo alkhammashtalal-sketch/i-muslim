@@ -453,7 +453,7 @@ enum MSArt {
     /// The night's sky behind the board's stars (ز 3): the slanted haze (mirrored with the heading) and the fine dots,
     /// none under the heading, round the crescent or along the horizon.
     static func nightSky(_ p: MSPaint, _ geo: SunDir.Geom, rtl: Bool, moon: (CGFloat, CGFloat, CGFloat), floor: CGFloat, n: Int,
-                         sparks: Int = 0, haze withHaze: Bool = true, avoid: [SunDir.Rect] = []) {
+                         sparks: Int = 0, haze withHaze: Bool = true, headingEnd: CGFloat = 0, avoid: [SunDir.Rect] = []) {
         let W = CGFloat(geo.W), hz = CGFloat(geo.hz), sc = W / 728
         if withHaze {
             let (cx, cy, rx, ry): (CGFloat, CGFloat, CGFloat, CGFloat) = geo.H < 400 && geo.W < 400 ? (140, 62, 154, 40)
@@ -470,6 +470,9 @@ enum MSArt {
         column.y0 = 0
         // and to the frame at its start: a star there read as a full stop before «Next prayer» (the pictures of 27 December 2026)
         if rtl { column.x1 = Double(W) } else { column.x0 = 0 }
+        // and past the words where they are longer than the column (Russian and Uzbek: stars stood on the countdown)
+        let end = Double(headingEnd) + 10
+        if rtl { column.x0 = min(column.x0, Double(W) - end) } else { column.x1 = max(column.x1, end) }
         let keep: [SunDir.Rect] = geo.top > 0 ? [column] : []
         let box = SunDir.Rect(x0: Double(24 * sc), y0: Double(18 * sc), x1: Double(W - 24 * sc), y1: Double(hz - 12 * sc))
         dots(p, SunDir.dots(seed: UInt32(geo.W + geo.H) &* 2_654_435_761 | 1, n: n, box: box, avoid: keep + [moonBox, horizon] + avoid))
@@ -859,18 +862,30 @@ enum MSParts {
     static func head(_ b: MSBuild, _ pal: MSPal, top: CGFloat, side: CGFloat, big: CGFloat, cd: CGFloat, nameInk: MSTextOp.Ink = .plain) {
         let m = b.m, W = b.W
         b.text(.plain(m.label), MSFont.plex500, 20, pal.label, cx: b.startBox(side, W - 2 * side), cy: top + 10, w: W - 2 * side, align: .start)
-        let nameSize = MSInk.fit(m.nextName, MSFont.amiri, big, (W - 2 * side) * 0.55)
+        let (nameSize, nameW, start) = name(b, side: side, big: big)
         let n = MSInk.of(m.nextName, MSFont.amiri, nameSize)
         let nameCY = top + 28 + big / 2
-        let nameW = n.adv + 2
         b.text(.plain(m.nextName), MSFont.amiri, nameSize, pal.name, cx: b.startBox(side - 2, nameW), cy: nameCY, w: nameW, align: .start, ink: nameInk)
         // «بعد …» on the name's baseline (CSS flex align-items: baseline)
         let c = MSInk.of(m.afterSample, MSFont.plex600, cd)
         let baseline = nameCY + (n.a - n.d) / 2
         let cdCY = baseline - (c.a - c.d) / 2
-        let start = side - 2 + nameW + 14
         let w = max(40, W - side - start)
         b.text(.after, MSFont.plex600, cd, pal.name, cx: b.startBox(start, w), cy: cdCY, w: w, align: .start, tabular: true)
+    }
+
+    /// The prayer's name in the heading: its size, its width, and where «بعد …» begins after it, from the reading's start.
+    private static func name(_ b: MSBuild, side: CGFloat, big: CGFloat) -> (size: CGFloat, w: CGFloat, after: CGFloat) {
+        let size = MSInk.fit(b.m.nextName, MSFont.amiri, big, (b.W - 2 * side) * 0.55)
+        let w = MSInk.of(b.m.nextName, MSFont.amiri, size).adv + 2
+        return (size, w, side - 2 + w + 14)
+    }
+
+    /// Where the heading's words end, from the reading's start: the label's line, and the name with «بعد …» as it reads now.
+    static func headingEnd(_ b: MSBuild, _ geo: SunDir.Geom, cd: CGFloat) -> CGFloat {
+        let side = CGFloat(geo.side), label = side + MSInk.of(b.m.label, MSFont.plex500, CGFloat(geo.label)).adv
+        guard !geo.labelOnly else { return min(label, b.W - side) }
+        return min(max(label, name(b, side: side, big: CGFloat(geo.big)).after + MSInk.of(b.m.afterSample, MSFont.plex600, cd).adv), b.W - side)
     }
 
     /// «الصلاة القادمة» alone (the small ones).
@@ -1024,7 +1039,7 @@ enum MSLayouts {
                 let list = size == .small ? MSStars.smallA : size == .medium ? MSStars.mediumA : MSStars.largeA
                 let cr: (CGFloat, CGFloat, CGFloat) = size == .small ? (60, 58, 14) : size == .medium ? (150, 66, 19) : (150, 96, 20)
                 MSArt.nightSky(p, geo, rtl: m.rtl, moon: (ltr ? W - cr.0 : cr.0, cr.1, cr.2), floor: LAP, n: size == .small ? 24 : size == .medium ? 55 : 90,
-                               sparks: size == .small ? list.count : size == .medium ? 22 : 34, avoid: b.hung)
+                               sparks: size == .small ? list.count : size == .medium ? 22 : 34, headingEnd: MSParts.headingEnd(b, geo, cd: size == .large ? 28 : 26), avoid: b.hung)
                 MSArt.moonPic(p, ltr ? W - cr.0 : cr.0, cr.1, cr.2)
             } else {
                 MSArt.warmth(p, W: W, y0: g.hz - 58 * k, y1: LAP)
@@ -1067,7 +1082,7 @@ enum MSLayouts {
                 let list = size == .small ? MSStars.smallB : size == .medium ? MSStars.mediumB : MSStars.largeB
                 let cr: (CGFloat, CGFloat, CGFloat) = size == .small ? (62, 60, 14) : size == .medium ? (152, 70, 19) : (152, 98, 20)
                 MSArt.nightSky(p, geo, rtl: m.rtl, moon: (ltr ? W - cr.0 : cr.0, cr.1, cr.2), floor: g.hz, n: size == .small ? 24 : size == .medium ? 55 : 90,
-                               sparks: size == .small ? list.count : size == .medium ? 22 : 34, avoid: b.hung)
+                               sparks: size == .small ? list.count : size == .medium ? 22 : 34, headingEnd: MSParts.headingEnd(b, geo, cd: size == .large ? 28 : 26), avoid: b.hung)
                 MSArt.moonPic(p, ltr ? W - cr.0 : cr.0, cr.1, cr.2)
             }
             MSArt.arc(p, m, g, solid: pal.solid, dash: pal.dash)
