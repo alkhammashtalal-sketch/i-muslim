@@ -17,7 +17,8 @@ import { openSettings } from './helpers/look'
 test.skip(({ isMobile }) => !isMobile, 'phone width: the mobile project')
 test.skip(/workers\.dev/.test(process.env.BASE_URL ?? ''), 'previews only, never a deployed link')
 // the preview carries the app's CSP (style-src 'self'): the measure's one style tag needs it bypassed
-test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', bypassCSP: true })
+// the page is told the browser's own language, as on a phone: a time field is drawn in it, and centred by it (goals-286.spec.ts)
+test.use({ locale: process.env.CI ? 'en-US' : 'ar', serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', bypassCSP: true })
 
 const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }
 

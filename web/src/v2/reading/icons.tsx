@@ -39,7 +39,7 @@ export const IcImage = ({ size = 20 }: P) => (
 )
 export const IcStar = ({ size = 22, filled = false }: P & { filled?: boolean }) => (
   <svg width={size} height={size} viewBox="0 0 24 24" {...base} fill={filled ? 'currentColor' : 'none'}>
-    <path d="m12 3.6 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z" />
+    <path d="m12 4 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z" />
   </svg>
 )
 export const IcChevron = ({ size = 18 }: P) => (

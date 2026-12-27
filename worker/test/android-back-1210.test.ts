@@ -379,7 +379,7 @@ describe('Android back button (Testers Community report, 10 Dec)', () => {
     const app = fs.readFileSync(path.join(WEB, 'src/App.tsx'), 'utf8')
     expect(app).toMatch(/onClick=\{\(\) => setTurns\(\[\]\)\} aria-label=\{t\.newChat\} data-testid="new-chat"/)
     // the shell carries the mark whichever design draws the answer (VITE_POLISH_ASK hides App.tsx's header), and hears it
-    expect(app).toMatch(/<div className=\{`shell[^\n]+data-answer=\{turns\.length > 0 \|\| undefined\}>/)
+    expect(app).toMatch(/<div ref=\{pageInk\} className=\{`shell[^\n]+data-answer=\{turns\.length > 0 \|\| undefined\}>/)
     expect(app).toContain('const answerBack = () => setTurns([])')
     expect(app).toContain(`addEventListener('${back.match(/ANSWER_BACK = '([^']+)'/)![1]}', answerBack)`)
     // Android only: mounted behind isAndroid() (iOS has no back button and keeps its path)

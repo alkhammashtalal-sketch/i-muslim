@@ -6,6 +6,7 @@ import meta from '../v2/reading/quran-meta.json'
 import { cachedTiming, isDownloaded, isQfRead, localUrl, prepareLocal, qfGone, qfTimingUrl, rememberQfReciter, rememberedQfReciters } from './downloads'
 import { deviceStorage } from '../storage/device'
 import { api } from '../api/base'
+import { ayatOf } from '../native/app-copy'
 import { getQfExtras } from './qf-extras'
 
 // Human recitation (command 17): a reciter's recording from mp3quran.net, played from their servers, with the ayah
@@ -219,6 +220,8 @@ export function prime(sura: number): Promise<Timing> {
         if (!r.ok) throw new Error(`timing ${key}: ${r.status}`)
         return r.json() as Promise<Timing>
       })
+      // the apps carry a timing shorter (native/app-copy.ts): counted out again
+      .then((t) => ({ ...t, ayat: ayatOf(t.ayat) }))
       .then(async (t) => {
         await local
         loaded.set(key, t)

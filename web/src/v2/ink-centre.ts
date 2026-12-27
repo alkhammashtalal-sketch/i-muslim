@@ -134,7 +134,8 @@ export type Letters = { ascent: number; descent: number; left: number; right: nu
 /** The canvas the letters are drawn on to be read (its pixels read back often: kept in the processor's memory). */
 let paper: CanvasRenderingContext2D | null | undefined
 const drawn = new Map<string, Letters | null>()
-const DRAWN_MAX = 400
+/** Over the longest page: the 99 names in Urdu are some 490 texts, and a store emptied whole at every pass would draw them all again. */
+const DRAWN_MAX = 2000
 /** Drawn at four times the size: a quarter of a pixel. A pixel is ink at more than 40 of 255 (Welcome.tsx drawnInkY). */
 const SCALE = 4
 const ALPHA = 40
@@ -399,6 +400,14 @@ export function wordsInk(g: CanvasRenderingContext2D, m: TextMetrics, words: str
 }
 
 
+/** How much smaller than its own size the home's head stands on this screen (drawn at 430 and made to fit, mihrab.css .mh-hero-in); 1
+ *  elsewhere. */
+export function scaleOf(el: Element): number {
+  const head = el.closest<HTMLElement>('.mh-hero-in')
+  const own = head?.offsetWidth
+  return own ? head.getBoundingClientRect().width / own || 1 : 1
+}
+
 /** The ink of one text node: per line, its baseline at the font's ascent within the line's box (canvas
  *  fontBoundingBox*, the metrics the line box is built from), and its words' letters as drawn (lettersOf) from the left
  *  of those words. */
@@ -426,6 +435,8 @@ export function textInk(node: Text, g: CanvasRenderingContext2D): Box | null {
     const fa = m.fontBoundingBoxAscent
     const fd = m.fontBoundingBoxDescent
     if (!(fa > 0) || !(m.actualBoundingBoxAscent > 0 || m.actualBoundingBoxDescent > 0)) continue
+    // (what the canvas measures is the page's own size: the home's head is drawn at 430 and made smaller, and its letters with it)
+    const s = scaleOf(el)
     const k = lettersOf(w, font, dir, m, size)
     // (the home by its own page too: its foot is measured as it is drawn, and the root's mark may come after)
     if (!el.closest('.mh-page')) finer(k, g, w, font, cs.fontSize, m)
@@ -433,8 +444,8 @@ export function textInk(node: Text, g: CanvasRenderingContext2D): Box | null {
     const base = r.top + (r.height * fa) / (fa + fd)
     // across: the letters' own sides from the left of the words, where the canvas lays the words out as wide as the page
     // does; where it does not (WebKit's Urdu, its runs shaped otherwise in the page), the words' own box in the page
-    const same = Math.abs(t.width - m.width) <= 1
-    box = union(box, { top: base - k.ascent, bottom: base + k.descent, left: same ? t.left - k.left : t.left, right: same ? t.left + k.right : t.right })
+    const same = Math.abs(t.width - m.width * s) <= 1
+    box = union(box, { top: base - k.ascent * s, bottom: base + k.descent * s, left: same ? t.left - k.left * s : t.left, right: same ? t.left + k.right * s : t.right })
   }
   return box
 }

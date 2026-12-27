@@ -15,7 +15,7 @@
 //   - a text button's underline is part of its ink, as it is drawn in the words' colour.
 // Across, only the frames centred both ways (`both`) move, by their whole ink; the others keep their start and end.
 // Started by useInk (use-ink.ts) on a page or sheet, read lazily with it.
-import { afterFonts, canvas, fontOf, inkBox, lettersOf, readsInk, svgInk, textInk, union, type Box, type InkAxes } from './ink-centre'
+import { afterFonts, canvas, fontOf, inkBox, lettersOf, readsInk, scaleOf, svgInk, textInk, union, type Box, type InkAxes } from './ink-centre'
 
 /** Each frame and its axes, for every page and sheet that watches (the settings, «أهدافي», a goal's reminder). */
 export const NUDGE_FRAMES: Record<string, InkAxes> = {
@@ -38,6 +38,15 @@ export const NUDGE_FRAMES: Record<string, InkAxes> = {
 /** «الآن» beside the prayer: a pill 21 px high, moved by steps half as large as the others'. The rest of a whole step
  *  (0.11 px) was enough for Chrome, which draws a line on a whole pixel, to leave its word a pixel high (320 wide, English). */
 const FINE = new Set(['.dt-now-tag'])
+/** Moved in a frame alone: a grade or a badge that a page draws as a plain word (no edge, no ground, no shadow) stands on the line of the
+ *  words beside it, and is left there («صحيح» beside «رواه البخاري» in «حبر» stood 3.2 px over it). By the shell's own selectors (PAGE_INK). */
+const FRAMED = new Set(['.grade-badge', '.tool-badge', '.badge', '.v2-pill', '.lp-badge', ":root:not([data-style='ink']) .tool-badge-tr"])
+const clear = (c: string) => c === 'transparent' || /[,/]\s*0\)$/.test(c)
+/** Whether the element draws a frame of its own. */
+export function drawsFrame(el: Element): boolean {
+  const s = getComputedStyle(el)
+  return !clear(s.backgroundColor) || s.backgroundImage !== 'none' || (parseFloat(s.borderTopWidth) > 0 && !clear(s.borderTopColor)) || s.boxShadow !== 'none'
+}
 
 const PADS = ['padding-top', 'padding-right', 'padding-bottom', 'padding-left'] as const
 /** The elements this has written on (their inline padding or translate is this module's own). */
@@ -58,6 +67,34 @@ function timeText(v: string): string {
   }
 }
 
+/** A line of this face at this line height, as the engine lays it: its height, and how far under its top the letters' own box begins. Half
+ *  of what is over the face's height, but in whole pixels of the engine's, rounded down: a whole point where a browser imitates a phone's
+ *  screen (the checks: «8:30 AM» stood 1.4 px high, 27 December 2026), a third of one on a phone. Read once for each, and again when a
+ *  face comes late (the stand-in's line is another): the pass that `loadingdone` asks for is drawn after this. */
+const leads = new Map<string, { height: number; over: number } | null>()
+let leadsWatched = false
+export function lineOf(font: string, height: string): { height: number; over: number } | null {
+  const key = `${font}|${height}|${window.devicePixelRatio}`
+  if (!leadsWatched) {
+    leadsWatched = true
+    document.fonts?.addEventListener?.('loadingdone', () => leads.clear())
+  }
+  let l = leads.get(key)
+  if (l === undefined) {
+    const box = document.createElement('div')
+    box.style.cssText = `position:fixed;top:0;left:0;visibility:hidden;white-space:pre;font:${font};line-height:${height}`
+    box.textContent = '8'
+    document.body.appendChild(box)
+    const range = document.createRange()
+    range.selectNodeContents(box)
+    const b = box.getBoundingClientRect()
+    l = b.height > 0 ? { height: b.height, over: range.getBoundingClientRect().top - b.top } : null
+    box.remove()
+    leads.set(key, l)
+  }
+  return l
+}
+
 /** An input's value: its line in the middle of the content box (the browser centres a one-line field's text), its ink
  *  as drawn (ink-centre.ts lettersOf). */
 function inputInk(el: HTMLInputElement, g: CanvasRenderingContext2D): Box | null {
@@ -76,7 +113,8 @@ function inputInk(el: HTMLInputElement, g: CanvasRenderingContext2D): Box | null
   if (!(fa > 0)) return null
   const top = r.top + parseFloat(cs.borderTopWidth) + parseFloat(cs.paddingTop)
   const bottom = r.bottom - parseFloat(cs.borderBottomWidth) - parseFloat(cs.paddingBottom)
-  const base = (top + bottom) / 2 - (fa + fd) / 2 + fa
+  const line = lineOf(font, cs.lineHeight)
+  const base = (top + bottom) / 2 + (line ? line.over - line.height / 2 : -(fa + fd) / 2) + fa
   // the letters as drawn where the canvas's measure leaves marks out (WebKit; ink-centre.ts lettersOf)
   const k = lettersOf(text, font, 'ltr', m, parseFloat(cs.fontSize))
   return { top: base - k.ascent, bottom: base + k.descent, left: r.left, right: r.right }
@@ -159,20 +197,22 @@ function planOf(frame: HTMLElement, axes: InkAxes, g: CanvasRenderingContext2D, 
   const f = frame.getBoundingClientRect()
   if (f.width < 1 || f.height < 1) return null
   const { words, lone, icons } = partsOf(frame, g)
+  // what is written on it is in its own size, and what is measured is on the screen (the home's head is drawn at 430 and made smaller)
+  const s = scaleOf(frame)
   if (!words && !icons.length) return null
   const fc = (f.top + f.bottom) / 2
-  const y = words ? round(fc - mid(words)) : 0
+  const y = words ? round((fc - mid(words)) / s) : 0
   const padY = lone ? 0 : y
   let x = 0
   if (axes === 'both') {
     let all = words
     for (const [, b] of icons) all = union(all, b)
-    x = round((f.left + f.right) / 2 - midX(all!))
+    x = round(((f.left + f.right) / 2 - midX(all!)) / s)
   }
   const shifts: Plan['shifts'] = []
   if (lone && y) shifts.push([lone, y])
   for (const [svg, b] of icons) {
-    const t = round(fc - mid(b) - padY)
+    const t = round((fc - mid(b)) / s - padY)
     if (t) shifts.push([svg, t])
   }
   if (!padY && !x) return { frame, shifts }
@@ -198,8 +238,8 @@ const write = (p: Plan) => {
 export function nudgeAll(root: HTMLElement, frames: Record<string, InkAxes> = NUDGE_FRAMES) {
   const g = canvas()
   if (!g || !readsInk(g)) return
-  const list: [HTMLElement, InkAxes, boolean][] = []
-  for (const [sel, axes] of Object.entries(frames)) for (const el of root.querySelectorAll<HTMLElement>(sel)) list.push([el, axes, FINE.has(sel)])
+  const list: [HTMLElement, InkAxes, boolean, boolean][] = []
+  for (const [sel, axes] of Object.entries(frames)) for (const el of root.querySelectorAll<HTMLElement>(sel)) list.push([el, axes, FINE.has(sel), FRAMED.has(sel)])
   for (const [el] of list) {
     for (const n of [el, ...el.children] as (HTMLElement | SVGElement)[]) {
       if (!moved.has(n)) continue
@@ -211,7 +251,7 @@ export function nudgeAll(root: HTMLElement, frames: Record<string, InkAxes> = NU
   const step = 1 / (2 * (window.devicePixelRatio || 1))
   const by = (s: number) => (v: number) => Math.round(v / s) * s
   const round = by(step)
-  const plans = list.map(([el, axes, fine]) => planOf(el, axes, g, fine ? by(step / 2) : round))
+  const plans = list.map(([el, axes, fine, framed]) => (framed && !drawsFrame(el) ? null : planOf(el, axes, g, fine ? by(step / 2) : round)))
   for (const p of plans) {
     if (!p) continue
     write(p)
@@ -229,7 +269,7 @@ export function nudgeAll(root: HTMLElement, frames: Record<string, InkAxes> = NU
       let all = words
       for (const [, b] of icons) all = union(all, b)
       if (!all) continue
-      const left = round((f.left + f.right) / 2 - midX(all))
+      const left = round(((f.left + f.right) / 2 - midX(all)) / scaleOf(p.frame))
       if (!left) continue
       // what is left given to one side and taken from the other, the sum kept (the content box as wide as it is now, so
       // its lines wrap as they do and move by the amount whichever end they start at), no more than the side has
@@ -244,9 +284,22 @@ export function nudgeAll(root: HTMLElement, frames: Record<string, InkAxes> = NU
   }
 }
 
+/** Whether a class written on this element can move a frame's words: it is one, stands in one or holds one. The bar at the foot, hidden and
+ *  shown at every turn of the scroll, and the ayah a recitation has come to are none of these: on the longest page each of them cost a pass
+ *  over all its words (0.9 s for the 99 names in Urdu on GitHub's Intel Mac). */
+export function nearFrame(el: Element, sels: string): boolean {
+  try {
+    return !!el.closest(sels) || !!el.querySelector(sels)
+  } catch {
+    // (a selector an old engine cannot read: a pass, as before)
+    return true
+  }
+}
+
 /** Keeps the root's frames centred: once the fonts are in, when its words or choices change, and when its size
  *  changes; at most one pass in 120 ms (a playing «استمع» or a typed time changes the words often). Returns the clean-up. */
 export function watchNudge(root: HTMLElement, frames: Record<string, InkAxes> = NUDGE_FRAMES): () => void {
+  const sels = Object.keys(frames).join(', ')
   let raf = 0
   let timer = 0
   let last = -Infinity
@@ -270,7 +323,9 @@ export function watchNudge(root: HTMLElement, frames: Record<string, InkAxes> = 
   })
   document.fonts?.addEventListener?.('loadingdone', soon)
   // the words, the rows that come late, a choice made (its weight); not the style, which this writes itself
-  const mo = new MutationObserver(soon)
+  const mo = new MutationObserver((list) => {
+    if (list.some((m) => m.type !== 'attributes' || m.attributeName !== 'class' || nearFrame(m.target as Element, sels))) soon()
+  })
   mo.observe(root, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['aria-checked', 'aria-pressed', 'class', 'hidden'] })
   const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(soon) : null
   ro?.observe(root)

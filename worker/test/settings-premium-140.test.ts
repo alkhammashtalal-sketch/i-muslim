@@ -166,8 +166,11 @@ describe('off: the settings as they were (ramadan-148)', () => {
       .replace('!premiumLibrary && !premiumReciters && !premiumAsk', '!premiumLibrary && !premiumAsk')
       .replace(/ {10}\) : premiumReciters \? \(\n {12}<Suspense fallback=\{null\}>\n[\s\S]*? {12}<\/Suspense>\n/, '')
       // the bar's language button centred by its ink (rules8-1224, CLAUDE.md §8): two imports, the hook, and its ref
-      .replace("import { useInk } from './v2/use-ink'\nimport { BAR_INK } from './v2/ink-frames-rules8'\n", '')
+      .replace("import { useInk } from './v2/use-ink'\nimport { BAR_INK, PAGE_INK } from './v2/ink-frames-rules8'\n", '')
       .replace(/ {2}\/\/ the bar's language button centred by its ink[^\n]*\n {2}const barInk = useInk\(true, BAR_INK\)\n/, '')
+      // and the grades', the badges' and the reader's choices' on every page (27 December 2026): the hook and the shell's ref
+      .replace(/ {2}\/\/ the grades, the badges and the reader's choices[^\n]*\n {2}const pageInk = useInk\(false, PAGE_INK\)\n/, '')
+      .replace('<div ref={pageInk} className={`shell', '<div className={`shell')
       .replace('className="v2-lang-pill" ref={barInk} onClick', 'className="v2-lang-pill" onClick')
       // the Quran's reading screen (reader-1224, approved by Talal 24 December 2026): a sura being read has its own bar and
       // player in the places given here, instead of the app's header, its short sky and the floating bar; and its own line
