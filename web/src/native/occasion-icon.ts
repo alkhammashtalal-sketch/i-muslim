@@ -40,8 +40,9 @@ export const onKeptIcon = (f: () => void) => {
   return () => void subs.delete(f)
 }
 
-/** Whether this build changes the icon on this phone: `VITE_OCC_ICON` «on» for both, «ios» for the iPhone alone. */
-export const iconInBuild = (): boolean => import.meta.env.VITE_OCC_ICON === 'on' || (import.meta.env.VITE_OCC_ICON === 'ios' && platform() === 'ios')
+/** Whether this build changes the icon on this phone: `VITE_OCC_ICON` «on» for both, «ios» or «android» for that one alone. */
+export const iconInBuild = (phone: string = platform()): boolean =>
+  import.meta.env.VITE_OCC_ICON === 'on' || (import.meta.env.VITE_OCC_ICON === 'ios' && phone === 'ios') || (import.meta.env.VITE_OCC_ICON === 'android' && phone === 'android')
 
 export type Step = { do: 'nothing' } | { do: 'ask'; icon: OccIconId } | { do: 'set'; icon: AnyIconId; kept: Kept }
 
