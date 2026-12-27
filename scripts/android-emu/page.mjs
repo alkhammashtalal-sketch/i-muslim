@@ -99,11 +99,18 @@ async function press(what, thing, ms = 45_000) {
   // coming down, and the web view takes that for a long press, not a tap (Android 10, 27 December: both buttons of the first
   // opening's page pressed, no click in the page, and nothing asked of the phone). Pressed again as a person would, and said.
   await js(`(() => { const e = ${thing}; const h = (window.__heard = []); for (const k of ['touchstart', 'touchend', 'touchcancel', 'contextmenu', 'click']) document.addEventListener(k, (v) => (e.contains(v.target) || v.target.contains(e)) && h.push(k), { capture: true, once: true }) })()`)
+  let byPhone = false
   for (let n = 1; ; n++) {
-    await Promise.all([cdp('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [p] }), cdp('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] })])
+    // Chrome 74's web view (Android 10) lets nothing of a touch given through its debugging port reach the page (as the keyboard's
+    // round found on 25 December): the phone's own finger then, on the same place
+    if (byPhone) {
+      const w = JSON.parse(await js(`JSON.stringify({ up: window.screenY, d: devicePixelRatio })`))
+      sh(`input tap ${Math.round(p.x * w.d)} ${Math.round((p.y + (w.up || 24)) * w.d)}`)
+    } else await Promise.all([cdp('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [p] }), cdp('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] })])
     let heard = []
     for (let end = Date.now() + 8000; Date.now() < end && !heard.includes('click'); await sleep(250)) heard = JSON.parse(await js(`JSON.stringify(window.__heard ?? ['click'])`).catch(() => '[]'))
-    if (heard.includes('click')) return n > 1 && say(`   ${what}: pressed ${n} times before the page took it for a tap`)
+    if (heard.includes('click')) return n > 1 && say(`   ${what}: pressed ${n} times before the page took it for a tap${byPhone ? ', the last by the phone’s own finger' : ''}`)
+    byPhone = !heard.length
     if (n === 4) throw new Error(`${what}: pressed ${n} times, and the page heard ${heard.join(', ') || 'nothing'}`)
   }
 }
