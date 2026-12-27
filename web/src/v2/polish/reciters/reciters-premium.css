@@ -299,6 +299,12 @@
   box-shadow: inset 0 0 0 1px var(--rcp-gold);
   color: #6f6555;
 }
+/* where the writing is: a lapis line inside its gold, which stands on the night's ground where the lapis would not */
+.rcp .rd-search:focus-within {
+  box-shadow:
+    inset 0 0 0 1px var(--rcp-gold),
+    inset 0 0 0 2.5px var(--pe-lapis);
+}
 .rcp .rd-search input::placeholder {
   color: #776c5a;
 }
