@@ -21,6 +21,7 @@ import { DUAS_CATS, DUAS_HOME, groupsOf, MQ_HOME, TIME_PARTS, type DuasCat, type
 import { MQ_PREMIUM_TEXT } from '../../v2/polish/mawaqif/strings-mawaqif-premium'
 import { InkDivider, InkList, InkPage, InkRow, InkSection, InkSegments, InkStar, InkSub } from '../kit'
 import { ADHKAR_FRAMES } from './frames'
+import { tileName } from './tile-words'
 import '../../v2/daily/mawaqif/mawaqif.css'
 import './adhkar-ink.css'
 
@@ -92,7 +93,7 @@ export function AdhkarHomeInk({ choice, onChoice, onOpen }: { choice: HomeChoice
                       <InkStar size={STAR}>
                         <SituationIcon name={x.icon} size={20} />
                       </InkStar>
-                      <span className="ai-tile-t">{x.name[lang]}</span>
+                      <span className="ai-tile-t">{tileName(x.name[lang], lang)}</span>
                     </a>
                   </li>
                 ))}
