@@ -71,7 +71,12 @@
   -webkit-hyphenate-limit-after: 4;
   hyphenate-limit-chars: 10 5 4;
 }
-/* a word of the Arabic letter is never parted within its joined letters: a point or two over the gap beside it instead (tile-words.ts) */
+/* a word with its place written goes whole to a line of its own first (tile-words.tsx) */
+.ai-tile-w {
+  display: inline-block;
+  max-width: 100%;
+}
+/* a word of the Arabic letter is never parted within its joined letters (the widest is narrower than the narrowest column) */
 [dir='rtl'] .ai-tile-t {
   overflow-wrap: normal;
 }
