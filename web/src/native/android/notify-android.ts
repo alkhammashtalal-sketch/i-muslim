@@ -25,6 +25,13 @@ export function androidNotifyApi(plugin: LocalNotificationsPlugin): NotifyApi {
   }
 }
 
+/** The most a notification's text shows on its one line; past it, or on a second line, Android cuts it with «…» and opens
+ *  nothing more, unless it is given again as the large text the notification opens to (the plugin's `largeBody`,
+ *  BigTextStyle; LocalNotificationManager.kt). A fasting day's reminder was cut within its hadith, its grade and source
+ *  never seen (the review of 27 Dec, finding 4); the suhoor's and the goals' are given whole by their own code. */
+export const ONE_LINE = 40
+export const wholeText = (body: string): { largeBody?: string } => (body.length > ONE_LINE || body.includes('\n') ? { largeBody: body } : {})
+
 /** A tap's plan to the adhan service: on Android the same `onPlan` an open hands it (device.ts alarmsAfter), the empty
  *  plan included, so a tap that turns a prayer on sets its alarm at once and one that turns everything off takes the
  *  old alarms away. The iPhone and the web: none, as before. */

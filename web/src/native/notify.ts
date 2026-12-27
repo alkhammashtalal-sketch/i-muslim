@@ -17,6 +17,7 @@ import type { AsrSchool, Method, PrayerOptions } from '../daily/prayer'
 import { IOS_PENDING_LIMIT, planAlerts, type AdhkarReminders, type AdhkarTexts, type PlanInput, type PlannedAlert } from './bells'
 import { CALM as CALM_TONE, interruptionLevelFor, soundFor, type AlertSoundKind, type Ready, type SoundChoice, type TimeSensitiveSetting } from './alert-sounds'
 import { entryChannel } from './android/alert-channels'
+import { wholeText } from './android/notify-android'
 import { anyEventAlert, type MyEvents } from './my-calendar'
 import { anyExtraOn, isReminderKind, REMINDER_KINDS, SEASON_IDS, SEASON_KIND, type EidLate, type ExtraReminders } from './reminders'
 import { isPreKind, type PreAlert } from './pre-prayer'
@@ -235,7 +236,7 @@ export const toNotification = (a: PlannedAlert, exact: boolean, platform?: Alert
     schedule: { at: new Date(a.at), allowWhileIdle: true },
     isExactNotification: exact,
     extra: { url: a.url, kind: a.kind } as Record<string, unknown>,
-    ...(platform === 'android' ? ANDROID_ICON : {}),
+    ...(platform === 'android' ? { ...ANDROID_ICON, ...wholeText(a.body) } : {}),
     ...s,
     // The suhoor takes the prayers' «حساس للوقت» (through a Focus, as the Fajr entry), never «critical».
     ...levelOf(a.kind === 'suhoor' ? 'fajr' : a.kind, platform, ts),
@@ -269,7 +270,7 @@ export const toNmNotification = (a: NmAlert, exact: boolean, platform?: AlertCon
   schedule: { at: new Date(a.at), allowWhileIdle: true },
   isExactNotification: exact,
   extra: { url: a.url, kind: a.kind, ...(platform === 'ios' ? { at: a.at } : {}) } as Record<string, unknown>,
-  ...(platform === 'android' ? ANDROID_ICON : {}),
+  ...(platform === 'android' ? { ...ANDROID_ICON, ...wholeText(a.body) } : {}),
   ...(platform ? soundFor('adhkar', sound?.choice ?? 'system', platform, sound?.ready ?? {}) : {}),
 })
 
@@ -282,7 +283,7 @@ export const toQiblaNotification = (a: QiblaAlert, exact: boolean, platform?: Al
   schedule: { at: new Date(a.at), allowWhileIdle: true },
   isExactNotification: exact,
   extra: { url: a.url, kind: a.kind, ...(platform === 'ios' ? { at: a.at } : {}) } as Record<string, unknown>,
-  ...(platform === 'android' ? ANDROID_ICON : {}),
+  ...(platform === 'android' ? { ...ANDROID_ICON, ...wholeText(a.body) } : {}),
   ...(platform ? soundFor('adhkar', sound?.choice ?? 'system', platform, sound?.ready ?? {}) : {}),
 })
 
