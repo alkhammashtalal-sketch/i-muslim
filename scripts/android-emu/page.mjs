@@ -472,8 +472,8 @@ async function listen() {
  *  on Android, by design (native/android/maps.ts). A page reached by a touch has the touch's own selector last. After «|»: the
  *  page the app gives instead, where it has that one switched off (the words and the tajweed lesson in the store's build), or
  *  its text is another page's (the situations are a part of the adhkar; a mushaf's page with no print on the phone opens its
- *  sura there, as a place left: Quran.tsx SuraFromPage, with no ayah in the address since 25 December). «=»: this build may show the page before it again (the cloud's has no Riyad, and both its pages say so). */
-const WALK = `home / ; settings / [data-testid=mihrab-settings] ; voice / .voice-toggle ; ask /ask ; about /#about ; language /language ; sources /sources
+ *  sura there, as a place left: Quran.tsx SuraFromPage, with no ayah in the address since 25 December). «=»: this build may show the page before it again («اسأل» with no question asked is the home in «مزخرف»; the cloud's has no Riyad, and both its pages say so). */
+const WALK = `home / ; settings / [data-testid=mihrab-settings] ; voice / .voice-toggle ; ask /ask = ; about /#about ; language /language ; sources /sources
   translations /today/translations ; quran /quran ; sura /quran/36 ; sura-short /quran/112 ; ayah /quran/2/255 ; mushaf /quran/page/50|/quran/3
   saved /quran/saved ; ward /quran/ward ; reciters /quran/reciters ; downloads /quran/downloads ; display /quran/display
   search /quran/search ; hifz /quran/hifz ; books /books ; usul /book/usul ; tawhid /book/tawhid ; hadith /hadith/4196
