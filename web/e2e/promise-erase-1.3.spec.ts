@@ -66,7 +66,9 @@ const ACTIVITY: Record<string, string> = {
 const KEPT: Record<string, string> = {
   'muslim.fajrAlarm.v1': JSON.stringify({ on: true, minutes: 0 }),
   'muslim.adhan.v1': JSON.stringify({ fajr: true, dhuhr: true }),
-  'muslim.alertSound.v1': JSON.stringify({ prayer: 'calm' }),
+  // as the app keeps it once the first opening's page is answered (first-run-defaults.ts settleSoundQuestion): the choice, and that
+  // it was asked; without the second the app itself writes it before the erase, and what is compared is not what was kept
+  'muslim.alertSound.v1': JSON.stringify({ prayer: 'calm', asked: true }),
   'muslim.cards.style.v1': JSON.stringify('sky'),
   'imuslim.downloads.v1': JSON.stringify({ k: 'dl' }),
 }
