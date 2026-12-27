@@ -38,6 +38,11 @@
   font: 600 0.8125rem/1.23 var(--mh-plex);
   color: #8a5a1c;
 }
+.oh-mt {
+  display: inline-block;
+  margin: 0 4px;
+  font-weight: 400;
+}
 .oh-next {
   position: relative;
   display: block;
