@@ -206,7 +206,9 @@ describe('2. the settings: one page, two dresses', () => {
     expect(ask).toMatch(/useLayoutEffect\(\(\) => \{\n\s+askedOnHome\(true\)\n\s+return \(\) => askedOnHome\(false\)\n\s+\}, \[\]\)/)
     const run = read('web/src/theme/ink-runtime.ts')
     // its own word, apart from the settings' and the first opening's: closing one of those over it does not bring the mark back
-    expect(run).toContain('if (covered || asked) return false')
+    expect(run).toMatch(/if \(covered\) return false\n/)
+    // the welcome over it keeps the home's look
+    expect(run).toContain("if (asked && !document.querySelector('.wl')) return false")
     expect(run).toMatch(/export function askedOnHome\(on: boolean\) \{\n\s+asked = on\n/)
     expect(run.match(/\basked = /g)).toHaveLength(2)
   })

@@ -65,7 +65,9 @@ function statusBar(night: boolean | null) {
  *  hash). There the root carries data-ink-home, and every rule of «حبر» but the bottom bar's stands aside
  *  (tokens-ink.css, ink-components.css); the bars and the meta tags are the home's own. */
 export const atHome = () => {
-  if (covered || asked) return false
+  if (covered) return false
+  // (the welcome over a reply is the welcome: a question still in review when the app was closed is put back under it, App.tsx)
+  if (asked && !document.querySelector('.wl')) return false
   if (welcomeLang && location.pathname !== LANGUAGE) welcomeLang = false
   return !!document.querySelector('.wl') || welcomeLang || (location.pathname === '/' && (location.hash === '' || location.hash === '#'))
 }
@@ -92,8 +94,11 @@ export function coverHome(on: boolean) {
 let asked = false
 export function askedOnHome(on: boolean) {
   asked = on
+  const moved = markHome()
+  // a move between screens, though the address stays: in the light of now
+  started?.refresh('navigate')
   const shown = started?.shown()
-  if (markHome() && shown) applyInk(shown)
+  if (moved && shown) applyInk(shown)
 }
 function markHome(): boolean {
   const root = document.documentElement
