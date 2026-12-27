@@ -32,7 +32,8 @@ class MemStorage {
 }
 vi.stubGlobal('localStorage', new MemStorage())
 const root = { dataset: { style: 'ink', ink: 'day' } as Record<string, string>, dir: 'rtl', style: { setProperty: () => undefined, removeProperty: () => undefined } }
-vi.stubGlobal('document', { documentElement: root, visibilityState: 'visible', addEventListener: () => undefined, removeEventListener: () => undefined })
+// (the reply's page tells the style's runtime that it shows, and that reads the page's meta tags: here there are none)
+vi.stubGlobal('document', { documentElement: root, visibilityState: 'visible', querySelector: () => null, addEventListener: () => undefined, removeEventListener: () => undefined })
 vi.mock('../../web/src/v2/daily/day-clock', () => ({ useDaySky: () => ({ state: 'morning' }) }))
 vi.mock('../../web/src/v2/daily/names/time-layers-lazy', () => ({ TimeLayer: () => null }))
 /** What the phone's compass says to the qibla's page here. */

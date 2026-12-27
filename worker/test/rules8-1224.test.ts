@@ -104,6 +104,19 @@ describe('the audits’ frames centred by their ink, each watched where it is dr
     expect(Number(read('web/src/v2/ink-centre.ts').match(/const DRAWN_MAX = (\d+)/)![1])).toBeGreaterThanOrEqual(2000)
   })
 
+  it('a class written where no frame is asks for no pass: the bar that hides as the page is scrolled, the ayah a recitation comes to', async () => {
+    const { nearFrame } = await import('../../web/src/v2/ink-nudge')
+    const at = (o: { stands?: string[]; holds?: string[] }) => ({ closest: (s: string) => (o.stands?.some((x) => s.split(', ').includes(x)) ? {} : null), querySelector: (s: string) => (o.holds?.some((x) => s.split(', ').includes(x)) ? {} : null) }) as unknown as Element
+    const sels = '.nm-list a, .v2-pill'
+    expect(nearFrame(at({}), sels)).toBe(false)
+    expect(nearFrame(at({ stands: ['.v2-pill'] }), sels)).toBe(true)
+    expect(nearFrame(at({ holds: ['.nm-list a'] }), sels)).toBe(true)
+    // a selector the engine cannot read: a pass, as before
+    expect(nearFrame({ closest: () => { throw new SyntaxError('not a valid selector') } } as unknown as Element, sels)).toBe(true)
+    const nudge = read('web/src/v2/ink-nudge.ts')
+    expect(nudge).toMatch(/new MutationObserver\(\(list\) => \{\n\s+if \(list\.some\(\(m\) => m\.type !== 'attributes' \|\| m\.attributeName !== 'class' \|\| nearFrame\(m\.target as Element, sels\)\)\) soon\(\)/)
+  })
+
   it('a section’s title is centred in its cartouche as it is drawn: its box is as far under the band’s as the picture is', () => {
     const band = read('web/src/v2/home/mihrab/TitleBand.tsx')
     const [, up, more] = band.match(/viewBox=\{`0 -(\d+) \$\{W\} \$\{hh \+ (\d+)\}`\}/)!

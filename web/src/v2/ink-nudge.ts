@@ -255,9 +255,22 @@ export function nudgeAll(root: HTMLElement, frames: Record<string, InkAxes> = NU
   }
 }
 
+/** Whether a class written on this element can move a frame's words: it is one, stands in one or holds one. The bar at the foot, hidden and
+ *  shown at every turn of the scroll, and the ayah a recitation has come to are none of these: on the longest page each of them cost a pass
+ *  over all its words (0.9 s for the 99 names in Urdu on GitHub's Intel Mac). */
+export function nearFrame(el: Element, sels: string): boolean {
+  try {
+    return !!el.closest(sels) || !!el.querySelector(sels)
+  } catch {
+    // (a selector an old engine cannot read: a pass, as before)
+    return true
+  }
+}
+
 /** Keeps the root's frames centred: once the fonts are in, when its words or choices change, and when its size
  *  changes; at most one pass in 120 ms (a playing «استمع» or a typed time changes the words often). Returns the clean-up. */
 export function watchNudge(root: HTMLElement, frames: Record<string, InkAxes> = NUDGE_FRAMES): () => void {
+  const sels = Object.keys(frames).join(', ')
   let raf = 0
   let timer = 0
   let last = -Infinity
@@ -281,7 +294,9 @@ export function watchNudge(root: HTMLElement, frames: Record<string, InkAxes> = 
   })
   document.fonts?.addEventListener?.('loadingdone', soon)
   // the words, the rows that come late, a choice made (its weight); not the style, which this writes itself
-  const mo = new MutationObserver(soon)
+  const mo = new MutationObserver((list) => {
+    if (list.some((m) => m.type !== 'attributes' || m.attributeName !== 'class' || nearFrame(m.target as Element, sels))) soon()
+  })
   mo.observe(root, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: ['aria-checked', 'aria-pressed', 'class', 'hidden'] })
   const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(soon) : null
   ro?.observe(root)

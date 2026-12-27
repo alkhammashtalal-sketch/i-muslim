@@ -42,6 +42,34 @@ test('the 99 names in Urdu: once read, a pass over the page draws no word again'
     console.log(`the 99 names in Urdu, WebKit: ${before} texts drawn once; a pass after them ${pass} ms, ${after - before} drawn again`)
     expect(before, 'the page is one that is drawn to be read').toBeGreaterThan(400)
     expect(after - before, 'drawn again by one pass').toBeLessThan(5)
+    // the page read down and up a little, and left: the bar at the foot goes and comes, and the words are not measured again for it. A pass
+    // takes off what it wrote before it measures, and nothing else takes a padding off
+    const turns = await page.evaluate(async () => {
+      const w = window as unknown as { __passes: number }
+      w.__passes = 0
+      const off = CSSStyleDeclaration.prototype.removeProperty
+      CSSStyleDeclaration.prototype.removeProperty = function (p: string) {
+        if (p === 'padding-top') w.__passes++
+        return off.call(this, p)
+      }
+      const nav = document.querySelector('.v2-nav')!
+      let flips = 0
+      new MutationObserver((l) => (flips += l.length)).observe(nav, { attributes: true, attributeFilter: ['class'] })
+      let s: Element | null = document.querySelector('.nm-list a')
+      while (s && !(s.scrollHeight > s.clientHeight + 200 && /auto|scroll/.test(getComputedStyle(s).overflowY))) s = s.parentElement
+      const rest = (ms: number) => new Promise((f) => setTimeout(f, ms))
+      for (const d of [40, 40, 40, 40, 40, 40, 40, 40, -40, -40, -40, 40, 40, 40, 40]) ((s ?? document.scrollingElement!).scrollTop += d), await rest(60)
+      await rest(1600)
+      const seen = { flips, passes: w.__passes }
+      // and the counter counts: a word that changes is measured
+      document.querySelector('.nm-list a')!.append(' ')
+      await rest(1600)
+      return { ...seen, counted: w.__passes }
+    })
+    console.log(`the 99 names in Urdu, WebKit: the bar turned ${turns.flips} times, ${turns.passes} paddings taken off for it`)
+    expect(turns.flips, 'the bar went and came').toBeGreaterThan(1)
+    expect(turns.passes, 'the page measured again as it is scrolled').toBe(0)
+    expect(turns.counted, 'and measured when its words change').toBeGreaterThan(0)
   } finally {
     await browser.close()
   }
