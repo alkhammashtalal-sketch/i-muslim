@@ -38,6 +38,15 @@ export const NUDGE_FRAMES: Record<string, InkAxes> = {
 /** «الآن» beside the prayer: a pill 21 px high, moved by steps half as large as the others'. The rest of a whole step
  *  (0.11 px) was enough for Chrome, which draws a line on a whole pixel, to leave its word a pixel high (320 wide, English). */
 const FINE = new Set(['.dt-now-tag'])
+/** Moved in a frame alone: a grade or a badge that a page draws as a plain word (no edge, no ground, no shadow) stands on the line of the
+ *  words beside it, and is left there («صحيح» beside «رواه البخاري» in «حبر» stood 3.2 px over it). By the shell's own selectors (PAGE_INK). */
+const FRAMED = new Set(['.grade-badge', '.tool-badge', '.badge', '.v2-pill', ":root:not([data-style='ink']) .tool-badge-tr"])
+const clear = (c: string) => c === 'transparent' || /[,/]\s*0\)$/.test(c)
+/** Whether the element draws a frame of its own. */
+export function drawsFrame(el: Element): boolean {
+  const s = getComputedStyle(el)
+  return !clear(s.backgroundColor) || s.backgroundImage !== 'none' || (parseFloat(s.borderTopWidth) > 0 && !clear(s.borderTopColor)) || s.boxShadow !== 'none'
+}
 
 const PADS = ['padding-top', 'padding-right', 'padding-bottom', 'padding-left'] as const
 /** The elements this has written on (their inline padding or translate is this module's own). */
@@ -200,8 +209,8 @@ const write = (p: Plan) => {
 export function nudgeAll(root: HTMLElement, frames: Record<string, InkAxes> = NUDGE_FRAMES) {
   const g = canvas()
   if (!g || !readsInk(g)) return
-  const list: [HTMLElement, InkAxes, boolean][] = []
-  for (const [sel, axes] of Object.entries(frames)) for (const el of root.querySelectorAll<HTMLElement>(sel)) list.push([el, axes, FINE.has(sel)])
+  const list: [HTMLElement, InkAxes, boolean, boolean][] = []
+  for (const [sel, axes] of Object.entries(frames)) for (const el of root.querySelectorAll<HTMLElement>(sel)) list.push([el, axes, FINE.has(sel), FRAMED.has(sel)])
   for (const [el] of list) {
     for (const n of [el, ...el.children] as (HTMLElement | SVGElement)[]) {
       if (!moved.has(n)) continue
@@ -213,7 +222,7 @@ export function nudgeAll(root: HTMLElement, frames: Record<string, InkAxes> = NU
   const step = 1 / (2 * (window.devicePixelRatio || 1))
   const by = (s: number) => (v: number) => Math.round(v / s) * s
   const round = by(step)
-  const plans = list.map(([el, axes, fine]) => planOf(el, axes, g, fine ? by(step / 2) : round))
+  const plans = list.map(([el, axes, fine, framed]) => (framed && !drawsFrame(el) ? null : planOf(el, axes, g, fine ? by(step / 2) : round)))
   for (const p of plans) {
     if (!p) continue
     write(p)

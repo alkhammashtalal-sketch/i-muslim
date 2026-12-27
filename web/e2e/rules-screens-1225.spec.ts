@@ -80,11 +80,14 @@ async function centre(page: Page) {
       const clear = (c: string) => c === 'transparent' || /rgba\([^)]*,\s*0\)$/.test(c)
       const framed = !clear(s.backgroundColor) || parseFloat(s.borderTopWidth) > 0 || (s.boxShadow !== 'none' && !/^rgba\([^)]*,\s*0\)/.test(s.boxShadow))
       // (a word of an ayah is the line's own text, pressed for its meaning: the ground under the pointer is no frame, and nothing moves it)
-      return framed && !e.matches('.ayw') && !e.closest('.v2-nav') && r.height >= 20 && r.height <= 72 && r.top >= 0 && r.bottom <= innerHeight && r.right > 0 && r.left < innerWidth && !!e.textContent?.trim() ? i : -1
+      return framed && !e.matches('.ayw') && !e.closest('.v2-nav') && r.height >= 20 && r.height <= 72 && r.top >= 0 && r.bottom <= innerHeight && !!e.textContent?.trim() ? i : -1
     }),
   )
   const out: string[] = []
   for (const i of keep.filter((i) => i >= 0).slice(0, 24)) {
+    // what stands off to a side is brought into view with its row, or left where nothing brings it (a sheet that waits beside the screen)
+    await all.nth(i).evaluate((e) => e.scrollIntoView({ block: 'nearest', inline: 'nearest' }))
+    if (!(await all.nth(i).evaluate((e) => ((r) => r.right > 1 && r.left < innerWidth - 1 && r.bottom > 1 && r.top < innerHeight - 1)(e.getBoundingClientRect())))) continue
     // (a card whose picture came after it was listed is no label of one line: the settings' two styles, 265 px high with theirs)
     const { bad, all: seen } = await inkCentred(page, all.nth(i))
     if (seen.some((x) => x.h > 72)) continue

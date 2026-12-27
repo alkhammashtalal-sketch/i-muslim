@@ -15,9 +15,10 @@ export const OCC_INK: Record<string, InkAxes> = { '.mh-occ': 'both' }
 export const BAND_INK: Record<string, InkAxes> = { '.mh-band-h': 'y' }
 /** The bar's language button on every page under the short sky (the globe and «العربية», 2 px low). */
 export const BAR_INK: Record<string, InkAxes> = { '.v2-lang-pill': 'both' }
-/** On every page and sheet of the app: a hadith's grade, «مطابق للمصدر», the translation's name, and the choices and buttons with no list of
+/** On every page inside the app's shell (the mushaf's reader, the ayah's sheet and the other sheets on the body have lists of their own or none): a hadith's grade, «مطابق للمصدر», the translation's name, and the choices and buttons with no list of
  *  their own, 1 to 4 px off as the Mac's rules check found them (rules-screens-1225, 27 December 2026). One watch, on the app's shell. An
- *  element that a page's own list names too has the same axes in both (worker/test/rules8-1224.test.ts). */
+ *  element that a page's own list names too has the same axes in both (worker/test/rules8-1224.test.ts). A grade or a badge drawn as a plain
+ *  word is left on its line (ink-nudge.ts FRAMED). */
 export const PAGE_INK: Record<string, InkAxes> = {
   '.grade-badge': 'y',
   '.tool-badge': 'y',

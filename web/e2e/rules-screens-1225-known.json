@@ -287,6 +287,7 @@
   "page": "calendar",
   "style": "ornate",
   "has": "button.dt-cal-day",
+  "most": 7,
   "why": "A day's number over the other calendar's: the two stand 3 px higher in every cell of the month, so the fasting mark at the cell's foot has its gap under them and the days keep one line across the week (add-on 0072-add263 §2, today.css)."
  },
  {
@@ -294,6 +295,7 @@
   "page": "calendar",
   "style": "ink",
   "has": "cl-day",
-  "why": "The days' numbers stand on one line across the week, in the middle of their cell by a measure of the font and not by each number's own shape (calendar-ink.css; theme/calendar/frames.ts)."
+  "most": 7,
+  "why": "The days' numbers stand on one line across the week, 3 px over the middle of their cell as in «مزخرف» (3 px of padding over them and 9 under, for the fasting mark at the cell's foot), by a measure of the font and not by each number's own shape (calendar-ink.css; theme/calendar/frames.ts)."
  }
 ]

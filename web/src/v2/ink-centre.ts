@@ -134,7 +134,8 @@ export type Letters = { ascent: number; descent: number; left: number; right: nu
 /** The canvas the letters are drawn on to be read (its pixels read back often: kept in the processor's memory). */
 let paper: CanvasRenderingContext2D | null | undefined
 const drawn = new Map<string, Letters | null>()
-const DRAWN_MAX = 400
+/** Over the longest page: the 99 names in Urdu are some 490 texts, and a store emptied whole at every pass would draw them all again. */
+const DRAWN_MAX = 2000
 /** Drawn at four times the size: a quarter of a pixel. A pixel is ink at more than 40 of 255 (Welcome.tsx drawnInkY). */
 const SCALE = 4
 const ALPHA = 40

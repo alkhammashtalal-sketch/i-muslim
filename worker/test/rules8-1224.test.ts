@@ -85,11 +85,23 @@ describe('the audits’ frames centred by their ink, each watched where it is dr
       '.v2-chip': 'both', '.dt-chip': 'both', '.tool-chip': 'both', '.tool-badge-tr': 'y', '.dt-linkrow': 'y', '.rmh-seg button': 'both', '.nm-list a': 'y', '.lsn-frame .stepper .btn': 'both',
     })
     // the other lists of the app, as they are written: a selector that ends in one of these classes says the same axes
-    const lists = (fs.readdirSync(path.resolve(__dirname, '../../web/src'), { recursive: true }) as string[]).filter((f) => /\.tsx?$/.test(f) && !f.endsWith('ink-frames-rules8.ts')).map((f) => read(`web/src/${f}`)).filter((t) => /Record<string, InkAxes>/.test(t))
+    const lists = (fs.readdirSync(path.resolve(__dirname, '../../web/src'), { recursive: true }) as string[]).filter((f) => /\.tsx?$/.test(f) && !f.endsWith('ink-frames-rules8.ts')).map((f) => read(`web/src/${f}`)).filter((t) => /InkAxes|useInk|watchInk|watchNudge|INK\b|FRAMES\b/.test(t))
     expect(lists.length).toBeGreaterThan(20)
-    const said = lists.flatMap((t) => [...t.matchAll(/^\s*'([^'\n]+)': '(both|y)',/gm)].map((m) => [m[1], m[2]] as const))
+    // (written each on its line, or several on one; in one kind of quotes or the other)
+    const said = lists.flatMap((t) => [...t.matchAll(/(?:'([^'\n]+)'|"([^"\n]+)"): '(both|y)'/g)].map((m) => [m[1] ?? m[2], m[3]] as const))
+    for (const sel of ['.suhoor-min .dt-chip', '.tool-chip']) expect(said.map(([x]) => x)).toContain(sel)
     const last = (sel: string) => (/\./.test(sel.split(' ').at(-1)!) ? sel.split(' ').at(-1)! : sel)
     for (const [sel, axes] of Object.entries(PAGE_INK).map(([a, b]) => [a.replace(ornate, ''), b] as const)) for (const [other, theirs] of said) if (last(other) === last(sel)) expect(theirs, `${other} beside ${sel}`).toBe(axes)
+  })
+
+  it('a grade drawn as a plain word stays on the line of the words beside it, and the store holds the longest page', () => {
+    const nudge = read('web/src/v2/ink-nudge.ts')
+    const framed = nudge.match(/const FRAMED = new Set\(\[([^\]]*'ink'\]\) [^\]]*)\]\)/)![1]
+    for (const sel of ["'.grade-badge'", "'.tool-badge'", "'.badge'", "'.v2-pill'", '":root:not([data-style=\'ink\']) .tool-badge-tr"']) expect(framed).toContain(sel)
+    // each is a selector of the shell's own list: another list's word is moved as it says
+    for (const m of framed.matchAll(/'(\.[\w-]+)'(?=,)|"([^"]+)"/g)) expect(Object.keys(PAGE_INK)).toContain(m[1] ?? m[2])
+    expect(nudge).toContain('framed && !drawsFrame(el) ? null : planOf(')
+    expect(Number(read('web/src/v2/ink-centre.ts').match(/const DRAWN_MAX = (\d+)/)![1])).toBeGreaterThanOrEqual(2000)
   })
 
   it('a section’s title is centred in its cartouche as it is drawn: its box is as far under the band’s as the picture is', () => {
