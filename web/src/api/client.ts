@@ -28,11 +28,14 @@ const ASK_TIMEOUT_MS = 45_000
 // Questions in review (add-ons 0071-add3 §1 and 0071-add4 §3; worker/src/queue.ts): the server keeps each with an id until
 // its answer is made, and the answer for a week. Their ids stay on this device until the answers come, so leaving the
 // screen, closing the app or losing the connection loses nothing: the app asks by the id when it is back. Each poll waits
-// on the server for the answer (up to POLL_WAIT_MS); a poll that fails is tried again with growing waits, in silence,
-// as long as the app is open. Nothing here is shown as waiting: no place in line, no time, no button to try again.
+// on the server for the answer (up to POLL_WAIT_MS); a poll that fails is tried again with growing waits, in silence.
+// Nothing here is shown as waiting: no place in line, no time. But not without end: REVIEW_MAX_MS after it was asked a question
+// the server still has no answer for ends as an error of ours, with the button to ask again, whatever server answers; the line
+// «أراجع النصوص المطابقة…» stood for a week over a model that was gone (the independent review of 27 December 2026).
 const PENDING_KEY = 'ask.pending'
 const PENDING_KEEP_MS = 7 * 86_400_000
 const POLL_WAIT_MS = 20_000
+export const REVIEW_MAX_MS = 10 * 60_000
 export type PendingAsk = { id: string; q: string; at: number }
 
 /** The questions of this device still in review, oldest first. */
@@ -55,23 +58,28 @@ function savePending(all: PendingAsk[]) {
 const keepPending = (p: PendingAsk) => savePending([...pendingAsks().filter((x) => x.id !== p.id), p])
 const dropPending = (id: string) => savePending(pendingAsks().filter((x) => x.id !== id))
 
-/** The answer of a question in review, by its id: final once the server has made it (a 404: the id is past its week). */
+/** The answer of a question in review, by its id: final once the server has made it (a 404: the id is past its week), or once it has
+ *  none after REVIEW_MAX_MS. Without a connection the app goes on asking, as long as it is open: the answer may be there. */
 export async function awaitAnswer(id: string): Promise<AskResponse> {
   noteAskTrouble() // a question in review is a wait
-  for (let fails = 0; ; ) {
+  const asked = pendingAsks().find((p) => p.id === id)?.at ?? Date.now()
+  const none = (): AskResponse => {
+    dropPending(id)
+    return { type: 'error', code: 'server', message: '' }
+  }
+  for (let fails = 0, silent = 0; ; ) {
+    const began = Date.now()
     try {
       const res = await fetch(api(`/api/ask/job/${encodeURIComponent(id)}?wait=${POLL_WAIT_MS}`), {
         cache: 'no-store',
         signal: timeoutSignal(POLL_WAIT_MS + 15_000),
       })
-      if (res.status === 404) {
-        dropPending(id)
-        return { type: 'error', code: 'server', message: '' }
-      }
+      if (res.status === 404) return none()
       const body = (await res.json()) as AskResponse | PendingResponse
       if (body && typeof body === 'object' && 'type' in body) {
         if (body.type === 'pending') {
-          fails = 0
+          if (Date.now() - asked >= REVIEW_MAX_MS) return none()
+          fails = silent = 0
           continue
         }
         dropPending(id)
@@ -81,7 +89,10 @@ export async function awaitAnswer(id: string): Promise<AskResponse> {
       // No connection, or an answer that did not arrive whole: asked again below.
     }
     fails++
-    await new Promise((r) => setTimeout(r, Math.min(1000 * 2 ** Math.min(fails - 1, 4), 15_000)))
+    const wait = Math.min(1000 * 2 ** Math.min(fails - 1, 4), 15_000)
+    // (the polls' own time, not the clock's: a phone asleep with the app behind has asked nothing)
+    if (navigator.onLine !== false && (silent += wait + Math.min(Date.now() - began, POLL_WAIT_MS + 15_000)) >= REVIEW_MAX_MS) return none()
+    await new Promise((r) => setTimeout(r, wait))
   }
 }
 
