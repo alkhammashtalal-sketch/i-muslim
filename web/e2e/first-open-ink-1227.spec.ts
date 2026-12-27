@@ -27,9 +27,9 @@ for (const [w, h, top, foot] of [
         await page.route((u) => u.pathname.startsWith('/api/'), (r) => r.abort())
         await page.addInitScript(
           ([lang, old]) => {
-            if (localStorage.getItem('muslim.style.v1')) return
+            // a new install keeps nothing, and is in «حبر» by the build's own word; anything kept would make it an update
+            if (!old || localStorage.getItem('muslim.welcome.v1')) return
             localStorage.setItem('muslim.style.v1', JSON.stringify({ style: 'ink', appearance: 'auto' }))
-            if (!old) return
             localStorage.setItem('muslim.welcome.v1', '1')
             localStorage.setItem('imuslim.settings.v1', JSON.stringify({ lang, content: lang, fontSize: 'md', simple: false }))
             localStorage.setItem('muslim.place.v1', JSON.stringify({ lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city' }))
@@ -38,6 +38,7 @@ for (const [w, h, top, foot] of [
         )
         await page.goto(`/?lang=${lang}`)
         await page.getByTestId('welcome-start').click()
+        await expect(page.getByTestId('journey')).toHaveAttribute('data-kind', kind === 'fresh' ? 'fresh' : 'upgrade')
         await expect(page.getByTestId('journey-perms')).toBeVisible()
         const sc = page.locator('.ji .ji-scroll')
         await expect(sc, 'drawn by «حبر»').toHaveCount(1)
