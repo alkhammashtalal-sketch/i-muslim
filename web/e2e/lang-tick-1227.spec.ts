@@ -82,7 +82,7 @@ for (const [w, h] of [[440, 956], [375, 667]])
     const now = await rows(page)
     await page.evaluate(() => {
       const s = new CSSStyleSheet()
-      s.replaceSync('.lp-row .lp-text { flex: 1 1 9em !important; min-width: min(9em, 100%) !important; }')
+      s.replaceSync('.lp-row .lp-text { flex: 1 1 9em !important; min-width: min(9em, 100%) !important; } .lp-row > .lp-badge, .lp-row > .lp-badges { max-width: 100% !important; }')
       document.adoptedStyleSheets = [...document.adoptedStyleSheets, s]
     })
     await page.waitForTimeout(400)

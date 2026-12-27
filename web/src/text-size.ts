@@ -4,6 +4,8 @@
 // (add-on 0072-add34 §ب3; it was 135% before), reached at the accessibility size AX3 (40 px), and the clipping test
 // passes up to it (v2-fit-sweep, 100%–200%). «صغير» and «كبير» stay fixed steps. Where the style is unknown (not WebKit) the ratio is 1, and the browser's own root size holds.
 // Read again when the app comes back to the front, since the setting is changed outside it.
+// On Android the app's own part says the phone's size (native/android/phone-text.ts), and it is given to the page the same way.
+import { androidTextScale } from './native/android/phone-text'
 
 /** -apple-system-body at the phone's default Text Size («Large»). */
 export const BODY_DEFAULT_PX = 17
@@ -33,7 +35,8 @@ export function readBodyPx(doc: Document = document): number | null {
 
 /** Sets --phone-scale on the root (tokens.css: the middle step is 100% × it) and returns it. */
 export function applyPhoneScale(doc: Document = document): number {
-  const s = phoneScale(readBodyPx(doc))
+  const told = androidTextScale()
+  const s = phoneScale(told === null ? readBodyPx(doc) : told * BODY_DEFAULT_PX)
   // Only on a change: the same value again would still restyle the page on each return to the front.
   if (doc.documentElement.style.getPropertyValue('--phone-scale') !== String(s)) doc.documentElement.style.setProperty('--phone-scale', String(s))
   return s
@@ -41,7 +44,8 @@ export function applyPhoneScale(doc: Document = document): number {
 
 /** A text's size reckoned from sizes the page was read for (getComputedStyle), as it is written back: in rem. The Android
  *  web view puts the phone's text size on every size written, px and rem alike, and has it in every size read, the root's
- *  too (16 px read as 20.8 at 130 %, relay/w1/0066-report.md): written in px it was on it twice. The same size elsewhere. */
+ *  too (16 px read as 20.8 at 130 %, relay/w1/0066-report.md): written in px it was on it twice. So in the apps before 1.4.0, whose web
+ *  view did that by itself (PhoneTextPlugin.java). The same size elsewhere. */
 export const inRem = (px: number, root = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16) => `${px / root}rem`
 
 /** Follows the phone's Text Size: now, and each time the app is shown again. Returns the stop. */

@@ -41,7 +41,8 @@ export function cutsNumbers(family: string): boolean {
   if (known !== undefined) return known
   const w = widths(family, '٧', '٢٥٥')
   if (!w || !isRing(w[0], RING)) return false
-  const cut = w[1] > w[0] * 1.5
+  // a number that is cut is two rings; three separate digits (another face in this one's place) are wider still
+  const cut = w[1] > w[0] * 1.5 && w[1] < w[0] * 2.5
   seen.set(family, cut)
   return cut
 }
