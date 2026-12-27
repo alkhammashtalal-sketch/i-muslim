@@ -808,10 +808,25 @@ struct NextPrayerView: View {
 }
 
 struct NextPrayerSmall: View {
+    /// The occasion's ornament after «الصلاة القادمة»: none where the title reaches it (Vietnamese; web/scripts/season-gap.py). Its nearest
+    /// side stands 17 from the end, and the title begins 18 from the start.
+    static func spot(_ data: WidgetData) -> SeasonSpot {
+        if data.lang == "ar" { return .hang(16) }
+        return Board.small.width - 18 - MWInk.width(data.labels.nextPrayer, font: MWFont.plexName(.semibold), 12) >= 17 + 8 ? .slim(18) : .none
+    }
+
     var state: PrayerState
     var date: Date
     var data: WidgetData?
     @Environment(\.mwLiveTimers) private var live
+    @Environment(\.mwSeason) private var season
+
+    /// The whole of the title's line, in an occasion alone: the ornament's corner sends its stars elsewhere, and one came to rest on the end
+    /// of a long title (Russian, Vietnamese).
+    private func titled(_ title: String) -> [SkyClear] {
+        guard season != nil else { return [] }
+        return [.rect(0, 0, min(1, (18 + MWInk.width(title, font: MWFont.plexName(.semibold), 12) + 6) / Board.small.width), 40 / Board.small.height)]
+    }
 
     var body: some View {
         switch state {
@@ -823,7 +838,7 @@ struct NextPrayerSmall: View {
                 ZStack {
                     // The stars at the end, above the countdown: the text runs from the start, the countdown and
                     // the place across the foot.
-                    SkyBackground(s: s, clear: [.rect(0, 0, 0.66, 1), .rect(0, 0.56, 1, 0.44)], seed: 11)
+                    SkyBackground(s: s, clear: [.rect(0, 0, 0.66, 1), .rect(0, 0.56, 1, 0.44)] + titled(data.labels.nextPrayer), seed: 11)
                     VStack(alignment: .leading, spacing: 0) {
                         Text(data.labels.nextPrayer)
                             .font(MWFont.plex(12 * s, .semibold))
@@ -869,7 +884,7 @@ struct NextPrayerSmall: View {
                     }
                     .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
                     .padding(18 * s)
-                    InsetFrame(color: MW.frameOnSky, s: s, season: data.lang == "ar" ? .hang(16) : .slim(18))
+                    InsetFrame(color: MW.frameOnSky, s: s, season: Self.spot(data))
                 }
             }
         }
@@ -1004,6 +1019,23 @@ struct TodayTimesView: View {
     var data: WidgetData?
     var date: Date
     @Environment(\.mwLiveTimers) private var live
+    @Environment(\.mwSeason) private var season
+
+    /// The occasion's ornament between the prayer's name and the time left, where the head's stars are on other days.
+    static func spot(_ data: WidgetData, _ next: WidgetData.NextPrayer, _ width: CGFloat) -> SeasonSpot {
+        let half = (width - 44) / 2
+        let name = max(MWInk.width(data.labels.nextPrayer, font: MWFont.plexName(.semibold), 12),
+                       MWInk.width(next.time.sunan?.name ?? next.time.name, font: MWFont.plexName(.bold), 30))
+        let clock = MWInk.width("00:00:00", font: MWFont.plexName(.semibold), 34) + 4
+        return .between(width, start: 22 + min(half - 8, name), end: 22 + min(half, clock), 12, or: .slim(20))
+    }
+
+    /// The words' places in the head, and the ornament's while it hangs.
+    private func noStars(_ data: WidgetData, _ next: WidgetData.NextPrayer, _ width: CGFloat) -> [SkyClear] {
+        var c: [SkyClear] = [.rect(0, 0, 0.42, 0.7), .rect(0.6, 0, 0.4, 0.7), .rect(0, 0.68, 1, 0.32)]
+        c += SeasonMark.sky(season, round: Self.spot(data, next, width), width: width, height: 150)
+        return c
+    }
 
     var body: some View {
         switch PrayerState.resolve(data, date) {
@@ -1021,7 +1053,7 @@ struct TodayTimesView: View {
                         table(day, next, s)
                             .frame(maxWidth: .infinity, maxHeight: .infinity)
                     }
-                    InsetFrame(color: MW.frameOnPaper, s: s, season: .slim(20))
+                    InsetFrame(color: MW.frameOnPaper, s: s, season: Self.spot(data, next, size.width / s))
                 }
             }
         }
@@ -1031,7 +1063,7 @@ struct TodayTimesView: View {
                         _ size: CGSize) -> some View {
         ZStack {
             // The stars between the prayer (at the start) and the countdown (at the end), above the dates.
-            SkyBackground(s: s, clear: [.rect(0, 0, 0.42, 0.7), .rect(0.6, 0, 0.4, 0.7), .rect(0, 0.68, 1, 0.32)], seed: 12)
+            SkyBackground(s: s, clear: noStars(data, next, size.width / s), seed: 12)
             HStack(alignment: .top, spacing: 8 * s) {
                 VStack(alignment: .leading, spacing: 0) {
                     Text(data.labels.nextPrayer)
@@ -1444,7 +1476,7 @@ struct AyahView: View {
                         .padding(.leading, 18 * s)
                         .padding(.trailing, 16 * s)
                     }
-                    InsetFrame(color: MW.frameOnPaper, s: s, season: .slim(15))
+                    InsetFrame(color: MW.frameOnPaper, s: s, season: .besideMedallion(size, s))
                 }
             }
         } else {
@@ -1597,9 +1629,17 @@ struct HadithView: View {
     var date: Date
     @Environment(\.mwInteractive) private var interactive
 
+    /// The occasion's ornament between «حديث اليوم» and the grade's badge, above the hadith (both sizes).
+    static func spot(_ header: String, _ grade: String, _ width: CGFloat, large: Bool) -> SeasonSpot {
+        let pad: CGFloat = large ? 22 : 20
+        let title = MWInk.width(header, font: MWFont.plexName(.semibold), large ? 12.5 : 12)
+        let badge = MWInk.width(grade, font: MWFont.plexName(.semibold), 11) + 20
+        return .between(width, start: pad + title, end: pad + badge, large ? 11 : 10, or: .slim(pad))
+    }
+
     var body: some View {
         if let data = data, let day = data.day(at: date) {
-            MWCanvas(board: Board.medium, rtl: data.rtl, lang: data.lang) { s, _ in
+            MWCanvas(board: Board.medium, rtl: data.rtl, lang: data.lang) { s, size in
                 ZStack {
                     PaperBackground(s: s)
                     if let hadith = day.hadith, interactive {
@@ -1623,7 +1663,7 @@ struct HadithView: View {
                         .minimumScaleFactor(0.6)
                         .padding(.horizontal, 20 * s)
                     }
-                    InsetFrame(color: MW.frameOnPaper, s: s, season: .slim(20))
+                    InsetFrame(color: MW.frameOnPaper, s: s, season: day.hadith.map { Self.spot(data.labels.hadithOfDay, $0.grade, size.width / s, large: false) } ?? .slim(20))
                 }
             }
         } else {
@@ -1732,9 +1772,16 @@ struct AyahLargeView: View {
     var date: Date
     @Environment(\.mwInteractive) private var interactive
 
+    /// The occasion's ornament between «آية اليوم» and the date, above the ayah.
+    static func spot(_ header: String, _ hijri: String?, _ width: CGFloat) -> SeasonSpot {
+        guard let hijri = hijri else { return .slim(22) }
+        return .between(width, start: 22 + MWInk.width(header, font: MWFont.plexName(.semibold), 12.5),
+                        end: 22 + MWInk.width(hijri, font: MWFont.plexName(.regular), 11.5), 10, or: .slim(22))
+    }
+
     var body: some View {
         if let data = data, let day = data.day(at: date) {
-            MWCanvas(board: Board.large, rtl: data.rtl, lang: data.lang) { s, _ in
+            MWCanvas(board: Board.large, rtl: data.rtl, lang: data.lang) { s, size in
                 ZStack {
                     PaperBackground(s: s)
                     Group {
@@ -1760,7 +1807,7 @@ struct AyahLargeView: View {
                     }
                     .padding(.vertical, 18 * s)
                     .padding(.horizontal, 22 * s)
-                    InsetFrame(color: MW.frameOnPaper, s: s, season: .slim(22))
+                    InsetFrame(color: MW.frameOnPaper, s: s, season: Self.spot(data.labels.ayahOfDay, day.ayah == nil ? nil : day.hijri.text, size.width / s))
                 }
             }
         } else {
@@ -1903,7 +1950,7 @@ struct HadithLargeView: View {
 
     var body: some View {
         if let data = data, let day = data.day(at: date) {
-            MWCanvas(board: Board.large, rtl: data.rtl, lang: data.lang) { s, _ in
+            MWCanvas(board: Board.large, rtl: data.rtl, lang: data.lang) { s, size in
                 ZStack {
                     PaperBackground(s: s)
                     if let hadith = day.hadith, interactive {
@@ -1928,7 +1975,7 @@ struct HadithLargeView: View {
                         .minimumScaleFactor(0.6)
                         .padding(.horizontal, 22 * s)
                     }
-                    InsetFrame(color: MW.frameOnPaper, s: s, season: .slim(22))
+                    InsetFrame(color: MW.frameOnPaper, s: s, season: day.hadith.map { HadithView.spot(data.labels.hadithOfDay, $0.grade, size.width / s, large: true) } ?? .slim(22))
                 }
             }
         } else {
@@ -2063,7 +2110,7 @@ struct TasbihView<Plus: View>: View {
                             .layoutPriority(2)
                     }
                     .padding(16 * s)
-                    InsetFrame(color: MW.frameOnSky, s: s, season: .slim(16))
+                    InsetFrame(color: MW.frameOnSky, s: s, season: .corner(title: data.labels.tasbih, .semibold, 12, 9.4))
                 }
             }
         } else {
@@ -2103,6 +2150,12 @@ struct AdhkarView: View {
     var data: WidgetData?
     var date: Date
 
+    /// The occasion's ornament after «حان وقتها»; in another language it ends above the longer name under it.
+    static func spot(_ data: WidgetData) -> SeasonSpot {
+        if data.lang == "ar" { return .hang(16) }
+        return MWInk.width(data.labels.adhkarNow, font: MWFont.plexName(.semibold), 12) <= 128 ? .hang(10) : .slim(18)
+    }
+
     var body: some View {
         if let data = data, let now = AdhkarNow.part(data, date) {
             let fraction = now.today ? min(1, max(0, now.part.fraction)) : 0
@@ -2138,7 +2191,7 @@ struct AdhkarView: View {
                     }
                     .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
                     .padding(18 * s)
-                    InsetFrame(color: MW.frameOnPaper, s: s, season: data.lang == "ar" ? .hang(16) : .slim(18))
+                    InsetFrame(color: MW.frameOnPaper, s: s, season: Self.spot(data))
                 }
             }
         } else {

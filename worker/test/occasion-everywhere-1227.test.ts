@@ -294,23 +294,71 @@ describe('the widgets', () => {
     expect(swift).toContain('if lamp { return hung(7.5, w) }')
     expect(swift).toContain('let d = min(12, room - 6.5)')
     expect(swift).toContain('return CGRect(x: 11.9 - d / 2, y: 11.9 - d / 2, width: d, height: d)')
+    // and never a speck: under eight points of width a lantern, under ten a star, is left out
+    expect(swift).toContain('guard w >= 8 else { return nil }')
+    expect(swift).toContain('guard d >= 10 else { return nil }')
     for (const room of [14, 15, 16, 17, 18, 20, 22]) {
-      expect(7.5 + Math.min(10, room - 8.5), `lamp ${room}`).toBeLessThanOrEqual(room - 1)
+      const w = Math.min(10, room - 8.5)
+      if (w >= 8) expect(7.5 + w, `lamp ${room}`).toBeLessThanOrEqual(room - 1)
       // the star on the corner: clear of the words' own corner (as far in from the top as from the side, less a little)
       const d = Math.min(12, room - 6.5)
-      expect(Math.hypot(room - 11.9, Math.max(0, Math.min(room, 13) - 11.9)), `star ${room}`).toBeGreaterThan(room >= 18 ? d / 2 : 0)
+      if (d >= 10) expect(Math.hypot(room - 11.9, Math.max(0, Math.min(room, 13) - 11.9)), `star ${room}`).toBeGreaterThan(room >= 18 ? d / 2 : 0)
     }
+  })
+  it('where the corner holds words it hangs between the two ends of the head, eight points clear of both; on the medium ones with a medallion, on its lapis; and every paper card says its own place', () => {
+    const dir = 'web/ios/App/MuslimWidgets'
+    const theme = read(`${dir}/Theme.swift`)
+    expect(theme).toContain('return gap >= w * 1.4 + 16 ? .at(x: end + gap / 2, w: w) : other')
+    expect(theme).toContain('return free >= 11 + w * 1.4 + 8 ? .hang(w) : other')
+    // the same sums: the lantern (w) and the star (1.4 w) in the narrowest gap it takes
+    for (const w of [8, 8.5, 9, 11, 12]) expect((w * 1.4 + 16 - w * 1.4) / 2, `between ${w}`).toBeGreaterThanOrEqual(8)
+    // by the box itself, not by the board: on every phone and iPad, on the lapis whole and inset as «السماء» insets it (LookMat: 7 each side),
+    // the star's side nearest the paper is six of the phone's points past the gold line, and the middle of a head is the box's own middle
+    expect(theme).toContain('static func besideMedallion(_ size: CGSize, _ s: CGFloat) -> SeasonSpot { .at(x: (size.width - size.height) / s + 18, w: 13) }')
+    expect(theme).toContain('.frame(width: geo.size.width - 2 * m, height: geo.size.height - 2 * m)')
+    const scale = (w: number, h: number) => Math.min(w / 380, h / 179)
+    for (const [w, h] of [[364, 170], [360, 169], [348, 157], [345, 158], [338, 158], [329, 155], [321, 148], [378.5, 170], [342, 155]] as const)
+      for (const inset of [0, 7 * scale(w, h)]) {
+        const W = w - 2 * inset, H = h - 2 * inset, k = scale(W, H)
+        const line = (W - H) / k, x = (W - H) / k + 18
+        expect((x - (13 * 1.4) / 2 - line) * k, `${w} by ${h}, inset ${inset}`).toBeGreaterThanOrEqual(6)
+        expect(W / k, 'wider than the board').toBeGreaterThanOrEqual(380 - 1e-9)
+      }
+    // no head is measured on the board's width
+    for (const f of ['Views', 'NameViews', 'PagedViews']) expect(read(`${dir}/${f}.swift`)).not.toMatch(/\.between\((Board|board)\b/)
+    const views = read(`${dir}/Views.swift`), more = read(`${dir}/MoreViews.swift`), names = read(`${dir}/NameViews.swift`), paged = read(`${dir}/PagedViews.swift`)
+    expect((views + names).match(/season: \.besideMedallion\(size, s\)\)/g)).toHaveLength(2)
+    expect((views + names).match(/return \.between\(/g)).toHaveLength(4)
+    expect(paged.match(/return \.between\(/g)).toHaveLength(1)
+    expect(more.match(/PaperCard\(board:[^\n]*\n?[^\n]*season:/g)).toHaveLength(5)
+    // Ramadan's own widget has the largest
+    expect(more).toContain('season: medium ? .hang(16) : .corner(title: block.title, .bold, 12.5, 12, or: .hang(10))')
+    // and never a speck on a small phone: by the phone's own points
+    expect(theme).toContain('static func seen(_ kind: String, width: CGFloat) -> Bool { kind == "ramadan" ? width * ratio(kind) >= 23.2 : width >= 8.5 }')
+    expect(theme).toContain('let b = Self.box(kind, spot), Self.seen(kind, width: b.width * s) {')
   })
   it('as seen on every size (27 December 2026): none where both corners hold words, in the large sun widgets too, and no star of any sky behind it', () => {
     const dir = 'web/ios/App/MuslimWidgets'
     const theme = read(`${dir}/Theme.swift`)
+    // a title that reaches it: none there; and from under «النص بالعربية» it goes to the free corner
+    expect(read(`${dir}/Views.swift`)).toContain('return Board.small.width - 18 - MWInk.width(data.labels.nextPrayer, font: MWFont.plexName(.semibold), 12) >= 17 + 8 ? .slim(18) : .none')
+    expect(read(`${dir}/NameViews.swift`)).toContain('if note && !large { return .hang(11) }')
+    // the check that reads all this off the pictures, with the coordinator's limits, and the languages and widgets without one named in it
+    const gap = read('web/scripts/season-gap.py')
+    expect(gap).toContain('LEAST, HIGH, WIDE, FAR = 6.0, 22.0, 8.5, 30.0')
+    expect(gap).toContain("BARE = {'next-small': 'vi', 'wird-small': 'bn ru sw so tl ml vi', 'fastlist-small': 'fr es ru so am tl pt it'}")
+    // by night the small «الصيام» is that calendar; by day its ornament is still asked for in all 32
+    expect(gap).toContain("BARE_AT_NIGHT = {'fasting-small': BARE['fastlist-small']}")
+    expect(gap).toContain("or (moment == 'night' and lang in BARE_AT_NIGHT.get(w, '').split())")
     // every sky, not the ones that remember to ask
     expect(theme).toContain('let places = (clear + SeasonMark.sky(season, in: geo.size, s: s)).map')
     expect(theme).toContain('let w = min(1, 44 * s / box.width), h = min(1, 66 * s / box.height)')
     // the small day and its weather: the temperature in one corner, the day’s name in the other
     expect(read(`${dir}/MoreViews.swift`)).toMatch(/nextLine\(data, s\)[\s\S]{0,400}season: \.none\)/)
-    // the adhkar’s band: clear of its gold edge and of «1 / 12»
-    expect(read(`${dir}/PagedViews.swift`)).toMatch(/case "large": return list \? \.hang\(11\) : \.slim\(17\)\s*case "medium": return \.slim\(14\)/)
+    // the adhkar’s band: clear of its gold edge, of the name and of «1 / 12», and no star where it hangs; none in the two low bands
+    expect(read(`${dir}/PagedViews.swift`)).toContain('guard large else { return .none }')
+    expect(read(`${dir}/PagedViews.swift`)).toContain('guard let c = c else { return .at(x: 20, w: 10) }')
+    expect(read(`${dir}/PagedViews.swift`)).toContain('if season != nil && large && counted { return [.rect(0, 0, 1, 1)] }')
     // «مسار الشمس»: the sky look has the place’s name there; A and B from the medium up, their night’s stars kept off it
     expect(read(`${dir}/SunPathWidget.swift`)).toContain('SunPathMediumView(data: entry.data, date: entry.date).sunPathBackground(entry)')
     expect(read(`${dir}/SunPathLook.swift`)).toContain('.seasonInSky(size != .small && entry.look != .shamsa ? entry.data : nil')

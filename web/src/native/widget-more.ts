@@ -28,7 +28,7 @@ import { QUDSI } from '../v2/home/qudsi/strings-qudsi'
 import { creditText } from '../v2/home/sky/weather-credit'
 import { keptHours, type Weather } from '../v2/home/sky/weather'
 import { HOME } from '../v2/home/strings'
-import { STRINGS } from '../i18n'
+import { langMeta, STRINGS } from '../i18n'
 import { countSepOf } from '../i18n/digits'
 import { HOME_CARDS } from '../v2/home/yourday/strings'
 import { portions } from '../v2/reading/meta'
@@ -165,10 +165,13 @@ function readWard(): Ward {
   }
 }
 
-/** «سورة ١–٧» or «البقرة ٥ – آل عمران ٣» as the card writes it. */
+/** «سورة ١–٧» or «البقرة ٥ – آل عمران ٣» as the card writes it. It says its own direction first: the sura's name is an isolate (buildMore),
+ *  so a line that begins with it has no letter that tells one, and «ختمتي» drew it left to right, the first sura after the last ayah
+ *  («٦ – يوسف ٥٢ هود», seen on the board of 27 December 2026). */
 export function rangeText(a: Pos, b: Pos, sura: (n: number) => string, lang: Lang): string {
   const n = (x: number) => num(x, lang)
-  return a[0] === b[0] ? `${sura(a[0])} ${n(a[1])}–${n(b[1])}` : `${sura(a[0])} ${n(a[1])} – ${sura(b[0])} ${n(b[1])}`
+  const side = langMeta(lang).dir === 'rtl' ? '\u200f' : ''
+  return side + (a[0] === b[0] ? `${sura(a[0])} ${n(a[1])}–${n(b[1])}` : `${sura(a[0])} ${n(a[1])} – ${sura(b[0])} ${n(b[1])}`)
 }
 
 /** «وِردي اليوم» as the home card reads it (wird/WirdCard.tsx), with the plan's progress for the ring. Pure on its input. */

@@ -71,6 +71,15 @@ describe('the wird, the khatma and the fasting days (add246 §2.3)', () => {
     expect(more.khatmaOf({ days: 30, done: 0 }, 'ar', sura).started).toBe(false)
   })
 
+  it('its line stands alone and begins with the sura’s name as the file writes it (an isolate, whose letters say nothing of the line’s own direction): in a right-to-left language it says it first', () => {
+    // «٦ – يوسف ٥٢ هود» on the real board of 27 December 2026
+    const iso = (n: number) => `\u2068${n === 11 ? 'هود' : 'يوسف'}\u2069`
+    for (const lang of ['ar', 'ur', 'fa'] as const) expect(more.rangeText([11, 6], [12, 52], iso, lang)[0], lang).toBe('\u200f')
+    expect(more.rangeText([11, 6], [12, 52], iso, 'ar').slice(1)).toBe('\u2068هود\u2069 ٦ – \u2068يوسف\u2069 ٥٢')
+    expect(more.rangeText([11, 6], [12, 52], iso, 'en')).toBe('\u2068هود\u2069 6 – \u2068يوسف\u2069 52')
+    expect(more.khatmaOf({ days: 30, done: 3 }, 'ar', iso).line[0]).toBe('\u200f')
+  })
+
   it('«أيام الصيام»: the calendar’s marks with its words (Mondays and Thursdays, the white days)', () => {
     const days = Array.from({ length: 14 }, (_, k) => {
       const d = new Date(Date.UTC(2026, 10, 23 + k))
