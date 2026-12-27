@@ -18,6 +18,8 @@
         const a = kids[i - 1].getBoundingClientRect(), b = kids[i].getBoundingClientRect()
         // two lines of a row that wraps, though the boxes of one reach a little into the other's
         if (Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top) < Math.min(a.height, b.height) / 2) continue
+        // (a link's frame for the finger is taller than its line and reaches back over the one before: it is on the next line if its middle is under all of that)
+        if ((b.top + b.bottom) / 2 >= a.bottom - 1 && b.top > a.top + 1) continue
         const apart = Math.max(a.left, b.left) - Math.min(a.right, b.right)
         if (apart < gap - 1.5) out.push(name(kids[i - 1]) + ' and ' + name(kids[i]) + ' ' + Math.round(apart * 10) / 10 + ' apart, not ' + gap)
       }
