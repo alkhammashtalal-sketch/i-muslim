@@ -58,6 +58,16 @@ export async function overBudget(env: Env): Promise<boolean> {
   return spentUsd(row?.tokens_in ?? 0, row?.tokens_out ?? 0) >= limits.monthlyBudgetUsd
 }
 
+/** One new answer counted against the device's minute (BURST), and whether it is past the minute's six. */
+export async function overBurst(env: Env, request: Request): Promise<boolean> {
+  if (!env.BURST) return false
+  const key = `llm:${await deviceKey(env.IP_SALT!, request.headers.get('cf-connecting-ip') ?? 'unknown', riyadhDay())}`
+  return env.BURST.limit({ key }).then(
+    (r) => !r.success,
+    () => false,
+  )
+}
+
 /** Checked right before a new model call; null lets it through. `exempt` (the evaluation runner, only while the admin
  *  routes are open and with the token) skips the per-device limits, never the budget. The burst is checked before the
  *  day's counter, so a call refused for a burst does not use one of the day's 60. Without the BURST binding (tests that
@@ -68,14 +78,7 @@ export async function newCallRefusal(env: Env, request: Request, exempt = false,
   if (exempt) return null
   const ip = request.headers.get('cf-connecting-ip') ?? 'unknown'
   // With the queue (src/queue.ts) a burst waits its turn and is not refused (add-on 0071-add4 §3): `burst` false.
-  if (burst && env.BURST) {
-    const key = `llm:${await deviceKey(env.IP_SALT!, ip, riyadhDay())}`
-    const ok = await env.BURST.limit({ key }).then(
-      (r) => r.success,
-      () => true,
-    )
-    if (!ok) return 'burst'
-  }
+  if (burst && (await overBurst(env, request))) return 'burst'
   if ((await bump(env, env.IP_SALT!, ip, 'llm')) > limits.newAnswersPerDevice) return 'answers_limited'
   return null
 }
