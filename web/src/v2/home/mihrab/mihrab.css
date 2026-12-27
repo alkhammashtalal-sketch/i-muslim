@@ -1521,15 +1521,19 @@
   height: max(100%, 44px);
   transform: translate(-50%, -50%);
 }
+/* (a least size and not a max(): an old web view keeps a max() with a var() in it unread, web/android-css74.ts) */
 .mh-lang::after,
 .mh-set::after {
-  width: max(100%, calc(44.5px / var(--s, 1)));
-  height: max(100%, calc(44.5px / var(--s, 1)));
+  width: 100%;
+  min-width: calc(44.5px / var(--s, 1));
+  height: 100%;
+  min-height: calc(44.5px / var(--s, 1));
 }
 /* the occasion's line on the two boards that are drawn at 430 and scaled too (codex/codex.css, glass/sky1.css) */
 .cx1-date .mh-occ::after,
 .g1-occ .mh-occ::after {
-  height: max(100%, calc(44.5px / var(--s, 1)));
+  height: 100%;
+  min-height: calc(44.5px / var(--s, 1));
 }
 .mh-page .ask-card .voice-toggle,
 .mh-page .ask-card .ask-now.send,

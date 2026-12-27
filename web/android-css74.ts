@@ -10,10 +10,12 @@
 //    selectors, and :not(:is(a,b)) as :not(a):not(b) (lightningcss writes the inline-start/end sides that way).
 //  - min(), max() and clamp() (Chrome 79), the dvh/svh/lvh units (108) and inset (87) make it drop a declaration: each
 //    such declaration gets a plain one before it (a modern web view keeps the last one it reads, the original).
-//    In a custom property they are worse than dropped: any value of one is read, the last one kept, and what uses it is then no
-//    value at all (the home's hero was 0 high on Android 10, its height a calc() with --mh-extra in it: 27 December 2026).
-//    Such a rule is followed by a copy for the web views without the function or the unit alone, with the size it comes to
-//    on a small phone (px360).
+//    A plain one before it is not enough where the value holds a var() or an env() besides, or is a custom property's: such
+//    a value is taken unread, the last one kept, and it is no value at all when it is used (css-variables-1: «invalid at
+//    computed-value time»). On Android 10 the home's top was 0 high and the reciter's bar under the screen's foot
+//    (27 December 2026). Such a rule is followed by a copy for the web views without the function or the unit alone: the
+//    rule's own plain value where it wrote one, else the one made here; a custom property's is the size it comes to on a
+//    small phone (px360).
 //  - overflow: clip (Chrome 90), alone or with the other side's value, was hidden before it in the sources and is lost when the
 //    two are written as one: `hidden` before it. overflow-x: clip by itself stays as it is (hidden would make a scroller of it).
 //  - margin-inline, padding-inline and border-block in one (Chrome 87), where lightningcss leaves them for the var() they
@@ -193,7 +195,7 @@ export function rewriteSelector(sel: string): string[] {
 
 type Decl = { prop: string; value: string; important: boolean }
 
-function parseDecls(body: string): Decl[] {
+export function parseDecls(body: string): Decl[] {
   const out: Decl[] = []
   for (const raw of splitTop(body, ';')) {
     const colon = raw.indexOf(':')
@@ -303,19 +305,48 @@ export function px360(value: string): number | undefined {
   return one && one[2] in UNIT ? Number(one[1]) * UNIT[one[2]] : undefined
 }
 
-/** What a web view without min(), max(), clamp(), the new viewport units or color-mix() is given for a custom property that
- *  holds one: the gate that keeps the copy from every web view that reads it, and the value. */
-export function customPlain(value: string): { gate: string; value: string } | undefined {
+/** The gate that is true only in a web view without one of the functions or units the value holds; none where it holds none. */
+export function gateFor(value: string): string | undefined {
   const needs = [
     /(?:^|[^\w-])(?:min|max|clamp)\(/.test(value) && '(top:max(1px,2px))',
-    /\d[dsl]v[hw]\b/.test(value) && '(top:1dvh)',
+    /\d[dsl]v(?:h|w|i|b|min|max)\b/.test(value) && '(top:1dvh)',
+    /\dcq(?:i|w|h|b|min|max)\b/.test(value) && '(top:1cqi)',
     /(?:^|[^\w-])color-mix\(/.test(value) && '(color:color-mix(in srgb,red,blue))',
   ].filter((x): x is string => !!x)
-  if (!needs.length) return undefined
-  const px = px360(value)
+  return needs.length ? `@supports not (${needs.length > 1 ? needs.join(' and ') : needs[0].slice(1, -1)})` : undefined
+}
+/** Read by a web view 74 whatever it is given: env() it knows. */
+const reads = (v: string) => !UNREADABLE.test(v.replace(/env\(/g, '('))
+
+/** What such a web view is given for a custom property that holds one. */
+export function customPlain(value: string): { gate: string; value: string } | undefined {
+  const gate = gateFor(value)
+  if (!gate) return undefined
+  // a bare number is worked out only where a length holds it
+  const px = /\d(?:px|rem|vmin|vmax|[dsl]?v[hw])/.test(value) ? px360(value) : undefined
   const plain = px === undefined ? plainValue(value) : `${+px.toFixed(2)}px`
-  if (plain === value || UNREADABLE.test(plain.replace(/env\(/g, '('))) return undefined
-  return { gate: `@supports not (${needs.length > 1 ? needs.join(' and ') : needs[0].slice(1, -1)})`, value: plain }
+  return plain !== value && reads(plain) ? { gate, value: plain } : undefined
+}
+
+/** The properties a web view 74 does not know at all: whatever they hold is dropped, and what stands before them holds. */
+const UNKNOWN = /^(?:inset(?:-(?:inline|block)(?:-start|-end)?)?|(?:margin|padding|border)-(?:inline|block)|aspect-ratio|translate|scale|rotate)$/
+
+/** The same for any other declaration that holds one beside a var() or an env() (see the head of this file): the rule's own
+ *  plain value where it stands before it, else the one made here. `none` where nothing plain can stand for it. */
+export function takenUnread(d: Decl, decls: Decl[]): { gate: string; decls: Decl[] } | 'none' | undefined {
+  if (d.prop.startsWith('--') || UNKNOWN.test(d.prop) || !/(?:^|[^\w-])(?:var|env)\(/.test(d.value)) return undefined
+  const gate = gateFor(d.value)
+  // one after it that is read, or that has its own copy, is the one that holds
+  if (!gate || decls.slice(decls.indexOf(d) + 1).some((o) => o.prop === d.prop && o.important === d.important)) return undefined
+  const own = decls.slice(0, decls.indexOf(d)).filter((o) => o.prop === d.prop && o.important === d.important && reads(o.value))
+  // a colour of two mixed is the page's own, by night too; the rule's own is the day's alone (plainDecls says the same)
+  const made = plainValue(d.value)
+  const plain = own.length && !(/color-mix\(/.test(d.value) && reads(made)) ? own[own.length - 1].value : made
+  if (!reads(plain)) return 'none'
+  const out = [{ ...d, value: plain }]
+  // as wide as its box at the most, where that was one of the two (plainDecls does the same)
+  if (d.prop === 'width' && !own.length && /^min\(.*\b100%/.test(d.value) && !/%/.test(plain) && !decls.some((o) => o.prop === 'max-width')) out.push({ prop: 'max-width', value: '100%', important: d.important })
+  return { gate, decls: out }
 }
 
 /** `s` split at its whitespace outside quotes and brackets, empty parts dropped: the words of a value, with a
@@ -426,8 +457,11 @@ function rewrite(nodes: Node[]): Node[] {
       if (for74.length) out.push({ kind: 'group', prelude: GATE, children: [{ kind: 'rule', prelude: for74.join(','), body }] })
     }
     for (const d of decls) {
-      const c = d.prop.startsWith('--') && for74.length ? customPlain(d.value) : undefined
-      if (c) out.push({ kind: 'group', prelude: c.gate, children: [{ kind: 'rule', prelude: for74.join(','), body: printDecl({ ...d, value: c.value }) }] })
+      if (!for74.length) break
+      const c = d.prop.startsWith('--') ? customPlain(d.value) : undefined
+      const u = takenUnread(d, decls)
+      const copy = c ? { gate: c.gate, decls: [{ ...d, value: c.value }] } : u !== 'none' ? u : undefined
+      if (copy) out.push({ kind: 'group', prelude: copy.gate, children: [{ kind: 'rule', prelude: for74.join(','), body: copy.decls.map(printDecl).join(';') }] })
     }
   }
   return out
