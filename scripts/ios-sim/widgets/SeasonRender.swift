@@ -7,6 +7,8 @@ import WidgetKit
 // order of 16:25, 2), by the extension's own views inside the simulator: cloud.sh widgets. Each is drawn three times, with no occasion,
 // in Ramadan and on the Eid; where the pictures differ is the ornament, and how much stands under it in the first, on the frame's
 // inner side, is written: paper and sky alone are near one colour, and a letter, a sign or a button is not.
+// For web/scripts/season-gap.py three more are kept: «plain», the day with no occasion; «bare», an occasion's with its ornament drawn
+// clear (the sky's stars are where the occasion leaves them); and «words», the same without the medallion's art.
 //   season-render <widgets dir> <samples dir> <out dir> <langs, by commas> [these widgets alone, by commas]
 
 let args = CommandLine.arguments
@@ -38,6 +40,9 @@ for d in (try? FileManager.default.contentsOfDirectory(at: cat, includingPropert
 }
 print("pictures: \(named.keys.sorted().joined(separator: " "))")
 let images = MWImages(named: named)
+let clear = Image(uiImage: UIGraphicsImageRenderer(size: CGSize(width: 4, height: 4)).image { _ in })
+let bareImages = MWImages(named: named.merging(["season-ramadan": clear, "season-fitr": clear, "season-adha": clear]) { $1 })
+let wordsImages = MWImages(named: bareImages.named.merging(["medallion": clear, "ms-medal": clear]) { $1 })
 
 struct Device { var name: String; var small: CGSize; var medium: CGSize; var large: CGSize; var corner: CGFloat }
 let devices = [Device(name: "promax", small: CGSize(width: 170, height: 170), medium: CGSize(width: 364, height: 170), large: CGSize(width: 364, height: 382), corner: 23),
@@ -45,7 +50,7 @@ let devices = [Device(name: "promax", small: CGSize(width: 170, height: 170), me
 let SCALE: CGFloat = 2
 
 @MainActor
-func draw(_ view: AnyView, _ size: CGSize, _ corner: CGFloat, _ season: String?, sky: String, rtl: Bool, look: MWLook) -> CGImage {
+func draw(_ view: AnyView, _ size: CGSize, _ corner: CGFloat, _ season: String?, sky: String, rtl: Bool, look: MWLook, images: MWImages = images) -> CGImage {
     let shape = RoundedRectangle(cornerRadius: corner, style: .continuous)
     let r = ImageRenderer(content: view
         .environment(\.mwSeason, season)
@@ -101,12 +106,15 @@ MainActor.assumeIsolated {
                 @MainActor func one(_ name: String, _ fam: String, _ look: MWLook = .sky, _ make: @escaping (WidgetData) -> AnyView) {
                     if !only.isEmpty && !only.contains(name) && !only.contains("\(name)-\(fam)") { return }
                     let size = fam == "small" ? dev.small : fam == "medium" ? dev.medium : dev.large
-                    @MainActor func pic(_ kind: String?) -> CGImage {
+                    @MainActor func pic(_ kind: String?, _ from: MWImages = images) -> CGImage {
                         var d = base
                         d.season = kind.map { [WidgetData.SeasonWindow(kind: $0, from: t.timeIntervalSince1970 * 1000 - 3_600_000, to: t.timeIntervalSince1970 * 1000 + 3_600_000)] }
-                        return draw(make(d), size, dev.corner, kind, sky: sky, rtl: d.rtl, look: look)
+                        return draw(make(d), size, dev.corner, kind, sky: sky, rtl: d.rtl, look: look, images: from)
                     }
-                    let plain = Pixels(pic(nil))
+                    let day = pic(nil), plain = Pixels(day)
+                    for (kind, img) in [("plain", day), ("bare", pic("ramadan", bareImages)), ("words", pic("ramadan", wordsImages))] {
+                        try! UIImage(cgImage: img).pngData()!.write(to: out.appendingPathComponent("\(name)-\(fam)-\(lang)-\(moment)-\(dev.name)-\(kind).png"))
+                    }
                     for kind in ["ramadan", "eidFitr"] {
                         let img = pic(kind), tag = "\(name)-\(fam)-\(lang)-\(moment)-\(dev.name)-\(kind)"
                         try! UIImage(cgImage: img).pngData()!.write(to: out.appendingPathComponent("\(tag).png"))
@@ -125,6 +133,10 @@ MainActor.assumeIsolated {
                 one("wird", "small") { AnyView(WirdView(data: $0, date: t, medium: false)) }
                 one("khatma", "small") { AnyView(KhatmaView(data: $0)) }
                 one("fasting", "small") { AnyView(FastingDaysView(data: $0, date: t, medium: false)) }
+                // the fasting calendar, as after a day's iftar and on a phone with no iftar's time
+                func calendar(_ d: WidgetData) -> WidgetData { var x = d; x.more?.iftar = nil; return x }
+                one("fastlist", "small") { AnyView(FastingDaysView(data: calendar($0), date: t, medium: false)) }
+                one("fastlist", "medium") { AnyView(FastingDaysView(data: calendar($0), date: t, medium: true)) }
                 one("share", "small") { AnyView(ShareAjrView(data: $0, medium: false)) }
                 one("ayah", "medium") { d in mat(Board.medium) { AyahView(data: d, date: t) } }
                 one("hadith", "medium") { d in mat(Board.medium) { HadithView(data: d, date: t) } }

@@ -17,7 +17,7 @@
 #   swift   no simulator: all the Swift compiled, the units that build it, the fake clock's 72 hours twice (27 Dec 2026, 12:50)
 #   widgets every widget of the home screen at every size, in Ramadan and on Eid al-Fitr (Talal, 27 Dec 2026 15:30), by the extension's own
 #           views inside the simulator (widgets/SeasonRender.swift), and what stands under the ornament counted; LIST: the languages, and
-#           after a colon the widgets alone, by name («ar en : fasting wird»); then web/scripts/season-gap.py, where the code has it
+#           after a colon the widgets alone, by name («ar en : fasting wird»); then web/scripts/season-gap.py: size and distance
 #   watch   the watch's sun and shamsa in Ramadan and on Eid al-Fitr on 41 and 49 mm (the item of 27 Dec 2026 16:25, 4), with the watch's own
 #           language Arabic then English: the system's clock changes its side, and the ornament is to be on the other
 # cloud.sh build | cloud.sh kb | cloud.sh shots | cloud.sh journey | cloud.sh looks. APP: the checkout of the code under test. OUT: what is uploaded.
@@ -282,6 +282,9 @@ iconwhy() {
   eid="\"muslim.hijri.server.v1\":\"$(word fitr:2027-03-09 | sed 's/"/\\"/g')\""
   one_day() { # <name> <moment> <what the page does, JSON> <seconds> [keys] [path]
     local log=$OUT/why-$1.log p
+    # the simulator never shows iOS's notice of a changed icon, and while it stands iOS refuses every other change (run 52151006021, the phone's log:
+    # «couldn't make icon alert token»): a person answers it, here the phone starts anew
+    [ "$1" = 1-choose ] || { sim shutdown "$UDID"; sim boot "$UDID"; sim bootstatus "$UDID" -b > /dev/null; sleep 10; sim status_bar "$UDID" override --time 9:41 > /dev/null 2>&1; }
     hook "$(printf '{"at":"%s+03:00","lang":"ar","place":%s,"store":{%s%s}%s,"why":%s}' "$2" "$PLACE" "$first" "${5:+,$5}" "${6:+,\"path\":\"$6\"}" "$3")"
     echo "== $1: $2" >> "$RES"
     xcrun simctl launch --console-pty --terminate-running-process "$UDID" "$ID" > "$log" 2>&1 < /dev/null & p=$!
@@ -358,21 +361,22 @@ widgets() {
   sim boot "$UDID"; sim bootstatus "$UDID" -b > /dev/null
   within 3600 xcrun simctl spawn "$UDID" "$WORK/season-render" "$w" "$WORK/samples" "$OUT/widgets" "${langs// /,}" "${only// /,}" > "$OUT/render.log" 2>&1; local r=$?
   tail -80 "$OUT/render.log" >> "$RES"; ls "$OUT/widgets" | wc -l >> "$RES"
-  # how far the ornament stands from the words, and how large, off the same pictures (the coordinator's check, 27 Dec 2026 21:25), each phone
-  # at its own width; then the pictures made light for the way out
-  if [ -f "$APP/web/scripts/season-gap.py" ]; then
-    { python3 -m venv "$WORK/py" && "$WORK/py/bin/pip" install --quiet --only-binary=:all: 'numpy>=2,<3' 'pillow>=11,<13'; } > "$OUT/pip.log" 2>&1 || { echo "no numpy or pillow" >> "$RES"; tail -5 "$OUT/pip.log" >> "$RES"; return 1; }
-    for d in promax:364 se:321; do
-      mkdir -p "$WORK/gap/${d%:*}"; ln "$OUT/widgets"/*-"${d%:*}"-*.png "$WORK/gap/${d%:*}/"
-      "$WORK/py/bin/python" "$APP/web/scripts/season-gap.py" "$WORK/gap/${d%:*}" --width "${d#*:}" > "$OUT/gap-${d%:*}.txt" 2>&1 || r=1
-      { echo "== the gap, ${d%:*}: $(grep -c . "$OUT/gap-${d%:*}.txt") pairs, $(grep -cE '(near|speck)$' "$OUT/gap-${d%:*}.txt") near or a speck, $(grep -c ' none$' "$OUT/gap-${d%:*}.txt") with none"; grep -E '(near|speck)$|Error|two pictures' "$OUT/gap-${d%:*}.txt" | head -150; } >> "$RES"
+  # how far the ornament stands from the words, and how large, each measured alone against the same widget drawn without it (the coordinator's
+  # check of 27 Dec 2026, 21:25, and its limits); then the pictures made light for the way out, the two that serve the measure alone left out
+  if grep -q "'bare'" "$APP/web/scripts/season-gap.py" 2> /dev/null; then
+    { python3 -m venv "$WORK/py" && "$WORK/py/bin/pip" install --quiet --only-binary=:all: 'numpy>=2,<3' 'pillow>=11,<13' 'scipy>=1.13,<2'; } > "$OUT/pip.log" 2>&1 || { echo "no numpy, pillow or scipy" >> "$RES"; tail -5 "$OUT/pip.log" >> "$RES"; return 1; }
+    for d in promax se; do
+      "$WORK/py/bin/python" "$APP/web/scripts/season-gap.py" "$OUT/widgets" --device $d --langs "$langs" --only "$only" --json "$OUT/gap-$d.json" > "$OUT/gap-$d.txt" 2>&1 || r=1
+      sed -n '/^==/,$p' "$OUT/gap-$d.txt" | head -200 >> "$RES"; grep -q '^== ' "$OUT/gap-$d.txt" || { echo "the measure of $d did not end" >> "$RES"; tail -5 "$OUT/gap-$d.txt" >> "$RES"; r=1; }
     done
     "$WORK/py/bin/python" - "$OUT/widgets" <<'P' >> "$RES" 2>&1
 import pathlib, sys
 from PIL import Image
 n = 0
 for f in pathlib.Path(sys.argv[1]).glob('*.png'):
-    Image.open(f).save(f.with_suffix('.webp'), quality=88, method=4); f.unlink(); n += 1
+    if not f.stem.endswith(('-bare', '-words')):
+        Image.open(f).save(f.with_suffix('.webp'), quality=88, method=4); n += 1
+    f.unlink()
 print(n, 'pictures made light')
 P
   fi
