@@ -68,6 +68,28 @@ public class MainActivity extends BridgeActivity {
         super.onNewIntent(intent);
     }
 
+    // How the person leaves the app, for the launcher's icon, which changes only after they did (AppIconPlugin): Android's own word for home
+    // and the recent apps, never given for a lock or a call; the back button on the home page (App.minimizeApp); and what the app
+    // opens itself, which that word is given for too.
+
+    @Override
+    protected void onUserLeaveHint() {
+        super.onUserLeaveHint();
+        AppIconPlugin.leaving();
+    }
+
+    @Override
+    public boolean moveTaskToBack(boolean nonRoot) {
+        AppIconPlugin.leaving();
+        return super.moveTaskToBack(nonRoot);
+    }
+
+    @Override
+    public void startActivityForResult(Intent intent, int requestCode, Bundle options) {
+        AppIconPlugin.opening();
+        super.startActivityForResult(intent, requestCode, options);
+    }
+
     /** An NFC tag's imuslim:// link (AndroidManifest.xml NDEF_DISCOVERED) becomes the ordinary link Capacitor opens. */
     static void asLink(Intent intent) {
         if (intent == null || !NfcAdapter.ACTION_NDEF_DISCOVERED.equals(intent.getAction())) return;

@@ -6,16 +6,26 @@ import android.app.Notification;
 import android.app.NotificationManager;
 import android.content.ComponentName;
 import android.content.Context;
+import android.content.Intent;
 import android.content.SharedPreferences;
 import android.content.pm.PackageManager;
+import android.content.pm.ResolveInfo;
+import android.content.pm.ShortcutInfo;
+import android.content.pm.ShortcutManager;
+import android.net.Uri;
 import android.os.Handler;
 import android.os.Looper;
+import android.os.PowerManager;
 import android.service.notification.StatusBarNotification;
 import com.getcapacitor.JSObject;
 import com.getcapacitor.Plugin;
 import com.getcapacitor.PluginCall;
 import com.getcapacitor.PluginMethod;
 import com.getcapacitor.annotation.CapacitorPlugin;
+import java.util.ArrayList;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
 
 /**
  * The launcher's icon in Ramadan and on the two Eids, and back (Talal, 27 December 2026; web/src/native/occasion-icon.ts), with the
@@ -24,9 +34,11 @@ import com.getcapacitor.annotation.CapacitorPlugin;
  * (https://developer.android.com/reference/android/content/pm/PackageManager#setComponentEnabledSetting(android.content.ComponentName,%20int,%20int)).
  *
  * Android closes the screen of an app whose entry goes off under it, and drops it from the recent ones. So `set` only keeps what is
- * wanted, and the change is made after the person has left the app: three seconds after its screen went, with no other screen of
- * its task open (a file or a calendar being chosen comes back to it), nothing of its own sounding, and no alarm within three
- * minutes. Otherwise the next time it is left. The new entry goes on before the old goes off: never a moment with none.
+ * wanted, and the change is made after the person has left the app by their own choice (home, the recent apps, or back: MainActivity)
+ * from its home page, where no reading is lost: three seconds later, the screen on, no other screen of its task open, nothing of
+ * its own sounding, and no alarm clock within three minutes. A lock, a call, a page of the phone's that the app opened and a permission's
+ * question are no leaving, and with the app in front it is never made. Otherwise the next time it is left. The new entry goes on
+ * before the old goes off, never a moment with none, and the icon's own shortcuts are moved to it in between.
  * The three names stay in every later version: a phone keeps by name which of them is on.
  */
 @CapacitorPlugin(name = "AppIcon")
@@ -39,16 +51,39 @@ public class AppIconPlugin extends Plugin {
     private static final long LEFT_MS = 3000;
     private static final long ALARM_MS = 3 * 60_000L;
 
-    private final Handler main = new Handler(Looper.getMainLooper());
-    /** The app's own, which outlives its screen. */
-    private Context app;
-    private final Runnable change = () -> {
-        if (quiet(app)) apply(app);
-    };
+    // One of each for the process: the phone may make the app's screen anew (its font size changed, or the app opened again while
+    // the old screen is still going), and the new one must stop what the old one began.
+    private static final Handler MAIN = new Handler(Looper.getMainLooper());
+    private static final Runnable CHANGE = AppIconPlugin::change;
+    /** The app's own context, which outlives its screen. */
+    private static Context app;
+    /** Its screens now started: over none is it left. */
+    private static int started;
+    /** Left by the person's choice; and the app itself opened something over its screen, which is no leaving. */
+    private static boolean left;
+    private static boolean opened;
 
     @Override
     public void load() {
         app = getContext().getApplicationContext();
+    }
+
+    /** MainActivity: the phone says the person is leaving (home, the recent apps), or the back button on the home page took them out. */
+    static void leaving() {
+        left = !opened;
+    }
+
+    /** MainActivity: the app opens a page of the phone's or of another app. */
+    static void opening() {
+        opened = true;
+    }
+
+    private static void change() {
+        try {
+            if (started == 0 && !settled(app) && quiet(app)) apply(app);
+        } catch (RuntimeException e) {
+            // Refused by the phone: what is wanted is kept, and the next time the app is left it is tried again.
+        }
     }
 
     @PluginMethod
@@ -76,20 +111,29 @@ public class AppIconPlugin extends Plugin {
     }
 
     @Override
-    protected void handleOnStop() {
-        main.removeCallbacks(change);
-        if (!settled(app)) main.postDelayed(change, LEFT_MS);
-    }
-
-    @Override
     protected void handleOnStart() {
-        main.removeCallbacks(change);
+        started++;
+        MAIN.removeCallbacks(CHANGE);
     }
 
     @Override
-    protected void handleOnDestroy() {
-        // left by its back button: the same change, the activity gone (the process stays a while)
-        if (!settled(app)) main.postDelayed(change, LEFT_MS);
+    protected void handleOnResume() {
+        left = false;
+        opened = false;
+    }
+
+    @Override
+    protected void handleOnStop() {
+        started = Math.max(0, started - 1);
+        MAIN.removeCallbacks(CHANGE);
+        if (started == 0 && left && atHome() && !settled(app)) MAIN.postDelayed(CHANGE, LEFT_MS);
+    }
+
+    /** On the app's home page (web/src/App.tsx): not in a sura, an answer or any page a person comes back to. */
+    private boolean atHome() {
+        String url = getBridge().getWebView().getUrl();
+        Uri at = url == null ? null : Uri.parse(url);
+        return at != null && at.getFragment() == null && ("/".equals(at.getPath()) || "".equals(at.getPath()));
     }
 
     // What is wanted, and what the phone has
@@ -127,18 +171,68 @@ public class AppIconPlugin extends Plugin {
         return true;
     }
 
-    /** The wanted one on, then the others off. */
+    /** The entry the launcher has now; between the two steps of `apply`, the wanted one. */
+    static ComponentName entry(Context ctx) {
+        String want = alias(wanted(ctx));
+        if (isOn(ctx, want)) return component(ctx, want);
+        for (String[] i : ICONS) if (isOn(ctx, i[1])) return component(ctx, i[1]);
+        return component(ctx, want);
+    }
+
+    /** The wanted one on, the icon's shortcuts moved to it, then the others off. */
     static void apply(Context ctx) {
         PackageManager pm = ctx.getPackageManager();
         String want = alias(wanted(ctx));
         if (!isOn(ctx, want)) pm.setComponentEnabledSetting(component(ctx, want), PackageManager.COMPONENT_ENABLED_STATE_ENABLED, PackageManager.DONT_KILL_APP);
+        // by the phone's own word the launcher has it, or the old one stays
+        if (!launches(ctx, component(ctx, want))) return;
+        moveShortcuts(ctx);
         for (String[] i : ICONS) {
             if (!i[1].equals(want) && isOn(ctx, i[1])) pm.setComponentEnabledSetting(component(ctx, i[1]), PackageManager.COMPONENT_ENABLED_STATE_DISABLED, PackageManager.DONT_KILL_APP);
         }
     }
 
+    private static boolean launches(Context ctx, ComponentName entry) {
+        Intent launcher = new Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_LAUNCHER).setPackage(ctx.getPackageName());
+        for (ResolveInfo r : ctx.getPackageManager().queryIntentActivities(launcher, 0)) if (entry.getClassName().equals(r.activityInfo.name)) return true;
+        return false;
+    }
+
+    /**
+     * The icon's shortcuts (touch and hold), and those of them the person dragged to the home screen, each belong to an entry, and go with it:
+     * Android takes the first away when it goes off and greys the others (ShortcutPackage.rescanPackageIfNeeded, «is no longer main
+     * activity»; the same on 10, 14 and 16). So they are moved to the entry that stays, and one already greyed is given back. A dhikr the
+     * app pinned itself (ShortcutsPlugin.pin) belongs to no entry, and nothing of this touches it.
+     * Also after an update (widget/WidgetActions.java): every version to 1.3.4 had MainActivity itself for its entry.
+     */
+    public static void moveShortcuts(Context ctx) {
+        try {
+            ShortcutManager sm = ctx.getSystemService(ShortcutManager.class);
+            if (sm == null) return;
+            ComponentName entry = entry(ctx);
+            Map<String, ShortcutInfo> move = new LinkedHashMap<>();
+            List<String> greyed = new ArrayList<>();
+            List<ShortcutInfo> all = new ArrayList<>(sm.getDynamicShortcuts());
+            all.addAll(sm.getPinnedShortcuts());
+            for (ShortcutInfo s : all) {
+                if (s.getActivity() == null) continue;
+                if (!s.getActivity().equals(entry)) move.put(s.getId(), new ShortcutInfo.Builder(ctx, s.getId()).setActivity(entry).build());
+                if (s.getDisabledReason() == ShortcutInfo.DISABLED_REASON_APP_CHANGED) greyed.add(s.getId());
+            }
+            if (!move.isEmpty()) sm.updateShortcuts(new ArrayList<>(move.values()));
+            if (!greyed.isEmpty()) sm.enableShortcuts(greyed);
+        } catch (RuntimeException e) {
+            // Refused (the phone still locked after a restart): set again when the app is opened (ShortcutsPlugin.set).
+        }
+    }
+
     /** Nothing of the app is in use: see the head of this file. */
     private static boolean quiet(Context ctx) {
+        PowerManager power = ctx.getSystemService(PowerManager.class);
+        if (power != null && !power.isInteractive()) return false;
+        // Android counts how often an app out of sight changes its shortcuts: past its limit it would not move them
+        ShortcutManager sm = ctx.getSystemService(ShortcutManager.class);
+        if (sm != null && sm.isRateLimitingActive()) return false;
         ActivityManager am = ctx.getSystemService(ActivityManager.class);
         if (am != null) for (ActivityManager.AppTask t : am.getAppTasks()) if (t.getTaskInfo() != null && t.getTaskInfo().numActivities > 1) return false;
         // the adhan, a suhoor alarm, a recitation: each a foreground service with its notification

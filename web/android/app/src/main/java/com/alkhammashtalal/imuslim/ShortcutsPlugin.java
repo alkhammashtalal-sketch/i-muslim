@@ -2,6 +2,7 @@ package com.alkhammashtalal.imuslim;
 
 import android.content.ClipData;
 import android.content.ClipboardManager;
+import android.content.ComponentName;
 import android.content.Context;
 import android.content.Intent;
 import android.graphics.Bitmap;
@@ -45,7 +46,8 @@ public class ShortcutsPlugin extends Plugin {
         List<ShortcutInfoCompat> list = new ArrayList<>();
         try {
             for (int i = 0; i < items.length(); i++) {
-                ShortcutInfoCompat s = shortcut(items.getJSONObject(i), i);
+                // under the entry the launcher has now, by name (AppIconPlugin.moveShortcuts)
+                ShortcutInfoCompat s = shortcut(items.getJSONObject(i), i, AppIconPlugin.entry(getContext()));
                 if (s != null) list.add(s);
             }
         } catch (JSONException e) {
@@ -71,7 +73,7 @@ public class ShortcutsPlugin extends Plugin {
 
     @PluginMethod
     public void pin(PluginCall call) {
-        ShortcutInfoCompat s = shortcut(call.getData(), 0);
+        ShortcutInfoCompat s = shortcut(call.getData(), 0, null);
         JSObject ret = new JSObject();
         boolean asked = s != null && ShortcutManagerCompat.isRequestPinShortcutSupported(getContext())
             && ShortcutManagerCompat.requestPinShortcut(getContext(), s, null);
@@ -91,20 +93,21 @@ public class ShortcutsPlugin extends Plugin {
         call.resolve();
     }
 
-    private ShortcutInfoCompat shortcut(JSONObject o, int rank) {
+    private ShortcutInfoCompat shortcut(JSONObject o, int rank, ComponentName entry) {
         String id = o.optString("id", "");
         String label = o.optString("label", "");
         String url = o.optString("url", "");
         if (id.isEmpty() || label.isEmpty() || !url.startsWith("imuslim://")) return null;
         Context ctx = getContext();
         Intent open = new Intent(Intent.ACTION_VIEW, Uri.parse(url), ctx, MainActivity.class);
-        return new ShortcutInfoCompat.Builder(ctx, id)
+        ShortcutInfoCompat.Builder b = new ShortcutInfoCompat.Builder(ctx, id)
             .setShortLabel(label)
             .setLongLabel(label)
             .setIcon(IconCompat.createWithAdaptiveBitmap(icon(ctx, o.optString("icon", ""))))
             .setIntent(open)
-            .setRank(rank)
-            .build();
+            .setRank(rank);
+        if (entry != null) b.setActivity(entry);
+        return b.build();
     }
 
     /** The adaptive icon: 108 dp of paper, the 24-unit line drawing in the middle 44 dp (inside the 66 dp safe zone). */

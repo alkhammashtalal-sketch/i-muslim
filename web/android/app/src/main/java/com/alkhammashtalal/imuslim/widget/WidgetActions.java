@@ -4,6 +4,7 @@ import android.appwidget.AppWidgetManager;
 import android.content.BroadcastReceiver;
 import android.content.Context;
 import android.content.Intent;
+import com.alkhammashtalal.imuslim.AppIconPlugin;
 import java.text.SimpleDateFormat;
 import java.util.Date;
 import java.util.Locale;
@@ -57,6 +58,8 @@ public class WidgetActions extends BroadcastReceiver {
             if (kind != null) Widgets.update(ctx, mgr, kind, new int[] { id });
             return;
         }
+        // the icon's shortcuts that stand on the home screen too: the update may have brought another entry (AppIconPlugin)
+        if (Intent.ACTION_MY_PACKAGE_REPLACED.equals(a)) AppIconPlugin.moveShortcuts(ctx);
         Widgets.updateAll(ctx);
     }
 
