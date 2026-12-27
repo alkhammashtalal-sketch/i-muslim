@@ -69,7 +69,7 @@
 .mp-fallback { overflow: auto; padding-top: 8px; }
 /* the interface's face, not the mushaf's it sits in: the Complex's Hafs font draws «،» as an ornament (im29, add148) */
 .mp-fallback-note { color: var(--mp-muted); margin: 0 0 8px; font-family: var(--font-ui); }
-.mp-fallback-text { font-size: calc(22px * var(--rd-quran-scale, 1)); line-height: 2.2; text-align: justify; margin: 0; }
+.mp-fallback-text { font-size: calc(1.375rem * var(--rd-quran-scale, 1)); line-height: 2.2; text-align: justify; margin: 0; }
 .mp-fallback-num { background: none; border: 0; padding: 0; color: inherit; }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -174,7 +174,7 @@
 .mushaf-search .rd-search input { font-size: 18px; }
 .ms-results { list-style: none; padding: 0; margin: 8px 0; display: grid; gap: 8px; }
 .ms-result { display: flex; flex-direction: column; gap: 4px; width: 100%; text-align: start; border: 0; border-radius: 16px; box-shadow: inset 0 0 0 1px var(--border); background: var(--card); color: inherit; padding: 8px 12px; }
-.ms-ayah { font-size: calc(22px * var(--rd-quran-scale, 1)); line-height: 2.2; color: var(--text); }
+.ms-ayah { font-size: calc(1.375rem * var(--rd-quran-scale, 1)); line-height: 2.2; color: var(--text); }
 .ms-ayah mark { background: var(--tint-gold); color: inherit; border-radius: 4px; }
 /* Search by root (add144 §2): a word the two sources root differently says so under its ayah; the near roots as chips. */
 .ms-root-two { color: var(--text); }
@@ -184,4 +184,4 @@
 .hp-open { flex: 1; display: flex; flex-direction: column; justify-content: center; text-align: start; min-height: 56px; border: 0; border-radius: 16px; box-shadow: inset 0 0 0 1px var(--border); background: var(--card); color: inherit; padding: 6px 12px; }
 
 /* Transliteration under an ayah (add130 §1.2): Quran Foundation's line, as it comes, apart from the Arabic. */
-.translit { direction: ltr; text-align: left; font: italic 15px/1.6 var(--font-ui); color: var(--muted); margin: 2px 0 0; }
+.translit { direction: ltr; text-align: left; font: italic 0.9375rem/1.6 var(--font-ui); color: var(--muted); margin: 2px 0 0; }

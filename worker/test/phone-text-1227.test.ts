@@ -5,7 +5,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { afterEach, describe, expect, it, vi } from 'vitest'
 import { androidTextScale } from '../../web/src/native/android/phone-text'
-import { applyPhoneScale } from '../../web/src/text-size'
+import { applyPhoneScale, PHONE_STEP_MAX } from '../../web/src/text-size'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const read = (p: string) => fs.readFileSync(path.join(ROOT, p), 'utf8')
@@ -40,10 +40,34 @@ describe('the phone’s text size on Android', () => {
     expect(props.get('--phone-scale')).toBe(want)
   })
 
+  // before 1.4.0 the web view multiplied the three choices alike; a choice kept on the phone does not shrink by the update
+  it.each([
+    [1, 100, 93.75, 118.75],
+    [1.15, 115, 107.8, 136.6],
+    [1.3, 130, 121.9, 154.4],
+    [2, 200, 157.9, 200],
+  ])('at %s of the phone «حسب إعداد الجوال» is %s %%, «صغير» %s %% and «كبير» %s %%, and none is past 200 %%', (scale, md, sm, lg) => {
+    vi.stubGlobal('MuslimPhoneText', { scale: () => scale })
+    const { doc, props } = page()
+    applyPhoneScale(doc)
+    const css = read('web/src/styles/tokens.css')
+    const of = (step: string) => {
+      const m = new RegExp(`:root\\[data-font='${step}'\\] \\{\\s*font-size: calc\\(([\\d.]+)% \\* var\\((--[a-z-]+), 1\\)\\);`).exec(css)!
+      return Number(m[1]) * Number(props.get(m[2]))
+    }
+    expect(of('md')).toBeCloseTo(md, 0)
+    expect(of('sm')).toBeCloseTo(sm, 0)
+    expect(of('lg')).toBeCloseTo(lg, 0)
+    expect(of('lg')).toBeLessThanOrEqual(200)
+    expect(118.75 * PHONE_STEP_MAX).toBeLessThanOrEqual(200)
+  })
+
   it('where the app’s part says nothing (a browser, the iPhone) the page reads as it did', () => {
     const { doc, props } = page()
     applyPhoneScale(doc)
     expect(props.get('--phone-scale')).toBe('1')
+    // the iPhone's «صغير» and «كبير» stay fixed steps (reply 0047)
+    expect(props.has('--phone-step')).toBe(false)
   })
 
   it('the web view leaves the sizes as written and has the page’s answer before the page is asked for; a change of the setting opens the activity anew', () => {
