@@ -73,6 +73,11 @@ build() {
     perl -0pi -e 's/\n  if \(t\.probe\) \{/\n  { const w = (t as { why?: object }).why; if (w) void import("\.\/icon-why").then((m) => m.iconWhy(w)) }\n  if (t.probe) {/' "$APP/web/src/sky-test.ts"
     grep -q 'm.iconWhy(w)' "$APP/web/src/sky-test.ts" || { echo "the diagnosis is not in the test hook" >> "$RES"; return 1; }
   fi
+  if [ "${CHECK:-}" = spotlight ]; then
+    cp "$(cd "$(dirname "$0")" && pwd)/spotlight/title-why.ts" "$APP/web/src/title-why.ts"
+    perl -0pi -e 's/\n  if \(t\.probe\) \{/\n  if ((t as { titles?: boolean }).titles) void import("\.\/title-why").then((m) => m.titleWhy())\n  if (t.probe) {/' "$APP/web/src/sky-test.ts"
+    grep -q 'm.titleWhy()' "$APP/web/src/sky-test.ts" || { echo "the titles' question is not in the test hook" >> "$RES"; return 1; }
+  fi
   # a branch from before the test hook's «path» (the store's line of 1.3.5): that one line, in the test hook alone, which
   # no other build holds (main.tsx, VITE_SKY_TEST)
   if ! grep -q 't\.path' "$APP/web/src/sky-test.ts"; then
@@ -420,8 +425,17 @@ spotlight() {
   local bad=0 here first='"muslim.firstRun.v1":"{\"v\":140,\"kind\":\"upgrade\",\"at\":\"2026-12-01T09:00:00.000Z\"}"'; here=$(cd "$(dirname "$0")" && pwd)
   rm -rf "$WORK/journey"; cp -R "$APP/scripts/ios-uitest/ask-tabbar-140" "$WORK/journey" && cp "$here/spotlight/SpotlightUITests.swift" "$WORK/journey/AskUITests/AskUITests.swift"
   xcodebuild build-for-testing -project "$WORK/journey/AskUITests.xcodeproj" -scheme AskUITests -destination "id=$UDID" -derivedDataPath "$WORK/dd" > "$OUT/uitest-build.log" 2>&1 || { echo "ui test build failed" >> "$RES"; grep error: "$OUT/uitest-build.log" | head | tee -a "$RES"; return 1; }
+  # twice before the search: the titles written and what the phone answered, then the same list again, which the index must still hold
+  hook "$(printf '{"lang":"ar","place":%s,"titles":true,"store":{%s}}' "$PLACE" "$first")"
+  local i log
+  for i in 1 2; do
+    log=$OUT/titles-$i.log
+    (within 170 xcrun simctl launch --console-pty "$UDID" "$ID" > "$log" 2>&1) &
+    local n=0; until grep -aqE 'TITLEWHY (answer|refused|end)' "$log" 2> /dev/null || [ $n -ge 165 ]; do sleep 1; n=$((n + 1)); done
+    sleep 8; sim terminate "$UDID" "$ID" > /dev/null 2>&1; wait $!
+    echo "== the titles, start $i" >> "$RES"; grep -aoE 'TITLEWHY .*' "$log" | tr -d '\r' | cut -c1-420 >> "$RES"
+  done
   hook "$(printf '{"lang":"ar","place":%s,"store":{%s}}' "$PLACE" "$first")"
-  sim launch "$UDID" "$ID" > /dev/null; sleep 60; sim terminate "$UDID" "$ID" > /dev/null 2>&1 # the slow first run, as in «mushaf»
   press testFind find || bad=1
   sim spawn "$UDID" log show --last 25m --style compact --predicate 'eventMessage CONTAINS "CSSearchable" OR eventMessage CONTAINS "TitleIndex" OR (process == "App" AND subsystem == "com.apple.corespotlight")' 2> /dev/null | tail -60 | cut -c1-300 > "$OUT/phone.log"
   return $bad
