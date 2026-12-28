@@ -78,8 +78,8 @@ export function useReadingPlace({ sura, ayat, shown, drawn, tracked, link, last,
   const [bars] = useState(() => readBars((hidden) => live.set({ hidden })))
   const [own] = useState(() => ownMoves(() => performance.now()))
   const rec = useRecitation()
-  // `held`: the aim kept while nothing has been scrolled since.
-  const c = useRef({ dirty: false, finished: false, held: null as Aim | null, next: null as Aim | null })
+  // `held`: the aim kept while nothing has been scrolled since; `put`: where the page itself last put the column.
+  const c = useRef({ dirty: false, finished: false, held: null as Aim | null, next: null as Aim | null, put: -1 })
   const now = useRef({ ayat, tracked })
   now.current = { ayat, tracked }
 
@@ -109,7 +109,7 @@ export function useReadingPlace({ sura, ayat, shown, drawn, tracked, link, last,
       own.begin(400)
       if (aim.how === 'top' && aim.aya <= 1) el.scrollTop = 0
       else document.getElementById(`a-${aim.aya}`)?.scrollIntoView({ block: aim.how === 'top' ? 'start' : 'center' })
-      bars.step({ kind: 'jump', y: el.scrollTop })
+      bars.step({ kind: 'jump', y: (c.current.put = el.scrollTop) })
       c.current.held = aim
       track()
     },
@@ -127,8 +127,12 @@ export function useReadingPlace({ sura, ayat, shown, drawn, tracked, link, last,
     let rest = 0
     const onScroll = () => {
       const y = el.scrollTop
-      if (own.step()) bars.step({ kind: 'jump', y })
+      // The page's own move is known by its place as well as by the time: a slow phone tells of it late (955 ms at a first
+      // opening on the simulator, 28 December), and it was taken for the reader's. The ayah was let go, the text moved
+      // as its font came in, and the place kept went some ayat on at each opening with nothing read.
+      if (own.step() || Math.abs(y - c.current.put) < 1) bars.step({ kind: 'jump', y })
       else {
+        c.current.put = -1
         c.current.held = null
         c.current.dirty = true
         bars.step({ kind: 'scroll', y, max: el.scrollHeight - el.clientHeight })
@@ -205,6 +209,7 @@ export function useReadingPlace({ sura, ayat, shown, drawn, tracked, link, last,
       if (!el || el.scrollTop <= 0) return
       own.begin(100)
       el.scrollTop += by
+      c.current.put = el.scrollTop
     },
     [own],
   )
