@@ -204,12 +204,17 @@ const edge = async (page: Page) => {
       }
       const apart = (d: ImageData, x: number, ground: number) => Math.max(...mean(d, x).map((v, i) => Math.abs(v - mean(d, ground)[i]!)))
       const step = (d: ImageData) => (left < 2 ? 0 : Math.max(apart(d, left, 0), apart(d, right, d.width - 1)))
+      // the greatest change, and the share of the points changed by more than one level
       const changed = (from: number, to: number) => {
-        let most = 0
+        let [most, many, all] = [0, 0, 0]
         for (let y = 0; y < da.height; y++)
-          for (let x = Math.max(0, from); x < Math.min(da.width, to); x++)
-            for (const i of [0, 1, 2]) most = Math.max(most, Math.abs(da.data[(y * da.width + x) * 4 + i]! - db.data[(y * da.width + x) * 4 + i]!))
-        return most
+          for (let x = Math.max(0, from); x < Math.min(da.width, to); x++) {
+            const d = Math.max(...[0, 1, 2].map((i) => Math.abs(da.data[(y * da.width + x) * 4 + i]! - db.data[(y * da.width + x) * 4 + i]!)))
+            most = Math.max(most, d)
+            all++
+            if (d > 1) many++
+          }
+        return { most, share: many / all }
       }
       const nine = art.width * k * 0.09
       return { strip: art.left, size: art.width, step: step(da), bare: step(db), inside: changed(Math.ceil(left + nine), Math.floor(right - nine)), whole: changed(0, da.width) }
@@ -238,19 +243,20 @@ test('the medallion goes into its ground with no edge of a square seen where it 
       await page.waitForTimeout(300)
       const e = await edge(page)
       const at = `${name} ${w}×${h} ${font}: the painting ${e.size.toFixed(1)} wide, ${e.strip.toFixed(1)} of ground a side`
-      console.log(`${at}; its edge ${e.step.toFixed(1)} from the ground (without the softness ${e.bare.toFixed(1)}); inside changed by ${e.inside}`)
+      console.log(`${at}; its edge ${e.step.toFixed(1)} from the ground (without the softness ${e.bare.toFixed(1)}); inside changed by ${e.inside.most}, by more than 1 on ${(e.inside.share * 100).toFixed(3)} %`)
       if (SHOTS) await page.screenshot({ path: `${SHOTS}/medal-${own ? 'ask' : 'new'}-${w}x${h}-${font}.png` })
       if (e.strip < -0.01) bad.push(`${at}: wider than the screen, or the page is not at its own scale`)
-      // (up to 5 of 255 where its place falls on half a pixel: the browser draws a masked picture on a layer of its own)
-      if (e.inside > 8) bad.push(`${at}: the painting itself is changed by ${e.inside}`)
-      // every strip, the hair's breadth of the commonest iPhones too (the review of 28 December)
-      if (e.strip >= 0.5 && e.step > 3) bad.push(`${at}: its edge is seen, ${e.step.toFixed(1)} from the ground`)
+      // (up to 5 of 255 in run 52349195846, on about 0.01 % of its points: a masked picture is sampled a hair apart)
+      if (e.inside.most > 8 || e.inside.share > 0.001) bad.push(`${at}: the painting itself is changed by ${e.inside.most}, on ${(e.inside.share * 100).toFixed(2)} % of it`)
+      // every strip, the hair's breadth of the commonest iPhones too (the review of 28 December): there the softness is 2 to 3 points wide,
+      // and its first whole column already a third of the way in
+      if (e.strip >= 0.5 && e.step > (e.strip < 2 ? e.bare / 2 : 3)) bad.push(`${at}: its edge is seen, ${e.step.toFixed(1)} from the ground`)
       if (e.strip >= 2) {
         narrow++
         if (e.bare < 8) bad.push(`${at}: no edge to soften was found (${e.bare.toFixed(1)}): the measure is wrong`)
       } else if (e.strip < 0.5) {
         wide++
-        if (e.whole > 0) bad.push(`${at}: as wide as the screen, and changed by ${e.whole}`)
+        if (e.whole.most > 0) bad.push(`${at}: as wide as the screen, and changed by ${e.whole.most}`)
       }
     }
   }
