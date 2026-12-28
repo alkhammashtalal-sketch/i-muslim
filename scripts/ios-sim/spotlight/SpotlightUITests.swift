@@ -28,6 +28,29 @@ final class AskUITests: XCTestCase {
         app.webViews.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS %@", words)).firstMatch
     }
 
+    struct Seen { let label: String; let frame: CGRect }
+    /** All that the phone's search shows with a name, but the keyboard's keys; the marks of direction taken out of the names. */
+    func seen() -> [Seen] {
+        guard let root = try? search.snapshot() else { return [] }
+        var out: [Seen] = []
+        func walk(_ e: XCUIElementSnapshot) {
+            if e.elementType == .keyboard { return }
+            let bare = String(e.label.unicodeScalars.filter { !(0x200B...0x200F).contains($0.value) && !(0x202A...0x202E).contains($0.value) && !(0x2066...0x2069).contains($0.value) })
+            if bare.count > 1 { out.append(Seen(label: bare, frame: e.frame)) }
+            e.children.forEach(walk)
+        }
+        walk(root)
+        return out
+    }
+    /** The app's own result: under the app's name in the list, never the browser's suggestion of the same words over it (run 52349805314 pressed
+     *  that one for «القبلة»), with every word of the title in it. */
+    func own(_ title: String) -> Seen? {
+        let all = seen()
+        guard let head = all.first(where: { $0.label == "مسلم" && $0.frame.height < 60 }) else { return nil }
+        let words = title.split(separator: " ").map(String.init).filter { $0 != "•" }
+        return all.filter { x in x.frame.minY >= head.frame.maxY - 4 && x.frame.height < 140 && words.allSatisfy { x.label.contains($0) } }.min { $0.frame.minY < $1.frame.minY }
+    }
+
     /** What is typed, the result's name whole, and the words the right page has; `not`: words it may not have. */
     func find(_ tag: String, _ typed: String, _ title: String, _ page: [String], not: [String] = []) {
         app.terminate()
@@ -44,22 +67,18 @@ final class AskUITests: XCTestCase {
         if !was.isEmpty, was.count < 40 { field.typeText(String(repeating: XCUIKeyboardKey.delete.rawValue, count: was.count)) }
         field.typeText(typed); sleep(6)
         shot("\(tag)-1-typed")
-        // the app's own item, by its whole title; the web's suggestions only hold the words
-        let whole = NSPredicate(format: "label == %@ OR label BEGINSWITH %@ OR label BEGINSWITH %@", title, title + ",", title + "،")
-        var hit = search.descendants(matching: .any).matching(whole).firstMatch
-        for _ in 0..<6 where !hit.exists { sleep(5); hit = search.descendants(matching: .any).matching(whole).firstMatch }
-        if !hit.exists {
-            let names = search.descendants(matching: .any).allElementsBoundByIndex.prefix(80).map { $0.label }.filter { !$0.isEmpty }
-            say("   results there: " + Array(NSOrderedSet(array: names)).map { "\($0)" }.joined(separator: " | "))
-        }
-        guard check(hit.exists, "\(tag): «\(typed)» finds «\(title)»") else { return }
-        hit.tap()
+        var hit = own(title)
+        for _ in 0..<6 where hit == nil { sleep(5); hit = own(title) }
+        say("   results there: " + seen().map { "\($0.label) @\(Int($0.frame.midY))" }.joined(separator: " | "))
+        guard check(hit != nil, "\(tag): «\(typed)» finds «\(title)» under the app's name"), let at = hit?.frame else { return }
+        say("   pressed: \(hit!.label) @\(Int(at.midX)),\(Int(at.midY))")
+        search.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: at.midX, dy: at.midY)).tap()
         check(app.wait(for: .runningForeground, timeout: 40), "\(tag): the result opens the app, which was shut")
         var all = true
         for w in page { let there = thing(w).waitForExistence(timeout: 60); if !there { say("   not on the page: \(w)") }; all = all && there }
         sleep(4)
         shot("\(tag)-2-page")
-        if !all { say("   the page has: " + app.webViews.staticTexts.allElementsBoundByIndex.prefix(24).map { $0.label }.joined(separator: " | ")) }
+        say("   the page has: " + app.webViews.staticTexts.allElementsBoundByIndex.prefix(24).map { $0.label }.joined(separator: " | "))
         check(all, "\(tag): on its own page (\(page.joined(separator: "، ")))")
         for w in not { check(!app.webViews.buttons.matching(NSPredicate(format: "label == %@", w)).firstMatch.exists, "\(tag): no «\(w)» there") }
         check(!app.buttons.matching(NSPredicate(format: "label == %@", "ابدأ")).firstMatch.exists, "\(tag): no welcome over it")
@@ -75,6 +94,7 @@ final class AskUITests: XCTestCase {
         shot("home")
         find("kahf", "الكهف", "سورة الكهف", ["١١٠"])
         find("sleep", "أذكار النوم", "أذكار • النوم", ["النوم"], not: ["السابق"])
-        find("qibla", "القبلة", "القبلة", ["القبلة"])
+        // (words of its own page: the home has «القبلة» too)
+        find("qibla", "القبلة", "القبلة", ["بينك وبين مكة"])
     }
 }
