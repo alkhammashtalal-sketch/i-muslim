@@ -35,6 +35,12 @@ async function iPhone(page: Page, day: Day, icon: string | null = null) {
   }, RIYADH)
 }
 const q = (page: Page) => page.getByTestId('occasion-icon')
+/** An iPhone's screen, with what its clock and its home bar take of it. */
+async function screen(page: Page, width: number, height: number, top: number, bottom: number) {
+  await page.setViewportSize({ width, height })
+  const cdp = await page.context().newCDPSession(page)
+  await cdp.send('Emulation.setSafeAreaInsetsOverride' as never, { insets: { top, topMax: top, bottom, bottomMax: bottom } } as never)
+}
 const home = async (page: Page, lang: string) => {
   await page.goto(`/?lang=${lang}`)
   await page.locator('main').waitFor()
@@ -66,6 +72,9 @@ const wrong = (page: Page, foot: number) =>
     const [title, text] = [root.querySelector('.up-title')!, root.querySelector('.up-must')!]
     const [yes, no] = [root.querySelector('.up-btn')!, root.querySelector('.up-later')!]
     const icon = root.querySelector('.up-icon')!.getBoundingClientRect()
+    // the painting narrower than the screen: no edge of its square (update.css)
+    const art = root.querySelector('.up-medal-art')!
+    if (innerWidth - art.getBoundingClientRect().width > 8 && !/gradient/.test(getComputedStyle(art).webkitMaskImage)) bad.push('the painting’s square is seen')
     if (icon.width < 40) bad.push(`the icon is ${Math.round(icon.width)} wide`)
     for (const [name, el] of [['title', title], ['text', text], ['yes', yes], ['no', no]] as const) {
       const b = ink(el)
@@ -155,21 +164,21 @@ for (const part of [0, 1, 2, 3])
     await iPhone(page, 'ramadan')
     for (const lang of langs)
       for (const day of ['ramadan', 'fitr', 'night'] as const) {
-        await page.setViewportSize({ width: 375, height: 667 })
+        await screen(page, 375, 667, 20, 0)
         await page.clock.setSystemTime(time(day))
         await home(page, lang)
         await settled(page)
         await expect(q(page), `${lang} ${day}`).toBeVisible({ timeout: 60_000 })
         await page.evaluate(() => document.fonts.ready)
-        for (const [w, h, foot] of [[375, 667, 0], [390, 844, 34], [440, 956, 34]] as const) {
-          await page.setViewportSize({ width: w, height: h })
+        for (const [w, h, top, foot] of [[375, 667, 20, 0], [390, 844, 47, 34], [440, 956, 62, 34]] as const) {
+          await screen(page, w, h, top, foot)
           await page.waitForTimeout(250)
           for (const x of await wrong(page, foot)) bad.push(`${lang} ${day} ${w}: ${x}`)
           if (SHOTS && w !== 440) await page.screenshot({ path: `${SHOTS}/icon-${lang}-${day}-${w}.png` })
         }
         // (never answered on the Eid's day nor by night: the next opening asks again)
         if (day !== 'ramadan') continue
-        await page.setViewportSize({ width: 375, height: 667 })
+        await screen(page, 375, 667, 20, 0)
         await page.getByTestId('occasion-icon-no').click()
         await openSettings(page)
         await page.getByTestId('occ-icon').scrollIntoViewIfNeeded()

@@ -45,6 +45,13 @@
   transform: translateX(-50%);
   display: block;
 }
+/* Narrower than the screen (a short phone, a tablet): its painted ground goes into the flat one softly, with no edge of a square seen. */
+@media (min-aspect-ratio: 1/2) {
+  .up-medal-art {
+    -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+    mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  }
+}
 .up-icon {
   position: absolute;
   left: 50%;
