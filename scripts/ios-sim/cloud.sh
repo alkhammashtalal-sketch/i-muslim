@@ -397,6 +397,8 @@ mushaf() {
     style="\"muslim.style.v1\":\"{\\\"style\\\":\\\"$look\\\",\\\"appearance\\\":\\\"auto\\\"}\""
     hook "$(printf '{"lang":"ar","place":%s,"path":"/quran/18","store":{%s,%s}}' "$PLACE" "$first" "$style")"
     echo "== $look" >> "$RES"
+    # the web view's own first run is the slow one, a minute with nothing drawn (run 52306896201): shown once before the presses, as in «shots»
+    [ "$look" = ink ] && { sim launch "$UDID" "$ID" > /dev/null; sleep 60; sim io "$UDID" screenshot "$OUT/first-start.png" > /dev/null 2>&1; sim terminate "$UDID" "$ID" > /dev/null 2>&1; }
     press testRead "$look" || bad=1
   done
   return $bad
@@ -409,6 +411,7 @@ spotlight() {
   rm -rf "$WORK/journey"; cp -R "$APP/scripts/ios-uitest/ask-tabbar-140" "$WORK/journey" && cp "$here/spotlight/SpotlightUITests.swift" "$WORK/journey/AskUITests/AskUITests.swift"
   xcodebuild build-for-testing -project "$WORK/journey/AskUITests.xcodeproj" -scheme AskUITests -destination "id=$UDID" -derivedDataPath "$WORK/dd" > "$OUT/uitest-build.log" 2>&1 || { echo "ui test build failed" >> "$RES"; grep error: "$OUT/uitest-build.log" | head | tee -a "$RES"; return 1; }
   hook "$(printf '{"lang":"ar","place":%s,"store":{%s}}' "$PLACE" "$first")"
+  sim launch "$UDID" "$ID" > /dev/null; sleep 60; sim terminate "$UDID" "$ID" > /dev/null 2>&1 # the slow first run, as in «mushaf»
   press testFind find || bad=1
   sim spawn "$UDID" log show --last 25m --style compact --predicate 'eventMessage CONTAINS "CSSearchable" OR eventMessage CONTAINS "TitleIndex" OR (process == "App" AND subsystem == "com.apple.corespotlight")' 2> /dev/null | tail -60 | cut -c1-300 > "$OUT/phone.log"
   return $bad

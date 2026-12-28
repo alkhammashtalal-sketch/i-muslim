@@ -26,10 +26,11 @@ final class AskUITests: XCTestCase {
         app.webViews.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS %@", words))
     }
     func thing(_ words: String) -> XCUIElement { all(words).firstMatch }
-    /** «من الآية ١٢» under the sura's name: the ayah at the top of the screen, as the bar says it. */
+    /** The ayah at the top of the screen, as the bar's bookmark says it («علامة: الآية ١٢»): the line «من الآية ١٢» itself is kept from a
+     *  screen reader, for the play button says it, and so from this test (run 52306896201: the page there, its line not found). */
     func from() -> String {
-        let e = app.webViews.staticTexts.matching(NSPredicate(format: "label BEGINSWITH %@", "من الآية ")).firstMatch
-        return e.waitForExistence(timeout: 30) ? e.label : ""
+        let e = app.webViews.descendants(matching: .any).matching(NSPredicate(format: "label BEGINSWITH %@", "علامة: الآية ")).firstMatch
+        return e.waitForExistence(timeout: 60) ? e.label.replacingOccurrences(of: "علامة: ", with: "") : ""
     }
     /** The bars go as one reads down, and come back with a small move up. */
     func bars() { app.swipeDown(velocity: .slow); sleep(2) }
@@ -41,7 +42,7 @@ final class AskUITests: XCTestCase {
         return there
     }
     func options() -> Bool {
-        let b = thing("خيارات")
+        let b = app.webViews.descendants(matching: .any).matching(NSPredicate(format: "label == %@", "خيارات")).firstMatch
         guard b.waitForExistence(timeout: 20), b.isHittable else { shot("lost-options"); say("   buttons there: " + app.webViews.buttons.allElementsBoundByIndex.prefix(24).map { $0.label }.joined(separator: " | ")); return false }
         b.tap(); sleep(3)
         return thing("طريقة القراءة").waitForExistence(timeout: 15)
@@ -56,14 +57,14 @@ final class AskUITests: XCTestCase {
         guard check(start(), "the sura opens, and the bar says the ayah at its top") else { return }
         shot("1-opened")
         let first = from()
-        check(first == "من الآية ١", "at its first ayah: «\(first)»")
+        check(first == "الآية ١", "at its first ayah: «\(first)»")
 
         for _ in 0..<4 { app.swipeUp(velocity: .fast); usleep(900_000) }
         sleep(2)
         shot("2-read-on")
         bars()
         let left = from()
-        check(left != "من الآية ١" && left != "", "read on: «\(left)»")
+        check(left != "الآية ١" && left != "", "read on: «\(left)»")
         shot("3-bars-back")
         sleep(3)
         app.terminate()
@@ -95,7 +96,7 @@ final class AskUITests: XCTestCase {
         let begin = thing("من أول السورة")
         for _ in 0..<3 where !begin.isHittable { app.swipeUp(velocity: .slow); sleep(1) }
         begin.tap(); sleep(4)
-        check(from() == "من الآية ١", "«من أول السورة»: «\(from())»")
+        check(from() == "الآية ١", "«من أول السورة»: «\(from())»")
         shot("10-beginning")
     }
 }
