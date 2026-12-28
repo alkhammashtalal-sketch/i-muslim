@@ -73,7 +73,7 @@ for (const [k, v] of Object.entries({
 
 // ---- the page's drawing stands aside: a sura that calls the reader's own hook with what Quran.tsx gives it
 type Props = { sura: number; selected?: number; scrollTo?: number; last?: number; onLoaded?: (s: unknown) => void }
-const seen = vi.hoisted(() => ({ place: null as unknown, props: null as unknown, close: null as null | (() => void), wait: 0, print: false }))
+const seen = vi.hoisted(() => ({ place: null as unknown, props: null as unknown, close: null as null | (() => void), nav: null as null | ((aya: number) => void), wait: 0, print: false }))
 vi.mock('../../web/src/quran/SuraView', async () => {
   const { useEffect, useLayoutEffect, useState } = await import('../../web/node_modules/react')
   const { usePlayer, useReadingPlace } = await import('../../web/src/quran/read/useReader')
@@ -98,7 +98,7 @@ vi.mock('../../web/src/quran/SuraView', async () => {
     },
   }
 })
-vi.mock('../../web/src/quran/AyahSheet', () => ({ AyahSheet: ({ onClose }: { onClose: () => void }) => ((seen.close = onClose), null) }))
+vi.mock('../../web/src/quran/AyahSheet', () => ({ AyahSheet: ({ onClose, onNav }: { onClose: () => void; onNav: (aya: number) => void }) => ((seen.close = onClose), (seen.nav = onNav), null) }))
 vi.mock('../../web/src/quran/QuranIndex', () => ({ QuranIndex: () => null }))
 vi.mock('../../web/src/quran/mushaf/MushafReader', () => ({ MushafReader: () => null, startPage: () => 1 }))
 vi.mock('../../web/src/quran/mushaf/pages', () => ({ useEditionReady: () => seen.print, knownReady: () => false }))
@@ -181,6 +181,116 @@ describe('where a sura opens', () => {
     expect(at.pathname).toBe('/quran/2')
     await to(`/quran/${sura}`)
     expect([top(), live()]).toEqual([want, want])
+  })
+})
+
+// A slow phone tells of the page's own scroll late: 636 to 3256 ms on the iPhone's simulator (run 52338277153), where the text grew shorter as its
+// font came in, most often before the telling. The scroll was taken for the reader's, and the place kept went on by itself at each opening.
+// The cases of the independent review of 28 December (review-reader-place-1228.md).
+describe('a phone that tells of the page’s own scroll late', () => {
+  const quiet = () => clearTimeout(col.tell)
+  const tell = () => col.dispatchEvent({ type: 'scroll' })
+  /** The font comes: every ayah shorter (12324 px of text to 11232 there), and the browser keeps the column inside what it now has. */
+  const font = () => {
+    AYAH = 137
+    col.at = Math.min(col.at, Math.max(0, col.scrollHeight - VIEW))
+  }
+  const sizes = () => { for (const f of [...sized]) f([{ contentRect: { width: win.innerWidth } }]) }
+  const drawn = () => act(async () => void (await vi.advanceTimersByTimeAsync(0)))
+  const barsAway = () => (seen.place as { live: { get: () => { hidden: boolean } } }).live.get().hidden
+
+  for (const [sura, aya] of [[18, 22], [2, 142], [18, 95], [18, 105], [2, 255], [2, 270]] as const)
+    it.each(['the font first, then the telling', 'the telling first, then the font'])(`${sura}:${aya} opened, nothing read: still there, and still the place kept (%s)`, async (order) => {
+      rememberPlace(sura, aya, false)
+      await act(async () => navigate(`/quran/${sura}`))
+      await drawn()
+      await drawn()
+      quiet()
+      clock.at += 955
+      await act(async () => {
+        if (order.startsWith('the font')) (font(), tell(), await vi.advanceTimersByTimeAsync(16), sizes())
+        else (tell(), await vi.advanceTimersByTimeAsync(300), font(), sizes())
+      })
+      quiet()
+      clock.at += 955
+      await act(async () => tell())
+      await wait(1500)
+      expect(lastPlace(sura)).toBe(aya)
+      // its first line at the top, or as near as the column's end lets it
+      expect(Math.min(top(), aya)).toBeCloseTo(Math.min(aya, (col.scrollHeight - VIEW + 75 - HEAD) / AYAH + 1), 5)
+      // and what is read after it is the reader's: a few ayat back
+      await read(aya - 6)
+      await wait(1300)
+      expect(lastPlace(sura)).toBe(aya - 6)
+    })
+
+  it('near a sura’s end, the foot of the page shorter by a little after the opening', async () => {
+    rememberPlace(18, 108, false)
+    await act(async () => navigate('/quran/18'))
+    await drawn()
+    quiet()
+    clock.at += 955
+    AYAH -= 0.1
+    col.at = col.scrollHeight - VIEW
+    await act(async () => tell())
+    await wait(1500)
+    expect(lastPlace(18)).toBe(108)
+  })
+
+  it('straight from a sura that was read to one whose place is on its last screen, nothing late: its place is not its start', async () => {
+    await to('/quran/2')
+    await read(100)
+    await wait(1300)
+    rememberPlace(18, 108, false)
+    await to('/quran/18')
+    await wait(1500)
+    expect([lastPlace(18), lastPlace(2)]).toEqual([108, 100])
+  })
+
+  it.each([0, 1200])('the ayah’s panel, on to the next ayat (told %i ms late): the bars stay, and the place kept is the last ayah gone to', async (late) => {
+    await to('/quran/18/60')
+    await wait(1300)
+    clock.at += 5000
+    for (const n of [61, 62, 63]) {
+      await act(async () => seen.nav!(n))
+      quiet()
+      clock.at += late
+      await act(async () => tell())
+      await wait(1300)
+    }
+    expect([barsAway(), lastPlace(18), loadPrefs().last?.aya]).toEqual([false, 63, 63])
+  })
+
+  it('turned far into a long sura, and told of it late: the ayah that was read', async () => {
+    await to('/quran/2')
+    await read(250)
+    await wait(1300)
+    await act(async () => {
+      win.innerWidth = 844
+      win.dispatchEvent({ type: 'resize' })
+      AYAH = 75
+      col.at = Math.min(col.at, col.scrollHeight - VIEW)
+      clock.at += 900
+      tell()
+      await vi.advanceTimersByTimeAsync(16)
+      sizes()
+    })
+    await wait(1500)
+    expect([top(), lastPlace(2)]).toEqual([250, 250])
+  })
+
+  it('a finger that goes a little and comes back, then reads on: the reader’s all the while', async () => {
+    rememberPlace(18, 60, false)
+    await to('/quran/18')
+    clock.at += 5000
+    const was = col.at
+    await act(async () => (col.dispatchEvent({ type: 'touchmove' }), void (col.scrollTop = was + 40)))
+    await wait(30)
+    await act(async () => void (col.scrollTop = was))
+    await wait(30)
+    await read(62)
+    await wait(1300)
+    expect(lastPlace(18)).toBe(62)
   })
 })
 

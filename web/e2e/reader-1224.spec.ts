@@ -790,7 +790,7 @@ test.describe('the last place', () => {
     await shot(page, 'last-place-ar')
     // from the index, «تابع من حيث وقفت» opens the same with no panel over it
     await top(page).getByTestId('reading-back').click()
-    await page.locator('.continue-card').click()
+    await page.locator('.continue-card, [data-testid="lbi-last"] a').click()
     await expect(line(page)).toHaveText(`من الآية ${ar(aya)}`)
     await expect(page.locator('dialog[open]')).toHaveCount(0)
   })
@@ -912,6 +912,75 @@ test.describe('the look', () => {
 
 // The iPhone draws with WebKit: its masks, its container rules, its measure of the letters. The same checks once more in
 // it, whatever project runs the file (as update-prompt-ink-144.spec.ts does).
+/** A slow phone's opening, as the iPhone's simulator had it on 28 December (run 52338277153): the scroll that brings the last place is told 0.6 to
+ *  3.3 s late, and the text over the ayah grows shorter by 211 px as its font comes in, most often before the telling. Here the telling waits for
+ *  0.7 s, and the sura's head gives up that much just before the reader hears it, or 0.6 s after (sooner than the place at rest is written).
+ *  `anchored`: the browser moves the column with the text by itself, as Android's does; the iPhone's web view does not. */
+const slowOpening = (page: Page, font: 'first' | 'after', anchored = false) =>
+  page.addInitScript(
+    ([font, anchored]) => {
+      const css = new CSSStyleSheet()
+      const base = anchored ? '#main { }' : '#main { overflow-anchor: none !important }'
+      css.replaceSync(`${base} .sura-head { margin-bottom: 211px !important }`)
+      document.adoptedStyleSheets = [...document.adoptedStyleSheets, css]
+      const into = Element.prototype.scrollIntoView
+      let once = false
+      Element.prototype.scrollIntoView = function (this: Element, a?: boolean | ScrollIntoViewOptions) {
+        into.call(this, a)
+        if (once) return
+        once = true
+        const t = performance.now()
+        while (performance.now() - t < 700);
+        // (on the document, on its way down: before the reader's own listener)
+        if (font === 'first') document.addEventListener('scroll', () => css.replaceSync(base), { capture: true, once: true })
+        else setTimeout(() => css.replaceSync(base), 600)
+      }
+    },
+    [font, anchored] as const,
+  )
+test.describe('the last place on a slow phone (28 December)', () => {
+  const cases = [
+    [18, 22, 'first', false], [18, 22, 'after', false], [18, 60, 'first', false], [2, 142, 'first', false], [2, 142, 'after', false],
+    // on the sura's last screen: the column is taken back to its new end (the review of 28 December: the place was written as the sura's start)
+    [18, 108, 'first', false], [18, 108, 'after', false], [2, 285, 'first', false],
+    [18, 60, 'first', true], [18, 60, 'after', true], [2, 142, 'first', true],
+  ] as const
+  for (const [sura, aya, font, anchored] of cases)
+    test(`${sura}:${aya}, its font ${font === 'first' ? 'before' : 'after'} the scroll is told${anchored ? ', the browser keeping the text in place (Android)' : ''}: opened at its ayah and still there; the same at each opening with nothing read`, async ({ page }) => {
+      await slowOpening(page, font, anchored)
+      await open(page, `/quran/${sura}`, { store: { 'imuslim.reader.v1': { last: { sura, aya } } } })
+      for (const n of [1, 2]) {
+        await page.waitForTimeout(3200) // the head's change, and the place written at rest if it is written
+        const seen = await page.evaluate((a) => {
+          const main = document.getElementById('main')!
+          // where the page brings an ayah to: the column's own padding, which is not the same in the two looks
+          const at = main.getBoundingClientRect().top + parseFloat(getComputedStyle(main).scrollPaddingTop)
+          return {
+            off: document.getElementById(`a-${a}`)!.getClientRects()[0].top - at,
+            left: main.scrollHeight - main.clientHeight - main.scrollTop,
+            moved: !document.adoptedStyleSheets.some((s) => [...s.cssRules].some((r) => r.cssText.includes('211px'))),
+          }
+        }, aya)
+        expect(seen.moved, 'the head gave up its room').toBe(true)
+        if (aya >= (sura === 2 ? 285 : 108)) {
+          // the sura's end stands at the screen's foot, and the ayah is on the screen, under the top
+          expect(Math.abs(seen.left), `opening ${n}: at the sura's end`).toBeLessThan(3)
+          expect(seen.off, `opening ${n}: on the screen`).toBeGreaterThan(-3)
+        } else {
+          expect(Math.abs(seen.off), `opening ${n}: its first line at the top of the text`).toBeLessThan(3)
+          await expect(line(page)).toHaveText(`من الآية ${ar(aya)}`)
+        }
+        expect((await stored(page, 'imuslim.reader.v1')).last, `opening ${n}: the place kept`).toMatchObject({ sura, aya })
+        if (n === 1) await go(page, `/quran/${sura}?lang=ar`)
+      }
+      // and the reader's own scroll is the reader's still
+      if (aya >= (sura === 2 ? 285 : 108)) return
+      await readOn(page, 900)
+      await page.waitForTimeout(1500)
+      expect((await stored(page, 'imuslim.reader.v1')).last.aya).toBeGreaterThan(aya)
+    })
+})
+
 test.describe('from one sura to another, and away (the independent review of 25 December)', () => {
   test('a sura opened straight from another: at its own place, never at the other’s ayah', async ({ page }) => {
     await open(page, '/quran/2/142')
