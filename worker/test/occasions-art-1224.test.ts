@@ -512,7 +512,7 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
     const home = read('web/src/v2/home/mihrab/MihrabHome.tsx')
     expect(home).toMatch(/data-testid="mihrab-set-city">[\s\S]{0,120}<\/button>\s*\{after\}/)
     // (and once another city is, by its day's Maghrib), and the line's words are fitted to their place before the foot measures them
-    expect(home).toMatch(/\n  useFit\(occRef, undefined, \[occ\?\.occasion\.key, occ\?\.days, unsaid, lang, lowState\[0\], home, footOn, onItsDay, S\.next\]\)\n[^\n]*\n  const \[cut, setCut, low\] = useFoot\(outer, footOn, onItsDay, [^\n]* \$\{line\.today\?\.maghrib\.getTime\(\) \?\? ''\}`, lowState\)/)
+    expect(home).toMatch(/\n  useFit\(occRef, undefined, \[occ\?\.occasion\.key, occ\?\.days, unsaid, lang, lowState\[0\], home, footOn, onItsDay, S\.next\]\)\n[^\n]*\n  const \[cut, setCut, low, said\] = useFoot\(outer, footOn, onItsDay, [^\n]* \$\{line\.today\?\.maghrib\.getTime\(\) \?\? ''\}`, lowState, now\)/)
     // «بعد ٨ ساعات و١٦ دقيقة» beside «الفجر»: a little smaller; an English one, to its own row at its own size; a longer one no
     // wider than the row, and never under the least
     expect(whenSize(342, 98, 14, 235)).toBe(0.978)
@@ -617,6 +617,38 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
       // (and nothing measures without it: its own call in `still` is the only other)
       expect(f.match(/\bmeasure\)|\bmeasure\(\)/g)).toEqual(f === foot ? ['measure()', 'measure)'] : ['measure)'])
     }
+  })
+  it('a minute said anew under the finger: the scroll is held from before the new words are on the page, and goes with the lines over what is seen and no more', async () => {
+    const { BeforeMinute, followed } = await import('../../web/src/v2/home/mihrab/foot')
+    // a row more over what is seen, a row less, a part of a point; and nothing where the line itself is on the screen
+    expect([followed(true, 100, 145), followed(true, 145, 100), followed(true, 100, 100.4), followed(false, 100, 145)]).toEqual([45, -45, 0, 0])
+    const stand = (scrollTop: number, lineFoot: number, knows = true, table = true) => {
+      const css: Record<string, string> = {}
+      const style = { setProperty: (k: string, v: string) => void (css[k] = v), ...(knows ? { overflowAnchor: '' } : {}) }
+      const box = (top: number, bottom = top) => ({ getBoundingClientRect: () => ({ top, bottom }) })
+      const scroller = { scrollTop, style, ...box(0) }
+      const page = { closest: () => scroller, querySelector: (q: string) => (q === '.mh-next-main' ? box(lineFoot - 60, lineFoot) : table ? box(lineFoot + 90) : null) }
+      const held = { current: null as null | { over: boolean; at: number } }
+      const it = new BeforeMinute({ of: 'now', hero: { current: { closest: () => page } }, held } as never)
+      return { css, held, before: (of: string) => it.getSnapshotBeforeUpdate({ of }) }
+    }
+    // scrolled past the line: held, its place told
+    const down = stand(800, -120)
+    down.before('a minute ago')
+    expect([down.css, down.held.current?.over, down.held.current?.at]).toEqual([{ 'overflow-anchor': 'none' }, true, -30])
+    // the line on the screen: held, and the scroll will not move
+    const near = stand(200, 300)
+    near.before('a minute ago')
+    expect([near.css, near.held.current?.over]).toEqual([{ 'overflow-anchor': 'none' }, false])
+    // the same minute; at the top; the iPhone, whose browser moves no scroll; another look's next prayer: nothing is held
+    for (const [x, of] of [[stand(800, -120), 'now'], [stand(0, 600), 'a minute ago'], [stand(800, -120, false), 'a minute ago'], [stand(800, -120, true, false), 'a minute ago']] as const) {
+      x.before(of)
+      expect([x.css, x.held.current]).toEqual([{}, null])
+    }
+    // let go at every drawing of the page, whatever its measure did
+    const foot = read('web/src/v2/home/mihrab/foot.ts')
+    expect(foot).toMatch(/if \(by\) scroller\.scrollTop \+= by\s*\} finally \{\s*scroller\.style\.removeProperty\('overflow-anchor'\)\s*\}\s*\}\)\n/)
+    expect(read('web/src/v2/home/mihrab/MihrabHome.tsx')).toContain('{footOn && !onItsDay && <BeforeMinute {...said} hero={outer} />}')
   })
   it('the occasion’s line under the prayers’ table: not on the Eid’s day, whose band names it; by its night, and in Ramadan for the occasion after, as before', async () => {
     const { saidInBand } = await import('../../web/src/v2/home/occasions')

@@ -6,7 +6,7 @@
 // room for both (staysLow). And the sky between the horizon and the belt gives way by what still lacks for
 // the next prayer's line to stand eight points over the bar, FOOT_MOST units at the most (Hero.tsx heroFoot). A day with no line
 // keeps the sky whole, and an occasion's lines take only the few points they may lack between them (occasions-art/occ-air.ts).
-import { useLayoutEffect, useRef, useState, type RefObject } from 'react'
+import { Component, useLayoutEffect, useRef, useState, type RefObject } from 'react'
 import { typing } from '../../../components/keyboard-viewport'
 import { afterFonts, canvas, fontOf, inkBox, lettersOf, readsInk } from '../../ink-centre'
 
@@ -84,22 +84,41 @@ export function scrolled(page: HTMLElement): number {
  *  under it, and the next prayer's line, told from two places of the one page, stood 272 points over its own (run 52198739343). */
 export function still(page: HTMLElement, measure: () => void) {
   const scroller = page.closest<HTMLElement>('.scroll')
-  scroller?.style.setProperty('overflow-anchor', 'none')
+  // (held already since before the minute: BeforeMinute, which lets it go)
+  const own = scroller && scroller.style.getPropertyValue('overflow-anchor') !== 'none'
+  if (own) scroller.style.setProperty('overflow-anchor', 'none')
   try {
     measure()
   } finally {
-    // laid to its end while the scroll is still held; then once more with the browser free again, before anything is drawn. A wait that
-    // comes to two rows («in 2 hours 59 minutes») is first laid before this, and the scroll goes on by that row; the measure brings it
-    // back to one, and the browser takes its own step back only as lines are laid again: here, not frames later (the field under the
-    // finger went from 268 to 223: run 52207209299). The box has no height and is in the flow: one lifted out of it lays nothing.
+    // laid to its end while the scroll is still held
     void page.offsetHeight
-    scroller?.style.removeProperty('overflow-anchor')
-    if (scroller) {
-      const box = page.appendChild(document.createElement('i'))
-      box.style.cssText = 'display:block;height:0'
-      void page.offsetHeight
-      box.remove()
-    }
+    if (own) scroller.style.removeProperty('overflow-anchor')
+  }
+}
+
+/** The page before its next prayer's line is said anew: its scroller, held; whether that line is over what is seen; and the place of the
+ *  prayers' table under it on the screen. */
+export type Held = { scroller: HTMLElement; over: boolean; table: HTMLElement; at: number }
+/** How far the scroll goes with the lines over what is seen, so that it stays under the finger. Pure. */
+export const followed = (over: boolean, was: number, is: number): number => (over ? Math.round(is - was) : 0)
+/** The scroll held from before the line's new words are on the page. They are first laid at the size the old ones had, and the hero's own
+ *  measure lays them so before useFoot's: «in 2 hours 59 minutes» for «in 3 hours» came to two rows there, Chrome sent the scroll on by a
+ *  row, and the line was then brought back to one with the scroll held: what was under the finger went 45 to 68 points up, one hour's turn
+ *  in eighteen (run 52210347607). Where the scroll is not moved by the browser (the iPhone), or is at the top, there is nothing to hold. */
+export class BeforeMinute extends Component<{ of: string; hero: RefObject<HTMLElement | null>; held: RefObject<Held | null> }> {
+  getSnapshotBeforeUpdate(was: { of: string }) {
+    const page = was.of === this.props.of ? null : this.props.hero.current?.closest<HTMLElement>('.mh-page')
+    const scroller = page?.closest<HTMLElement>('.scroll')
+    const [line, table] = [page?.querySelector('.mh-next-main'), page?.querySelector<HTMLElement>('.mh-table')]
+    if (!scroller || !line || !table || scroller.scrollTop <= 0 || !('overflowAnchor' in scroller.style)) return null
+    this.props.held.current = { scroller, over: line.getBoundingClientRect().bottom <= scroller.getBoundingClientRect().top, table, at: table.getBoundingClientRect().top }
+    scroller.style.setProperty('overflow-anchor', 'none')
+    return null
+  }
+  // (React asks for it beside the other; the page lets go in useFoot, once its lines are measured)
+  componentDidUpdate() {}
+  render() {
+    return null
   }
 }
 /** The units the foot gives for `lack` points at the page's scale. Pure. */
@@ -238,14 +257,26 @@ function setLine(page: HTMLElement, size = 1): { foot: number; gives: number; lo
 
 /** The foot on a day of no occasion, and whether the line of the next one stands under the prayers' table. An occasion's own foot is
  *  told by occ-air.ts (`set`). `[low, setLow]`: that place, the page's own state, since the line's words are fitted to it before this
- *  measures them (a long line stands on two rows; measured on one it went to and fro at the usual text size too). `on`: the mihrab's hero, on the page itself and not in a preview. */
-export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasion: boolean, s: number, key: string, [low, setLow]: [boolean, (low: boolean) => void]): [number, (n: number) => void, boolean] {
+ *  measures them (a long line stands on two rows; measured on one it went to and fro at the usual text size too). `on`: the mihrab's hero, on the page itself and not in a preview. `minute`: the page's `now`; and
+ *  the last of what is given back, what BeforeMinute is told. */
+export function useFoot(
+  hero: RefObject<HTMLElement | null>,
+  on: boolean,
+  occasion: boolean,
+  s: number,
+  key: string,
+  [low, setLow]: [boolean, (low: boolean) => void],
+  minute: Date,
+): [number, (n: number) => void, boolean, { of: string; held: RefObject<Held | null> }] {
   const [cut, set] = useState(0)
   // the page (its words, scale and window) that place was last decided for with the fonts in: on any other it is decided anew, with no
   // points to spare asked of it. The home's first measure is at its full size, before its scale is known, and a Malay line went under
   // the table by it and stayed there (premium, 390 by 844, on the way back from an answer: runs 52016213930, 52019756379)
   const held = useRef('')
   const turns = useRef<Turns>({ ...NO_TURNS })
+  const before = useRef<Held | null>(null)
+  const anew = useRef<(() => void) | null>(null)
+  const measured = useRef(false)
   useLayoutEffect(() => {
     if (!on) {
       // the page left, for an answer or another look: it is laid anew when it is back, and its turns are counted from none
@@ -297,6 +328,8 @@ export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasi
     const run = () => still(page, measure)
     const [again, end] = notWhileTyping(page, run)
     run()
+    anew.current = again
+    measured.current = true
     // (with the fonts in, afterFonts would measure again at once, and count each turn twice)
     if (document.fonts?.status === 'loading') afterFonts(again)
     window.addEventListener('resize', again)
@@ -306,11 +339,29 @@ export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasi
     for (const el of page.querySelectorAll('.mh-next-name, .mh-next-in, .mh-next .mh-band-title')) ro?.observe(el)
     return () => {
       alive = false
+      anew.current = null
       clearLine(page)
       ro?.disconnect()
       window.removeEventListener('resize', again)
       end()
     }
   }, [hero, on, occasion, s, key, low])
-  return [on ? cut : 0, set, on && !occasion && low]
+  // the line's new words measured before anything is drawn, and the scroll let go: with the lines over what is seen, and by them alone
+  // (at every drawing of the page: nothing stays held, and a measure of the effect above is not made twice)
+  const of = `${minute.getTime()} ${low} ${key}`
+  useLayoutEffect(() => {
+    const [was, done] = [before.current, measured.current]
+    before.current = null
+    measured.current = false
+    if (!was) return
+    const { scroller, over, table, at } = was
+    try {
+      if (!done) anew.current?.()
+      const by = followed(over && table.isConnected, at, table.getBoundingClientRect().top)
+      if (by) scroller.scrollTop += by
+    } finally {
+      scroller.style.removeProperty('overflow-anchor')
+    }
+  })
+  return [on ? cut : 0, set, on && !occasion && low, { of, held: before }]
 }
