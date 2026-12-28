@@ -15,6 +15,7 @@
 #           the unit suite refuses pictures drawn from other code), for a person to look at and commit
 #   journey what the first opening of 1.4.0 tells, with real presses and the phone's own requests (journey/JourneyUITests.swift)
 #   spotlight the app's titles in the phone's own search, the app shut: three words typed, the result pressed, its page seen
+#   mushaf  the Mushaf's reading screen with real presses, in both styles
 #   ramadan the Ramadan page with real presses, its whole way, the Hijri date's adjustment, and the countdown on the Lock Screen
 #   iconwhy «أيقونة المناسبات» on the iPhone without a UI test: the app itself presses its own buttons and tells every call of the icon's
 #           plugin with the phone's answer (icon/icon-why.ts), over an ordinary day, Ramadan, the Eid announced and the days after
@@ -358,6 +359,21 @@ ramadan() {
   echo "== the machine's clock set right: $(date)" >> "$RES"
   return $bad
 }
+# The Mushaf's reading screen with real presses (mushaf/MushafUITests.swift), in both styles: read on, shut, opened at the same ayah; «…» and its rows.
+mushaf() {
+  phone "${DEVICE:-iPhone-17-Pro-Max}" "${RUNTIME:-iOS-26-2}" || return 1
+  local bad=0 here look; here=$(cd "$(dirname "$0")" && pwd)
+  rm -rf "$WORK/journey"; cp -R "$APP/scripts/ios-uitest/ask-tabbar-140" "$WORK/journey" && cp "$here/mushaf/MushafUITests.swift" "$WORK/journey/AskUITests/AskUITests.swift"
+  xcodebuild build-for-testing -project "$WORK/journey/AskUITests.xcodeproj" -scheme AskUITests -destination "id=$UDID" -derivedDataPath "$WORK/dd" > "$OUT/uitest-build.log" 2>&1 || { echo "ui test build failed" >> "$RES"; grep error: "$OUT/uitest-build.log" | head | tee -a "$RES"; return 1; }
+  for look in ink ornate; do
+    # each look on an app installed anew: the last place of the first is not the second's
+    sim uninstall "$UDID" "$ID"; sim install "$UDID" "$BIN" || return 1
+    hook "$(printf '{"lang":"ar","place":%s,"path":"/quran/18","store":{"muslim.firstRun.v1":"{\"v\":140,\"kind\":\"upgrade\",\"at\":\"2026-12-01T09:00:00.000Z\"}","muslim.style.v1":"{\"style\":\"%s\",\"appearance\":\"auto\"}"}}' "$PLACE" "$look")"
+    echo "== $look" >> "$RES"
+    press testRead "$look" || bad=1
+  done
+  return $bad
+}
 # The app's titles in the phone's own search, the app shut (spotlight/SpotlightUITests.swift; review-spotlight-1224.md (أ)): no page in the hook, for it would
 # open the page by itself. A build from the public repository has no suras' names of its own: they come from the server.
 spotlight() {
@@ -528,7 +544,7 @@ watch() {
   return $bad
 }
 
-case "${1:-}" in build | kb | shots | journey | icon | homes | ramadan | spotlight | iconwhy | looks | swift | widgets | watch) ;; *) echo "cloud.sh build | kb | shots | journey | icon | homes | ramadan | spotlight | iconwhy | looks | swift | widgets | watch" >&2; exit 2 ;; esac
+case "${1:-}" in build | kb | shots | journey | icon | homes | ramadan | spotlight | mushaf | iconwhy | looks | swift | widgets | watch) ;; *) echo "cloud.sh build | kb | shots | journey | icon | homes | ramadan | spotlight | mushaf | iconwhy | looks | swift | widgets | watch" >&2; exit 2 ;; esac
 "$1"; r=$?
 [ -n "$UDID" ] && sim shutdown "$UDID" > /dev/null 2>&1
 [ "$1" = build ] || date >> "$RES"
