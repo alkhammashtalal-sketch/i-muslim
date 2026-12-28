@@ -278,7 +278,8 @@ dialog.sp-dialog.sp-ornate::backdrop {
 }
 .sp-ornate .sp-tx {
   flex: 1;
-  min-width: 0;
+  min-width: min-content; /* the title's longest word whole («explanations» lost its last letter to a line of its own on the SE): the value gives */
+  overflow-wrap: break-word;
   display: flex;
   flex-direction: column;
 }
@@ -297,7 +298,7 @@ dialog.sp-dialog.sp-ornate::backdrop {
   color: var(--sp-muted);
 }
 .sp-ornate .sp-v {
-  flex: none;
+  flex: 0 1 auto;
   max-width: 46%;
   gap: 6px;
   font-size: 0.84375rem;
@@ -684,6 +685,7 @@ dialog.sp-dialog.sp-ornate::backdrop {
 .sp-ornate .sp-dev .row .row-label {
   flex: 1 1 0;
   min-width: min-content;
+  overflow-wrap: break-word; /* the page's own «anywhere» makes that longest word one letter */
   font-size: 0.9375rem;
   font-weight: 600;
   line-height: 1.45;
@@ -753,6 +755,11 @@ dialog.sp-dialog.sp-ornate::backdrop {
 .sp-ornate .sp-dev .btn {
   min-height: 44px;
 }
+/* a title inside a card («الاهتزاز»): clear of the rule or the card's edge above it, at the rows' own edge */
+.sp-ornate .sp-box > .sp-sub .v2-set-section > h3 {
+  margin: 0;
+  padding-top: 12px;
+}
 /* a world language's settings and the adhkar's vibration, under the language */
 .sp-ornate .sp-box > [data-sp-scan] .v2-set-row {
   min-height: 56px;
@@ -762,19 +769,20 @@ dialog.sp-dialog.sp-ornate::backdrop {
   margin: -4px 0 0;
   padding: 0 0 10px;
 }
-/* «مظهر المناسبات» beside them (occasions-art/LookRow.tsx: the settings' own row and small line), as they are */
-.sp-ornate .sp-box > [data-sp-scan] > .section {
+/* «مظهر المناسبات» beside them (occasions-art/LookRow.tsx: the settings' own row and small line), as they are; not B19's
+ * two rows (.sp-ask, the same markup), whose own columns are below: named here, they lost the room by their icons */
+.sp-ornate .sp-box > [data-sp-scan]:not(.sp-ask) > .section {
   gap: 0;
   margin: 0;
 }
 .sp-ornate .sp-box > [data-sp-scan] > .v2-set-section + .section {
   border-top: 1px solid var(--sp-rule);
 }
-.sp-ornate .sp-box > [data-sp-scan] > .section > .row {
+.sp-ornate .sp-box > [data-sp-scan]:not(.sp-ask) > .section > .row {
   min-height: 56px;
   padding: 9px 0;
 }
-.sp-ornate .sp-box > [data-sp-scan] > .section > p.small {
+.sp-ornate .sp-box > [data-sp-scan]:not(.sp-ask) > .section > p.small {
   margin: -4px 0 0;
   padding: 0 0 10px;
   font-size: 0.8125rem;

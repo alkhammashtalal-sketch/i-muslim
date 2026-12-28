@@ -18,6 +18,7 @@ import path from 'node:path'
 import { expect, test, type Page } from '@playwright/test'
 import { inkCentred, type Ink } from './helpers/ink'
 import { openSettings } from './helpers/look'
+import { INTERFACE_LANGS } from '../../shared/langs'
 import { pastWelcome } from './past-welcome'
 import { ORNATE } from '../playwright.config'
 
@@ -221,6 +222,88 @@ for (const lang of ['ar', 'en', 'ur'] as const)
           await page.screenshot({ path: path.join(SHOTS, `sizes-${lang}-${w}-${native ? 'app' : 'web'}-playwright.png`) })
         }
       })
+
+// 1b. Every language, as the app, at the SE's width and at 320, in both styles: no word parted in two, no words at an icon's
+// edge, a card's own title clear of its edge (28 December: «احفظ أسئلتي الأخيرة» stood against its icon, «explanations» left
+// its last letter on a line of its own, «الاهتزاز» 4 px under its card's edge; every check before measured other things)
+async function rowsOf(page: Page) {
+  return page.evaluate(() => {
+    const out: string[] = []
+    const root = document.querySelector<HTMLElement>('.sp-main')!
+    const rtl = getComputedStyle(root).direction === 'rtl'
+    const range = document.createRange()
+    const seen = (e: Element) => !e.closest('[aria-hidden="true"], [inert], .sr-only, [hidden]') && (e as HTMLElement).offsetWidth > 1 && getComputedStyle(e).visibility !== 'hidden'
+    // the languages written without spaces break between any two letters
+    if (!/^(ja|zh|th)/.test(document.documentElement.lang)) {
+      const walk = document.createTreeWalker(root, NodeFilter.SHOW_TEXT)
+      for (let t = walk.nextNode() as Text | null; t; t = walk.nextNode() as Text | null) {
+        if (!t.data.trim() || !seen(t.parentElement!)) continue
+        for (const m of t.data.matchAll(/[\p{L}\p{M}\p{N}'’]{2,}/gu)) {
+          let top: number | null = null
+          for (let i = m.index; i < m.index + m[0].length; i++) {
+            range.setStart(t, i)
+            range.setEnd(t, i + 1)
+            const boxes = range.getClientRects()
+            const b = boxes[boxes.length - 1]
+            if (!b || !b.width) continue
+            if (top !== null && b.top > top + 6) {
+              out.push(`parted «${t.data.slice(m.index, i)}|${t.data.slice(i, m.index + m[0].length)}» in ${t.parentElement!.className || t.parentElement!.tagName}`)
+              break
+            }
+            top = b.top
+          }
+        }
+      }
+    }
+    const start = (r: DOMRect) => (rtl ? innerWidth - r.right : r.left)
+    for (const e of root.querySelectorAll<HTMLElement>('.sp-dev .row-label, .sp-dev .v2-set-label, .sp-ask p.small, .sp-dev .v2-set-hint')) {
+      const line = e.closest('.row, .v2-set-row') ?? e
+      const card = e.closest<HTMLElement>('.sp-ask > .section, .v2-set-group')
+      if (!seen(e) || !card) continue
+      const icon = getComputedStyle(line.matches('.sp-ask p.small') ? line.previousElementSibling! : line, '::before')
+      if (icon.content === 'none' || icon.width !== '34px') continue
+      range.selectNodeContents(e)
+      const room = start(range.getBoundingClientRect()) - start(card.getBoundingClientRect()) - 34
+      if (room < 8) out.push(`${room.toFixed(1)} px between the icon and «${e.textContent!.trim().slice(0, 30)}»`)
+    }
+    for (const h of root.querySelectorAll<HTMLElement>('.sp-box h3')) {
+      if (!seen(h)) continue
+      range.selectNodeContents(h)
+      const words = range.getBoundingClientRect()
+      const card = h.closest('.sp-box')!
+      const above = [...card.querySelectorAll('*')].map((e) => e.getBoundingClientRect()).filter((r) => r.height && r.bottom <= words.top + 2)
+      const edge = Math.max(card.getBoundingClientRect().top, ...above.map((r) => r.bottom))
+      if (words.top - edge < 8) out.push(`${(words.top - edge).toFixed(1)} px over «${h.textContent!.trim()}»`)
+    }
+    const sp = document.querySelector<HTMLElement>('.sp')!
+    const wide = Math.max(sp.scrollWidth - sp.clientWidth, root.scrollWidth - root.clientWidth, document.documentElement.scrollWidth - innerWidth)
+    if (wide > 0) out.push(`${wide} px wider than the screen`)
+    return [...new Set(out)]
+  })
+}
+for (const lang of INTERFACE_LANGS)
+  test(`the rows whole: ${lang}, 375 and 320, both styles: no word parted, none at its icon, a card's title clear of its edge`, async ({ page }) => {
+    const all: string[] = []
+    for (const style of ['ornate', 'ink'] as const) {
+      await page.addInitScript((s) => localStorage.setItem('muslim.style.v1', JSON.stringify({ style: s, appearance: 'day' })), style)
+      await open(page, { w: 375, h: 667, safe: 20 }, lang, 'day', { native: true })
+      for (const w of [375, 320]) {
+        await page.setViewportSize({ width: w, height: 667 })
+        await settle(page)
+        all.push(...(await rowsOf(page)).map((x) => `${style} ${w}: ${x}`))
+        if (SHOTS && w === 375 && ['ar', 'en', 'ur', 'de'].includes(lang)) {
+          fs.mkdirSync(SHOTS, { recursive: true })
+          for (const [name, at] of [['ask', '[data-testid="ak-settings-rows"]'], ['sub', '[data-testid="set-haptics"]']] as const) {
+            const e = page.locator(at).first()
+            if (!(await e.count())) continue
+            await e.evaluate((x) => x.scrollIntoView({ block: 'center' }))
+            await page.screenshot({ path: path.join(SHOTS, `rows-${lang}-${style}-${name}-playwright.png`) })
+          }
+        }
+      }
+    }
+    expect(all, all.join('\n')).toEqual([])
+  })
 
 // 2. The phone's largest text (200 %), «حسب إعداد الجوال», Arabic and English, 390, as the app
 for (const lang of ['ar', 'en'] as const)
