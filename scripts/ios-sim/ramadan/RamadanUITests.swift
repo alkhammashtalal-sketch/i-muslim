@@ -28,6 +28,10 @@ final class AskUITests: XCTestCase {
     func thing(_ words: String) -> XCUIElement {
         app.webViews.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS %@", words)).firstMatch
     }
+    /** The same without the vowels: to CONTAINS alone, «الظمأُ» does not hold «الظمأ» (run 52293391900). */
+    func said(_ words: String) -> XCUIElement {
+        app.webViews.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS[cd] %@", words)).firstMatch
+    }
     func button(_ words: String) -> XCUIElement {
         app.webViews.buttons.matching(NSPredicate(format: "label CONTAINS %@", words)).firstMatch
     }
@@ -42,12 +46,18 @@ final class AskUITests: XCTestCase {
             usleep(900_000)
         }
         let ok = e.exists && e.isHittable
-        if !ok { shot("lost-\(tag)"); say("   buttons there: \(names())") }
+        if !ok { shot("lost-\(tag)"); say("   buttons there: \(names())"); say("   pop-up buttons there: " + app.webViews.popUpButtons.allElementsBoundByIndex.prefix(24).map { $0.label }.joined(separator: " | ")) }
         check(ok, "\(what): on the page, under the finger")
         return ok
     }
-    func open() {
+    /** `at`: words of the page the app was told to open on, where no welcome stands before it. */
+    func open(_ at: String? = nil) {
         app.launch()
+        if let at = at {
+            XCTAssertTrue(thing(at).waitForExistence(timeout: 120), "the page opened on: «\(at)»")
+            sleep(6)
+            return
+        }
         let enter = app.buttons.matching(NSPredicate(format: "label IN %@", ["ابدأ"])).firstMatch
         XCTAssertTrue(enter.waitForExistence(timeout: 120), "«ابدأ» on the welcome")
         sleep(3)
@@ -87,10 +97,10 @@ final class AskUITests: XCTestCase {
         let iftar = button("عند الإفطار")
         if reach(iftar, "«عند الإفطار»") {
             // (within two hours of Maghrib it is open by itself: folded and opened again either way)
-            if thing("ذهب الظمأ").exists { iftar.tap(); sleep(2); check(!thing("ذهب الظمأ").exists, "a press folds it") }
+            if said("ذهب الظمأ").exists { iftar.tap(); sleep(2); check(!said("ذهب الظمأ").exists, "a press folds it") }
             iftar.tap(); sleep(3)
             shot("way-3-iftar")
-            check(thing("ذهب الظمأ").exists, "a press opens the words to say")
+            check(said("ذهب الظمأ").exists, "a press opens the words to say")
             iftar.tap(); sleep(2)
         }
 
@@ -139,7 +149,7 @@ final class AskUITests: XCTestCase {
         let set = app.webViews.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS %@", "الإعدادات")).firstMatch
         check(set.waitForExistence(timeout: 60), "the settings' button on the home")
         set.tap(); sleep(4)
-        let row = button("ضبط التاريخ الهجري")
+        let row = thing("ضبط التاريخ الهجري")
         guard reach(row, "«ضبط التاريخ الهجري»") else { return }
         row.tap(); sleep(3)
         shot("hijri-1-sheet")
@@ -157,7 +167,7 @@ final class AskUITests: XCTestCase {
 
     /** The countdown from the page to the Lock Screen: the phone's own clock stands in Ramadan here, for the Lock Screen counts by it. */
     func testLock() {
-        open()
+        open("يبقى على الإفطار")
         let start = button("اعرض العدّاد على شاشة القفل")
         guard reach(start, "«اعرض العدّاد على شاشة القفل»", 4) else { return }
         shot("lock-1-page")
