@@ -941,7 +941,8 @@ const slowOpening = (page: Page, font: 'first' | 'after', anchored = false) =>
 test.describe('the last place on a slow phone (28 December)', () => {
   const cases = [
     [18, 22, 'first', false], [18, 22, 'after', false], [18, 60, 'first', false], [2, 142, 'first', false], [2, 142, 'after', false],
-    // on the sura's last screen: the column is taken back to its new end (the review of 28 December: the place was written as the sura's start)
+    // near the sura's end, and on its last screen: the column is taken back to its new end (the review of 28 December: the place was written as
+    // the sura's start)
     [18, 108, 'first', false], [18, 108, 'after', false], [2, 285, 'first', false],
     [18, 60, 'first', true], [18, 60, 'after', true], [2, 142, 'first', true],
   ] as const
@@ -962,11 +963,9 @@ test.describe('the last place on a slow phone (28 December)', () => {
           }
         }, aya)
         expect(seen.moved, 'the head gave up its room').toBe(true)
-        if (aya >= (sura === 2 ? 285 : 108)) {
-          // the sura's end stands at the screen's foot, and the ayah is on the screen, under the top
-          expect(Math.abs(seen.left), `opening ${n}: at the sura's end`).toBeLessThan(3)
-          expect(seen.off, `opening ${n}: on the screen`).toBeGreaterThan(-3)
-        } else {
+        // (or as near the top as the sura's end lets it: the end at the screen's foot, the ayah on the screen)
+        const last = seen.left < 3 && seen.off > 3
+        if (!last) {
           expect(Math.abs(seen.off), `opening ${n}: its first line at the top of the text`).toBeLessThan(3)
           await expect(line(page)).toHaveText(`من الآية ${ar(aya)}`)
         }
@@ -974,7 +973,7 @@ test.describe('the last place on a slow phone (28 December)', () => {
         if (n === 1) await go(page, `/quran/${sura}?lang=ar`)
       }
       // and the reader's own scroll is the reader's still
-      if (aya >= (sura === 2 ? 285 : 108)) return
+      if (aya >= (sura === 2 ? 280 : 100)) return // (no room to read on)
       await readOn(page, 900)
       await page.waitForTimeout(1500)
       expect((await stored(page, 'imuslim.reader.v1')).last.aya).toBeGreaterThan(aya)

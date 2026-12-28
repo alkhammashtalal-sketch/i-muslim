@@ -131,9 +131,9 @@ export function useReadingPlace({ sura, ayat, shown, drawn, tracked, link, last,
       // opening on the simulator, 28 December), and it was taken for the reader's. The ayah was let go, the text moved
       // as its font came in, and the place kept went some ayat on at each opening with nothing read.
       // The same where the text grew shorter since and the browser took the column back to its new end (near a sura's end: its place was written
-      // as the sura's start); and while the ayat are not on the page yet, when nobody reads.
+      // as the sura's start); and while the ayat are not on the page yet, or are and it has still to go to its place: nobody reads then.
       const end = c.current.put > y && y >= el.scrollHeight - el.clientHeight - 1
-      if (own.step() || Math.abs(y - c.current.put) < 1 || end || !now.current.shown) bars.step({ kind: 'jump', y })
+      if (own.step() || Math.abs(y - c.current.put) < 1 || end || !now.current.shown || c.current.next) bars.step({ kind: 'jump', y })
       else {
         c.current.put = NaN
         c.current.held = null
@@ -234,7 +234,8 @@ export function useReadingPlace({ sura, ayat, shown, drawn, tracked, link, last,
     return () => window.removeEventListener('resize', onTurn)
   }, [live, own])
   // The text grows as its font comes in, and as the size is changed in a sheet over it, and takes another width as an
-  // Android phone is turned or unfolded: the same ayah stays at the top.
+  // Android phone is turned or unfolded: the same ayah stays at the top. The first word of its size comes a frame after the page has gone to its
+  // place; where the font came in that frame it is the only one, so the ayah held is gone to then too.
   useEffect(() => {
     const text = column()?.firstElementChild
     if (!shown || !text || typeof ResizeObserver !== 'function') return
@@ -243,8 +244,9 @@ export function useReadingPlace({ sura, ayat, shown, drawn, tracked, link, last,
       const was = width
       width = e.contentRect.width
       const el = column()
-      if (!was || !el) return
+      if (!el) return
       if (c.current.held) goTo(c.current.held)
+      else if (!was) return
       else if (el.scrollTop > 0 && (Math.abs(width - was) > 1 || document.querySelector('dialog[open]'))) goTo({ aya: live.get().aya, how: 'top' })
       else track()
     })
