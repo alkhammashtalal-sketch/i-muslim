@@ -53,6 +53,29 @@ final class AskUITests: XCTestCase {
         sleep(2)
     }
 
+    /** The last place alone, three times over, each from where the one before left it (cloud.sh, «why» in LIST): told, not judged. */
+    func testPlace() {
+        for n in 1...3 {
+            guard start() else { say("   \(n): not opened"); return }
+            let opened = from()
+            for _ in 0..<(n == 1 ? 4 : 1) { app.swipeUp(velocity: .fast); usleep(900_000) }
+            sleep(2)
+            bars()
+            let left = from()
+            sleep(4)
+            app.terminate()
+            guard start() else { say("   \(n): not opened again"); return }
+            say("   \(n): opened at «\(opened)», left at «\(left)», opened again at «\(from())»")
+            shot("place-\(n)")
+            sleep(3)
+            app.terminate()
+            guard start() else { return }
+            say("   \(n): and with nothing read, opened at «\(from())»")
+            sleep(3)
+            app.terminate()
+        }
+    }
+
     func testRead() {
         guard check(start(), "the sura opens, and the bar says the ayah at its top") else { return }
         shot("1-opened")

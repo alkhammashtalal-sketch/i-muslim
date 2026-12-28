@@ -73,6 +73,11 @@ build() {
     perl -0pi -e 's/\n  if \(t\.probe\) \{/\n  { const w = (t as { why?: object }).why; if (w) void import("\.\/icon-why").then((m) => m.iconWhy(w)) }\n  if (t.probe) {/' "$APP/web/src/sky-test.ts"
     grep -q 'm.iconWhy(w)' "$APP/web/src/sky-test.ts" || { echo "the diagnosis is not in the test hook" >> "$RES"; return 1; }
   fi
+  if [ "${CHECK:-}" = mushaf ] && printf ' %s ' "${LIST:-}" | grep -q ' why '; then
+    cp "$(cd "$(dirname "$0")" && pwd)/mushaf/read-why.ts" "$APP/web/src/read-why.ts"
+    perl -0pi -e 's/\n  if \(t\.probe\) \{/\n  if ((t as { reading?: boolean }).reading) void import("\.\/read-why").then((m) => m.readWhy())\n  if (t.probe) {/' "$APP/web/src/sky-test.ts"
+    grep -q 'm.readWhy()' "$APP/web/src/sky-test.ts" || { echo "the reading's notes are not in the test hook" >> "$RES"; return 1; }
+  fi
   if [ "${CHECK:-}" = spotlight ]; then
     cp "$(cd "$(dirname "$0")" && pwd)/spotlight/title-why.ts" "$APP/web/src/title-why.ts"
     perl -0pi -e 's/\n  if \(t\.probe\) \{/\n  if ((t as { titles?: boolean }).titles) void import("\.\/title-why").then((m) => m.titleWhy())\n  if (t.probe) {/' "$APP/web/src/sky-test.ts"
@@ -413,7 +418,10 @@ mushaf() {
   rm -rf "$WORK/journey"; cp -R "$APP/scripts/ios-uitest/ask-tabbar-140" "$WORK/journey" && cp "$here/mushaf/MushafUITests.swift" "$WORK/journey/AskUITests/AskUITests.swift"
   xcodebuild build-for-testing -project "$WORK/journey/AskUITests.xcodeproj" -scheme AskUITests -destination "id=$UDID" -derivedDataPath "$WORK/dd" > "$OUT/uitest-build.log" 2>&1 || { echo "ui test build failed" >> "$RES"; grep error: "$OUT/uitest-build.log" | head | tee -a "$RES"; return 1; }
   # LIST=ink or ornate: one look alone (run 52314783915, the two together: GitHub lost the machine after an hour and nothing was kept)
+  # «why» in LIST: the last place alone, with its notes (read-why.ts)
+  local why=; printf ' %s ' "${LIST:-}" | grep -q ' why ' && why=1
   for look in ${LIST:-ink ornate}; do
+    [ "$look" = why ] && continue
     # each look on an app installed anew: the last place of the first is not the second's
     sim uninstall "$UDID" "$ID"; sim install "$UDID" "$BIN" || return 1
     style="\"muslim.style.v1\":\"{\\\"style\\\":\\\"$look\\\",\\\"appearance\\\":\\\"auto\\\"}\""
@@ -421,6 +429,16 @@ mushaf() {
     echo "== $look" >> "$RES"
     # the web view's own first run is the slow one, a minute with nothing drawn (run 52306896201): shown once before the presses, as in «shots»
     [ -f "$OUT/first-start.png" ] || { sim launch "$UDID" "$ID" > /dev/null; sleep 60; sim io "$UDID" screenshot "$OUT/first-start.png" > /dev/null 2>&1; sim terminate "$UDID" "$ID" > /dev/null 2>&1; }
+    if [ -n "$why" ]; then
+      hook "$(printf '{"lang":"ar","place":%s,"path":"/quran/18","reading":true,"store":{%s,%s}}' "$PLACE" "$first" "$style")"
+      press testPlace "$look" || bad=1
+      # a start by XCUITest has no console: this one prints what the starts before it noted
+      (within 90 xcrun simctl launch --console-pty "$UDID" "$ID" > "$OUT/$look-notes.log" 2>&1) &
+      local n=0; until grep -aq 'READWHY end' "$OUT/$look-notes.log" 2> /dev/null || [ $n -ge 85 ]; do sleep 1; n=$((n + 1)); done
+      sim terminate "$UDID" "$ID" > /dev/null 2>&1; wait $!
+      echo "$(grep -ac READWHY "$OUT/$look-notes.log") notes" >> "$RES"
+      continue
+    fi
     press testRead "$look" || bad=1
   done
   return $bad
