@@ -323,8 +323,17 @@ dialog.sp-dialog.sp-ornate::backdrop {
 .sp-ornate .sp-row[data-sp-under] {
   position: relative;
   flex-wrap: wrap;
-  padding-inline-start: 45px;
-  padding-inline-end: 30px;
+  padding-inline-start: 45px; /* the icon's 34 and the arrow's 16, and 11 beside each: the room it has unmarked, so nothing is lost by the mark */
+  padding-inline-end: 27px;
+}
+/* an outside link's sign is 15 wide; and on the narrowest screens its marked name one size down («Политика конфиденциальности» left its last letter on a line of its own at 320) */
+.sp-ornate a.sp-row[data-sp-under] {
+  padding-inline-end: 26px;
+}
+@media (max-width: 345px) {
+  .sp-ornate a.sp-row[data-sp-under] .sp-t {
+    font-size: 0.875rem;
+  }
 }
 .sp-ornate .sp-row[data-sp-under] > * {
   margin-inline-start: 0;

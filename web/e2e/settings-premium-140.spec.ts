@@ -309,8 +309,14 @@ async function rowsOf(page: Page) {
       }
       // marked only where something does not fit: never an outside link whose title has its room
       if (!row.matches('a[data-sp-under]')) continue
-      range.selectNodeContents(row.querySelector('.sp-t')!)
-      if (range.getBoundingClientRect().width + 34 + 11 + 11 + 15 <= row.clientWidth) out.push(`marked, and it fits: «${row.textContent!.trim().slice(0, 30)}»`)
+      // (measured with the mark off, and put back before anything is painted: under it a long word is broken, so its own width says nothing)
+      row.removeAttribute('data-sp-under')
+      const words = row.querySelector('.sp-tx')!.getBoundingClientRect()
+      const end = row.querySelector('.sp-e')!.getBoundingClientRect()
+      const out1 = Math.max(box.left - words.left, words.right - box.right, box.left - end.left, end.right - box.right)
+      const over = Math.min(words.right, end.right) - Math.max(words.left, end.left)
+      row.setAttribute('data-sp-under', '')
+      if (out1 <= 0.5 && over <= 0.5) out.push(`marked, and it fits: «${row.textContent!.trim().slice(0, 30)}»`)
     }
     const sp = document.querySelector<HTMLElement>('.sp')!
     const wide = Math.max(sp.scrollWidth - sp.clientWidth, root.scrollWidth - root.clientWidth, document.documentElement.scrollWidth - innerWidth)
