@@ -28,6 +28,11 @@ final class AskUITests: XCTestCase {
         app.webViews.descendants(matching: .any).matching(NSPredicate(format: "label CONTAINS %@", words)).firstMatch
     }
 
+    /** «٩ من ١٢», as the reading mode says it. */
+    func place() -> String? {
+        app.webViews.staticTexts.matching(NSPredicate(format: "label MATCHES %@", "[٠-٩]+ من [٠-٩]+")).allElementsBoundByIndex.first?.label
+    }
+
     struct Seen { let label: String; let frame: CGRect }
     /** All that the phone's search shows with a name, but the keyboard's keys; the marks of direction taken out of the names. */
     func seen() -> [Seen] {
@@ -51,10 +56,13 @@ final class AskUITests: XCTestCase {
         return all.filter { x in x.frame.minY >= head.frame.maxY - 4 && x.frame.height < 140 && words.allSatisfy { x.label.contains($0) } }.min { $0.frame.minY < $1.frame.minY }
     }
 
-    /** What is typed, the result's name whole, and the words the right page has; `not`: words it may not have. */
-    func find(_ tag: String, _ typed: String, _ title: String, _ page: [String], not: [String] = []) {
-        app.terminate()
-        _ = app.wait(for: .notRunning, timeout: 20)
+    /** What is typed, the result's name whole, and the words the right page has; `first`: it stands on the first of its adhkar. `shut`: the app
+     *  closed before the search, or left behind it as it was. */
+    func find(_ tag: String, _ typed: String, _ title: String, _ page: [String], first: Bool = false, shut: Bool = true) {
+        if shut {
+            app.terminate()
+            _ = app.wait(for: .notRunning, timeout: 20)
+        }
         XCUIDevice.shared.press(.home); sleep(2)
         XCUIDevice.shared.press(.home); sleep(2)
         phone.swipeDown(); sleep(3)
@@ -75,14 +83,20 @@ final class AskUITests: XCTestCase {
         guard check(hit != nil, "\(tag): «\(typed)» finds «\(title)» under the app's name"), let at = hit?.frame else { return }
         say("   pressed: \(hit!.label) @\(Int(at.midX)),\(Int(at.midY))")
         search.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: at.midX, dy: at.midY)).tap()
-        check(app.wait(for: .runningForeground, timeout: 40), "\(tag): the result opens the app, which was shut")
+        check(app.wait(for: .runningForeground, timeout: 40), "\(tag): the result opens the app, which was \(shut ? "shut" : "behind")")
         var all = true
         for w in page { let there = thing(w).waitForExistence(timeout: 60); if !there { say("   not on the page: \(w)") }; all = all && there }
         sleep(4)
         shot("\(tag)-2-page")
         say("   the page has: " + app.webViews.staticTexts.allElementsBoundByIndex.prefix(24).map { $0.label }.joined(separator: " | "))
         check(all, "\(tag): on its own page (\(page.joined(separator: "، ")))")
-        for w in not { check(!app.webViews.buttons.matching(NSPredicate(format: "label == %@", w)).firstMatch.exists, "\(tag): no «\(w)» there") }
+        // the first dhikr: the old screen has no «السابق» there; the reading mode says «١ من ١٢» and its «السابق» cannot be pressed (run 52363991632)
+        if first {
+            let before = app.webViews.buttons.matching(NSPredicate(format: "label == %@", "السابق")).firstMatch
+            let count = place()
+            say("   the place: \(count ?? "not told"); «السابق»: \(before.exists ? (before.isEnabled ? "to be pressed" : "off") : "none")")
+            check(before.exists ? !before.isEnabled && count?.hasPrefix("١ من") == true : true, "\(tag): on the first dhikr")
+        }
         check(!app.buttons.matching(NSPredicate(format: "label == %@", "ابدأ")).firstMatch.exists, "\(tag): no welcome over it")
     }
 
@@ -95,7 +109,18 @@ final class AskUITests: XCTestCase {
         sleep(90)
         shot("home")
         find("kahf", "الكهف", "سورة الكهف", ["١١٠"])
-        find("sleep", "أذكار النوم", "أذكار • النوم", ["النوم"], not: ["السابق"])
+        find("sleep", "أذكار النوم", "أذكار • النوم", ["النوم"], first: true)
+        // the app left on a later dhikr of another list, and behind: the result opens its own page from the start (review-spotlight-1224.md)
+        if #available(iOS 16.4, *) {
+            app.terminate(); _ = app.wait(for: .notRunning, timeout: 20)
+            XCUIDevice.shared.system.open(URL(string: "imuslim://mawaqif/travel?i=9&wp=1")!)
+            check(app.wait(for: .runningForeground, timeout: 60) && thing("السفر").waitForExistence(timeout: 90), "behind: a widget's link opens the traveller's adhkar")
+            sleep(6); shot("behind-0-travel")
+            let at = place()
+            say("   the place there: \(at ?? "not told")")
+            check(at != nil && at?.hasPrefix("١ من") == false, "behind: on a later dhikr of them")
+            find("behind", "أذكار النوم", "أذكار • النوم", ["النوم"], first: true, shut: false)
+        }
         // (words of its own page: the home has «القبلة» too)
         find("qibla", "القبلة", "القبلة", ["بينك وبين مكة"])
     }
