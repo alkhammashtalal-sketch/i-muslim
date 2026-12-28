@@ -210,6 +210,7 @@
   grid-template-columns: auto minmax(0, 1fr) auto;
 }
 .lp #main .lsn .progress {
+  grid-template-columns: minmax(0, 1fr); /* its own column too: as wide as all the dashes at their full size, it had them run under «التالي» */
   min-width: 0;
 }
 .lp #main .lsn .btn {
@@ -241,12 +242,13 @@
 .lp #main .lsn .dots {
   flex-wrap: nowrap;
   gap: 2px;
-  max-width: 100%;
+  gap: min(2px, max(1px, (100% - 130px) * 99)); /* 2, or 1 under 130 of room: never a fraction, which the screen draws as gaps of 1, 2 and 3 side by side */
+  width: 100%;
 }
-/* a long lesson (the Hajj's 26, a prayer's 29) keeps one row: the dashes give way down to 1.5 px */
+/* a long lesson (the Hajj's 26, a prayer's 29) keeps one row, clear of both buttons: the dashes give way down to 1 px, the room between them to 1 */
 .lp #main .lsn .dots i {
   flex: 0 1 7px;
-  min-width: 1.5px;
+  min-width: 1px;
   width: 7px;
   height: 3px;
   border-radius: 2px;
