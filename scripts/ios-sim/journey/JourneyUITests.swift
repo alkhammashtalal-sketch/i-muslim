@@ -29,8 +29,16 @@ final class AskUITests: XCTestCase {
 
     func pastTheWelcome() {
         XCTAssertTrue(enter.waitForExistence(timeout: 120), "«ابدأ» on the welcome")
-        sleep(3)
-        enter.tap()
+        // a finger this machine is slow to lift is a long press to the page, not a press (28 December, an SE: 5.9 s on the glass and the
+        // welcome stood): pressed again then, and only then. A quick press that does nothing is the app's fault, and falls below.
+        for _ in 0..<3 {
+            sleep(3)
+            let since = Date()
+            enter.tap()
+            let held = Date().timeIntervalSince(since)
+            if held < 3 || gone(enter, 8) { return }
+            say(String(format: "   «ابدأ» pressed again: the machine held the finger %.1f s and the welcome stands", held))
+        }
     }
     /** The page is up; brought to its foot, both buttons are whole on the glass and take a finger. */
     func pageStands(_ name: String) {
