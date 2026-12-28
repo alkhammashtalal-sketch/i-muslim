@@ -22,6 +22,7 @@ import { FILES as QR_FILES, QR_URL } from '../../scripts/qr/make-site-qr.mjs'
 // @ts-expect-error a plain ES module without types
 import { APP_STORE_URL as SITE_APP_STORE_URL, PLAY_STORE_URL as SITE_PLAY_STORE_URL, playButton } from '../../site/src/stores.js'
 import { APP_STORE_URL } from '../../web/src/native/share-text'
+import { JOURNEY_TEXT } from '../../web/src/native/journey-strings'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const SITE = path.join(ROOT, 'site')
@@ -460,10 +461,28 @@ describe('the privacy policy', () => {
   const en = visibleText(read('en/privacy.html'))
 
   it('carries its date of last update', () => {
-    // what the app asks our server by itself, said (27 December), the same day in all ten pages.
-    for (const p of POLICY) expect(read(p.file), p.file).toMatch(/<time datetime="2026-12-27">/)
-    expect(ar).toContain('آخر تحديث: ٢٧ ديسمبر ٢٠٢٦')
-    expect(en).toContain('Last updated: 27 December 2026')
+    // when each permission is asked for, said as it is since the first opening asks (28 December), the same day in all ten pages.
+    for (const p of POLICY) expect(read(p.file), p.file).toMatch(/<time datetime="2026-12-28">/)
+    expect(ar).toContain('آخر تحديث: ٢٨ ديسمبر ٢٠٢٦')
+    expect(en).toContain('Last updated: 28 December 2026')
+  })
+
+  it('says when each permission is asked for: at the first opening too, by the button the app has there, in every language (review of 28 December)', () => {
+    // the app: the first opening's one press asks for the place, then the notifications, then the alarms (web/src/native/first-run-defaults.ts)
+    expect(fs.readFileSync(path.join(ROOT, 'web/src/native/first-run-defaults.ts'), 'utf8')).toContain('export const DEFAULTS_LIVE = true')
+    for (const p of POLICY) {
+      const html = read(p.file)
+      const t = JOURNEY_TEXT[p.lang as keyof typeof JOURNEY_TEXT]
+      const perms = html.slice(html.indexOf('id="p-perm"'), html.indexOf('id="p-delete"'))
+      const device = html.slice(html.indexOf('id="p-device"'), html.indexOf('id="p-server"'))
+      // the place, the notifications and the alarms among the permissions; the place and the notifications among what stays on the device
+      expect(perms.split(t.start).length - 1, `${p.file}: ${t.start}`).toBeGreaterThanOrEqual(3)
+      expect(device.split(t.start).length - 1, `${p.file}: ${t.start}`).toBeGreaterThanOrEqual(2)
+      expect(perms.split(t.later).length - 1, `${p.file}: ${t.later}`).toBeGreaterThanOrEqual(1)
+      expect((perms.match(/<li>/g) ?? []).length, p.file).toBe(4)
+    }
+    for (const w of ['حين تضغط «استعمل موقعي» فقط', 'ولا يطلبه إلا بضغطك', 'كل إذن يُطلب حين تحتاجه']) expect(ar).not.toContain(w)
+    for (const w of ['only when you press «Use my location»', 'Each permission is asked for when it is needed']) expect(en).not.toContain(w)
   })
 
   it('names what the app asks our server for by itself, in every language: the announced date (closed too), the latest version, the texts', () => {
