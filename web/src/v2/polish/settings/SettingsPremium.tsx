@@ -1063,10 +1063,12 @@ function Marked({ text, ranges }: { text: string; ranges?: Ranges }) {
 const spills = (e: HTMLElement) => {
   const box = e.getBoundingClientRect()
   const { paddingLeft, paddingRight } = getComputedStyle(e)
+  // «حبر»'s arrow stands in the row's padding, 18 wide: the words may come to 8 from it before one of them is broken
+  const room = (padding: string) => Math.min(parseFloat(padding), 26)
   return [...e.children].some((c) => {
     const r = c.getBoundingClientRect()
     const words = c.matches('.sp-tx, .sp-v')
-    return r.width > 1 && (r.left < box.left + (words ? parseFloat(paddingLeft) : 0) - 0.5 || r.right > box.right - (words ? parseFloat(paddingRight) : 0) + 0.5)
+    return r.width > 1 && (r.left < box.left + (words ? room(paddingLeft) : 0) - 0.5 || r.right > box.right - (words ? room(paddingRight) : 0) + 0.5)
   })
 }
 

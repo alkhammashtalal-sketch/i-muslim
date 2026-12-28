@@ -303,18 +303,18 @@ async function rowsOf(page: Page) {
       for (const c of row.children) {
         const r = c.getBoundingClientRect()
         if (r.width <= 1) continue
-        if (arrow?.width && c.matches('.sp-tx, .sp-v') && r.left < arrow.right - 0.5 && r.right > arrow.left + 0.5) out.push(`over its arrow: «${c.textContent!.trim().slice(0, 30)}»`)
+        if (arrow?.width && c.matches('.sp-tx, .sp-v') && r.left < arrow.right + 7.5 && r.right > arrow.left - 7.5) out.push(`not 8 px clear of its arrow: «${c.textContent!.trim().slice(0, 30)}»`)
         const over = Math.max(box.left - r.left, r.right - box.right, c.matches('.sp-tx, .sp-v, .v2-appicon') ? c.scrollWidth - c.clientWidth - 1 : 0)
         if (over > 0.5) out.push(`${over.toFixed(1)} px out of its row: «${c.textContent!.trim().slice(0, 30)}»`)
       }
-      // marked only where something does not fit: never an outside link whose title has its room
+      // marked only where something does not fit: never an outside link whose title has its room, 8 px clear of its arrow
       if (!row.matches('a[data-sp-under]')) continue
       // (measured with the mark off, and put back before anything is painted: under it a long word is broken, so its own width says nothing)
       row.removeAttribute('data-sp-under')
       const words = row.querySelector('.sp-tx')!.getBoundingClientRect()
       const end = row.querySelector('.sp-e')!.getBoundingClientRect()
       const out1 = Math.max(box.left - words.left, words.right - box.right, box.left - end.left, end.right - box.right)
-      const over = Math.min(words.right, end.right) - Math.max(words.left, end.left)
+      const over = Math.min(words.right, end.right) - Math.max(words.left, end.left) + 8
       row.setAttribute('data-sp-under', '')
       if (out1 <= 0.5 && over <= 0.5) out.push(`marked, and it fits: «${row.textContent!.trim().slice(0, 30)}»`)
     }
