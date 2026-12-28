@@ -204,10 +204,16 @@ function settle(choice: JourneyChoice): 'fresh' | 'upgrade' {
   return kind
 }
 
-/** How long the page then waits for the plan to be made again. Its two buttons are held meanwhile, so a native side that is slow or
- *  never answers must not keep it up (it stood more than two minutes after the last answer on a simulator that had stopped:
- *  run 52198146733); the plan goes on being made behind it, in its own queue (device.ts). */
+/** How long the page waits for the plan to be made again, by either button. Both are held meanwhile, so a native side that is slow or
+ *  never answers must not keep it up (it stood 136 seconds after the last answer on one simulator and more than 144 on another:
+ *  runs 52198165561 and 52198146733); the plan goes on being made behind it, in its own queue (device.ts). */
 export const PLAN_MS = 4000
+async function planned(lang: string): Promise<void> {
+  let timer: ReturnType<typeof setTimeout> | undefined
+  const plan = (await import('./device')).rescheduleAlerts(lang).catch(() => 0)
+  await Promise.race([plan, new Promise((done) => (timer = setTimeout(done, PLAN_MS)))])
+  clearTimeout(timer)
+}
 
 /** «موافق، ابدأ»: each permission in turn (`onStep` for «٢ من ٣»), then the plan made again. */
 export async function startJourney(lang: string, choice: JourneyChoice, onStep?: (n: number, total: number) => void): Promise<Awaited<ReturnType<typeof runJourney>>> {
@@ -222,10 +228,7 @@ export async function startJourney(lang: string, choice: JourneyChoice, onStep?:
   }
   const deps: JourneyDeps = { check, request: requestPerm, after: (p, s) => afterStep(p, s, lang, fajr), load: loadLedger, save: saveLedger }
   const r = await runJourney(steps, deps, kind)
-  let timer: ReturnType<typeof setTimeout> | undefined
-  const plan = (await import('./device')).rescheduleAlerts(lang).catch(() => 0)
-  await Promise.race([plan, new Promise((done) => (timer = setTimeout(done, PLAN_MS)))])
-  clearTimeout(timer)
+  await planned(lang)
   return r
 }
 
@@ -238,7 +241,7 @@ export async function laterJourney(lang: string, choice: JourneyChoice): Promise
   const kind = settle(choice)
   saveLedger(skipJourney(loadLedger(), kind))
   if (fajr && (await checkPerm('alarms').catch(() => 'unsupported')) === 'granted') await enableFajr(lang).catch(() => false)
-  await (await import('./device')).rescheduleAlerts(lang)
+  await planned(lang)
 }
 
 /** The permissions what is on needs now, for the cards (Android: DND access with the adhan always on, and the maker's leave to

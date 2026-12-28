@@ -61,18 +61,19 @@ afterEach(() => vi.useRealTimers())
 const settled = async () => {
   for (let i = 0; i < 50; i++) await new Promise((r) => setImmediate(r))
 }
-const start = () => {
+const start = (button: 'startJourney' | 'laterJourney') => {
   const s = { closed: false }
-  void J.startJourney('ar', { off: [], fajr: true, device: { os: 'ios', iosMajor: 26, appleCriticalEntitlement: false } }).then(() => (s.closed = true))
+  void J[button]('ar', { off: [], fajr: true, device: { os: 'ios', iosMajor: 26, appleCriticalEntitlement: false } }).then(() => (s.closed = true))
   return s
 }
 const until = async (f: () => boolean) => {
   for (let i = 0; i < 100 && !f(); i++) await settled()
 }
 
-describe('the page after the last answer', () => {
+// «موافق، ابدأ» after its last answer; and «لاحقًا», where an update makes the whole plan too (the review of 28 December)
+describe.each([['startJourney', 'start'], ['laterJourney', 'later']] as const)('the page closes: %s', (button, how) => {
   it('closes as soon as the plan is made', async () => {
-    const s = start()
+    const s = start(button)
     await until(() => plan.asked === 1)
     expect([plan.asked, s.closed]).toEqual([1, false])
     plan.go!()
@@ -81,12 +82,12 @@ describe('the page after the last answer', () => {
     expect(vi.getTimerCount()).toBe(0)
   })
   it('closes after PLAN_MS with the native side silent, everything answered kept; and the plan is still made behind it', async () => {
-    const s = start()
+    const s = start(button)
     await until(() => plan.asked === 1)
     await vi.advanceTimersByTimeAsync(J.PLAN_MS - 1)
     await settled()
     expect(s.closed).toBe(false)
-    expect(J.loadLedger().done?.how).toBe('start')
+    expect(J.loadLedger().done?.how).toBe(how)
     await vi.advanceTimersByTimeAsync(1)
     await settled()
     expect(s.closed).toBe(true)
@@ -97,7 +98,7 @@ describe('the page after the last answer', () => {
   })
   it('closes when the plan falls', async () => {
     plan.fall = true
-    const s = start()
+    const s = start(button)
     await until(() => plan.asked === 1)
     plan.go!()
     await settled()
