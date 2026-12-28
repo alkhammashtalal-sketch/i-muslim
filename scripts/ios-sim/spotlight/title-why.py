@@ -33,7 +33,7 @@ private func titleWhyLater() {
     for after in [15.0, 55.0] {
         DispatchQueue.main.asyncAfter(deadline: .now() + after) {
             var n = 0, some: [String] = []
-            let q = CSSearchQuery(queryString: "title == \\"*\\"cd", queryContext: { let c = CSSearchQueryContext(); c.fetchAttributes = ["title"]; return c }())
+            let q = CSSearchQuery(queryString: "title == \\"*\\"cd", attributes: ["title"])
             q.foundItemsHandler = { items in n += items.count; some += items.prefix(3).compactMap { $0.attributeSet.title } }
             q.completionHandler = { titleWhy("held after \\(Int(after)) s: \\(n) \\(some.prefix(4)) \\(String(describing: $0))") }
             titleWhyKept.append(q); q.start()
