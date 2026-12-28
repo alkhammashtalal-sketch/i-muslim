@@ -30,7 +30,7 @@ private func titleWhy(_ words: String) {
 }
 private func titleWhyLater() {
     CSSearchableIndex.default().indexSearchableItems([TitleIndex.item(url: "imuslim://quran/19", title: "common index", keywords: [])]) { titleWhy("common index: \\(String(describing: $0))") }
-    for after in [15.0, 55.0] {
+    for after in [15.0, 55.0, 150.0, 300.0, 450.0] {
         DispatchQueue.main.asyncAfter(deadline: .now() + after) {
             var n = 0, some: [String] = []
             let q = CSSearchQuery(queryString: "title == \\"*\\"cd", attributes: ["title"])

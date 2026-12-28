@@ -457,9 +457,12 @@ spotlight() {
   local i log
   for i in 1 2; do
     log=$OUT/titles-$i.log
-    (within 170 xcrun simctl launch --console-pty "$UDID" "$ID" > "$log" 2>&1) &
-    local n=0; until grep -aqE 'TITLEWHY end' "$log" 2> /dev/null || [ $n -ge 165 ]; do sleep 1; n=$((n + 1)); done
-    sleep 8; sim terminate "$UDID" "$ID" > /dev/null 2>&1; wait $!
+    # until the list is written, or held already: in run 52339730860 the simulator's own index agent stood silent for 75 s (the common index with
+    # it), broke off (NSCocoaErrorDomain 4097) and was started anew, and the app was closed 25 s later with nothing written yet
+    (within 660 xcrun simctl launch --console-pty "$UDID" "$ID" > "$log" 2>&1) &
+    local n=0; until grep -aqE 'TITLEWHY native [0-9]+ (batch:|fetch: ar)' "$log" 2> /dev/null || [ $n -ge 640 ]; do sleep 1; n=$((n + 1)); done
+    echo "start $i: waited $n s for the list to be written or found held" >> "$RES"
+    sleep 40; sim terminate "$UDID" "$ID" > /dev/null 2>&1; wait $!
     echo "== the titles, start $i" >> "$RES"; grep -aoE 'TITLEWHY .*' "$log" | tr -d '\r' | cut -c1-420 >> "$RES"
   done
   hook "$(printf '{"lang":"ar","place":%s,"store":{%s}}' "$PLACE" "$first")"
