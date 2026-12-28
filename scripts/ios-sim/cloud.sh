@@ -388,13 +388,14 @@ burst() {
 # The Mushaf's reading screen with real presses (mushaf/MushafUITests.swift), in both styles: read on, shut, opened at the same ayah; «…» and its rows.
 mushaf() {
   phone "${DEVICE:-iPhone-17-Pro-Max}" "${RUNTIME:-iOS-26-2}" || return 1
-  local bad=0 here look; here=$(cd "$(dirname "$0")" && pwd)
+  local bad=0 here look style first='"muslim.firstRun.v1":"{\"v\":140,\"kind\":\"upgrade\",\"at\":\"2026-12-01T09:00:00.000Z\"}"'; here=$(cd "$(dirname "$0")" && pwd)
   rm -rf "$WORK/journey"; cp -R "$APP/scripts/ios-uitest/ask-tabbar-140" "$WORK/journey" && cp "$here/mushaf/MushafUITests.swift" "$WORK/journey/AskUITests/AskUITests.swift"
   xcodebuild build-for-testing -project "$WORK/journey/AskUITests.xcodeproj" -scheme AskUITests -destination "id=$UDID" -derivedDataPath "$WORK/dd" > "$OUT/uitest-build.log" 2>&1 || { echo "ui test build failed" >> "$RES"; grep error: "$OUT/uitest-build.log" | head | tee -a "$RES"; return 1; }
   for look in ink ornate; do
     # each look on an app installed anew: the last place of the first is not the second's
     sim uninstall "$UDID" "$ID"; sim install "$UDID" "$BIN" || return 1
-    hook "$(printf '{"lang":"ar","place":%s,"path":"/quran/18","store":{"muslim.firstRun.v1":"{\"v\":140,\"kind\":\"upgrade\",\"at\":\"2026-12-01T09:00:00.000Z\"}","muslim.style.v1":"{\"style\":\"%s\",\"appearance\":\"auto\"}"}}' "$PLACE" "$look")"
+    style="\"muslim.style.v1\":\"{\\\"style\\\":\\\"$look\\\",\\\"appearance\\\":\\\"auto\\\"}\""
+    hook "$(printf '{"lang":"ar","place":%s,"path":"/quran/18","store":{%s,%s}}' "$PLACE" "$first" "$style")"
     echo "== $look" >> "$RES"
     press testRead "$look" || bad=1
   done
@@ -404,10 +405,10 @@ mushaf() {
 # open the page by itself. A build from the public repository has no suras' names of its own: they come from the server.
 spotlight() {
   phone "${DEVICE:-iPhone-17-Pro-Max}" "${RUNTIME:-iOS-26-2}" || return 1
-  local bad=0 here; here=$(cd "$(dirname "$0")" && pwd)
+  local bad=0 here first='"muslim.firstRun.v1":"{\"v\":140,\"kind\":\"upgrade\",\"at\":\"2026-12-01T09:00:00.000Z\"}"'; here=$(cd "$(dirname "$0")" && pwd)
   rm -rf "$WORK/journey"; cp -R "$APP/scripts/ios-uitest/ask-tabbar-140" "$WORK/journey" && cp "$here/spotlight/SpotlightUITests.swift" "$WORK/journey/AskUITests/AskUITests.swift"
   xcodebuild build-for-testing -project "$WORK/journey/AskUITests.xcodeproj" -scheme AskUITests -destination "id=$UDID" -derivedDataPath "$WORK/dd" > "$OUT/uitest-build.log" 2>&1 || { echo "ui test build failed" >> "$RES"; grep error: "$OUT/uitest-build.log" | head | tee -a "$RES"; return 1; }
-  hook "$(printf '{"lang":"ar","place":%s,"store":{"muslim.firstRun.v1":"{\"v\":140,\"kind\":\"upgrade\",\"at\":\"2026-12-01T09:00:00.000Z\"}"}}' "$PLACE")"
+  hook "$(printf '{"lang":"ar","place":%s,"store":{%s}}' "$PLACE" "$first")"
   press testFind find || bad=1
   sim spawn "$UDID" log show --last 25m --style compact --predicate 'eventMessage CONTAINS "CSSearchable" OR eventMessage CONTAINS "TitleIndex" OR (process == "App" AND subsystem == "com.apple.corespotlight")' 2> /dev/null | tail -60 | cut -c1-300 > "$OUT/phone.log"
   return $bad
