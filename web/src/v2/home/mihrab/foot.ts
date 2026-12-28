@@ -84,7 +84,6 @@ export function scrolled(page: HTMLElement): number {
  *  under it, and the next prayer's line, told from two places of the one page, stood 272 points over its own (run 52198739343). */
 export function still(page: HTMLElement, measure: () => void) {
   const scroller = page.closest<HTMLElement>('.scroll')
-  scroller?.style.setProperty('overflow-anchor', 'none')
   try {
     measure()
   } finally {
