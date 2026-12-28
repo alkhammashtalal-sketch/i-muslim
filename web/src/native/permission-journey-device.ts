@@ -133,12 +133,9 @@ export async function checkPerm(p: Perm, once: PermState = 'prompt'): Promise<Pe
 /** The system's prompt (Android's two settings pages from the same tap), and its answer. */
 export async function requestPerm(p: Perm): Promise<PermState> {
   switch (p) {
-    case 'location': {
-      const { Geolocation } = await import('@capacitor/geolocation')
-      // the approximate one alone (AndroidManifest.xml; the iPhone has one prompt for both)
-      const st = await Geolocation.requestPermissions({ permissions: ['coarseLocation'] })
-      return answer(st.coarseLocation ?? st.location)
-    }
+    case 'location':
+      // the approximate one alone (AndroidManifest.xml; the iPhone has one prompt for both, asked by the app itself)
+      return answer(await (await import('./place-ask')).askPlace())
     case 'notifications':
       return answer((await LocalNotifications.requestPermissions()).display)
     case 'alarms': {

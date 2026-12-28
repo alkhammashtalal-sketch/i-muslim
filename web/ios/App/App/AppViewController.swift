@@ -44,6 +44,8 @@ class AppViewController: CAPBridgeViewController {
         launchCover()
         // The app's own plugin: the phone's heading for the qibla (reply 0043 د; QiblaHeadingPlugin.swift).
         bridge?.registerPluginInstance(QiblaHeadingPlugin())
+        // And the question for the location, asked at once (28 December 2026; PlaceAskPlugin.swift).
+        bridge?.registerPluginInstance(PlaceAskPlugin())
         // And mosques around from Apple Maps on the device (reply 0043 ج; MosqueSearchPlugin.swift).
         bridge?.registerPluginInstance(MosqueSearchPlugin())
         // And the widgets' data in the App Group (reply 0046; WidgetBridgePlugin.swift).

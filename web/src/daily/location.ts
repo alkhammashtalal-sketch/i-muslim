@@ -12,7 +12,7 @@
 // in another time zone, is never saved by itself: it waits as the pending place, and the times page asks «يبدو أنك في
 // مدينة أخرى، أحدّث المواقيت؟». A move within the city (more than GPS_MOVE_M, at most CITY_CHANGE_M, the same zone) is
 // kept as before (the decision of 5 November): the times move by about a minute at the most.
-import { isNative } from '../native/platform'
+import { isNative, platform } from '../native/platform'
 import { distanceM } from './mosques'
 import type { LatLng } from './prayer'
 import { deviceStorage } from '../storage/device'
@@ -96,6 +96,9 @@ export function locate(timeoutMs = 15_000): Promise<Place> {
 
 async function locateNative(timeoutMs: number): Promise<Place> {
   const { Geolocation } = await import('@capacitor/geolocation')
+  // The iPhone's question first, where it has no answer yet: the plugin's own may come minutes late, and the limit below is for the reading,
+  // not for the person. What is refused or off is told by the reading, as before.
+  if (platform() === 'ios') await (await import('../native/place-ask')).askPlace().catch(() => undefined)
   let timer: ReturnType<typeof setTimeout> | undefined
   try {
     // Our own limit as well as the plugin's: on Android 10 (im29) a coarse reading never answers and the plugin's
