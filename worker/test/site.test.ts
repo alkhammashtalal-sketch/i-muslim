@@ -23,6 +23,8 @@ import { FILES as QR_FILES, QR_URL } from '../../scripts/qr/make-site-qr.mjs'
 import { APP_STORE_URL as SITE_APP_STORE_URL, PLAY_STORE_URL as SITE_PLAY_STORE_URL, playButton } from '../../site/src/stores.js'
 import { APP_STORE_URL } from '../../web/src/native/share-text'
 import { JOURNEY_TEXT } from '../../web/src/native/journey-strings'
+import { STRINGS } from '../../web/src/i18n'
+import { ERASE_TEXT } from '../../web/src/storage/erase-strings'
 import { SYNC_TEXT } from '../../web/src/storage/sync-strings'
 import { TODAY } from '../../web/src/v2/daily/strings-today'
 
@@ -491,12 +493,19 @@ describe('the privacy policy', () => {
       expect((perms.match(/<li>/g) ?? []).length, p.file).toBe(5)
       // and the copy in the person's own iCloud, with its switch (web/src/storage/cloud.ts)
       expect(named(device, SYNC_TEXT[p.lang].label), `${p.file}: ${SYNC_TEXT[p.lang].label}`).toBe(1)
+      // what is in it that a reader may not expect (the steps of the starter path), and what the switch leaves there; read without the parts held back
+      const seen = device.replace(/<!--[\s\S]*?-->/g, '')
+      expect(named(seen, STRINGS[p.lang].starterTitle), `${p.file}: ${STRINGS[p.lang].starterTitle}`).toBe(1)
+      expect(named(seen, ERASE_TEXT[p.lang].button), `${p.file}: ${ERASE_TEXT[p.lang].button}`).toBeGreaterThanOrEqual(1)
       expect(visibleText(html), p.file).toMatch(/1[.,]4[.,]0|١٫٤٫٠|۱٫۴٫۰|۱\.۴\.۰|১\.৪\.০/)
     }
     // the repository's document, both halves
     const doc = fs.readFileSync(path.join(ROOT, 'docs/PRIVACY.md'), 'utf8')
     expect(doc).not.toMatch(/asked only when you press|only when you press «use my location»|«استعمل موقعي» فقط، بنص الإذن|جرسًا أو مفتاح التذكير فقط/)
     for (const w of ['موافق، ابدأ', 'OK, start']) expect(doc).toContain(w)
+    // the app saves videos to Photos too (SAVE_VIDEO); some of the settings are copied, not all; and the phone's own backup takes what the copy leaves
+    expect(fs.readFileSync(path.join(ROOT, 'web/src/v2/cards/CardsSheet.tsx'), 'utf8')).toContain('export const SAVE_VIDEO = true')
+    for (const w of ['صورة أو فيديو', 'تُنسخ بعض إعداداتك', 'النسخة الاحتياطية التي يصنعها نظام جوالك']) expect(ar).toContain(w)
     for (const w of ['حين تضغط «استعمل موقعي» فقط', 'ولا يطلبه إلا بضغطك', 'كل إذن يُطلب حين تحتاجه']) expect(ar).not.toContain(w)
     // (of the browser it is true, and its own section says so)
     const enApp = read('en/privacy.html').split('id="p-web"')[0]!
