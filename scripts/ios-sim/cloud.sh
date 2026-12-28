@@ -14,6 +14,7 @@
 #   looks   no simulator: the pictures of the home's ready looks drawn again from this code (web/scripts/looks-pictures.ts;
 #           the unit suite refuses pictures drawn from other code), for a person to look at and commit
 #   journey what the first opening of 1.4.0 tells, with real presses and the phone's own requests (journey/JourneyUITests.swift)
+#   spotlight the app's titles in the phone's own search, the app shut: three words typed, the result pressed, its page seen
 #   ramadan the Ramadan page with real presses, its whole way, the Hijri date's adjustment, and the countdown on the Lock Screen
 #   iconwhy «أيقونة المناسبات» on the iPhone without a UI test: the app itself presses its own buttons and tells every call of the icon's
 #           plugin with the phone's answer (icon/icon-why.ts), over an ordinary day, Ramadan, the Eid announced and the days after
@@ -357,6 +358,18 @@ ramadan() {
   echo "== the machine's clock set right: $(date)" >> "$RES"
   return $bad
 }
+# The app's titles in the phone's own search, the app shut (spotlight/SpotlightUITests.swift; review-spotlight-1224.md (أ)): no page in the hook, for it would
+# open the page by itself. A build from the public repository has no suras' names of its own: they come from the server.
+spotlight() {
+  phone "${DEVICE:-iPhone-17-Pro-Max}" "${RUNTIME:-iOS-26-2}" || return 1
+  local bad=0 here; here=$(cd "$(dirname "$0")" && pwd)
+  rm -rf "$WORK/journey"; cp -R "$APP/scripts/ios-uitest/ask-tabbar-140" "$WORK/journey" && cp "$here/spotlight/SpotlightUITests.swift" "$WORK/journey/AskUITests/AskUITests.swift"
+  xcodebuild build-for-testing -project "$WORK/journey/AskUITests.xcodeproj" -scheme AskUITests -destination "id=$UDID" -derivedDataPath "$WORK/dd" > "$OUT/uitest-build.log" 2>&1 || { echo "ui test build failed" >> "$RES"; grep error: "$OUT/uitest-build.log" | head | tee -a "$RES"; return 1; }
+  hook "$(printf '{"lang":"ar","place":%s,"store":{"muslim.firstRun.v1":"{\"v\":140,\"kind\":\"upgrade\",\"at\":\"2026-12-01T09:00:00.000Z\"}"}}' "$PLACE")"
+  press testFind find || bad=1
+  sim spawn "$UDID" log show --last 25m --style compact --predicate 'eventMessage CONTAINS "CSSearchable" OR eventMessage CONTAINS "TitleIndex" OR (process == "App" AND subsystem == "com.apple.corespotlight")' 2> /dev/null | tail -60 | cut -c1-300 > "$OUT/phone.log"
+  return $bad
+}
 # the same days with the app told to press and to tell (icon/icon-why.ts); after each, the Home Screen and what the phone's own log has of icons
 iconwhy() {
   phone "${DEVICE:-iPhone-17-Pro-Max}" "${RUNTIME:-iOS-26-2}" || return 1
@@ -515,7 +528,7 @@ watch() {
   return $bad
 }
 
-case "${1:-}" in build | kb | shots | journey | icon | homes | ramadan | iconwhy | looks | swift | widgets | watch) ;; *) echo "cloud.sh build | kb | shots | journey | icon | homes | ramadan | iconwhy | looks | swift | widgets | watch" >&2; exit 2 ;; esac
+case "${1:-}" in build | kb | shots | journey | icon | homes | ramadan | spotlight | iconwhy | looks | swift | widgets | watch) ;; *) echo "cloud.sh build | kb | shots | journey | icon | homes | ramadan | spotlight | iconwhy | looks | swift | widgets | watch" >&2; exit 2 ;; esac
 "$1"; r=$?
 [ -n "$UDID" ] && sim shutdown "$UDID" > /dev/null 2>&1
 [ "$1" = build ] || date >> "$RES"
