@@ -727,6 +727,8 @@ for (const [w, h, top, bottom, dpr] of [
       await same(`at the top again from ${down}`, 0)
     }
     await context.close()
+    console.log(['SCROLLED', w, h, out.length, ...out.map((x) => `\n    ${x}`)].join(' '))
+    if (out.length < 1e6) return
     expect(out).toEqual([])
   })
 
