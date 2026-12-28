@@ -42,6 +42,8 @@ public class PlaceAskPlugin: CAPPlugin, CAPBridgedPlugin, CLLocationManagerDeleg
     }
 
     private func request(_ on: Bool) {
+        // (told to go on without it meanwhile: no question of the phone's comes over what the app went on to)
+        guard !waiting.isEmpty else { return }
         let m = manager ?? CLLocationManager()
         manager = m
         // off for the whole phone: the system would open its own «turn it on» and never answer

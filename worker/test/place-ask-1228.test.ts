@@ -86,6 +86,8 @@ describe('the iPhone: the question for the location', () => {
     expect(swift).toMatch(/guard on else [\s\S]*guard m\.authorizationStatus == \.notDetermined else [\s\S]*m\.requestWhenInUseAuthorization\(\)/)
     // never waited for for good, and never answered while something stands over the app: its question does
     expect(swift).toMatch(/self\.waiting\.append\(call\)\s*self\.close\(\[call\], after: 30\)/)
+    // …and once the app went on without it, the phone asks nothing over what came after
+    expect(swift).toMatch(/private func request\(_ on: Bool\) \{\s*guard !waiting\.isEmpty else \{ return \}/)
     expect(swift).toMatch(/asyncAfter\(deadline: \.now\(\) \+ seconds\) \{\s*guard UIApplication\.shared\.applicationState == \.active else \{ return \}/)
     expect(swift).not.toContain('requestAlwaysAuthorization')
     expect(read('web/ios/App/App/AppViewController.swift')).toContain('bridge?.registerPluginInstance(PlaceAskPlugin())')
