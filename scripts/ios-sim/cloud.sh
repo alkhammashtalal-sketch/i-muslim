@@ -347,6 +347,10 @@ ramadan() {
   at 2027-02-15T14:30:00; press testWay way || bad=1
   at 2027-02-15T14:30:00; press testHijri hijri || bad=1
   [ "${GITHUB_ACTIONS:-}" = true ] || { echo "the Lock Screen's countdown: on GitHub's machine alone" >> "$RES"; return $bad; }
+  # LIST=way: the presses alone. The Lock Screen's part sets the machine's own clock seven weeks on, and GitHub may cut a run that is long in it, with
+  # nothing kept (run 52308579450, the SE; it passed on the 17 Pro Max, run 52298213907); so what the presses said is in the run's log first
+  [ "${LIST:-}" = way ] && { echo "the Lock Screen's countdown: not asked for (LIST=way)" >> "$RES"; return $bad; }
+  cat "$RES"
   tick() { perl -MTime::HiRes=clock_gettime,CLOCK_MONOTONIC -e 'printf "%d", clock_gettime(CLOCK_MONOTONIC)'; }
   sim shutdown "$UDID"
   sudo systemsetup -setusingnetworktime off > /dev/null 2>&1; sudo launchctl bootout system/com.apple.timed > /dev/null 2>&1
