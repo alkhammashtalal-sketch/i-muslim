@@ -268,8 +268,14 @@ icon() {
     echo "   kept after $1: $(plutil -p "$d/Library/Preferences/$ID.plist" 2> /dev/null | grep -F 'occasions.icon' | cut -c1-200)" >> "$RES"
     { echo "== $1"; sim spawn "$UDID" log show --last 6m --style compact --predicate 'eventMessage CONTAINS[c] "alternate" AND eventMessage CONTAINS[c] "icon"' 2> /dev/null | tail -30 | cut -c1-400; } >> "$OUT/icon-phone.log"
   }
-  day 2027-01-20T10:00:00; press testChoose icon || bad=1
-  day 2027-02-10T10:00:00; press testAsked icon || bad=1; turned "«نعم»"
+  # iOS 26's simulator never shows its notice of a changed icon, and refuses every other change while that one stands (runs 52151006021 and
+  # 52232722156: «no notice», then the next icon refused). A person answers it; there the phone starts anew after each change. On iOS 18 the
+  # notice comes and is pressed, and one change follows the other with no new start.
+  anew() { case "${RUNTIME:-iOS-26-2}" in iOS-18*) return 0 ;; esac
+    sim shutdown "$UDID"; sim boot "$UDID"; sim bootstatus "$UDID" -b > /dev/null; sleep 10; sim status_bar "$UDID" override --time 9:41 > /dev/null 2>&1
+    echo "   (the simulator started anew: it shows no notice of the change before this)" >> "$RES"; }
+  day 2027-01-20T10:00:00; press testChoose icon || bad=1; anew
+  day 2027-02-10T10:00:00; press testAsked icon || bad=1; turned "«نعم»"; anew
   day 2027-02-11T10:00:00; press testStays icon || bad=1
   # the Fitr as announced: the server's word as the phone keeps it, and the server itself (which has none) out of reach
   away
@@ -283,7 +289,7 @@ icon() {
   if plutil -p "$prefs" 2> /dev/null | grep -F 'hijri.server' | grep -q eidFitr; then echo "   the phone holds the Eid's announcement" >> "$RES"; else echo "FAIL the check's own: the phone never held the Eid's announcement" >> "$RES"; bad=1; fi
   sim terminate "$UDID" "$ID" > /dev/null 2>&1; sleep 3
   day 2027-03-09T10:00:00 "\"muslim.hijri.server.v1\":\"$(word fitr:2027-03-09 | sed 's/"/\\"/g')\""
-  press testEid icon || bad=1; turned "the Fitr"
+  press testEid icon || bad=1; turned "the Fitr"; anew
   day 2027-03-12T10:00:00; press testBack icon || bad=1; turned "the way back"
   echo "== a second person, on a new install" >> "$RES"
   sim uninstall "$UDID" "$ID"; sim install "$UDID" "$BIN"
