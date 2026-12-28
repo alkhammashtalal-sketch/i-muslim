@@ -14,6 +14,7 @@
 #   looks   no simulator: the pictures of the home's ready looks drawn again from this code (web/scripts/looks-pictures.ts;
 #           the unit suite refuses pictures drawn from other code), for a person to look at and commit
 #   journey what the first opening of 1.4.0 tells, with real presses and the phone's own requests (journey/JourneyUITests.swift)
+#   ramadan the Ramadan page with real presses, its whole way, the Hijri date's adjustment, and the countdown on the Lock Screen
 #   iconwhy «أيقونة المناسبات» on the iPhone without a UI test: the app itself presses its own buttons and tells every call of the icon's
 #           plugin with the phone's answer (icon/icon-why.ts), over an ordinary day, Ramadan, the Eid announced and the days after
 #   swift   no simulator: all the Swift compiled, the units that build it, the fake clock's 72 hours twice (27 Dec 2026, 12:50)
@@ -330,6 +331,32 @@ homes() {
   for i in 1 2 3 4 5; do at 2027-03-09T10:00:00 "$fitr"; press testHome "fitr$i" || bad=1; done
   return $bad
 }
+# The Ramadan page with real presses (ramadan/RamadanUITests.swift): its whole way on the page's own clock, 15 February 2027 (8 Ramadan); then
+# the countdown on the Lock Screen, which counts by the phone's own clock: there the machine itself stands in that day for a few minutes, on
+# GitHub's machine alone, and is set right again by its own count of seconds since it started.
+ramadan() {
+  phone "${DEVICE:-iPhone-17-Pro-Max}" "${RUNTIME:-iOS-26-2}" || return 1
+  local bad=0 here real mono first='"muslim.firstRun.v1":"{\"v\":140,\"kind\":\"upgrade\",\"at\":\"2026-12-01T09:00:00.000Z\"}","muslim.occasions.icon.v1":"{\"wish\":\"off\"}"'
+  here=$(cd "$(dirname "$0")" && pwd)
+  rm -rf "$WORK/journey"; cp -R "$APP/scripts/ios-uitest/ask-tabbar-140" "$WORK/journey" && cp "$here/ramadan/RamadanUITests.swift" "$WORK/journey/AskUITests/AskUITests.swift"
+  xcodebuild build-for-testing -project "$WORK/journey/AskUITests.xcodeproj" -scheme AskUITests -destination "id=$UDID" -derivedDataPath "$WORK/dd" > "$OUT/uitest-build.log" 2>&1 || { echo "ui test build failed" >> "$RES"; grep error: "$OUT/uitest-build.log" | head | tee -a "$RES"; return 1; }
+  at() { hook "$(printf '{"at":"%s+03:00","lang":"ar","place":%s,"store":{%s}%s}' "$1" "$PLACE" "$first" "${2:-}")"; echo "== $1" >> "$RES"; }
+  at 2027-02-15T14:30:00; press testWay way || bad=1
+  at 2027-02-15T14:30:00; press testHijri hijri || bad=1
+  [ "${GITHUB_ACTIONS:-}" = true ] || { echo "the Lock Screen's countdown: on GitHub's machine alone" >> "$RES"; return $bad; }
+  tick() { perl -MTime::HiRes=clock_gettime,CLOCK_MONOTONIC -e 'printf "%d", clock_gettime(CLOCK_MONOTONIC)'; }
+  sim shutdown "$UDID"
+  sudo systemsetup -setusingnetworktime off > /dev/null 2>&1; sudo launchctl bootout system/com.apple.timed > /dev/null 2>&1
+  real=$(date +%s); mono=$(tick)
+  sudo date "$(date -j -f '%Y-%m-%d %H:%M' '2027-02-15 15:30' +%m%d%H%M%Y)" > /dev/null; echo "== the machine's own clock: $(date)" >> "$RES"
+  sim boot "$UDID"; sim bootstatus "$UDID" -b > /dev/null; sleep 10
+  hook "$(printf '{"at":"%s","lang":"ar","place":%s,"store":{%s},"path":"/today/ramadan"}' "$(date +%Y-%m-%dT%H:%M:%S+03:00)" "$PLACE" "$first")"
+  press testLock lock || bad=1
+  sim io "$UDID" screenshot "$OUT/lock-6-after.png" > /dev/null 2>&1
+  sudo date -u "$(date -u -r $((real + $(tick) - mono)) +%m%d%H%M%Y.%S)" > /dev/null; sudo launchctl bootstrap system /System/Library/LaunchDaemons/com.apple.timed.plist > /dev/null 2>&1; sudo systemsetup -setusingnetworktime on > /dev/null 2>&1
+  echo "== the machine's clock set right: $(date)" >> "$RES"
+  return $bad
+}
 # the same days with the app told to press and to tell (icon/icon-why.ts); after each, the Home Screen and what the phone's own log has of icons
 iconwhy() {
   phone "${DEVICE:-iPhone-17-Pro-Max}" "${RUNTIME:-iOS-26-2}" || return 1
@@ -488,7 +515,7 @@ watch() {
   return $bad
 }
 
-case "${1:-}" in build | kb | shots | journey | icon | homes | iconwhy | looks | swift | widgets | watch) ;; *) echo "cloud.sh build | kb | shots | journey | icon | homes | iconwhy | looks | swift | widgets | watch" >&2; exit 2 ;; esac
+case "${1:-}" in build | kb | shots | journey | icon | homes | ramadan | iconwhy | looks | swift | widgets | watch) ;; *) echo "cloud.sh build | kb | shots | journey | icon | homes | ramadan | iconwhy | looks | swift | widgets | watch" >&2; exit 2 ;; esac
 "$1"; r=$?
 [ -n "$UDID" ] && sim shutdown "$UDID" > /dev/null 2>&1
 [ "$1" = build ] || date >> "$RES"
