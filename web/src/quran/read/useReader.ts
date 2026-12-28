@@ -79,9 +79,9 @@ export function useReadingPlace({ sura, ayat, shown, drawn, tracked, link, last,
   const [own] = useState(() => ownMoves(() => performance.now()))
   const rec = useRecitation()
   // `held`: the aim kept while nothing has been scrolled since; `put`: where the page itself last put the column.
-  const c = useRef({ dirty: false, finished: false, held: null as Aim | null, next: null as Aim | null, put: -1 })
-  const now = useRef({ ayat, tracked })
-  now.current = { ayat, tracked }
+  const c = useRef({ dirty: false, finished: false, held: null as Aim | null, next: null as Aim | null, put: NaN })
+  const now = useRef({ ayat, tracked, shown })
+  now.current = { ayat, tracked, shown }
 
   const track = useCallback(() => {
     const el = column()
@@ -130,9 +130,12 @@ export function useReadingPlace({ sura, ayat, shown, drawn, tracked, link, last,
       // The page's own move is known by its place as well as by the time: a slow phone tells of it late (955 ms at a first
       // opening on the simulator, 28 December), and it was taken for the reader's. The ayah was let go, the text moved
       // as its font came in, and the place kept went some ayat on at each opening with nothing read.
-      if (own.step() || Math.abs(y - c.current.put) < 1) bars.step({ kind: 'jump', y })
+      // The same where the text grew shorter since and the browser took the column back to its new end (near a sura's end: its place was written
+      // as the sura's start); and while the ayat are not on the page yet, when nobody reads.
+      const end = c.current.put > y && y >= el.scrollHeight - el.clientHeight - 1
+      if (own.step() || Math.abs(y - c.current.put) < 1 || end || !now.current.shown) bars.step({ kind: 'jump', y })
       else {
-        c.current.put = -1
+        c.current.put = NaN
         c.current.held = null
         c.current.dirty = true
         bars.step({ kind: 'scroll', y, max: el.scrollHeight - el.clientHeight })
@@ -224,6 +227,7 @@ export function useReadingPlace({ sura, ayat, shown, drawn, tracked, link, last,
       const el = column()
       if (!el || el.scrollTop <= 0 || !now.current.tracked) return
       own.begin(400)
+      c.current.put = el.scrollTop
       c.current.held ??= { aya: live.get().aya, how: 'top' }
     }
     window.addEventListener('resize', onTurn)
@@ -260,6 +264,7 @@ export function useReadingPlace({ sura, ayat, shown, drawn, tracked, link, last,
   useLayoutEffect(() => {
     if (!selected) return
     own.begin(400)
+    c.current.put = column()?.scrollTop ?? NaN
     if (c.current.held?.aya !== selected) c.current.held = null
   }, [selected, own])
 
