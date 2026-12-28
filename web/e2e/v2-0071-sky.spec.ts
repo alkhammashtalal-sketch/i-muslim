@@ -490,12 +490,14 @@ test('T8: outside the sky box and inside the disc the painting is as painted, at
         await setup(page)
         await page.clock.setFixedTime(at(hhmm))
         await open(page, lang, width)
+        // «الأصلي»'s sky comes in a chunk of its own and gives the page its ground (SkyTop.tsx, --look-page). Until then paper stands behind the
+        // card, and its rounded rim is mixed with it: 4 pixels, 5 levels, against a limit of one (52370045922, the paper in the first picture
+        // and the sunset's plum in every later one, with the sky and without it).
+        await page.waitForFunction(() => document.documentElement.style.getPropertyValue('--look-page') !== '', null, { timeout: 30_000 })
         await page.addStyleTag({ content: HIDE_CORNERS + HIDE_DISC })
         await frames(page)
         const box = (await page.locator('.day-date').boundingBox())!
-        // Each picture once the card has settled: two alike, 60 ms apart. The first after the page is brought into place can have the rim of the
-        // card's two lower corners drawn otherwise (4 pixels, 5 levels, gone 60 ms later with the sky and without it: 52370045922, where the
-        // card stands on a part of a pixel), and the limit below is one level.
+        // and each picture once the card has settled: two alike, 60 ms apart
         const settled = async () => {
           let last = (await page.screenshot({ clip: box })).toString('base64')
           for (let k = 0; k < 20; k++) {
