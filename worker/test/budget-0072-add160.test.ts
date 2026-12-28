@@ -144,7 +144,8 @@ describe('the size budget (add-on 0072-add160 §ب12)', () => {
 
   it('the store’s builds carry no file of «حبر» while its switch is off there (review-ink-1226.md, «before the store»)', async () => {
     const r = await get()
-    const on = (JSON.parse(fs.readFileSync(path.join(WEB, 'release-flags.json'), 'utf8')) as { store: Record<string, string> }).store.VITE_THEME_INK === 'on'
+    const flags = JSON.parse(fs.readFileSync(path.join(WEB, 'release-flags.json'), 'utf8')) as { ships: 'store' | 'premium' } & Record<'store' | 'premium', Record<string, string>>
+    const on = flags[flags.ships].VITE_THEME_INK === 'on'
     for (const k of ['web', 'ios', 'android'] as const) {
       // (the same count sees the first look's files)
       expect(r[k].v2, k).toBeGreaterThan(100)

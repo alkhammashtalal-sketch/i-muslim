@@ -144,7 +144,8 @@ describe('site-build (add-on 0072-add277 §1.6, ج11, ج12)', async () => {
   })
 
   it('the privacy policy speaks of the new «اسأل» only where the stores’ build has it (web/release-flags.json)', () => {
-    const on = JSON.parse(fs.readFileSync(path.join(ROOT, 'web/release-flags.json'), 'utf8')).store.VITE_POLISH_ASK === 'on'
+    const flags = JSON.parse(fs.readFileSync(path.join(ROOT, 'web/release-flags.json'), 'utf8'))
+    const on = flags[flags.ships].VITE_POLISH_ASK === 'on'
     const shown = (html: string) => html.replace(/<!--[\s\S]*?-->/g, '')
     const items = (html: string) => (html.match(/<li>/g) ?? []).length
     const ASK = { ar: '«اسأل»', en: '«Ask»', ur: '«پوچھیں»', id: '«Tanya»', ms: '«Tanya»', tr: '«Sor»', fr: '« Demander »', es: '«Preguntar»', bn: '«জিজ্ঞাসা»', hi: '«पूछें»' }

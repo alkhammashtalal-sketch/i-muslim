@@ -221,14 +221,15 @@ export async function build() {
     const { qrSvg } = await import(pathToFileURL(path.join(ROOT, 'scripts/qr/make-site-qr.mjs')).href)
     files['img/qr-play.svg'] = await qrSvg(cfg.playStoreUrl)
   }
-  const ask = json('web/release-flags.json').store.VITE_POLISH_ASK === 'on'
+  const flags = json('web/release-flags.json')
+  const ask = flags[flags.ships].VITE_POLISH_ASK === 'on'
   for (const f of ['privacy.html', ...F.langs.map((c) => `${c}/privacy.html`)])
     if (fs.existsSync(path.join(PUBLIC, f))) files[f] = askLine(fs.readFileSync(path.join(PUBLIC, f), 'utf8'), ask)
   return { files, facts, F, T }
 }
 /** The policy says what the app does, exactly. Its line about the new «اسأل» (the recent questions and the kept answers on
  *  the device, and the buttons that clear them) is shown when the stores' build has that screen (VITE_POLISH_ASK in
- *  web/release-flags.json, «store»); until then it waits in the page as a comment. */
+ *  web/release-flags.json, the set that «ships»); until then it waits in the page as a comment. */
 export function askLine(html, on) {
   const re = /<!-- with VITE_POLISH_ASK (?:-->)?(<li>.*<\/li>)(?: -->)?/
   if (!re.test(html)) throw new Error('the privacy page has lost its line about «اسأل»')

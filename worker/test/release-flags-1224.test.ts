@@ -7,15 +7,17 @@ import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 import FLAGS from '../../web/release-flags.json'
 import { FLAG_TABLES } from '../../web/flag-packs'
-import { applyReleaseFlags, FLAGS_META, flagsMark, trialOf } from '../../web/release-flags'
+import { applyReleaseFlags, FLAGS_META, flagsMark, SHIPS, trialOf } from '../../web/release-flags'
 import { NATIVE_API_DEFAULT } from '../../web/native-build'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const read = (f: string) => fs.readFileSync(path.join(ROOT, f), 'utf8')
 const store = FLAGS.store as Record<string, string>
 const premium = FLAGS.premium as Record<string, string>
-/** A shell that says no more than this, once the build has read the list: the store's own environment (vite.config.ts applies the list
- *  before it marks a build), whichever switches the store has on. */
+/** What goes out: the build that names no set. */
+const ships = FLAGS[FLAGS.ships as 'store' | 'premium'] as Record<string, string>
+/** A shell that says no more than this, once the build has read the list: the environment of the build that ships (vite.config.ts applies
+ *  the list before it marks a build), whichever switches it has on. */
 const shell = (says: Record<string, string> = {}) => {
   const env: Record<string, string | undefined> = { ...says }
   applyReleaseFlags(env)
@@ -26,6 +28,7 @@ describe('web/release-flags.json', () => {
   it('names every switch the code reads, each once, and no other', () => {
     const said = execFileSync('git', ['grep', '-hoE', '(import\\.meta\\.env|process\\.env|env)\\.VITE_[A-Z0-9_]+', '--', 'web/src', 'web/vite.config.ts', 'web/native-build.ts', 'shared'], { cwd: ROOT, encoding: 'utf8' })
     const read_ = [...new Set(said.trim().split('\n').map((x) => x.replace(/^.*\.VITE_/, 'VITE_')))].sort()
+    expect([FLAGS.ships, SHIPS]).toEqual([expect.stringMatching(/^(store|premium)$/), FLAGS.ships])
     const named = [...Object.keys(store), ...FLAGS.test_only, ...FLAGS.settings]
     expect(new Set(named).size).toBe(named.length)
     expect([...named].sort()).toEqual(read_)
@@ -44,25 +47,28 @@ describe('web/release-flags.json', () => {
 })
 
 describe('applyReleaseFlags, trialOf', () => {
-  it('the store’s set when none is named; «off» is not set at all, so such a build is the one without the switch', () => {
+  it('the set that ships when none is named; «off» is not set at all, so such a build is the one without the switch', () => {
     const env: Record<string, string | undefined> = {}
-    expect(applyReleaseFlags(env)).toBe('store')
-    expect(env).toEqual(Object.fromEntries(Object.entries(store).filter(([, v]) => v !== 'off')))
+    expect(applyReleaseFlags(env)).toBe(FLAGS.ships)
+    expect(env).toEqual(Object.fromEntries(Object.entries(ships).filter(([, v]) => v !== 'off')))
     expect(trialOf(env)).toBe('')
   })
-  it('premium by name; a native build of it is a trial while the store’s differs', () => {
-    const env: Record<string, string | undefined> = { RELEASE_FLAGS: 'premium' }
-    applyReleaseFlags(env)
-    for (const [k, v] of Object.entries(premium)) expect(env[k], k).toBe(v === 'off' ? undefined : v)
-    const differs = Object.keys(store).filter((k) => store[k] !== premium[k])
-    expect(trialOf(env)).toBe(differs.map((k) => `${k}=${premium[k]}`).join(' '))
+  it('either set by name; a native build of the other one is a trial, every switch it differs in told', () => {
+    for (const [name, set] of [['store', store], ['premium', premium]] as const) {
+      const env: Record<string, string | undefined> = { RELEASE_FLAGS: name }
+      expect(applyReleaseFlags(env)).toBe(name)
+      for (const [k, v] of Object.entries(set)) expect(env[k], k).toBe(v === 'off' ? undefined : v)
+      const differs = Object.keys(ships).filter((k) => ships[k] !== set[k])
+      expect(trialOf(env)).toBe(differs.map((k) => `${k}=${set[k]}`).join(' '))
+      expect(trialOf(env) === '', name).toBe(name === FLAGS.ships)
+    }
   })
   it('a switch set by hand wins and is told; a test hook too; a name not in the file stops the build', () => {
     const env: Record<string, string | undefined> = { RELEASE_FLAGS: 'premium', VITE_POLISH_ASK: 'off' }
     applyReleaseFlags(env)
     expect(env.VITE_POLISH_ASK).toBe('off')
     expect(trialOf({ VITE_SKY_TEST: '1' })).toContain('VITE_SKY_TEST=1')
-    expect(trialOf({ VITE_POLISH_ASK: store.VITE_POLISH_ASK === 'on' ? 'off' : 'on' })).toMatch(/^VITE_POLISH_ASK=/)
+    expect(trialOf({ VITE_POLISH_ASK: ships.VITE_POLISH_ASK === 'on' ? 'off' : 'on' })).toMatch(/^VITE_POLISH_ASK=/)
     expect(() => applyReleaseFlags({ RELEASE_FLAGS: 'stores' })).toThrow(/store or premium/)
   })
 })
@@ -202,12 +208,13 @@ describe('every build reads it', () => {
     for (const f of ['.github/workflows/gate-web.yml', '.github/workflows/ios-duo.yml', 'web/scripts/ios-build.sh', 'web/scripts/android-build.sh']) expect(read(f), f).not.toMatch(own)
     expect(read('web/package.json')).not.toMatch(own)
   })
-  it('test answers, another server, a switch or a hook make a native build a trial; the store’s own is marked «store»', () => {
+  it('test answers, another server, a switch or a hook make a native build a trial; the one that ships is marked «store»', () => {
     expect(trialOf(shell(), NATIVE_API_DEFAULT)).toBe('')
     expect(flagsMark('')).toBe('<meta name="muslim-flags" content="store" />')
     expect(trialOf(shell({ VITE_ASK_MODE: 'mock' }), NATIVE_API_DEFAULT)).toBe('VITE_ASK_MODE=mock')
     expect(trialOf(shell(), 'http://localhost:8787')).toBe('VITE_API_BASE=http://localhost:8787')
-    expect(trialOf(shell({ VITE_POLISH_ASK: 'on', VITE_SKY_TEST: '1' }), 'https://i-muslim-v11.example')).toBe('VITE_POLISH_ASK=on VITE_SKY_TEST=1 VITE_API_BASE=https://i-muslim-v11.example')
+    const other = ships.VITE_POLISH_ASK === 'on' ? 'off' : 'on'
+    expect(trialOf(shell({ VITE_POLISH_ASK: other, VITE_SKY_TEST: '1' }), 'https://i-muslim-v11.example')).toBe(`VITE_POLISH_ASK=${other} VITE_SKY_TEST=1 VITE_API_BASE=https://i-muslim-v11.example`)
     // whatever a switch holds, the mark stays one attribute and never reads «store»
     expect(flagsMark('VITE_SKY_TEST="store" />')).toBe('<meta name="muslim-flags" content="trial: VITE_SKY_TEST=store /" />')
     expect(read('web/vite.config.ts')).toContain('flagsMark(trialOf({ ...env, ...process.env }, apiBase))')
@@ -234,7 +241,7 @@ describe('every build reads it', () => {
   it('an upload checks the archive itself; a deploy refuses a shell with a switch left in it', () => {
     expect(read('web/scripts/ios-build.sh')).toContain('[ "$MODE" != upload ] || INDEX="$ARCHIVE/Products/Applications/App.app/public/index.html"')
     const run = (env: Record<string, string>) => spawnSync('bash', ['scripts/deploy.sh', '--env', 'v11', '--rev', 'no-such-commit'], { cwd: ROOT, encoding: 'utf8', env: { PATH: process.env.PATH!, HOME: process.env.HOME!, ...env } })
-    for (const env of [{ VITE_ASK_MODE: 'mock' }, { RELEASE_FLAGS: 'premium' }, { NODE_ENV: 'development' }]) expect(run(env).stderr).toMatch(/this shell sets/)
+    for (const env of [{ VITE_ASK_MODE: 'mock' }, { RELEASE_FLAGS: 'premium' }, { RELEASE_FLAGS: 'store' }, { NODE_ENV: 'development' }]) expect(run(env).stderr).toMatch(/this shell sets/)
     expect(run({ NODE_ENV: 'production' }).stderr).not.toMatch(/this shell sets/)
     expect(trialOf(shell({ NODE_ENV: 'development' }))).toBe('NODE_ENV=development')
     expect(trialOf(shell({ NODE_ENV: 'production' }))).toBe('')

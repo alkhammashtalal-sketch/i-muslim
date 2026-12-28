@@ -87,7 +87,8 @@ jobs:
     if: ${{ inputs.only != 'units' }}
     runs-on: ubuntu-latest
     timeout-minutes: 350
-    # both servers below read it through web/vite.config.ts (web/release-flags.ts); a push checks what ships
+    # both servers below read it through web/vite.config.ts (web/release-flags.ts), always named: each set's specs are its own. A push
+    # runs the store list's, the larger; the premium list's is asked for by hand, and what ships passes both
     env:
       RELEASE_FLAGS: ${{ inputs.flags || 'store' }}
       # web/scripts/gate-specs.mjs keeps the lists to these; a spec's own screenshots go up with the report
