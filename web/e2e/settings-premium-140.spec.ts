@@ -181,7 +181,7 @@ async function order(page: Page, native: boolean) {
   const ids = await page.evaluate(() =>
     [...document.querySelectorAll('.sp-main > .sp-search, .sp-list > [data-testid], .sp-list > .sp-icons')].map((e) => (e.classList.contains('sp-search') ? 'search' : e.classList.contains('sp-icons') ? 'icon-card' : (e as HTMLElement).dataset.testid)),
   )
-  const want = ['search', 'sp-group-general', 'sp-look-card', ...(native ? ['icon-card'] : []), 'sp-font-card', ...(native ? ['sp-group-alerts', 'sp-group-reminders'] : []), 'sp-group-sources', 'sp-group-recitation', 'sp-group-data', 'sp-group-about']
+  const want = ['search', 'sp-group-general', 'sp-look-card', ...(native ? ['icon-card'] : []), 'sp-font-card', 'sp-group-more', ...(native ? ['sp-group-alerts', 'sp-group-reminders'] : []), 'sp-group-sources', 'sp-group-recitation', 'sp-group-data', 'sp-group-about']
   expect(ids.filter((x) => x !== 'sp-group-demo')).toEqual(want)
   const first = await page.locator('[data-testid="sp-group-general"] .sp-box > *').first().getAttribute('data-testid')
   expect(first).toBe('settings-language')
