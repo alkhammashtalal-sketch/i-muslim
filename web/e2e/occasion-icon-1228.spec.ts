@@ -168,6 +168,93 @@ test('«no»: the icon stays, and it is not asked again; the settings’ row tur
   await expect(row).toHaveAttribute('aria-checked', 'false')
 })
 
+/** The medallion's painting as drawn, against the same without its soft edge: how far the first column of it that is seen stands from the flat
+ *  ground beside it (the greater side, 0 to 255), and how much of the painting inside its edges is changed. */
+const edge = async (page: Page) => {
+  const clip = await page.evaluate(() => {
+    const r = document.querySelector('.up-medal')!.getBoundingClientRect()
+    return { x: 0, y: 0, width: innerWidth, height: Math.floor(r.bottom) }
+  })
+  const drawn = await page.screenshot({ clip, animations: 'disabled' })
+  const mask = (v: string) =>
+    page.evaluate((v) => {
+      for (const k of ['mask-image', '-webkit-mask-image']) document.querySelector<HTMLElement>('.up-medal-art')!.style.setProperty(k, v)
+    }, v)
+  await mask('none')
+  const bare = await page.screenshot({ clip, animations: 'disabled' })
+  await mask('')
+  return page.evaluate(
+    async ([a, b]) => {
+      const px = async (s: string) => {
+        const im = await createImageBitmap(new Blob([Uint8Array.from(atob(s), (c) => c.charCodeAt(0))], { type: 'image/png' }))
+        const c = Object.assign(document.createElement('canvas'), { width: im.width, height: im.height })
+        const g = c.getContext('2d')!
+        g.drawImage(im, 0, 0)
+        return g.getImageData(0, 0, im.width, im.height)
+      }
+      const [da, db] = [await px(a), await px(b)]
+      const art = document.querySelector('.up-medal-art')!.getBoundingClientRect()
+      const k = da.width / innerWidth
+      const [left, right] = [Math.ceil(art.left * k), Math.floor(art.right * k) - 1]
+      // a column's mean colour
+      const mean = (d: ImageData, x: number) => {
+        const m = [0, 0, 0]
+        for (let y = 0; y < d.height; y++) for (const i of [0, 1, 2]) m[i]! += d.data[(y * d.width + x) * 4 + i]! / d.height
+        return m
+      }
+      const apart = (d: ImageData, x: number, ground: number) => Math.max(...mean(d, x).map((v, i) => Math.abs(v - mean(d, ground)[i]!)))
+      const step = (d: ImageData) => (left < 2 ? 0 : Math.max(apart(d, left, 0), apart(d, right, d.width - 1)))
+      const changed = (from: number, to: number) => {
+        let most = 0
+        for (let y = 0; y < da.height; y++)
+          for (let x = Math.max(0, from); x < Math.min(da.width, to); x++)
+            for (const i of [0, 1, 2]) most = Math.max(most, Math.abs(da.data[(y * da.width + x) * 4 + i]! - db.data[(y * da.width + x) * 4 + i]!))
+        return most
+      }
+      const nine = art.width * k * 0.09
+      return { strip: art.left, size: art.width, step: step(da), bare: step(db), inside: changed(Math.ceil(left + nine), Math.floor(right - nine)), whole: changed(0, da.width) }
+    },
+    [drawn.toString('base64'), bare.toString('base64')] as const,
+  )
+}
+
+test('the medallion goes into its ground with no edge of a square seen where it is narrower than the screen, on the icon’s question and on «a new version»; as wide as the screen it is whole', async ({ page }) => {
+  test.setTimeout(240_000)
+  await iPhone(page, 'ramadan')
+  await home(page, 'ar')
+  await settled(page)
+  await expect(q(page)).toBeVisible({ timeout: 60_000 })
+  await page.evaluate(() => document.fonts.ready)
+  const bad: string[] = []
+  let narrow = 0
+  let wide = 0
+  // the second page is the same markup and the same rules, with its own size (v2/update/UpdatePrompt.tsx): drawn here by taking this page's class off
+  for (const [name, own] of [['question', true], ['new version', false]] as const) {
+    await q(page).evaluate((el, own) => el.classList.toggle('oi-page', own), own)
+    for (const [w, h, top, foot, font] of [[375, 667, 20, 0, 'md'], [360, 640, 24, 48, 'md'], [390, 844, 47, 34, 'lg'], [393, 786, 24, 24, 'md'], [768, 1024, 24, 20, 'md'], [360, 800, 24, 24, 'md']] as const) {
+      await screen(page, w, h, top, foot)
+      await page.evaluate((f) => (document.documentElement.dataset.font = f), font)
+      await page.waitForTimeout(300)
+      const e = await edge(page)
+      const at = `${name} ${w}×${h} ${font}: the painting ${e.size.toFixed(1)} wide, ${e.strip.toFixed(1)} of ground a side`
+      console.log(`${at}; its edge ${e.step.toFixed(1)} from the ground (without the softness ${e.bare.toFixed(1)}); inside changed by ${e.inside}`)
+      if (SHOTS) await page.screenshot({ path: `${SHOTS}/medal-${own ? 'ask' : 'new'}-${w}x${h}-${font}.png` })
+      if (e.inside > 1) bad.push(`${at}: the painting itself is changed by ${e.inside}`)
+      if (e.strip >= 2) {
+        narrow++
+        if (e.bare < 8) bad.push(`${at}: no edge to soften was found (${e.bare.toFixed(1)}): the measure is wrong`)
+        if (e.step > 3) bad.push(`${at}: its edge is seen, ${e.step.toFixed(1)} from the ground`)
+      } else if (e.strip < 0.5) {
+        wide++
+        if (e.whole > 0) bad.push(`${at}: as wide as the screen, and changed by ${e.whole}`)
+      }
+    }
+  }
+  expect(narrow, 'sizes where it is narrower than the screen').toBeGreaterThanOrEqual(8)
+  expect(wide, 'sizes where it is as wide as the screen').toBeGreaterThanOrEqual(1)
+  expect(bad).toEqual([])
+})
+
 for (const part of [0, 1, 2, 3])
   test(`every language, ${part + 1} of 4: the question whole on a short phone and on a tall one, both answers in reach; the row of the settings`, async ({ page }) => {
     test.setTimeout(900_000)
