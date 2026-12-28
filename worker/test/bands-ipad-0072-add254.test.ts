@@ -75,7 +75,7 @@ describe('a wide window made narrow: a phone folded, a tablet turned (28 Decembe
     vi.stubGlobal('ResizeObserver', undefined)
     return {
       open: (to: number) => { w = to; watchBleed(col as unknown as HTMLElement) },
-      to: (to: number) => { w = to; resize(); resize() },
+      to: (to: number) => { w = to; resize() },
       gaps: () => (attrs.has('data-bleed') ? [px('--bleed-l'), px('--bleed-r')] : null),
     }
   }
