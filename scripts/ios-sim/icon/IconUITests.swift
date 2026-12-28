@@ -56,7 +56,13 @@ final class AskUITests: XCTestCase {
         XCUIDevice.shared.press(.home)
         sleep(4)
         let icon = phone.icons.matching(named(["مسلم", "Muslim"])).firstMatch
-        for _ in 0..<3 where !(icon.exists && icon.isHittable) { phone.swipeLeft(); sleep(2) }
+        // page by page; one swipe too many ends in the App Library (run 52250374621), and the home button leads back from it
+        for _ in 0..<3 where !(icon.exists && icon.isHittable) {
+            sleep(4)
+            if icon.exists && icon.isHittable { break }
+            phone.swipeLeft(); sleep(4)
+        }
+        if !(icon.exists && icon.isHittable) { XCUIDevice.shared.press(.home); sleep(6) }
         shot("\(name)-home")
         guard icon.exists, icon.isHittable else { check(false, "\(name): the icon is on the Home Screen"); return [] }
         let img = icon.screenshot().image
