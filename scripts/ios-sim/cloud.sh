@@ -7,6 +7,8 @@
 #           LIST: some of them alone, by name, e.g. «library-largest-ar ask-largest-ar»)
 #   shots   screens of the app at a moment, a page and a language: LIST, one shot a line or between «;»:
 #           «<name> <hh:mm> <path> <lang> [day, 2026-12-24] [points scrolled down] [fitr:<day> | adha:<day>]»
+#           <lang> may carry the look after a colon, «ar:ornate» (or ink): «مزخرف» in the premium build, whose own look is «حبر»; and the path
+#           «settings» opens the settings' sheet over «يومك» with a press, as a person does
 #           the last: that Eid announced for the Kingdom in the evening before the day, as the phone keeps the server's word
 #           (web/src/v2/daily/store.ts); our server is then out of the simulator's reach, so its own file cannot replace it
 #   looks   no simulator: the pictures of the home's ready looks drawn again from this code (web/scripts/looks-pictures.ts;
@@ -166,15 +168,18 @@ away() { # our servers' names lead nowhere from now on: the simulator asks this 
 }
 shots() {
   phone "${DEVICE:-iPhone-17-Pro-Max}" "${RUNTIME:-iOS-26-2}" || return 1
-  local name time path lang day down eid try first=1 n=0 kept
+  local name time path lang day down eid try first=1 n=0 kept look screen
   printf '%s' "${LIST:-}" | grep -qE '(fitr|adha):' && away
   while read -r name time path lang day down eid; do
     [ -n "$name" ] || continue
     sim status_bar "$UDID" override --time "$time" --batteryState charged --batteryLevel 100
     # the word as a string inside the hook's own JSON; none, and what an earlier shot kept is taken out
     kept='"muslim.hijri.server.v1":"null"'
+    look=; case "$lang" in *:*) look=${lang#*:}; lang=${lang%%:*} ;; esac
+    if [ -n "$look" ]; then look=",\"muslim.style.v1\":\"{\\\"style\\\":\\\"$look\\\",\\\"appearance\\\":\\\"auto\\\"}\""; fi
+    screen=; [ "$path" = settings ] && { path=/; screen=',"screen":{"click":"header .v2-actions button[aria-haspopup=\"dialog\"], [data-testid=mihrab-settings]"}'; }
     [ -n "$eid" ] && kept="\"muslim.hijri.server.v1\":\"$(word "$eid" | sed 's/"/\\"/g')\""
-    hook "$(printf '{"at":"%sT%s:00+03:00","lang":"%s","place":%s,"path":"%s"%s,"store":{%s}}' "${day:-2026-12-24}" "$time" "$lang" "$PLACE" "$path" "${down:+,\"scroll\":$down}" "$kept")"
+    hook "$(printf '{"at":"%sT%s:00+03:00","lang":"%s","place":%s,"path":"%s"%s,"store":{%s}%s}' "${day:-2026-12-24}" "$time" "$lang" "$PLACE" "$path" "${down:+,\"scroll\":$down}" "$kept$look" "$screen")"
     # the first start is the slow one (the web view's own first run): the app shown once before the first shot
     [ $first = 1 ] && { sim launch "$UDID" "$ID" > /dev/null; sleep 30; first=0; }
     # a word is read as the app starts: once to keep it, then the shot's own start
@@ -189,7 +194,7 @@ shots() {
       sleep 5
     done
     sleep 3
-    if sim io "$UDID" screenshot "$OUT/$name.png" > /dev/null 2>&1; then echo "shot $name $time $path $lang ${day:-} ${down:-} (try $try)" >> "$RES"; n=$((n + 1)); else echo "no shot $name" >> "$RES"; fi
+    if sim io "$UDID" screenshot "$OUT/$name.png" > /dev/null 2>&1; then echo "shot $name $time $path $lang ${look:+(the look asked for)} ${screen:+(settings)} ${day:-} ${down:-} (try $try)" >> "$RES"; n=$((n + 1)); else echo "no shot $name" >> "$RES"; fi
   done < <(printf '%s\n' "${LIST:-}" | tr ';' '\n' | sed 's/^ *//')
   [ $n -gt 0 ]
 }
