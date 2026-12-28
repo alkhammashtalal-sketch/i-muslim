@@ -242,10 +242,10 @@
 .lp #main .lsn .dots {
   flex-wrap: nowrap;
   gap: 2px;
-  gap: min(2px, 1%);
+  gap: min(2px, max(1px, (100% - 130px) * 99)); /* 2, or 1 under 130 of room: never a fraction, which the screen draws as gaps of 1, 2 and 3 side by side */
   width: 100%;
 }
-/* a long lesson (the Hajj's 26, a prayer's 29) keeps one row, clear of both buttons: the dashes give way down to 1 px, and the room between them */
+/* a long lesson (the Hajj's 26, a prayer's 29) keeps one row, clear of both buttons: the dashes give way down to 1 px, the room between them to 1 */
 .lp #main .lsn .dots i {
   flex: 0 1 7px;
   min-width: 1px;
