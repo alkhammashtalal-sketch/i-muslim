@@ -482,6 +482,7 @@ for (const width of [320, 375, 390, 430])
 // ── T8 ──
 test('T8: outside the sky box and inside the disc the painting is as painted, at every state (ar and en, 390 and 320)', async ({ browser }) => {
   test.setTimeout(900_000)
+  const fell: string[] = []
   for (const lang of ['ar', 'en'])
     for (const width of [390, 320])
       for (const [state, hhmm] of SIX) {
@@ -497,17 +498,7 @@ test('T8: outside the sky box and inside the disc the painting is as painted, at
         const bare = await page.addStyleTag({ content: '.sky-l { display: none !important; }' })
         await frames(page)
         const without = (await page.screenshot({ clip: box })).toString('base64')
-        const later: string[] = []
-        for (const ms of [120, 600]) {
-          await page.waitForTimeout(ms)
-          later.push((await page.screenshot({ clip: box })).toString('base64'))
-        }
         await bare.evaluate((t) => t.remove())
-        await frames(page)
-        for (const ms of [120, 600]) {
-          await page.waitForTimeout(ms)
-          later.push((await page.screenshot({ clip: box })).toString('base64'))
-        }
         // Compared in a page of its own (the pixels stay there): the largest difference outside the sky box and in the disc.
         const d = await page.context().newPage()
         const cmp = (P: string, Q: string) => d.evaluate(
@@ -567,17 +558,33 @@ test('T8: outside the sky box and inside the disc the painting is as painted, at
           [P, Q, box.width] as const,
         )
         const { maxOut, maxDisc } = await cmp(withSky, without)
-        const say = async (P: string, Q: string) => {
-          const x = await cmp(P, Q)
-          return `${x.maxOut}/${x.maxDisc} n${x.n} [${x.where}] @${x.first} of ${x.size}`
+        if (maxOut > 1 || maxDisc > 1) {
+          const later: string[] = []
+          for (const ms of [60, 600]) {
+            await page.waitForTimeout(ms)
+            later.push((await page.screenshot({ clip: box })).toString('base64'))
+          }
+          const again = await page.addStyleTag({ content: '.sky-l { display: none !important; }' })
+          await frames(page)
+          for (const ms of [0, 600]) {
+            await page.waitForTimeout(ms)
+            later.push((await page.screenshot({ clip: box })).toString('base64'))
+          }
+          await again.evaluate((t) => t.remove())
+          const say = async (P: string, Q: string) => {
+            const x = await cmp(P, Q)
+            return `${x.maxOut}/${x.maxDisc} n${x.n} [${x.where}] @${x.first}`
+          }
+          console.log(`SKYT8 ${state} ${lang} ${width} y${box.y} | first with/without ${await say(withSky, without)} | first with/settled with ${await say(withSky, later[1])} | with +60/+660 ${await say(later[0], later[1])} | first without/settled without ${await say(without, later[3])} | settled both ${await say(later[1], later[3])}`)
+          fs.mkdirSync('test-results', { recursive: true })
+          for (const [k, x] of [['with', withSky], ['without', without], ['with-settled', later[1]], ['without-settled', later[3]]] as const) fs.writeFileSync(`test-results/t8-${state}-${lang}-${width}-${k}.png`, Buffer.from(x, 'base64'))
+          fell.push(`${state} ${lang} ${width}: ${maxOut}/${maxDisc}`)
         }
-        console.log(`SKYT8 ${state} ${lang} ${width} y${box.y} | with/without ${await say(withSky, without)} | without/+120 ${await say(without, later[0])} | without/+720 ${await say(without, later[1])} | with/with after ${await say(withSky, later[3])} | after both ${await say(later[1], later[3])}`)
-        fs.mkdirSync('test-results', { recursive: true })
-        if (maxOut > 1) for (const [k, x] of [['with', withSky], ['without', without], ['without-later', later[1]], ['with-later', later[3]]] as const) fs.writeFileSync(`test-results/t8-${state}-${lang}-${width}-${k}.png`, Buffer.from(x, 'base64'))
         await d.close()
         expect([maxOut, maxDisc], `${state} ${lang} ${width}: outside the sky, in the disc`).toEqual([expect.any(Number), expect.any(Number)])
         await ctx.close()
       }
+  expect(fell).toEqual([])
 })
 
 // ── T9 ──
