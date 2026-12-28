@@ -605,16 +605,6 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
                       <WorldSettings world={settings.world} content={settings.content} onSupport={(content) => update({ content })} />
                     </div>
                   )}
-                  {/* «الاهتزاز» of the adhkar: nothing unless VITE_ADHKAR_FOCUS=1 */}
-                  <div data-sp-scan className="sp-sub">
-                    <AdhkarHapticsRow lang={lang} />
-                  </div>
-                  {/* «ضبط التاريخ الهجري» (Ramadan 1.4.0, r140/spec.md §5): the calendar's own sheet from a row here */}
-                  <div className="sp-dev" data-sp-scan>
-                    <Suspense fallback={null}>
-                      <HijriSettings lang={lang} />
-                    </Suspense>
-                  </div>
                 </div>
                 {/* «نمط التصميم» then «المظهر» (VITE_THEME_INK): the search finds them by these keys */}
                 {import.meta.env.VITE_THEME_INK === 'on' && StyleSettings ? (
@@ -698,6 +688,24 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
                       {fontLabel(f)}
                     </button>
                   ))}
+                </div>
+              </section>
+
+              {/* the rest of «عام», under the three cards: the approved order is the language, then the cards (Talal, 15 December
+                  01:55, relay topics/settings-premium.md). The rows added since stood between the two, and a small phone's
+                  first screen showed no card */}
+              <section className="sp-group" data-sp-group={groups.general} data-testid="sp-group-more">
+                <div className="sp-box">
+                  {/* «الاهتزاز» of the adhkar: nothing unless VITE_ADHKAR_FOCUS=1 */}
+                  <div data-sp-scan className="sp-sub">
+                    <AdhkarHapticsRow lang={lang} />
+                  </div>
+                  {/* «ضبط التاريخ الهجري» (Ramadan 1.4.0, r140/spec.md §5): the calendar's own sheet from a row here */}
+                  <div className="sp-dev" data-sp-scan>
+                    <Suspense fallback={null}>
+                      <HijriSettings lang={lang} />
+                    </Suspense>
+                  </div>
                 </div>
               </section>
 
