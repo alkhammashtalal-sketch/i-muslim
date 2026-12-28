@@ -204,6 +204,11 @@ function settle(choice: JourneyChoice): 'fresh' | 'upgrade' {
   return kind
 }
 
+/** How long the page then waits for the plan to be made again. Its two buttons are held meanwhile, so a native side that is slow or
+ *  never answers must not keep it up (it stood more than two minutes after the last answer on a simulator that had stopped:
+ *  run 52198146733); the plan goes on being made behind it, in its own queue (device.ts). */
+export const PLAN_MS = 4000
+
 /** «موافق، ابدأ»: each permission in turn (`onStep` for «٢ من ٣»), then the plan made again. */
 export async function startJourney(lang: string, choice: JourneyChoice, onStep?: (n: number, total: number) => void): Promise<Awaited<ReturnType<typeof runJourney>>> {
   const d = choice.device ?? (await probeDevice())
@@ -217,7 +222,10 @@ export async function startJourney(lang: string, choice: JourneyChoice, onStep?:
   }
   const deps: JourneyDeps = { check, request: requestPerm, after: (p, s) => afterStep(p, s, lang, fajr), load: loadLedger, save: saveLedger }
   const r = await runJourney(steps, deps, kind)
-  await (await import('./device')).rescheduleAlerts(lang)
+  let timer: ReturnType<typeof setTimeout> | undefined
+  const plan = (await import('./device')).rescheduleAlerts(lang).catch(() => 0)
+  await Promise.race([plan, new Promise((done) => (timer = setTimeout(done, PLAN_MS)))])
+  clearTimeout(timer)
   return r
 }
 
