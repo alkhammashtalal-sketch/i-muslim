@@ -47,7 +47,7 @@ const LINES = [
   ['next', '.oh-next'],
 ] as const
 
-/** Sets the page's air now, once its fonts are in, and when its size or the band's changes; `onFoot` is told the units the
+/** Sets the page's air now, once its fonts are in, and when its size, the band's or the compass's word's changes; `onFoot` is told the units the
  *  hero's foot gives. Returns the clean-up. */
 export function watchAir(page: HTMLElement, onFoot?: (cut: number) => void): () => void {
   const put = (name: string, v: string | null) => (v == null ? page.style.removeProperty(`--oa-${name}`) : page.style.setProperty(`--oa-${name}`, v))
@@ -121,7 +121,8 @@ export function watchAir(page: HTMLElement, onFoot?: (cut: number) => void): () 
   soon()
   afterFonts(again)
   const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(again) : null
-  for (const el of page.querySelectorAll('.mh-next .mh-band-title, .mh-next .mh-band-h')) ro?.observe(el)
+  // (and the word under the medallion: on a short screen it has no place till the compass points, and then takes a line of the room)
+  for (const el of page.querySelectorAll('.mh-next .mh-band-title, .mh-next .mh-band-h, .mh-qlabel')) ro?.observe(el)
   window.addEventListener('resize', again)
   return () => {
     alive = false
