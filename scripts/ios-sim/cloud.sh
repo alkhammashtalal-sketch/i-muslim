@@ -76,6 +76,7 @@ build() {
   if [ "${CHECK:-}" = spotlight ]; then
     cp "$(cd "$(dirname "$0")" && pwd)/spotlight/title-why.ts" "$APP/web/src/title-why.ts"
     perl -0pi -e 's/\n  if \(t\.probe\) \{/\n  if ((t as { titles?: boolean }).titles) void import("\.\/title-why").then((m) => m.titleWhy())\n  if (t.probe) {/' "$APP/web/src/sky-test.ts"
+    python3 -I "$(cd "$(dirname "$0")" && pwd)/spotlight/title-why.py" "$APP/web/ios/App/App/TitleIndexPlugin.swift" || { echo "the plugin's steps could not be told" >> "$RES"; return 1; }
     grep -q 'm.titleWhy()' "$APP/web/src/sky-test.ts" || { echo "the titles' question is not in the test hook" >> "$RES"; return 1; }
   fi
   # a branch from before the test hook's «path» (the store's line of 1.3.5): that one line, in the test hook alone, which
@@ -437,7 +438,7 @@ spotlight() {
   for i in 1 2; do
     log=$OUT/titles-$i.log
     (within 170 xcrun simctl launch --console-pty "$UDID" "$ID" > "$log" 2>&1) &
-    local n=0; until grep -aqE 'TITLEWHY (answer|refused|end)' "$log" 2> /dev/null || [ $n -ge 165 ]; do sleep 1; n=$((n + 1)); done
+    local n=0; until grep -aqE 'TITLEWHY end' "$log" 2> /dev/null || [ $n -ge 165 ]; do sleep 1; n=$((n + 1)); done
     sleep 8; sim terminate "$UDID" "$ID" > /dev/null 2>&1; wait $!
     echo "== the titles, start $i" >> "$RES"; grep -aoE 'TITLEWHY .*' "$log" | tr -d '\r' | cut -c1-420 >> "$RES"
   done
