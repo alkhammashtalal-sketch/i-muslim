@@ -47,7 +47,7 @@ const LINES = [
   ['next', '.oh-next'],
 ] as const
 
-/** Sets the page's air now, once its fonts are in, and when its size, the band's or the compass's word's changes; `onFoot` is told the units the
+/** Sets the page's air now, once its fonts are in, and when its size or the band's changes; `onFoot` is told the units the
  *  hero's foot gives. Returns the clean-up. */
 export function watchAir(page: HTMLElement, onFoot?: (cut: number) => void): () => void {
   const put = (name: string, v: string | null) => (v == null ? page.style.removeProperty(`--oa-${name}`) : page.style.setProperty(`--oa-${name}`, v))
@@ -99,7 +99,7 @@ export function watchAir(page: HTMLElement, onFoot?: (cut: number) => void): () 
     // on a short screen what is still lacking then comes from the air over the first line, down to a point: the medallion there
     // is no line
     const first = short ? Math.max(1, AIR.short.first - Math.max(0, lackOf(room, must(lines), short))) : undefined
-    // the label's own air none where it is not shown (the hint, on a short screen)
+    // the label's own air none where it is not shown (on a short screen)
     put('label', '0px')
     marginsOf(short ? AIR.least : airOf(room, lines), lines, first).forEach((m, i) => put(shown[i][0], quarter(m)))
     // the title in the middle of the cartouche as drawn
@@ -121,8 +121,7 @@ export function watchAir(page: HTMLElement, onFoot?: (cut: number) => void): () 
   soon()
   afterFonts(again)
   const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(again) : null
-  // (and the word under the medallion: on a short screen it has no place till the compass points, and then takes a line of the room)
-  for (const el of page.querySelectorAll('.mh-next .mh-band-title, .mh-next .mh-band-h, .mh-qlabel')) ro?.observe(el)
+  for (const el of page.querySelectorAll('.mh-next .mh-band-title, .mh-next .mh-band-h')) ro?.observe(el)
   window.addEventListener('resize', again)
   return () => {
     alive = false

@@ -743,7 +743,7 @@ for (const [w, h, top, bottom, dpr] of [
       const name = `${when} ${lang}`
       expect(first.word, `${name}: the compass points`).toBe('active')
       expect(first.at[own ? 'big' : 'line'], name).toBeGreaterThan(400)
-      // the compass's word takes a line of a short screen: the large line's letters over the app's bar with it too
+      // the large line's letters over the app's bar with the compass pointing too, on the shortest phone as on the others
       if (own) {
         const bar = await page.evaluate(() => document.querySelector('.v2-nav')!.getBoundingClientRect().top)
         const big = (await lines(page)).big
@@ -779,8 +779,6 @@ for (const [w, h, top, bottom, dpr] of [
       await tell(`laid anew at the top, from ${down}`, now, 0)
     }
     await context.close()
-    console.log(['SCROLLED', w, h, out.length, ...out.map((x) => `\n    ${x}`)].join(' '))
-    if (out.length < 1e6) return
     expect(out).toEqual([])
   })
 
