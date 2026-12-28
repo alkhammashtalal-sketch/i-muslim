@@ -77,6 +77,12 @@ final class AskUITests: XCTestCase {
         sleep(3)
         let rest = XCUIScreen.main.screenshot()
         try? rest.pngRepresentation.write(to: URL(fileURLWithPath: "\(shots)/\(tag)-rest-sim.png"))
+        // a field that rests behind the floating bar (the reciters' search on the SE in Arabic): the page moved up first, as a person
+        // does, or the press is the bar's own (cloud run 52298371401 pressed «اسأل», and the home came)
+        for _ in 0..<3 where app.links.allElementsBoundByIndex.contains(where: { !$0.frame.isEmpty && $0.frame.intersects(field.frame) }) {
+            app.swipeUp(velocity: .slow)
+            sleep(2)
+        }
         let at = field.frame
         field.tap()
         let kb = app.keyboards.firstMatch
