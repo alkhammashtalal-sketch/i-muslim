@@ -288,12 +288,21 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
     if (!open || !el) return
     let alive = true
     let stop: (() => void) | undefined
+    const frames = skin ? skin.SETTINGS_FRAMES : SP_FRAMES
     void import('../../ink-nudge').then((m) => {
-      if (alive) stop = m.watchNudge(el, skin ? skin.SETTINGS_FRAMES : SP_FRAMES)
+      if (alive) stop = m.watchNudge(el, frames)
     })
     return () => {
       alive = false
       stop?.()
+      // the page stays as a style is chosen in it, and the other dress has other frames: one that is not among them would keep the padding
+      // this one's words were moved by
+      for (const sel of Object.keys(frames))
+        for (const n of el.querySelectorAll<HTMLElement>(sel.replace('.sp-inked ', '')))
+          for (const x of [n, ...n.children] as HTMLElement[]) {
+            x.style.padding = ''
+            x.style.translate = ''
+          }
     }
   }, [open, skin])
 

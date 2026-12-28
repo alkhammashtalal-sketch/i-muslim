@@ -18,6 +18,10 @@ export const SETTINGS_FRAMES: Record<string, InkAxes> = {
   '.sp-inked .sp-ck': 'both',
   '.sp-inked .ik-ib': 'both',
   '.sp-inked .btn': 'both',
+  // the rows, each between two hairlines, as the sources' (ink-frames-rules8.ts SOURCES_INK): «المظهر» stood 2.3 px low in Arabic, a few of
+  // the others 1.3 to 1.8 px high or low in English, Urdu and French (the Mac's fonts, 52367211338)
+  '.sp-inked .sts-look-row': 'y',
+  '.sp-inked .sp-main .sp-row': 'y',
 }
 
 /** The kit's head (kit/Page.tsx), whose «back» closes the page. */
