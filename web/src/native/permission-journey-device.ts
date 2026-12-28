@@ -159,7 +159,8 @@ async function afterStep(p: Perm, s: PermState, lang: string, fajr: boolean): Pr
   if (p === 'location') {
     const L = await import('../daily/location')
     if (L.savedPlace()) return
-    const place = await L.locate()
+    // (just allowed: read, not asked again)
+    const place = await L.locate(undefined, false)
     L.savePlace(place)
     L.clearPendingPlace()
     window.dispatchEvent(new Event(L.PLACE_EVENT))
