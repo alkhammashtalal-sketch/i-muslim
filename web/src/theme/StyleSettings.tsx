@@ -96,9 +96,12 @@ export default function StyleSettings() {
                 {s.appearanceTitle}
               </span>
               <span className="sts-look-v">{label[prefs.appearance]}</span>
-              <svg className="sts-look-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
-                <path d="M14.5 6.5 9 12l5.5 5.5" />
-              </svg>
+              {/* (in a box of its own that draws nothing: the row is centred by its words, ink-nudge.ts, and the arrow stays in its middle) */}
+              <span className="sts-look-end">
+                <svg className="sts-look-chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true" focusable="false">
+                  <path d="M14.5 6.5 9 12l5.5 5.5" />
+                </svg>
+              </span>
             </button>
           </h3>
           <div id={`${lookId}-four`} hidden={!open}>

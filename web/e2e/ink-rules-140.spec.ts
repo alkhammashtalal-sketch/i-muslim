@@ -123,8 +123,9 @@ for (const lang of ['ar', 'en', 'ur', 'fr'] as const) test(`«المصادر» i
   expect(r.bad).toEqual([])
 })
 
-// The settings' rows in «حبر», each between two hairlines as the sources' are: «المظهر» alone draws a line over it too, so the measure below
-// saw that one only, and only once it stood on the first screen (52356442029: 2.4 px low in Arabic). All of them, by the Mac's fonts.
+// The settings' own rows in «حبر» (.sp-row and «المظهر»), each between two hairlines as the sources' are: «المظهر» alone draws a line over it
+// too, so the measure below saw that one only, and only once it stood on the first screen (52356442029: 2.4 px low in Arabic). By the Mac's
+// fonts. (Not the device components' rows, .row and .v2-set-row: the vibration, the Hijri date, the alerts.)
 for (const lang of ['ar', 'en', 'ur', 'fr'] as const) test(`«الإعدادات» in «حبر»: every row's words in the row's middle by their ink, ${lang}`, async ({ page }) => {
   test.skip(process.platform === 'linux', "the ink is measured with the Mac's font engine (Linux draws it 1.5–2 px off)")
   test.setTimeout(240_000)
@@ -150,14 +151,15 @@ test('«الإعدادات» in «حبر»: a row’s arrow stays in its middle 
       [...d.querySelectorAll<HTMLElement>('.sp-main .sp-row, .sts-look-row')].map((r) => {
         const b = r.getBoundingClientRect()
         const cs = getComputedStyle(r)
-        const svg = [...r.children].find((c) => c instanceof SVGSVGElement)
-        const v = svg?.getBoundingClientRect()
-        return { name: r.textContent!.trim().slice(0, 20), own: r.style.paddingTop, pad: [cs.paddingTop, cs.paddingBottom].join(' '), arrow: v && getComputedStyle(svg!).position === 'absolute' ? Math.abs((v.top + v.bottom) / 2 - (b.top + b.bottom - parseFloat(cs.borderBottomWidth) + parseFloat(cs.borderTopWidth)) / 2) : 0, moved: svg ? (svg as SVGElement).style.translate : '' }
+        const v = r.querySelector<SVGElement>(':scope > .sts-look-end svg, :scope > .sp-e svg')?.getBoundingClientRect()
+        const mid = (b.top + parseFloat(cs.borderTopWidth) + b.bottom - parseFloat(cs.borderBottomWidth)) / 2
+        return { name: r.textContent!.trim().slice(0, 20), own: r.style.paddingTop, pad: [cs.paddingTop, cs.paddingBottom].join(' '), arrow: v?.height ? Math.abs((v.top + v.bottom) / 2 - mid) : null, moved: [...r.children].some((c) => !!(c as HTMLElement).style.translate) }
       }),
     )
   await expect.poll(async () => (await rows()).filter((r) => r.own).length, { timeout: 15_000 }).toBeGreaterThanOrEqual(1)
   const ink = await rows()
-  expect(ink.filter((r) => r.arrow > 1)).toEqual([])
+  expect(ink.filter((r) => r.arrow !== null).length).toBeGreaterThanOrEqual(5)
+  expect(ink.filter((r) => (r.arrow ?? 0) > 1)).toEqual([])
   await page.locator('[data-style-choice="ornate"]').click()
   await page.locator('.sp-ornate .sp-main .sp-row').first().waitFor({ timeout: 20_000 })
   await page.waitForTimeout(900)

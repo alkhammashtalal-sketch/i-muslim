@@ -223,6 +223,9 @@
   text-align: end;
   color: var(--muted);
 }
+.sts-look-end {
+  display: contents;
+}
 .sts-look-chev {
   position: absolute;
   inset-block: 0;
