@@ -119,9 +119,18 @@ export function KaabaMedal({ place, lang, onLabel }: { place: LatLng | null; lan
   const state = kaabaStateOf(gem, has)
   const angle = arrowAngle(state, gem)
   const deg = place ? num(Math.round(qiblaBearing(place)) % 360, lang) : ''
-  const text = state === 'facing' ? t.facing : state === 'active' ? qiblaDegText(t.qiblaDeg, deg, langMeta(lang).dir === 'rtl') : t.tapToEnable
+  // the word under it, read by the page's own measure (foot.ts): while the compass rests, off the screen or behind another app, and till
+  // it reads again, the word is the one it had, so the page is not laid anew under a finger that only scrolls by (and on a short phone,
+  // whose hint is not shown in Ramadan, moved by a line). «facing» is true of the moment alone: it rests as the bearing.
+  const rests = has && (gem.sensor === 'off' || gem.sensor === 'starting')
+  const had = useRef<KaabaState | null>(null)
+  const word = rests && had.current ? (had.current === 'facing' ? 'active' : had.current) : state
+  useEffect(() => {
+    had.current = word
+  }, [word])
+  const text = word === 'facing' ? t.facing : word === 'active' ? qiblaDegText(t.qiblaDeg, deg, langMeta(lang).dir === 'rtl') : t.tapToEnable
   const aria = state === 'facing' ? t.ariaFacing : state === 'active' ? fill(t.ariaActive, { deg }) : t.ariaOff
-  useEffect(() => onLabel({ state, text }), [state, text]) // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => onLabel({ state: word, text }), [word, text]) // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <button ref={btn} type="button" className="mh-medal" aria-label={aria} onClick={() => openToday(QIBLA_PATH)} data-testid="mihrab-kaaba" data-state={state} data-sensor={gem.sensor}>
       <Medal state={state} angle={angle} />

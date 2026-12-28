@@ -662,8 +662,8 @@ test('while the question is typed in, the home keeps its place, whatever the key
   expect(short, 'measured once the field is left').not.toBe(rest)
 })
 
-// The home read further down: the medallion leaves the screen, its compass rests and its word is the hint again, and the lines under the
-// belt are laid anew; so they are at each minute. Chrome keeps the page under the finger while they are laid (its scroll anchoring), so
+// The home read further down: the medallion left the screen, its compass rested, its word was the hint again, and the lines under the
+// belt were laid anew (the word stays now: Kaaba.tsx); so they are at each minute. Chrome keeps the page under the finger while they are laid (its scroll anchoring), so
 // what was read of the scroll before is not the page's place after: the home sent back from 800 points down to 481, the next prayer's
 // line 272 points over its place (Android 10 and 14, runs 52187148912 and 52165175874; Chrome, 52198739343). Its screen as a phone's:
 // a desktop's Chrome of one point a pixel did none of it from 560 points down.
@@ -709,21 +709,22 @@ for (const [w, h, top, bottom, dpr] of [
       const name = `${when} ${lang}`
       expect(first.word, `${name}: the compass points`).toBe('active')
       expect(first.at[when === 'normal' ? 'line' : 'big'], name).toBeGreaterThan(400)
-      const same = async (what: string, scroll: number, word: string) => {
+      const same = async (what: string, scroll: number) => {
         const now = await laid()
-        if (now.word !== word || Math.abs(now.scroll - scroll) > 2 || !near(first.at, now.at)) out.push(`${name} ${what}: ${JSON.stringify(first)}, now ${JSON.stringify(now)}`)
+        // (the word under the medallion too: the compass rests while it is off the screen, and the bearing is true as ever)
+        if (now.word !== 'active' || Math.abs(now.scroll - scroll) > 2 || !near(first.at, now.at)) out.push(`${name} ${what}: ${JSON.stringify(first)}, now ${JSON.stringify(now)}`)
       }
       await page.evaluate((y) => (document.querySelector('main')!.scrollTop = y), down)
       await page.waitForTimeout(700)
-      await same(`${down} down`, down, 'off')
+      await same(`${down} down`, down)
       for (let i = 0; i < 2; i++) {
         await page.clock.fastForward(61_000)
         await page.waitForTimeout(400)
-        await same(`${down} down, ${i + 1} minutes later`, down, 'off')
+        await same(`${down} down, ${i + 1} minutes later`, down)
       }
       await page.evaluate(() => (document.querySelector('main')!.scrollTop = 0))
       await page.waitForTimeout(700)
-      await same(`at the top again from ${down}`, 0, 'active')
+      await same(`at the top again from ${down}`, 0)
     }
     await context.close()
     expect(out).toEqual([])
