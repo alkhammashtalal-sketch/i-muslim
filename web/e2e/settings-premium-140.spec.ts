@@ -237,7 +237,10 @@ async function rowsOf(page: Page) {
     if (!/^(ja|zh|th)/.test(document.documentElement.lang)) {
       const walk = document.createTreeWalker(root, NodeFilter.SHOW_TEXT)
       for (let t = walk.nextNode() as Text | null; t; t = walk.nextNode() as Text | null) {
-        if (!t.data.trim() || !seen(t.parentElement!)) continue
+        // a word kept from a screen reader by itself is read by the eye all the same («معاينة»); a whole picture kept from it is not text
+        const own = t.parentElement!
+        const eye = own.getAttribute('aria-hidden') === 'true' ? own.parentElement! : own
+        if (!t.data.trim() || !seen(eye) || own.offsetWidth <= 1) continue
         for (const m of t.data.matchAll(/[\p{L}\p{M}\p{N}'’]{2,}/gu)) {
           let top: number | null = null
           for (let i = m.index; i < m.index + m[0].length; i++) {
