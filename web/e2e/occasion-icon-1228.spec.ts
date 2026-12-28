@@ -169,7 +169,9 @@ test('«no»: the icon stays, and it is not asked again; the settings’ row tur
 })
 
 /** The medallion's painting as drawn, against the same without its soft edge: how far the first column of it that is seen stands from the flat
- *  ground beside it (the greater side, 0 to 255), and how much of the painting inside its edges is changed. */
+ *  ground beside it (the greater side, 0 to 255), and how much of the painting inside its edges is changed: against the same painting with a mask
+ *  that hides nothing, so that what is measured is the softness alone. (Against no mask at all, 0.02 to 0.12 % of its points are up to 5 levels
+ *  apart at some sizes, runs 52349195846 and 52353547809: the browser lays a masked picture on a layer of its own.) */
 const edge = async (page: Page) => {
   const clip = await page.evaluate(() => {
     const r = document.querySelector('.up-medal')!.getBoundingClientRect()
@@ -180,11 +182,16 @@ const edge = async (page: Page) => {
     page.evaluate((v) => {
       for (const k of ['mask-image', '-webkit-mask-image']) document.querySelector<HTMLElement>('.up-medal-art')!.style.setProperty(k, v)
     }, v)
+  await mask('linear-gradient(#000, #000)')
+  const clear = await page.screenshot({ clip, animations: 'disabled' })
+  // (the whole painting a hundredth dimmer: the measure must see that)
+  await mask('linear-gradient(rgb(0 0 0 / 0.99), rgb(0 0 0 / 0.99))')
+  const dim = await page.screenshot({ clip, animations: 'disabled' })
   await mask('none')
   const bare = await page.screenshot({ clip, animations: 'disabled' })
   await mask('')
   return page.evaluate(
-    async ([a, b]) => {
+    async ([a, b, c, e]) => {
       const px = async (s: string) => {
         const im = await createImageBitmap(new Blob([Uint8Array.from(atob(s), (c) => c.charCodeAt(0))], { type: 'image/png' }))
         const c = Object.assign(document.createElement('canvas'), { width: im.width, height: im.height })
@@ -192,7 +199,7 @@ const edge = async (page: Page) => {
         g.drawImage(im, 0, 0)
         return g.getImageData(0, 0, im.width, im.height)
       }
-      const [da, db] = [await px(a), await px(b)]
+      const [da, db, dc, de] = [await px(a), await px(b), await px(c), await px(e)]
       const art = document.querySelector('.up-medal-art')!.getBoundingClientRect()
       const k = da.width / innerWidth
       const [left, right] = [Math.ceil(art.left * k), Math.floor(art.right * k) - 1]
@@ -204,22 +211,19 @@ const edge = async (page: Page) => {
       }
       const apart = (d: ImageData, x: number, ground: number) => Math.max(...mean(d, x).map((v, i) => Math.abs(v - mean(d, ground)[i]!)))
       const step = (d: ImageData) => (left < 2 ? 0 : Math.max(apart(d, left, 0), apart(d, right, d.width - 1)))
-      // the greatest change, and the share of the points changed by more than one level
-      const changed = (from: number, to: number) => {
-        let [most, many, all] = [0, 0, 0]
+      // the greatest change
+      const changed = (one: ImageData, other: ImageData, from: number, to: number) => {
+        let most = 0
         for (let y = 0; y < da.height; y++)
-          for (let x = Math.max(0, from); x < Math.min(da.width, to); x++) {
-            const d = Math.max(...[0, 1, 2].map((i) => Math.abs(da.data[(y * da.width + x) * 4 + i]! - db.data[(y * da.width + x) * 4 + i]!)))
-            most = Math.max(most, d)
-            all++
-            if (d > 1) many++
-          }
-        return { most, share: many / all }
+          for (let x = Math.max(0, from); x < Math.min(da.width, to); x++)
+            for (const i of [0, 1, 2]) most = Math.max(most, Math.abs(one.data[(y * da.width + x) * 4 + i]! - other.data[(y * da.width + x) * 4 + i]!))
+        return most
       }
       const nine = art.width * k * 0.09
-      return { strip: art.left, size: art.width, step: step(da), bare: step(db), inside: changed(Math.ceil(left + nine), Math.floor(right - nine)), whole: changed(0, da.width) }
+      const [from, to] = [Math.ceil(left + nine), Math.floor(right - nine)]
+      return { strip: art.left, size: art.width, step: step(da), bare: step(db), inside: changed(da, dc, from, to), dim: changed(de, dc, from, to), layer: changed(da, db, from, to), whole: changed(da, db, 0, da.width) }
     },
-    [drawn.toString('base64'), bare.toString('base64')] as const,
+    [drawn.toString('base64'), bare.toString('base64'), clear.toString('base64'), dim.toString('base64')] as const,
   )
 }
 
@@ -243,11 +247,12 @@ test('the medallion goes into its ground with no edge of a square seen where it 
       await page.waitForTimeout(300)
       const e = await edge(page)
       const at = `${name} ${w}×${h} ${font}: the painting ${e.size.toFixed(1)} wide, ${e.strip.toFixed(1)} of ground a side`
-      console.log(`${at}; its edge ${e.step.toFixed(1)} from the ground (without the softness ${e.bare.toFixed(1)}); inside changed by ${e.inside.most}, by more than 1 on ${(e.inside.share * 100).toFixed(3)} %`)
+      console.log(`${at}; its edge ${e.step.toFixed(1)} from the ground (without the softness ${e.bare.toFixed(1)}); inside changed by ${e.inside} (a hundredth dimmer ${e.dim}, the layer ${e.layer})`)
       if (SHOTS) await page.screenshot({ path: `${SHOTS}/medal-${own ? 'ask' : 'new'}-${w}x${h}-${font}.png` })
       if (e.strip < -0.01) bad.push(`${at}: wider than the screen, or the page is not at its own scale`)
-      // (up to 5 of 255 in run 52349195846, on about 0.01 % of its points: a masked picture is sampled a hair apart)
-      if (e.inside.most > 8 || e.inside.share > 0.001) bad.push(`${at}: the painting itself is changed by ${e.inside.most}, on ${(e.inside.share * 100).toFixed(2)} % of it`)
+      if (e.inside > 1) bad.push(`${at}: the painting itself is changed by ${e.inside}`)
+      if (e.dim < 2) bad.push(`${at}: a dimmer painting is not seen (${e.dim}): the measure is wrong`)
+      if (e.layer > 8) bad.push(`${at}: the painting is another with a mask on it, by ${e.layer}`)
       // every strip, the hair's breadth of the commonest iPhones too (the review of 28 December): there the softness is 2 to 3 points wide,
       // and its first whole column already a third of the way in
       if (e.strip >= 0.5 && e.step > (e.strip < 2 ? e.bare / 2 : 3)) bad.push(`${at}: its edge is seen, ${e.step.toFixed(1)} from the ground`)
@@ -256,7 +261,7 @@ test('the medallion goes into its ground with no edge of a square seen where it 
         if (e.bare < 8) bad.push(`${at}: no edge to soften was found (${e.bare.toFixed(1)}): the measure is wrong`)
       } else if (e.strip < 0.5) {
         wide++
-        if (e.whole.most > 0) bad.push(`${at}: as wide as the screen, and changed by ${e.whole.most}`)
+        if (e.whole > 0) bad.push(`${at}: as wide as the screen, and changed by ${e.whole}`)
       }
     }
   }
