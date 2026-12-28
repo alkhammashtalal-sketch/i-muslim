@@ -23,6 +23,8 @@ import { FILES as QR_FILES, QR_URL } from '../../scripts/qr/make-site-qr.mjs'
 import { APP_STORE_URL as SITE_APP_STORE_URL, PLAY_STORE_URL as SITE_PLAY_STORE_URL, playButton } from '../../site/src/stores.js'
 import { APP_STORE_URL } from '../../web/src/native/share-text'
 import { JOURNEY_TEXT } from '../../web/src/native/journey-strings'
+import { SYNC_TEXT } from '../../web/src/storage/sync-strings'
+import { TODAY } from '../../web/src/v2/daily/strings-today'
 
 const ROOT = path.resolve(import.meta.dirname, '../..')
 const SITE = path.join(ROOT, 'site')
@@ -472,17 +474,33 @@ describe('the privacy policy', () => {
     expect(fs.readFileSync(path.join(ROOT, 'web/src/native/first-run-defaults.ts'), 'utf8')).toContain('export const DEFAULTS_LIVE = true')
     for (const p of POLICY) {
       const html = read(p.file)
-      const t = JOURNEY_TEXT[p.lang as keyof typeof JOURNEY_TEXT]
+      const t = JOURNEY_TEXT[p.lang]
+      // a button's name as the page writes one: in its own quotation marks (the words themselves are everyday words in some languages)
+      const named = (s: string, name: string) => s.split(new RegExp(`«\\s?${name.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s?»`)).length - 1
       const perms = html.slice(html.indexOf('id="p-perm"'), html.indexOf('id="p-delete"'))
       const device = html.slice(html.indexOf('id="p-device"'), html.indexOf('id="p-server"'))
       // the place, the notifications and the alarms among the permissions; the place and the notifications among what stays on the device
-      expect(perms.split(t.start).length - 1, `${p.file}: ${t.start}`).toBeGreaterThanOrEqual(3)
-      expect(device.split(t.start).length - 1, `${p.file}: ${t.start}`).toBeGreaterThanOrEqual(2)
-      expect(perms.split(t.later).length - 1, `${p.file}: ${t.later}`).toBeGreaterThanOrEqual(1)
-      expect((perms.match(/<li>/g) ?? []).length, p.file).toBe(4)
+      expect(named(perms, t.start), `${p.file}: ${t.start}`).toBeGreaterThanOrEqual(3)
+      expect(named(device, t.start), `${p.file}: ${t.start}`).toBeGreaterThanOrEqual(2)
+      expect(named(perms, t.later), `${p.file}: ${t.later}`).toBeGreaterThanOrEqual(1)
+      expect(named(device, t.later), `${p.file}: ${t.later}`).toBeGreaterThanOrEqual(1)
+      expect(named(perms, t.cardAllow), `${p.file}: ${t.cardAllow}`).toBe(1)
+      // «استعمل موقعي» by the name it has in the app, wherever the page names it: the place, the permission, the browser
+      for (const s of [device, perms, html.slice(html.indexOf('id="p-web"'), html.indexOf('id="p-change"'))]) expect(named(s, TODAY[p.lang].useMyLocation), `${p.file}: ${TODAY[p.lang].useMyLocation}`).toBeGreaterThanOrEqual(1)
+      // the place, the microphone, the notifications, the alarms, adding to Photos
+      expect((perms.match(/<li>/g) ?? []).length, p.file).toBe(5)
+      // and the copy in the person's own iCloud, with its switch (web/src/storage/cloud.ts)
+      expect(named(device, SYNC_TEXT[p.lang].label), `${p.file}: ${SYNC_TEXT[p.lang].label}`).toBe(1)
+      expect(visibleText(html), p.file).toMatch(/1[.,]4[.,]0|١٫٤٫٠|۱٫۴٫۰|۱\.۴\.۰|১\.৪\.০/)
     }
+    // the repository's document, both halves
+    const doc = fs.readFileSync(path.join(ROOT, 'docs/PRIVACY.md'), 'utf8')
+    expect(doc).not.toMatch(/asked only when you press|only when you press «use my location»|«استعمل موقعي» فقط، بنص الإذن|جرسًا أو مفتاح التذكير فقط/)
+    for (const w of ['موافق، ابدأ', 'OK, start']) expect(doc).toContain(w)
     for (const w of ['حين تضغط «استعمل موقعي» فقط', 'ولا يطلبه إلا بضغطك', 'كل إذن يُطلب حين تحتاجه']) expect(ar).not.toContain(w)
-    for (const w of ['only when you press «Use my location»', 'Each permission is asked for when it is needed']) expect(en).not.toContain(w)
+    // (of the browser it is true, and its own section says so)
+    const enApp = read('en/privacy.html').split('id="p-web"')[0]!
+    for (const w of ['only when you press «Use my location»', 'Each permission is asked for when it is needed']) expect(enApp).not.toContain(w)
   })
 
   it('names what the app asks our server for by itself, in every language: the announced date (closed too), the latest version, the texts', () => {

@@ -441,8 +441,8 @@ describe('the privacy policy: one line in each of the ten pages', () => {
       // its own section alone: the page's head has lines of its own (the link preview's tags, add-on 0072-add285)
       expect(dev.split('\n').length - device(before).split('\n').length, p).toBe(1)
       expect((dev.match(/<li>/g) ?? []).length - (device(before).match(/<li>/g) ?? []).length, p).toBe(1)
-      // and on the whole page one more since: «المنبّهات» among the device's permissions (28 December, site.test.ts)
-      expect((html.match(/<li>/g) ?? []).length - (before.match(/<li>/g) ?? []).length, p).toBe(2)
+      // and on the whole page two more since: «المنبّهات» and «الإضافة إلى صورك» among the device's permissions (28 December, site.test.ts)
+      expect((html.match(/<li>/g) ?? []).length - (before.match(/<li>/g) ?? []).length, p).toBe(3)
       expect(dev, p).toMatch(/«[^»]+»/)
       expect(html, p).not.toMatch(/<li><strong>[^<]*<\/strong>[^<]*!/)
     }
