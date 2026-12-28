@@ -627,8 +627,9 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
       const style = { setProperty: (k: string, v: string) => void (css[k] = v), ...(knows ? { overflowAnchor: '' } : {}) }
       const box = (top: number, bottom = top) => ({ getBoundingClientRect: () => ({ top, bottom }) })
       const scroller = { scrollTop, style, ...box(0) }
-      const page = { closest: () => scroller, querySelector: (q: string) => (q === '.mh-next-main' ? box(lineFoot - 60, lineFoot) : table ? box(lineFoot + 90) : null) }
-      const held = { current: null as null | { over: boolean; at: number } }
+      // (the next prayer's line, or an occasion's; the table ninety points under it, two hundred high; its section's foot thirty lower)
+      const page = { closest: () => scroller, querySelector: (q: string) => (q === '.mh-next-main, .oh-next' ? box(lineFoot - 60, lineFoot) : table ? { ...box(lineFoot + 90, lineFoot + 290), closest: () => box(lineFoot - 100, lineFoot + 320) } : null) }
+      const held = { current: null as null | { over: boolean; at: number; edge: string } }
       const it = new BeforeMinute({ of: 'now', hero: { current: { closest: () => page } }, held } as never)
       return { css, held, before: (of: string) => it.getSnapshotBeforeUpdate({ of }) }
     }
@@ -636,6 +637,10 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
     const down = stand(800, -120)
     down.before('a minute ago')
     expect([down.css, down.held.current?.over, down.held.current?.at]).toEqual([{ 'overflow-anchor': 'none' }, true, -30])
+    // the table over it as well: told by the foot of its section, so a line of the occasion that goes under the table moves nothing
+    const far = stand(800, -300)
+    far.before('a minute ago')
+    expect([far.held.current?.over, far.held.current?.at, far.held.current?.edge]).toEqual([true, 20, 'bottom'])
     // the line on the screen: held, and the scroll will not move
     const near = stand(200, 300)
     near.before('a minute ago')
@@ -648,7 +653,7 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
     // let go at every drawing of the page, whatever its measure did
     const foot = read('web/src/v2/home/mihrab/foot.ts')
     expect(foot).toMatch(/if \(by\) scroller\.scrollTop \+= by\s*\} finally \{\s*scroller\.style\.removeProperty\('overflow-anchor'\)\s*\}\s*\}\)\n/)
-    expect(read('web/src/v2/home/mihrab/MihrabHome.tsx')).toContain('{footOn && !onItsDay && <BeforeMinute {...said} hero={outer} />}')
+    expect(read('web/src/v2/home/mihrab/MihrabHome.tsx')).toContain('{footOn && <BeforeMinute {...said} hero={outer} />}')
   })
   it('the occasion’s line under the prayers’ table: not on the Eid’s day, whose band names it; by its night, and in Ramadan for the occasion after, as before', async () => {
     const { saidInBand } = await import('../../web/src/v2/home/occasions')

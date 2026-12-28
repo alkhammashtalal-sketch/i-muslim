@@ -96,22 +96,25 @@ export function still(page: HTMLElement, measure: () => void) {
   }
 }
 
-/** The page before its next prayer's line is said anew: its scroller, held; whether that line is over what is seen; and the place of the
- *  prayers' table under it on the screen. */
-export type Held = { scroller: HTMLElement; over: boolean; table: HTMLElement; at: number }
+/** The page before the lines under its belt are said anew: its scroller, held; whether they are over what is seen; and the place on the
+ *  screen of what is seen first under them: the prayers' table, or the foot of its section where the table is over it too. */
+export type Held = { scroller: HTMLElement; over: boolean; of: HTMLElement; edge: 'top' | 'bottom'; at: number }
 /** How far the scroll goes with the lines over what is seen, so that it stays under the finger. Pure. */
 export const followed = (over: boolean, was: number, is: number): number => (over ? Math.round(is - was) : 0)
 /** The scroll held from before the line's new words are on the page. They are first laid at the size the old ones had, and the hero's own
  *  measure lays them so before useFoot's: «in 2 hours 59 minutes» for «in 3 hours» came to two rows there, Chrome sent the scroll on by a
  *  row, and the line was then brought back to one with the scroll held: what was under the finger went 45 to 68 points up, one hour's turn
- *  in eighteen (run 52210347607). Where the scroll is not moved by the browser (the iPhone), or is at the top, there is nothing to hold. */
+ *  in eighteen (run 52210347607). And so in Ramadan at Maghrib and at Fajr, when the count is another's (occ-air.ts lays its lines). Where the scroll is not moved by the browser (the iPhone), or is at the top, there is nothing to hold. */
 export class BeforeMinute extends Component<{ of: string; hero: RefObject<HTMLElement | null>; held: RefObject<Held | null> }> {
   getSnapshotBeforeUpdate(was: { of: string }) {
     const page = was.of === this.props.of ? null : this.props.hero.current?.closest<HTMLElement>('.mh-page')
     const scroller = page?.closest<HTMLElement>('.scroll')
-    const [line, table] = [page?.querySelector('.mh-next-main'), page?.querySelector<HTMLElement>('.mh-table')]
+    const [line, table] = [page?.querySelector('.mh-next-main, .oh-next'), page?.querySelector<HTMLElement>('.mh-table')]
     if (!scroller || !line || !table || scroller.scrollTop <= 0 || !('overflowAnchor' in scroller.style)) return null
-    this.props.held.current = { scroller, over: line.getBoundingClientRect().bottom <= scroller.getBoundingClientRect().top, table, at: table.getBoundingClientRect().top }
+    const top = scroller.getBoundingClientRect().top
+    const passed = table.getBoundingClientRect().bottom <= top
+    const [of, edge] = [(passed && table.closest<HTMLElement>('.mh-next')) || table, passed ? 'bottom' : 'top'] as const
+    this.props.held.current = { scroller, over: line.getBoundingClientRect().bottom <= top, of, edge, at: of.getBoundingClientRect()[edge] }
     scroller.style.setProperty('overflow-anchor', 'none')
     return null
   }
@@ -354,10 +357,10 @@ export function useFoot(
     before.current = null
     measured.current = false
     if (!was) return
-    const { scroller, over, table, at } = was
+    const { scroller, over, of, edge, at } = was
     try {
       if (!done) anew.current?.()
-      const by = followed(over && table.isConnected, at, table.getBoundingClientRect().top)
+      const by = followed(over && of.isConnected, at, of.getBoundingClientRect()[edge])
       if (by) scroller.scrollTop += by
     } finally {
       scroller.style.removeProperty('overflow-anchor')
