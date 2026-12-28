@@ -61,8 +61,11 @@ final class AskUITests: XCTestCase {
         guard icon.exists, icon.isHittable else { check(false, "\(name): the icon is on the Home Screen"); return [] }
         let img = icon.screenshot().image
         try? icon.screenshot().pngRepresentation.write(to: URL(fileURLWithPath: "\(shots)/icon-\(name).png"))
-        // the upper square alone: the name under it is the same for all
-        guard let cg = img.cgImage, let sq = cg.cropping(to: CGRect(x: 0, y: 0, width: min(cg.width, cg.height), height: min(cg.width, cg.height))) else { return [] }
+        // the icon alone, within its round corners: the name under it is the same for all, and the wallpaper round it is another where the
+        // icon stands in another place (run 52232728058: the same icon, 2.4 apart by its corners; within them 0.0, and the lantern 14)
+        guard let cg = img.cgImage else { return [] }
+        let side = CGFloat(min(cg.width, cg.height)), edge = (side * 0.14).rounded()
+        guard let sq = cg.cropping(to: CGRect(x: edge, y: edge, width: side - 2 * edge, height: side - 2 * edge)) else { return [] }
         var px = [UInt8](repeating: 0, count: 32 * 32 * 4)
         px.withUnsafeMutableBytes { p in
             let c = CGContext(data: p.baseAddress, width: 32, height: 32, bitsPerComponent: 8, bytesPerRow: 128, space: CGColorSpaceCreateDeviceRGB(), bitmapInfo: CGImageAlphaInfo.premultipliedLast.rawValue)!

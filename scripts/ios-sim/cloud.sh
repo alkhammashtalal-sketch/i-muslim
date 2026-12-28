@@ -275,7 +275,13 @@ icon() {
   away
   # (that word is read as the app starts, so it is opened once before; on another page, for the icon turns with the home at rest)
   day 2027-03-09T10:00:00 "\"muslim.hijri.server.v1\":\"$(word fitr:2027-03-09 | sed 's/"/\\"/g')\"" ',"path":"/today/times"'
-  sim launch "$UDID" "$ID" > /dev/null; sleep 40; sim terminate "$UDID" "$ID" > /dev/null 2>&1
+  # (closed when the phone holds the word, not after a count of seconds: run 52232728058, a slow machine, was closed before it, and that
+  # Eid was announced to nobody: the home had no star, and the person's own icon came back, as it should without an announcement)
+  sim launch "$UDID" "$ID" > /dev/null; sleep 40
+  local prefs; prefs="$(sim get_app_container "$UDID" "$ID" data)/Library/Preferences/$ID.plist"
+  for _ in $(seq 1 60); do plutil -p "$prefs" 2> /dev/null | grep -F 'hijri.server' | grep -q eidFitr && break; sleep 5; done
+  if plutil -p "$prefs" 2> /dev/null | grep -F 'hijri.server' | grep -q eidFitr; then echo "   the phone holds the Eid's announcement" >> "$RES"; else echo "FAIL the check's own: the phone never held the Eid's announcement" >> "$RES"; bad=1; fi
+  sim terminate "$UDID" "$ID" > /dev/null 2>&1; sleep 3
   day 2027-03-09T10:00:00 "\"muslim.hijri.server.v1\":\"$(word fitr:2027-03-09 | sed 's/"/\\"/g')\""
   press testEid icon || bad=1; turned "the Fitr"
   day 2027-03-12T10:00:00; press testBack icon || bad=1; turned "the way back"
