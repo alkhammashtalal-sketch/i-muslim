@@ -279,6 +279,9 @@ icon() {
   day 2027-02-11T10:00:00; press testStays icon || bad=1
   # the Fitr as announced: the server's word as the phone keeps it, and the server itself (which has none) out of reach
   away
+  # its answer may be kept for 300 s, and a phone not started anew gave the app that one, of Ramadan's opening, as a fresh word without an Eid
+  # (runs 52232728058, 52241696647 and 52249693699, all on iOS 18): past it before the Eid's day
+  case "${RUNTIME:-iOS-26-2}" in iOS-18*) sleep 320 ;; esac
   # (that word is read as the app starts, so it is opened once before; on another page, for the icon turns with the home at rest)
   day 2027-03-09T10:00:00 "\"muslim.hijri.server.v1\":\"$(word fitr:2027-03-09 | sed 's/"/\\"/g')\"" ',"path":"/today/times"'
   # (run 52232728058, a slow machine, was closed before it held the word, and that Eid was announced to nobody: the home had no star, and the

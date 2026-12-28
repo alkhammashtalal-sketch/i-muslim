@@ -32,6 +32,8 @@ final class AskUITests: XCTestCase {
         let enter = button(["ابدأ"])
         XCTAssertTrue(enter.waitForExistence(timeout: 120), "«ابدأ» on the welcome")
         sleep(3)
+        // (on a slow machine the page's tree was once empty at the press, a second after it had «ابدأ»: run 52249693699. What stood then is kept)
+        if !enter.waitForExistence(timeout: 20) { shot("open-lost"); say("   «ابدأ» gone before the press: " + app.webViews.descendants(matching: .any).allElementsBoundByIndex.prefix(12).map { $0.label }.joined(separator: " | ")) }
         enter.tap()
         sleep(2)
     }
