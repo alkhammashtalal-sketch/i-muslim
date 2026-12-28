@@ -10,14 +10,25 @@ test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh' })
 test.skip(({ isMobile }) => !isMobile, 'phone widths: the mobile project')
 
 async function open(page: Page, at = '2026-10-25T22:30:00+03:00') {
+  // The browser's own frames for the page and for this check, as on a phone: the clock below puts frames of its own in their place, told by a
+  // timer, and two of those can pass before the browser has drawn one and told of the scroll (run 52356468512: the cap still 0 after two)
+  await page.context().addInitScript(() => {
+    ;(window as unknown as { __frames: unknown }).__frames = [window.requestAnimationFrame.bind(window), window.cancelAnimationFrame.bind(window)]
+  })
   await page.clock.install({ time: new Date(at) })
   await page.clock.resume()
+  await page.context().addInitScript(() => {
+    const w = window as unknown as { __frames: [typeof requestAnimationFrame, typeof cancelAnimationFrame] }
+    window.requestAnimationFrame = w.__frames[0]
+    window.cancelAnimationFrame = w.__frames[1]
+  })
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
   await page.route(/^https?:\/\/[^/]+\/api\//, (r) => r.abort())
   await page.addInitScript(() => localStorage.setItem('muslim.welcome.v1', '1'))
   // «السماء», the default this spec was written for (add220 §4); the default is «السماء في المحراب» since add255 §2
   await pinLook(page, 'sky')
   await page.goto('/?lang=ar')
+  expect(await page.evaluate(() => String(window.requestAnimationFrame)), 'the browser’s own frames').toContain('[native code]')
   await page.locator('[data-testid=sky-full]').waitFor({ timeout: 30_000 })
   await page.waitForFunction(() => {
     const c = document.querySelector<HTMLCanvasElement>('.sf-base')
