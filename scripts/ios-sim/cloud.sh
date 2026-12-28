@@ -421,7 +421,7 @@ mushaf() {
   # «why» in LIST: the last place alone, with its notes (read-why.ts)
   local why=; printf ' %s ' "${LIST:-}" | grep -q ' why ' && why=1
   for look in ${LIST:-ink ornate}; do
-    [ "$look" = why ] && continue
+    case $look in why | sheets) continue ;; esac
     # each look on an app installed anew: the last place of the first is not the second's
     sim uninstall "$UDID" "$ID"; sim install "$UDID" "$BIN" || return 1
     style="\"muslim.style.v1\":\"{\\\"style\\\":\\\"$look\\\",\\\"appearance\\\":\\\"auto\\\"}\""
@@ -439,6 +439,8 @@ mushaf() {
       echo "$(grep -ac READWHY "$OUT/$look-notes.log") notes" >> "$RES"
       continue
     fi
+    # «sheets» in LIST: the options' sheets alone, as they open
+    if printf ' %s ' "${LIST:-}" | grep -q ' sheets '; then press testSheets "$look" || bad=1; continue; fi
     press testRead "$look" || bad=1
   done
   return $bad

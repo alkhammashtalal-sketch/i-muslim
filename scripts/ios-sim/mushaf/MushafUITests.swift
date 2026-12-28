@@ -53,6 +53,23 @@ final class AskUITests: XCTestCase {
         sleep(2)
     }
 
+    /** Each sheet of the options as it opens, a picture a second (cloud.sh, «sheets» in LIST): in run 52328266359 the size's was a plain grey screen,
+     *  the bar and the text gone with it, four seconds after the press, and the ways' and the prints' had not come yet. */
+    func testSheets() {
+        guard start() else { say("   not opened"); return }
+        for (n, row) in [("ways", "طريقة القراءة"), ("prints", "المصاحف"), ("size", "الخط والحجم"), ("size-again", "الخط والحجم")] {
+            guard check(options(), "«…» before \(n)") else { return }
+            thing(row).tap()
+            let t = Date()
+            for i in 1...12 {
+                shot("sheet-\(n)-\(String(format: "%02d", i))")
+                say("   \(n) \(i): \(String(format: "%.1f", Date().timeIntervalSince(t))) s")
+                usleep(700_000)
+            }
+            shut()
+        }
+    }
+
     /** The last place alone, three times over, each from where the one before left it (cloud.sh, «why» in LIST): told, not judged. */
     func testPlace() {
         for n in 1...3 {
