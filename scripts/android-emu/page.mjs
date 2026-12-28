@@ -948,8 +948,17 @@ async function film() {
       end: async () => (quiet(() => sh('pkill -INT screenrecord')), await sleep(5000), p.kill(), adb('pull', `/sdcard/${file}.mp4`, path.join(OUT, `${file}.mp4`))),
     }
   }
-  /** The button of that word in the shade, pressed by the phone's own finger. */
-  const inShade = (word, name) => {
+  /** The button of that word in the shade, pressed by the phone's own finger; read again while the shade is still on its way (28 December: the
+   *  picture had it open, the reading a moment before had the launcher). */
+  const inShade = async (word, name) => {
+    for (let i = 0; i < 3; i++) {
+      if (pressed(word, name)) return true
+      sh('cmd statusbar expand-notifications')
+      await sleep(2000)
+    }
+    return false
+  }
+  const pressed = (word, name) => {
     const said = quiet(() => sh('uiautomator dump /sdcard/u.xml')), xml = quiet(() => sh('cat /sdcard/u.xml'))
     fs.writeFileSync(path.join(OUT, `${name}.xml`), xml)
     const node = [...xml.matchAll(/<node [^>]*>/g)].map((x) => x[0]).find((x) => word.test(` ${(/ text="([^"]*)"/.exec(x) || [])[1]}|${(/content-desc="([^"]*)"/.exec(x) || [])[1]} `))
@@ -995,7 +1004,7 @@ async function film() {
     await sleep(1500)
     sh('cmd statusbar expand-notifications')
     await sleep(2500)
-    const there = inShade(/[ |](Stop|إيقاف)[ |]/, 'film-stop')
+    const there = await inShade(/[ |](Stop|إيقاف)[ |]/, 'film-stop')
     await r.keep('stopped', 1.5, 3)
     shot('film-4-stopped')
     is(there, '«Stop» is among its controls')
@@ -1031,7 +1040,7 @@ async function film() {
     sh('cmd statusbar expand-notifications')
     await r.keep('its notification', 0.8, 3)
     shot('film-6-adhan-shade')
-    is(inShade(/[ |](Stop|إيقاف)[ |]/, 'film-adhan-stop'), '«Stop» is on it')
+    is(await inShade(/[ |](Stop|إيقاف)[ |]/, 'film-adhan-stop'), '«Stop» is on it')
     await r.keep('stopped', 1, 2.5)
     shot('film-7-adhan-stopped')
     is((await wait(() => !runs('AdhanService'), 8000)) && !sounds(), 'the service is gone, and its notification with it')

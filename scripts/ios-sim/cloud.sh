@@ -238,7 +238,12 @@ journey() {
   hook "$(printf '{"at":"%s","lang":"ar","place":%s,"store":{"muslim.journey.v1":"null","muslim.firstRun.v1":"null"}}' "$(date +%Y-%m-%dT%H:%M:%S+03:00)" "$PLACE")"
   # opened once with it and closed: from then on the app finds those keys as its own, says by itself that it is an update, and
   # the hook is taken away
-  sim launch "$UDID" "$ID" > /dev/null; sleep 40; sim terminate "$UDID" "$ID" > /dev/null 2>&1; sleep 3
+  # (until the phone holds what it says of itself, not for a count of seconds: 28 December, a slow machine, closed before it had said it)
+  sim launch "$UDID" "$ID" > /dev/null; sleep 40
+  local prefs; prefs="$(sim get_app_container "$UDID" "$ID" data)/Library/Preferences/$ID.plist"
+  for _ in $(seq 1 40); do plutil -p "$prefs" 2> /dev/null | grep -F 'firstRun.v1' | grep -q upgrade && break; sleep 5; done
+  echo "   before the update's opening: $(plutil -p "$prefs" 2> /dev/null | grep -F 'firstRun.v1' | cut -c1-200)" >> "$RES"
+  sim terminate "$UDID" "$ID" > /dev/null 2>&1; sleep 3
   rm -f "$(sim get_app_container "$UDID" "$ID" app)/public/sky-test.json"
   press testUpdate update || bad=1
   kept "an update"

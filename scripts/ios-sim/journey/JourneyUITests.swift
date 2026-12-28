@@ -69,20 +69,23 @@ final class AskUITests: XCTestCase {
         pastTheWelcome()
         pageStands("new")
         ok.tap()
-        var asked: [String] = []
+        var asked: [String] = [], since = Date(), waits: [Int] = []
         let end = Date().addingTimeInterval(240)
         while Date() < end {
             let a = phone.alerts.firstMatch
             if a.exists {
+                waits.append(Int(Date().timeIntervalSince(since)))
                 shot("new-asked-\(asked.count + 1)")
                 let b = a.buttons.matching(NSPredicate(format: "label IN %@", ["Allow While Using App", "Allow", "السماح أثناء استخدام التطبيق", "السماح أثناء استخدام التطبيق", "السماح", "Continue", "OK"])).firstMatch
                 asked.append(a.label)
                 if b.exists { b.tap() } else { say("   no button known on: " + a.buttons.allElementsBoundByIndex.map { $0.label }.joined(separator: " | ")); a.buttons.element(boundBy: a.buttons.count - 1).tap() }
+                since = Date()
                 sleep(2)
             } else if !ok.exists { break }
             usleep(500_000)
         }
         say("   the phone asked: " + (asked.isEmpty ? "nothing" : asked.joined(separator: " || ")))
+        say("   seconds from the press to each question: " + waits.map { "\($0)" }.joined(separator: ", "))
         check(!asked.isEmpty, "new: the phone was asked")
         check(gone(ok, 5), "new: every request answered, the page closes by itself on the app")
         sleep(6)
