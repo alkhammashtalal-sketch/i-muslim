@@ -40,7 +40,7 @@ import { cardName } from '../yourday/names'
 import type { CardId } from '../yourday/model'
 import { G, G2, GD, LAP, starPts, glyphRays, type PrayerKey } from './geo'
 import { watchStatusGround } from './status-ground'
-import { BAND_SHORT, restHeight, SHORT, useFoot } from './foot'
+import { BAND_SHORT, BeforeMinute, restHeight, SHORT, useFoot } from './foot'
 import { HB, Hero, LapisPattern, archLine, type ArchKind, type CrestKind, type HeroData, type HeroOccasion } from './Hero'
 import { KaabaMedal } from './Kaaba'
 import { Star8 } from './Star8'
@@ -700,7 +700,7 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
   const occRef = useRef<HTMLSpanElement>(null)
   useFit(occRef, undefined, [occ?.occasion.key, occ?.days, unsaid, lang, lowState[0], home, footOn, onItsDay, S.next])
   // the hero's foot, shorter where the app's bar would cover what is first under the belt (foot.ts)
-  const [cut, setCut, low] = useFoot(outer, footOn, onItsDay, s430, `${occ?.occasion.key ?? ''} ${occ?.days ?? ''} ${unsaid} ${lang} ${kaaba?.state ?? ''} ${line.today?.maghrib.getTime() ?? ''}`, lowState)
+  const [cut, setCut, low, said] = useFoot(outer, footOn, onItsDay, s430, `${occ?.occasion.key ?? ''} ${occ?.days ?? ''} ${unsaid} ${lang} ${kaaba?.state ?? ''} ${line.today?.maghrib.getTime() ?? ''}`, lowState, now)
   // the occasion's words centred in their pill by their ink (CLAUDE.md §8; ink-frames-rules8.ts)
   const occInk = useInk(true, OCC_INK)
 
@@ -838,6 +838,7 @@ export default function MihrabHome({ def: given, mine, home, header, ask, body, 
   return (
     <div className={`mh-page${S.base === 'paper' ? ' is-paper' : ''}${S.footer === 'footer-colophon' || footPart ? ' has-colophon' : ''}${S.base === 'sky-page' ? ' is-skyall' : S.base.startsWith('sky-page') ? ' is-skyall2' : ''}${ready ? '' : ' is-loading'}`} dir={dir} data-look={def.id} data-hero={S.hero} data-base={def.base} data-skins={Object.values(S).join(' ')} data-testid="mihrab-home" data-occ={import.meta.env.VITE_OCC_LANTERNS === 'on' && occNow ? '' : undefined} data-line={lined ? (counts ? 'counts' : '') : undefined} style={{ ['--s' as string]: s430, ...(SYSTEM_LETTERS.has(lang) ? { ['--mh-face' as string]: 0.92 } : {}), ...(heroPart?.kind === 'hero' && heroPart.rulesTop ? { ['--mh-rules-top' as string]: `${heroPart.rulesTop}px` } : {}), ...(cut ? { ['--mh-cut' as string]: cut, ['--mh-rules-top' as string]: `${635 - cut}px` } : {}), ...(import.meta.env.VITE_OCC_LANTERNS === 'on' && occNow ? { ['--occ-gap' as string]: occGap(occNow, lang) } : {}) } as CSSProperties}>
       {home && basePart?.kind === 'base' && <basePart.C sky={sky} />}
+      {footOn && <BeforeMinute {...said} hero={outer} />}
       {home && !preview && <StatusGround of={`${S.base} ${S.hero} ${sky}`} />}
       {home && (
         <>
