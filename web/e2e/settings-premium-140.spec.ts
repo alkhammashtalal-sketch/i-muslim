@@ -275,6 +275,23 @@ async function rowsOf(page: Page) {
       const edge = Math.max(card.getBoundingClientRect().top, ...above.map((r) => r.bottom))
       if (words.top - edge < 8) out.push(`${(words.top - edge).toFixed(1)} px over «${h.textContent!.trim()}»`)
     }
+    // a row and the line under it are one: no rule drawn between the two («مظهر المناسبات» in «حبر» had its own above its words)
+    for (const row of root.querySelectorAll<HTMLElement>('.sp-box .row, .sp-box .v2-set-row')) {
+      const group = row.parentElement!
+      const next = row.nextElementSibling ?? group.nextElementSibling
+      const label = row.querySelector('.row-label, .v2-set-label')
+      if (!label || !next?.matches('p.small, .v2-set-hint') || !seen(next) || !seen(label)) continue
+      const from = label.getBoundingClientRect().bottom - 1
+      range.selectNodeContents(next)
+      const to = range.getBoundingClientRect().top + 1
+      for (const e of [row, group, next]) {
+        if (!e.getClientRects().length) continue
+        const s = getComputedStyle(e)
+        const r = e.getBoundingClientRect()
+        const edges = [parseFloat(s.borderBottomWidth) > 0 && r.bottom, parseFloat(s.borderTopWidth) > 0 && r.top]
+        if (edges.some((y) => y !== false && y > from && y < to)) out.push(`a rule between «${label.textContent!.trim()}» and its line`)
+      }
+    }
     const sp = document.querySelector<HTMLElement>('.sp')!
     const wide = Math.max(sp.scrollWidth - sp.clientWidth, root.scrollWidth - root.clientWidth, document.documentElement.scrollWidth - innerWidth)
     if (wide > 0) out.push(`${wide} px wider than the screen`)

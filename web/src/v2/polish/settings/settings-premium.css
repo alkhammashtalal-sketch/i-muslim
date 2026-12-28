@@ -299,6 +299,7 @@ dialog.sp-dialog.sp-ornate::backdrop {
 }
 .sp-ornate .sp-v {
   flex: 0 1 auto;
+  min-width: min-content;
   max-width: 46%;
   gap: 6px;
   font-size: 0.84375rem;
@@ -307,8 +308,8 @@ dialog.sp-dialog.sp-ornate::backdrop {
 }
 .sp-ornate .sp-v > span,
 .sp-ornate .sp-v > bdi {
-  min-width: 0;
-  overflow-wrap: anywhere;
+  min-width: min-content; /* its longest word whole too («Abdulrahman», «Systemton»), beyond its share of the row if need be */
+  overflow-wrap: break-word;
 }
 .sp-ornate .sp-e {
   color: #8a7653;
@@ -371,12 +372,15 @@ dialog.sp-dialog.sp-ornate::backdrop {
 }
 .sp-ornate .sp-look-h {
   display: flex;
+  flex-wrap: wrap; /* «كل التصاميم» goes under a title whose longest word leaves it no room (Somali, Malayalam at 320) */
   align-items: flex-start;
   justify-content: space-between;
   gap: 8px;
 }
 .sp-ornate .sp-look-hx {
-  min-width: 0;
+  flex: 1 1 0;
+  min-width: min-content;
+  overflow-wrap: break-word;
 }
 .sp-ornate .sp-look-t {
   margin: 0;
@@ -526,7 +530,24 @@ dialog.sp-dialog.sp-ornate::backdrop {
   overflow: visible;
 }
 .sp-ornate .sp-icons .v2-appicons {
+  grid-template-columns: repeat(4, minmax(min-content, 1fr)); /* a column as wide as its name's longest word («Ornamentado», «Классический») */
   padding: 0;
+}
+/* four names side by side do not fit whole on the narrowest phone, nor the Tamil ones on most: two and two */
+@media (max-width: 345px) {
+  .sp-ornate .sp-icons .v2-appicons {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 14px;
+  }
+  .sp-ornate .sts-name {
+    font-size: 1.1875rem;
+  }
+}
+@media (max-width: 420px) {
+  .sp-ornate .sp-icons .v2-appicons:lang(ta) {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 14px;
+  }
 }
 .sp-ornate .sp-icons .v2-appicon {
   min-height: 44px;
@@ -548,11 +569,13 @@ dialog.sp-dialog.sp-ornate::backdrop {
     0 0 0 5px rgba(201, 162, 74, 0.25);
 }
 .sp-ornate .sp-icons .v2-appicon-name {
+  overflow-wrap: break-word;
   font-size: 0.8125rem;
   font-weight: 700;
   color: #1d1914;
 }
 .sp-ornate .sp-icons .v2-appicon-default {
+  overflow-wrap: break-word;
   margin-top: -4px;
   font-size: 0.8125rem;
   font-weight: 700;
