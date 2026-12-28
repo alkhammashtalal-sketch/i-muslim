@@ -229,21 +229,25 @@ test('the medallion goes into its ground with no edge of a square seen where it 
   let narrow = 0
   let wide = 0
   // the second page is the same markup and the same rules, with its own size (v2/update/UpdatePrompt.tsx): drawn here by taking this page's class off
-  for (const [name, own] of [['question', true], ['new version', false]] as const) {
-    await q(page).evaluate((el, own) => el.classList.toggle('oi-page', own), own)
-    for (const [w, h, top, foot, font] of [[375, 667, 20, 0, 'md'], [360, 640, 24, 48, 'md'], [390, 844, 47, 34, 'lg'], [393, 786, 24, 24, 'md'], [768, 1024, 24, 20, 'md'], [360, 800, 24, 24, 'md']] as const) {
-      await screen(page, w, h, top, foot)
+  // (the tablet last: the emulated phone keeps the wide page's scale after it, run 52349195846)
+  for (const [w, h, top, foot, font] of [[375, 667, 20, 0, 'md'], [360, 640, 24, 48, 'md'], [390, 844, 47, 34, 'lg'], [390, 844, 47, 34, 'md'], [430, 932, 59, 34, 'md'], [393, 786, 24, 24, 'md'], [360, 800, 24, 24, 'md'], [768, 1024, 24, 20, 'md']] as const) {
+    await screen(page, w, h, top, foot)
+    for (const [name, own] of [['question', true], ['new version', false]] as const) {
+      await q(page).evaluate((el, own) => el.classList.toggle('oi-page', own), own)
       await page.evaluate((f) => (document.documentElement.dataset.font = f), font)
       await page.waitForTimeout(300)
       const e = await edge(page)
       const at = `${name} ${w}×${h} ${font}: the painting ${e.size.toFixed(1)} wide, ${e.strip.toFixed(1)} of ground a side`
       console.log(`${at}; its edge ${e.step.toFixed(1)} from the ground (without the softness ${e.bare.toFixed(1)}); inside changed by ${e.inside}`)
       if (SHOTS) await page.screenshot({ path: `${SHOTS}/medal-${own ? 'ask' : 'new'}-${w}x${h}-${font}.png` })
-      if (e.inside > 1) bad.push(`${at}: the painting itself is changed by ${e.inside}`)
+      if (e.strip < -0.01) bad.push(`${at}: wider than the screen, or the page is not at its own scale`)
+      // (up to 5 of 255 where its place falls on half a pixel: the browser draws a masked picture on a layer of its own)
+      if (e.inside > 8) bad.push(`${at}: the painting itself is changed by ${e.inside}`)
+      // every strip, the hair's breadth of the commonest iPhones too (the review of 28 December)
+      if (e.strip >= 0.5 && e.step > 3) bad.push(`${at}: its edge is seen, ${e.step.toFixed(1)} from the ground`)
       if (e.strip >= 2) {
         narrow++
         if (e.bare < 8) bad.push(`${at}: no edge to soften was found (${e.bare.toFixed(1)}): the measure is wrong`)
-        if (e.step > 3) bad.push(`${at}: its edge is seen, ${e.step.toFixed(1)} from the ground`)
       } else if (e.strip < 0.5) {
         wide++
         if (e.whole > 0) bad.push(`${at}: as wide as the screen, and changed by ${e.whole}`)
