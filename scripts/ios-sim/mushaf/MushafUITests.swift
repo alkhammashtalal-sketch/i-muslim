@@ -56,7 +56,7 @@ final class AskUITests: XCTestCase {
     /** Each sheet of the options as it opens, a picture a second (cloud.sh, «sheets» in LIST): in run 52328266359 the size's was a plain grey screen,
      *  the bar and the text gone with it, four seconds after the press, and the ways' and the prints' had not come yet. */
     func testSheets() {
-        guard start() else { say("   not opened"); return }
+        guard check(start(), "the sura opens") else { return }
         for (n, row) in [("ways", "طريقة القراءة"), ("prints", "المصاحف"), ("size", "الخط والحجم"), ("size-again", "الخط والحجم")] {
             guard check(options(), "«…» before \(n)") else { return }
             thing(row).tap()
@@ -76,7 +76,8 @@ final class AskUITests: XCTestCase {
         // the fourth time near the sura's end, where the browser takes the page back as the text grows shorter (review-reader-place-1228.md: the
         // place was written as the sura's start): to its foot, and back by two slow moves
         for n in 1...4 {
-            guard start() else { say("   \(n): not opened"); return }
+            // (a sura that never came is a fall, not a pass of nothing: run 52364047211, the machine without a network)
+            guard check(start(), "\(n): the sura opens") else { return }
             let opened = from()
             for _ in 0..<(n == 1 ? 4 : n == 4 ? 16 : 1) { app.swipeUp(velocity: .fast); usleep(900_000) }
             sleep(2)
@@ -85,13 +86,13 @@ final class AskUITests: XCTestCase {
             let left = from()
             sleep(4)
             app.terminate()
-            guard start() else { say("   \(n): not opened again"); return }
+            guard check(start(), "\(n): opened again") else { return }
             let again = from()
             say("   \(n): opened at «\(opened)», left at «\(left)», opened again at «\(again)»")
             shot("place-\(n)")
             sleep(3)
             app.terminate()
-            guard start() else { return }
+            guard check(start(), "\(n): opened with nothing read") else { return }
             let still = from()
             say("   \(n): and with nothing read, opened at «\(still)»")
             shot("place-\(n)-still")
