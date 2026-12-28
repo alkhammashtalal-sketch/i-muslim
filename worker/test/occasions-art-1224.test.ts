@@ -650,6 +650,9 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
       x.before(of)
       expect([x.css, x.held.current]).toEqual([{}, null])
     }
+    // the lines' own air stays from one count to the next, so the words of the next are fitted by it, and goes with the lines alone
+    expect(read('web/src/v2/occasions-art/OccasionHead.tsx')).toMatch(/return \(\) => void \(page && clearAir\(page\)\)\s*\}, \[\]\)/)
+    expect(read('web/src/v2/occasions-art/occ-air.ts').match(/clearAir\(page\)/g)).toHaveLength(2)
     // let go at every drawing of the page, whatever its measure did
     const foot = read('web/src/v2/home/mihrab/foot.ts')
     expect(foot).toMatch(/if \(by\) scroller\.scrollTop \+= by\s*\} finally \{\s*scroller\.style\.removeProperty\('overflow-anchor'\)\s*\}\s*\}\)\n/)

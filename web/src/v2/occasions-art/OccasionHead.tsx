@@ -8,7 +8,7 @@ import { machineUi, useI18n } from '../../i18n'
 import { fill } from '../daily/format'
 import { RAMADAN_PATH } from '../daily/ramadan/days-text'
 import { useFit } from '../home/mihrab/fit'
-import { watchAir } from './occ-air'
+import { clearAir, watchAir } from './occ-air'
 import type { HomeOccasion } from './home-occasion'
 import { OCC_ART } from './strings'
 import './occasion-head.css'
@@ -36,6 +36,11 @@ export default function OccasionHead({ o, lang, next, onOpen, onFoot }: { o: Hom
     const page = big.current?.closest<HTMLElement>('.mh-page')
     return page ? watchAir(page, onFoot) : undefined
   }, [lang, o.title, o.greeting, onFoot])
+  // the page as it was once these lines are gone, and not between one count and the next
+  useLayoutEffect(() => {
+    const page = big.current?.closest<HTMLElement>('.mh-page')
+    return () => void (page && clearAir(page))
+  }, [])
   const meaning = o.greeting && lang !== 'ar' ? OCC_ART[lang].greetMeaning : null
   return (
     <>
