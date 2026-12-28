@@ -662,16 +662,22 @@ test('while the question is typed in, the home keeps its place, whatever the key
   expect(short, 'measured once the field is left').not.toBe(rest)
 })
 
-// (a look, for one run: what the home does in the second after a scroll of 800, frame by frame)
-for (const [w, h, top, dpr] of [
-  [412, 843, 24, 2.625],
-  [390, 844, 47, 3],
+// The home read further down: the medallion leaves the screen, its compass rests and its word is the hint again, and the lines under the
+// belt are laid anew; so they are at each minute. Chrome keeps the page under the finger while they are laid (its scroll anchoring), so
+// what was read of the scroll before is not the page's place after: the home sent back from 800 points down to 481, the next prayer's
+// line 272 points over its place (Android 10 and 14, runs 52187148912 and 52165175874; Chrome, 52198739343). Its screen as a phone's:
+// a desktop's Chrome of one point a pixel did none of it from 560 points down.
+for (const [w, h, top, bottom, dpr] of [
+  [412, 843, 24, 0, 2.625],
+  [390, 844, 47, 34, 3],
+  [375, 667, 20, 0, 2],
 ] as const)
-  test(`the home scrolled, ${w} by ${h}: a look`, async ({ browser }) => {
+  test(`the home scrolled, ${w} by ${h}: the lines under the belt and the page keep their places as the compass rests and the minutes pass`, async ({ browser }) => {
     test.setTimeout(300_000)
     const context = await browser.newContext({ storageState: ORNATE, serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', viewport: { width: w, height: h }, deviceScaleFactor: dpr, isMobile: true, hasTouch: true })
     const page = await context.newPage()
-    await phone(page, [w, h, top], 0)
+    await phone(page, [w, h, top], bottom)
+    // a compass that points: «القبلة ٢٤٤°» under the medallion, and at rest while it is off the screen
     await page.addInitScript(() => {
       ;(window as unknown as { __mihrabHeading: unknown }).__mihrabHeading = async (on: (r: { heading: number }) => void) => {
         const t = setInterval(() => on({ heading: 120 }), 100)
@@ -679,34 +685,46 @@ for (const [w, h, top, dpr] of [
         return () => clearInterval(t)
       }
     })
-    for (const lang of ['ar', 'en'])
-      for (const down of [800, 620]) {
+    const laid = () =>
+      page.evaluate(() => {
+        const p = document.querySelector<HTMLElement>('.mh-page')!
+        const at = (q: string) => Math.round(document.querySelector(q)!.getBoundingClientRect().top - p.getBoundingClientRect().top)
+        return {
+          word: document.querySelector('[data-testid=mihrab-kaaba-label]')!.className.replace(/.*is-/, ''),
+          scroll: Math.round(document.querySelector('main')!.scrollTop),
+          at: { low: !!document.querySelector('.mh-occ-low > .mh-occ'), band: at('.mh-next .mh-band-title'), line: at('.mh-next-name'), ask: at('main textarea') },
+        }
+      })
+    // (a point or two: the wait is said anew at each minute, and its size with it)
+    const near = (a: Record<string, number | boolean>, b: Record<string, number | boolean>) => Object.keys(a).every((k) => (typeof a[k] === 'number' ? Math.abs(Number(a[k]) - Number(b[k])) <= 2 : a[k] === b[k]))
+    const out: string[] = []
+    for (const lang of ['ar', 'en', 'ur', 'de', 'tr', 'ta'])
+      for (const down of [800, 1100]) {
         await open(page, 'normal', `/?lang=${lang}`, { runs: true })
         await page.waitForSelector('[data-testid=mihrab-occasion]')
         await page.evaluate(() => document.fonts.ready)
         await page.waitForTimeout(900)
-        const seen = await page.evaluate(
-          (y) =>
-            new Promise<string[]>((done) => {
-              const m = document.querySelector('main')!
-              const p = document.querySelector<HTMLElement>('.mh-page')!
-              const out: string[] = []
-              const say = (what: string) => {
-                const at = (q: string) => Math.round(document.querySelector(q)!.getBoundingClientRect().top - p.getBoundingClientRect().top)
-                const l = `scroll ${Math.round(m.scrollTop)} word ${document.querySelector('[data-testid=mihrab-kaaba-label]')!.className.replace(/.*is-/, '')} low ${!!document.querySelector('.mh-occ-low > .mh-occ')} hero ${Math.round(document.querySelector('.mh-hero')!.getBoundingClientRect().height)} band ${at('.mh-next .mh-band-title')} ask ${at('main textarea')} cut ${p.style.getPropertyValue('--mh-cut')} ${p.style.getPropertyValue('--mh-main')} ${p.style.getPropertyValue('--mh-name')}`
-                if (out.at(-1)?.slice(out.at(-1)!.indexOf('scroll')) !== l) out.push(`${what} ${l}`)
-              }
-              say('before')
-              m.scrollTop = y
-              let n = 0
-              const f = () => (say(`f${++n}`), n < 90 ? requestAnimationFrame(f) : done(out))
-              requestAnimationFrame(f)
-            }),
-          down,
-        )
-        console.log(['LOOK', w, h, lang, down, ...seen.map((x) => `\n    ${x}`)].join(' '))
+        const first = await laid()
+        expect(first.word, `${lang}: the compass points`).toBe('active')
+        const same = async (what: string, scroll: number, word: string) => {
+          const now = await laid()
+          expect(now.word, `${lang} ${what}`).toBe(word)
+          if (Math.abs(now.scroll - scroll) > 2 || !near(first.at, now.at)) out.push(`${lang} ${what}: ${JSON.stringify(first)}, now ${JSON.stringify(now)}`)
+        }
+        await page.evaluate((y) => (document.querySelector('main')!.scrollTop = y), down)
+        await page.waitForTimeout(700)
+        await same(`${down} down`, down, 'off')
+        for (let i = 0; i < 2; i++) {
+          await page.clock.fastForward(61_000)
+          await page.waitForTimeout(400)
+          await same(`${down} down, ${i + 1} minutes later`, down, 'off')
+        }
+        await page.evaluate(() => (document.querySelector('main')!.scrollTop = 0))
+        await page.waitForTimeout(700)
+        await same(`at the top again from ${down}`, 0, 'active')
       }
     await context.close()
+    expect(out).toEqual([])
   })
 
 // A reader who passed over the city in the journey: the button that asks for one stands where the next prayer's line does, so over the

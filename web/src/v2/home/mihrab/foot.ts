@@ -73,7 +73,8 @@ export function barTop(page: HTMLElement): number {
   safe.remove()
   return restHeight() - h - 22 - (parseFloat(getComputedStyle(page).getPropertyValue('--v2-nav-h')) || 60)
 }
-/** How far the page's boxes are drawn above where they stand with nothing scrolled. */
+/** How far the page's boxes are drawn above where they stand with nothing scrolled. True of the boxes read with it alone: Chrome keeps
+ *  what is under the finger where it is when something over it is laid anew (its scroll anchoring), so the scroll is another after. */
 export function scrolled(page: HTMLElement): number {
   let y = 0
   for (let p = page.parentElement; p; p = p.parentElement) y += p.scrollTop
@@ -169,18 +170,24 @@ function reachOf(el: HTMLElement, words: string, size = 1): Reach | null {
   return { wide: m.width, up: l.ascent, down: l.descent }
 }
 
-/** The band «الصلاة القادمة» on the screen: drawn two points under its box's top (TitleBand.tsx). Told by its box and not by its drawing,
+/** The band «الصلاة القادمة» on the page: drawn two points under its box's top (TitleBand.tsx). Told by its box and not by its drawing,
  *  whose place the browser rounds to a whole point of the screen: another place of the page gave the line another height, and the hero a
  *  point more or less by how often the page had been measured (the home of «حبر» and of «مزخرف», one point apart: round 51995730940). */
 function bandOf(page: HTMLElement): { top: number; bottom: number } | undefined {
   const r = page.querySelector('.mh-next .mh-band-title')?.getBoundingClientRect()
-  return r && { top: r.top + 2, bottom: r.bottom + 2 }
+  const top = topOf(page)
+  return r && { top: r.top + 2 - top, bottom: r.bottom + 2 - top }
 }
+
+/** The page's own top on the screen, as it is drawn now: what is measured in the page while its lines are laid is told from it, each
+ *  time anew. Told from the screen, with the scroll read once before, the home scrolled was laid by a scroll it no longer had, and the
+ *  occasion's line went under the prayers' table as one read on (Android 10 and 14: runs 52187148912, 52165175874). */
+const topOf = (page: HTMLElement) => page.getBoundingClientRect().top
 
 const LINE_VARS = ['--mh-when', '--mh-main', '--mh-under', '--mh-name'] as const
 const clearLine = (page: HTMLElement) => LINE_VARS.forEach((v) => page.style.removeProperty(v))
 /** The next prayer's line on such a day, its name at `size` of its own: its name and when on one row where they can be, eight
- *  points by their ink under the band and between two rows. The foot of its letters on the screen, the height that gives with
+ *  points by their ink under the band and between two rows. The foot of its letters on the page, the height that gives with
  *  `size`, and the foot of the day's lowest line (dayLine: MihrabHome.tsx data-day). */
 function setLine(page: HTMLElement, size = 1): { foot: number; gives: number; lowest: () => number } | null {
   const main = page.querySelector<HTMLElement>('.mh-next-main')
@@ -196,9 +203,12 @@ function setLine(page: HTMLElement, size = 1): { foot: number; gives: number; lo
   const { k } = whenLaid(...row, when.getBoundingClientRect().width, size)
   when.style.whiteSpace = wide
   if (k < 1) page.style.setProperty('--mh-when', String(k))
-  const ink = (el: HTMLElement) => inkBox(el) ?? el.getBoundingClientRect()
+  const ink = (el: HTMLElement) => {
+    const [b, top] = [inkBox(el) ?? el.getBoundingClientRect(), topOf(page)]
+    return { top: b.top - top, bottom: b.bottom - top }
+  }
   const [n, w] = [ink(name), ink(when)]
-  const under = when.getBoundingClientRect().top > (n.top + n.bottom) / 2
+  const under = when.getBoundingClientRect().top - topOf(page) > (n.top + n.bottom) / 2
   page.style.setProperty('--mh-main', `${(8 - (Math.min(n.top, under ? n.top : w.top) - band.bottom)).toFixed(2)}px`)
   if (under) page.style.setProperty('--mh-under', `${(8 - (w.top - n.bottom)).toFixed(2)}px`)
   const foot = Math.max(ink(name).bottom, ink(when).bottom)
@@ -242,11 +252,16 @@ export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasi
       // (a page drawn smaller, a look's own card, keeps the style sheet's)
       const small = Math.abs(page.getBoundingClientRect().width - page.offsetWidth) > 1
       if (!line || small) return clearLine(page), set(0)
-      const [y, bar, short] = [scrolled(page), barTop(page), restHeight() < SHORT]
+      // the page's top on the screen with nothing scrolled: every foot below is told from it
+      const y = topOf(page) + scrolled(page)
+      const [bar, short] = [barTop(page), restHeight() < SHORT]
       // (the units given now, as the page draws them)
       const given = (parseFloat(getComputedStyle(page).getPropertyValue('--mh-cut')) || 0) * s
       // no city chosen yet: the button that asks for one stands in the place of the next prayer's line
-      const city = () => page.querySelector('.mh-next .mh-setcity')?.getBoundingClientRect().bottom
+      const city = () => {
+        const b = page.querySelector('.mh-next .mh-setcity')?.getBoundingClientRect().bottom
+        return b === undefined ? b : b - topOf(page)
+      }
       // the occasion's line with a word over it: under that word, or under the prayers' table (then measured again where it stands)
       if (!word?.getClientRects().length) {
         if (under) return setLow(false)
@@ -258,7 +273,7 @@ export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasi
         held.current = document.fonts?.status === 'loading' ? '' : of
         if (to !== !!under && mayTurn(turns.current, of, to, performance.now())) return setLow(to)
       }
-      const foot = line.getBoundingClientRect().bottom
+      const foot = line.getBoundingClientRect().bottom - topOf(page)
       let next = setLine(page)
       // what the most of the foot leaves lacking, the prayer's name gives, and «when» with it
       for (let k = 1; next && !short && k > NAME_LEAST; ) {
