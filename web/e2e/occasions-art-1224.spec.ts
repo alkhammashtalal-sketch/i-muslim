@@ -763,20 +763,26 @@ for (const [w, h, top, bottom, dpr] of [
       let now = await tell(`${down} down`, first, down)
       for (let i = 0; i < 2; i++) {
         const from = now.at.ask - now.scroll
+        const wait = () => page.evaluate(() => document.querySelector(document.querySelector('.oh-next') ? '.oh-next' : '.mh-next-in')!.textContent)
+        const said = await wait()
         const seen = frames(500)
         await page.clock.fastForward(61_000)
         held(`${down} down, ${i + 1} minutes later`, await seen, from)
+        // (the minute did come while the frames were read: a slow machine says so, it does not pass by it)
+        expect(await wait(), `${name}: the wait said anew`).not.toBe(said)
         // (at the hour's turn the lines over the finger have their new places, and the scroll goes with them)
-        if (when === 'hour') now = await laid()
-        else await tell(`${down} down, ${i + 1} minutes later`, now, down)
+        if (when === 'hour') {
+          now = await laid()
+          held(`${down} down, laid after ${i + 1} minutes`, [now.at.ask - now.scroll], from)
+        } else await tell(`${down} down, ${i + 1} minutes later`, first, down)
       }
       // at the top again: as it was, and laid anew there it stands as it was laid under the finger
       await page.evaluate(() => (document.querySelector('main')!.scrollTop = 0))
       await page.waitForTimeout(700)
-      now = await tell(`at the top again from ${down}`, now, 0)
+      now = await tell(`at the top again from ${down}`, when === 'hour' ? now : first, 0)
       await page.evaluate(() => window.dispatchEvent(new Event('resize')))
       await page.waitForTimeout(300)
-      await tell(`laid anew at the top, from ${down}`, now, 0)
+      await tell(`laid anew at the top, from ${down}`, when === 'hour' ? now : first, 0)
     }
     await context.close()
     expect(out).toEqual([])

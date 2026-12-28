@@ -6,7 +6,7 @@
  * hint, and the compass's own too, which came after them and put the large line up to nine points behind that bar (375 by 667,
  * run 52205418191). The arrow on the medallion points as ever, and its name to a screen reader says the bearing */
 @media (max-height: 699px) {
-  .mh-page[data-occ] .mh-qlabel {
+  .mh-page[data-occ] .mh-body-top > .mh-qlabel {
     display: none;
   }
 }
