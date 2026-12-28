@@ -912,6 +912,39 @@ test.describe('the look', () => {
 
 // The iPhone draws with WebKit: its masks, its container rules, its measure of the letters. The same checks once more in
 // it, whatever project runs the file (as update-prompt-ink-144.spec.ts does).
+/** A slow phone at its first opening, as the iPhone's simulator was on 28 December (runs 52328260012 and 52328266359): the scroll that brings the last
+ *  place is told late, and the text's font comes after it. No scroll anchoring, which the iPhone's web view does not have. */
+async function slowFirstOpening(page: Page, late: number, font: number) {
+  await page.route(/\.woff2(\?|$)/, async (r) => {
+    await new Promise((go) => setTimeout(go, font))
+    await r.continue()
+  })
+  await page.addInitScript((late) => {
+    const into = Element.prototype.scrollIntoView
+    Element.prototype.scrollIntoView = function (this: Element, a?: boolean | ScrollIntoViewOptions) {
+      into.call(this, a)
+      const t = performance.now()
+      while (performance.now() - t < late);
+    }
+    const css = new CSSStyleSheet()
+    css.replaceSync('#main { overflow-anchor: none !important }')
+    document.adoptedStyleSheets = [...document.adoptedStyleSheets, css]
+  }, late)
+}
+test.describe('the last place on a slow phone (28 December)', () => {
+  for (const [sura, aya] of [[18, 22], [18, 60], [2, 142]] as const)
+    test(`${sura}:${aya}: opened at its ayah, and still there when the font has come; what is kept is the same`, async ({ page }) => {
+      await slowFirstOpening(page, 700, 1500)
+      await open(page, `/quran/${sura}`, { store: { 'imuslim.reader.v1': { last: { sura, aya } } } })
+      await page.waitForTimeout(2500) // the font, and the place written at rest if it is written
+      await expect(line(page)).toHaveText(`من الآية ${ar(aya)}`)
+      const seen = await firstUnder(page)
+      expect(seen!.aya).toBe(aya)
+      expect(seen!.top, 'at the top, under the bar').toBeLessThan(60)
+      expect((await stored(page, 'imuslim.reader.v1')).last, 'and the place kept is the same').toMatchObject({ sura, aya })
+    })
+})
+
 test.describe('from one sura to another, and away (the independent review of 25 December)', () => {
   test('a sura opened straight from another: at its own place, never at the other’s ayah', async ({ page }) => {
     await open(page, '/quran/2/142')
