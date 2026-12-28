@@ -373,15 +373,17 @@ ramadan() {
 # page that is late from one that never comes (run 52296507834: two of twelve Ramadan pages with a blank where words are). The pictures, 375 wide, in
 # burst/<name>-<n>.jpg; result.txt has each one's second after the launch. Between the pages, in the same LIST: «for <seconds>» instead of 120,
 # «still» (the phone's «Reduce Motion» on, from the next page) and «moving» (off again): two of ten Pashto and Urdu openings lost three lines 40 to
-# 48 s after the launch and never had them back (run 52306733904).
+# 48 s after the launch and never had them back (run 52306733904). «squeeze <seconds>»: from the next page on, that long after the launch and again
+# fifteen seconds later the machine is told that its memory is critically short, as a phone is (0: no more): does the page draw itself again?
 burst() {
   phone "${DEVICE:-iPhone-17-Pro-Max}" "${RUNTIME:-iOS-26-2}" || return 1
   mkdir -p "$OUT/burst"
-  local name time path lang day eid kept look n=0 t0 i first=1 long=120
+  local name time path lang day eid kept look n=0 t0 i first=1 long=120 squeeze=0 told
   while read -r name time path lang day eid; do
     [ -n "$name" ] || continue
     case "$name" in
       for) long=$time; continue ;;
+      squeeze) squeeze=$time; echo "== memory short at $squeeze s" >> "$RES"; continue ;;
       still|moving) sim spawn "$UDID" defaults write com.apple.Accessibility ReduceMotionEnabled -bool "$([ "$name" = still ] && echo true || echo false)"; sim spawn "$UDID" notifyutil -p com.apple.accessibility.cache.reduce.motion > /dev/null 2>&1; echo "== $name" >> "$RES"; continue ;;
     esac
     look=; case "$lang" in *:*) look=${lang#*:}; lang=${lang%%:*} ;; esac
@@ -390,8 +392,11 @@ burst() {
     hook "$(printf '{"at":"%sT%s:00+03:00","lang":"%s","place":%s,"path":"%s","store":{%s}}' "${day:-2026-12-24}" "$time" "$lang" "$PLACE" "$path" "$kept$look")"
     [ $first = 1 ] && { sim launch "$UDID" "$ID" > /dev/null; sleep 30; first=0; }
     sim terminate "$UDID" "$ID" > /dev/null 2>&1; sim launch "$UDID" "$ID" > /dev/null
-    t0=$(date +%s); i=0
+    t0=$(date +%s); i=0; told=0
     while [ $(($(date +%s) - t0)) -lt "$long" ]; do
+      if [ "$squeeze" -gt 0 ] && [ $told -lt 2 ] && [ $(($(date +%s) - t0)) -ge $((squeeze + told * 15)) ]; then
+        told=$((told + 1)); within 20 sudo -n memory_pressure -S -l critical -s 3 >> "$OUT/squeeze.log" 2>&1; echo "$name told, answer $?" >> "$RES"
+      fi
       i=$((i + 1)); local at=$(($(date +%s) - t0)) f="$OUT/burst/$name-$(printf %03d $i)"
       sim io "$UDID" screenshot "$WORK/b.png" > /dev/null 2>&1 && sips -s format jpeg -s formatOptions 70 --resampleWidth 375 "$WORK/b.png" --out "$f.jpg" > /dev/null 2>&1 && echo "$name $i $at s" >> "$RES"
       sleep 0.5
