@@ -82,8 +82,8 @@ export function savePlace(p: Place, storage: Pick<Storage, 'setItem'> | undefine
 }
 
 /** Ask the browser (or, in the app, the system) for the position (call only from a tap). The time zone is the device's. */
-export function locate(timeoutMs = 15_000): Promise<Place> {
-  if (isNative()) return locateNative(timeoutMs)
+export function locate(timeoutMs = 15_000, ask = true): Promise<Place> {
+  if (isNative()) return locateNative(timeoutMs, ask)
   return new Promise((resolve, reject) => {
     if (!globalThis.navigator?.geolocation) return reject(new Error('no_geolocation'))
     navigator.geolocation.getCurrentPosition(
@@ -94,11 +94,12 @@ export function locate(timeoutMs = 15_000): Promise<Place> {
   })
 }
 
-async function locateNative(timeoutMs: number): Promise<Place> {
+async function locateNative(timeoutMs: number, ask: boolean): Promise<Place> {
   const { Geolocation } = await import('@capacitor/geolocation')
   // The iPhone's question first, where it has no answer yet: the plugin's own may come minutes late, and the limit below is for the reading,
-  // not for the person. What is refused or off is told by the reading, as before.
-  if (platform() === 'ios') await (await import('../native/place-ask')).askPlace().catch(() => undefined)
+  // not for the person. What is refused or off is told by the reading, as before; closed with no answer, there is none: the plugin would ask
+  // again, late.
+  if (ask && platform() === 'ios' && (await (await import('../native/place-ask')).askPlace().catch(() => '')) === 'prompt') throw new Error('unavailable')
   let timer: ReturnType<typeof setTimeout> | undefined
   try {
     // Our own limit as well as the plugin's: on Android 10 (im29) a coarse reading never answers and the plugin's
@@ -260,7 +261,7 @@ export async function refreshGpsPlace(deps: RefreshDeps = {}): Promise<{ result:
   let timer: ReturnType<typeof setTimeout> | undefined
   try {
     next = await Promise.race([
-      (deps.read ?? locate)(10_000),
+      (deps.read ?? ((ms) => locate(ms, false)))(10_000),
       new Promise<never>((_, reject) => (timer = setTimeout(() => reject(new Error('timeout')), limit))),
     ])
   } catch {

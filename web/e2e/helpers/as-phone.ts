@@ -31,6 +31,8 @@ export async function asPhone(page: Page, o: Partial<Phone> = {}) {
         if (plugin === 'SuhoorAlarm') return { ok: phone.alarm === 'authorized', scheduled: 3 }
         if (plugin === 'AdhanService' && m === 'status') return { exact: phone.alarm === 'authorized', sdk: 36 }
         if (plugin === 'LocalNotifications' && /Permissions$/.test(m)) return { display: ask(plugin, m) ? 'granted' : phone.notifications }
+        // (the iPhone's own question for the place: one answer with the plugin's)
+        if (plugin === 'PlaceAsk' && phone.place) return { state: ask('Geolocation', 'requestPermissions') ? 'granted' : phone.place }
         if (plugin === 'Geolocation' && phone.place) {
           if (m === 'getCurrentPosition') return { timestamp: Date.now(), coords: { latitude: 24.6877, longitude: 46.7219, accuracy: 100 } }
           if (/Permissions$/.test(m)) return ask(plugin, m) ? { location: 'granted', coarseLocation: 'granted' } : { location: phone.place, coarseLocation: phone.place }

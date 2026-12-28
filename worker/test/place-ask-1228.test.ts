@@ -49,12 +49,22 @@ describe('the iPhone: the question for the location', () => {
     expect(phone.calls).toEqual(['PlaceAsk.ask', 'Geolocation.getCurrentPosition'])
     phone.said = 'denied'
     await expect(L.locate()).rejects.toThrow('denied')
+    // closed with no answer: told so at once, and the plugin is not left to ask again
     phone.said = 'prompt'
+    phone.calls.length = 0
     await expect(L.locate()).rejects.toThrow('unavailable')
+    expect(phone.calls).toEqual(['PlaceAsk.ask'])
     // the plugin itself failing holds nothing back
     phone.said = 'granted'
     phone.asks = () => Promise.reject(new Error('no plugin'))
     expect(await L.locate()).toMatchObject({ lat: 24.69 })
+  })
+  it('the reading on open, which asks nothing, does not pass by the question', async () => {
+    const kept = new Map([['muslim.place.v1', JSON.stringify({ lat: 24.69, lng: 46.72, timeZone: 'Asia/Riyadh', source: 'gps' })]])
+    const storage = { getItem: (k: string) => kept.get(k) ?? null, setItem: (k: string, v: string) => void kept.set(k, v), removeItem: (k: string) => void kept.delete(k) }
+    phone.calls.length = 0
+    expect((await L.refreshGpsPlace({ storage })).result).toBe('same')
+    expect(phone.calls).toEqual(['Geolocation.checkPermissions', 'Geolocation.getCurrentPosition'])
   })
   it('a person who thinks over the question for a minute is not told «no place»: the limit is the reading’s', async () => {
     vi.useFakeTimers({ toFake: ['setTimeout', 'clearTimeout'] })
@@ -72,7 +82,11 @@ describe('the iPhone: the question for the location', () => {
   it('it is asked on the main thread, never where the phone answers of itself, and is registered in the app and its project', () => {
     const swift = read('web/ios/App/App/PlaceAskPlugin.swift').replace(/\/\/.*$/gm, '')
     expect(swift).not.toMatch(/qos: \.(background|utility)/)
-    expect(swift).toMatch(/DispatchQueue\.main\.async \{[\s\S]*guard on, m\.authorizationStatus == \.notDetermined else \{[\s\S]*m\.requestWhenInUseAuthorization\(\)/)
+    expect(swift).toMatch(/DispatchQueue\.main\.async \{ self\.request\(on\) \}/)
+    expect(swift).toMatch(/guard on else [\s\S]*guard m\.authorizationStatus == \.notDetermined else [\s\S]*m\.requestWhenInUseAuthorization\(\)/)
+    // never waited for for good, and never answered while something stands over the app: its question does
+    expect(swift).toMatch(/self\.waiting\.append\(call\)\s*self\.close\(\[call\], after: 30\)/)
+    expect(swift).toMatch(/asyncAfter\(deadline: \.now\(\) \+ seconds\) \{\s*guard UIApplication\.shared\.applicationState == \.active else \{ return \}/)
     expect(swift).not.toContain('requestAlwaysAuthorization')
     expect(read('web/ios/App/App/AppViewController.swift')).toContain('bridge?.registerPluginInstance(PlaceAskPlugin())')
     const pbx = read('web/ios/App/App.xcodeproj/project.pbxproj')
