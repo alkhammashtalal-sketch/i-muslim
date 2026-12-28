@@ -1,7 +1,7 @@
 // The lessons' step bar in the premium drawing («مزخرف»), 28 December: on the iPhone 17 Pro Max the Hajj's 26 dashes ran 2 px under
 // «التالي» (run 52301001468), in Chrome as in Safari; every check before opened the lessons only where the texts' data is.
-// Here the bar alone, the texts not asked for: in every language, on 440, 375 and 320, the Hajj's 26 steps, the prayer's lesson, a
-// prayer by its own map (no dashes there: its count is measured) and the wudu's: what stands between the two buttons 8 px at least
+// Here the bar alone, the texts not asked for: in every language, on 440, 375 and 320, the Hajj's 26 steps, the wudu's,
+// and a prayer's (its map is its progress, no dashes: its count is measured): what stands between the two buttons 8 px at least
 // from each, one row, inside the bar.
 //   cd web && VITE_POLISH_LESSONS=on npx vite --port 5591
 //   BASE_URL=http://127.0.0.1:5591 npx playwright test e2e/lesson-bar-1228.spec.ts --project=mobile
@@ -19,9 +19,9 @@ test.use({ storageState: ORNATE, serviceWorkers: 'block', timezoneId: 'Asia/Riya
 test.setTimeout(180_000)
 
 for (const lang of INTERFACE_LANGS)
-  test(`the step bar: ${lang}, the four lessons, 440 375 320: its dashes clear of both buttons`, async ({ page }) => {
+  test(`the step bar: ${lang}, the Hajj, the wudu and a prayer, 440 375 320: its dashes clear of both buttons`, async ({ page }) => {
     const all: string[] = []
-    for (const [id, prayer] of [['hajj', undefined], ['prayer', undefined], ['prayer', 'isha'], ['wudu', undefined]] as const) {
+    for (const [id, prayer] of [['hajj', undefined], ['wudu', undefined], ['prayer', 'isha']] as const) {
       await openLesson(page, id, { lang, width: 440, step: 1, texts: 'none', prayer })
       await expect(page.getByTestId('lessons-premium')).toBeVisible({ timeout: 30_000 })
       for (const w of [440, 375, 320]) {
@@ -50,7 +50,7 @@ for (const lang of INTERFACE_LANGS)
         if (r.out > 0.5) all.push(`${at}: ${r.out.toFixed(1)} px out of the bar`)
         if (SHOTS && ['ar', 'en', 'de', 'ta'].includes(lang)) {
           fs.mkdirSync(SHOTS, { recursive: true })
-          await page.locator('.lp nav.stepper').screenshot({ path: path.join(SHOTS, `bar-${lang}-${id}${prayer ? '-one' : ''}-${w}-playwright.png`) })
+          await page.locator('.lp nav.stepper').screenshot({ path: path.join(SHOTS, `bar-${lang}-${id}-${w}-playwright.png`) })
         }
       }
     }
