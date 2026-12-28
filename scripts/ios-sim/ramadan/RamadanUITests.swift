@@ -38,13 +38,17 @@ final class AskUITests: XCTestCase {
     func names() -> String {
         app.webViews.buttons.allElementsBoundByIndex.prefix(24).map { $0.label }.joined(separator: " | ")
     }
-    /** Under the finger, whole: brought up to `limit` moves of the page. */
-    func reach(_ e: XCUIElement, _ what: String, _ limit: Int = 14) -> Bool {
+    /** Under the finger, whole: brought up to `limit` moves of the page, a third of the screen each and down or up as it lies: a swipe went past a row
+     *  on the SE and never came back to it (run 52316565028). */
+    func reach(_ e: XCUIElement, _ what: String, _ limit: Int = 24) -> Bool {
         _ = e.waitForExistence(timeout: 20)
         for _ in 0..<limit where !(e.exists && e.isHittable && e.frame.maxY < app.frame.maxY - 20 && e.frame.minY > 90) {
-            app.swipeUp(velocity: .slow)
+            let past = e.exists && e.frame.height > 0 && e.frame.minY <= 90
+            let from = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: past ? 0.4 : 0.73))
+            from.press(forDuration: 0.05, thenDragTo: app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: past ? 0.73 : 0.4)), withVelocity: .slow, thenHoldForDuration: 0.2)
             usleep(900_000)
         }
+        if !(e.exists && e.isHittable) { say("   it lies at \(e.exists ? "\(e.frame)" : "nowhere") of \(app.frame)") }
         let ok = e.exists && e.isHittable
         if !ok { shot("lost-\(tag)"); say("   buttons there: \(names())"); say("   pop-up buttons there: " + app.webViews.popUpButtons.allElementsBoundByIndex.prefix(24).map { $0.label }.joined(separator: " | ")) }
         check(ok, "\(what): on the page, under the finger")
