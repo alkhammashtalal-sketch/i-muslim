@@ -645,3 +645,13 @@ describe('«حبر»: «نمط التصميم» and «المظهر» in «عام
     }
   })
 })
+
+// The rows that came after the approved board stand in their own box under the cards (`sp-group-more`), and are «عام» still: found by the search
+// with its globe, not with the «i» of a row that is not known (the review of 28 December, review-order-medal-1228.md).
+it('the search knows the box of the moved rows as «عام»’s: its group and its icon', () => {
+  const src = read('web/src/v2/polish/settings/SettingsPremium.tsx')
+  expect(src).toContain('<section className="sp-group" data-sp-group={groups.general} data-testid="sp-group-more">')
+  const body = src.slice(src.indexOf('const groupIcon'))
+  const icon = (id: string) => /return ([^\n]+)/.exec(body)![1].split(' : ').map((x) => x.split(' ? ')).find(([when, then]) => !then || [...when.matchAll(/endsWith\('(\w+)'\)/g)].some((m) => id.endsWith(m[1])))!.at(-1)
+  expect(['general', 'more', 'alerts', 'reminders', 'data', 'about'].map((g) => icon(`sp-group-${g}`))).toEqual(["'globe'", "'globe'", "'bell'", "'sun'", "'save'", "'info'"])
+})
