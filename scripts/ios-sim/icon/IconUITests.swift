@@ -128,7 +128,8 @@ final class AskUITests: XCTestCase {
     func testAsked() {
         open()
         check(yes.waitForExistence(timeout: 40), "in Ramadan: the question comes on the home at rest")
-        sleep(2)
+        // (the page is in the phone's tree before a slow machine has drawn it: run 52232728058's picture was of the home under it)
+        sleep(12)
         shot("asked")
         for (what, b) in [("نعم، بدّلها", yes), ("أبقِ أيقونتي", no)] {
             check(b.isHittable && b.frame.height >= 43.5 && b.frame.maxY <= app.frame.maxY && b.frame.minX >= 0 && b.frame.maxX <= app.frame.maxX, "the question: «\(what)» whole and under the finger \(b.frame)")
