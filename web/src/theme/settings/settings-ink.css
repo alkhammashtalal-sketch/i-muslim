@@ -252,6 +252,19 @@ dialog.sp-inked::backdrop {
   min-width: min-content;
   overflow-wrap: break-word;
 }
+/* a word longer than the whole row at the phone's largest text («Gebetsbenachrichtigung»; SettingsPremium.tsx marks the row): broken, never past
+ * the screen; the value under the name, as it already goes when the two do not fit */
+.sp-inked .sp-row[data-sp-under] > .sp-tx,
+.sp-inked .sp-row[data-sp-under] > .sp-v {
+  flex: 1 0 100%;
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  text-align: start;
+}
+.sp-inked .sp-row[data-sp-under] > .sp-v > * {
+  min-width: 0;
+}
 /* its arrow stands at the row's end whatever the words do: one that wrapped with them stood alone under a long value */
 .sp-inked .sp-row:not(.is-switch) {
   position: relative;
@@ -519,6 +532,9 @@ dialog.sp-inked::backdrop {
 :root[data-style='ink'] .sp-inked .sp-main .sp-icons .v2-appicons[data-sp-under] {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   row-gap: 14px;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-icons .v2-appicons[data-sp-under] .v2-appicon > * {
+  max-width: 100%; /* a name longer than its half (the phone's largest text) is broken in it, never over its neighbour */
 }
 :root[data-style='ink'] .sp-inked .sp-main .sp-icons .v2-appicon {
   min-height: 44px;

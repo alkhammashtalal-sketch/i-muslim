@@ -219,6 +219,7 @@
   line-height: 2.2;
 }
 .ayah-sheet .quote-meta {
+  margin-top: 6px; /* «مطابق للمصدر» 8 clear of the source's line over it (it stood at 3) */
   flex-direction: row;
   flex-wrap: wrap;
   align-items: center;

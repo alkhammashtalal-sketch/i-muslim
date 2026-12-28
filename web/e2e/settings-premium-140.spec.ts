@@ -295,6 +295,21 @@ async function rowsOf(page: Page) {
         if (edges.some((y) => y !== false && y > from && y < to)) out.push(`a rule between «${label.textContent!.trim()}» and its line`)
       }
     }
+    // each part of a row inside it, its words inside the part: a value past its arrow or the card's edge parts no word and widens no page
+    for (const row of root.querySelectorAll<HTMLElement>('.sp-row, .v2-appicons')) {
+      if (!seen(row)) continue
+      const box = row.getBoundingClientRect()
+      for (const c of row.children) {
+        const r = c.getBoundingClientRect()
+        if (r.width <= 1) continue
+        const over = Math.max(box.left - r.left, r.right - box.right, c.matches('.sp-tx, .sp-v, .v2-appicon') ? c.scrollWidth - c.clientWidth - 1 : 0)
+        if (over > 0.5) out.push(`${over.toFixed(1)} px out of its row: «${c.textContent!.trim().slice(0, 30)}»`)
+      }
+      // marked only where something does not fit: never an outside link whose title has its room
+      if (!row.matches('a[data-sp-under]')) continue
+      range.selectNodeContents(row.querySelector('.sp-t')!)
+      if (range.getBoundingClientRect().width + 34 + 11 + 11 + 15 <= row.clientWidth) out.push(`marked, and it fits: «${row.textContent!.trim().slice(0, 30)}»`)
+    }
     const sp = document.querySelector<HTMLElement>('.sp')!
     const wide = Math.max(sp.scrollWidth - sp.clientWidth, root.scrollWidth - root.clientWidth, document.documentElement.scrollWidth - innerWidth)
     if (wide > 0) {
@@ -329,8 +344,8 @@ for (const lang of INTERFACE_LANGS)
     expect(all, all.join('\n')).toEqual([])
   })
 
-// 2. The phone's largest text (200 %), «حسب إعداد الجوال», Arabic and English, 390, as the app
-for (const lang of ['ar', 'en'] as const)
+// 2. The phone's largest text (200 %), «حسب إعداد الجوال», Arabic, English and German (its words the longest), 390, as the app
+for (const lang of ['ar', 'en', 'de'] as const)
   test(`the phone's largest text: ${lang} 390 at 200 %, nothing wider, nothing cut`, async ({ page }) => {
     await open(page, { w: 390, h: 844, safe: 47 }, lang, 'day', { native: true, scale: '200%' })
     await settle(page)
@@ -346,6 +361,30 @@ for (const lang of ['ar', 'en'] as const)
     const cut = await page.evaluate(() => [...document.querySelectorAll<HTMLElement>('.sp-t, .row-label, .sp-look-name, .sp-seg button')].filter((e) => e.scrollWidth > e.clientWidth + 1).map((e) => e.textContent))
     expect(cut).toEqual([])
     if (SHOTS) await page.screenshot({ path: path.join(SHOTS, `large-text-${lang}-390-playwright.png`) })
+  })
+
+// 2b. The same largest text in both styles, on the SE's width and 390, in the languages of the longest words: a word longer than its
+// whole row is broken there (nothing else can be done), but none lies past its row, over its neighbour or past the screen
+for (const lang of ['de', 'ru', 'ta', 'fr', 'ml'] as const)
+  test(`the phone's largest text: ${lang} 390 and 375 at 200 %, both styles: every part inside its row`, async ({ page }) => {
+    const all: string[] = []
+    for (const style of ['ornate', 'ink'] as const) {
+      await page.addInitScript((s) => localStorage.setItem('muslim.style.v1', JSON.stringify({ style: s, appearance: 'day' })), style)
+      await open(page, { w: 390, h: 844, safe: 47 }, lang, 'day', { native: true, scale: '200%' })
+      for (const w of [390, 375]) {
+        await page.setViewportSize({ width: w, height: 844 })
+        await settle(page)
+        all.push(...(await rowsOf(page)).filter((x) => !x.startsWith('parted')).map((x) => `${style} ${w}: ${x}`))
+        if (SHOTS && w === 375)
+          for (const [name, at] of [['icons', '.sp-icons'], ['under', '.sp-row[data-sp-under]']]) {
+            const e = page.locator(at).first()
+            if (!(await e.count())) continue
+            await e.evaluate((x) => x.scrollIntoView({ block: 'center' }))
+            await page.screenshot({ path: path.join(SHOTS, `large-${lang}-${style}-${name}-playwright.png`) })
+          }
+      }
+    }
+    expect(all, all.join('\n')).toEqual([])
   })
 
 // 3. The search: with and without diacritics, the count, the marks, none and the suggestions

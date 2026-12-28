@@ -452,9 +452,13 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
       // What does not fit whole beside its neighbour in this language, width and text size goes under it, there alone:
       // a row's value under its title, the four app icons two and two ([data-sp-under]). All let go first, then all
       // measured, then set: one layout, nothing painted between.
+      const sc = scrollsNow.current()
+      const top = sc?.scrollTop ?? 0
       const all = [...page.querySelectorAll<HTMLElement>('.sp-row, .v2-appicons')]
       for (const e of all) e.removeAttribute('data-sp-under')
       for (const e of all.filter(spills)) e.setAttribute('data-sp-under', '')
+      // the page was shorter while it was measured: at its foot the browser moved the reader up by as much
+      if (sc && sc.scrollTop !== top) sc.scrollTop = top
     }
     tag()
     fit()
@@ -467,7 +471,10 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
     // the text size chosen here, a turned phone, the letters arriving: each changes the list's own box
     const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(again) : null
     ro?.observe(root)
+    // a face that comes late widens a word without a change of the list's own box
+    document.fonts?.addEventListener?.('loadingdone', again)
     return () => {
+      document.fonts?.removeEventListener?.('loadingdone', again)
       mo?.disconnect()
       ro?.disconnect()
       cancelAnimationFrame(raf)
@@ -1050,12 +1057,13 @@ function Marked({ text, ranges }: { text: string; ranges?: Ranges }) {
   )
 }
 
-/** One of its parts reaches past the element's own box (half a point is rounding). */
+/** One of its parts reaches past the element's own box (half a point is rounding). Not a link's words for a screen reader alone
+ *  (.sr-only, 1 px wide and 1 px out of the row): by them every outside link was taken for one that does not fit. */
 const spills = (e: HTMLElement) => {
   const box = e.getBoundingClientRect()
   return [...e.children].some((c) => {
     const r = c.getBoundingClientRect()
-    return r.width > 0 && (r.left < box.left - 0.5 || r.right > box.right + 0.5)
+    return r.width > 1 && (r.left < box.left - 0.5 || r.right > box.right + 0.5)
   })
 }
 

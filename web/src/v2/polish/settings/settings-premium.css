@@ -243,7 +243,6 @@ dialog.sp-dialog.sp-ornate::backdrop {
 .sp-ornate .sp-row {
   display: flex;
   align-items: center;
-  gap: 11px;
   width: 100%;
   min-height: 58px;
   padding: 9px 0;
@@ -255,6 +254,11 @@ dialog.sp-dialog.sp-ornate::backdrop {
   text-decoration: none;
   cursor: pointer;
   transition: transform var(--motion-fast, 120ms) var(--ease-enter, ease-out);
+}
+/* 11 px between its parts as margins, not a gap: SettingsPremium.tsx measures the row, and the web view of Android 10 has its gaps filled in
+ * a frame later (webview74-polyfills.js), taken off again under [data-sp-under]: measured without them the row fitted, with them not, without end */
+.sp-ornate .sp-row > * + * {
+  margin-inline-start: 11px;
 }
 .sp-ornate .sp-box > .sp-row + .sp-row {
   border-top: 1px solid var(--sp-rule);
@@ -319,9 +323,11 @@ dialog.sp-dialog.sp-ornate::backdrop {
 .sp-ornate .sp-row[data-sp-under] {
   position: relative;
   flex-wrap: wrap;
-  row-gap: 2px;
   padding-inline-start: 45px;
   padding-inline-end: 30px;
+}
+.sp-ornate .sp-row[data-sp-under] > * {
+  margin-inline-start: 0;
 }
 .sp-ornate .sp-row[data-sp-under] > .sp-ic,
 .sp-ornate .sp-row[data-sp-under] > .sp-e {
@@ -342,8 +348,17 @@ dialog.sp-dialog.sp-ornate::backdrop {
 .sp-ornate .sp-row[data-sp-under] > .sp-tx,
 .sp-ornate .sp-row[data-sp-under] > .sp-v {
   flex: 1 0 100%;
+  min-width: 0; /* a word longer than the whole row («Gebetsbenachrichtigung» at the phone's largest text) is broken, never past the card */
   max-width: 100%;
   text-align: start;
+}
+.sp-ornate .sp-row[data-sp-under] > .sp-v > span,
+.sp-ornate .sp-row[data-sp-under] > .sp-v > bdi {
+  min-width: 0;
+}
+.sp-ornate .sp-row[data-sp-under] > .sp-v,
+.sp-ornate .sp-row[data-sp-under] > .switch-wrap {
+  margin-top: 2px;
 }
 .sp-ornate .sp-ext svg {
   display: block;
@@ -568,6 +583,9 @@ dialog.sp-dialog.sp-ornate::backdrop {
 .sp-ornate .sp-icons .v2-appicons[data-sp-under] {
   grid-template-columns: repeat(2, minmax(0, 1fr));
   row-gap: 14px;
+}
+.sp-ornate .sp-icons .v2-appicons[data-sp-under] .v2-appicon > * {
+  max-width: 100%; /* a name longer than its half (the phone's largest text) is broken in it, never over its neighbour */
 }
 @media (max-width: 345px) {
   .sp-ornate .sts-name {
