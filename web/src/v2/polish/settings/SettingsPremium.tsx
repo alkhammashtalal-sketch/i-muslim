@@ -1134,7 +1134,7 @@ export function scanRows(box: HTMLElement, root: HTMLElement, reveal: (el: Eleme
 
 const groupIcon = (box: HTMLElement): SpIcon => {
   const g = box.closest<HTMLElement>('[data-testid^="sp-group-"]')?.dataset.testid ?? ''
-  return g.endsWith('reminders') ? 'sun' : g.endsWith('alerts') ? 'bell' : g.endsWith('data') ? 'save' : g.endsWith('general') ? 'globe' : 'info'
+  return g.endsWith('reminders') ? 'sun' : g.endsWith('alerts') ? 'bell' : g.endsWith('data') ? 'save' : g.endsWith('general') || g.endsWith('more') ? 'globe' : 'info'
 }
 
 export default SettingsPremium
