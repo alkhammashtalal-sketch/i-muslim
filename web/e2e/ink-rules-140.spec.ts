@@ -123,6 +123,21 @@ for (const lang of ['ar', 'en', 'ur', 'fr'] as const) test(`«المصادر» i
   expect(r.bad).toEqual([])
 })
 
+// The settings' rows in «حبر», each between two hairlines as the sources' are: «المظهر» alone draws a line over it too, so the measure below
+// saw that one only, and only once it stood on the first screen (52356442029: 2.4 px low in Arabic). All of them, by the Mac's fonts.
+for (const lang of ['ar', 'en', 'ur', 'fr'] as const) test(`«الإعدادات» in «حبر»: every row's words in the row's middle by their ink, ${lang}`, async ({ page }) => {
+  test.skip(process.platform === 'linux', "the ink is measured with the Mac's font engine (Linux draws it 1.5–2 px off)")
+  test.setTimeout(240_000)
+  await open(page, { key: 'phone', w: 390, h: 844, safe: 47, bottom: 34 }, lang, 'day', '/', 'ink')
+  await openSettings(page)
+  await page.locator('.sp-inked .sts-look-row').waitFor({ timeout: 30_000 })
+  await page.waitForTimeout(900)
+  const r = await inkCentred(page, page.locator('.sp-inked .sts-look-row, .sp-inked .sp-main .sp-row'), 'y', { icons: true })
+  console.log(`ROWS ${lang}: ${r.all.map((x) => `${x.label} ${x.above.toFixed(1)}/${x.under.toFixed(1)} in ${Math.round(x.h)}`).join(' | ')}`)
+  expect(r.n).toBeGreaterThanOrEqual(8)
+  expect(r.bad).toEqual([])
+})
+
 // (a test for each phone and language: one of all ran out of its half hour)
 for (const d of DEVICES) for (const lang of ['ar', 'en'] as const) test(`§8 on every screen «حبر» draws: a finding in «حبر» alone fails; one in both styles is the screen's own: ${d.key} ${lang}`, async ({ page }) => {
   const own: string[] = []
