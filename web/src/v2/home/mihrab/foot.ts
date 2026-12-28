@@ -88,9 +88,15 @@ export function still(page: HTMLElement, measure: () => void) {
   try {
     measure()
   } finally {
-    // laid to its end first: what it leaves is no change to the browser once it may move the scroll again
+    // laid to its end; then once more with the browser free again, before anything is drawn: a wait that came to two rows («in 2 hours 59
+    // minutes») was first laid before this, the scroll moved on by that row, and the measure brought it back to one: the browser takes
+    // its own step back here, not at the next minute. (A box of no height, in the flow: one that is lifted out of it lays nothing)
     void page.offsetHeight
     scroller?.style.removeProperty('overflow-anchor')
+    const box = page.appendChild(document.createElement('i'))
+    box.style.cssText = 'display:block;height:0'
+    void page.offsetHeight
+    box.remove()
   }
 }
 /** The units the foot gives for `lack` points at the page's scale. Pure. */

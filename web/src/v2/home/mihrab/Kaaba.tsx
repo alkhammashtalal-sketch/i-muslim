@@ -129,7 +129,7 @@ export function KaabaMedal({ place, lang, onLabel }: { place: LatLng | null; lan
     had.current = word
   }, [word])
   const text = word === 'facing' ? t.facing : word === 'active' ? qiblaDegText(t.qiblaDeg, deg, langMeta(lang).dir === 'rtl') : t.tapToEnable
-  const aria = state === 'facing' ? t.ariaFacing : state === 'active' ? fill(t.ariaActive, { deg }) : t.ariaOff
+  const aria = word === 'facing' ? t.ariaFacing : word === 'active' ? fill(t.ariaActive, { deg }) : t.ariaOff
   useEffect(() => onLabel({ state: word, text }), [word, text]) // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <button ref={btn} type="button" className="mh-medal" aria-label={aria} onClick={() => openToday(QIBLA_PATH)} data-testid="mihrab-kaaba" data-state={state} data-sensor={gem.sensor}>
