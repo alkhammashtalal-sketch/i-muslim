@@ -154,7 +154,19 @@ final class AskUITests: XCTestCase {
         _ = notice("eid", 20)
         check(!yes.exists, "the Fitr: no question again")
         shot("eid-after")
+        // the date in the arch was cut in bands in one picture (run 52241906629): looked at again, and again half a minute on
+        sleep(5); shot("eid-after-2"); sleep(30); shot("eid-after-3")
         other("eid", ["ramadan", "ivory", "first"], "the Eid's icon is on the Home Screen, by itself")
+    }
+    /** The home on a day, as it stands: seven pictures in a minute and a half (cloud.sh homes). */
+    func testHome() {
+        open()
+        sleep(8)
+        for i in 1...7 {
+            shot("home-\(env["SHOT_TAG"] ?? "")-\(i)")
+            sleep(i < 4 ? 4 : 24)
+        }
+        check(app.webViews.firstMatch.exists, "the home stands")
     }
     /** After it: the person's own, by itself. */
     func testBack() {

@@ -18,7 +18,7 @@ on:
       check:
         description: 'which check'
         type: choice
-        options: [kb, shots, journey, icon, iconwhy, looks, swift, widgets, watch]
+        options: [kb, shots, journey, icon, homes, iconwhy, looks, swift, widgets, watch]
         default: kb
       ref:
         description: 'the branch or commit under test'

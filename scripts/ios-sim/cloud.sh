@@ -299,6 +299,29 @@ icon() {
   day 2027-02-10T10:00:00; press testNo icon || bad=1
   return $bad
 }
+# The home of the Fitr as announced, opened five times, and Ramadan's twice, seven pictures each (testHome): the date in the arch was cut in
+# bands in one picture of 28 December (run 52241906629). The icon's question is answered «no» beforehand, so nothing changes the icon.
+homes() {
+  phone "${DEVICE:-iPhone-17-Pro-Max}" "${RUNTIME:-iOS-26-2}" || return 1
+  local bad=0 here i n prefs held='' fitr first='"muslim.firstRun.v1":"{\"v\":140,\"kind\":\"upgrade\",\"at\":\"2026-12-01T09:00:00.000Z\"}","muslim.occasions.icon.v1":"{\"wish\":\"off\"}"'
+  here=$(cd "$(dirname "$0")" && pwd)
+  rm -rf "$WORK/journey"; cp -R "$APP/scripts/ios-uitest/ask-tabbar-140" "$WORK/journey" && cp "$here/icon/IconUITests.swift" "$WORK/journey/AskUITests/AskUITests.swift"
+  xcodebuild build-for-testing -project "$WORK/journey/AskUITests.xcodeproj" -scheme AskUITests -destination "id=$UDID" -derivedDataPath "$WORK/dd" > "$OUT/uitest-build.log" 2>&1 || { echo "ui test build failed" >> "$RES"; return 1; }
+  at() { hook "$(printf '{"at":"%s+03:00","lang":"ar","place":%s,"store":{%s%s}%s}' "$1" "$PLACE" "$first" "${2:+,$2}" "${3:-}")"; echo "== $1${3:+ (another page)}" >> "$RES"; }
+  fitr="\"muslim.hijri.server.v1\":\"$(word fitr:2027-03-09 | sed 's/"/\\"/g')\""
+  away
+  for i in 1 2; do at 2027-02-10T10:00:00; press testHome "ramadan$i" || bad=1; done
+  at 2027-03-09T10:00:00 "$fitr" ',"path":"/today/times"'
+  prefs="$(sim get_app_container "$UDID" "$ID" data)/Library/Preferences/$ID.plist"
+  for n in 60 90 150; do
+    sim launch "$UDID" "$ID" > /dev/null; sleep "$n"; sim terminate "$UDID" "$ID" > /dev/null 2>&1; sleep 6
+    held=$(plutil -p "$prefs" 2> /dev/null | grep -F 'muslim.hijri.server.v1' | grep -F eidFitr | cut -c1-200)
+    [ -n "$held" ] && break
+  done
+  [ -n "$held" ] && echo "   the phone holds the Eid's announcement" >> "$RES" || echo "   the phone does not hold the Eid's announcement: $(plutil -p "$prefs" 2>&1 | grep -F hijri | cut -c1-200)" >> "$RES"
+  for i in 1 2 3 4 5; do at 2027-03-09T10:00:00 "$fitr"; press testHome "fitr$i" || bad=1; done
+  return $bad
+}
 # the same days with the app told to press and to tell (icon/icon-why.ts); after each, the Home Screen and what the phone's own log has of icons
 iconwhy() {
   phone "${DEVICE:-iPhone-17-Pro-Max}" "${RUNTIME:-iOS-26-2}" || return 1
@@ -457,7 +480,7 @@ watch() {
   return $bad
 }
 
-case "${1:-}" in build | kb | shots | journey | icon | iconwhy | looks | swift | widgets | watch) ;; *) echo "cloud.sh build | kb | shots | journey | icon | iconwhy | looks | swift | widgets | watch" >&2; exit 2 ;; esac
+case "${1:-}" in build | kb | shots | journey | icon | homes | iconwhy | looks | swift | widgets | watch) ;; *) echo "cloud.sh build | kb | shots | journey | icon | homes | iconwhy | looks | swift | widgets | watch" >&2; exit 2 ;; esac
 "$1"; r=$?
 [ -n "$UDID" ] && sim shutdown "$UDID" > /dev/null 2>&1
 [ "$1" = build ] || date >> "$RES"
