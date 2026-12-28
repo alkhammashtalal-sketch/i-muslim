@@ -72,25 +72,34 @@ final class AskUITests: XCTestCase {
 
     /** The last place alone, three times over, each from where the one before left it (cloud.sh, «why» in LIST): told, not judged. */
     func testPlace() {
-        for n in 1...3 {
+        var kept = true
+        // the fourth time near the sura's end, where the browser takes the page back as the text grows shorter (review-reader-place-1228.md: the
+        // place was written as the sura's start): to its foot, and back by two slow moves
+        for n in 1...4 {
             guard start() else { say("   \(n): not opened"); return }
             let opened = from()
-            for _ in 0..<(n == 1 ? 4 : 1) { app.swipeUp(velocity: .fast); usleep(900_000) }
+            for _ in 0..<(n == 1 ? 4 : n == 4 ? 16 : 1) { app.swipeUp(velocity: .fast); usleep(900_000) }
             sleep(2)
             bars()
+            if n == 4 { bars() }
             let left = from()
             sleep(4)
             app.terminate()
             guard start() else { say("   \(n): not opened again"); return }
-            say("   \(n): opened at «\(opened)», left at «\(left)», opened again at «\(from())»")
+            let again = from()
+            say("   \(n): opened at «\(opened)», left at «\(left)», opened again at «\(again)»")
             shot("place-\(n)")
             sleep(3)
             app.terminate()
             guard start() else { return }
-            say("   \(n): and with nothing read, opened at «\(from())»")
+            let still = from()
+            say("   \(n): and with nothing read, opened at «\(still)»")
+            shot("place-\(n)-still")
+            if again != left || still != left || left == "" { kept = false }
             sleep(3)
             app.terminate()
         }
+        check(kept, "each time opened at the ayah it was left at, and still there with nothing read")
     }
 
     func testRead() {
