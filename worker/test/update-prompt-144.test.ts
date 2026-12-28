@@ -389,7 +389,7 @@ describe('U5 (QUEUE A3): every text the ink tools centre is measured as painted 
     expect(centre).toContain('paintedInk(words, g.font, m.fontBoundingBoxAscent, m.fontBoundingBoxDescent, dir, m.width)')
     const nudge = read('web/src/v2/ink-nudge.ts')
     expect(nudge).toContain("const k = lettersOf(text, font, 'ltr', m, parseFloat(cs.fontSize))")
-    expect(nudge).toContain('export function watchNudge(root: HTMLElement, frames: Record<string, InkAxes> = NUDGE_FRAMES): () => void {')
+    expect(nudge).toContain('export function watchNudge(root: HTMLElement, frames: Record<string, InkAxes> = NUDGE_FRAMES, back = false): () => void {')
     expect(read('web/src/v2/use-ink.ts')).toContain('export function useInk(up = false, frames?: Record<string, InkAxes>): (el: HTMLElement | null) => void {')
     for (const f of ['web/src/v2/ink-centre.ts', 'web/src/v2/ink-nudge.ts', 'web/src/v2/use-ink.ts']) expect(read(f)).not.toMatch(/painted = false/)
     // the callers as they were, the update screen without its flag

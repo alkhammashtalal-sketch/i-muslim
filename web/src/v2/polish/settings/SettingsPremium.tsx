@@ -289,7 +289,7 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
     let alive = true
     let stop: (() => void) | undefined
     void import('../../ink-nudge').then((m) => {
-      if (alive) stop = m.watchNudge(el, skin ? skin.SETTINGS_FRAMES : SP_FRAMES)
+      if (alive) stop = m.watchNudge(el, skin ? skin.SETTINGS_FRAMES : SP_FRAMES, true)
     })
     return () => {
       alive = false

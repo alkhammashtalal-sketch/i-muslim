@@ -138,6 +138,38 @@ for (const lang of ['ar', 'en', 'ur', 'fr'] as const) test(`«الإعدادات
   expect(r.bad).toEqual([])
 })
 
+// The words moved by the row's padding, its arrow left in the row's middle; and the style changed in the page itself: the rows are given back
+// their own padding, for the other dress has other frames (a row that kept the first one's stood out of its middle there).
+test('«الإعدادات» in «حبر»: a row’s arrow stays in its middle as its words are moved, and «مزخرف» chosen there finds the rows as they were', async ({ page }) => {
+  await open(page, { key: 'phone', w: 390, h: 844, safe: 47, bottom: 34 }, 'ar', 'day', '/', 'ink')
+  await openSettings(page)
+  const look = page.locator('.sp-inked .sts-look-row')
+  await look.waitFor({ timeout: 30_000 })
+  const rows = () =>
+    page.locator('dialog[open]').last().evaluate((d) =>
+      [...d.querySelectorAll<HTMLElement>('.sp-main .sp-row, .sts-look-row')].map((r) => {
+        const b = r.getBoundingClientRect()
+        const cs = getComputedStyle(r)
+        const svg = [...r.children].find((c) => c instanceof SVGSVGElement)
+        const v = svg?.getBoundingClientRect()
+        return { name: r.textContent!.trim().slice(0, 20), own: r.style.paddingTop, pad: [cs.paddingTop, cs.paddingBottom].join(' '), arrow: v && getComputedStyle(svg!).position === 'absolute' ? Math.abs((v.top + v.bottom) / 2 - (b.top + b.bottom - parseFloat(cs.borderBottomWidth) + parseFloat(cs.borderTopWidth)) / 2) : 0, moved: svg ? (svg as SVGElement).style.translate : '' }
+      }),
+    )
+  await expect.poll(async () => (await rows()).filter((r) => r.own).length, { timeout: 15_000 }).toBeGreaterThanOrEqual(1)
+  const ink = await rows()
+  expect(ink.filter((r) => r.arrow > 1)).toEqual([])
+  await page.locator('[data-style-choice="ornate"]').click()
+  await page.locator('.sp-ornate .sp-main .sp-row').first().waitFor({ timeout: 20_000 })
+  await page.waitForTimeout(900)
+  const ornate = await rows()
+  expect(ornate.length).toBeGreaterThanOrEqual(8)
+  expect(ornate.filter((r) => r.own || r.moved)).toEqual([])
+  expect([...new Set(ornate.map((r) => r.pad))]).toHaveLength(1)
+  await page.locator('[data-style-choice="ink"]').click()
+  await look.waitFor({ timeout: 20_000 })
+  await expect.poll(async () => (await rows()).filter((r) => r.own).length, { timeout: 15_000 }).toBe(ink.filter((r) => r.own).length)
+})
+
 // (a test for each phone and language: one of all ran out of its half hour)
 for (const d of DEVICES) for (const lang of ['ar', 'en'] as const) test(`§8 on every screen «حبر» draws: a finding in «حبر» alone fails; one in both styles is the screen's own: ${d.key} ${lang}`, async ({ page }) => {
   const own: string[] = []

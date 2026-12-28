@@ -212,7 +212,8 @@ function planOf(frame: HTMLElement, axes: InkAxes, g: CanvasRenderingContext2D, 
   const shifts: Plan['shifts'] = []
   if (lone && y) shifts.push([lone, y])
   for (const [svg, b] of icons) {
-    const t = round((fc - mid(b)) / s - padY)
+    // (an icon with a place of its own in the frame, a row's arrow, does not go with the padding)
+    const t = round((fc - mid(b)) / s - (padY && getComputedStyle(svg).position === 'absolute' ? 0 : padY))
     if (t) shifts.push([svg, t])
   }
   if (!padY && !x) return { frame, shifts }
@@ -234,10 +235,10 @@ const write = (p: Plan) => {
 
 /** Centres every frame matched in the root by its ink, all at once: what this wrote is taken off, all are measured, and
  *  each is written again (one layout to read, one to draw). A frame whose move asked it to grow across is measured again
- *  after (at most twice, these frames only), and moved by what is left. */
-export function nudgeAll(root: HTMLElement, frames: Record<string, InkAxes> = NUDGE_FRAMES) {
+ *  after (at most twice, these frames only), and moved by what is left. Returns the elements it has written on. */
+export function nudgeAll(root: HTMLElement, frames: Record<string, InkAxes> = NUDGE_FRAMES): (HTMLElement | SVGElement)[] {
   const g = canvas()
-  if (!g || !readsInk(g)) return
+  if (!g || !readsInk(g)) return []
   const list: [HTMLElement, InkAxes, boolean, boolean][] = []
   for (const [sel, axes] of Object.entries(frames)) for (const el of root.querySelectorAll<HTMLElement>(sel)) list.push([el, axes, FINE.has(sel), FRAMED.has(sel)])
   for (const [el] of list) {
@@ -282,6 +283,7 @@ export function nudgeAll(root: HTMLElement, frames: Record<string, InkAxes> = NU
     next.forEach(write)
     again = next
   }
+  return plans.flatMap((p) => (p ? [...(p.pad ? [p.frame] : []), ...p.shifts.map(([n]) => n)] : []))
 }
 
 /** Whether a class written on this element can move a frame's words: it is one, stands in one or holds one. The bar at the foot, hidden and
@@ -297,9 +299,12 @@ export function nearFrame(el: Element, sels: string): boolean {
 }
 
 /** Keeps the root's frames centred: once the fonts are in, when its words or choices change, and when its size
- *  changes; at most one pass in 120 ms (a playing «استمع» or a typed time changes the words often). Returns the clean-up. */
-export function watchNudge(root: HTMLElement, frames: Record<string, InkAxes> = NUDGE_FRAMES): () => void {
+ *  changes; at most one pass in 120 ms (a playing «استمع» or a typed time changes the words often). Returns the clean-up. `back`: the
+ *  clean-up takes off what was written, for a page that stays while its dress changes (the settings, a style chosen in them): the other
+ *  dress has other frames, and one that is not among them kept the padding of the first. */
+export function watchNudge(root: HTMLElement, frames: Record<string, InkAxes> = NUDGE_FRAMES, back = false): () => void {
   const sels = Object.keys(frames).join(', ')
+  const wrote = new Set<HTMLElement | SVGElement>()
   let raf = 0
   let timer = 0
   let last = -Infinity
@@ -307,7 +312,9 @@ export function watchNudge(root: HTMLElement, frames: Record<string, InkAxes> = 
   const run = () => {
     raf = 0
     last = performance.now()
-    if (alive && root.isConnected) nudgeAll(root, frames)
+    if (!alive || !root.isConnected) return
+    const now = nudgeAll(root, frames)
+    if (back) for (const n of now) wrote.add(n)
   }
   let ready = false
   const soon = () => {
@@ -336,5 +343,11 @@ export function watchNudge(root: HTMLElement, frames: Record<string, InkAxes> = 
     document.fonts?.removeEventListener?.('loadingdone', soon)
     mo.disconnect()
     ro?.disconnect()
+    for (const n of wrote) {
+      if (!moved.has(n)) continue
+      for (const p of PADS) n.style.removeProperty(p)
+      n.style.removeProperty('translate')
+      moved.delete(n)
+    }
   }
 }
