@@ -366,13 +366,19 @@ ramadan() {
 }
 # One page watched: LIST as in «shots» (the first six fields), each opened and photographed about once a second for two minutes, to tell a piece of the
 # page that is late from one that never comes (run 52296507834: two of twelve Ramadan pages with a blank where words are). The pictures, 375 wide, in
-# burst/<name>-<n>.jpg; result.txt has each one's second after the launch.
+# burst/<name>-<n>.jpg; result.txt has each one's second after the launch. Between the pages, in the same LIST: «for <seconds>» instead of 120,
+# «still» (the phone's «Reduce Motion» on, from the next page) and «moving» (off again): two of ten Pashto and Urdu openings lost three lines 40 to
+# 48 s after the launch and never had them back (run 52306733904).
 burst() {
   phone "${DEVICE:-iPhone-17-Pro-Max}" "${RUNTIME:-iOS-26-2}" || return 1
   mkdir -p "$OUT/burst"
-  local name time path lang day eid kept look n=0 t0 i first=1
+  local name time path lang day eid kept look n=0 t0 i first=1 long=120
   while read -r name time path lang day eid; do
     [ -n "$name" ] || continue
+    case "$name" in
+      for) long=$time; continue ;;
+      still|moving) sim spawn "$UDID" defaults write com.apple.Accessibility ReduceMotionEnabled -bool "$([ "$name" = still ] && echo true || echo false)"; sim spawn "$UDID" notifyutil -p com.apple.accessibility.cache.reduce.motion > /dev/null 2>&1; echo "== $name" >> "$RES"; continue ;;
+    esac
     look=; case "$lang" in *:*) look=${lang#*:}; lang=${lang%%:*} ;; esac
     if [ -n "$look" ]; then look=",\"muslim.style.v1\":\"{\\\"style\\\":\\\"$look\\\",\\\"appearance\\\":\\\"auto\\\"}\""; fi
     kept='"muslim.hijri.server.v1":"null"'
@@ -380,7 +386,7 @@ burst() {
     [ $first = 1 ] && { sim launch "$UDID" "$ID" > /dev/null; sleep 30; first=0; }
     sim terminate "$UDID" "$ID" > /dev/null 2>&1; sim launch "$UDID" "$ID" > /dev/null
     t0=$(date +%s); i=0
-    while [ $(($(date +%s) - t0)) -lt 120 ]; do
+    while [ $(($(date +%s) - t0)) -lt "$long" ]; do
       i=$((i + 1)); local at=$(($(date +%s) - t0)) f="$OUT/burst/$name-$(printf %03d $i)"
       sim io "$UDID" screenshot "$WORK/b.png" > /dev/null 2>&1 && sips -s format jpeg -s formatOptions 70 --resampleWidth 375 "$WORK/b.png" --out "$f.jpg" > /dev/null 2>&1 && echo "$name $i $at s" >> "$RES"
       sleep 0.5
