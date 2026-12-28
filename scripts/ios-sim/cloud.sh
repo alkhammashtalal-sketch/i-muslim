@@ -56,8 +56,12 @@ build() {
     for f in ASK CALENDAR EMPTY G1 GOALS LESSONS LIBRARY MOSQUES NEWMUSLIM QIBLA RECITERS SETTINGS TASBIH TIMES; do export "VITE_POLISH_$f=on"; done
   fi
   { (cd "$APP/worker" && npm ci) && (cd "$APP/web" && npm ci); } > "$OUT/npm.log" 2>&1 || { echo "npm ci failed" >> "$RES"; tail -20 "$OUT/npm.log"; return 1; }
-  # the occasions' icon is looked at whatever the lists say of it (it is off on the iPhone since the night of 27 December 2026)
-  case "${CHECK:-}" in icon | iconwhy) export VITE_OCC_ICON=ios; echo "VITE_OCC_ICON=ios by hand" >> "$RES" ;; esac
+  # the occasions' icon: where the lists of the head looked at turn it on for the iPhone, by their own word; else by hand (it was off there from the
+  # night of 27 December 2026 to the morning of the 28th)
+  case "${CHECK:-}" in icon | iconwhy)
+    if grep -c '"VITE_OCC_ICON": "\(on\|ios\)"' "$APP/web/release-flags.json" | grep -qx 2; then echo "VITE_OCC_ICON: the lists' own" >> "$RES"
+    else export VITE_OCC_ICON=ios; echo "VITE_OCC_ICON=ios by hand" >> "$RES"; fi ;;
+  esac
   if [ "${CHECK:-}" = iconwhy ]; then
     cp "$(cd "$(dirname "$0")" && pwd)/icon/icon-why.ts" "$APP/web/src/icon-why.ts"
     perl -0pi -e 's/\n  if \(t\.probe\) \{/\n  { const w = (t as { why?: object }).why; if (w) void import("\.\/icon-why").then((m) => m.iconWhy(w)) }\n  if (t.probe) {/' "$APP/web/src/sky-test.ts"
