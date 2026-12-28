@@ -72,27 +72,41 @@ const KNOWN: Known[] = (() => {
 
 /** The framed controls of the screen as it stands, each word centred by its ink. */
 async function centre(page: Page) {
+  // each frame is followed by a mark of its own, not by its place in the list: on «المصاحف» the server's word on the prints' pages took two
+  // buttons away between the list and the measure, and two others, with no frame, were measured for them (run 52261786735). A frame gone
+  // meanwhile: the screen is listed and measured anew
+  for (let turn = 0; turn < 4; turn++) {
+    const out = await centreOnce(page, turn)
+    if (out) return out
+    await page.waitForTimeout(1500)
+  }
+  throw new Error('the screen’s buttons came and went at each of four turns: nothing was measured')
+}
+async function centreOnce(page: Page, turn: number): Promise<string[] | null> {
   const all = page.locator('dialog[open], body').last().locator('button, a[href], [role="button"], [role="switch"], [role="radio"], [role="tab"], .dt-chip, [class*="badge"]')
-  const keep = await all.evaluateAll((es) =>
-    es.map((e, i) => {
+  const keep = await all.evaluateAll(
+    (es, turn) => es.map((e, i) => {
       const s = getComputedStyle(e)
       const r = e.getBoundingClientRect()
       const clear = (c: string) => c === 'transparent' || /rgba\([^)]*,\s*0\)$/.test(c)
       const framed = !clear(s.backgroundColor) || parseFloat(s.borderTopWidth) > 0 || (s.boxShadow !== 'none' && !/^rgba\([^)]*,\s*0\)/.test(s.boxShadow))
       // (a word of an ayah is the line's own text, pressed for its meaning: the ground under the pointer is no frame, and nothing moves it)
-      return framed && !e.matches('.ayw') && !e.closest('.v2-nav') && r.height >= 20 && r.height <= 72 && r.top >= 0 && r.bottom <= innerHeight && !!e.textContent?.trim() ? i : -1
+      return framed && !e.matches('.ayw') && !e.closest('.v2-nav') && r.height >= 20 && r.height <= 72 && r.top >= 0 && r.bottom <= innerHeight && !!e.textContent?.trim() ? (e.setAttribute('data-centre', `${turn}-${i}`), i) : -1
     }),
+    turn,
   )
   const out: string[] = []
   for (const i of keep.filter((i) => i >= 0).slice(0, 24)) {
+    const one = page.locator(`[data-centre="${turn}-${i}"]`)
+    if (!(await one.count())) return null
     // what stands off to a side is brought into view with its row, or left where nothing brings it (a sheet that waits beside the screen)
-    await all.nth(i).evaluate((e) => e.scrollIntoView({ block: 'nearest', inline: 'nearest' }))
-    if (!(await all.nth(i).evaluate((e) => ((r) => r.right > 1 && r.left < innerWidth - 1 && r.bottom > 1 && r.top < innerHeight - 1)(e.getBoundingClientRect())))) continue
+    await one.evaluate((e) => e.scrollIntoView({ block: 'nearest', inline: 'nearest' }))
+    if (!(await one.evaluate((e) => ((r) => r.right > 1 && r.left < innerWidth - 1 && r.bottom > 1 && r.top < innerHeight - 1)(e.getBoundingClientRect())))) continue
     // (a card whose picture came after it was listed is no label of one line: the settings' two styles, 265 px high with theirs)
-    const { bad, all: seen } = await inkCentred(page, all.nth(i))
+    const { bad, all: seen } = await inkCentred(page, one)
     if (seen.some((x) => x.h > 72)) continue
     if (!bad.length) continue
-    const name = await all.nth(i).evaluate((e) => [e.localName, ...e.classList].join('.'))
+    const name = await one.evaluate((e) => [e.localName, ...e.classList].join('.'))
     out.push(...bad.map((b) => `centre: ${name} «${b}`))
   }
   return out
