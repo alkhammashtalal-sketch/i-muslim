@@ -73,7 +73,7 @@ for (const [k, v] of Object.entries({
 
 // ---- the page's drawing stands aside: a sura that calls the reader's own hook with what Quran.tsx gives it
 type Props = { sura: number; selected?: number; scrollTo?: number; last?: number; onLoaded?: (s: unknown) => void }
-const seen = vi.hoisted(() => ({ place: null as unknown, props: null as unknown, close: null as null | (() => void), nav: null as null | ((aya: number) => void), wait: 0, print: false }))
+const seen = vi.hoisted(() => ({ place: null as unknown, props: null as unknown, close: null as null | (() => void), nav: null as null | ((aya: number) => void), wait: 0, print: false, between: false }))
 vi.mock('../../web/src/quran/SuraView', async () => {
   const { useEffect, useLayoutEffect, useState } = await import('../../web/node_modules/react')
   const { usePlayer, useReadingPlace } = await import('../../web/src/quran/read/useReader')
@@ -84,6 +84,8 @@ vi.mock('../../web/src/quran/SuraView', async () => {
       const [shown, setShown] = useState(false)
       // its ayat leave the page as it goes, in the drawing itself (long, on a slow phone)
       useLayoutEffect(() => () => (col.draw(0), void (clock.at += clock.slow)), [])
+      // a frame after the ayat are drawn and before the reader goes to its place, the column's return to its top told in it
+      useLayoutEffect(() => { if (shown && seen.between) col.dispatchEvent({ type: 'scroll' }) }, [shown])
       // the text comes a moment after the page; it is on it before the hook's own effects run
       useEffect(() => {
         const t = setTimeout(() => (col.draw(SURA_AYAT[sura]), setShown(true), onLoaded?.({ n: sura, name: 'س', ayat: Array.from({ length: SURA_AYAT[sura] }) })), seen.wait)
@@ -245,6 +247,15 @@ describe('a phone that tells of the page’s own scroll late', () => {
     await to('/quran/18')
     await wait(1500)
     expect([lastPlace(18), lastPlace(2)]).toEqual([108, 100])
+  })
+
+  it.each([[18, 108], [18, 60], [2, 285]])('%i:%i, the column’s return to its top told between the drawing of the ayat and the going to the place', async (sura, aya) => {
+    rememberPlace(sura, aya, false)
+    seen.between = true
+    await to(`/quran/${sura}`)
+    await wait(1500)
+    seen.between = false
+    expect(lastPlace(sura)).toBe(aya)
   })
 
   it.each([0, 1200])('the ayah’s panel, on to the next ayat (told %i ms late): the bars stay, and the place kept is the last ayah gone to', async (late) => {
