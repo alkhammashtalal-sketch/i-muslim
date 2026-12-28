@@ -929,6 +929,7 @@ const slowOpening = (page: Page, font: 'first' | 'after', anchored = false) =>
         into.call(this, a)
         if (once) return
         once = true
+        ;(window as unknown as { __put: number }).__put = document.getElementById('main')!.scrollTop
         const t = performance.now()
         while (performance.now() - t < 700);
         // (on the document, on its way down: before the reader's own listener)
@@ -959,10 +960,13 @@ test.describe('the last place on a slow phone (28 December)', () => {
           return {
             off: document.getElementById(`a-${a}`)!.getClientRects()[0].top - at,
             left: main.scrollHeight - main.clientHeight - main.scrollTop,
+            back: (window as unknown as { __put: number }).__put - (main.scrollHeight - main.clientHeight),
             moved: !document.adoptedStyleSheets.some((s) => [...s.cssRules].some((r) => r.cssText.includes('211px'))),
           }
         }, aya)
         expect(seen.moved, 'the head gave up its room').toBe(true)
+        // the case is what it says: the column stood past its new end, and was taken back to it
+        if (sura === 18 && aya === 108) expect(seen.back, `opening ${n}: taken back from past the end`).toBeGreaterThan(0)
         // (or as near the top as the sura's end lets it: the end at the screen's foot, the ayah on the screen)
         const last = seen.left < 3 && seen.off > 3
         if (!last) {
@@ -970,13 +974,17 @@ test.describe('the last place on a slow phone (28 December)', () => {
           await expect(line(page)).toHaveText(`من الآية ${ar(aya)}`)
         }
         expect((await stored(page, 'imuslim.reader.v1')).last, `opening ${n}: the place kept`).toMatchObject({ sura, aya })
+        // (the sura's own place too, which a last screen may write as its start)
+        const own = (await stored(page, 'muslim.reader.places.v1'))?.[sura]?.[0]
+        expect(own === undefined || own === aya, `opening ${n}: the sura's own place, ${JSON.stringify(own)}`).toBe(true)
         if (n === 1) await go(page, `/quran/${sura}?lang=ar`)
       }
-      // and the reader's own scroll is the reader's still
-      if (aya >= (sura === 2 ? 280 : 100)) return // (no room to read on)
-      await readOn(page, 900)
+      // and the reader's own scroll is the reader's still: on, or back where the sura ends here
+      const back = aya >= (sura === 2 ? 280 : 100)
+      await readOn(page, back ? -1500 : 900)
       await page.waitForTimeout(1500)
-      expect((await stored(page, 'imuslim.reader.v1')).last.aya).toBeGreaterThan(aya)
+      const now = (await stored(page, 'imuslim.reader.v1')).last.aya as number
+      expect(back ? aya - now : now - aya, `read ${back ? 'back' : 'on'} from ${aya}, to ${now}`).toBeGreaterThan(0)
     })
 })
 
