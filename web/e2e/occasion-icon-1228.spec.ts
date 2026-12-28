@@ -7,7 +7,9 @@ import { openSettings } from './helpers/look'
 // question over the home at rest in Ramadan and on an Eid announced, both answers in reach on a short phone in every language; «yes» puts the
 // occasion's icon up and keeps the person's own, which is back after the Eid; «no» is never asked again; the settings' row under «مظهر المناسبات».
 // The phone's own side (UIApplication.setAlternateIconName) is the simulator's: scripts/ios-sim/cloud.sh icon, on the branch ios-sim-1224.
-//   BASE_URL=http://localhost:5291 npx playwright test e2e/occasion-icon-1228.spec.ts --project=mobile
+// On the built app: there a page's own sizes may lose to a shared file's, which the dev server never shows (review of 28 December).
+//   npx vite build --outDir <d> && npx vite preview --outDir <d> --port <p>   (web/)
+//   BASE_URL=http://localhost:<p> npx playwright test e2e/occasion-icon-1228.spec.ts --project=mobile
 // SHOTS=<dir> keeps the pictures.
 
 test.use({ serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', storageState: { cookies: [], origins: [] } })
@@ -19,20 +21,21 @@ const SHOTS = process.env.SHOTS ?? ''
 type Day = keyof typeof WHEN
 const time = (d: Day) => new Date(WHEN[d])
 
-/** The app on an iPhone that has had it since before Ramadan, its icon `icon` (null: the primary). */
-async function iPhone(page: Page, day: Day, icon: string | null = null) {
+/** The app on an iPhone that has had it since before Ramadan, its icon `icon` (null: the primary), in «مزخرف», or in «حبر» where the build has it. */
+async function iPhone(page: Page, day: Day, icon: string | null = null, style: 'ornate' | 'ink' = 'ornate') {
   await asPhone(page, { icon })
   await page.clock.install({ time: time(day) })
   await page.route(/^https?:\/\/(?!localhost|127\.0\.0\.1)/, (r) => r.abort())
   await page.route('**/config/hijri.json', (r) => r.fulfill({ json: { offset: 0, occasions: EIDS } }))
-  await page.addInitScript((p) => {
+  await page.addInitScript(([p, style]) => {
     const once = (k: string, v: object | string) => localStorage.getItem(k) ?? localStorage.setItem(k, typeof v === 'string' ? v : JSON.stringify(v))
     once('muslim.place.v1', p)
     once('muslim.welcome.v1', '1')
     once('muslim.firstRun.v1', { v: 140, kind: 'upgrade', at: '2027-01-10T07:00:00.000Z', accepted: '2027-01-10T07:00:00.000Z' })
     once('muslim.journey.v1', { v: 1, asked: {}, dismissed: {}, done: { at: '2027-01-10T07:01:00.000Z', how: 'start', kind: 'upgrade' } })
     once('muslim.alertSound.v1', { prayer: 'adhan', asked: true })
-  }, RIYADH)
+    once('muslim.style.v1', { style, appearance: 'auto' })
+  }, [RIYADH, style] as const)
 }
 const q = (page: Page) => page.getByTestId('occasion-icon')
 /** An iPhone's screen, with what its clock and its home bar take of it. */
@@ -53,12 +56,20 @@ async function settled(page: Page) {
     () => undefined,
   )
 }
+/** The app has looked at the icon that is up (three seconds into the home's rest) and done what that asks for: only then is «nothing» an answer. */
+async function looked(page: Page) {
+  await expect
+    .poll(() => page.evaluate(() => (window as unknown as { __calls: Rec[] }).__calls.filter((c) => c.plugin === 'AppIcon' && c.method === 'get').length), { timeout: 60_000 })
+    .toBeGreaterThan(0)
+  await page.waitForTimeout(700)
+}
 const icons = (page: Page) =>
   page.evaluate(() => (window as unknown as { __calls: Rec[] }).__calls.filter((c) => c.plugin === 'AppIcon' && c.method === 'set').map((c) => c.options.name ?? null))
 const up = (page: Page) => page.evaluate(() => JSON.parse(sessionStorage.getItem('phone.icon') ?? 'null'))
 const kept = (page: Page) => page.evaluate(() => JSON.parse(localStorage.getItem('muslim.occasions.icon.v1') ?? 'null'))
 
-/** What is wrong with the question as it lies: a word past its button or the screen, two of them nearer than 8 points, an answer under the fold. */
+/** What is wrong with the question as it lies: a word past its button or the screen, the text and the two answers nearer than 8 points, an answer
+ *  under the fold, the medallion not of the size this page gives it (native/occasion-icon.css). */
 const wrong = (page: Page, foot: number) =>
   page.evaluate((foot) => {
     const root = document.querySelector<HTMLElement>('[data-testid="occasion-icon"]')!
@@ -72,9 +83,10 @@ const wrong = (page: Page, foot: number) =>
     const [title, text] = [root.querySelector('.up-title')!, root.querySelector('.up-must')!]
     const [yes, no] = [root.querySelector('.up-btn')!, root.querySelector('.up-later')!]
     const icon = root.querySelector('.up-icon')!.getBoundingClientRect()
-    // the painting narrower than the screen: no edge of its square (update.css)
-    const art = root.querySelector('.up-medal-art')!
-    if (innerWidth - art.getBoundingClientRect().width > 8 && !/gradient/.test(getComputedStyle(art).webkitMaskImage)) bad.push('the painting’s square is seen')
+    const rem = parseFloat(getComputedStyle(document.documentElement).fontSize)
+    const size = Math.max(152, Math.min(innerWidth, innerHeight * (innerHeight <= 680 ? 0.4 : 0.46), 600, innerHeight - 27 * rem))
+    const medal = root.querySelector('.up-medal')!.getBoundingClientRect().height
+    if (Math.abs(medal - size) > 1) bad.push(`the medallion is ${medal.toFixed(1)}, not ${size.toFixed(1)}`)
     if (icon.width < 40) bad.push(`the icon is ${Math.round(icon.width)} wide`)
     for (const [name, el] of [['title', title], ['text', text], ['yes', yes], ['no', no]] as const) {
       const b = ink(el)
@@ -93,7 +105,8 @@ test('in Ramadan: asked once the home is at rest; «yes» puts the icon up and k
   test.setTimeout(240_000)
   await iPhone(page, 'before', 'AppIconIvory')
   await home(page, 'ar')
-  await page.clock.fastForward(8_000)
+  await settled(page)
+  await looked(page)
   await expect(q(page), 'an ordinary day').toHaveCount(0)
   // a day of Ramadan
   await page.clock.setSystemTime(time('ramadan'))
@@ -111,7 +124,7 @@ test('in Ramadan: asked once the home is at rest; «yes» puts the icon up and k
   await page.clock.setSystemTime(time('later'))
   await home(page, 'ar')
   await settled(page)
-  await page.clock.fastForward(8_000)
+  await looked(page)
   await expect(q(page)).toHaveCount(0)
   expect(await icons(page)).toEqual([])
   // the Eid, announced: its own; and the days after it, the person's
@@ -128,7 +141,7 @@ test('in Ramadan: asked once the home is at rest; «yes» puts the icon up and k
 
 test('«no»: the icon stays, and it is not asked again; the settings’ row turns it on, and off', async ({ page }) => {
   test.setTimeout(240_000)
-  await iPhone(page, 'ramadan')
+  await iPhone(page, 'ramadan', null, 'ink')
   await home(page, 'en')
   await settled(page)
   await expect(q(page)).toBeVisible()
@@ -138,7 +151,7 @@ test('«no»: the icon stays, and it is not asked again; the settings’ row tur
   await page.clock.setSystemTime(time('fitr'))
   await home(page, 'en')
   await settled(page)
-  await page.clock.fastForward(8_000)
+  await looked(page)
   await expect(q(page)).toHaveCount(0)
   expect(await icons(page)).toEqual([])
   await openSettings(page)
@@ -169,12 +182,17 @@ for (const part of [0, 1, 2, 3])
         await home(page, lang)
         await settled(page)
         await expect(q(page), `${lang} ${day}`).toBeVisible({ timeout: 60_000 })
+        await expect(q(page), `${lang} ${day}`).toHaveAttribute('data-icon', day === 'fitr' ? 'eid' : 'ramadan')
         await page.evaluate(() => document.fonts.ready)
         for (const [w, h, top, foot] of [[375, 667, 20, 0], [390, 844, 47, 34], [440, 956, 62, 34]] as const) {
           await screen(page, w, h, top, foot)
-          await page.waitForTimeout(250)
-          for (const x of await wrong(page, foot)) bad.push(`${lang} ${day} ${w}: ${x}`)
-          if (SHOTS && w !== 440) await page.screenshot({ path: `${SHOTS}/icon-${lang}-${day}-${w}.png` })
+          // by day in the settings' «كبير» too
+          for (const font of day === 'ramadan' ? ['lg', 'md'] : ['md']) {
+            await page.evaluate((f) => (document.documentElement.dataset.font = f), font)
+            await page.waitForTimeout(250)
+            for (const x of await wrong(page, foot)) bad.push(`${lang} ${day} ${w} ${font}: ${x}`)
+            if (SHOTS && w !== 440) await page.screenshot({ path: `${SHOTS}/icon-${lang}-${day}-${w}${font === 'lg' ? '-lg' : ''}.png` })
+          }
         }
         // (never answered on the Eid's day nor by night: the next opening asks again)
         if (day !== 'ramadan') continue

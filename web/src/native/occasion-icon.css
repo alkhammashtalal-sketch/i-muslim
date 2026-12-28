@@ -1,11 +1,12 @@
 /* «أيقونة المناسبات»'s one question (OccasionIcon.tsx), over «يتوفر إصدار جديد»'s page (v2/update/update.css): the icon as large as the
  * medallion's paper disc holds it whole. The words and the two answers are written in rem and take 23 to 27 of it: the medallion gives
- * them that room first (a short phone, or the phone's own larger text), so the answers show without scrolling, and never goes under 152px. */
-.oi-page {
+ * them that room first (a short phone, or the phone's own larger text), so the answers show without scrolling, and never goes under 152px.
+ * Both classes named: the built app puts update.css, shared by two pages, after this file, and there `.up-page`'s own size won. */
+.up-page.oi-page {
   --m: max(152px, min(100vw, 46vh, 600px, 100vh - 27rem));
 }
 @media (max-height: 680px) {
-  .oi-page {
+  .up-page.oi-page {
     --m: max(152px, min(100vw, 40vh, 600px, 100vh - 27rem));
   }
 }
