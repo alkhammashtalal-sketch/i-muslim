@@ -436,6 +436,9 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
         const [a, b] = [g.children[0], g.children[1]]
         const pair = !!a?.matches('.row:not(.row-seg-only)') && !!b?.matches('.v2-set-hint')
         if (pair !== g.hasAttribute('data-sp-pair')) g.toggleAttribute('data-sp-pair', pair)
+        // a group with a line after it: the hairline goes under the line, settings-ink.css [data-sp-noted]
+        const noted = !pair && !!g.lastElementChild?.matches('.row, .v2-set-row') && !!g.nextElementSibling?.matches('.v2-set-hint')
+        if (noted !== g.hasAttribute('data-sp-noted')) g.toggleAttribute('data-sp-noted', noted)
       }
       for (const l of root.querySelectorAll<HTMLElement>('.sp-dev .row-label[id]')) {
         const row = l.closest<HTMLElement>('.row')
@@ -444,11 +447,38 @@ export function SettingsPremium({ open, onClose, settings, update, onClear, onSo
         if (row && id && row.dataset.spIc !== id) row.dataset.spIc = id
       }
     }
+    const page = root.closest<HTMLElement>('.sp-main') ?? root // the results' rows with the list's
+    const fit = () => {
+      // What does not fit whole beside its neighbour in this language, width and text size goes under it, there alone:
+      // a row's value under its title, the four app icons two and two ([data-sp-under]). All let go first, then all
+      // measured, then set: one layout, nothing painted between.
+      const sc = scrollsNow.current()
+      const top = sc?.scrollTop ?? 0
+      const all = [...page.querySelectorAll<HTMLElement>('.sp-row, .v2-appicons')]
+      for (const e of all) e.removeAttribute('data-sp-under')
+      for (const e of all.filter(spills)) e.setAttribute('data-sp-under', '')
+      // the page was shorter while it was measured: at its foot the browser moved the reader up by as much
+      if (sc && sc.scrollTop !== top) sc.scrollTop = top
+    }
     tag()
-    if (typeof MutationObserver !== 'function') return
-    const mo = new MutationObserver(tag)
-    mo.observe(root, { subtree: true, childList: true })
-    return () => mo.disconnect()
+    fit()
+    let raf = 0
+    const again = () => {
+      if (!raf) raf = requestAnimationFrame(() => ((raf = 0), fit()))
+    }
+    const mo = typeof MutationObserver === 'function' ? new MutationObserver(() => (tag(), again())) : null
+    mo?.observe(page, { subtree: true, childList: true, characterData: true })
+    // the text size chosen here, a turned phone, the letters arriving: each changes the list's own box
+    const ro = typeof ResizeObserver === 'function' ? new ResizeObserver(again) : null
+    ro?.observe(root)
+    // a face that comes late widens a word without a change of the list's own box
+    document.fonts?.addEventListener?.('loadingdone', again)
+    return () => {
+      document.fonts?.removeEventListener?.('loadingdone', again)
+      mo?.disconnect()
+      ro?.disconnect()
+      cancelAnimationFrame(raf)
+    }
   }, [open])
   const searching = q.trim() !== ''
   /** The suggested words that find a row on this device, as tappable words. */
@@ -1025,6 +1055,21 @@ function Marked({ text, ranges }: { text: string; ranges?: Ranges }) {
       )}
     </>
   )
+}
+
+/** One of its parts reaches past the element's own box (half a point is rounding). Not a link's words for a screen reader alone
+ *  (.sr-only, 1 px wide and 1 px out of the row): by them every outside link was taken for one that does not fit.
+ *  Its words also keep out of the room at its end, where «حبر» has the arrow. */
+const spills = (e: HTMLElement) => {
+  const box = e.getBoundingClientRect()
+  const { paddingLeft, paddingRight } = getComputedStyle(e)
+  // «حبر»'s arrow stands in the row's padding, 18 wide: the words may come to 8 from it before one of them is broken
+  const room = (padding: string) => Math.min(parseFloat(padding), 26)
+  return [...e.children].some((c) => {
+    const r = c.getBoundingClientRect()
+    const words = c.matches('.sp-tx, .sp-v')
+    return r.width > 1 && (r.left < box.left + (words ? room(paddingLeft) : 0) - 0.5 || r.right > box.right - (words ? room(paddingRight) : 0) + 0.5)
+  })
 }
 
 /** The rows a device component draws (the alerts, the reminders, the icon, the data, a world language), read from its

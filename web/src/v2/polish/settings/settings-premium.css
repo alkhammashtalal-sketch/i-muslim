@@ -243,7 +243,6 @@ dialog.sp-dialog.sp-ornate::backdrop {
 .sp-ornate .sp-row {
   display: flex;
   align-items: center;
-  gap: 11px;
   width: 100%;
   min-height: 58px;
   padding: 9px 0;
@@ -255,6 +254,11 @@ dialog.sp-dialog.sp-ornate::backdrop {
   text-decoration: none;
   cursor: pointer;
   transition: transform var(--motion-fast, 120ms) var(--ease-enter, ease-out);
+}
+/* 11 px between its parts as margins, not a gap: SettingsPremium.tsx measures the row, and the web view of Android 10 has its gaps filled in
+ * a frame later (webview74-polyfills.js), taken off again under [data-sp-under]: measured without them the row fitted, with them not, without end */
+.sp-ornate .sp-row > * + * {
+  margin-inline-start: 11px;
 }
 .sp-ornate .sp-box > .sp-row + .sp-row {
   border-top: 1px solid var(--sp-rule);
@@ -278,7 +282,8 @@ dialog.sp-dialog.sp-ornate::backdrop {
 }
 .sp-ornate .sp-tx {
   flex: 1;
-  min-width: 0;
+  min-width: min-content; /* the title's longest word whole («explanations» lost its last letter to a line of its own on the SE): the value gives */
+  overflow-wrap: break-word;
   display: flex;
   flex-direction: column;
 }
@@ -297,7 +302,8 @@ dialog.sp-dialog.sp-ornate::backdrop {
   color: var(--sp-muted);
 }
 .sp-ornate .sp-v {
-  flex: none;
+  flex: 0 1 auto;
+  min-width: min-content;
   max-width: 46%;
   gap: 6px;
   font-size: 0.84375rem;
@@ -306,11 +312,62 @@ dialog.sp-dialog.sp-ornate::backdrop {
 }
 .sp-ornate .sp-v > span,
 .sp-ornate .sp-v > bdi {
-  min-width: 0;
-  overflow-wrap: anywhere;
+  min-width: min-content; /* its longest word whole too («Abdulrahman», «Systemton»), beyond its share of the row if need be */
+  overflow-wrap: break-word;
 }
 .sp-ornate .sp-e {
   color: #8a7653;
+}
+/* a value that does not fit whole beside its title (SettingsPremium.tsx measures the row): under it, in line with it; the icon and the arrow stay
+ * at the row's middle */
+.sp-ornate .sp-row[data-sp-under] {
+  position: relative;
+  flex-wrap: wrap;
+  padding-inline-start: 45px; /* the icon's 34 and the arrow's 16, and 11 beside each: the room it has unmarked, so nothing is lost by the mark */
+  padding-inline-end: 27px;
+}
+/* an outside link's sign is 15 wide; and on the narrowest screens its marked name one size down («Политика конфиденциальности» left its last letter on a line of its own at 320) */
+.sp-ornate a.sp-row[data-sp-under] {
+  padding-inline-end: 26px;
+}
+@media (max-width: 345px) {
+  .sp-ornate a.sp-row[data-sp-under] .sp-t {
+    font-size: 0.875rem;
+  }
+}
+.sp-ornate .sp-row[data-sp-under] > * {
+  margin-inline-start: 0;
+}
+.sp-ornate .sp-row[data-sp-under] > .sp-ic,
+.sp-ornate .sp-row[data-sp-under] > .sp-e {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  margin-top: auto;
+  margin-bottom: auto;
+}
+.sp-ornate .sp-row[data-sp-under] > .sp-ic {
+  inset-inline-start: 0;
+}
+.sp-ornate .sp-row[data-sp-under] > .sp-e {
+  inset-inline-end: 0;
+  height: 24px;
+  place-items: center;
+}
+.sp-ornate .sp-row[data-sp-under] > .sp-tx,
+.sp-ornate .sp-row[data-sp-under] > .sp-v {
+  flex: 1 0 100%;
+  min-width: 0; /* a word longer than the whole row («Gebetsbenachrichtigung» at the phone's largest text) is broken, never past the card */
+  max-width: 100%;
+  text-align: start;
+}
+.sp-ornate .sp-row[data-sp-under] > .sp-v > span,
+.sp-ornate .sp-row[data-sp-under] > .sp-v > bdi {
+  min-width: 0;
+}
+.sp-ornate .sp-row[data-sp-under] > .sp-v,
+.sp-ornate .sp-row[data-sp-under] > .switch-wrap {
+  margin-top: 2px;
 }
 .sp-ornate .sp-ext svg {
   display: block;
@@ -370,12 +427,15 @@ dialog.sp-dialog.sp-ornate::backdrop {
 }
 .sp-ornate .sp-look-h {
   display: flex;
+  flex-wrap: wrap; /* «كل التصاميم» goes under a title whose longest word leaves it no room (Somali, Malayalam at 320) */
   align-items: flex-start;
   justify-content: space-between;
   gap: 8px;
 }
 .sp-ornate .sp-look-hx {
-  min-width: 0;
+  flex: 1 1 0;
+  min-width: min-content;
+  overflow-wrap: break-word;
 }
 .sp-ornate .sp-look-t {
   margin: 0;
@@ -525,7 +585,21 @@ dialog.sp-dialog.sp-ornate::backdrop {
   overflow: visible;
 }
 .sp-ornate .sp-icons .v2-appicons {
+  grid-template-columns: repeat(4, minmax(min-content, 1fr)); /* a column as wide as its name's longest word («Ornamentado», «Классический») */
   padding: 0;
+}
+/* four names that do not fit whole side by side (SettingsPremium.tsx measures them): two and two */
+.sp-ornate .sp-icons .v2-appicons[data-sp-under] {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  row-gap: 14px;
+}
+.sp-ornate .sp-icons .v2-appicons[data-sp-under] .v2-appicon > * {
+  max-width: 100%; /* a name longer than its half (the phone's largest text) is broken in it, never over its neighbour */
+}
+@media (max-width: 345px) {
+  .sp-ornate .sts-name {
+    font-size: 1.1875rem;
+  }
 }
 .sp-ornate .sp-icons .v2-appicon {
   min-height: 44px;
@@ -547,11 +621,13 @@ dialog.sp-dialog.sp-ornate::backdrop {
     0 0 0 5px rgba(201, 162, 74, 0.25);
 }
 .sp-ornate .sp-icons .v2-appicon-name {
+  overflow-wrap: break-word;
   font-size: 0.8125rem;
   font-weight: 700;
   color: #1d1914;
 }
 .sp-ornate .sp-icons .v2-appicon-default {
+  overflow-wrap: break-word;
   margin-top: -4px;
   font-size: 0.8125rem;
   font-weight: 700;
@@ -567,12 +643,16 @@ dialog.sp-dialog.sp-ornate::backdrop {
 /* ── «حجم الخط»: the sample line at the chosen size over the three steps ── */
 .sp-ornate .sp-font-h {
   display: flex;
+  flex-wrap: wrap; /* «معاينة» goes under a title that leaves its word no room */
   align-items: center;
   justify-content: space-between;
   gap: 8px;
 }
 .sp-ornate .sp-font-h .sp-card-t {
+  flex: 1 1 0;
+  min-width: min-content;
   margin: 0;
+  overflow-wrap: break-word;
 }
 .sp-ornate .sp-pill {
   display: inline-flex;
@@ -580,6 +660,7 @@ dialog.sp-dialog.sp-ornate::backdrop {
   min-height: 24px;
   padding: 0 10px;
   border-radius: 12px;
+  overflow-wrap: break-word; /* «Предпросмотр» whole */
   font-size: 0.8125rem;
   font-weight: 700;
   color: #795d24;
@@ -684,6 +765,7 @@ dialog.sp-dialog.sp-ornate::backdrop {
 .sp-ornate .sp-dev .row .row-label {
   flex: 1 1 0;
   min-width: min-content;
+  overflow-wrap: break-word; /* the page's own «anywhere» makes that longest word one letter */
   font-size: 0.9375rem;
   font-weight: 600;
   line-height: 1.45;
@@ -753,6 +835,11 @@ dialog.sp-dialog.sp-ornate::backdrop {
 .sp-ornate .sp-dev .btn {
   min-height: 44px;
 }
+/* a title inside a card («الاهتزاز»): clear of the rule or the card's edge above it, at the rows' own edge */
+.sp-ornate .sp-box > .sp-sub .v2-set-section > h3 {
+  margin: 0;
+  padding-top: 12px;
+}
 /* a world language's settings and the adhkar's vibration, under the language */
 .sp-ornate .sp-box > [data-sp-scan] .v2-set-row {
   min-height: 56px;
@@ -762,19 +849,20 @@ dialog.sp-dialog.sp-ornate::backdrop {
   margin: -4px 0 0;
   padding: 0 0 10px;
 }
-/* «مظهر المناسبات» beside them (occasions-art/LookRow.tsx: the settings' own row and small line), as they are */
-.sp-ornate .sp-box > [data-sp-scan] > .section {
+/* «مظهر المناسبات» beside them (occasions-art/LookRow.tsx: the settings' own row and small line), as they are; not B19's
+ * two rows (.sp-ask, the same markup), whose own columns are below: named here, they lost the room by their icons */
+.sp-ornate .sp-box > [data-sp-scan]:not(.sp-ask) > .section {
   gap: 0;
   margin: 0;
 }
 .sp-ornate .sp-box > [data-sp-scan] > .v2-set-section + .section {
   border-top: 1px solid var(--sp-rule);
 }
-.sp-ornate .sp-box > [data-sp-scan] > .section > .row {
+.sp-ornate .sp-box > [data-sp-scan]:not(.sp-ask) > .section > .row {
   min-height: 56px;
   padding: 9px 0;
 }
-.sp-ornate .sp-box > [data-sp-scan] > .section > p.small {
+.sp-ornate .sp-box > [data-sp-scan]:not(.sp-ask) > .section > p.small {
   margin: -4px 0 0;
   padding: 0 0 10px;
   font-size: 0.8125rem;

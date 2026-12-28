@@ -247,6 +247,24 @@ dialog.sp-inked::backdrop {
   text-align: end;
   color: var(--muted);
 }
+/* its longest word whole («Abderrahmane»): larger-text.css lets every value break anywhere */
+.sp-inked .sp-row > .sp-v {
+  min-width: min-content;
+  overflow-wrap: break-word;
+}
+/* a word longer than the whole row at the phone's largest text («Gebetsbenachrichtigung»; SettingsPremium.tsx marks the row): broken, never past
+ * the screen; the value under the name, as it already goes when the two do not fit */
+.sp-inked .sp-row[data-sp-under] > .sp-tx,
+.sp-inked .sp-row[data-sp-under] > .sp-v {
+  flex: 1 0 100%;
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  text-align: start;
+}
+.sp-inked .sp-row[data-sp-under] > .sp-v > * {
+  min-width: 0;
+}
 /* its arrow stands at the row's end whatever the words do: one that wrapped with them stood alone under a long value */
 .sp-inked .sp-row:not(.is-switch) {
   position: relative;
@@ -507,7 +525,16 @@ dialog.sp-inked::backdrop {
   border: 0;
 }
 :root[data-style='ink'] .sp-inked .sp-main .sp-icons .v2-appicons {
+  grid-template-columns: repeat(4, minmax(min-content, 1fr)); /* a column as wide as its name's longest word */
   padding: 4px 0 0;
+}
+/* four names that do not fit whole side by side (SettingsPremium.tsx measures them): two and two */
+:root[data-style='ink'] .sp-inked .sp-main .sp-icons .v2-appicons[data-sp-under] {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  row-gap: 14px;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-icons .v2-appicons[data-sp-under] .v2-appicon > * {
+  max-width: 100%; /* a name longer than its half (the phone's largest text) is broken in it, never over its neighbour */
 }
 :root[data-style='ink'] .sp-inked .sp-main .sp-icons .v2-appicon {
   min-height: 44px;
@@ -524,6 +551,7 @@ dialog.sp-inked::backdrop {
   outline-offset: 2px;
 }
 :root[data-style='ink'] .sp-inked .sp-main .sp-icons .v2-appicon-name {
+  overflow-wrap: break-word;
   font-size: 0.875rem;
   font-weight: 500;
   color: var(--text);
@@ -731,7 +759,8 @@ dialog.sp-inked::backdrop {
 }
 :root[data-style='ink'] .sp-inked .sp-main .sp-dev .v2-set-hint,
 :root[data-style='ink'] .sp-inked .sp-main .sp-box > [data-sp-scan] .v2-set-hint,
-:root[data-style='ink'] .sp-inked .sp-main .sp-ask p.small {
+:root[data-style='ink'] .sp-inked .sp-main .sp-ask p.small,
+:root[data-style='ink'] .sp-inked .sp-main .sp-sub > .section > p.small {
   margin: 0;
   padding: 6px 0 10px;
   font-size: 0.8125rem;
@@ -760,15 +789,19 @@ dialog.sp-inked::backdrop {
 :root[data-style='ink'] .sp-inked .sp-main .sp-dev .adhan-settings .adhan-check-sub {
   color: var(--muted);
 }
-/* the last questions' two rows: each the switch at its end, its line under its words, its hairline under both */
+/* the last questions' two rows, and the occasions' two («مظهر المناسبات», «أيقونة المناسبات»): each the switch at its end, its line under its words, its
+ * hairline under both */
+:root[data-style='ink'] .sp-inked .sp-main .sp-sub > .section,
 :root[data-style='ink'] .sp-inked .sp-main .sp-ask > .section {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
 }
+:root[data-style='ink'] .sp-inked .sp-main .sp-sub > .section > .row,
 :root[data-style='ink'] .sp-inked .sp-main .sp-ask > .section > .row {
   display: contents;
 }
+:root[data-style='ink'] .sp-inked .sp-main .sp-sub > .section > .row > .row-label,
 :root[data-style='ink'] .sp-inked .sp-main .sp-ask > .section > .row > .row-label {
   grid-column: 1;
   grid-row: 1;
@@ -776,11 +809,13 @@ dialog.sp-inked::backdrop {
   min-width: 0;
   padding-top: 8px;
 }
+:root[data-style='ink'] .sp-inked .sp-main .sp-sub > .section > .row > .switch-wrap,
 :root[data-style='ink'] .sp-inked .sp-main .sp-ask > .section > .row > .switch-wrap {
   z-index: 1;
   grid-column: 2;
   grid-row: 1 / span 2;
 }
+:root[data-style='ink'] .sp-inked .sp-main .sp-sub > .section > p.small,
 :root[data-style='ink'] .sp-inked .sp-main .sp-ask > .section > p.small {
   grid-column: 1 / -1;
   grid-row: 2;
@@ -789,14 +824,27 @@ dialog.sp-inked::backdrop {
   padding-inline-end: 62px;
   border-bottom: 1px solid var(--hair);
 }
+:root[data-style='ink'] .sp-inked .sp-main .sp-sub > .section > .row:nth-child(3) > .row-label,
 :root[data-style='ink'] .sp-inked .sp-main .sp-ask > .section > .row:nth-child(3) > .row-label {
   grid-row: 3;
 }
+:root[data-style='ink'] .sp-inked .sp-main .sp-sub > .section > .row:nth-child(3) > .switch-wrap,
 :root[data-style='ink'] .sp-inked .sp-main .sp-ask > .section > .row:nth-child(3) > .switch-wrap {
   grid-row: 3 / span 2;
 }
+:root[data-style='ink'] .sp-inked .sp-main .sp-sub > .section > p.small:nth-child(4),
 :root[data-style='ink'] .sp-inked .sp-main .sp-ask > .section > p.small:nth-child(4) {
   grid-row: 4;
+}
+/* a group and the line after it («ضبط التاريخ الهجري» and today's date): one row too (SettingsPremium.tsx names it) */
+:root[data-style='ink'] .sp-inked .sp-main .sp-dev .v2-set-group[data-sp-noted] > :last-child {
+  min-height: 44px;
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+:root[data-style='ink'] .sp-inked .sp-main .sp-dev .v2-set-group[data-sp-noted] + .v2-set-hint {
+  padding-top: 0;
+  border-bottom: 1px solid var(--hair);
 }
 
 /* ---------- «وعدنا» and the version ---------- */
