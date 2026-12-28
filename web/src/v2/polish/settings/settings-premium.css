@@ -314,6 +314,37 @@ dialog.sp-dialog.sp-ornate::backdrop {
 .sp-ornate .sp-e {
   color: #8a7653;
 }
+/* a value that does not fit whole beside its title (SettingsPremium.tsx measures the row): under it, in line with it; the icon and the arrow stay
+ * at the row's middle */
+.sp-ornate .sp-row[data-sp-under] {
+  position: relative;
+  flex-wrap: wrap;
+  row-gap: 2px;
+  padding-inline-start: 45px;
+  padding-inline-end: 30px;
+}
+.sp-ornate .sp-row[data-sp-under] > .sp-ic,
+.sp-ornate .sp-row[data-sp-under] > .sp-e {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  margin-top: auto;
+  margin-bottom: auto;
+}
+.sp-ornate .sp-row[data-sp-under] > .sp-ic {
+  inset-inline-start: 0;
+}
+.sp-ornate .sp-row[data-sp-under] > .sp-e {
+  inset-inline-end: 0;
+  height: 24px;
+  place-items: center;
+}
+.sp-ornate .sp-row[data-sp-under] > .sp-tx,
+.sp-ornate .sp-row[data-sp-under] > .sp-v {
+  flex: 1 0 100%;
+  max-width: 100%;
+  text-align: start;
+}
 .sp-ornate .sp-ext svg {
   display: block;
 }
@@ -533,20 +564,14 @@ dialog.sp-dialog.sp-ornate::backdrop {
   grid-template-columns: repeat(4, minmax(min-content, 1fr)); /* a column as wide as its name's longest word («Ornamentado», «Классический») */
   padding: 0;
 }
-/* four names side by side do not fit whole on the narrowest phone, nor the Tamil ones on most: two and two */
+/* four names that do not fit whole side by side (SettingsPremium.tsx measures them): two and two */
+.sp-ornate .sp-icons .v2-appicons[data-sp-under] {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  row-gap: 14px;
+}
 @media (max-width: 345px) {
-  .sp-ornate .sp-icons .v2-appicons {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    row-gap: 14px;
-  }
   .sp-ornate .sts-name {
     font-size: 1.1875rem;
-  }
-}
-@media (max-width: 420px) {
-  .sp-ornate .sp-icons .v2-appicons:lang(ta) {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    row-gap: 14px;
   }
 }
 .sp-ornate .sp-icons .v2-appicon {

@@ -294,7 +294,10 @@ async function rowsOf(page: Page) {
     }
     const sp = document.querySelector<HTMLElement>('.sp')!
     const wide = Math.max(sp.scrollWidth - sp.clientWidth, root.scrollWidth - root.clientWidth, document.documentElement.scrollWidth - innerWidth)
-    if (wide > 0) out.push(`${wide} px wider than the screen`)
+    if (wide > 0) {
+      const past = [...sp.querySelectorAll<HTMLElement>('*')].filter((e) => seen(e) && (e.getBoundingClientRect().right > innerWidth + 0.5 || e.getBoundingClientRect().left < -0.5))
+      out.push(`${wide} px wider than the screen: ${past.slice(-3).map((e) => `${e.className || e.tagName} «${(e.textContent ?? '').trim().slice(0, 40)}»`).join(', ')}`)
+    }
     return [...new Set(out)]
   })
 }
@@ -308,9 +311,10 @@ for (const lang of INTERFACE_LANGS)
         await page.setViewportSize({ width: w, height: 667 })
         await settle(page)
         all.push(...(await rowsOf(page)).map((x) => `${style} ${w}: ${x}`))
-        if (SHOTS && w === 375 && ['ar', 'en', 'ur', 'de'].includes(lang)) {
+        if (SHOTS && (w === 375 ? ['ar', 'en', 'ur', 'de'] : ['ar', 'de', 'fr', 'ta', 'ru']).includes(lang)) {
           fs.mkdirSync(SHOTS, { recursive: true })
-          for (const [name, at] of [['ask', '[data-testid="ak-settings-rows"]'], ['sub', '[data-testid="set-haptics"]']] as const) {
+          const parts = w === 375 ? [['ask', '[data-testid="ak-settings-rows"]'], ['sub', '[data-testid="set-haptics"]']] : [['320-icons', '.sp-icons'], ['320-under', '.sp-row[data-sp-under]']]
+          for (const [name, at] of parts) {
             const e = page.locator(at).first()
             if (!(await e.count())) continue
             await e.evaluate((x) => x.scrollIntoView({ block: 'center' }))

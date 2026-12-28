@@ -247,6 +247,11 @@ dialog.sp-inked::backdrop {
   text-align: end;
   color: var(--muted);
 }
+/* its longest word whole («Abderrahmane»): larger-text.css lets every value break anywhere */
+.sp-inked .sp-row > .sp-v {
+  min-width: min-content;
+  overflow-wrap: break-word;
+}
 /* its arrow stands at the row's end whatever the words do: one that wrapped with them stood alone under a long value */
 .sp-inked .sp-row:not(.is-switch) {
   position: relative;
@@ -510,18 +515,10 @@ dialog.sp-inked::backdrop {
   grid-template-columns: repeat(4, minmax(min-content, 1fr)); /* a column as wide as its name's longest word */
   padding: 4px 0 0;
 }
-/* four names side by side do not fit whole on the narrowest phone, nor the Tamil ones on most: two and two */
-@media (max-width: 345px) {
-  :root[data-style='ink'] .sp-inked .sp-main .sp-icons .v2-appicons {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    row-gap: 14px;
-  }
-}
-@media (max-width: 420px) {
-  :root[data-style='ink'] .sp-inked .sp-main .sp-icons .v2-appicons:lang(ta) {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    row-gap: 14px;
-  }
+/* four names that do not fit whole side by side (SettingsPremium.tsx measures them): two and two */
+:root[data-style='ink'] .sp-inked .sp-main .sp-icons .v2-appicons[data-sp-under] {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  row-gap: 14px;
 }
 :root[data-style='ink'] .sp-inked .sp-main .sp-icons .v2-appicon {
   min-height: 44px;
@@ -823,13 +820,13 @@ dialog.sp-inked::backdrop {
 :root[data-style='ink'] .sp-inked .sp-main .sp-ask > .section > p.small:nth-child(4) {
   grid-row: 4;
 }
-/* «ضبط التاريخ الهجري» and today's date after it: one row too */
-:root[data-style='ink'] .sp-inked .sp-main .sp-dev [data-testid='hijri-settings'] > .v2-set-group > .v2-set-row {
+/* a group and the line after it («ضبط التاريخ الهجري» and today's date): one row too (SettingsPremium.tsx names it) */
+:root[data-style='ink'] .sp-inked .sp-main .sp-dev .v2-set-group[data-sp-noted] > :last-child {
   min-height: 44px;
   padding-bottom: 0;
   border-bottom: 0;
 }
-:root[data-style='ink'] .sp-inked .sp-main .sp-dev [data-testid='hijri-settings'] > .v2-set-hint {
+:root[data-style='ink'] .sp-inked .sp-main .sp-dev .v2-set-group[data-sp-noted] + .v2-set-hint {
   padding-top: 0;
   border-bottom: 1px solid var(--hair);
 }
