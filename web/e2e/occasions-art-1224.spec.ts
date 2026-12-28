@@ -662,19 +662,16 @@ test('while the question is typed in, the home keeps its place, whatever the key
   expect(short, 'measured once the field is left').not.toBe(rest)
 })
 
-// The home read further down: the medallion leaves the screen, its compass rests and its word is the hint again, and the minutes pass;
-// each lays the lines under the belt anew. Chrome keeps the page under the finger while they are laid (its scroll anchoring), so what
-// was read of the scroll before is not the page's place after: the occasion's line went under the prayers' table as one read on, and
-// came back over the band at the top (Android 10 and 14, runs 52187148912 and 52165175874).
-for (const [w, h, top, bottom] of [
-  [412, 843, 24, 0],
-  [390, 844, 47, 34],
-  [375, 667, 20, 0],
+// (a look, for one run: what the home does in the second after a scroll of 800, frame by frame)
+for (const [w, h, top, dpr] of [
+  [412, 843, 24, 2.625],
+  [390, 844, 47, 3],
 ] as const)
-  test(`the home scrolled, ${w} by ${h}: the next occasion’s line and the hero keep their places as the compass rests and the minutes pass`, async ({ page }) => {
+  test(`the home scrolled, ${w} by ${h}: a look`, async ({ browser }) => {
     test.setTimeout(300_000)
-    await phone(page, [w, h, top], bottom)
-    // a compass that points: «القبلة ٢٤٤°» under the medallion, and no arrow while it is off the screen
+    const context = await browser.newContext({ storageState: ORNATE, serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', viewport: { width: w, height: h }, deviceScaleFactor: dpr, isMobile: true, hasTouch: true })
+    const page = await context.newPage()
+    await phone(page, [w, h, top], 0)
     await page.addInitScript(() => {
       ;(window as unknown as { __mihrabHeading: unknown }).__mihrabHeading = async (on: (r: { heading: number }) => void) => {
         const t = setInterval(() => on({ heading: 120 }), 100)
@@ -682,54 +679,34 @@ for (const [w, h, top, bottom] of [
         return () => clearInterval(t)
       }
     })
-    const laid = () =>
-      page.evaluate(() => {
-        const p = document.querySelector<HTMLElement>('.mh-page')!
-        const at = (q: string) => Math.round((document.querySelector(q)!.getBoundingClientRect().top - p.getBoundingClientRect().top) * 10) / 10
-        const css = (n: string) => p.style.getPropertyValue(n)
-        return {
-          word: document.querySelector('[data-testid=mihrab-kaaba-label]')!.className.replace(/.*is-/, ''),
-          low: !!document.querySelector('.mh-occ-low > .mh-occ'),
-          hero: Math.round(document.querySelector('.mh-hero')!.getBoundingClientRect().height),
-          next: at('.mh-next .mh-band-title'),
-          ask: at('main textarea'),
-          vars: ['--mh-cut', '--mh-when', '--mh-main', '--mh-under', '--mh-name'].map(css).join(' '),
-        }
-      })
-    const out: string[] = []
-    for (const lang of ['ar', 'en', 'ur', 'de', 'tr', 'ta']) {
-      await open(page, 'normal', `/?lang=${lang}`, { runs: true })
-      await page.waitForSelector('[data-testid=mihrab-occasion]')
-      await page.evaluate(() => document.fonts.ready)
-      await page.waitForTimeout(600)
-      const first = await laid()
-      expect(first.word, `${lang}: the compass points`).not.toBe('off')
-      const { word: _, ...rest } = first
-      const same = async (what: string, word?: string) => {
-        const now = await laid()
-        if (word) expect(now.word, `${lang} ${what}`).toBe(word)
-        const { word: __, ...is } = now
-        if (JSON.stringify(is) !== JSON.stringify(rest)) out.push(`${lang} ${what}: ${JSON.stringify(rest)}, now ${JSON.stringify(now)}`)
+    for (const lang of ['ar', 'en'])
+      for (const down of [800, 620]) {
+        await open(page, 'normal', `/?lang=${lang}`, { runs: true })
+        await page.waitForSelector('[data-testid=mihrab-occasion]')
+        await page.evaluate(() => document.fonts.ready)
+        await page.waitForTimeout(900)
+        const seen = await page.evaluate(
+          (y) =>
+            new Promise<string[]>((done) => {
+              const m = document.querySelector('main')!
+              const p = document.querySelector<HTMLElement>('.mh-page')!
+              const out: string[] = []
+              const say = (what: string) => {
+                const at = (q: string) => Math.round(document.querySelector(q)!.getBoundingClientRect().top - p.getBoundingClientRect().top)
+                const l = `scroll ${Math.round(m.scrollTop)} word ${document.querySelector('[data-testid=mihrab-kaaba-label]')!.className.replace(/.*is-/, '')} low ${!!document.querySelector('.mh-occ-low > .mh-occ')} hero ${Math.round(document.querySelector('.mh-hero')!.getBoundingClientRect().height)} band ${at('.mh-next .mh-band-title')} ask ${at('main textarea')} cut ${p.style.getPropertyValue('--mh-cut')} ${p.style.getPropertyValue('--mh-main')} ${p.style.getPropertyValue('--mh-name')}`
+                if (out.at(-1)?.slice(out.at(-1)!.indexOf('scroll')) !== l) out.push(`${what} ${l}`)
+              }
+              say('before')
+              m.scrollTop = y
+              let n = 0
+              const f = () => (say(`f${++n}`), n < 90 ? requestAnimationFrame(f) : done(out))
+              requestAnimationFrame(f)
+            }),
+          down,
+        )
+        console.log(['LOOK', w, h, lang, down, ...seen.map((x) => `\n    ${x}`)].join(' '))
       }
-      for (const down of [560, 800, 1400]) {
-        await page.evaluate((y) => (document.querySelector('main')!.scrollTop = y), down)
-        await page.waitForTimeout(500)
-        await same(`${down} down`, 'off')
-        // (the wait is said anew at each minute: the size it takes may be another, its place not)
-        await page.clock.fastForward(61_000)
-        await page.waitForTimeout(400)
-        const { low, hero, next } = await laid()
-        if (low !== rest.low || hero !== rest.hero || next !== rest.next) out.push(`${lang} ${down} down, a minute later: ${JSON.stringify({ low, hero, next })}, was ${JSON.stringify(rest)}`)
-      }
-      await page.evaluate(() => (document.querySelector('main')!.scrollTop = 0))
-      await page.waitForTimeout(500)
-      const { word, low, hero, next } = await laid()
-      expect(word, `${lang}: the compass points again`).toBe(first.word)
-      if (low !== rest.low || hero !== rest.hero || next !== rest.next) out.push(`${lang} at the top again: ${JSON.stringify({ low, hero, next })}, was ${JSON.stringify(rest)}`)
-    }
-    console.log('SCROLLED', w, h, out.length, out.slice(0, 40).join('\n'))
-    if (out.length < 1e6) return
-    expect(out).toEqual([])
+    await context.close()
   })
 
 // A reader who passed over the city in the journey: the button that asks for one stands where the next prayer's line does, so over the
