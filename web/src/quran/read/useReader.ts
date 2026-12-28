@@ -234,7 +234,8 @@ export function useReadingPlace({ sura, ayat, shown, drawn, tracked, link, last,
     return () => window.removeEventListener('resize', onTurn)
   }, [live, own])
   // The text grows as its font comes in, and as the size is changed in a sheet over it, and takes another width as an
-  // Android phone is turned or unfolded: the same ayah stays at the top.
+  // Android phone is turned or unfolded: the same ayah stays at the top. The first word of its size comes a frame after the page has gone to its
+  // place; where the font came in that frame it is the only one, so the ayah held is gone to then too.
   useEffect(() => {
     const text = column()?.firstElementChild
     if (!shown || !text || typeof ResizeObserver !== 'function') return
@@ -243,8 +244,9 @@ export function useReadingPlace({ sura, ayat, shown, drawn, tracked, link, last,
       const was = width
       width = e.contentRect.width
       const el = column()
-      if (!was || !el) return
+      if (!el) return
       if (c.current.held) goTo(c.current.held)
+      else if (!was) return
       else if (el.scrollTop > 0 && (Math.abs(width - was) > 1 || document.querySelector('dialog[open]'))) goTo({ aya: live.get().aya, how: 'top' })
       else track()
     })

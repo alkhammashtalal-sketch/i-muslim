@@ -48,11 +48,19 @@ class Column extends Target {
 }
 const col = new Column()
 /** Those told when the text takes another size. */
-const sized = new Set<(e: unknown[]) => void>()
+const sized = new Set<() => void>()
+/** As a browser's: the first word comes in the next frame, with the size the text has by then, and after it one word for each new size. */
 class Sizes {
+  was = ''
   constructor(readonly f: (e: unknown[]) => void) {}
-  observe() { sized.add(this.f), this.f([{ contentRect: { width: win.innerWidth } }]) }
-  disconnect() { sized.delete(this.f) }
+  tell = () => {
+    const now = `${win.innerWidth} ${col.scrollHeight}`
+    if (!sized.has(this.tell) || now === this.was) return
+    this.was = now
+    this.f([{ contentRect: { width: win.innerWidth } }])
+  }
+  observe() { sized.add(this.tell), setTimeout(this.tell, 16) }
+  disconnect() { sized.delete(this.tell) }
 }
 const doc = Object.assign(node(9, '#document'), { documentElement: Object.assign(node(1, 'HTML'), { style: { setProperty: () => undefined, removeProperty: () => undefined }, dataset: {}, dir: 'rtl' }), body: node(1, 'BODY'), activeElement: null, visibilityState: 'visible', querySelector: () => null, getElementById: (id: string) => (id === 'main' ? col : (col.ayah(Number(/^a-(\d+)$/.exec(id)?.[1])) as unknown)) })
 const at = { href: '', pathname: '/', search: '', hash: '', origin: 'https://example.invalid' }
@@ -197,7 +205,7 @@ describe('a phone that tells of the page’s own scroll late', () => {
     AYAH = 137
     col.at = Math.min(col.at, Math.max(0, col.scrollHeight - VIEW))
   }
-  const sizes = () => { for (const f of [...sized]) f([{ contentRect: { width: win.innerWidth } }]) }
+  const sizes = () => { for (const f of [...sized]) f() }
   const drawn = () => act(async () => void (await vi.advanceTimersByTimeAsync(0)))
   const barsAway = () => (seen.place as { live: { get: () => { hidden: boolean } } }).live.get().hidden
 
@@ -219,7 +227,7 @@ describe('a phone that tells of the page’s own scroll late', () => {
       await wait(1500)
       expect(lastPlace(sura)).toBe(aya)
       // its first line at the top, or as near as the column's end lets it
-      expect(Math.min(top(), aya)).toBeCloseTo(Math.min(aya, (col.scrollHeight - VIEW + 75 - HEAD) / AYAH + 1), 5)
+      expect(top()).toBeCloseTo(Math.min(aya, (col.scrollHeight - VIEW + 75 - HEAD) / AYAH + 1), 5)
       // and what is read after it is the reader's: a few ayat back
       await read(aya - 6)
       await wait(1300)
@@ -319,7 +327,7 @@ describe('a phone turned while a sura is read (Android; an iPad)', () => {
       clearTimeout(col.tell)
       if (col.at !== was) col.dispatchEvent({ type: 'scroll' })
       await vi.advanceTimersByTimeAsync(16)
-      for (const f of [...sized]) f([{ contentRect: { width } }])
+      for (const f of [...sized]) f()
     })
     await wait(100)
   }
