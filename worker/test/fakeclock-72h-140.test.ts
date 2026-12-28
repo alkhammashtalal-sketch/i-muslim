@@ -105,6 +105,7 @@ const phone = vi.hoisted(() => {
       { name: 'PrayerActions', methods: promise(['configure', 'takeInbox', 'cancelReminder']) },
       { name: 'AdhanService', methods: promise(['status', 'openExactSettings', 'dnd', 'openDndSettings', 'openAppSettings', 'stop', 'schedule']) },
       { name: 'Geolocation', methods: promise(['checkPermissions', 'requestPermissions', 'getCurrentPosition']) },
+      { name: 'PlaceAsk', methods: promise(['ask']) },
       { name: 'App', methods: [...promise(['getInfo', 'getState']), { name: 'addListener', rtype: 'callback' }, { name: 'removeListener', rtype: 'callback' }] },
     ],
     nativePromise: async (plugin: string, method: string, options?: O) => {
@@ -717,6 +718,13 @@ function geolocation(): Record<string, (o: O) => unknown> {
     getCurrentPosition: () => ({ coords: { latitude: RIYADH.lat, longitude: RIYADH.lng, accuracy: 20 }, timestamp: Date.now() }),
   }
 }
+/** The iPhone's question (PlaceAskPlugin.swift, web/src/native/place-ask.ts): the phone's answer, asked for only if it has none. */
+const placeAsk = (): Record<string, (o: O) => unknown> => ({
+  ask: () => {
+    if (S_GEO.state === 'prompt') S_GEO.state = 'granted'
+    return { state: S_GEO.state }
+  },
+})
 const S_GEO = { state: 'granted' as 'granted' | 'prompt' | 'denied' }
 
 // ---------------------------------------------------------------------------------------------------------------------
@@ -818,6 +826,7 @@ class IosPhone {
       },
       PrayerActions: { configure: () => ({}), takeInbox: () => ({ marks: [] }), cancelReminder: () => ({}) },
       Geolocation: geolocation(),
+      PlaceAsk: placeAsk(),
       App: { getInfo: () => ({}), getState: () => ({ isActive: true }) },
     }
   }
