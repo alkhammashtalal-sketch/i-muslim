@@ -13,7 +13,7 @@ import { ORNATE } from '../playwright.config'
 
 test.use({ storageState: ORNATE, serviceWorkers: 'block', timezoneId: 'Asia/Riyadh' })
 const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city', country: 'SA' }
-const WHEN = { long: '2027-05-01T10:00:00+03:00', dark: '2027-01-25T21:00:00+03:00', dusk: '2027-01-25T17:15:00+03:00', night: '2027-02-15T21:01:00+03:00', day: '2027-02-15T10:00:00+03:00', fitr: '2027-03-09T10:00:00+03:00', adha: '2027-05-16T10:00:00+03:00', normal: '2027-01-25T10:00:00+03:00', late: '2027-01-25T15:20:00+03:00', white: '2027-01-22T10:00:00+03:00', doubt: '2027-03-08T18:50:00+03:00' }
+const WHEN = { hour: '2027-01-25T12:11:00+03:00', long: '2027-05-01T10:00:00+03:00', dark: '2027-01-25T21:00:00+03:00', dusk: '2027-01-25T17:15:00+03:00', night: '2027-02-15T21:01:00+03:00', day: '2027-02-15T10:00:00+03:00', fitr: '2027-03-09T10:00:00+03:00', adha: '2027-05-16T10:00:00+03:00', normal: '2027-01-25T10:00:00+03:00', late: '2027-01-25T15:20:00+03:00', white: '2027-01-22T10:00:00+03:00', doubt: '2027-03-08T18:50:00+03:00' }
 const PHONES = [
   [320, 640, 0],
   [375, 667, 20],
@@ -661,6 +661,126 @@ test('while the question is typed in, the home keeps its place, whatever the key
   expect(await hero(), 'the keyboard down again').toBe(rest)
   expect(short, 'measured once the field is left').not.toBe(rest)
 })
+
+// The home read further down: the medallion left the screen, its compass rested, its word was the hint again, and the lines under the
+// belt were laid anew (the word stays now: Kaaba.tsx); so they are at each minute. Chrome keeps the page under the finger while they are
+// laid (its scroll anchoring), so what was read of the scroll before is not the page's place after: the home sent back from 800 points
+// down to 481, the next prayer's line 272 points over its place (Android 10 and 14, runs 52187148912 and 52165175874; Chrome,
+// 52198739343). Its screen as a phone's: a desktop's Chrome of one point a pixel did none of it from 560 points down.
+for (const [w, h, top, bottom, dpr] of [
+  [412, 843, 24, 0, 2.625],
+  [390, 844, 47, 34, 3],
+  [375, 667, 20, 0, 2],
+] as const)
+  test(`the home scrolled, ${w} by ${h}: the lines under the belt and the page keep their places as the compass rests and the minutes pass`, async ({ browser }) => {
+    test.setTimeout(420_000)
+    const context = await browser.newContext({ storageState: ORNATE, serviceWorkers: 'block', timezoneId: 'Asia/Riyadh', viewport: { width: w, height: h }, deviceScaleFactor: dpr, isMobile: true, hasTouch: true })
+    // (the browser's own frames, before the page's clock takes their place)
+    await context.addInitScript(() => {
+      ;(window as unknown as { __frame: unknown }).__frame = String(window.requestAnimationFrame).includes('[native code]') ? window.requestAnimationFrame.bind(window) : null
+    })
+    const page = await context.newPage()
+    await phone(page, [w, h, top], bottom)
+    // a compass that points: «القبلة ٢٤٤°» under the medallion, and at rest while it is off the screen
+    await page.addInitScript(() => {
+      ;(window as unknown as { __mihrabHeading: unknown }).__mihrabHeading = async (on: (r: { heading: number }) => void) => {
+        const t = setInterval(() => on({ heading: 120 }), 100)
+        on({ heading: 120 })
+        return () => clearInterval(t)
+      }
+    })
+    const laid = () =>
+      page.evaluate(() => {
+        const p = document.querySelector<HTMLElement>('.mh-page')!
+        const at = (q: string) => Math.round((document.querySelector(q)?.getBoundingClientRect().top ?? NaN) - p.getBoundingClientRect().top) || 0
+        return {
+          word: document.querySelector('[data-testid=mihrab-kaaba-label]')!.className.replace(/.*is-/, ''),
+          scroll: Math.round(document.querySelector('main')!.scrollTop),
+          at: { low: !!document.querySelector('.mh-occ-low > .mh-occ'), band: at('.mh-next .mh-band-title'), line: at('.mh-next-name'), big: at('.oh-big'), next: at('.oh-next'), ask: at('main textarea') },
+        }
+      })
+    // what stands under the finger, «اسأل»'s own field, on the screen, as each frame was drawn: its places over `ms`
+    const frames = (ms: number) =>
+      page.evaluate(
+        (ms) =>
+          new Promise<number[]>((done, no) => {
+            const frame = (window as unknown as { __frame: ((f: () => void) => void) | null }).__frame
+            if (!frame) return no(new Error('the browser’s own frames are not to be had'))
+            const seen: number[] = []
+            const start = Number(document.timeline.currentTime)
+            const next = () => {
+              // (after the frame is drawn, not in the middle of its work)
+              const c = new MessageChannel()
+              c.port1.onmessage = () => {
+                const y = Math.round(document.querySelector('main textarea')!.getBoundingClientRect().top)
+                if (seen.at(-1) !== y) seen.push(y)
+                if (Number(document.timeline.currentTime) - start < ms) frame(next)
+                else done(seen)
+              }
+              c.port2.postMessage(0)
+            }
+            frame(next)
+          }),
+        ms,
+      )
+    // (a point or two: the wait is said anew at each minute, and its size with it)
+    const near = (a: Record<string, number | boolean>, b: Record<string, number | boolean>) => Object.keys(a).every((k) => (typeof a[k] === 'number' ? Math.abs(Number(a[k]) - Number(b[k])) <= 2 : a[k] === b[k]))
+    const out: string[] = []
+    // a day that counts, in the short and the long languages, and at an hour's turn, when «in 3 hours» is «in 2 hours 59 minutes»: the
+    // lines are laid anew under the finger; and Ramadan's and the Eid's own lines (occ-air.ts)
+    const days = [
+      ...['en', 'fr', 'ar'].map((l) => ['hour', l, 800] as const),
+      ...['ar', 'en', 'ur', 'de', 'tr', 'ta'].flatMap((l) => [800, 1100].map((d) => ['normal', l, d] as const)),
+      ...(['day', 'fitr'] as const).flatMap((w) => ['ar', 'en', 'ta'].map((l) => [w, l, 800] as const)),
+    ]
+    for (const [when, lang, down] of days) {
+      await open(page, when, `/?lang=${lang}`, { runs: true })
+      const own = when === 'day' || when === 'fitr'
+      await page.waitForSelector(own ? '.oh-big' : '[data-testid=mihrab-occasion]')
+      await page.evaluate(() => document.fonts.ready)
+      await page.waitForTimeout(900)
+      const first = await laid()
+      const name = `${when} ${lang}`
+      expect(first.word, `${name}: the compass points`).toBe('active')
+      expect(first.at[own ? 'big' : 'line'], name).toBeGreaterThan(400)
+      // the large line's letters over the app's bar with the compass pointing too, on the shortest phone as on the others
+      if (own) {
+        const bar = await page.evaluate(() => document.querySelector('.v2-nav')!.getBoundingClientRect().top)
+        const big = (await lines(page)).big
+        if (big[1] > bar + 0.5) out.push(`${name}: the large line ${Math.round(big[1] - bar)} behind the app’s bar`)
+      }
+      const tell = async (what: string, was: Awaited<ReturnType<typeof laid>>, scroll: number) => {
+        const now = await laid()
+        // (the word under the medallion too: the compass rests while it is off the screen, and the bearing is true as ever)
+        if (now.word !== 'active' || Math.abs(now.scroll - scroll) > 2 || !near(was.at, now.at)) out.push(`${name} ${what}: ${JSON.stringify(was)}, now ${JSON.stringify(now)}`)
+        return now
+      }
+      const held = (what: string, seen: number[], from: number) => {
+        if (seen.some((y) => Math.abs(y - from) > 2)) out.push(`${name} ${what}: under the finger ${from}, then ${seen.join(' ')}`)
+      }
+      await page.evaluate((y) => (document.querySelector('main')!.scrollTop = y), down)
+      held(`${down} down`, await frames(700), first.at.ask - down)
+      let now = await tell(`${down} down`, first, down)
+      for (let i = 0; i < 2; i++) {
+        const from = now.at.ask - now.scroll
+        const seen = frames(500)
+        await page.clock.fastForward(61_000)
+        held(`${down} down, ${i + 1} minutes later`, await seen, from)
+        // (at the hour's turn the lines over the finger have their new places, and the scroll goes with them)
+        if (when === 'hour') now = await laid()
+        else await tell(`${down} down, ${i + 1} minutes later`, now, down)
+      }
+      // at the top again: as it was, and laid anew there it stands as it was laid under the finger
+      await page.evaluate(() => (document.querySelector('main')!.scrollTop = 0))
+      await page.waitForTimeout(700)
+      now = await tell(`at the top again from ${down}`, now, 0)
+      await page.evaluate(() => window.dispatchEvent(new Event('resize')))
+      await page.waitForTimeout(300)
+      await tell(`laid anew at the top, from ${down}`, now, 0)
+    }
+    await context.close()
+    expect(out).toEqual([])
+  })
 
 // A reader who passed over the city in the journey: the button that asks for one stands where the next prayer's line does, so over the
 // app's bar as that line is; the occasion's line is on the page, on the shortest phone too; and once a city is chosen there, by its

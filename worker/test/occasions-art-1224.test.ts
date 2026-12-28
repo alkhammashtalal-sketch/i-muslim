@@ -607,6 +607,16 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
     // …and so is one decided at another scale or window, as the home's first measure is
     expect(foot).toContain('!!under && held.current === of')
     expect(foot).toContain("page.querySelectorAll('.mh-next-name, .mh-next-in, .mh-next .mh-band-title')")
+    // and the same with the page scrolled: Chrome moves the scroll as lines over the finger are laid, so both measures hold it still
+    // (web/e2e/occasions-art-1224.spec.ts «the home scrolled»)
+    // …and on a short screen no word under the medallion comes after an occasion's lines are laid, the compass's neither
+    expect(read('web/src/v2/occasions-art/occasion-head.css')).toMatch(/@media \(max-height: 699px\) \{\s*\.mh-page\[data-occ\] \.mh-qlabel \{\s*display: none;/)
+    const air = read('web/src/v2/occasions-art/occ-air.ts')
+    for (const f of [foot, air]) {
+      expect(f).toContain('const run = () => still(page, measure)')
+      // (and nothing measures without it: its own call in `still` is the only other)
+      expect(f.match(/\bmeasure\)|\bmeasure\(\)/g)).toEqual(f === foot ? ['measure()', 'measure)'] : ['measure)'])
+    }
   })
   it('the occasion’s line under the prayers’ table: not on the Eid’s day, whose band names it; by its night, and in Ramadan for the occasion after, as before', async () => {
     const { saidInBand } = await import('../../web/src/v2/home/occasions')

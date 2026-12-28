@@ -79,6 +79,20 @@ export function scrolled(page: HTMLElement): number {
   for (let p = page.parentElement; p; p = p.parentElement) y += p.scrollTop
   return y
 }
+/** `measure`, with the page's scroll held still. Chrome (the site, Android) keeps what is under the finger where it is as lines over it
+ *  are laid anew, by moving the scroll; and a measure lays them many times over. In the home scrolled 800 points the scroll went to 481
+ *  under it, and the next prayer's line, told from two places of the one page, stood 272 points over its own (run 52198739343). */
+export function still(page: HTMLElement, measure: () => void) {
+  const scroller = page.closest<HTMLElement>('.scroll')
+  scroller?.style.setProperty('overflow-anchor', 'none')
+  try {
+    measure()
+  } finally {
+    // laid to its end while the scroll is still held
+    void page.offsetHeight
+    scroller?.style.removeProperty('overflow-anchor')
+  }
+}
 /** The units the foot gives for `lack` points at the page's scale. Pure. */
 export const footOf = (lack: number, s: number, most = FOOT_MOST) => Math.max(0, Math.min(most, Math.ceil(lack / (s || 1))))
 
@@ -233,7 +247,7 @@ export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasi
     const page = hero.current?.closest<HTMLElement>('.mh-page')
     if (!page) return
     let alive = true
-    const run = () => {
+    const measure = () => {
       if (!alive) return
       const over = [...page.querySelectorAll<HTMLElement>('.mh-body-top > .mh-occ, .mh-body-top > .mh-occ-note')].pop()
       const under = over ? null : page.querySelector<HTMLElement>('.mh-occ-low > .mh-occ')
@@ -271,6 +285,7 @@ export function useFoot(hero: RefObject<HTMLElement | null>, on: boolean, occasi
       const last = next ? next.foot : city()
       set(footFor({ line: foot + y + given, band: band === undefined ? null : band + y + given, next: last === undefined ? null : last + y + given }, bar, s, short))
     }
+    const run = () => still(page, measure)
     const [again, end] = notWhileTyping(page, run)
     run()
     // (with the fonts in, afterFonts would measure again at once, and count each turn twice)
