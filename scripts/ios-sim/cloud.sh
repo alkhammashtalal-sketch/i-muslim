@@ -406,14 +406,15 @@ mushaf() {
   local bad=0 here look style first='"muslim.firstRun.v1":"{\"v\":140,\"kind\":\"upgrade\",\"at\":\"2026-12-01T09:00:00.000Z\"}"'; here=$(cd "$(dirname "$0")" && pwd)
   rm -rf "$WORK/journey"; cp -R "$APP/scripts/ios-uitest/ask-tabbar-140" "$WORK/journey" && cp "$here/mushaf/MushafUITests.swift" "$WORK/journey/AskUITests/AskUITests.swift"
   xcodebuild build-for-testing -project "$WORK/journey/AskUITests.xcodeproj" -scheme AskUITests -destination "id=$UDID" -derivedDataPath "$WORK/dd" > "$OUT/uitest-build.log" 2>&1 || { echo "ui test build failed" >> "$RES"; grep error: "$OUT/uitest-build.log" | head | tee -a "$RES"; return 1; }
-  for look in ink ornate; do
+  # LIST=ink or ornate: one look alone (run 52314783915, the two together: GitHub lost the machine after an hour and nothing was kept)
+  for look in ${LIST:-ink ornate}; do
     # each look on an app installed anew: the last place of the first is not the second's
     sim uninstall "$UDID" "$ID"; sim install "$UDID" "$BIN" || return 1
     style="\"muslim.style.v1\":\"{\\\"style\\\":\\\"$look\\\",\\\"appearance\\\":\\\"auto\\\"}\""
     hook "$(printf '{"lang":"ar","place":%s,"path":"/quran/18","store":{%s,%s}}' "$PLACE" "$first" "$style")"
     echo "== $look" >> "$RES"
     # the web view's own first run is the slow one, a minute with nothing drawn (run 52306896201): shown once before the presses, as in «shots»
-    [ "$look" = ink ] && { sim launch "$UDID" "$ID" > /dev/null; sleep 60; sim io "$UDID" screenshot "$OUT/first-start.png" > /dev/null 2>&1; sim terminate "$UDID" "$ID" > /dev/null 2>&1; }
+    [ -f "$OUT/first-start.png" ] || { sim launch "$UDID" "$ID" > /dev/null; sleep 60; sim io "$UDID" screenshot "$OUT/first-start.png" > /dev/null 2>&1; sim terminate "$UDID" "$ID" > /dev/null 2>&1; }
     press testRead "$look" || bad=1
   done
   return $bad
