@@ -493,10 +493,23 @@ test('T8: outside the sky box and inside the disc the painting is as painted, at
         await page.addStyleTag({ content: HIDE_CORNERS + HIDE_DISC })
         await frames(page)
         const box = (await page.locator('.day-date').boundingBox())!
-        const withSky = (await page.screenshot({ clip: box })).toString('base64')
+        // Each picture once the card has settled: two alike, 60 ms apart. The first after the page is brought into place can have the rim of the
+        // card's two lower corners drawn otherwise (4 pixels, 5 levels, gone 60 ms later with the sky and without it: 52370045922, where the
+        // card stands on a part of a pixel), and the limit below is one level.
+        const settled = async () => {
+          let last = (await page.screenshot({ clip: box })).toString('base64')
+          for (let k = 0; k < 20; k++) {
+            await page.waitForTimeout(60)
+            const now = (await page.screenshot({ clip: box })).toString('base64')
+            if (now === last) return now
+            last = now
+          }
+          throw new Error(`${state} ${lang} ${width}: the card is never still`)
+        }
+        const withSky = await settled()
         const bare = await page.addStyleTag({ content: '.sky-l { display: none !important; }' })
         await frames(page)
-        const without = (await page.screenshot({ clip: box })).toString('base64')
+        const without = await settled()
         await bare.evaluate((t) => t.remove())
         // Compared in a page of its own (the pixels stay there): the largest difference outside the sky box and in the disc.
         const d = await page.context().newPage()
