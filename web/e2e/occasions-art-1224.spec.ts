@@ -13,7 +13,7 @@ import { ORNATE } from '../playwright.config'
 
 test.use({ storageState: ORNATE, serviceWorkers: 'block', timezoneId: 'Asia/Riyadh' })
 const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city', country: 'SA' }
-const WHEN = { long: '2027-05-01T10:00:00+03:00', dark: '2027-01-25T21:00:00+03:00', dusk: '2027-01-25T17:15:00+03:00', night: '2027-02-15T21:01:00+03:00', day: '2027-02-15T10:00:00+03:00', fitr: '2027-03-09T10:00:00+03:00', adha: '2027-05-16T10:00:00+03:00', normal: '2027-01-25T10:00:00+03:00', late: '2027-01-25T15:20:00+03:00', white: '2027-01-22T10:00:00+03:00', doubt: '2027-03-08T18:50:00+03:00' }
+const WHEN = { hour: '2027-01-25T12:11:00+03:00', long: '2027-05-01T10:00:00+03:00', dark: '2027-01-25T21:00:00+03:00', dusk: '2027-01-25T17:15:00+03:00', night: '2027-02-15T21:01:00+03:00', day: '2027-02-15T10:00:00+03:00', fitr: '2027-03-09T10:00:00+03:00', adha: '2027-05-16T10:00:00+03:00', normal: '2027-01-25T10:00:00+03:00', late: '2027-01-25T15:20:00+03:00', white: '2027-01-22T10:00:00+03:00', doubt: '2027-03-08T18:50:00+03:00' }
 const PHONES = [
   [320, 640, 0],
   [375, 667, 20],
@@ -663,10 +663,10 @@ test('while the question is typed in, the home keeps its place, whatever the key
 })
 
 // The home read further down: the medallion left the screen, its compass rested, its word was the hint again, and the lines under the
-// belt were laid anew (the word stays now: Kaaba.tsx); so they are at each minute. Chrome keeps the page under the finger while they are laid (its scroll anchoring), so
-// what was read of the scroll before is not the page's place after: the home sent back from 800 points down to 481, the next prayer's
-// line 272 points over its place (Android 10 and 14, runs 52187148912 and 52165175874; Chrome, 52198739343). Its screen as a phone's:
-// a desktop's Chrome of one point a pixel did none of it from 560 points down.
+// belt were laid anew (the word stays now: Kaaba.tsx); so they are at each minute. Chrome keeps the page under the finger while they are
+// laid (its scroll anchoring), so what was read of the scroll before is not the page's place after: the home sent back from 800 points
+// down to 481, the next prayer's line 272 points over its place (Android 10 and 14, runs 52187148912 and 52165175874; Chrome,
+// 52198739343). Its screen as a phone's: a desktop's Chrome of one point a pixel did none of it from 560 points down.
 for (const [w, h, top, bottom, dpr] of [
   [412, 843, 24, 0, 2.625],
   [390, 844, 47, 34, 3],
@@ -692,23 +692,27 @@ for (const [w, h, top, bottom, dpr] of [
         return {
           word: document.querySelector('[data-testid=mihrab-kaaba-label]')!.className.replace(/.*is-/, ''),
           scroll: Math.round(document.querySelector('main')!.scrollTop),
+          // (an occasion's large line, its foot over the app's bar: the compass's word came after the lines were laid)
+          clear: Math.round(document.querySelector('.v2-nav')!.getBoundingClientRect().top - (document.querySelector('.oh-big')?.getBoundingClientRect().bottom ?? 0)),
           at: { low: !!document.querySelector('.mh-occ-low > .mh-occ'), band: at('.mh-next .mh-band-title'), line: at('.mh-next-name'), big: at('.oh-big'), next: at('.oh-next'), ask: at('main textarea') },
         }
       })
     // (a point or two: the wait is said anew at each minute, and its size with it)
     const near = (a: Record<string, number | boolean>, b: Record<string, number | boolean>) => Object.keys(a).every((k) => (typeof a[k] === 'number' ? Math.abs(Number(a[k]) - Number(b[k])) <= 2 : a[k] === b[k]))
     const out: string[] = []
-    // a day that counts, in the short and the long languages; and Ramadan's and the Eid's own lines (occ-air.ts)
-    const days = [...['ar', 'en', 'ur', 'de', 'tr', 'ta'].flatMap((l) => [800, 1100].map((d) => ['normal', l, d] as const)), ...(['day', 'fitr'] as const).flatMap((w) => ['ar', 'en', 'ta'].map((l) => [w, l, 800] as const))]
+    // a day that counts, in the short and the long languages, and at an hour's turn, when «in 3 hours» is «in 2 hours 59 minutes» and
+    // is first laid on two rows (the review of 28 December); and Ramadan's and the Eid's own lines (occ-air.ts)
+    const days = [...['en', 'fr'].map((l) => ['hour', l, 800] as const), ...['ar', 'en', 'ur', 'de', 'tr', 'ta'].flatMap((l) => [800, 1100].map((d) => ['normal', l, d] as const)), ...(['day', 'fitr'] as const).flatMap((w) => ['ar', 'en', 'ta'].map((l) => [w, l, 800] as const))]
     for (const [when, lang, down] of days) {
       await open(page, when, `/?lang=${lang}`, { runs: true })
-      await page.waitForSelector(when === 'normal' ? '[data-testid=mihrab-occasion]' : '.oh-big')
+      await page.waitForSelector(when === 'normal' || when === 'hour' ? '[data-testid=mihrab-occasion]' : '.oh-big')
       await page.evaluate(() => document.fonts.ready)
       await page.waitForTimeout(900)
       const first = await laid()
       const name = `${when} ${lang}`
       expect(first.word, `${name}: the compass points`).toBe('active')
-      expect(first.at[when === 'normal' ? 'line' : 'big'], name).toBeGreaterThan(400)
+      expect(first.at[first.at.big ? 'big' : 'line'], name).toBeGreaterThan(400)
+      if (first.at.big && first.clear < 1) out.push(`${name}: the large line behind the app’s bar ${JSON.stringify(first)}`)
       const same = async (what: string, scroll: number) => {
         const now = await laid()
         // (the word under the medallion too: the compass rests while it is off the screen, and the bearing is true as ever)
