@@ -79,43 +79,58 @@ export function scrolled(page: HTMLElement): number {
   for (let p = page.parentElement; p; p = p.parentElement) y += p.scrollTop
   return y
 }
+/** The page before the lines under its belt are laid anew: its scroller; whether they are over what is seen; and the place on the screen
+ *  of what is seen first under them: the prayers' table, or the foot of its section where the table is over it too. */
+export type Held = { scroller: HTMLElement; over: boolean; of: HTMLElement; edge: 'top' | 'bottom'; at: number }
+/** That place now; none where the page is at its top, or its scroll is never moved by the browser (the iPhone). */
+function placeOf(page?: HTMLElement | null): Held | null {
+  const scroller = page?.closest<HTMLElement>('.scroll')
+  const [line, table] = [page?.querySelector('.mh-next-main, .oh-next'), page?.querySelector<HTMLElement>('.mh-table')]
+  if (!scroller || !line || !table || scroller.scrollTop <= 0 || !('overflowAnchor' in scroller.style)) return null
+  const top = scroller.getBoundingClientRect().top
+  const passed = table.getBoundingClientRect().bottom <= top
+  const [of, edge] = [(passed && table.closest<HTMLElement>('.mh-next')) || table, passed ? 'bottom' : 'top'] as const
+  return { scroller, over: line.getBoundingClientRect().bottom <= top, of, edge, at: of.getBoundingClientRect()[edge] }
+}
+/** How far the scroll goes with the lines over what is seen, so that it stays under the finger. Pure. */
+export const followed = (over: boolean, was: number, is: number): number => (over ? Math.round(is - was) : 0)
+/** The scroll gone with those lines, by them alone. */
+function follow({ scroller, over, of, edge, at }: Held) {
+  const by = followed(over && of.isConnected, at, of.getBoundingClientRect()[edge])
+  if (by) scroller.scrollTop += by
+}
+
 /** `measure`, with the page's scroll held still. Chrome (the site, Android) keeps what is under the finger where it is as lines over it
  *  are laid anew, by moving the scroll; and a measure lays them many times over. In the home scrolled 800 points the scroll went to 481
- *  under it, and the next prayer's line, told from two places of the one page, stood 272 points over its own (run 52198739343). */
-export function still(page: HTMLElement, measure: () => void) {
+ *  under it, and the next prayer's line, told from two places of the one page, stood 272 points over its own (run 52198739343).
+ *  `goes`: and the scroll goes with what the measure changed in the end. For one on a frame of its own, where the browser has done with
+ *  the lines as they were (a Malayalam title of two lines, the frame after Maghrib in Ramadan: 12 points on an SE, run 52220230475). */
+export function still(page: HTMLElement, measure: () => void, goes = false) {
   const scroller = page.closest<HTMLElement>('.scroll')
   // (held already since before the minute: BeforeMinute, which lets it go)
   const own = scroller && scroller.style.getPropertyValue('overflow-anchor') !== 'none'
+  const was = goes && own ? placeOf(page) : null
   if (own) scroller.style.setProperty('overflow-anchor', 'none')
   try {
     measure()
   } finally {
     // laid to its end while the scroll is still held
     void page.offsetHeight
+    if (was) follow(was)
     if (own) scroller.style.removeProperty('overflow-anchor')
   }
 }
 
-/** The page before the lines under its belt are said anew: its scroller, held; whether they are over what is seen; and the place on the
- *  screen of what is seen first under them: the prayers' table, or the foot of its section where the table is over it too. */
-export type Held = { scroller: HTMLElement; over: boolean; of: HTMLElement; edge: 'top' | 'bottom'; at: number }
-/** How far the scroll goes with the lines over what is seen, so that it stays under the finger. Pure. */
-export const followed = (over: boolean, was: number, is: number): number => (over ? Math.round(is - was) : 0)
 /** The scroll held from before the line's new words are on the page. They are first laid at the size the old ones had, and the hero's own
  *  measure lays them so before useFoot's: «in 2 hours 59 minutes» for «in 3 hours» came to two rows there, Chrome sent the scroll on by a
  *  row, and the line was then brought back to one with the scroll held: what was under the finger went 45 to 68 points up, one hour's turn
- *  in eighteen (run 52210347607). And so in Ramadan at Maghrib and at Fajr, when the count is another's (occ-air.ts lays its lines). Where the scroll is not moved by the browser (the iPhone), or is at the top, there is nothing to hold. */
+ *  in eighteen (run 52210347607). And so in Ramadan at Maghrib and at Fajr, when the count is another's (occ-air.ts lays its lines). */
 export class BeforeMinute extends Component<{ of: string; hero: RefObject<HTMLElement | null>; held: RefObject<Held | null> }> {
   getSnapshotBeforeUpdate(was: { of: string }) {
-    const page = was.of === this.props.of ? null : this.props.hero.current?.closest<HTMLElement>('.mh-page')
-    const scroller = page?.closest<HTMLElement>('.scroll')
-    const [line, table] = [page?.querySelector('.mh-next-main, .oh-next'), page?.querySelector<HTMLElement>('.mh-table')]
-    if (!scroller || !line || !table || scroller.scrollTop <= 0 || !('overflowAnchor' in scroller.style)) return null
-    const top = scroller.getBoundingClientRect().top
-    const passed = table.getBoundingClientRect().bottom <= top
-    const [of, edge] = [(passed && table.closest<HTMLElement>('.mh-next')) || table, passed ? 'bottom' : 'top'] as const
-    this.props.held.current = { scroller, over: line.getBoundingClientRect().bottom <= top, of, edge, at: of.getBoundingClientRect()[edge] }
-    scroller.style.setProperty('overflow-anchor', 'none')
+    const at = was.of === this.props.of ? null : placeOf(this.props.hero.current?.closest<HTMLElement>('.mh-page'))
+    if (!at) return null
+    this.props.held.current = at
+    at.scroller.style.setProperty('overflow-anchor', 'none')
     return null
   }
   // (React asks for it beside the other; the page lets go in useFoot, once its lines are measured)
@@ -357,13 +372,11 @@ export function useFoot(
     before.current = null
     measured.current = false
     if (!was) return
-    const { scroller, over, of, edge, at } = was
     try {
       if (!done) anew.current?.()
-      const by = followed(over && of.isConnected, at, of.getBoundingClientRect()[edge])
-      if (by) scroller.scrollTop += by
+      follow(was)
     } finally {
-      scroller.style.removeProperty('overflow-anchor')
+      was.scroller.style.removeProperty('overflow-anchor')
     }
   })
   return [on ? cut : 0, set, on && !occasion && low, { of, held: before }]

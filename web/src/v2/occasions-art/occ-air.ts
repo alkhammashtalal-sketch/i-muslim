@@ -132,11 +132,11 @@ export function watchAir(page: HTMLElement, onFoot?: (cut: number) => void): () 
     if (!ink || !f) return put('title', null)
     put('title', quarter((parseFloat(page.style.getPropertyValue('--oa-title')) || 0) + (f.top + f.bottom - ink.top - ink.bottom) / 2))
   }
-  const run = () => still(page, measure)
+  const run = (goes = false) => still(page, measure, goes)
   let raf = 0
   let alive = true
   const soon = () => {
-    if (alive && !raf) raf = requestAnimationFrame(() => ((raf = 0), run()))
+    if (alive && !raf) raf = requestAnimationFrame(() => ((raf = 0), run(true)))
   }
   const [again, end] = notWhileTyping(page, soon)
   // now, so nothing is seen to move; and on the next frame, once the band has taken the size its title asked for

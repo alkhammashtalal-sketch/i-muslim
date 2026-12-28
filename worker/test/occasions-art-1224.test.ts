@@ -613,9 +613,9 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
     expect(read('web/src/v2/occasions-art/occasion-head.css')).toMatch(/@media \(max-height: 699px\) \{\s*\.mh-page\[data-occ\] \.mh-body-top > \.mh-qlabel \{\s*display: none;/)
     const air = read('web/src/v2/occasions-art/occ-air.ts')
     for (const f of [foot, air]) {
-      expect(f).toContain('const run = () => still(page, measure)')
+      expect(f).toContain(f === foot ? 'const run = () => still(page, measure)' : 'const run = (goes = false) => still(page, measure, goes)')
       // (and nothing measures without it: its own call in `still` is the only other)
-      expect(f.match(/\bmeasure\)|\bmeasure\(\)/g)).toEqual(f === foot ? ['measure()', 'measure)'] : ['measure)'])
+      expect(f.match(/\bmeasure\)|\bmeasure\(\)|\bmeasure,/g)).toEqual(f === foot ? ['measure()', 'measure)'] : ['measure,'])
     }
   })
   it('an occasion’s large line: its size and its rows told together, the words fitted at each size it is measured at', async () => {
@@ -665,7 +665,7 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
     }
     // let go at every drawing of the page, whatever its measure did
     const foot = read('web/src/v2/home/mihrab/foot.ts')
-    expect(foot).toMatch(/if \(by\) scroller\.scrollTop \+= by\s*\} finally \{\s*scroller\.style\.removeProperty\('overflow-anchor'\)\s*\}\s*\}\)\n/)
+    expect(foot).toMatch(/follow\(was\)\s*\} finally \{\s*was\.scroller\.style\.removeProperty\('overflow-anchor'\)\s*\}\s*\}\)\n/)
     expect(read('web/src/v2/home/mihrab/MihrabHome.tsx')).toContain('{footOn && <BeforeMinute {...said} hero={outer} />}')
   })
   it('the occasion’s line under the prayers’ table: not on the Eid’s day, whose band names it; by its night, and in Ramadan for the occasion after, as before', async () => {
