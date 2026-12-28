@@ -16,6 +16,7 @@
 #   journey what the first opening of 1.4.0 tells, with real presses and the phone's own requests (journey/JourneyUITests.swift)
 #   spotlight the app's titles in the phone's own search, the app shut: three words typed, the result pressed, its page seen
 #   mushaf  the Mushaf's reading screen with real presses, in both styles
+#   burst   pages photographed once a second for two minutes, to tell what is late from what never comes: LIST
 #   ramadan the Ramadan page with real presses, its whole way, the Hijri date's adjustment, and the countdown on the Lock Screen
 #   iconwhy «أيقونة المناسبات» on the iPhone without a UI test: the app itself presses its own buttons and tells every call of the icon's
 #           plugin with the phone's answer (icon/icon-why.ts), over an ordinary day, Ramadan, the Eid announced and the days after
@@ -359,6 +360,31 @@ ramadan() {
   echo "== the machine's clock set right: $(date)" >> "$RES"
   return $bad
 }
+# One page watched: LIST as in «shots» (the first six fields), each opened and photographed about once a second for two minutes, to tell a piece of the
+# page that is late from one that never comes (run 52296507834: two of twelve Ramadan pages with a blank where words are). The pictures, 375 wide, in
+# burst/<name>-<n>.jpg; result.txt has each one's second after the launch.
+burst() {
+  phone "${DEVICE:-iPhone-17-Pro-Max}" "${RUNTIME:-iOS-26-2}" || return 1
+  mkdir -p "$OUT/burst"
+  local name time path lang day eid kept look n=0 t0 i first=1
+  while read -r name time path lang day eid; do
+    [ -n "$name" ] || continue
+    look=; case "$lang" in *:*) look=${lang#*:}; lang=${lang%%:*} ;; esac
+    if [ -n "$look" ]; then look=",\"muslim.style.v1\":\"{\\\"style\\\":\\\"$look\\\",\\\"appearance\\\":\\\"auto\\\"}\""; fi
+    kept='"muslim.hijri.server.v1":"null"'
+    hook "$(printf '{"at":"%sT%s:00+03:00","lang":"%s","place":%s,"path":"%s","store":{%s}}' "${day:-2026-12-24}" "$time" "$lang" "$PLACE" "$path" "$kept$look")"
+    [ $first = 1 ] && { sim launch "$UDID" "$ID" > /dev/null; sleep 30; first=0; }
+    sim terminate "$UDID" "$ID" > /dev/null 2>&1; sim launch "$UDID" "$ID" > /dev/null
+    t0=$(date +%s); i=0
+    while [ $(($(date +%s) - t0)) -lt 120 ]; do
+      i=$((i + 1)); local at=$(($(date +%s) - t0)) f="$OUT/burst/$name-$(printf %03d $i)"
+      sim io "$UDID" screenshot "$WORK/b.png" > /dev/null 2>&1 && sips -s format jpeg -s formatOptions 70 --resampleWidth 375 "$WORK/b.png" --out "$f.jpg" > /dev/null 2>&1 && echo "$name $i $at s" >> "$RES"
+      sleep 0.5
+    done
+    n=$((n + 1))
+  done < <(printf '%s\n' "${LIST:-}" | tr ';' '\n' | sed 's/^ *//')
+  [ $n -gt 0 ]
+}
 # The Mushaf's reading screen with real presses (mushaf/MushafUITests.swift), in both styles: read on, shut, opened at the same ayah; «…» and its rows.
 mushaf() {
   phone "${DEVICE:-iPhone-17-Pro-Max}" "${RUNTIME:-iOS-26-2}" || return 1
@@ -544,7 +570,7 @@ watch() {
   return $bad
 }
 
-case "${1:-}" in build | kb | shots | journey | icon | homes | ramadan | spotlight | mushaf | iconwhy | looks | swift | widgets | watch) ;; *) echo "cloud.sh build | kb | shots | journey | icon | homes | ramadan | spotlight | mushaf | iconwhy | looks | swift | widgets | watch" >&2; exit 2 ;; esac
+case "${1:-}" in build | kb | shots | journey | icon | homes | ramadan | spotlight | mushaf | burst | iconwhy | looks | swift | widgets | watch) ;; *) echo "cloud.sh build | kb | shots | journey | icon | homes | ramadan | spotlight | mushaf | burst | iconwhy | looks | swift | widgets | watch" >&2; exit 2 ;; esac
 "$1"; r=$?
 [ -n "$UDID" ] && sim shutdown "$UDID" > /dev/null 2>&1
 [ "$1" = build ] || date >> "$RES"
