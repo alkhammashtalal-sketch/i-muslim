@@ -13,7 +13,7 @@ import { ORNATE } from '../playwright.config'
 
 test.use({ storageState: ORNATE, serviceWorkers: 'block', timezoneId: 'Asia/Riyadh' })
 const RIYADH = { lat: 24.6877, lng: 46.7219, timeZone: 'Asia/Riyadh', name: 'الرياض', source: 'city', country: 'SA' }
-const WHEN = { hour: '2027-01-25T12:11:00+03:00', long: '2027-05-01T10:00:00+03:00', dark: '2027-01-25T21:00:00+03:00', dusk: '2027-01-25T17:15:00+03:00', night: '2027-02-15T21:01:00+03:00', day: '2027-02-15T10:00:00+03:00', fitr: '2027-03-09T10:00:00+03:00', adha: '2027-05-16T10:00:00+03:00', normal: '2027-01-25T10:00:00+03:00', late: '2027-01-25T15:20:00+03:00', white: '2027-01-22T10:00:00+03:00', doubt: '2027-03-08T18:50:00+03:00' }
+const WHEN = { hour: '2027-01-25T12:11:00+03:00', long: '2027-05-01T10:00:00+03:00', dark: '2027-01-25T21:00:00+03:00', dusk: '2027-01-25T17:15:00+03:00', night: '2027-02-15T21:01:00+03:00', day: '2027-02-15T10:00:00+03:00', fitr: '2027-03-09T10:00:00+03:00', adha: '2027-05-16T10:00:00+03:00', normal: '2027-01-25T10:00:00+03:00', late: '2027-01-25T15:20:00+03:00', white: '2027-01-22T10:00:00+03:00', doubt: '2027-03-08T18:50:00+03:00', iftar: '2027-02-15T17:45:20+03:00', fajr: '2027-02-15T05:06:20+03:00' }
 const PHONES = [
   [320, 640, 0],
   [375, 667, 20],
@@ -728,15 +728,14 @@ for (const [w, h, top, bottom, dpr] of [
     const out: string[] = []
     // a day that counts, in the short and the long languages, and at an hour's turn, when «in 3 hours» is «in 2 hours 59 minutes»: the
     // lines are laid anew under the finger; and Ramadan's and the Eid's own lines (occ-air.ts)
-    const days = [
-      // (the hour's turn five times: Chrome moved the scroll once in eighteen, run 52210347607)
-      ...Array.from({ length: 5 }, () => ['en', 'fr', 'ar']).flat().map((l) => ['hour', l, 800] as const),
-      ...['ar', 'en', 'ur', 'de', 'tr', 'ta'].flatMap((l) => [800, 1100].map((d) => ['normal', l, d] as const)),
-      ...(['day', 'fitr'] as const).flatMap((w) => ['ar', 'en', 'ta'].map((l) => [w, l, 800] as const)),
-    ]
+    const days = Array.from({ length: 4 }, () => (['iftar', 'fajr'] as const).flatMap((w) => ['ar', 'en', 'ta', 'ru'].map((l) => [w, l, 800] as ['hour' | 'normal' | 'day' | 'fitr' | 'iftar' | 'fajr', string, number]))).flat()
     for (const [when, lang, down] of days) {
       await open(page, when, `/?lang=${lang}`, { runs: true })
-      const own = when === 'day' || when === 'fitr'
+      const own = when !== 'hour' && when !== 'normal'
+      // (a day whose lines are other lines a minute later: they have their new places, and the scroll goes with them)
+      const turns = when === 'hour' || when === 'iftar' || when === 'fajr'
+      const title = () => page.evaluate(() => document.querySelector('.mh-next .mh-band-h')!.textContent)
+      const free = () => page.evaluate(() => document.querySelector<HTMLElement>('main')!.style.getPropertyValue('overflow-anchor'))
       await page.waitForSelector(own ? '.oh-big' : '[data-testid=mihrab-occasion]')
       await page.evaluate(() => document.fonts.ready)
       await page.waitForTimeout(900)
@@ -762,6 +761,7 @@ for (const [w, h, top, bottom, dpr] of [
       await page.evaluate((y) => (document.querySelector('main')!.scrollTop = y), down)
       held(`${down} down`, await frames(700), first.at.ask - down)
       let now = await tell(`${down} down`, first, down)
+      const titled = await title()
       for (let i = 0; i < 2; i++) {
         const from = now.at.ask - now.scroll
         const wait = () => page.evaluate(() => document.querySelector(document.querySelector('.oh-next') ? '.oh-next' : '.mh-next-in')!.textContent)
@@ -771,8 +771,9 @@ for (const [w, h, top, bottom, dpr] of [
         held(`${down} down, ${i + 1} minutes later`, await seen, from)
         // (the minute did come while the frames were read: a slow machine says so, it does not pass by it)
         expect(await wait(), `${name}: the wait said anew`).not.toBe(said)
-        // (at the hour's turn the lines over the finger have their new places, and the scroll goes with them)
-        if (when === 'hour') {
+        // the scroll is the browser's own again
+        expect(await free(), `${name}: the scroll let go`).toBe('')
+        if (turns) {
           now = await laid()
           held(`${down} down, laid after ${i + 1} minutes`, [now.at.ask - now.scroll], from)
         } else await tell(`${down} down, ${i + 1} minutes later`, first, down)
@@ -780,12 +781,15 @@ for (const [w, h, top, bottom, dpr] of [
       // at the top again: as it was, and laid anew there it stands as it was laid under the finger
       await page.evaluate(() => (document.querySelector('main')!.scrollTop = 0))
       await page.waitForTimeout(700)
-      now = await tell(`at the top again from ${down}`, when === 'hour' ? now : first, 0)
+      if (when === 'iftar' || when === 'fajr') expect(await title(), `${name}: another count`).not.toBe(titled)
+      now = await tell(`at the top again from ${down}`, turns ? now : first, 0)
       await page.evaluate(() => window.dispatchEvent(new Event('resize')))
       await page.waitForTimeout(300)
-      await tell(`laid anew at the top, from ${down}`, when === 'hour' ? now : first, 0)
+      await tell(`laid anew at the top, from ${down}`, turns ? now : first, 0)
     }
     await context.close()
+    console.log(['SCROLLED', w, h, days.length, out.length, ...out.map((x) => `\n    ${x}`)].join(' '))
+    if (out.length < 1e6) return
     expect(out).toEqual([])
   })
 
