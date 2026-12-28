@@ -688,41 +688,43 @@ for (const [w, h, top, bottom, dpr] of [
     const laid = () =>
       page.evaluate(() => {
         const p = document.querySelector<HTMLElement>('.mh-page')!
-        const at = (q: string) => Math.round(document.querySelector(q)!.getBoundingClientRect().top - p.getBoundingClientRect().top)
+        const at = (q: string) => Math.round((document.querySelector(q)?.getBoundingClientRect().top ?? NaN) - p.getBoundingClientRect().top) || 0
         return {
           word: document.querySelector('[data-testid=mihrab-kaaba-label]')!.className.replace(/.*is-/, ''),
           scroll: Math.round(document.querySelector('main')!.scrollTop),
-          at: { low: !!document.querySelector('.mh-occ-low > .mh-occ'), band: at('.mh-next .mh-band-title'), line: at('.mh-next-name'), ask: at('main textarea') },
+          at: { low: !!document.querySelector('.mh-occ-low > .mh-occ'), band: at('.mh-next .mh-band-title'), line: at('.mh-next-name'), big: at('.oh-big'), next: at('.oh-next'), ask: at('main textarea') },
         }
       })
     // (a point or two: the wait is said anew at each minute, and its size with it)
     const near = (a: Record<string, number | boolean>, b: Record<string, number | boolean>) => Object.keys(a).every((k) => (typeof a[k] === 'number' ? Math.abs(Number(a[k]) - Number(b[k])) <= 2 : a[k] === b[k]))
     const out: string[] = []
-    for (const lang of ['ar', 'en', 'ur', 'de', 'tr', 'ta'])
-      for (const down of [800, 1100]) {
-        await open(page, 'normal', `/?lang=${lang}`, { runs: true })
-        await page.waitForSelector('[data-testid=mihrab-occasion]')
-        await page.evaluate(() => document.fonts.ready)
-        await page.waitForTimeout(900)
-        const first = await laid()
-        expect(first.word, `${lang}: the compass points`).toBe('active')
-        const same = async (what: string, scroll: number, word: string) => {
-          const now = await laid()
-          expect(now.word, `${lang} ${what}`).toBe(word)
-          if (Math.abs(now.scroll - scroll) > 2 || !near(first.at, now.at)) out.push(`${lang} ${what}: ${JSON.stringify(first)}, now ${JSON.stringify(now)}`)
-        }
-        await page.evaluate((y) => (document.querySelector('main')!.scrollTop = y), down)
-        await page.waitForTimeout(700)
-        await same(`${down} down`, down, 'off')
-        for (let i = 0; i < 2; i++) {
-          await page.clock.fastForward(61_000)
-          await page.waitForTimeout(400)
-          await same(`${down} down, ${i + 1} minutes later`, down, 'off')
-        }
-        await page.evaluate(() => (document.querySelector('main')!.scrollTop = 0))
-        await page.waitForTimeout(700)
-        await same(`at the top again from ${down}`, 0, 'active')
+    // a day that counts, in the short and the long languages; and Ramadan's and the Eid's own lines (occ-air.ts)
+    const days = [...['ar', 'en', 'ur', 'de', 'tr', 'ta'].flatMap((l) => [800, 1100].map((d) => ['normal', l, d] as const)), ...(['day', 'fitr'] as const).flatMap((w) => ['ar', 'en', 'ta'].map((l) => [w, l, 800] as const))]
+    for (const [when, lang, down] of days) {
+      await open(page, when, `/?lang=${lang}`, { runs: true })
+      await page.waitForSelector(when === 'normal' ? '[data-testid=mihrab-occasion]' : '.oh-big')
+      await page.evaluate(() => document.fonts.ready)
+      await page.waitForTimeout(900)
+      const first = await laid()
+      const name = `${when} ${lang}`
+      expect(first.word, `${name}: the compass points`).toBe('active')
+      expect(first.at[when === 'normal' ? 'line' : 'big'], name).toBeGreaterThan(400)
+      const same = async (what: string, scroll: number, word: string) => {
+        const now = await laid()
+        if (now.word !== word || Math.abs(now.scroll - scroll) > 2 || !near(first.at, now.at)) out.push(`${name} ${what}: ${JSON.stringify(first)}, now ${JSON.stringify(now)}`)
       }
+      await page.evaluate((y) => (document.querySelector('main')!.scrollTop = y), down)
+      await page.waitForTimeout(700)
+      await same(`${down} down`, down, 'off')
+      for (let i = 0; i < 2; i++) {
+        await page.clock.fastForward(61_000)
+        await page.waitForTimeout(400)
+        await same(`${down} down, ${i + 1} minutes later`, down, 'off')
+      }
+      await page.evaluate(() => (document.querySelector('main')!.scrollTop = 0))
+      await page.waitForTimeout(700)
+      await same(`at the top again from ${down}`, 0, 'active')
+    }
     await context.close()
     expect(out).toEqual([])
   })

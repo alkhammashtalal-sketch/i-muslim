@@ -607,13 +607,14 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
     // …and so is one decided at another scale or window, as the home's first measure is
     expect(foot).toContain('!!under && held.current === of')
     expect(foot).toContain("page.querySelectorAll('.mh-next-name, .mh-next-in, .mh-next .mh-band-title')")
-    // and the same with the page scrolled: every place told from the page's own top, read with it, for Chrome moves the scroll as the
-    // lines over the finger are laid (web/e2e/occasions-art-1224.spec.ts «the home scrolled»)
-    const measured = foot.slice(foot.indexOf('function bandOf('))
-    const bare = measured.split('\n').filter((l) => /getBoundingClientRect\(\)\.?(top|bottom)?/.test(l) && !/topOf\(page\)|\.width|const topOf/.test(l)).map((l) => l.trim())
-    // (the band's box and the button's, each told from the top two lines on)
-    expect(bare).toEqual(["const r = page.querySelector('.mh-next .mh-band-title')?.getBoundingClientRect()", "const b = page.querySelector('.mh-next .mh-setcity')?.getBoundingClientRect().bottom"])
-    expect(foot).toContain('const y = topOf(page) + scrolled(page)')
+    // and the same with the page scrolled: Chrome moves the scroll as lines over the finger are laid, so both measures hold it still
+    // (web/e2e/occasions-art-1224.spec.ts «the home scrolled»)
+    const air = read('web/src/v2/occasions-art/occ-air.ts')
+    for (const f of [foot, air]) {
+      expect(f).toContain('const run = () => still(page, measure)')
+      // (and nothing measures without it: its own call in `still` is the only other)
+      expect(f.match(/\bmeasure\)|\bmeasure\(\)/g)).toEqual(f === foot ? ['measure()', 'measure)'] : ['measure)'])
+    }
   })
   it('the occasion’s line under the prayers’ table: not on the Eid’s day, whose band names it; by its night, and in Ramadan for the occasion after, as before', async () => {
     const { saidInBand } = await import('../../web/src/v2/home/occasions')
