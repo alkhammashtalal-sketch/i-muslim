@@ -790,7 +790,7 @@ test.describe('the last place', () => {
     await shot(page, 'last-place-ar')
     // from the index, «تابع من حيث وقفت» opens the same with no panel over it
     await top(page).getByTestId('reading-back').click()
-    await page.locator('.continue-card').click()
+    await page.locator('.continue-card, [data-testid="lbi-last"] a').click()
     await expect(line(page)).toHaveText(`من الآية ${ar(aya)}`)
     await expect(page.locator('dialog[open]')).toHaveCount(0)
   })
