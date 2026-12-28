@@ -40,7 +40,7 @@ const before = (page: Page, lang: string, place = true) =>
   )
 const kept = (page: Page, key: string) => page.evaluate((k) => JSON.parse(localStorage.getItem(k) ?? 'null'), key)
 const calls = (page: Page) => page.evaluate(() => (window as unknown as { __calls: Rec[] }).__calls)
-const asked = async (page: Page) => (await calls(page)).filter((c) => /^(requestPermissions|authorize)$/.test(c.method)).map((c) => c.plugin)
+const asked = async (page: Page) => (await calls(page)).filter((c) => /^(requestPermissions|authorize|ask)$/.test(c.method)).map((c) => c.plugin)
 /** The plans the iPhone was given (AlertPlan.apply, native/alert-plan-ios.ts), each by the kinds of its alerts. */
 const plans = async (page: Page) =>
   (await calls(page)).filter((c) => c.plugin === 'AlertPlan' && c.method === 'apply').map((c) => (c.options.notifications as { extra: { kind: string } }[]).map((n) => n.extra.kind))
@@ -154,7 +154,7 @@ test('a new install on iOS 26: all of it told; «موافق» asks for the place
   expect(await asked(page)).toEqual([])
   await page.getByTestId('journey-start').click()
   await expect(j).toHaveCount(0)
-  expect(await asked(page)).toEqual(['Geolocation', 'LocalNotifications', 'AdhanAlarm'])
+  expect(await asked(page)).toEqual(['PlaceAsk', 'LocalNotifications', 'AdhanAlarm'])
   expect((await kept(page, 'muslim.journey.v1')).done).toMatchObject({ how: 'start', kind: 'fresh' })
   await expect.poll(async () => (await works(page)).filter((k) => k !== 'adhan')).toEqual(['adhkar', 'reminders', 'name'])
   // the adhan by the alarms of iOS 26, or by its notification

@@ -133,12 +133,9 @@ export async function checkPerm(p: Perm, once: PermState = 'prompt'): Promise<Pe
 /** The system's prompt (Android's two settings pages from the same tap), and its answer. */
 export async function requestPerm(p: Perm): Promise<PermState> {
   switch (p) {
-    case 'location': {
-      const { Geolocation } = await import('@capacitor/geolocation')
-      // the approximate one alone (AndroidManifest.xml; the iPhone has one prompt for both)
-      const st = await Geolocation.requestPermissions({ permissions: ['coarseLocation'] })
-      return answer(st.coarseLocation ?? st.location)
-    }
+    case 'location':
+      // the approximate one alone (AndroidManifest.xml; the iPhone has one prompt for both, asked by the app itself)
+      return answer(await (await import('./place-ask')).askPlace())
     case 'notifications':
       return answer((await LocalNotifications.requestPermissions()).display)
     case 'alarms': {
@@ -162,7 +159,8 @@ async function afterStep(p: Perm, s: PermState, lang: string, fajr: boolean): Pr
   if (p === 'location') {
     const L = await import('../daily/location')
     if (L.savedPlace()) return
-    const place = await L.locate()
+    // (just allowed: read, not asked again)
+    const place = await L.locate(undefined, false)
     L.savePlace(place)
     L.clearPendingPlace()
     window.dispatchEvent(new Event(L.PLACE_EVENT))
@@ -206,6 +204,17 @@ function settle(choice: JourneyChoice): 'fresh' | 'upgrade' {
   return kind
 }
 
+/** How long the page waits for the plan to be made again, by either button. Both are held meanwhile, so a native side that is slow or
+ *  never answers must not keep it up (it stood 136 seconds after the last answer on one simulator and more than 144 on another:
+ *  runs 52198165561 and 52198146733); the plan goes on being made behind it, in its own queue (device.ts). */
+export const PLAN_MS = 4000
+async function planned(lang: string): Promise<void> {
+  let timer: ReturnType<typeof setTimeout> | undefined
+  const plan = (await import('./device')).rescheduleAlerts(lang).catch(() => 0)
+  await Promise.race([plan, new Promise((done) => (timer = setTimeout(done, PLAN_MS)))])
+  clearTimeout(timer)
+}
+
 /** «موافق، ابدأ»: each permission in turn (`onStep` for «٢ من ٣»), then the plan made again. */
 export async function startJourney(lang: string, choice: JourneyChoice, onStep?: (n: number, total: number) => void): Promise<Awaited<ReturnType<typeof runJourney>>> {
   const d = choice.device ?? (await probeDevice())
@@ -219,7 +228,7 @@ export async function startJourney(lang: string, choice: JourneyChoice, onStep?:
   }
   const deps: JourneyDeps = { check, request: requestPerm, after: (p, s) => afterStep(p, s, lang, fajr), load: loadLedger, save: saveLedger }
   const r = await runJourney(steps, deps, kind)
-  await (await import('./device')).rescheduleAlerts(lang)
+  await planned(lang)
   return r
 }
 
@@ -232,7 +241,7 @@ export async function laterJourney(lang: string, choice: JourneyChoice): Promise
   const kind = settle(choice)
   saveLedger(skipJourney(loadLedger(), kind))
   if (fajr && (await checkPerm('alarms').catch(() => 'unsupported')) === 'granted') await enableFajr(lang).catch(() => false)
-  await (await import('./device')).rescheduleAlerts(lang)
+  await planned(lang)
 }
 
 /** The permissions what is on needs now, for the cards (Android: DND access with the adhan always on, and the maker's leave to
