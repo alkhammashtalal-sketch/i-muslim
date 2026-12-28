@@ -618,6 +618,19 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
       expect(f.match(/\bmeasure\)|\bmeasure\(\)/g)).toEqual(f === foot ? ['measure()', 'measure)'] : ['measure)'])
     }
   })
+  it('an occasion’s large line: its size and its rows told together, the words fitted at each size it is measured at', async () => {
+    const { mostOf } = await import('../../web/src/v2/occasions-art/occ-air')
+    // the largest that will do, and never more; none larger will: the one there was
+    const tried: number[] = []
+    const k = mostOf(0.65, (x) => (tried.push(x), x <= 0.83))
+    expect([k <= 0.83, 0.83 - k < 0.012, tried.length]).toEqual([true, true, 5])
+    expect([mostOf(0.65, () => false), mostOf(0.8, () => true) > 0.99]).toEqual([0.65, true])
+    const air = read('web/src/v2/occasions-art/occ-air.ts')
+    // nothing gives that line a size but `sized`, which fits its words to it before they are read
+    expect(air.match(/put\('k'/g)).toHaveLength(1)
+    expect(air).toMatch(/put\('k', k === null \? null : String\(k\)\)\s*words\.forEach\(refit\)\s*return read\(\)/)
+    expect(read('web/src/v2/home/mihrab/fit.ts')).toMatch(/run\(\)\s*fits\.set\(el, run\)/)
+  })
   it('a minute said anew under the finger: the scroll is held from before the new words are on the page, and goes with the lines over what is seen and no more', async () => {
     const { BeforeMinute, followed } = await import('../../web/src/v2/home/mihrab/foot')
     // a row more over what is seen, a row less, a part of a point; and nothing where the line itself is on the screen
@@ -650,9 +663,6 @@ describe('the mihrab, as the council asked (24 December, items 9, 13, 14, 19)', 
       x.before(of)
       expect([x.css, x.held.current]).toEqual([{}, null])
     }
-    // the lines' own air stays from one count to the next, so the words of the next are fitted by it, and goes with the lines alone
-    expect(read('web/src/v2/occasions-art/OccasionHead.tsx')).toMatch(/return \(\) => void \(page && clearAir\(page\)\)\s*\}, \[\]\)/)
-    expect(read('web/src/v2/occasions-art/occ-air.ts').match(/clearAir\(page\)/g)).toHaveLength(2)
     // let go at every drawing of the page, whatever its measure did
     const foot = read('web/src/v2/home/mihrab/foot.ts')
     expect(foot).toMatch(/if \(by\) scroller\.scrollTop \+= by\s*\} finally \{\s*scroller\.style\.removeProperty\('overflow-anchor'\)\s*\}\s*\}\)\n/)

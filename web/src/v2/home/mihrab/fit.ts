@@ -82,6 +82,10 @@ export function useFit(ref: RefObject<HTMLElement | null>, room?: () => number, 
  *  until its card has content), its width reads 0 and nothing can be measured. */
 export const laidOut = (el: Element) => el.getClientRects().length > 0
 
+const fits = new WeakMap<Element, () => void>()
+/** A text fitted again now, by one who has just given its frame's letters another size (occ-air.ts), and not on the next frame. */
+export const refit = (el: Element) => fits.get(el)?.()
+
 /** Runs `measure` for a text now, when the fonts arrive, and whenever its frame (the text's parent) changes size; returns
  *  the clean-up. A change of size is measured on the next frame, except when the text could not be laid out at the last
  *  measure (its frame was hidden): then it is measured at once, as the frame appears, so the text never shows in a
@@ -94,6 +98,7 @@ export function watchFit(el: HTMLElement, measure: () => void): () => void {
     measure()
   }
   run()
+  fits.set(el, run)
   const ro =
     typeof ResizeObserver === 'function' && el.parentElement
       ? new ResizeObserver(() => {
@@ -104,5 +109,8 @@ export function watchFit(el: HTMLElement, measure: () => void): () => void {
   if (el.parentElement) ro?.observe(el.parentElement)
   const fonts = (document as Document & { fonts?: { ready?: Promise<unknown> } }).fonts
   fonts?.ready?.then(run, () => undefined)
-  return () => ro?.disconnect()
+  return () => {
+    ro?.disconnect()
+    if (fits.get(el) === run) fits.delete(el)
+  }
 }
