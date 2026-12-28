@@ -9,6 +9,7 @@
 #           «<name> <hh:mm> <path> <lang> [day, 2026-12-24] [points scrolled down] [fitr:<day> | adha:<day>]»
 #           <lang> may carry the look after a colon, «ar:ornate» (or ink): «مزخرف» in the premium build, whose own look is «حبر»; and the path
 #           «settings» opens the settings' sheet over «يومك» with a press, as a person does
+#           a path that ends in «!off»: opened by a phone without a connection (told so; our servers out of reach); «start»: the welcome's button pressed
 #           the last: that Eid announced for the Kingdom in the evening before the day, as the phone keeps the server's word
 #           (web/src/v2/daily/store.ts); our server is then out of the simulator's reach, so its own file cannot replace it
 #   looks   no simulator: the pictures of the home's ready looks drawn again from this code (web/scripts/looks-pictures.ts;
@@ -90,6 +91,9 @@ build() {
     perl -0pi -e 's/\n  if \(t\.probe\) \{/\n  { const p = (t as { path?: string }).path; if (p) history.replaceState(null, "", p) }\n  if (t.probe) {/' "$APP/web/src/sky-test.ts"
     grep -q 'path?: string }).path' "$APP/web/src/sky-test.ts" && echo "the test hook's path added to this older line" >> "$RES" || { echo "no path in the test hook" >> "$RES"; return 1; }
   fi
+  # «off» in a shot: the page told, before it is drawn, that the phone has no connection (the simulator's own cannot be cut: it is this Mac's)
+  perl -0pi -e 's/\n  if \(t\.probe\) \{/\n  if ((t as { off?: boolean }).off) Object.defineProperty(Navigator.prototype, "onLine", { configurable: true, get: () => false })\n  if (t.probe) {/' "$APP/web/src/sky-test.ts"
+  grep -q 'off?: boolean }).off' "$APP/web/src/sky-test.ts" || { echo "«off» is not in the test hook" >> "$RES"; return 1; }
   # «points down» on any page, not the reading screens (.dt-screen) alone, as far as it goes: the same test hook's own line
   perl -0pi -e 's/if \(sc && sc\.scrollHeight > sc\.clientHeight \+ y\) sc\.scrollTop = y\n\s*else if \(\+\+tries < 40\) setTimeout\(go, 150\)/const long = (e: Element | null): e is HTMLElement => !!e && e.scrollHeight > e.clientHeight + 60 && (e === document.scrollingElement || \/auto|scroll\/.test(getComputedStyle(e).overflowY))\n      const on = long(sc) ? sc : [document.scrollingElement, ...document.querySelectorAll("main, main *")].find(long)\n      if (on) on.scrollTop = y\n      if (++tries < 40) setTimeout(go, 150)/' "$APP/web/src/sky-test.ts"
   grep -q 'const on = long(sc)' "$APP/web/src/sky-test.ts" && echo "the test hook scrolls any page" >> "$RES"
@@ -183,8 +187,8 @@ away() { # our servers' names lead nowhere from now on: the simulator asks this 
 }
 shots() {
   phone "${DEVICE:-iPhone-17-Pro-Max}" "${RUNTIME:-iOS-26-2}" || return 1
-  local name time path lang day down eid try first=1 n=0 kept look screen
-  printf '%s' "${LIST:-}" | grep -qE '(fitr|adha):' && away
+  local name time path lang day down eid try first=1 n=0 kept look screen off
+  printf '%s' "${LIST:-}" | grep -qE '(fitr|adha):|!off' && away
   while read -r name time path lang day down eid; do
     [ -n "$name" ] || continue
     sim status_bar "$UDID" override --time "$time" --batteryState charged --batteryLevel 100
@@ -192,9 +196,11 @@ shots() {
     kept='"muslim.hijri.server.v1":"null"'
     look=; case "$lang" in *:*) look=${lang#*:}; lang=${lang%%:*} ;; esac
     if [ -n "$look" ]; then look=",\"muslim.style.v1\":\"{\\\"style\\\":\\\"$look\\\",\\\"appearance\\\":\\\"auto\\\"}\""; fi
-    screen=; [ "$path" = settings ] && { path=/; screen=',"screen":{"click":"header .v2-actions button[aria-haspopup=\"dialog\"], [data-testid=mihrab-settings]"}'; }
+    off=; case "$path" in *'!off') off=',"off":true'; path=${path%'!off'} ;; esac
+    screen=; [ "$path" = start ] && { path=/; screen=',"screen":{"click":".wl-start"}'; }
+    [ "$path" = settings ] && { path=/; screen=',"screen":{"click":"header .v2-actions button[aria-haspopup=\"dialog\"], [data-testid=mihrab-settings]"}'; }
     [ -n "$eid" ] && kept="\"muslim.hijri.server.v1\":\"$(word "$eid" | sed 's/"/\\"/g')\""
-    hook "$(printf '{"at":"%sT%s:00+03:00","lang":"%s","place":%s,"path":"%s"%s,"store":{%s}%s}' "${day:-2026-12-24}" "$time" "$lang" "$PLACE" "$path" "${down:+,\"scroll\":$down}" "$kept$look" "$screen")"
+    hook "$(printf '{"at":"%sT%s:00+03:00","lang":"%s","place":%s,"path":"%s"%s,"store":{%s}%s}' "${day:-2026-12-24}" "$time" "$lang" "$PLACE" "$path" "${down:+,\"scroll\":$down}" "$kept$look" "$screen$off")"
     # the first start is the slow one (the web view's own first run): the app shown once before the first shot
     [ $first = 1 ] && { sim launch "$UDID" "$ID" > /dev/null; sleep 30; first=0; }
     # a word is read as the app starts: once to keep it, then the shot's own start
