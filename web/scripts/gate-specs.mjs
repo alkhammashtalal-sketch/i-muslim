@@ -26,7 +26,7 @@ const FLAGS = JSON.parse(fs.readFileSync(path.join(WEB, 'release-flags.json'), '
 /** Specs with one half for each build, told by an environment variable the gate gives in the premium run, or that measure
  *  every page as each build draws it (clock-1225: the same pages stand on another ground where a switch is on;
  *  occasions-art-1224: the occasions' look over the pages of each; offline-line-1227: «no connection» under each one's heads). */
-export const BOTH = ['adhkar-focus-140.spec.ts', 'clock-1225.spec.ts', 'occasions-art-1224.spec.ts', 'offline-line-1227.spec.ts', 'rules-screens-1225.spec.ts', 'search-focus-1227.spec.ts']
+export const BOTH = ['adhkar-focus-140.spec.ts', 'clock-1225.spec.ts', 'occasion-icon-1228.spec.ts', 'occasions-art-1224.spec.ts', 'offline-line-1227.spec.ts', 'rules-screens-1225.spec.ts', 'search-focus-1227.spec.ts']
 /** Specs that measure the store's screens though their header's build has a switch of its own: ink-webkit-140 opens the
  *  adhkar list, the times, the goals and the settings as they ship, and the reading mode only where the build has it.
  *  polish-g1: its two halves are the store's build and the store's with VITE_POLISH_G1=on alone, both on the Mac (its rows come

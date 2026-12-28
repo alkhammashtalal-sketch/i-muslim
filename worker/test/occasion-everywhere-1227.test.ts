@@ -281,9 +281,10 @@ describe('its words, its switch, and where it stands', () => {
     for (const v of Object.values(OCC_ICON_TEXT.ar)) expect(v).not.toMatch(/[A-Za-z]/)
   })
   it('two switches of their own in the build’s list, on; the settings’ row stands under «مظهر المناسبات»; the question at rest on the home page alone, in the apps', () => {
-    // (the icon on Android alone since the night of 27 December 2026: on GitHub's iPhone simulator the Eid's never came and the person's own did
-    // not return after it, 52121863849 and 52135848696; the coordinator's rule: off on the iPhone until the reason is known)
-    for (const set of [FLAGS.store, FLAGS.premium] as Record<string, string>[]) expect([set.VITE_OCC_WIDGETS, set.VITE_OCC_ICON]).toEqual(['on', 'android'])
+    // (off on the iPhone from the night of 27 December 2026 to the morning of the 28th: on GitHub's simulator the person's own did not return after
+    // the Eid, 52135848696, for iOS refuses a second change while its notice of the first stands. Mended (icon-back-1227), the simulator's round
+    // whole, 52160431116; and on Talal's own iPhone two changes one after the other were followed, the app open, 28 December 08:31)
+    for (const set of [FLAGS.store, FLAGS.premium] as Record<string, string>[]) expect([set.VITE_OCC_WIDGETS, set.VITE_OCC_ICON]).toEqual(['on', 'on'])
     expect(read('web/src/v2/occasions-art/LookRow.tsx')).toMatch(/\{s\.lookHint\}\s*<\/p>\s*<OccasionIconRow lang=\{lang\} \/>/)
     expect(read('web/src/App.tsx')).toMatch(/\{isNative\(\) && \(\s*<Suspense fallback=\{null\}>\s*<OccasionIcon lang=\{lang\} atRest=\{atRest\} \/>/)
     // «مظهر المناسبات» off or on: the widgets are written again
