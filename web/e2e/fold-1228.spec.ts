@@ -15,6 +15,8 @@ const FOLDS = [
   ['unfolded, then folded', 673, 841, 360, 800],
   ['a split screen, then whole', 768, 1024, 412, 915],
   ['on its side, then up', 844, 390, 390, 844],
+  ['a tablet turned upright', 1280, 800, 800, 1280],
+  ['a small tablet turned upright', 1024, 600, 600, 1024],
 ] as const
 
 const seen = (page: Page) =>
@@ -22,7 +24,7 @@ const seen = (page: Page) =>
     const root = document.documentElement
     const home = document.querySelector('.scroll.is-home')?.getBoundingClientRect()
     return {
-      inner: innerWidth, client: root.clientWidth, box: Math.round(root.getBoundingClientRect().width), scroll: root.scrollWidth, shown: Math.round(visualViewport!.width),
+      left: Math.round(root.getBoundingClientRect().left), inner: innerWidth, client: root.clientWidth, box: Math.round(root.getBoundingClientRect().width), scroll: root.scrollWidth, shown: Math.round(visualViewport!.width),
       bleed: root.hasAttribute('data-bleed') ? `${root.style.getPropertyValue('--bleed-l')} ${root.style.getPropertyValue('--bleed-r')}` : '',
       home: home ? [Math.round(home.left), Math.round(home.right)] : null,
     }
@@ -52,7 +54,9 @@ for (const style of ['ornate', 'ink'] as const)
           if (SHOTS && path === '/') await page.screenshot({ path: `${SHOTS}/fold-${style}-${lang}-${w}.png` })
           const at = `${path} ${name}, ${w}`
           if (now.inner !== w || now.scroll > w) bad.push(`${at}: the page is ${Math.max(now.inner, now.scroll)} wide`)
-          if (now.bleed) bad.push(`${at}: gaps kept beside the column, ${now.bleed}`)
+          // (the column is 480 px: beside it as much as the screen has, the same on both sides)
+          const gap = Math.max(0, Math.floor((w - 480) / 2))
+          if (now.bleed !== (gap ? `${gap}px ${gap}px` : '')) bad.push(`${at}: gaps kept beside the column, ${now.bleed || 'none'}`)
         }
       expect(bad).toEqual([])
     })

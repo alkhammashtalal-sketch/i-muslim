@@ -58,9 +58,13 @@ export function watchBleed(col: HTMLElement): () => void {
     const wide = wideIPhoneScene(root.clientWidth, root.clientHeight, navigator.userAgent, capPlatform())
     if (wide !== root.hasAttribute('data-wide-scene')) root.toggleAttribute('data-wide-scene', wide)
     const r = col.getBoundingClientRect()
+    // from the page's own edge, not the window's: a wide window made narrow (a phone folded, a tablet turned) finds the home still out by
+    // the gaps it had, so the page is wider than the screen, and in a right-to-left one that moves it all aside by the old gap: measured from
+    // the window, the old gap was found again and never let go (28 December)
+    const x = root.getBoundingClientRect().left
     const aside = col.parentElement?.querySelector<HTMLElement>(':scope > .aside')
     const p = aside && getComputedStyle(aside).display !== 'none' ? aside.getBoundingClientRect() : null
-    const b = r.width > 0 ? bleedOf(r.left, r.right, root.clientWidth, p && p.width > 0 ? p : null) : null
+    const b = r.width > 0 ? bleedOf(r.left - x, r.right - x, root.clientWidth, p && p.width > 0 ? { left: p.left - x, right: p.right - x } : null) : null
     const key = b ? `${b.l},${b.r}` : ''
     if (key === last) return
     last = key

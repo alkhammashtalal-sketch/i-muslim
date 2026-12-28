@@ -6,8 +6,8 @@
 // page test is web/e2e/bands-0072-add254.spec.ts (the iPad widths).
 import fs from 'node:fs'
 import path from 'node:path'
-import { describe, expect, it } from 'vitest'
-import { bleedOf } from '../../web/src/components/bleed'
+import { afterEach, describe, expect, it, vi } from 'vitest'
+import { bleedOf, watchBleed } from '../../web/src/components/bleed'
 import { BAND_FILE, bandHeight } from '../../web/src/components/band-fit'
 
 const ROOT = path.resolve(__dirname, '../..')
@@ -35,6 +35,63 @@ describe('the gaps beside the column', () => {
     expect(ts).toMatch(/querySelector<HTMLElement>\(':scope > \.aside'\)/)
     expect(ts).toMatch(/getComputedStyle\(aside\)\.display !== 'none'/)
   })
+})
+
+// A page that behaves as the browser's does (run 52353467852): the home goes out by the gaps kept on the root, so where they are more than the
+// screen has, the page is wider than the screen; a right-to-left one keeps its right edge, and every box on it stands further right by as much.
+describe('a wide window made narrow: a phone folded, a tablet turned (28 December)', () => {
+  afterEach(() => vi.unstubAllGlobals())
+  const page = (rtl: boolean) => {
+    let [w, resize] = [0, () => {}]
+    const kept = new Map<string, string>()
+    const px = (k: string) => parseFloat(kept.get(k) ?? '0')
+    const panel = () => (w >= 1000 ? { width: 320, gap: 56 } : null)
+    const at = () => {
+      const p = panel()
+      const col = Math.min(480, w)
+      const all = col + (p ? p.width + p.gap : 0)
+      const start = (w - all) / 2
+      // the column first in the line of writing: on the right in Arabic, the panel after it
+      const left = rtl || !p ? w - start - col : start
+      const over = Math.max(0, px('--bleed-l') - left)
+      const aside = p ? (rtl ? left - p.gap - p.width : left + col + p.gap) : 0
+      return { shift: rtl ? over : 0, left, col, aside, p }
+    }
+    const box = (left: number, width: number) => ({ left, right: left + width, width })
+    const attrs = new Set<string>()
+    const root = {
+      get clientWidth() { return w },
+      clientHeight: 800,
+      getBoundingClientRect: () => box(at().shift, w),
+      hasAttribute: (a: string) => attrs.has(a), setAttribute: (a: string) => void attrs.add(a), removeAttribute: (a: string) => void attrs.delete(a), toggleAttribute: () => {},
+      style: { setProperty: (k: string, v: string) => void kept.set(k, v), removeProperty: (k: string) => void kept.delete(k) },
+    }
+    const aside = { getBoundingClientRect: () => { const a = at(); return a.p ? box(a.aside + a.shift, a.p.width) : box(0, 0) } }
+    const col = { getBoundingClientRect: () => { const a = at(); return box(a.left + a.shift, a.col) }, parentElement: { querySelector: () => aside } }
+    vi.stubGlobal('document', { documentElement: root })
+    vi.stubGlobal('navigator', { userAgent: 'Android' })
+    vi.stubGlobal('getComputedStyle', () => ({ display: at().p ? 'block' : 'none' }))
+    vi.stubGlobal('window', { addEventListener: (_: string, f: () => void) => (resize = f), removeEventListener: () => {}, dispatchEvent: () => true })
+    vi.stubGlobal('ResizeObserver', undefined)
+    return {
+      open: (to: number) => { w = to; watchBleed(col as unknown as HTMLElement) },
+      to: (to: number) => { w = to; resize(); resize() },
+      gaps: () => (attrs.has('data-bleed') ? [px('--bleed-l'), px('--bleed-r')] : null),
+    }
+  }
+  for (const rtl of [true, false])
+    it(`${rtl ? 'Arabic' : 'English'}: the gaps are the new screen's, none on a phone`, () => {
+      for (const [wide, narrow, now] of [[673, 360, null], [768, 412, null], [844, 390, null], [1280, 800, [160, 160]], [1024, 768, [144, 144]], [800, 673, [96, 96]]] as const) {
+        const p = page(rtl)
+        p.open(wide)
+        expect(p.gaps(), `${wide}`).not.toBeNull()
+        p.to(narrow)
+        expect(p.gaps(), `${wide} to ${narrow}`).toEqual(now)
+        p.to(wide)
+        p.to(narrow)
+        expect(p.gaps(), `${wide} to ${narrow}, again`).toEqual(now)
+      }
+    })
 })
 
 describe('a band across the iPad screen ends on whole motifs', () => {
