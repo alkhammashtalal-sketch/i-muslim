@@ -63,10 +63,12 @@ final class AskUITests: XCTestCase {
         if !open { shot("lost-\(tag)"); say("   the search has: " + search.debugDescription.prefix(1500)) }
         guard check(open, "\(tag): the phone's search opens") else { return }
         field.tap()
-        let was = (field.value as? String) ?? ""
-        if !was.isEmpty, was.count < 40 { field.typeText(String(repeating: XCUIKeyboardKey.delete.rawValue, count: was.count)) }
+        // the last words out by the field's own button: iOS 18.5 keeps them, and the new ones were typed on to them (run 52354258462)
+        let clear = search.buttons.matching(NSPredicate(format: "label == %@", "Clear text")).firstMatch
+        if clear.waitForExistence(timeout: 3) { clear.tap(); sleep(1); if !clear.exists { field.tap() } }
         field.typeText(typed); sleep(6)
         shot("\(tag)-1-typed")
+        say("   the field has: \((field.value as? String) ?? "nothing")")
         var hit = own(title)
         for _ in 0..<6 where hit == nil { sleep(5); hit = own(title) }
         say("   results there: " + seen().map { "\($0.label) @\(Int($0.frame.midY))" }.joined(separator: " | "))
