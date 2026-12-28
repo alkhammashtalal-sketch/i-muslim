@@ -27,7 +27,10 @@
         if (Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top) < Math.min(a.height, b.height) / 2) continue
         // (a link's frame for the finger is taller than its line and reaches back over the one before: it is on the next line if its middle is under all of that)
         if ((b.top + b.bottom) / 2 >= a.bottom - 1 && b.top > a.top + 1) continue
-        const apart = Math.max(a.left, b.left) - Math.min(a.right, b.right)
+        // measured in the row's own points: the words over a look's small picture are laid at 430 wide and drawn at a fifth of it (thumb-text.tsx),
+        // where 12 points apart stand 2.3 on the screen
+        const k = e.offsetWidth > 0 && q.width > 0 ? q.width / e.offsetWidth : 1
+        const apart = (Math.max(a.left, b.left) - Math.min(a.right, b.right)) / k
         // an item's own margin under nothing brings it nearer by design (a heading's count, 4 of its 10): the margin the fill-in wrote on it is
         // the gap with that one in it
         const m = parseFloat(kids[i].style.marginLeft || kids[i].style.marginRight), want = m < gap ? Math.max(m, 0) : gap
