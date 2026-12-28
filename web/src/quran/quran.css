@@ -219,12 +219,16 @@
   line-height: 2.2;
 }
 .ayah-sheet .quote-meta {
-  margin-top: 6px; /* «مطابق للمصدر» 8 clear of the source's line over it (it stood at 3) */
   flex-direction: row;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 6px 12px;
+}
+/* «مطابق للمصدر» 8 clear of the source's line over it (it stood at 3; in Pashto, whose «مکي» goes deepest, at 0). In the ayah's box
+ * alone: a book's passage has its 18 there already */
+.rd-ayah-box .quote-meta {
+  margin-top: 8px;
 }
 .tafsir h3 {
   font-size: 0.8125rem;

@@ -299,9 +299,11 @@ async function rowsOf(page: Page) {
     for (const row of root.querySelectorAll<HTMLElement>('.sp-row, .v2-appicons')) {
       if (!seen(row)) continue
       const box = row.getBoundingClientRect()
+      const arrow = row.querySelector(':scope > .sp-e')?.getBoundingClientRect()
       for (const c of row.children) {
         const r = c.getBoundingClientRect()
         if (r.width <= 1) continue
+        if (arrow?.width && c.matches('.sp-tx, .sp-v') && r.left < arrow.right - 0.5 && r.right > arrow.left + 0.5) out.push(`over its arrow: «${c.textContent!.trim().slice(0, 30)}»`)
         const over = Math.max(box.left - r.left, r.right - box.right, c.matches('.sp-tx, .sp-v, .v2-appicon') ? c.scrollWidth - c.clientWidth - 1 : 0)
         if (over > 0.5) out.push(`${over.toFixed(1)} px out of its row: «${c.textContent!.trim().slice(0, 30)}»`)
       }

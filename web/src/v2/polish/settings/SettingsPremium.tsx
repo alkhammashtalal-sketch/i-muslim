@@ -1058,12 +1058,15 @@ function Marked({ text, ranges }: { text: string; ranges?: Ranges }) {
 }
 
 /** One of its parts reaches past the element's own box (half a point is rounding). Not a link's words for a screen reader alone
- *  (.sr-only, 1 px wide and 1 px out of the row): by them every outside link was taken for one that does not fit. */
+ *  (.sr-only, 1 px wide and 1 px out of the row): by them every outside link was taken for one that does not fit.
+ *  Its words also keep out of the room at its end, where «حبر» has the arrow. */
 const spills = (e: HTMLElement) => {
   const box = e.getBoundingClientRect()
+  const { paddingLeft, paddingRight } = getComputedStyle(e)
   return [...e.children].some((c) => {
     const r = c.getBoundingClientRect()
-    return r.width > 1 && (r.left < box.left - 0.5 || r.right > box.right + 0.5)
+    const words = c.matches('.sp-tx, .sp-v')
+    return r.width > 1 && (r.left < box.left + (words ? parseFloat(paddingLeft) : 0) - 0.5 || r.right > box.right - (words ? parseFloat(paddingRight) : 0) + 0.5)
   })
 }
 
