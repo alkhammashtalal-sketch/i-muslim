@@ -96,6 +96,7 @@ final class AskUITests: XCTestCase {
         say("   seconds from the press to each question: " + waits.map { "\($0)" }.joined(separator: ", "))
         check(!asked.isEmpty, "new: the phone was asked")
         check(gone(ok, 5), "new: every request answered, the page closes by itself on the app")
+        say("   seconds from the last answer to the page's closing, as far as it was watched: \(Int(Date().timeIntervalSince(since)))")
         sleep(6)
         shot("new-after")
         XCUIDevice.shared.press(.home)
@@ -117,7 +118,9 @@ final class AskUITests: XCTestCase {
         } else { check(false, "update: the row of the Names") }
         pageStands("update")
         later.tap()
+        let pressed = Date()
         check(gone(later, 60), "update: «لاحقًا» closes the page")
+        say("   seconds from «لاحقًا» to the page's closing: \(Int(Date().timeIntervalSince(pressed)))")
         sleep(5)
         check(!phone.alerts.firstMatch.exists, "update: the phone is asked nothing after «لاحقًا»")
         shot("update-after")
